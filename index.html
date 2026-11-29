@@ -334,7 +334,8 @@
   .reel-who b { font-weight: 800; }
   .reel-ago { opacity: .8; font-weight: 600; }
   .reel-tag { font-size: 11px; font-weight: 800; border: 1px solid rgba(255,255,255,.55); border-radius: 6px; padding: 2px 7px; text-shadow: none; }
-  .reel-title { font-family: 'Manrope', sans-serif; font-size: clamp(20px, 5.6vw, 24px); line-height: 1.22; font-weight: 800; letter-spacing: -0.01em; margin: 0 0 10px; color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+  .reel-title { font-family: 'Manrope', sans-serif; font-size: clamp(19px, 5.2vw, 22px); line-height: 1.28; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 12px; padding-top: 13px; background: linear-gradient(#D9722C, #D9722C) no-repeat 0 0 / 28px 3px; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; text-wrap: balance; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.55); }
+  .reel-end .reel-title { background: none; padding-top: 0; display: block; }
   .reel-line { font-size: 14px !important; line-height: 1.5 !important; color: rgba(255,255,255,.92) !important; margin: 0 0 8px !important; font-weight: 500; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
   .reel-line b { color: #fff; font-weight: 800; }
   .reel-line .gl-term { color: #fff; text-decoration-color: #FFB27A; }
@@ -2312,7 +2313,6 @@ function openStories(startAt) {
     cap.appendChild(who);
     cap.appendChild(el('h2', { className: 'reel-title', text: title }));
     if (ex.what) { const p = el('p', { className: 'reel-line item-summary' }); p.appendChild(el('b', { text: 'What happened: ' })); p.appendChild(document.createTextNode(ex.what)); cap.appendChild(p); }
-    const w = el('p', { className: 'reel-line item-summary' }); w.appendChild(el('b', { text: 'Why it matters: ' })); w.appendChild(document.createTextNode(ex.why)); cap.appendChild(w);
     r.appendChild(cap);
     scroller.appendChild(r);
     applyGlossary(cap);
@@ -2390,7 +2390,7 @@ function storyEntryWidget() {
   const txt = el('div', { className: 'sh-text' });
   txt.appendChild(el('div', { className: 'sh-kicker', text: 'Story mode' }));
   txt.appendChild(el('h2', { className: 'sh-title', text: 'Today’s news, one swipe at a time' }));
-  txt.appendChild(el('p', { className: 'sh-sub', text: 'Flip through the day’s biggest stories like Reels, each with a quick plain-English take on what happened and why it matters.' }));
+  txt.appendChild(el('p', { className: 'sh-sub', text: 'Flip through the day’s biggest stories like Reels, each with a quick plain-English take on what happened.' }));
   const play = el('button', { className: 'sh-play' }); play.type = 'button'; play.setAttribute('aria-label', 'Start story mode');
   const pi = el('span', { className: 'sh-play-ic' }); pi.appendChild(svgIcon('M8 5l11 7-11 7z')); play.appendChild(pi); play.appendChild(el('span', { text: 'Watch now' }));
   play.onclick = () => openStories(0);
