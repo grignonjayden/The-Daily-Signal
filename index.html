@@ -1058,6 +1058,7 @@
   .pf-more { border-top: 1px solid color-mix(in srgb, var(--ink) 10%, transparent); margin-top: 16px; padding-top: 12px; }
   .pf-more-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
   .pf-more-head .pf-sys-head { margin: 0; }
+  .pf-more .pf-model { border-top: none; padding-top: 0; margin-top: 0; }
   .pf-more > div:last-child:not([hidden]) { margin-top: 14px; }
 
 
@@ -3896,7 +3897,7 @@ function pfRiskWidget(vals, total) {
   const sys = Math.max(0, Math.min(1, R.systematic));
   // Risk breakdown + past-year mix sit behind one Show/Hide row (collapsed by default, Nov 28)
   const more = el('div', { className: 'pf-more' }), moreHead = el('div', { className: 'pf-more-head' }), moreBody = el('div');
-  moreHead.appendChild(el('span', { className: 'pf-sys-head', text: 'Risk breakdown & what the past year suggests' }));
+  moreHead.appendChild(el('span', { className: 'pf-sys-head', text: 'Risk breakdown' }));
   const moreBtn = el('button', { className: 'info-btn' }); moreBtn.type = 'button'; moreHead.appendChild(moreBtn);
   const setMore = open => { moreBody.hidden = !open; moreBtn.textContent = open ? 'Hide' : 'Show'; moreBtn.setAttribute('aria-expanded', String(open)); };
   moreBtn.onclick = () => { NEWS_UI.open['pf-risk-more'] = !NEWS_UI.open['pf-risk-more']; setMore(NEWS_UI.open['pf-risk-more']); };
@@ -3913,17 +3914,6 @@ function pfRiskWidget(vals, total) {
   if (R.model) {
     const modP = past(R.model.w);
     const sec = el('div', { className: 'pf-model' });
-    sec.appendChild(el('div', { className: 'pf-sys-head', text: 'What the past year suggests' }));
-    sec.appendChild(el('p', { className: 'item-summary', text: 'The mix of what you already own that gave the most return per unit of risk over the past year (Markowitz). Max 50% per holding; cash and GICs unchanged.' }));
-    const more = [], less = [];
-    R.assets.forEach((x, i) => { const d = R.model.w[i] - curW[i]; if (d > 0.03) more.push([x, i, d]); else if (d < -0.03) less.push([x, i, d]); });
-    const list = el('div', { className: 'pf-sugg' });
-    const line = (kind, arr) => { if (!arr.length) return; const r = el('div', { className: 'pf-sugg-row ' + kind }); r.appendChild(el('span', { className: 'pf-sugg-k', text: kind === 'more' ? '▲ More of' : '▼ Less of' }));
-      r.appendChild(el('span', { text: arr.sort((p, q) => Math.abs(q[2]) - Math.abs(p[2])).map(([x, i]) => (x.x.h.sym || x.x.h.name) + ' (' + P(curW[i]) + ' → ' + P(R.model.w[i]) + ')').join(', ') })); list.appendChild(r); };
-    line('more', more); line('less', less);
-    if (!more.length && !less.length) list.appendChild(el('p', { className: 'item-summary', text: 'Your mix is already close to what history suggests.' }));
-    sec.appendChild(list);
-    sec.appendChild(el('p', { className: 'item-summary pf-sugg-result', text: 'Past year, your mix: ' + (youP.ret >= 0 ? '+' : '') + pct(youP.ret) + ' with ' + pct(youP.sd) + ' bumpiness. Suggested mix: ' + (modP.ret >= 0 ? '+' : '') + pct(modP.ret) + ' with ' + pct(modP.sd) + ' bumpiness. ' + (modP.sd < youP.sd - 0.005 ? 'A smoother ride' : modP.sd > youP.sd + 0.005 ? 'A bumpier ride' : 'About the same ride') + (modP.ret >= youP.ret ? ' with more return.' : ', giving up some return') + ' Reward for the risk: ' + youP.sharpe.toFixed(2) + ' → ' + modP.sharpe.toFixed(2) + '.' }));
     sec.appendChild(pfSimpleDiagram(R, youP, modP));
     sec.appendChild(el('p', { className: 'pf-caveat', text: 'A suggestion from historical data, not personal advice. The past year won’t repeat exactly, and it doesn’t know your goals, timeline or taxes.' }));
     moreBody.appendChild(sec);
