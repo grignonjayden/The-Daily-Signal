@@ -988,6 +988,18 @@
   .sectors-float .sector-icon { background: color-mix(in srgb, currentColor 14%, transparent); }
   .sectors-float .sector-tag .name { color: inherit; }
 
+
+  /* ---------- Professional rows (Nov 28): Pulse + Sectors/Categories in Motion as a clean ruled list ---------- */
+  .pro-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; border-top: 1px solid color-mix(in srgb, var(--ink) 10%, transparent); }
+  @media (max-width: 700px) { .pro-list { grid-template-columns: 1fr; } }
+  .pro-list .pro-row, html.no-boxes .pro-list .pro-row { background: none !important; border: none !important; box-shadow: none !important; border-radius: 0; max-width: none; padding: 14px 2px; border-bottom: 1px solid color-mix(in srgb, var(--ink) 10%, transparent) !important; -webkit-backdrop-filter: none; backdrop-filter: none; animation: none; transform: none; cursor: pointer; }
+  .pro-row .pulse-chip-top { margin-bottom: 4px; }
+  .pro-row .idx { font-size: 14px; font-weight: 700; color: var(--ink); letter-spacing: -0.005em; }
+  .pro-row .note { font-size: 13px; line-height: 1.5; color: var(--ink-soft); font-weight: 450; }
+  .pro-row .cite { display: block; margin-top: 3px; font-size: 11px; color: var(--ink-faint); font-weight: 500; }
+  .pro-row .delta-pill { font-size: 11px; }
+  .live-updated { font-variant-numeric: tabular-nums; }
+
   /* ---------- Open look (Nov 28): no card boxes; sections sit on the moving background, split by hairlines ---------- */
   html.no-boxes { --surface-alt: rgba(255,255,255,.42); }
   html.no-boxes[data-theme="dark"] { --surface-alt: rgba(255,255,255,.055); }
@@ -1311,7 +1323,7 @@ function freshness(ts, label) {
   if (!ts) return label;
   const mins = Math.round((Date.now() - ts) / 60000);
   const ago = mins < 1 ? 'just now' : mins < 60 ? mins + ' min ago' : Math.round(mins / 60) + ' h ago';
-  return (mins > 45 ? '⚠ Delayed · last refreshed ' : 'Live · refreshed ') + ago;
+  return (mins > 45 ? 'Delayed · updated ' : 'Live · updated ') + ago;
 }
 
 /* --- live prices (prices.json, refreshed ~every 5 min; crypto refreshed straight from CoinGecko in the browser) --- */
@@ -1361,7 +1373,7 @@ function buildLivePrices(title, items) {
   widget.appendChild(scroll);
   const note = el('p', { className: 'live-updated' });
   const ts = items === PRICES.crypto_live_items ? (PRICES.crypto_ts || PRICES.updated_ts) : PRICES.updated_ts;
-  note.appendChild(document.createTextNode(freshness(ts, 'Live · updated ' + (PRICES.generated_at || '')) + ' · refreshes every few minutes · '));
+  note.appendChild(document.createTextNode(freshness(ts, 'Live · updated ' + (PRICES.generated_at || '')) + ' · '));
   (PRICES.sources || []).forEach((src, i) => {
     if (i) note.appendChild(document.createTextNode(', '));
     note.appendChild(el('a', { href: src.url, text: src.title.split(' — ')[0] }));
@@ -1429,6 +1441,16 @@ function moveToTop() {
 }
 
 // Tap a card to pop it out big, with a plain-language "Why it matters" when the update includes one.
+// Note text with the trailing "(Source; Source)." split off into small muted type.
+function noteWithCite(text) {
+  const d = el('div', { className: 'note' });
+  const m = text.match(/^(.*?)\s*\(([^()]+)\)\.?\s*$/s);
+  if (m && m[1].length > 20) {
+    d.appendChild(document.createTextNode(m[1].replace(/[,;]$/, '') + '.'));
+    d.appendChild(el('span', { className: 'cite', text: m[2] }));
+  } else d.textContent = text;
+  return d;
+}
 function makePoppable(card, title, label, text, detail) {
   card.classList.add('poppable');
   card.tabIndex = 0; card.setAttribute('role', 'button');
@@ -1732,20 +1754,18 @@ function renderBriefing(data, dateKey) {
   if (Array.isArray(data.market_pulse) && data.market_pulse.length) {
     const widget = widgetShell('w-span-8', 'pulse', 'var(--pink-soft)', 'var(--pink-deep)', 'Market Pulse');
     widget.dataset.top = '1';
-    addInfoButton(widget, 'Market Pulse', 'A quick snapshot of how the major stock indexes and oil moved in the latest trading session: up, down or flat. The bar under each one shows how big the move was: Big drop means it fell 1.5% or more, Calm means it barely moved (less than 0.5% either way), and Big gain means it rose 1.5% or more. The steps in between are a slight dip or slight gain.');
-    const scroll = el('div', { className: 'pulse-scroll' });
+    addInfoButton(widget, 'Market Pulse', 'A quick snapshot of how the major stock indexes and oil moved in the latest trading session: up, down or flat. The label on each one shows how big the move was: Big drop means it fell 1.5% or more, Calm means it barely moved (less than 0.5% either way), and Big gain means it rose 1.5% or more. The steps in between are a slight dip or slight gain.');
+    const scroll = el('div', { className: 'pro-list' });
     data.market_pulse.forEach((p, i) => {
       const dir = inferDirection(p.note);
       const dl = deltaLabel(dir);
-      const chip = el('div', { className: 'pulse-chip' });
-      chip.style.animationDelay = (i * 0.06) + 's';
+      const chip = el('div', { className: 'pulse-chip pro-row' });
       const top = el('div', { className: 'pulse-chip-top' });
       top.appendChild(el('div', { className: 'idx', text: p.index || '' }));
       const mood = moodFor(p, dir);
       top.appendChild(el('div', { className: 'delta-pill ' + mood.cls, text: mood.label }));
       chip.appendChild(top);
-      chip.appendChild(moodMeter(mood));
-      chip.appendChild(el('div', { className: 'note', text: p.note || '' }));
+      chip.appendChild(noteWithCite(p.note || ''));
       makePoppable(chip, p.index || '', mood.label, p.note || '', p.detail);
       scroll.appendChild(chip);
     });
@@ -1764,17 +1784,11 @@ function renderBriefing(data, dateKey) {
   // Sectors
   if (Array.isArray(data.sectors) && data.sectors.length) {
     const widget = widgetShell('w-span-12 sectors-float', 'sectors', 'var(--sky-soft)', 'var(--sky)', 'Sectors in Motion'); widget.dataset.motion = '1';
-    const cloud = el('div', { className: 'sector-cloud' });
+    const cloud = el('div', { className: 'pro-list' });
     data.sectors.forEach((s, i) => {
-      const palette = SECTOR_PALETTE[i % SECTOR_PALETTE.length];
-      const tag = el('div', { className: 'sector-tag' });
-      tag.style.background = palette.bg; tag.style.color = palette.fg;
-      tag.style.animationDelay = (i * 0.06) + 's';
-      const iconBadge = el('div', { className: 'sector-icon' });
-      iconBadge.appendChild(svgIcon(ICONS[sectorIconKey(s.name)]));
-      tag.appendChild(iconBadge);
-      tag.appendChild(el('div', { className: 'name', text: s.name || '' }));
-      tag.appendChild(el('div', { className: 'note', text: s.note || '' }));
+      const tag = el('div', { className: 'pro-row' });
+      tag.appendChild(el('div', { className: 'idx', text: s.name || '' }));
+      tag.appendChild(noteWithCite(s.note || ''));
       makePoppable(tag, s.name || '', '', s.note || '', s.detail);
       cloud.appendChild(tag);
     });
@@ -1880,20 +1894,18 @@ function renderCrypto(data, dateKey) {
   if (Array.isArray(data.market_pulse) && data.market_pulse.length) {
     const widget = widgetShell('w-span-8', 'pulse', 'var(--pink-soft)', 'var(--pink-deep)', 'Crypto Pulse');
     widget.dataset.top = '1';
-    addInfoButton(widget, 'Crypto Pulse', 'A quick snapshot of where Bitcoin, Ethereum and the overall crypto market stand right now: up, down or flat. The bar under each one shows how big the move was over the last 24 hours: Big drop means it fell 1.5% or more, Calm means it barely moved (less than 0.5% either way), and Big gain means it rose 1.5% or more. Crypto swings more than stocks, so big moves show up more often here.');
-    const scroll = el('div', { className: 'pulse-scroll' });
+    addInfoButton(widget, 'Crypto Pulse', 'A quick snapshot of where Bitcoin, Ethereum and the overall crypto market stand right now: up, down or flat. The label on each one shows how big the move was over the last 24 hours: Big drop means it fell 1.5% or more, Calm means it barely moved (less than 0.5% either way), and Big gain means it rose 1.5% or more. Crypto swings more than stocks, so big moves show up more often here.');
+    const scroll = el('div', { className: 'pro-list' });
     data.market_pulse.forEach((p, i) => {
       const dir = inferDirection(p.note);
       const dl = deltaLabel(dir);
-      const chip = el('div', { className: 'pulse-chip' });
-      chip.style.animationDelay = (i * 0.06) + 's';
+      const chip = el('div', { className: 'pulse-chip pro-row' });
       const top = el('div', { className: 'pulse-chip-top' });
       top.appendChild(el('div', { className: 'idx', text: p.index || '' }));
       const mood = moodFor(p, dir);
       top.appendChild(el('div', { className: 'delta-pill ' + mood.cls, text: mood.label }));
       chip.appendChild(top);
-      chip.appendChild(moodMeter(mood));
-      chip.appendChild(el('div', { className: 'note', text: p.note || '' }));
+      chip.appendChild(noteWithCite(p.note || ''));
       makePoppable(chip, p.index || '', mood.label, p.note || '', p.detail);
       scroll.appendChild(chip);
     });
@@ -1912,17 +1924,11 @@ function renderCrypto(data, dateKey) {
   // Categories
   if (Array.isArray(data.categories) && data.categories.length) {
     const widget = widgetShell('w-span-12 sectors-float', 'sectors', 'var(--sky-soft)', 'var(--sky)', 'Crypto Categories in Motion'); widget.dataset.motion = '1';
-    const cloud = el('div', { className: 'sector-cloud' });
+    const cloud = el('div', { className: 'pro-list' });
     data.categories.forEach((s, i) => {
-      const palette = SECTOR_PALETTE[i % SECTOR_PALETTE.length];
-      const tag = el('div', { className: 'sector-tag' });
-      tag.style.background = palette.bg; tag.style.color = palette.fg;
-      tag.style.animationDelay = (i * 0.06) + 's';
-      const iconBadge = el('div', { className: 'sector-icon' });
-      iconBadge.appendChild(svgIcon(ICONS[cryptoIconKey(s.name)]));
-      tag.appendChild(iconBadge);
-      tag.appendChild(el('div', { className: 'name', text: s.name || '' }));
-      tag.appendChild(el('div', { className: 'note', text: s.note || '' }));
+      const tag = el('div', { className: 'pro-row' });
+      tag.appendChild(el('div', { className: 'idx', text: s.name || '' }));
+      tag.appendChild(noteWithCite(s.note || ''));
       makePoppable(tag, s.name || '', '', s.note || '', s.detail);
       cloud.appendChild(tag);
     });
@@ -4342,7 +4348,7 @@ async function generateBriefing() {
     await loadPastList(activeTab);
   } catch (e) { /* handled inside loadPastList */ }
   const note = el('div', { className: 'error-box note-box' });
-  note.textContent = "Prices and news refresh every few minutes (crypto live in your browser). Each section shows when it was last refreshed. Themes and analysis are researched and rewritten by Claude at 7:35 AM, 12:35 PM and 4:35 PM ET.";
+  note.textContent = "Prices refresh every few minutes · analysis updated at 7:35 AM, 12:35 PM and 4:35 PM ET";
   mainPanel.prepend(note);
 }
 
