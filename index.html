@@ -1727,8 +1727,7 @@ function renderBriefing(data, dateKey) {
     if (Array.isArray(PRICES.stocks) && PRICES.stocks.length) { const bn = buildLivePrices('Big Names (live)', PRICES.stocks); bn.dataset.live = 'bignames'; mainPanel.appendChild(bn); }
   }
 
-  const tldr = buildTldr(data, 'The day in 3 sentences');
-  if (tldr) mainPanel.appendChild(tldr);
+  // (Day/Crypto in 3 sentences removed, Nov 28)
   const week = buildWeekReview(data);
   if (week) mainPanel.appendChild(week);
 
@@ -1861,8 +1860,7 @@ function renderCrypto(data, dateKey) {
     }
   }
 
-  const ctldr = buildTldr(data, 'Crypto in 3 sentences');
-  if (ctldr) mainPanel.appendChild(ctldr);
+  // (Day/Crypto in 3 sentences removed, Nov 28)
 
   // Themes
   if (Array.isArray(data.themes) && data.themes.length) {
