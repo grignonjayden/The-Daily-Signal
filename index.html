@@ -1021,6 +1021,40 @@
   .pf-sys-bar { height: 8px; border-radius: 4px; }
   .pf-sys-leg { font-size: 12px; font-weight: 700; }
 
+
+  /* News that could reach your portfolio (Nov 28): summary + ruled table */
+  .pfn-sum { display: flex; flex-direction: column; gap: 10px; padding-bottom: 16px; }
+  .pfn-big { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .pfn-pct { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .pfn-pl { font-size: 14px; font-weight: 600; color: var(--ink-soft); }
+  .pfn-bar { display: flex; gap: 2px; height: 6px; border-radius: 3px; overflow: hidden; }
+  .pfn-leg { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12px; font-weight: 600; color: var(--ink-soft); }
+  .pfn-li { display: inline-flex; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+  .pfn-li i, .pfn-theme i { display: inline-block; width: 8px; height: 8px; border-radius: 2px; flex: none; }
+  .pfn-table { border-top: 1px solid color-mix(in srgb, var(--ink) 12%, transparent); }
+  .pfn-row { display: grid; grid-template-columns: 150px minmax(0, 1fr) 170px 70px; gap: 20px; align-items: start; padding: 14px 2px; border-bottom: 1px solid color-mix(in srgb, var(--ink) 8%, transparent); }
+  .pfn-hdr { padding: 8px 2px; font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-faint); }
+  .pfn-hdr span:last-child, .pfn-exp { text-align: right; }
+  .pfn-theme { display: flex; gap: 8px; align-items: baseline; }
+  .pfn-tn { font-size: 13px; font-weight: 700; color: var(--ink); }
+  .pfn-tk { font-size: 11px; font-weight: 600; color: var(--ink-faint); margin-top: 2px; }
+  .pfn-head { font-size: 14px; font-weight: 700; line-height: 1.4; color: var(--ink); text-decoration: none; }
+  .pfn-head:hover { text-decoration: underline; }
+  .pfn-src { font-size: 11.5px; font-weight: 500; color: var(--ink-faint); margin-top: 2px; }
+  .pfn-why.item-summary { font-size: 13px; line-height: 1.5; color: var(--ink-soft); margin: 6px 0 0; }
+  .pfn-holds { display: flex; flex-direction: column; gap: 4px; }
+  .pfn-h { display: flex; justify-content: space-between; gap: 10px; font-size: 12.5px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+  .pfn-h b { color: var(--ink); font-weight: 700; }
+  .pfn-exp { font-size: 15px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
+  @media (max-width: 760px) {
+    .pfn-hdr { display: none; }
+    .pfn-row { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; }
+    .pfn-theme { grid-column: 1; } .pfn-exp { grid-column: 2; grid-row: 1; }
+    .pfn-story, .pfn-holds { grid-column: 1 / -1; }
+    .pfn-holds { flex-direction: row; flex-wrap: wrap; gap: 4px 14px; } .pfn-h { gap: 6px; }
+    .pfn-theme > div { display: flex; gap: 8px; align-items: baseline; } .pfn-tk { margin: 0; }
+  }
+
   /* ---------- Open look (Nov 28): no card boxes; sections sit on the moving background, split by hairlines ---------- */
   html.no-boxes { --surface-alt: rgba(255,255,255,.42); }
   html.no-boxes[data-theme="dark"] { --surface-alt: rgba(255,255,255,.055); }
@@ -3563,6 +3597,7 @@ function pfIndirect(vals, total) {
   stories.forEach(st => {
     const direct = vals.some(x => { const re = pfNameRe(x.h); return re && re.test(st.title); });
     if (direct) return;
+    if (/scholarship|recipients|award|museum|internship|careers|bank ?note design/i.test(st.title)) return; // not market news
     for (const th of PF_THEMES) {
       if (!th.re.test(st.title)) continue;
       // group your holdings by the reason this story could reach them (biggest group first, max 2 reasons)
@@ -3677,45 +3712,42 @@ function pfIndirectWidget(vals, total, open) { // open = full tab view (not coll
     w.appendChild(el('p', { className: 'item-summary', text: 'No stories in today’s headlines connect to your holdings yet. This updates as news comes in.' }));
     return done(w);
   }
-  // Summary strip: how much of your portfolio today's news reaches, split by theme
-  const reach = new Map(); picks.forEach(p => p.groups.forEach(g => g.items.forEach(x => reach.set(x.h.id, { x, theme: reach.has(x.h.id) ? reach.get(x.h.id).theme : p.theme }))));
-  const reachW = [...reach.values()].reduce((s, r) => s + r.x.v.value, 0) / (total || 1);
-  const sum = el('div', { className: 'pf-ind-sum' });
-  const big = el('div', { className: 'pf-ind-big' });
-  big.appendChild(el('span', { className: 'pf-ind-pct', text: Math.round(Math.min(1, reachW) * 100) + '%' }));
-  big.appendChild(el('span', { className: 'pf-ind-pl', text: 'of your portfolio is touched by ' + picks.length + ' of today’s stories, even though none of them name what you own.' }));
+  // Summary: how much of your portfolio today's news reaches, then one ruled row per story
+  const reach = new Map(); picks.forEach(p => p.groups.forEach(g => g.items.forEach(x => { const k = x.h.id || x.h.sym || x.h.name; if (!reach.has(k)) reach.set(k, x); })));
+  const reachW = Math.min(1, [...reach.values()].reduce((s, x) => s + x.v.value, 0) / (total || 1));
+  const P = v => Math.max(1, Math.round(v * 100)) + '%';
+  const look = p => PF_IND_LOOK[p.theme] || [p.theme, '#8E909A', 'newspaper'];
+  const kind = p => /^(rates|geo|consumer)$/.test(p.theme) ? 'Market-wide' : p.theme === 'loonie' ? 'Currency' : 'Sector';
+  const sum = el('div', { className: 'pfn-sum' });
+  const big = el('div', { className: 'pfn-big' });
+  big.appendChild(el('span', { className: 'pfn-pct', text: Math.round(reachW * 100) + '%' }));
+  big.appendChild(el('span', { className: 'pfn-pl', text: 'of your portfolio is exposed to ' + picks.length + (picks.length === 1 ? ' story' : ' stories') + ' today' }));
   sum.appendChild(big);
-  const bar = el('div', { className: 'pf-ind-bar' });
-  picks.forEach(p => { const wt = p.groups.reduce((s, g) => s + g.w, 0); const seg = el('span'); seg.style.flex = String(Math.max(0.04, wt)); seg.style.background = (PF_IND_LOOK[p.theme] || ['', '#8E909A'])[1]; seg.title = (PF_IND_LOOK[p.theme] || [p.theme])[0]; bar.appendChild(seg); });
-  sum.appendChild(bar);
-  w.appendChild(sum);
-  const grid = el('div', { className: 'pf-ind-grid' });
+  const bar = el('div', { className: 'pfn-bar' }), leg = el('div', { className: 'pfn-leg' });
+  picks.forEach(p => { const L = look(p), wt = Math.min(1, p.w); const seg = el('span'); seg.style.flex = String(Math.max(0.04, wt)); seg.style.background = L[1]; bar.appendChild(seg);
+    const li = el('span', { className: 'pfn-li' }); const d = el('i'); d.style.background = L[1]; li.appendChild(d); li.appendChild(document.createTextNode(L[0] + ' ' + P(wt))); leg.appendChild(li); });
+  sum.appendChild(bar); sum.appendChild(leg); w.appendChild(sum);
+  const table = el('div', { className: 'pfn-table' });
+  const hdr = el('div', { className: 'pfn-row pfn-hdr' }); ['Theme', 'Story', 'Your holdings', 'Exposure'].forEach(t => hdr.appendChild(el('span', { text: t }))); table.appendChild(hdr);
   picks.forEach(p => {
-    const look = PF_IND_LOOK[p.theme] || [p.theme, '#8E909A', 'newspaper'];
-    const card = el('div', { className: 'pf-ind-card' }); card.style.setProperty('--tc', look[1]);
-    const top = el('div', { className: 'pf-ind-top' });
-    const chip = el('span', { className: 'pf-ind-chip' }); const ic = svgIcon(ICONS[look[2]] || ICONS.newspaper); chip.appendChild(ic); chip.appendChild(document.createTextNode(look[0])); top.appendChild(chip);
-    top.appendChild(el('span', { className: 'pf-ind-risk', text: /^(rates|geo|consumer)$/.test(p.theme) ? 'Market-wide' : p.theme === 'loonie' ? 'Currency' : 'Sector' }));
-    card.appendChild(top);
-    const a = el('a', { className: 'pf-ind-head', href: p.st.url || '#', text: storyDec(p.st.title) }); a.target = '_blank'; a.rel = 'noopener'; card.appendChild(a);
-    card.appendChild(el('div', { className: 'pf-ind-src', text: [p.st.source, p.st.time].filter(Boolean).join(' · ') }));
-    // "Story → your holdings" path
-    p.groups.forEach(g => {
-      const path = el('div', { className: 'pf-ind-path' });
-      const hold = el('div', { className: 'pf-ind-holds' });
-      g.items.slice(0, 4).forEach(x => hold.appendChild(el('span', { className: 'pf-ind-h', text: x.h.type === 'cash' ? (x.h.name || 'Cash') : (x.h.sym || x.h.name) })));
-      if (g.items.length > 4) hold.appendChild(el('span', { className: 'pf-ind-h more', text: '+' + (g.items.length - 4) }));
-      path.appendChild(hold);
-      const meter = el('div', { className: 'pf-ind-meter' }); const f = el('span'); f.style.width = Math.max(4, Math.round(g.w * 100)) + '%'; meter.appendChild(f);
-      path.appendChild(meter);
-      path.appendChild(el('span', { className: 'pf-ind-of', text: Math.max(1, Math.round(g.w * 100)) + '% of you' }));
-      card.appendChild(path);
-      card.appendChild(el('p', { className: 'item-summary pf-ind-why', text: g.why }));
-    });
-    grid.appendChild(card);
+    const L = look(p), row = el('div', { className: 'pfn-row' });
+    const th = el('div', { className: 'pfn-theme' }); const d = el('i'); d.style.background = L[1]; th.appendChild(d);
+    const tt = el('div'); tt.appendChild(el('div', { className: 'pfn-tn', text: L[0] })); tt.appendChild(el('div', { className: 'pfn-tk', text: kind(p) })); th.appendChild(tt); row.appendChild(th);
+    const story = el('div', { className: 'pfn-story' });
+    const a = el('a', { className: 'pfn-head', href: p.st.url || '#', text: storyDec(p.st.title) }); a.target = '_blank'; a.rel = 'noopener'; story.appendChild(a);
+    story.appendChild(el('div', { className: 'pfn-src', text: [p.st.source, p.st.time].filter(Boolean).join(' · ') }));
+    const whys = [...new Set(p.groups.map(g => g.why))];
+    story.appendChild(el('p', { className: 'item-summary pfn-why', text: whys.join(' ') }));
+    row.appendChild(story);
+    const hold = el('div', { className: 'pfn-holds' }), seen = new Set();
+    p.groups.forEach(g => g.items.forEach(x => { const k = x.h.id || x.h.sym || x.h.name; if (seen.has(k) || seen.size >= 5) return; seen.add(k);
+      const h = el('span', { className: 'pfn-h' }); h.appendChild(el('b', { text: x.h.type === 'cash' ? (x.h.name || 'Cash') : (x.h.sym || x.h.name) })); h.appendChild(el('span', { text: P(x.v.value / (total || 1)) })); hold.appendChild(h); }));
+    row.appendChild(hold);
+    row.appendChild(el('div', { className: 'pfn-exp', text: P(Math.min(1, p.w)) }));
+    table.appendChild(row);
   });
-  w.appendChild(grid);
-  w.appendChild(el('p', { className: 'live-updated', text: 'Market-wide stories are systematic risk (they hit almost everything); sector stories hit groups of companies. General patterns, not predictions or advice.' }));
+  w.appendChild(table);
+  w.appendChild(el('p', { className: 'live-updated', text: 'Stories that don’t name your holdings but can still move them. Market-wide = systematic risk. General patterns, not predictions or advice.' }));
   return done(w);
 }
 
