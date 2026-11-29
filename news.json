@@ -1,7 +1,7 @@
 {
-  "generated_at": "Nov 29, 2026, 6:15 PM ET",
+  "generated_at": "Nov 29, 2026, 6:18 PM ET",
   "date_key": "2026-11-29",
-  "updated_ts": 1795994106151,
+  "updated_ts": 1795994306740,
   "articles": [
     {
       "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
@@ -65,6 +65,17 @@
       "ts": 1795979700000
     },
     {
+      "title": "Thai Central Bank Plans Lower Loan Rate Caps to Ease Debt Burden",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/thai-central-bank-plans-lower-loan-rate-caps-to-ease-debt-burden",
+      "snippet": "Thailand’s central bank plans to lower interest-rate caps on some loan products next year as part of a broader push to tackle household debt and strengthen oversight of non-bank lenders, Governor Vitai Ratanakorn said.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Nov 29, 6:00 PM",
+      "coverage": 2,
+      "ts": 1795993200000
+    },
+    {
       "title": "SpaceX says Washington Post reporting Iran used Starlink to attack US forces is ’patently false’",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432",
@@ -73,17 +84,6 @@
       "time": "Nov 29, 5:42 PM",
       "coverage": 2,
       "ts": 1795992138000
-    },
-    {
-      "title": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
-      "snippet": "Asian stocks were poised to climb, tracking Friday’s gains on Wall Street as a rebound in the artificial intelligence trade gathered pace, reducing demand for Treasuries.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Nov 29, 5:03 PM",
-      "coverage": 2,
-      "ts": 1795989780000
     },
     {
       "title": "Which strategies performed best and worst in Q3 2026?",
@@ -226,12 +226,29 @@
   ],
   "ticker": [
     {
+      "time": "6:17 PM",
+      "title": "CNBC — Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
+      "url": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html",
+      "ts": 1795994226000,
+      "snippet": "The Israeli cabinet approved the entry into Gaza of an initial pilot of the International Stabilization Force to disarm the Palestinian militant group Hamas.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560405-1795984985113-gettyimages-2306875895-AFP_D8Y84B8.jpeg?v=1795985017&w=1920&h=1080"
+    },
+    {
       "time": "5:26 PM",
       "title": "CNBC — Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
       "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
       "ts": 1795991205000,
       "snippet": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
       "image": "https://image.cnbcfm.com/api/v1/image/108559838-1795691246382-gettyimages-2306177236-AFP_D8HA863.jpeg?v=1795691270&w=1920&h=1080"
+    },
+    {
+      "time": "5:03 PM",
+      "title": "Bloomberg — Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
+      "ts": 1795989780000,
+      "snippet": "Asian stocks were poised to climb, tracking Friday’s gains on Wall Street as a rebound in the artificial intelligence trade gathered pace, reducing demand for Treasuries.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "5:01 PM",
@@ -275,14 +292,6 @@
       "fallback_image": true
     },
     {
-      "time": "3:51 PM",
-      "title": "CNBC — Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
-      "url": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html",
-      "ts": 1795985475000,
-      "snippet": "The Israeli cabinet approved the entry into Gaza of an initial pilot of the International Stabilization Force to disarm the Palestinian militant group Hamas.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560405-1795984985113-gettyimages-2306875895-AFP_D8Y84B8.jpeg?v=1795985017&w=1920&h=1080"
-    },
-    {
       "time": "3:10 PM",
       "title": "CNBC — Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
       "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
@@ -314,14 +323,6 @@
       "ts": 1795982137000,
       "snippet": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
       "image": "https://image.cnbcfm.com/api/v1/image/108560396-1795975674353-SOTR_Cropped.png?v=1795975807&w=1920&h=1080"
-    },
-    {
-      "time": "1:00 PM",
-      "title": "Globe and Mail — How much down-payment help should parents plan for?",
-      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-how-much-down-payment-help-should-parents-plan-for/",
-      "ts": 1795975200000,
-      "snippet": "Depends on where your kid lives and if they’re single",
-      "image": "https://www.theglobeandmail.com/resizer/v2/46O2DDMMVRHQDO4OSMYJA75PRY.JPG?auth=24a46bcdf4d227b833739a2413046cbce789e70a8b44d8bedf1ab02b6b76ffe7&smart=true&width=6500&height=4370"
     }
   ]
 }
