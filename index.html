@@ -1000,6 +1000,27 @@
   .pro-row .delta-pill { font-size: 11px; }
   .live-updated { font-variant-numeric: tabular-nums; }
 
+
+  /* Why your portfolio moved (Nov 28): statement-style summary */
+  .pfw-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid color-mix(in srgb, var(--ink) 10%, transparent); }
+  .pfw-k { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-faint); }
+  .pfw-amt { display: flex; align-items: center; gap: 10px; }
+  .pfw-big { font-size: 24px; font-weight: 800; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; color: var(--ink); }
+  .pfw-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; }
+  @media (max-width: 700px) { .pfw-grid { grid-template-columns: 1fr; } }
+  .pfw-th { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-faint); padding: 14px 0 6px; }
+  .pfw-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 9px 0; border-bottom: 1px solid color-mix(in srgb, var(--ink) 8%, transparent); font-size: 14px; font-weight: 600; color: var(--ink); }
+  .pfw-l { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .pfw-sub { font-size: 11.5px; font-weight: 500; color: var(--ink-faint); }
+  .pfw-v { font-variant-numeric: tabular-nums; font-weight: 700; white-space: nowrap; }
+  .pfw-v.up { color: var(--mint-deep); } .pfw-v.down { color: var(--pink-deep); }
+  .pfw-note { font-size: 13px; color: var(--ink-soft); margin: 12px 0 0; }
+  .pfw-news { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-top: 14px; color: var(--ink); text-decoration: none; font-size: 13.5px; }
+  .pfw-nt { font-weight: 600; } a.pfw-news:hover .pfw-nt { text-decoration: underline; }
+  .pfw-src { font-size: 11.5px; color: var(--ink-faint); }
+  .pf-sys-bar { height: 8px; border-radius: 4px; }
+  .pf-sys-leg { font-size: 12px; font-weight: 700; }
+
   /* ---------- Open look (Nov 28): no card boxes; sections sit on the moving background, split by hairlines ---------- */
   html.no-boxes { --surface-alt: rgba(255,255,255,.42); }
   html.no-boxes[data-theme="dark"] { --surface-alt: rgba(255,255,255,.055); }
@@ -3493,7 +3514,7 @@ function pfIndexMove(name) {
 
 function pfWhyMoved(vals, total) {
   const day = vals.reduce((s, x) => s + x.v.day, 0), base = total - day, pct = base > 0 ? day / base * 100 : 0;
-  const lines = [];
+  const lines = [], info = { day, pct, top: [], split: null, ctx: '', news: null }; lines.info = info;
   const movers = vals.filter(x => Math.abs(x.v.day) >= 0.005).sort((a, b) => Math.abs(b.v.day) - Math.abs(a.v.day));
   if (!movers.length) {
     lines.push('Your portfolio is about flat today.' + (vals.some(x => x.h.type === 'stock') ? ' Stock prices update during market hours (9:30 AM–4 PM ET on weekdays); crypto trades around the clock.' : ''));
@@ -3501,6 +3522,7 @@ function pfWhyMoved(vals, total) {
   }
   const label = x => (x.h.sym || x.h.name);
   const top = movers.slice(0, 2);
+  info.top = top.map(x => ({ label: label(x), amt: x.v.day }));
   const parts = top.map(x => label(x) + ' (' + (x.v.day >= 0 ? '+' : '−') + pfMoney(Math.abs(x.v.day)) + ')');
   lines.push('Your portfolio is ' + (day >= 0 ? 'up ' : 'down ') + pfMoney(Math.abs(day)) + ' (' + pfPct(pct) + ') today. ' +
     (top.length > 1 && Math.sign(top[0].v.day) !== Math.sign(top[1].v.day) ? 'The biggest moves were ' + parts.join(' and ') + ', pulling in opposite directions.' : 'Most of the move came from ' + parts.join(' and ') + '.'));
@@ -3513,26 +3535,27 @@ function pfWhyMoved(vals, total) {
     const idx = x.v.cur === 'USD' ? 'S&P 500' : 'S&P/TSX', m = pfIndexMove(idx), hs = pfHistFor(x.h), name = idx === 'S&P/TSX' ? 'TSX' : idx;
     if (m != null && hs && typeof hs.b === 'number') { // split today's move: beta × market move = systematic, the rest = idiosyncratic
       const sysPart = hs.b * m, idio = x.v.pct - sysPart;
+      info.split = { s, pct: x.v.pct, sys: sysPart, idio, beta: hs.b, idx: name, m };
       ctx = 'Of ' + s + '’s ' + pfPct(x.v.pct) + ' today, about ' + pfPct(sysPart).replace('%', ' pts') + ' is what its beta of ' + hs.b.toFixed(2) + ' predicts from the ' + name + ' (' + pfPct(m) + '), the market-wide part (systematic risk), and ' + pfPct(idio).replace('%', ' pts') + ' is specific to ' + s + ' (idiosyncratic risk)' + (Math.abs(idio) >= 1 ? ', where company news matters most.' : '.');
     } else if (m != null) { const diff = x.v.pct - m; ctx = s + ' is ' + pfPct(x.v.pct) + ' today, ' + (Math.abs(diff) < 1 ? 'roughly in line with' : diff > 0 ? 'ahead of' : 'behind') + ' the ' + name + ' (' + pfPct(m) + ').'; }
   }
   if (!ctx && x.h.type === 'crypto' && x.v.pct != null) {
     const g = PRICES && PRICES.crypto_global; ctx = (x.h.name || s) + ' is ' + pfPct(x.v.pct) + ' over 24 hours' + (g && typeof g.market_cap_change_pct === 'number' ? ', while the whole crypto market is ' + pfPct(g.market_cap_change_pct) + '.' : '.');
   }
-  if (ctx) lines.push(ctx);
+  if (ctx) { lines.push(ctx); if (!info.split) info.ctx = ctx; }
   // A headline that mentions one of the top movers (or the index it tracks)
   const stories = pfStories(), themes = ((TAB_CONFIG.markets && TAB_CONFIG.markets.data && TAB_CONFIG.markets.data.themes) || []).map(t => ({ title: t.title, source: 'TDS Markets', url: '' }));
   for (const m of top) {
     const re = pfNameRe(m.h); if (!re) continue;
     const hit = stories.find(st => re.test(st.title)) || themes.find(t => re.test(t.title));
-    if (hit) { lines.push('In the news alongside it: “' + hit.title + '”' + (hit.source ? ' (' + hit.source + ')' : '') + '.'); break; }
+    if (hit) { info.news = hit; lines.push('In the news alongside it: “' + hit.title + '”' + (hit.source ? ' (' + hit.source + ')' : '') + '.'); break; }
   }
   if (lines.length < 3) {
     const idxEx = top.find(m => pfExposures(m.h, m.v).has('index'));
     const t = idxEx && themes[0];
     if (t) lines.push('Latest market story from TDS: “' + t.title + '.”');
   }
-  return lines.slice(0, 3);
+  const out = lines.slice(0, 3); out.info = lines.info; return out;
 }
 
 function pfIndirect(vals, total) {
@@ -3611,10 +3634,32 @@ function pfRundown(vals, total, parts) {
 
 function pfWhyWidget(vals, total) {
   const w = widgetShell('w-span-12', 'lightbulb', 'var(--pink-soft)', 'var(--pink-deep)', 'Why your portfolio moved');
-  const ul = el('div', { className: 'pf-why' });
-  pfWhyMoved(vals, total).forEach(t => ul.appendChild(el('p', { className: 'item-summary', text: t })));
-  w.appendChild(ul);
-  w.appendChild(el('p', { className: 'live-updated', text: 'Based on today’s prices and TDS headlines. News that appears alongside a move isn’t always its cause.' }));
+  const lines = pfWhyMoved(vals, total), info = lines.info;
+  if (!info || !info.top.length) { const ul = el('div', { className: 'pf-why' }); lines.forEach(t => ul.appendChild(el('p', { className: 'item-summary', text: t }))); w.appendChild(ul); return w; }
+  const sgn = v => v >= 0 ? 'up' : 'down', money = v => (v >= 0 ? '+' : '−') + pfMoney(Math.abs(v)), pts = v => (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(2) + ' pts';
+  const box = el('div', { className: 'pfw' });
+  const head = el('div', { className: 'pfw-head' });
+  head.appendChild(el('div', { className: 'pfw-k', text: 'Today' }));
+  const amt = el('div', { className: 'pfw-amt' });
+  amt.appendChild(el('span', { className: 'pfw-big ' + sgn(info.day), text: money(info.day) }));
+  amt.appendChild(pctPill(info.pct));
+  head.appendChild(amt); box.appendChild(head);
+  const grid = el('div', { className: 'pfw-grid' });
+  const table = (title, rows) => { const t = el('div', { className: 'pfw-table' }); t.appendChild(el('div', { className: 'pfw-th', text: title }));
+    rows.forEach(([k, sub, v, cls]) => { const r = el('div', { className: 'pfw-row' }); const l = el('div', { className: 'pfw-l' }); l.appendChild(el('span', { text: k })); if (sub) l.appendChild(el('span', { className: 'pfw-sub', text: sub })); r.appendChild(l); r.appendChild(el('span', { className: 'pfw-v ' + cls, text: v })); t.appendChild(r); });
+    grid.appendChild(t); };
+  table('Biggest contributors', info.top.map(t => [t.label, '', money(t.amt), sgn(t.amt)]));
+  const sp = info.split;
+  if (sp) table(sp.s + ' ' + pfPct(sp.pct) + ' today, broken down', [
+    ['Market-wide', 'beta ' + sp.beta.toFixed(2) + ' × ' + sp.idx + ' ' + pfPct(sp.m), pts(sp.sys), sgn(sp.sys)],
+    ['Company-specific', 'news and events for ' + sp.s, pts(sp.idio), sgn(sp.idio)]]);
+  box.appendChild(grid);
+  if (info.ctx) box.appendChild(el('p', { className: 'pfw-note', text: info.ctx }));
+  if (info.news) { const n = el(info.news.url ? 'a' : 'div', { className: 'pfw-news' }); if (info.news.url) { n.href = info.news.url; n.target = '_blank'; n.rel = 'noopener'; }
+    n.appendChild(el('span', { className: 'pfw-k', text: 'Related headline' })); n.appendChild(el('span', { className: 'pfw-nt', text: info.news.title }));
+    if (info.news.source) n.appendChild(el('span', { className: 'pfw-src', text: info.news.source })); box.appendChild(n); }
+  w.appendChild(box);
+  w.appendChild(el('p', { className: 'live-updated', text: 'Today’s prices and TDS headlines. A headline next to a move isn’t always its cause.' }));
   return w;
 }
 // Theme look for the "News that could reach your portfolio" cards: label, colour, icon.
@@ -3804,8 +3849,8 @@ function pfRiskWidget(vals, total) {
   const box = el('div', { className: 'pf-sys' });
   box.appendChild(el('div', { className: 'pf-sys-head', text: 'Where your ups and downs come from' }));
   const bar = el('div', { className: 'pf-sys-bar' }); const a = el('span', { className: 'sys' }); a.style.width = (sys * 100) + '%'; const b = el('span', { className: 'idio' }); b.style.width = ((1 - sys) * 100) + '%'; bar.appendChild(a); bar.appendChild(b); box.appendChild(bar);
-  const leg = el('div', { className: 'pf-sys-leg' }); leg.appendChild(el('span', { className: 'sys', text: P(sys) + ' the whole market' })); leg.appendChild(el('span', { className: 'idio', text: P(1 - sys) + ' your specific picks' })); box.appendChild(leg);
-  box.appendChild(el('p', { className: 'item-summary', text: 'Navy is systematic risk: things like interest rates or a recession that move almost everything, so you can’t escape it, only choose how much to take. Orange is idiosyncratic risk: news about one company you own. Owning more, different things shrinks the orange part. ' + (sys >= 0.75 ? 'Yours is mostly navy, so you’re already well spread out.' : sys >= 0.45 ? 'Yours is a mix, so company news matters a fair bit for you.' : 'Yours is mostly orange, so a few companies’ news drives a lot of your swings.') }));
+  const leg = el('div', { className: 'pf-sys-leg' }); leg.appendChild(el('span', { className: 'sys', text: 'Market-wide ' + P(sys) })); leg.appendChild(el('span', { className: 'idio', text: 'Company-specific ' + P(1 - sys) })); box.appendChild(leg);
+  box.appendChild(el('p', { className: 'item-summary', text: 'Systematic risk can’t be diversified away; idiosyncratic risk shrinks as you own more, different things. ' + (sys >= 0.75 ? 'You’re already well spread out.' : sys >= 0.45 ? 'Company news matters a fair bit for you.' : 'A few companies drive most of your swings.') }));
   w.appendChild(box);
 
   // 3) What history suggests (Markowitz on the past year), plain list + simple diagram
@@ -3813,7 +3858,7 @@ function pfRiskWidget(vals, total) {
     const modP = past(R.model.w);
     const sec = el('div', { className: 'pf-model' });
     sec.appendChild(el('div', { className: 'pf-sys-head', text: 'What the past year suggests' }));
-    sec.appendChild(el('p', { className: 'item-summary', text: 'Using how your investments moved over the past year, and how they moved together, this is the split of what you already own that would have given you the most return for each bit of bumpiness (Markowitz). No single holding goes above 50%, and your cash and GICs stay the same.' }));
+    sec.appendChild(el('p', { className: 'item-summary', text: 'The mix of what you already own that gave the most return per unit of risk over the past year (Markowitz). Max 50% per holding; cash and GICs unchanged.' }));
     const more = [], less = [];
     R.assets.forEach((x, i) => { const d = R.model.w[i] - curW[i]; if (d > 0.03) more.push([x, i, d]); else if (d < -0.03) less.push([x, i, d]); });
     const list = el('div', { className: 'pf-sugg' });
