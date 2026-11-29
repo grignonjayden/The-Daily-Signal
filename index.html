@@ -924,6 +924,12 @@
     margin-top: 26px; font-size: 12px; line-height: 1.65; color: var(--ink-faint);
     max-width: 760px; font-weight: 500;
   }
+  .disclaimer > summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: var(--ink-faint); padding: 4px 0; }
+  .disclaimer > summary::-webkit-details-marker { display: none; }
+  .disclaimer > summary::after { content: '›'; font-size: 14px; transition: transform .2s; }
+  .disclaimer[open] > summary::after { transform: rotate(90deg); }
+  .disclaimer p, .disclaimer #pageNotes .item-summary { font-size: 12px; line-height: 1.65; color: var(--ink-faint); margin: 8px 0 0; font-weight: 500; }
+  .disclaimer #pageNotes .pf-foot { display: block; margin: 0; }
 
   /* ---------- Loading screen (5s, then words split apart) ---------- */
   .splash { position: fixed; inset: 0; z-index: 2000; background: var(--bg); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; animation: splashOut 0.6s ease 4.4s forwards; }
@@ -1138,7 +1144,7 @@
     </div>
   </div>
 
-  <p class="disclaimer">This is a research digest generated from current news, not investment advice. It does not recommend buying or selling any security. Market news is noisy — a single day's headlines rarely justify a large change in belief. Always do your own research and consider talking to a licensed financial advisor before making investment decisions.</p>
+  <details class="disclaimer" id="pageFoot"><summary>Disclaimer &amp; notes</summary><div id="pageNotes"></div><p>This is a research digest generated from current news, not investment advice. It does not recommend buying or selling any security. Market news is noisy — a single day's headlines rarely justify a large change in belief. Always do your own research and consider talking to a licensed financial advisor before making investment decisions.</p></details>
 
 </div>
 
@@ -3309,8 +3315,10 @@ function pfDraw() {
   // (Add an investment now sits at the top)
 
   const foot = el('div', { className: 'pf-foot' });
-  foot.appendChild(el('p', { className: 'live-updated', text: 'For your own tracking only, not investment advice. Your holdings are saved only in this browser on this device; nothing is sent anywhere.' }));
-  foot.appendChild(el('p', { className: 'item-summary pf-protect', text: 'Good to know: investments at a CIRO member firm are protected by CIPF (up to $1 million per account group) if the firm goes bankrupt, but not against market losses. Bank deposits and GICs are insured by CDIC up to $100,000 per category at each member bank.' }));
+  const notes = el('div');
+  notes.appendChild(el('p', { text: 'For your own tracking only, not investment advice. Your holdings are saved only in this browser on this device; nothing is sent anywhere.' }));
+  notes.appendChild(el('p', { className: 'item-summary pf-protect', text: 'Good to know: investments at a CIRO member firm are protected by CIPF (up to $1 million per account group) if the firm goes bankrupt, but not against market losses. Bank deposits and GICs are insured by CDIC up to $100,000 per category at each member bank.' }));
+  setPageNotes(notes);
   if (holdings.length) {
     const clr = el('button', { className: 'info-btn', text: 'Clear my portfolio' }); clr.type = 'button';
     clr.onclick = () => { if (clr.dataset.sure) { pfSave([]); pfDraw(); } else { clr.dataset.sure = '1'; clr.textContent = 'Tap again to delete everything'; } };
@@ -3340,8 +3348,8 @@ function pfDrawInsights() {
   const total = vals.reduce((s, x) => s + x.v.value, 0);
   mainPanel.appendChild(pfRiskWidget(vals, total));
   const foot = el('div', { className: 'pf-foot' });
-  foot.appendChild(el('p', { className: 'live-updated', text: 'Built from the holdings on your Portfolio tab, saved only in this browser. Suggestions come from past data, not personal investment advice.' }));
-  mainPanel.appendChild(foot);
+  foot.appendChild(el('p', { text: 'Built from the holdings on your Portfolio tab, saved only in this browser. Suggestions come from past data, not personal investment advice.' }));
+  setPageNotes(foot);
 }
 // ---------- My News tab: news that could reach your portfolio (its own tab since Nov 28) ----------
 async function renderMyNews() {
@@ -3362,9 +3370,11 @@ async function renderMyNews() {
   const total = vals.reduce((s, x) => s + x.v.value, 0);
   mainPanel.appendChild(pfIndirectWidget(vals, total, true));
   const foot = el('div', { className: 'pf-foot' });
-  foot.appendChild(el('p', { className: 'live-updated', text: 'Built from the holdings on your Portfolio tab, saved only in this browser, and today’s TDS headlines. Not investment advice.' }));
-  mainPanel.appendChild(foot);
+  foot.appendChild(el('p', { text: 'Built from the holdings on your Portfolio tab, saved only in this browser, and today’s TDS headlines. Not investment advice.' }));
+  setPageNotes(foot);
 }
+// Page-end notes live inside the collapsed "Disclaimer & notes" footer (Nov 29).
+function setPageNotes(...nodes) { const s = document.getElementById('pageNotes'); if (!s) return; s.innerHTML = ''; nodes.forEach(n => n && s.appendChild(n)); }
 function fmtQty(n) { return n.toLocaleString('en-CA', { maximumFractionDigits: 8 }); }
 
 // ---------- Portfolio: "Signal bars" progress view ----------
@@ -4417,7 +4427,7 @@ async function switchTab(key) {
   activeTab = key;
   tabSwitched = true;
   renderTabBar();
-  mainPanel.innerHTML = '';
+  mainPanel.innerHTML = ''; setPageNotes();
   if (liveLoaded[key] || TAB_CONFIG[key].isStatic) { TAB_CONFIG[key].render(TAB_CONFIG[key].data, todayKey()); return; }
   try {
     const res = await window.storage.get('briefing:' + key + ':' + todayKey(), false);
