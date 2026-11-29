@@ -1931,17 +1931,7 @@ function renderCrypto(data, dateKey) {
     mainPanel.appendChild(widget);
   }
 
-  // Watch list
-  if (Array.isArray(data.watch_list) && data.watch_list.length) {
-    const widget = widgetShell('w-span-12', 'watch', 'var(--peach-soft)', 'var(--lavender)', 'Worth Researching', data.watch_list.length);
-    const itemsWrap = el('div');
-    buildFilterRow(widget, (key) => {
-      itemsWrap.querySelectorAll('.item').forEach(it => it.classList.toggle('filtered-out', key !== 'all' && it.dataset.confidence !== key));
-    });
-    data.watch_list.forEach((w, i) => itemsWrap.appendChild(makeItem(w.topic || '', w.why || '', w.confidence, i, w.detail)));
-    widget.appendChild(itemsWrap);
-    mainPanel.appendChild(widget);
-  }
+  // (Worth Researching removed from Crypto, Nov 28)
 
   // Pulse (BTC / ETH / market cap / dominance)
   if (Array.isArray(data.market_pulse) && data.market_pulse.length) {
@@ -1967,7 +1957,7 @@ function renderCrypto(data, dateKey) {
   }
 
   // Confidence ring
-  const allConfItems = [].concat(data.themes || [], data.watch_list || []);
+  const allConfItems = [].concat(data.themes || []); // themes only (Worth Researching removed)
   if (allConfItems.length) {
     const confirmedCount = allConfItems.filter(x => x.confidence === 'confirmed').length;
     const developingCount = allConfItems.length - confirmedCount;
