@@ -1065,6 +1065,7 @@
   .pf-more-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
   .pf-more-head .pf-sys-head { margin: 0; }
   .pf-more .pf-model { border-top: none; padding-top: 0; margin-top: 0; }
+  .pf-more .pf-sys { border-top: none; padding-top: 0; margin-top: 0; }
   .pf-more > div:last-child:not([hidden]) { margin-top: 14px; }
 
 
@@ -3914,9 +3915,6 @@ function pfRiskWidget(vals, total) {
   setMore(!!NEWS_UI.open['pf-risk-more']);
   more.appendChild(moreHead); more.appendChild(moreBody); w.appendChild(more);
   const box = el('div', { className: 'pf-sys' });
-  box.appendChild(el('div', { className: 'pf-sys-head', text: 'Where your ups and downs come from' }));
-  const bar = el('div', { className: 'pf-sys-bar' }); const a = el('span', { className: 'sys' }); a.style.width = (sys * 100) + '%'; const b = el('span', { className: 'idio' }); b.style.width = ((1 - sys) * 100) + '%'; bar.appendChild(a); bar.appendChild(b); box.appendChild(bar);
-  const leg = el('div', { className: 'pf-sys-leg' }); leg.appendChild(el('span', { className: 'sys', text: 'Market-wide ' + P(sys) })); leg.appendChild(el('span', { className: 'idio', text: 'Company-specific ' + P(1 - sys) })); box.appendChild(leg);
   box.appendChild(el('p', { className: 'item-summary', text: 'Systematic risk can’t be diversified away; idiosyncratic risk shrinks as you own more, different things. ' + (sys >= 0.75 ? 'You’re already well spread out.' : sys >= 0.45 ? 'Company news matters a fair bit for you.' : 'A few companies drive most of your swings.') }));
   moreBody.appendChild(box);
 
