@@ -1060,6 +1060,27 @@
   .pf-more-head .pf-sys-head { margin: 0; }
   .pf-more > div:last-child:not([hidden]) { margin-top: 14px; }
 
+
+  /* Show the math (Nov 28): ? bubbles, legends, simpler charts */
+  .pf-q-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .pf-q-head .pf-sys-head { margin: 0; }
+  .pf-q { flex: none; width: 24px; height: 24px; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--ink) 22%, transparent); background: none; color: var(--ink-soft); font: 700 12.5px/1 inherit; font-family: inherit; cursor: pointer; padding: 0; }
+  .pf-q.on { background: var(--ink); color: var(--bg, #fff); border-color: var(--ink); }
+  .pf-q-note { margin: 10px 0 4px; padding: 10px 12px; border-left: 2px solid color-mix(in srgb, var(--ink) 25%, transparent); }
+  .pf-q-note .item-summary { font-size: 13px; line-height: 1.55; color: var(--ink-soft); margin: 0 0 6px; }
+  .pf-q-note .item-summary:last-child { margin: 0; }
+  .pf-math > .pf-q-wrap { margin: 18px 0 8px; }
+  .pf-chart-wrap .pf-q-wrap { margin-bottom: 6px; }
+  .pf-chart-leg { display: flex; flex-direction: row; flex-wrap: wrap; gap: 6px 18px; font-size: 12px; font-weight: 600; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+  .pf-lg { display: inline-flex; align-items: center; gap: 7px; }
+  .pf-lg i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; }
+  .pf-lg i.you { background: #D9722C; } .pf-lg i.tan { background: #1E9E5A; } .pf-lg i.rf { background: #2F63D6; }
+  .pf-lg i.front { width: 16px; height: 3px; border-radius: 2px; background: var(--ink); }
+  .pf-lg i.sml { width: 16px; height: 3px; border-radius: 2px; background: #2F63D6; }
+  .pf-lg i.above { background: #9DB4E6; } .pf-lg i.below { background: #D9722C; }
+  :root:not([data-theme="dark"]) .pf-lg i.above { background: #1C2E52; }
+  .pf-chart .front { stroke-width: 2.2; }
+
   /* ---------- Open look (Nov 28): no card boxes; sections sit on the moving background, split by hairlines ---------- */
   html.no-boxes { --surface-alt: rgba(255,255,255,.42); }
   html.no-boxes[data-theme="dark"] { --surface-alt: rgba(255,255,255,.055); }
@@ -3912,13 +3933,14 @@ function pfRiskWidget(vals, total) {
   const math = el('div', { className: 'pf-math' }); math.hidden = true;
   math.appendChild(el('p', { className: 'pf-formula', text: 'Sharpe = (Rp − Rf) ÷ σp = (' + pct(youP.ret) + ' − ' + pct(R.rf) + ') ÷ ' + pct(youP.sd) + ' ≈ ' + youP.sharpe.toFixed(2) }));
   math.appendChild(el('p', { className: 'pf-formula', text: 'CAPM: E(R) = Rf + β × (Rm − Rf) = ' + pct(R.rf) + ' + ' + R.beta.toFixed(2) + ' × ' + pct(PF_MRP) + (R.riskyShare < 0.999 ? ', on the ' + P(R.riskyShare) + ' that’s invested' : '') }));
+  math.appendChild(pfQHead('By holding', ['Beta: how much it tends to move when the market moves 1%. CAPM expected: the yearly return theory expects for that risk. Volatility: how much it typically swings in a year.',
+    'How it’s calculated: risk-free rate = Bank of Canada policy rate (' + pct(R.rf) + '); market premium assumed at ' + pct(PF_MRP) + '; beta measured against a 50/50 mix of the TSX and S&P 500 over ' + (PF.hist.weeks.length - 1) + ' weeks; suggested mix = best past-year Sharpe ratio, max 50% in any one holding.' + (R.excluded.length ? ' Not included (no price history): ' + R.excluded.map(e => e.x.h.sym || e.x.h.name).join(', ') + '.' : '')]));
   const tbl = el('div', { className: 'pf-rt' });
   const hdr = el('div', { className: 'pf-rt-row pf-rt-head' }); ['Holding', 'Beta', 'CAPM expected', 'Volatility'].forEach(t => hdr.appendChild(el('span', { text: t }))); tbl.appendChild(hdr);
   R.assets.slice().sort((p, q) => q.w - p.w).forEach(x => { const r = el('div', { className: 'pf-rt-row' }); [x.x.h.sym || x.x.h.name, x.bm.toFixed(2), pct(x.mu), pct(x.vol)].forEach(t => r.appendChild(el('span', { text: t }))); tbl.appendChild(r); });
   math.appendChild(tbl);
   try { if (R.model) math.appendChild(pfFrontierChart(R)); } catch (e) { /* optional */ }
   const sml = pfSmlChart(R); if (sml) math.appendChild(sml);
-  math.appendChild(el('p', { className: 'live-updated', text: 'Risk-free rate: Bank of Canada policy rate (' + pct(R.rf) + '). Market premium assumed at ' + pct(PF_MRP) + '. Beta vs a 50/50 mix of the TSX and S&P 500 over ' + (PF.hist.weeks.length - 1) + ' weeks. Suggested mix: highest past-year Sharpe ratio (past-year average returns and co-movement), max 50% in any one holding.' + (R.excluded.length ? ' Not included (no price history): ' + R.excluded.map(e => e.x.h.sym || e.x.h.name).join(', ') + '.' : '') }));
   const tog = el('button', { className: 'info-btn pf-math-btn', text: 'Show the math' }); tog.type = 'button';
   tog.onclick = () => { math.hidden = !math.hidden; tog.textContent = math.hidden ? 'Show the math' : 'Hide the math'; };
   w.appendChild(tog); w.appendChild(math);
@@ -3984,6 +4006,16 @@ function pfSimpleDiagram(R, youP, modP) {
   return wrap;
 }
 
+function pfQHead(title, text) {
+  const frag = el('div', { className: 'pf-q-wrap' }), head = el('div', { className: 'pf-q-head' });
+  head.appendChild(el('div', { className: 'pf-sys-head', text: title }));
+  const b = el('button', { className: 'pf-q', text: '?' }); b.type = 'button'; b.setAttribute('aria-label', 'What is this?'); b.setAttribute('aria-expanded', 'false');
+  const note = el('div', { className: 'pf-q-note' }); note.hidden = true;
+  (Array.isArray(text) ? text : [text]).forEach(t => note.appendChild(el('p', { className: 'item-summary', text: t })));
+  b.onclick = () => { note.hidden = !note.hidden; b.classList.toggle('on', !note.hidden); b.setAttribute('aria-expanded', String(!note.hidden)); };
+  head.appendChild(b); frag.appendChild(head); frag.appendChild(note);
+  return frag;
+}
 // ---------- Portfolio charts: efficient frontier (Markowitz) and security market line (CAPM) — simple SVGs ----------
 function pfSvg(w, h) { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('viewBox', '0 0 ' + w + ' ' + h); s.setAttribute('class', 'pf-chart'); return s; }
 function pfS(svg, tag, attrs, text) { const n = document.createElementNS('http://www.w3.org/2000/svg', tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (text != null) n.textContent = text; svg.appendChild(n); return n; }
@@ -4018,24 +4050,20 @@ function pfFrontierChart(R) {
   front.push(tan); front.sort((a, b) => a[1] - b[1]);
   const ys = cloud.map(c => c[1]).concat([R.rf]), ymin = Math.min(...ys) * 0.9, ymax = Math.max(...ys) * 1.12;
   const svg = pfSvg(560, 300), P = { l: 52, r: 16, t: 14, b: 36 };
-  const { X, Y } = pfAxes(svg, 560, 300, P, xmaxData, Math.min(ymin, R.rf * 0.9), ymax, 'Risk (yearly volatility)', 'Return (past year)', v => Math.round(v * 100) + '%', v => (v * 100).toFixed(1) + '%');
-  cloud.forEach(c => pfS(svg, 'circle', { cx: X(c[0]), cy: Y(c[1]), r: 1.6, class: 'cloud' }));
-  pfS(svg, 'polyline', { points: front.map(p => X(p[0]) + ',' + Y(p[1])).join(' '), class: 'front' });
-  if (front.length > 2) { const f = front[Math.floor(front.length * 0.35)]; pfS(svg, 'text', { x: X(f[0]) - 8, y: Y(f[1]), class: 'lbl', 'text-anchor': 'end' }, 'Efficient frontier'); }
+  const { X, Y } = pfAxes(svg, 560, 300, P, xmaxData, Math.min(ymin, R.rf * 0.9), ymax, 'Risk (yearly swings)', 'Return (past year)', v => Math.round(v * 100) + '%', v => Math.round(v * 100) + '%');
   // Capital Market Line from the risk-free rate through the tangency (model) mix
   const slope = (tan[1] - R.rf) / Math.max(tan[0], 1e-6), xEnd = Math.min(xmaxData, slope > 0 ? (ymax - R.rf) / slope : xmaxData);
   pfS(svg, 'line', { x1: X(0), y1: Y(R.rf), x2: X(xEnd), y2: Y(R.rf + slope * xEnd), class: 'cml' });
-  pfS(svg, 'text', { x: X(xEnd) - 4, y: Y(R.rf + slope * xEnd) + 14, class: 'lbl cmll', 'text-anchor': 'end' }, 'Capital Market Line');
-  pfS(svg, 'circle', { cx: X(0), cy: Y(R.rf), r: 4, class: 'rf' });
-  pfS(svg, 'text', { x: X(0) + 8, y: Y(R.rf) + 14, class: 'lbl' }, 'Risk-free (' + (R.rf * 100).toFixed(1) + '%)');
-  pfS(svg, 'circle', { cx: X(tan[0]), cy: Y(tan[1]), r: 6, class: 'tan' });
-  pfS(svg, 'text', { x: X(tan[0]) + 9, y: Y(tan[1]) - 8, class: 'lbl tanl' }, 'Model mix (tangency)');
-  pfS(svg, 'circle', { cx: X(you[0]), cy: Y(you[1]), r: 6, class: 'you' });
-  pfS(svg, 'text', { x: X(you[0]) + 9, y: Y(you[1]) + 16, class: 'lbl youl' }, 'Your mix');
+  pfS(svg, 'circle', { cx: X(0), cy: Y(R.rf), r: 5, class: 'rf' });
+  pfS(svg, 'circle', { cx: X(tan[0]), cy: Y(tan[1]), r: 7, class: 'tan' });
+  pfS(svg, 'circle', { cx: X(you[0]), cy: Y(you[1]), r: 7, class: 'you' });
   const wrap = el('div', { className: 'pf-chart-wrap' });
-  wrap.appendChild(el('div', { className: 'pf-sys-head', text: 'Efficient frontier' }));
+  wrap.appendChild(pfQHead('Your mix vs. the best mix', ['Higher is more return, further right is more risk, so up and to the left is better.',
+    'The green dot is the mix of what you already own with the best past-year Sharpe ratio (tangency portfolio), sitting on the edge of every possible mix (efficient frontier). The blue line (Capital Market Line) runs from a risk-free GIC-like rate through it. If your orange dot is below the line, the same risk could have earned more. Based on the past year only.']));
   wrap.appendChild(svg);
-  wrap.appendChild(el('p', { className: 'item-summary', text: 'Each faint dot is one possible mix of what you own. The dark curve along the upper-left edge is the efficient frontier: the most expected return for each level of risk. The straight Capital Market Line starts at the risk-free rate and touches the frontier at the tangency portfolio, the mix with the best Sharpe ratio.' }));
+  const leg = el('div', { className: 'pf-chart-leg' });
+  [['you', 'Your mix · ' + (you[1] * 100).toFixed(1) + '% return, ' + Math.round(you[0] * 100) + '% risk'], ['tan', 'Best mix · ' + (tan[1] * 100).toFixed(1) + '% return, ' + Math.round(tan[0] * 100) + '% risk'], ['rf', 'Risk-free · ' + (R.rf * 100).toFixed(1) + '%']].forEach(([c, t]) => { const i = el('span', { className: 'pf-lg' }); i.appendChild(el('i', { className: c })); i.appendChild(document.createTextNode(t)); leg.appendChild(i); });
+  wrap.appendChild(leg);
   return wrap;
 }
 function pfSmlChart(R) {
@@ -4048,7 +4076,7 @@ function pfSmlChart(R) {
   const { X, Y } = pfAxes(svg, 560, 300, P, bmax, ymin, ymax, 'Market risk (beta)', 'Return', v => v.toFixed(1), v => Math.round(v * 100) + '%');
   pfS(svg, 'line', { x1: X(0), y1: Y(R.rf), x2: X(bmax), y2: Y(R.rf + PF_MRP * bmax), class: 'sml' });
   pfS(svg, 'line', { x1: X(1), y1: Y(ymin), x2: X(1), y2: Y(R.rf + PF_MRP), class: 'beta1' });
-  pfS(svg, 'text', { x: X(bmax) - 4, y: Y(R.rf + PF_MRP * bmax) - 8, class: 'lbl', 'text-anchor': 'end' }, 'Security market line');
+  pfS(svg, 'text', { x: X(bmax) - 4, y: Y(R.rf + PF_MRP * bmax) - 8, class: 'lbl', 'text-anchor': 'end' }, 'Expected');
   const placed = [];
   pts.slice().sort((a, b) => b.y - a.y).forEach(p => {
     const above = p.y >= R.rf + PF_MRP * p.b, cx = X(Math.max(-0.1, Math.min(p.b, bmax))), cy = Y(clampY(p.y));
@@ -4058,9 +4086,12 @@ function pfSmlChart(R) {
     pfS(svg, 'text', { x: cx + 8, y: ly, class: 'lbl' }, p.name + (p.y !== clampY(p.y) ? ' (' + (p.y > 0 ? '+' : '') + Math.round(p.y * 100) + '%)' : ''));
   });
   const wrap = el('div', { className: 'pf-chart-wrap' });
-  wrap.appendChild(el('div', { className: 'pf-sys-head', text: 'Security market line (CAPM)' }));
+  wrap.appendChild(pfQHead('Did each holding earn enough for its risk?', ['The blue line (security market line) is what CAPM expects an investment to earn for its beta: the risk-free rate plus beta × the market premium. The dashed line marks beta 1, moving in step with the market.',
+    'Each dot is what one of your holdings actually returned over the past year. Above the line = did better than expected for its risk; below = did worse. One year is a short window, so treat it as a snapshot.']));
   wrap.appendChild(svg);
-  wrap.appendChild(el('p', { className: 'item-summary', text: 'The line is what CAPM says an investment should earn for its beta: the risk-free rate plus beta × the market premium. Dots show what each of your holdings actually returned over the past year. Navy dots above the line did better than CAPM predicted for their risk; orange dots below did worse. One year is a short window, so treat this as a snapshot.' }));
+  const leg = el('div', { className: 'pf-chart-leg' });
+  [['above', 'Beat expectations'], ['below', 'Fell short'], ['sml', 'Expected for the risk (CAPM)']].forEach(([c, t]) => { const i = el('span', { className: 'pf-lg' }); i.appendChild(el('i', { className: c })); i.appendChild(document.createTextNode(t)); leg.appendChild(i); });
+  wrap.appendChild(leg);
   return wrap;
 }
 
