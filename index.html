@@ -531,6 +531,7 @@
   .mood-bar span.on.up { background: var(--mint); }
   .mood-bar span.on.down { background: var(--pink); }
   .mood-bar span.on.flat { background: var(--ink-faint); }
+  .pro-row .mood { margin: 4px 0 8px; max-width: 320px; }
   .mood-scale { display: flex; justify-content: space-between; font-size: 10.5px; font-weight: 600; color: var(--ink-faint); margin-top: 5px; }
   .info-btn { font-family: 'Manrope', sans-serif; font-size: 12px; font-weight: 700; color: var(--ink-soft); background: var(--surface-alt); border: none; border-radius: 999px; padding: 6px 12px; cursor: pointer; }
   .info-btn:hover { color: var(--ink); }
@@ -1252,6 +1253,14 @@
   .pf-sig-bars.as-line.grow svg .pf-line-path { stroke-dasharray: 3000; stroke-dashoffset: 3000; animation: pfDraw .9s var(--ease) forwards; }
   @keyframes pfDraw { to { stroke-dashoffset: 0; } }
   @media (prefers-reduced-motion: reduce) { .pf-sig-bars.as-line.grow svg .pf-line-path { animation: none; stroke-dashoffset: 0; } }
+  /* iPhone (Nov 30, Jayden: too many blocks of text): long notes are cut to 1–2 lines. Rows still open their full pop-up; other cut text opens on tap. */
+  @media (max-width: 700px) {
+    .pro-row .note, .pulse-chip .note, .pfn-why, .pf-sig-note, p.dateline { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+    p.live-updated { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; }
+    .pro-row .note .cite { display: none; }
+    .pfn-why, .pf-sig-note, p.dateline, p.live-updated { cursor: pointer; }
+    .pfn-why.txt-open, .pf-sig-note.txt-open, p.dateline.txt-open, p.live-updated.txt-open { display: block; -webkit-line-clamp: unset; overflow: visible; }
+  }
 </style>
 <script>try{var L=new URLSearchParams(location.search).get('layout');if(L==='flow'||L==='cards')localStorage.setItem('ds-layout',L);if((L||localStorage.getItem('ds-layout'))==='flow')document.documentElement.classList.add('flow');}catch(e){}</script>
 </head>
@@ -1994,7 +2003,7 @@ function renderBriefing(data, dateKey) {
   if (Array.isArray(data.market_pulse) && data.market_pulse.length) {
     const widget = widgetShell('w-span-8', 'pulse', 'var(--pink-soft)', 'var(--pink-deep)', 'Market Pulse');
     widget.dataset.top = '1';
-    addInfoButton(widget, 'Market Pulse', 'A quick snapshot of how the major stock indexes and oil moved in the latest trading session: up, down or flat. The label on each one shows how big the move was: Big drop means it fell 1.5% or more, Calm means it barely moved (less than 0.5% either way), and Big gain means it rose 1.5% or more. The steps in between are a slight dip or slight gain.');
+    addInfoButton(widget, 'Market Pulse', 'A quick snapshot of how the major stock indexes and oil moved in the latest trading session: up, down or flat. The bar and label on each one show how big the move was: Big drop means it fell 1.5% or more, Calm means it barely moved (less than 0.5% either way), and Big gain means it rose 1.5% or more. The steps in between are a slight dip or slight gain.');
     const scroll = el('div', { className: 'pro-list' });
     data.market_pulse.forEach((p, i) => {
       const dir = inferDirection(p.note);
@@ -2005,6 +2014,7 @@ function renderBriefing(data, dateKey) {
       const mood = moodFor(p, dir);
       top.appendChild(el('div', { className: 'delta-pill ' + mood.cls, text: mood.label }));
       chip.appendChild(top);
+      chip.appendChild(moodMeter(mood)); // level bars back (Nov 30, Jayden)
       chip.appendChild(noteWithCite(p.note || ''));
       makePoppable(chip, p.index || '', mood.label, p.note || '', p.detail);
       scroll.appendChild(chip);
@@ -2123,7 +2133,7 @@ function renderCrypto(data, dateKey) {
   if (Array.isArray(data.market_pulse) && data.market_pulse.length) {
     const widget = widgetShell('w-span-8', 'pulse', 'var(--pink-soft)', 'var(--pink-deep)', 'Crypto Pulse');
     widget.dataset.top = '1';
-    addInfoButton(widget, 'Crypto Pulse', 'A quick snapshot of where Bitcoin, Ethereum and the overall crypto market stand right now: up, down or flat. The label on each one shows how big the move was over the last 24 hours: Big drop means it fell 1.5% or more, Calm means it barely moved (less than 0.5% either way), and Big gain means it rose 1.5% or more. Crypto swings more than stocks, so big moves show up more often here.');
+    addInfoButton(widget, 'Crypto Pulse', 'A quick snapshot of where Bitcoin, Ethereum and the overall crypto market stand right now: up, down or flat. The bar and label on each one show how big the move was over the last 24 hours: Big drop means it fell 1.5% or more, Calm means it barely moved (less than 0.5% either way), and Big gain means it rose 1.5% or more. Crypto swings more than stocks, so big moves show up more often here.');
     const scroll = el('div', { className: 'pro-list' });
     data.market_pulse.forEach((p, i) => {
       const dir = inferDirection(p.note);
@@ -2134,6 +2144,7 @@ function renderCrypto(data, dateKey) {
       const mood = moodFor(p, dir);
       top.appendChild(el('div', { className: 'delta-pill ' + mood.cls, text: mood.label }));
       chip.appendChild(top);
+      chip.appendChild(moodMeter(mood)); // level bars back (Nov 30, Jayden)
       chip.appendChild(noteWithCite(p.note || ''));
       makePoppable(chip, p.index || '', mood.label, p.note || '', p.detail);
       scroll.appendChild(chip);
@@ -3513,7 +3524,7 @@ function pfDraw() {
     // iPhone (Nov 30): the cards become a row of small buttons at the top; each opens the same page or pop-up.
     const quick = el('nav', { className: 'pf-quick' }); quick.setAttribute('aria-label', 'Portfolio shortcuts');
     const QK = { why: ['lightbulb', 'Why it moved'], networth: ['wallet', 'Net worth'], activity: ['history', 'Activity'], watchlist: ['star', 'Watchlist'], analysis: ['shield', 'Analysis'] };
-    ['why', 'networth', 'watchlist', 'activity', 'analysis'].forEach(k => {
+    ['why', 'networth', 'watchlist', 'analysis'].forEach(k => { // Activity dropped on iPhone (Nov 30): reach it from Net worth
       const c = home.querySelector('.pf-card[data-k="' + k + '"]'); if (!c) return;
       const b = el('button', { className: 'pf-quick-btn' }); b.type = 'button';
       b.appendChild(svgIcon(ICONS[QK[k][0]])); b.appendChild(el('span', { text: QK[k][1] }));
@@ -5343,6 +5354,11 @@ setInterval(function () { if (['markets', 'crypto', 'government'].includes(activ
   new MutationObserver(scan).observe(document.body, { childList: true, subtree: true });
   scan();
 })();
+// iPhone (Nov 30): tap a shortened note to read all of it.
+document.addEventListener('click', e => {
+  if (!matchMedia('(max-width: 700px)').matches || e.target.closest('a')) return;
+  const t = e.target.closest('.pfn-why, .pf-sig-note, p.dateline, p.live-updated'); if (t) t.classList.toggle('txt-open');
+});
 </script>
 </body>
 </html>
