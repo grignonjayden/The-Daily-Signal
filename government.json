@@ -1,5 +1,5 @@
 {
-  "generated_at": "Nov 30, 2026, 10:57 AM ET",
+  "generated_at": "Nov 30, 2026, 11:31 AM ET",
   "date_key": "2026-11-30",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -112,6 +112,18 @@
       "group": "sector"
     },
     {
+      "title": "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
+      "url": "https://www.cbc.ca/news/business/canada-gdp-q3-2026-9.7441555?cmp=rss",
+      "image": "https://i.cbc.ca/ais/5b4f1b88-2d2e-4d1d-87da-fb09c8419520,1796049000475/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C319%2C6500%2C3656%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Nov 30",
+      "date": "2026-11-30T14:35:35.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Minister Champagne introduces legislation to implement Budget 2026: Masters of our destiny",
       "url": "https://www.canada.ca/en/department-finance/news/2026/11/minister-champagne-introduces-legislation-to-implement-budget-2026-masters-of-our-destiny.html",
       "image": "",
@@ -170,18 +182,6 @@
       "time": "Nov 25",
       "date": "2026-11-25T14:00:06.000Z",
       "group": "policy"
-    },
-    {
-      "title": "Canada’s 2026 Budget Is Not Restraining Spending",
-      "url": "https://cdhowe.org/publication/canadas-2026-budget-is-not-restraining-spending/",
-      "image": "https://cdhowe.org/wp-content/uploads/2026/11/Nov25_Memo_table_2026-150x150.jpg",
-      "source": "C.D. Howe Institute",
-      "badge": "CDH",
-      "analysis": true,
-      "sector": "Fiscal",
-      "time": "Nov 25",
-      "date": "2026-11-25T13:30:36.000Z",
-      "group": "policy"
     }
   ],
   "sources": [
@@ -225,19 +225,14 @@
       "kept": 3
     },
     {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
+    },
+    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
-    },
-    {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 3
-    },
-    {
-      "source": "ISED",
-      "fetched": 20,
-      "kept": 2
     },
     {
       "source": "CDEV",
@@ -248,6 +243,11 @@
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 0
+    },
+    {
+      "source": "ISED",
+      "fetched": 20,
+      "kept": 2
     },
     {
       "source": "C.D. Howe Institute",
