@@ -1,8 +1,20 @@
 {
-  "generated_at": "Nov 30, 2026, 9:49 AM ET",
+  "generated_at": "Nov 30, 2026, 10:23 AM ET",
   "date_key": "2026-11-30",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "The AI Implications for Boards of Directors",
+      "url": "https://cdhowe.org/publication/the-ai-implications-for-boards-of-directors/",
+      "image": "https://cdhowe.org/wp-content/uploads/2026/11/Single-Image-Template-84-3.png",
+      "source": "C.D. Howe Institute",
+      "badge": "CDH",
+      "analysis": true,
+      "sector": "AI & tech",
+      "time": "Nov 30",
+      "date": "2026-11-30T14:56:51.000Z",
+      "group": "sector"
+    },
     {
       "title": "Renovation fundraising campaign for 24 Sussex hits $8.4 million",
       "url": "https://www.cp24.com/news/canada/2026/11/29/renovation-fundraising-campaign-for-24-sussex-hits-84-million/",
@@ -85,18 +97,6 @@
       "sector": "AI & tech",
       "time": "Nov 26",
       "date": "2026-11-26T16:57:42.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Banking on Canada: The Promise and Risks of the New Defence Bank",
-      "url": "https://cdhowe.org/publication/banking-on-canada-the-promise-and-risks-of-the-new-defence-bank/",
-      "image": "https://cdhowe.org/E-Brief_390_html-web-resources/image/1.png",
-      "source": "C.D. Howe Institute",
-      "badge": "CDH",
-      "analysis": true,
-      "sector": "Defence",
-      "time": "Nov 26",
-      "date": "2026-11-26T11:00:39.000Z",
       "group": "sector"
     },
     {
@@ -225,29 +225,24 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 3
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 1
-    },
-    {
-      "source": "ISED",
+      "source": "Finance Canada",
       "fetched": 20,
-      "kept": 2
+      "kept": 3
     },
     {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 0
+    },
+    {
+      "source": "ISED",
+      "fetched": 20,
+      "kept": 2
     },
     {
       "source": "CDEV",
@@ -258,6 +253,11 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 1
     }
   ]
 }
