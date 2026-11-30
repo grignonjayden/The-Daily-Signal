@@ -1168,6 +1168,23 @@
   .nw-pop .pf-form { margin-top: 12px; }
   .nw-pop .pf-msg { font-size: 13px; color: var(--pink-deep); margin: 10px 0 0; min-height: 1em; }
   .nw-pop-btns { display: flex; gap: 8px; margin-top: 16px; }
+  /* Bar / line switch for the portfolio chart (Nov 30) */
+  .pf-total-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+  .pf-view { display: inline-flex; gap: 2px; background: var(--surface-alt); border-radius: 999px; padding: 3px; flex: none; margin-top: 6px; }
+  .pf-view button { all: unset; cursor: pointer; width: 34px; height: 28px; border-radius: 999px; display: flex; align-items: center; justify-content: center; color: var(--ink-faint); -webkit-tap-highlight-color: transparent; }
+  .pf-view button svg { width: 17px; height: 17px; }
+  .pf-view button.active { background: var(--surface); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+  .pf-view button:focus-visible { outline: 2px solid var(--ink-faint); }
+  .pf-sig-bars.as-line { display: block; position: relative; gap: 0; }
+  .pf-sig-bars.as-line svg { display: block; width: 100%; height: 100%; overflow: visible; }
+  .pf-sig-bars.as-line.up { color: var(--mint); } .pf-sig-bars.as-line.down { color: var(--pink); }
+  :root[data-theme="dark"] .pf-sig-bars.as-line.up { color: #8FB0EC; }
+  .pf-line-dot { position: absolute; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 3px var(--surface); pointer-events: none; }
+  .pf-line-guide { position: absolute; top: 12px; bottom: 0; width: 1px; background: var(--ink-faint); opacity: .5; pointer-events: none; }
+  .pf-line-guide[hidden] { display: none; }
+  .pf-sig-bars.as-line.grow svg .pf-line-path { stroke-dasharray: 3000; stroke-dashoffset: 3000; animation: pfDraw .9s var(--ease) forwards; }
+  @keyframes pfDraw { to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) { .pf-sig-bars.as-line.grow svg .pf-line-path { animation: none; stroke-dashoffset: 0; } }
 </style>
 <script>try{var L=new URLSearchParams(location.search).get('layout');if(L==='flow'||L==='cards')localStorage.setItem('ds-layout',L);if((L||localStorage.getItem('ds-layout'))==='flow')document.documentElement.classList.add('flow');}catch(e){}</script>
 </head>
@@ -3820,9 +3837,21 @@ function pfSignal(vals, total) {
   const big = el('div', { className: 'pf-total' });
   const valEl = el('div', { className: 'pf-total-val', text: pfMoney(total) });
   const chgEl = el('div', { className: 'pf-sig-chg', text: 'Total value in Canadian dollars' });
-  big.appendChild(valEl); big.appendChild(chgEl); box.appendChild(big);
+  big.appendChild(valEl); big.appendChild(chgEl);
+  const topRow = el('div', { className: 'pf-total-row' }); topRow.appendChild(big); box.appendChild(topRow);
   const S = pfSeries(vals);
   if ((!S && !PF.intra) || total <= 0) return box;
+  // Bar / line switch, remembered on this device
+  let view = 'bars'; try { view = localStorage.getItem('tds-pf-chart') === 'line' ? 'line' : 'bars'; } catch (e) { /* default */ }
+  const vsw = el('div', { className: 'pf-view' }); vsw.setAttribute('role', 'group'); vsw.setAttribute('aria-label', 'Chart style');
+  [['bars', 'Bar chart', 'M5 20V12M10 20V6M15 20V10M20 20V4'], ['line', 'Line chart', 'M3 17l5-6 4 3 4-7 5 5']].forEach(([k, lbl, d]) => {
+    const b = el('button'); b.type = 'button'; b.dataset.v = k; b.setAttribute('aria-label', lbl); b.title = lbl; b.appendChild(svgIcon(d));
+    b.setAttribute('aria-pressed', String(view === k)); b.classList.toggle('active', view === k);
+    b.onclick = () => { if (view === k) return; view = k; try { localStorage.setItem('tds-pf-chart', k); } catch (e) { /* ok */ }
+      [...vsw.children].forEach(c => { c.classList.toggle('active', c.dataset.v === k); c.setAttribute('aria-pressed', String(c.dataset.v === k)); }); draw(true); };
+    vsw.appendChild(b);
+  });
+  topRow.appendChild(vsw);
   const fmtD = d => new Date(d + 'T12:00:00').toLocaleDateString('en-CA', { month: 'short', day: 'numeric', year: 'numeric' });
   const bars = el('div', { className: 'pf-sig-bars' }), axis = el('div', { className: 'pf-sig-axis' }), range = el('div', { className: 'pf-sig-range' });
   box.appendChild(bars); box.appendChild(axis); box.appendChild(range);
@@ -3833,8 +3862,10 @@ function pfSignal(vals, total) {
     valEl.textContent = pfMoney(b);
     chgEl.className = 'pf-sig-chg ' + (d > 0 ? 'up' : d < 0 ? 'down' : '');
     chgEl.textContent = (d > 0 ? '▲ ' : d < 0 ? '▼ ' : '') + pfSigned(d) + ' (' + pfPct(a > 0 ? d / a * 100 : 0) + ') ' + (now ? rgText : (intra ? 'at ' : 'by week of ') + pts[i].label);
+    if (view === 'line') { lineAt(i, now); return; }
     [...bars.children].forEach((s, j) => { s.classList.toggle('after', j > i); s.classList.toggle('on', j === i && !now); });
   };
+  let lineAt = () => {};
   const draw = animate => {
     rg = PF_RANGES.find(r => r[0] === PF.range && avail(r)) || PF_RANGES.filter(avail).pop();
     intra = typeof rg[1] === 'string'; rgText = rg[2];
@@ -3851,6 +3882,8 @@ function pfSignal(vals, total) {
     }
     const lo = Math.min(...pts.map(p => p.v)), hi = Math.max(...pts.map(p => p.v));
     bars.innerHTML = ''; bars.classList.toggle('grow', !!animate);
+    bars.classList.toggle('as-line', view === 'line');
+    bars.classList.remove('up', 'down');
     bars.setAttribute('role', 'img'); bars.setAttribute('aria-label', (intra ? 'Value ' : 'Weekly value over the ') + rgText + ', from ' + pfMoney(pts[0].v) + ' to ' + pfMoney(total));
     pts.forEach((p, j) => {
       const s = el('span'); const d = p.prev == null ? 0 : p.v - p.prev;
@@ -3859,8 +3892,10 @@ function pfSignal(vals, total) {
       s.style.animationDelay = (j * Math.min(14, 500 / pts.length)).toFixed(0) + 'ms';
       bars.appendChild(s);
     });
+    if (view === 'line') drawLine(lo, hi);
     axis.innerHTML = ''; axis.appendChild(el('span', { text: pts[0].label })); axis.appendChild(el('span', { text: 'Now' }));
     [...range.children].forEach(c => c.classList.toggle('active', c.dataset.r === rg[0]));
+    if (view === 'line') noteEl.textContent = noteEl.textContent.replace('Each bar is', 'Each point is').replace(/: blue = up( week)?, orange = down( week)?\./, '. The line is blue when you’re up over the period, orange when you’re down.');
     head(pts.length - 1);
   };
   PF_RANGES.filter(avail).forEach(r => {
@@ -3869,7 +3904,7 @@ function pfSignal(vals, total) {
     range.appendChild(c);
   });
   // Drag or hover across the bars to read any week, like scrubbing a chart.
-  const at = e => { const b = bars.getBoundingClientRect(); return Math.max(0, Math.min(pts.length - 1, Math.floor((e.clientX - b.left) / b.width * pts.length))); };
+  const at = e => { const b = bars.getBoundingClientRect(), f = (e.clientX - b.left) / b.width; return Math.max(0, Math.min(pts.length - 1, view === 'line' ? Math.round(f * (pts.length - 1)) : Math.floor(f * pts.length))); };
   bars.addEventListener('pointermove', e => head(at(e)));
   bars.addEventListener('pointerdown', e => head(at(e)));
   const reset = () => head(pts.length - 1);
@@ -3877,6 +3912,28 @@ function pfSignal(vals, total) {
   const weekNote = 'Each bar is one week: blue = up week, orange = down week. Drag across to see any week. Based on what you own today, as if you’d held it all year (weekly prices; U.S. holdings at today’s exchange rate).'
     + (S && S.coverage < 0.999 ? ' Holdings without price history are held flat.' : '');
   const noteEl = el('p', { className: 'pf-sig-note' });
+  // Line view: same points, drawn as a shaded line; a dot + guide follows your finger.
+  const drawLine = (lo, hi) => {
+    bars.innerHTML = '';
+    const n = pts.length, W = 1000, H = 100, y = v => (hi - lo > 1e-6 ? 4 + (1 - (v - lo) / (hi - lo)) * 88 : 50), x = j => n > 1 ? j / (n - 1) * W : W / 2;
+    bars.classList.add(pts[n - 1].v >= pts[0].v ? 'up' : 'down');
+    const svg = pfSvg(W, H); svg.setAttribute('preserveAspectRatio', 'none'); svg.setAttribute('class', '');
+    const gid = 'pfg' + Math.random().toString(36).slice(2, 7);
+    const defs = pfS(svg, 'defs', {}), lg = pfS(defs, 'linearGradient', { id: gid, x1: 0, y1: 0, x2: 0, y2: 1 });
+    pfS(lg, 'stop', { offset: '0%', 'stop-color': 'currentColor', 'stop-opacity': 0.28 }); pfS(lg, 'stop', { offset: '100%', 'stop-color': 'currentColor', 'stop-opacity': 0 });
+    const line = pts.map((p, j) => (j ? 'L' : 'M') + x(j).toFixed(1) + ' ' + y(p.v).toFixed(2)).join(' ');
+    pfS(svg, 'path', { d: line + ' L' + W + ' ' + H + ' L0 ' + H + ' Z', fill: 'url(#' + gid + ')' });
+    pfS(svg, 'line', { x1: 0, x2: W, y1: y(pts[0].v), y2: y(pts[0].v), stroke: 'currentColor', 'stroke-opacity': 0.35, 'stroke-dasharray': '3 4', 'vector-effect': 'non-scaling-stroke' });
+    pfS(svg, 'path', { d: line, fill: 'none', stroke: 'currentColor', 'stroke-width': 2.2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round', 'vector-effect': 'non-scaling-stroke', class: 'pf-line-path' });
+    bars.appendChild(svg);
+    const guide = el('div', { className: 'pf-line-guide' }), dot = el('div', { className: 'pf-line-dot' });
+    bars.appendChild(guide); bars.appendChild(dot);
+    lineAt = (i, now) => {
+      const px = x(i) / W * 100, r = svg.getBoundingClientRect(), bb = bars.getBoundingClientRect();
+      dot.style.left = px + '%'; dot.style.top = (r.top - bb.top + y(pts[i].v) / H * r.height) + 'px';
+      guide.style.left = px + '%'; guide.hidden = !!now;
+    };
+  };
   draw(!PF.sigShown); PF.sigShown = true;
   box.appendChild(noteEl);
   return box;
