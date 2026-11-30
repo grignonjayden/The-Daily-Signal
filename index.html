@@ -3274,14 +3274,14 @@ async function renderPortfolio() {
     const w = el('div', { className: 'widget w-span-12 pf-root' }); w.appendChild(el('p', { className: 'item-summary', text: 'Loading prices…' })); mainPanel.appendChild(w);
   }
   await Promise.all([pfLoadQuotes(), pfLoadCoins(), pfLoadHistory(), liveLoaded.news ? null : loadLive('news'), liveLoaded.government ? null : loadLive('government'), liveLoaded.canada ? null : loadLive('canada')]);
-  await pfLoadCoinHistory(pfLoad().filter(h => h.type === 'crypto').map(h => h.cgId));
+  await Promise.all([pfLoadCoinHistory(pfLoad().filter(h => h.type === 'crypto').map(h => h.cgId)), pfLoadIntraday(), pfLoadCoinIntra(pfLoad().filter(h => h.type === 'crypto').map(h => h.cgId))]);
   if (activeTab !== 'portfolio') return;
   pfDraw();
   clearInterval(PF.timer);
   PF.timer = setInterval(async () => {
     if (activeTab !== 'portfolio') { clearInterval(PF.timer); return; }
     if (document.activeElement && document.activeElement.closest && document.activeElement.closest('.pf-add')) return; // don't redraw while typing
-    await Promise.all([pfLoadQuotes(), pfLoadCoins()]); if (activeTab === 'portfolio') pfDraw();
+    await Promise.all([pfLoadQuotes(), pfLoadCoins(), pfLoadIntraday()]); if (activeTab === 'portfolio') pfDraw();
   }, 60e3);
 }
 
@@ -3769,7 +3769,38 @@ function fmtQty(n) { return n.toLocaleString('en-CA', { maximumFractionDigits: 8
 // ---------- Portfolio: "Signal bars" progress view ----------
 // One bar per week, like a signal-strength meter: what today's holdings were worth each week (weekly prices
 // from history.json / CoinGecko, walked back from today's value). Navy = up week, orange = down week.
-const PF_RANGES = [['1M', 4, 'past month'], ['3M', 13, 'past 3 months'], ['6M', 26, 'past 6 months'], ['1Y', 52, 'past year']];
+// 1D / 1W come from intraday.json (15-minute prices, Nov 30); 1M–1Y from weekly history.json.
+PF.intra = null; PF.intraTs = 0; PF.coinIntra = {};
+async function pfLoadIntraday(force) {
+  if (!force && PF.intra && Date.now() - PF.intraTs < 5 * 60e3) return;
+  for (const u of ['https://raw.githubusercontent.com/grignonjayden/The-Daily-Signal/main/intraday.json', 'intraday.json']) {
+    try { const r = await fetch(u + '?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) continue; const j = await r.json(); if (j && j.d1 && j.s) { PF.intra = j; PF.intraTs = Date.now(); } return; } catch (e) { /* next */ }
+  }
+}
+async function pfLoadCoinIntra(ids) { // CoinGecko gives hourly prices for a 7-day request
+  await Promise.all(ids.filter(id => id && !PF.coinIntra[id]).map(async id => {
+    try { const r = await fetch('https://api.coingecko.com/api/v3/coins/' + encodeURIComponent(id) + '/market_chart?vs_currency=cad&days=7'); if (r.ok) PF.coinIntra[id] = (await r.json()).prices || []; } catch (e) { /* none */ }
+  }));
+}
+function pfIntraSeries(vals, mode) {
+  const I = PF.intra; if (!I) return null;
+  const grid = mode === 'd' ? I.d1 : I.w1; if (!grid || grid.length < 2) return null;
+  const out = new Array(grid.length).fill(0); let covered = 0, tot = 0;
+  vals.forEach(({ h, v }) => {
+    let rat = null;
+    if (h.type === 'stock') { const s = I.s[h.x + ':' + (h.sym || '').toUpperCase()]; rat = s && s[mode]; }
+    else if (h.type === 'crypto') {
+      const px = PF.coinIntra[h.cgId];
+      if (px && px.length) { const last = px[px.length - 1][1]; rat = grid.map(t => { let p = null; for (const [ts, x] of px) { if (ts <= t + 30 * 60e3) p = x; else break; } return p == null ? null : p / last * 1e4; }); }
+    }
+    tot += Math.abs(v.value); if (rat || h.type === 'cash') covered += Math.abs(v.value);
+    grid.forEach((_, i) => { out[i] += rat && rat[i] != null ? v.value * rat[i] / 1e4 : v.value; });
+  });
+  const tm = t => new Date(t).toLocaleTimeString('en-CA', { timeZone: 'America/Toronto', hour: 'numeric', minute: '2-digit' });
+  const labels = grid.map((t, i) => mode === 'd' ? (i === 0 ? 'previous close' : tm(t)) : new Date(t).toLocaleDateString('en-CA', { timeZone: 'America/Toronto', weekday: 'short' }) + ' ' + tm(t));
+  return { vals: out, labels, coverage: tot ? covered / tot : 1 };
+}
+const PF_RANGES = [['1D', 'd', 'today'], ['1W', 'w', 'past week'], ['1M', 4, 'past month'], ['3M', 13, 'past 3 months'], ['6M', 26, 'past 6 months'], ['1Y', 52, 'past year']];
 function pfSeries(vals) {
   if (!PF.hist || !PF.hist.weeks) return null;
   const n = PF.hist.weeks.length, out = new Array(n).fill(0); let covered = 0, tot = 0;
@@ -3791,25 +3822,36 @@ function pfSignal(vals, total) {
   const chgEl = el('div', { className: 'pf-sig-chg', text: 'Total value in Canadian dollars' });
   big.appendChild(valEl); big.appendChild(chgEl); box.appendChild(big);
   const S = pfSeries(vals);
-  if (!S || total <= 0) return box;
+  if ((!S && !PF.intra) || total <= 0) return box;
   const fmtD = d => new Date(d + 'T12:00:00').toLocaleDateString('en-CA', { month: 'short', day: 'numeric', year: 'numeric' });
   const bars = el('div', { className: 'pf-sig-bars' }), axis = el('div', { className: 'pf-sig-axis' }), range = el('div', { className: 'pf-sig-range' });
   box.appendChild(bars); box.appendChild(axis); box.appendChild(range);
-  let pts = [], rg = null;
+  let pts = [], rg = null, intra = false, rgText = '';
+  const avail = r => typeof r[1] === 'string' ? !!(PF.intra && pfIntraSeries(vals, r[1])) : !!S;
   const head = i => {
     const a = pts[0].v, b = pts[i].v, d = b - a, now = i === pts.length - 1;
     valEl.textContent = pfMoney(b);
     chgEl.className = 'pf-sig-chg ' + (d > 0 ? 'up' : d < 0 ? 'down' : '');
-    chgEl.textContent = (d > 0 ? '▲ ' : d < 0 ? '▼ ' : '') + pfSigned(d) + ' (' + pfPct(a > 0 ? d / a * 100 : 0) + ') ' + (now ? rg[2] : 'by week of ' + pts[i].label);
+    chgEl.textContent = (d > 0 ? '▲ ' : d < 0 ? '▼ ' : '') + pfSigned(d) + ' (' + pfPct(a > 0 ? d / a * 100 : 0) + ') ' + (now ? rgText : (intra ? 'at ' : 'by week of ') + pts[i].label);
     [...bars.children].forEach((s, j) => { s.classList.toggle('after', j > i); s.classList.toggle('on', j === i && !now); });
   };
   const draw = animate => {
-    rg = PF_RANGES.find(r => r[0] === PF.range) || PF_RANGES[3];
-    const n = S.vals.length, start = Math.max(0, n - 1 - rg[1]);
-    pts = S.vals.slice(start).map((v, j) => ({ v, label: start + j === n - 1 ? 'Now' : fmtD(S.dates[start + j]), prev: start + j > 0 ? S.vals[start + j - 1] : null }));
+    rg = PF_RANGES.find(r => r[0] === PF.range && avail(r)) || PF_RANGES.filter(avail).pop();
+    intra = typeof rg[1] === 'string'; rgText = rg[2];
+    if (intra) {
+      const X = pfIntraSeries(vals, rg[1]), n = X.vals.length;
+      pts = X.vals.map((v, j) => ({ v, label: j === n - 1 ? 'Now' : X.labels[j], prev: j > 0 ? X.vals[j - 1] : null }));
+      if (rg[1] === 'd' && PF.intra.session !== todayKey()) rgText = 'on ' + new Date(PF.intra.session + 'T12:00:00').toLocaleDateString('en-CA', { weekday: 'short', month: 'short', day: 'numeric' }) + ' (last trading day)';
+      noteEl.textContent = (rg[1] === 'd' ? 'Each bar is 15 minutes of the last trading day, starting from the previous close' : 'Each bar is one hour of the past 5 trading days')
+        + ': blue = up, orange = down. Drag across to see any time. Based on what you own today (delayed prices; U.S. holdings at today’s exchange rate).' + (X.coverage < 0.999 ? ' Holdings without 15-minute prices are held flat.' : '');
+    } else {
+      const n = S.vals.length, start = Math.max(0, n - 1 - rg[1]);
+      pts = S.vals.slice(start).map((v, j) => ({ v, label: start + j === n - 1 ? 'Now' : fmtD(S.dates[start + j]), prev: start + j > 0 ? S.vals[start + j - 1] : null }));
+      noteEl.textContent = weekNote;
+    }
     const lo = Math.min(...pts.map(p => p.v)), hi = Math.max(...pts.map(p => p.v));
     bars.innerHTML = ''; bars.classList.toggle('grow', !!animate);
-    bars.setAttribute('role', 'img'); bars.setAttribute('aria-label', 'Weekly value over the ' + rg[2] + ', from ' + pfMoney(pts[0].v) + ' to ' + pfMoney(total));
+    bars.setAttribute('role', 'img'); bars.setAttribute('aria-label', (intra ? 'Value ' : 'Weekly value over the ') + rgText + ', from ' + pfMoney(pts[0].v) + ' to ' + pfMoney(total));
     pts.forEach((p, j) => {
       const s = el('span'); const d = p.prev == null ? 0 : p.v - p.prev;
       s.className = (d > 0 ? 'up' : d < 0 ? 'down' : '') + (j === pts.length - 1 ? ' now' : '');
@@ -3821,7 +3863,7 @@ function pfSignal(vals, total) {
     [...range.children].forEach(c => c.classList.toggle('active', c.dataset.r === rg[0]));
     head(pts.length - 1);
   };
-  PF_RANGES.forEach(r => {
+  PF_RANGES.filter(avail).forEach(r => {
     const c = el('button', { className: 'chip', text: r[0] }); c.type = 'button'; c.dataset.r = r[0];
     c.onclick = () => { if (PF.range !== r[0]) { PF.range = r[0]; draw(true); } };
     range.appendChild(c);
@@ -3832,10 +3874,11 @@ function pfSignal(vals, total) {
   bars.addEventListener('pointerdown', e => head(at(e)));
   const reset = () => head(pts.length - 1);
   bars.addEventListener('pointerleave', reset); bars.addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') reset(); }); bars.addEventListener('pointercancel', reset);
+  const weekNote = 'Each bar is one week: blue = up week, orange = down week. Drag across to see any week. Based on what you own today, as if you’d held it all year (weekly prices; U.S. holdings at today’s exchange rate).'
+    + (S && S.coverage < 0.999 ? ' Holdings without price history are held flat.' : '');
+  const noteEl = el('p', { className: 'pf-sig-note' });
   draw(!PF.sigShown); PF.sigShown = true;
-  const note = 'Each bar is one week: blue = up week, orange = down week. Drag across to see any week. Based on what you own today, as if you’d held it all year (weekly prices; U.S. holdings at today’s exchange rate).'
-    + (S.coverage < 0.999 ? ' Holdings without price history are held flat.' : '');
-  box.appendChild(el('p', { className: 'pf-sig-note', text: note }));
+  box.appendChild(noteEl);
   return box;
 }
 

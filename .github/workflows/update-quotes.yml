@@ -7,7 +7,7 @@ on:
     - cron: '41 */2 * * *'
   push:
     branches: [main]
-    paths: ['scripts/fetch-quotes.mjs', 'scripts/fetch-history.mjs']
+    paths: ['scripts/fetch-quotes.mjs', 'scripts/fetch-history.mjs', 'scripts/fetch-intraday.mjs']
 
 permissions:
   contents: write
@@ -29,11 +29,12 @@ jobs:
         run: |
           node scripts/fetch-quotes.mjs
           node scripts/fetch-history.mjs || echo "history fetch failed"
+          node scripts/fetch-intraday.mjs || echo "intraday fetch failed"
       - name: Commit quotes.json if it changed
         run: |
           git config user.name "daily-signal-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add quotes.json history.json 2>/dev/null || git add quotes.json
+          git add quotes.json history.json intraday.json 2>/dev/null || git add quotes.json
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "Update portfolio quotes $(date -u +'%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 7; done
