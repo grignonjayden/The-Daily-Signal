@@ -1,17 +1,17 @@
 {
-  "generated_at": "Nov 30, 2026, 9:29 AM ET",
+  "generated_at": "Nov 30, 2026, 9:32 AM ET",
   "date_key": "2026-11-30",
-  "updated_ts": 1796048960576,
+  "updated_ts": 1796049161684,
   "articles": [
     {
-      "title": "Nasdaq futures rise led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
+      "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
       "snippet": "The Nasdaq Composite surged 6.7% last week.",
       "image": "https://image.cnbcfm.com/api/v1/image/108557499-1795526617938-108557499-17954511872026-11-23t162257z_1550746027_rc2ptoat6i37_rtrmadp_0_usa-stocks.jpg?v=1795526628&w=1920&h=1080",
-      "time": "Nov 30, 9:13 AM",
-      "coverage": 6,
-      "ts": 1796048000000
+      "time": "Nov 30, 9:32 AM",
+      "coverage": 5,
+      "ts": 1796049125000
     },
     {
       "title": "Here are Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Roblox, Goldman Sachs & more",
@@ -22,27 +22,6 @@
       "time": "Nov 30, 8:21 AM",
       "coverage": 3,
       "ts": 1796044914000
-    },
-    {
-      "title": "Nasdaq, S&P futures climb amid revived AI trade sentiment",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-as-markets-look-to-bigger-rebound-in-tech-5054779",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEM4K17E_1200_L.jpg",
-      "time": "Nov 30, 8:51 AM",
-      "coverage": 3,
-      "ts": 1796046713000
-    },
-    {
-      "title": "Futures Climb as Bulls Buy Tech Stocks, Holiday Shopping Surges",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/futures-climb-as-bulls-buy-tech-stocks-holiday-shopping-surges",
-      "snippet": "US futures climbed as Friday’s tech-driven bounce extended and strong Thanksgiving holiday spending boosted sentiment.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Nov 30, 8:10 AM",
-      "coverage": 3,
-      "ts": 1796044250000
     },
     {
       "title": "Robusta Gains as Roasters Buy Dip and Farmers Hold Back Supply",
@@ -86,6 +65,27 @@
       "time": "Nov 30, 9:13 AM",
       "coverage": 2,
       "ts": 1796048030000
+    },
+    {
+      "title": "Nvidia to deploy tracking tools to curb chip smuggling",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-to-deploy-tracking-tools-to-curb-chip-smuggling-5056198",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT176_L.jpg",
+      "time": "Nov 30, 9:13 AM",
+      "coverage": 2,
+      "ts": 1796048014000
+    },
+    {
+      "title": "S&P 500 November Rout: Insider Buying Surges to Highest Since 2025",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/insider-buying-hits-highest-since-trade-war-as-us-stocks-swoon",
+      "snippet": "At least one group on Wall Street has been frantically buying stocks during this month’s rout: corporate insiders.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Nov 30, 8:33 AM",
+      "coverage": 2,
+      "ts": 1796045637000
     },
     {
       "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
@@ -228,11 +228,13 @@
   ],
   "ticker": [
     {
-      "time": "9:13 AM",
-      "title": "Investing.com — Nvidia to deploy tracking tools to curb chip smuggling",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-to-deploy-tracking-tools-to-curb-chip-smuggling-5056198",
-      "ts": 1796048014000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT176_L.jpg"
+      "time": "9:23 AM",
+      "title": "Bloomberg — Goldman Says Hedge Funds Return to Buying US Stocks After Month",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/goldman-says-hedge-funds-return-to-buying-us-stocks-after-month",
+      "ts": 1796048588000,
+      "snippet": "Hedge funds returned as buyers of US equities last week for the first time in a month, taking advantage of a sharp rebound that pushed the S&P 500 to its best weekly gain since April 2025.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "9:12 AM",
@@ -305,18 +307,20 @@
     },
     {
       "time": "8:59 AM",
+      "title": "Bloomberg — Botswana Demands Budget Belt-Tightening Ahead of Ratings Visit",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/botswana-demands-budget-belt-tightening-ahead-of-ratings-visit",
+      "ts": 1796047160000,
+      "snippet": "Botswana’s Finance Ministry sought 18% cuts in planned government spending ahead of rating agency visits, as the southern African nation fights to preserve its investment-grade credit assessment.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "8:59 AM",
       "title": "MarketWatch — This biotech’s stock rocketed 68% after lung-cancer drug outperforms Merck’s Keytruda",
       "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
       "ts": 1796047140000,
       "snippet": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
       "image": "https://images.mktw.net/im-97655222"
-    },
-    {
-      "time": "8:58 AM",
-      "title": "Investing.com — Freedom Broker’s Top Value Retail Picks: FIVE and SVV",
-      "url": "https://www.investing.com/news/stock-market-news/freedom-brokers-top-value-retail-picks-five-and-svv-5056126",
-      "ts": 1796047093000,
-      "image": "https://content-media.investing.com/news/green3_b._M_1440048377.jpg"
     }
   ]
 }
