@@ -1,8 +1,20 @@
 {
-  "generated_at": "Nov 30, 2026, 10:23 AM ET",
+  "generated_at": "Nov 30, 2026, 10:57 AM ET",
   "date_key": "2026-11-30",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Joint Declaration on the Defence, Security and Resilience Bank",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/11/joint-declaration-on-the-defence-security-and-resilience-bank.html",
+      "image": "",
+      "source": "Finance Canada",
+      "badge": "FIN",
+      "analysis": false,
+      "sector": "Defence",
+      "time": "Nov 30",
+      "date": "2026-11-30T15:41:24.000Z",
+      "group": "sector"
+    },
     {
       "title": "The AI Implications for Boards of Directors",
       "url": "https://cdhowe.org/publication/the-ai-implications-for-boards-of-directors/",
@@ -61,18 +73,6 @@
       "sector": "Energy",
       "time": "Nov 27",
       "date": "2026-11-27T18:27:49.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Minister Champagne will visit Luxembourg to sign the Defence, Security and Resilience Bank agreement and strengthen economic ties",
-      "url": "https://www.canada.ca/en/department-finance/news/2026/11/minister-champagne-will-visit-luxembourg-to-sign-the-defence-security-and-resilience-bank-agreement-and-strengthen-economic-ties.html",
-      "image": "",
-      "source": "Finance Canada",
-      "badge": "FIN",
-      "analysis": false,
-      "sector": "Defence",
-      "time": "Nov 27",
-      "date": "2026-11-27T13:33:03.000Z",
       "group": "sector"
     },
     {
@@ -225,19 +225,14 @@
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 3
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 0
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 3
     },
     {
       "source": "ISED",
@@ -247,6 +242,11 @@
     {
       "source": "CDEV",
       "fetched": 20,
+      "kept": 0
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 24,
       "kept": 0
     },
     {
