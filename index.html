@@ -3521,8 +3521,8 @@ function pfDraw() {
       b.onclick = () => c.click(); quick.appendChild(b);
     });
     main.prepend(quick); quick.classList.add('pf-early');
-    // Wide screens (Nov 30, Jayden): side widgets shrink to small icon buttons (Watchlist stays a full card); each opens the same page or pop-up.
-    [[sideL, ['why', 'networth', 'activity']], [sideR, ['analysis']]].forEach(([side, keys]) => {
+    // Wide screens (Nov 30, Jayden): side widgets shrink to small icon buttons (Watchlist stays a full card; Activity is reached from Net worth); each opens the same page or pop-up.
+    [[sideL, ['why', 'networth', 'analysis']]].forEach(([side, keys]) => {
       const rail = el('nav', { className: 'pf-rail' }); rail.setAttribute('aria-label', side.getAttribute('aria-label'));
       keys.forEach(k => {
         const c = home.querySelector('.pf-card[data-k="' + k + '"]'); if (!c) return;
