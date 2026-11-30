@@ -1,7 +1,7 @@
 {
-  "generated_at": "Nov 29, 2026, 8:36 PM ET",
+  "generated_at": "Nov 29, 2026, 8:40 PM ET",
   "date_key": "2026-11-29",
-  "updated_ts": 1796002608156,
+  "updated_ts": 1796002808741,
   "articles": [
     {
       "title": "U.S. Dollar Seen Supported Unless Jobs Data Cools",
@@ -228,6 +228,22 @@
   ],
   "ticker": [
     {
+      "time": "8:37 PM",
+      "title": "CNBC — Bank of Japan flags core inflation could exceed 3% in 2027",
+      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "ts": 1796002633000,
+      "image": "https://image.cnbcfm.com/api/v1/image/108243978-1766106767166-gettyimages-2247129723-JAPAN_BOJ.jpeg?v=1766106864&w=1920&h=1080"
+    },
+    {
+      "time": "8:23 PM",
+      "title": "Bloomberg — Apollo Tubes Calls Board Meeting After Pushback on Tata Deal",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/apollo-tubes-calls-board-meeting-after-pushback-on-tata-deal",
+      "ts": 1796001802000,
+      "snippet": "India’s APL Apollo Tubes Ltd. has called a board meeting to consider its next moves after a plan to sell control of the company to Tata Steel Ltd. triggered fierce pushback from minority investors.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "8:21 PM",
       "title": "WSJ Markets — Oil Prices Mixed; May Be Buoyed by Supply Concerns",
       "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-may-be-buoyed-by-supply-concerns-bc5f4300?mod=rss_markets_main",
@@ -309,23 +325,6 @@
       "ts": 1795996800000,
       "snippet": "Many investors distrust earnings forecasts suggesting that stocks are cheap.",
       "image": "https://images.wsj.net/im-35396647"
-    },
-    {
-      "time": "6:59 PM",
-      "title": "Bloomberg — Japan’s Factory Output Unexpectedly Dips After Inventory Buildup",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/japan-s-factory-output-unexpectedly-falls-in-october",
-      "ts": 1795996761000,
-      "snippet": "Japan’s factory production unexpectedly fell following a build up in inventory in the previous month, and a decline in the output of volatile items.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "6:43 PM",
-      "title": "CNBC — Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-      "ts": 1795995822000,
-      "snippet": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108114154-1741710289993-gettyimages-2203965898-porzycki-starlink250311_npDzQ.jpeg?v=1741710333&w=1920&h=1080"
     }
   ]
 }
