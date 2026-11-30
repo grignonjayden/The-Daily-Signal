@@ -1,8 +1,20 @@
 {
-  "generated_at": "Nov 30, 2026, 2:15 PM ET",
+  "generated_at": "Nov 30, 2026, 2:50 PM ET",
   "date_key": "2026-11-30",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Liberals limit debate on controversial major projects legislation C-39",
+      "url": "https://www.cp24.com/news/canada/2026/11/30/liberals-limit-debate-on-controversial-major-projects-legislation-c-39/",
+      "image": "https://www.cp24.com/resizer/v2/IX6OYCF3W73H2JOX25XFG6YUEI.jpg?auth=7ae9f7a668970a97d94771aab672e4e075911ec3747b63d85c5872a23cdf185e&smart=true&width=1400&height=940",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Infrastructure",
+      "time": "Nov 30",
+      "date": "2026-11-30T23:45:28.000Z",
+      "group": "sector"
+    },
     {
       "title": "Minister Champagne signs the Articles of Agreement to establish the DSRB and strengthens economic ties with Europe",
       "url": "https://www.canada.ca/en/department-finance/news/2026/11/minister-champagne-signs-the-articles-of-agreement-to-establish-the-dsrb-and-strengthens-economic-ties-with-europe.html",
@@ -100,7 +112,7 @@
       "group": "sector"
     },
     {
-      "title": "Resilience in Q3 GDP sets the stage for another Bank of Canada rate hike: economists",
+      "title": "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
       "url": "https://www.cp24.com/news/money/2026/11/30/economy-grew-22-annualized-in-q3-despite-september-decline-statcan/",
       "image": "https://www.cp24.com/resizer/v2/KI6GAURVIFAQ5F2VGNONSK2Q6Q.jpg?auth=3a7691dcec3050ebaf0fcf0ca81d3b32cc914a14de46f7d9b990f0d740284290&smart=true&width=1920&height=1080",
       "source": "CP24",
@@ -213,19 +225,14 @@
       "kept": 3
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
+    },
+    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
-    },
-    {
-      "source": "CDEV",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 0
     },
     {
       "source": "Finance Canada",
@@ -233,19 +240,24 @@
       "kept": 3
     },
     {
-      "source": "C.D. Howe Institute",
-      "fetched": 24,
-      "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 1
+      "source": "CDEV",
+      "fetched": 20,
+      "kept": 0
     },
     {
       "source": "ISED",
       "fetched": 20,
       "kept": 2
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 24,
+      "kept": 0
+    },
+    {
+      "source": "C.D. Howe Institute",
+      "fetched": 24,
+      "kept": 4
     }
   ]
 }
