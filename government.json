@@ -1,5 +1,5 @@
 {
-  "generated_at": "Nov 30, 2026, 1:41 PM ET",
+  "generated_at": "Nov 30, 2026, 2:15 PM ET",
   "date_key": "2026-11-30",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -100,6 +100,18 @@
       "group": "sector"
     },
     {
+      "title": "Resilience in Q3 GDP sets the stage for another Bank of Canada rate hike: economists",
+      "url": "https://www.cp24.com/news/money/2026/11/30/economy-grew-22-annualized-in-q3-despite-september-decline-statcan/",
+      "image": "https://www.cp24.com/resizer/v2/KI6GAURVIFAQ5F2VGNONSK2Q6Q.jpg?auth=3a7691dcec3050ebaf0fcf0ca81d3b32cc914a14de46f7d9b990f0d740284290&smart=true&width=1920&height=1080",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Nov 30",
+      "date": "2026-11-30T23:02:36.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
       "url": "https://www.cbc.ca/news/business/canada-gdp-q3-2026-9.7441555?cmp=rss",
       "image": "https://i.cbc.ca/ais/5b4f1b88-2d2e-4d1d-87da-fb09c8419520,1796049000475/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C319%2C6500%2C3656%29%3B",
@@ -158,18 +170,6 @@
       "time": "Nov 25",
       "date": "2026-11-25T14:00:26.000Z",
       "group": "policy"
-    },
-    {
-      "title": "CIMPA publishes two best practices documents to promote the well-functioning of the Canadian securities and financing markets",
-      "url": "https://www.bankofcanada.ca/2026/11/cimpa-publishes-two-best-practices-documents-to-promote-the-well-functioning-of-the-canadian-securities-and-financing-markets/",
-      "image": "https://www.bankofcanada.ca/wp-content/uploads/2018/05/4.jpg",
-      "source": "Bank of Canada",
-      "badge": "BoC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Nov 25",
-      "date": "2026-11-25T14:00:06.000Z",
-      "group": "policy"
     }
   ],
   "sources": [
@@ -218,16 +218,6 @@
       "kept": 4
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
-      "source": "ISED",
-      "fetched": 20,
-      "kept": 2
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
@@ -238,14 +228,24 @@
       "kept": 0
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 0
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
     },
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 1
+    },
+    {
+      "source": "ISED",
+      "fetched": 20,
+      "kept": 2
     }
   ]
 }
