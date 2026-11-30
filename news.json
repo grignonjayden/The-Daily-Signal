@@ -1,7 +1,7 @@
 {
-  "generated_at": "Nov 30, 2026, 5:21 AM ET",
+  "generated_at": "Nov 30, 2026, 5:25 AM ET",
   "date_key": "2026-11-30",
-  "updated_ts": 1796034116875,
+  "updated_ts": 1796034317859,
   "articles": [
     {
       "title": "What Jensen Huang tells Congress is pivotal for the AI trade. Here's what's ahead",
@@ -140,6 +140,7 @@
       "snippet": "Wall Street staged a strong comeback as the S&amp;P 500 posted its largest weekly gain in more than a year, with investors returning to battered AI stocks.",
       "image": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/wall-street-ai-stock-market-crash-2026.jpg",
       "time": "Nov 27, 9:00 PM",
+      "coverage": 2,
       "ts": 1795831210000
     }
   ],
@@ -224,12 +225,29 @@
   ],
   "ticker": [
     {
+      "time": "5:21 AM",
+      "title": "CNBC — Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates",
+      "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+      "ts": 1796034095000,
+      "snippet": "The Nasdaq Composite surged 6.7% last week.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108557499-1795526617938-108557499-17954511872026-11-23t162257z_1550746027_rc2ptoat6i37_rtrmadp_0_usa-stocks.jpg?v=1795526628&w=1920&h=1080"
+    },
+    {
       "time": "5:18 AM",
       "title": "WSJ Markets — Euro Could Stay Under Pressure After Spanish Elections",
       "url": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
       "ts": 1796033880000,
       "snippet": "The euro fell to a one week low against the dollar. ING said the euro could stay weak after Spain’s elections, adding it expected to see policies shift toward tax relief, employer incentives and greater labor market…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "5:15 AM",
+      "title": "Bloomberg — UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/uae-agrees-to-help-japan-replenish-its-depleted-crude-stockpiles",
+      "ts": 1796033710000,
+      "snippet": "The United Arab Emirates agreed to help Japan replenish depleted crude stockpiles and expand its own oil storage capacity in the country, following a similar deal between the Asian nation and Saudi Arabia.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     },
     {
@@ -306,20 +324,6 @@
       "ts": 1796031720000,
       "snippet": "Treasury yields trimmed earlier gains Monday, with long-end yields turning marginally lower.",
       "image": "https://images.wsj.net/im-32734767"
-    },
-    {
-      "time": "4:34 AM",
-      "title": "Investing.com — Why is Novartis stock sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-novartis-stock-sliding-today-93CH-5055200",
-      "ts": 1796031299000,
-      "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
-    },
-    {
-      "time": "4:30 AM",
-      "title": "Investing.com — Indonesia stocks higher at close of trade; IDX Composite Index up 1.05%",
-      "url": "https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-105-5055193",
-      "ts": 1796031003000,
-      "image": "https://content-media.investing.com/news/IndonesiaStockExchange_800x533_L_1743078574.jpg"
     }
   ]
 }
