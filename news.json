@@ -1,28 +1,8 @@
 {
-  "generated_at": "Nov 30, 2026, 4:02 PM ET",
+  "generated_at": "Nov 30, 2026, 4:05 PM ET",
   "date_key": "2026-11-30",
-  "updated_ts": 1796072522107,
+  "updated_ts": 1796072722332,
   "articles": [
-    {
-      "title": "Nasdaq rises as Tesla and Anthropic help build on last week’s tech comeback: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
-      "snippet": "Monday's trading action saw technology names continue to gain some ground following a strong week for investors.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108557486-1795449758810-gettyimages-2306507012-anotherday41812403_hs4scjlw.jpeg?v=1795449858&w=1920&h=1080",
-      "time": "Nov 30, 4:01 PM",
-      "coverage": 5,
-      "ts": 1796072484000
-    },
-    {
-      "title": "Canadian tech stocks: outlook and top picks amid market volatility",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/canadian-tech-stocks-outlook-and-top-picks-amid-market-volatility-93CH-5056663",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEC0409P_M.jpg",
-      "time": "Nov 30, 3:19 PM",
-      "coverage": 5,
-      "ts": 1796069978000
-    },
     {
       "title": "U.S. Natural Gas Futures Decline on Mild Near-Term Weather",
       "source": "WSJ Markets",
@@ -53,6 +33,26 @@
       "time": "Nov 30, 1:22 PM",
       "coverage": 3,
       "ts": 1796062920000
+    },
+    {
+      "title": "Canadian tech stocks: outlook and top picks amid market volatility",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/canadian-tech-stocks-outlook-and-top-picks-amid-market-volatility-93CH-5056663",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/LYNXMPEC0409P_M.jpg",
+      "time": "Nov 30, 3:19 PM",
+      "coverage": 4,
+      "ts": 1796069978000
+    },
+    {
+      "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "snippet": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108296706-1777015790399-gettyimages-2195904316-TFSPI_28012025-4051.jpeg?v=1777016004&w=1920&h=1080",
+      "time": "Nov 30, 10:09 AM",
+      "coverage": 3,
+      "ts": 1796051363000
     },
     {
       "title": "A SpaceX-Tesla merger would finally give Musk the control he seeks",
@@ -224,6 +224,14 @@
   ],
   "ticker": [
     {
+      "time": "4:04 PM",
+      "title": "CNBC — Nasdaq rises more than 1% Monday, but index posts back-to-back monthly losses: Live updates",
+      "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+      "ts": 1796072681000,
+      "snippet": "Monday's trading action saw technology names continue to gain some ground following a strong week for investors.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108557486-1795449758810-gettyimages-2306507012-anotherday41812403_hs4scjlw.jpeg?v=1795449858&w=1920&h=1080"
+    },
+    {
       "time": "4:01 PM",
       "title": "CNBC — Democrats slam House intelligence panel leadership's exclusion from Huang interview",
       "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
@@ -309,13 +317,6 @@
       "ts": 1796070900000,
       "snippet": "The company’s expansion is the latest move in a race among exchanges and brokerages to offer traders nonstop access to stocks.",
       "image": "https://images.wsj.net/im-54338082"
-    },
-    {
-      "time": "3:30 PM",
-      "title": "Investing.com — Exclusive-Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-      "url": "https://www.investing.com/news/stock-market-news/exclusiveoverwhelmed-cyber-firms-turn-away-hack-victims-as-aipowered-attacks-surge-5055355",
-      "ts": 1796070621000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT0VA_L.jpg"
     }
   ]
 }
