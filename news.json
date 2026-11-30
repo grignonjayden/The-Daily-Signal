@@ -1,7 +1,7 @@
 {
-  "generated_at": "Nov 30, 2026, 4:01 AM ET",
+  "generated_at": "Nov 30, 2026, 4:04 AM ET",
   "date_key": "2026-11-30",
-  "updated_ts": 1796029261761,
+  "updated_ts": 1796029471324,
   "articles": [
     {
       "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
@@ -64,16 +64,6 @@
       "ts": 1796028244000
     },
     {
-      "title": "Oil Prices Rise as Traders Assess OPEC+ Decision, Supply Outlook",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-traders-assess-opec-decision-supply-outlook-778ed06c?mod=rss_markets_main",
-      "snippet": "Oil prices rose as traders assessed OPEC+’s decision to defer key production discussions until next year, amid growing concerns over a global supply surplus.",
-      "image": "https://images.wsj.net/im-09588804",
-      "time": "Nov 30, 3:41 AM",
-      "coverage": 2,
-      "ts": 1796028060000
-    },
-    {
       "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
@@ -103,6 +93,16 @@
       "time": "Nov 30, 2:50 AM",
       "coverage": 2,
       "ts": 1796025000000
+    },
+    {
+      "title": "ArcelorMittal to Sell Majority Stake in South African Unit to State-Owned IDC",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/investing/arcelormittal-to-sell-majority-stake-in-south-african-unit-to-state-owned-idc-1468695c?mod=rss_markets_main",
+      "snippet": "The steelmaker said the transaction is intended to strengthen Arcelormittal’s South Africa’s balance sheet and preserve its long-term financial and operational sustainability.",
+      "image": "https://images.wsj.net/im-68336038",
+      "time": "Nov 30, 2:48 AM",
+      "coverage": 2,
+      "ts": 1796024880000
     },
     {
       "title": "Carl, 47, worries about funding a retirement split between Calgary and his European home country",
@@ -226,12 +226,30 @@
   ],
   "ticker": [
     {
-      "time": "3:57 AM",
-      "title": "WSJ Markets — European Energy Stocks Rise as Oil Ticks Higher, Sentiment Improves",
+      "time": "4:01 AM",
+      "title": "WSJ Markets — Spain’s Banks, Property, Data-Center Stocks to Gain From Election Results",
       "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-5-led-by-chip-stocks-27f714ce?mod=rss_markets_main",
-      "ts": 1796029020000,
-      "snippet": "European energy majors started the week higher as oil posted small gains and market sentiment improved.",
+      "ts": 1796029260000,
+      "snippet": "Banks, REITs and developers and companies linked to data centers were the main stock-market winners from Spain’s elections.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "4:00 AM",
+      "title": "Bloomberg — Louis-Vincent Gave on the New State of US-China Relations",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations-mx31f230",
+      "ts": 1796029207000,
+      "snippet": "Can policymakers revive the stock market boom?",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "4:00 AM",
+      "title": "Bloomberg — Louis Vincent-Gave on the New State of US-China Relations",
+      "url": "https://www.bloomberg.com/news/audio/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations",
+      "ts": 1796029200000,
+      "snippet": "Before Jensen Huang's reinstatement as CEO of Nvidia, the China hawks in DC were ascendant. But that no longer seems to be the case — US government officials reportedly told Nvidia's board that his “reinstatement…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     },
     {
@@ -247,6 +265,14 @@
       "url": "https://www.investing.com/news/stock-market-news/spanish-bank-stocks-climb-after-conservative-election-victory-93CH-5055145",
       "ts": 1796028244000,
       "image": "https://content-media.investing.com/news/LYNXNPEB8506G_M.jpg"
+    },
+    {
+      "time": "3:41 AM",
+      "title": "WSJ Markets — Oil Prices Rise as Traders Assess OPEC+ Decision, Supply Outlook",
+      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-traders-assess-opec-decision-supply-outlook-778ed06c?mod=rss_markets_main",
+      "ts": 1796028060000,
+      "snippet": "Oil prices rose as traders assessed OPEC+’s decision to defer key production discussions until next year, amid growing concerns over a global supply surplus.",
+      "image": "https://images.wsj.net/im-09588804"
     },
     {
       "time": "3:39 AM",
@@ -289,33 +315,6 @@
       "url": "https://www.investing.com/news/stock-market-news/why-is-aqualis-stock-sliding-today-93CH-5055127",
       "ts": 1796027525000,
       "image": "https://content-media.investing.com/news/LYNXNPEB9606Q_M.jpg"
-    },
-    {
-      "time": "3:30 AM",
-      "title": "WSJ Markets — Euro Falls as Dollar Rises, S&P Cuts France Outlook, Spain Shifts Right",
-      "url": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
-      "ts": 1796027400000,
-      "snippet": "The euro fell as the dollar strengthened. Investors were reacting to S&P revising its outlook on France to negative and a victory for right-wing parties in Spain’s general election.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "2:53 AM",
-      "title": "Bloomberg — Rheinmetall Completes First German-Made F-35 Center Fuselage",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/rheinmetall-completes-first-german-made-f-35-center-fuselage",
-      "ts": 1796025199000,
-      "snippet": "Rheinmetall AG completed its first center fuselage for an F-35A Lightning II, in a partnership with the US fighter jet’s main contractors that could serve as a blueprint for further collaboration with American firms.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "2:51 AM",
-      "title": "Bloomberg — UK Shares Climb as Global Risk Appetite Returns",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-11-30/uk-shares-climb-as-global-risk-appetite-returns",
-      "ts": 1796025100000,
-      "snippet": "Plus, Vistry says housing market has `weakened considerably’",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
