@@ -1176,6 +1176,14 @@
   .nw-pop-btns { display: flex; gap: 8px; margin-top: 16px; }
   /* Bar / line switch for the portfolio chart (Nov 30) */
   .pf-total-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+  .pf-total-tools { display: flex; align-items: center; gap: 8px; flex: none; margin-top: 6px; flex-wrap: wrap; justify-content: flex-end; }
+  .pf-total-tools .pf-view { margin-top: 0; }
+  .pf-mix-btn { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 13px 0 7px; border-radius: 999px; background: var(--surface-alt); font-size: 13px; font-weight: 700; color: var(--ink); font-family: 'Manrope', sans-serif; -webkit-tap-highlight-color: transparent; }
+  .pf-mix-btn:focus-visible { outline: 2px solid var(--ink-faint); }
+  .pf-mix-mini { width: 20px; height: 20px; border-radius: 50%; position: relative; flex: none; }
+  .pf-mix-mini::after { content: ''; position: absolute; inset: 5px; border-radius: 50%; background: var(--surface-alt); }
+  .pf-mix-pop h2 { font-size: 20px; margin: 0 40px 8px 0; }
+  .pf-mix-pop .pf-mix { margin-top: 14px; }
   .pf-view { display: inline-flex; gap: 2px; background: var(--surface-alt); border-radius: 999px; padding: 3px; flex: none; margin-top: 6px; }
   .pf-view button { all: unset; cursor: pointer; width: 34px; height: 28px; border-radius: 999px; display: flex; align-items: center; justify-content: center; color: var(--ink-faint); -webkit-tap-highlight-color: transparent; }
   .pf-view button svg { width: 17px; height: 17px; }
@@ -3348,8 +3356,9 @@ function pfDraw() {
   if (holdings.length) mainPanel.appendChild(pfWhyWidget(vals, total));
 
   if (holdings.length) {
-    // 2) Mix (donut by type)
-    const mix = widgetShell('w-span-12', 'sectors', 'var(--lavender-soft)', 'var(--lavender)', 'Your mix');
+    // 2) Mix (donut by type): now a "Your mix" button beside the chart that opens a pop-up (Nov 30)
+    const mix = el('div', { className: 'pf-mix-pop' });
+    mix.appendChild(el('h2', { text: 'Your mix' }));
     mix.appendChild(el('p', { className: 'item-summary gov-sub', text: 'Your asset allocation: how your money is split up. Diversification, spreading it across different types, can soften the ups and downs of any one of them.' }));
     const row = el('div', { className: 'pf-mix' });
     const parts = Object.keys(PF_CATS).map(k => ({ k, ...PF_CATS[k], value: vals.filter(x => x.v.cat === k).reduce((s, x) => s + x.v.value, 0) })).filter(p => p.value > 0);
@@ -3366,7 +3375,26 @@ function pfDraw() {
       legend.appendChild(li);
     });
     row.appendChild(legend); mix.appendChild(row);
-    mainPanel.appendChild(mix);
+    const parts0 = parts, row0 = sum.querySelector('.pf-total-row');
+    if (row0) {
+      const mb = el('button', { className: 'pf-mix-btn' }); mb.type = 'button'; mb.setAttribute('aria-label', 'Your mix: how your money is split up');
+      const mini = el('span', { className: 'pf-mix-mini' });
+      let acc = 0; const stops = parts0.map(p => { const a0 = acc; acc += total ? p.value / total * 100 : 0; return p.color + ' ' + a0.toFixed(1) + '% ' + acc.toFixed(1) + '%'; });
+      mini.style.background = 'conic-gradient(' + (stops.join(', ') || 'var(--line) 0 100%') + ')';
+      mb.appendChild(mini); mb.appendChild(el('span', { text: 'Your mix' }));
+      mb.onclick = () => {
+        const overlay = el('div', { className: 'info-overlay' }), box = el('div', { className: 'info-box card-pop pf-add-pop' });
+        box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'Your mix');
+        const x = el('button', { className: 'pf-pop-x', text: '×' }); x.type = 'button'; x.setAttribute('aria-label', 'Close');
+        box.appendChild(x); box.appendChild(mix); overlay.appendChild(box); document.body.appendChild(overlay);
+        const onKey = e => { if (e.key === 'Escape') shut(); };
+        const shut = () => { overlay.remove(); document.removeEventListener('keydown', onKey); };
+        x.onclick = shut; overlay.addEventListener('click', e => { if (e.target === overlay) shut(); }); document.addEventListener('keydown', onKey);
+        dbtn.addEventListener('click', shut, { once: true }); // the rundown opens in its own pop-up
+      };
+      const vs = row0.querySelector('.pf-view');
+      const grp = el('div', { className: 'pf-total-tools' }); row0.appendChild(grp); grp.appendChild(mb); if (vs) grp.appendChild(vs);
+    }
 
     // 3) Holdings
     const list = widgetShell('w-span-12', 'watch', 'var(--sky-soft)', 'var(--sky)', 'What you own', holdings.length);
