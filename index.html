@@ -1108,6 +1108,80 @@
   html.no-boxes .pf-add-pop .widget, html.no-boxes[data-theme="dark"] .pf-add-pop .widget { padding: 0; border-bottom: none; }
   html.no-boxes .info-box, html.no-boxes .pf-sug { --surface-alt: #E8E8EC; }
   html.no-boxes[data-theme="dark"] .info-box, html.no-boxes[data-theme="dark"] .pf-sug { --surface-alt: #232731; }
+  /* ---------- Sidebar navigation (Nov 30): each tab opens as its own page ---------- */
+  #tabBar { display: none !important; }
+  .side-nav { position: fixed; z-index: 900; font-family: 'Manrope', sans-serif; }
+  .sn-logo { font-weight: 800; font-size: 15px; letter-spacing: -0.02em; color: var(--ink); margin: 4px 0 16px; }
+  .sn-btn { all: unset; box-sizing: border-box; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 70px; padding: 9px 2px 8px; border-radius: 14px; color: var(--ink-soft); font-size: 10.5px; font-weight: 700; letter-spacing: -0.01em; text-align: center; white-space: nowrap; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+  .sn-btn svg { width: 20px; height: 20px; }
+  .sn-btn:hover { color: var(--ink); }
+  .sn-btn.active { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-sm); }
+  .sn-btn:focus-visible { outline: 2px solid var(--ink-faint); outline-offset: 1px; }
+  .sn-sep { width: 34px; height: 1px; background: var(--line); margin: 8px 0; flex: none; }
+  @media (min-width: 900px) {
+    body { padding-left: 86px; }
+    .side-nav { top: 0; left: 0; bottom: 0; width: 86px; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 18px 0; border-right: 1px solid var(--line); background: color-mix(in srgb, var(--bg) 85%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); overflow-y: auto; }
+    .sn-more { display: none !important; }
+  }
+  @media (max-width: 899px) {
+    body { padding-bottom: calc(74px + env(safe-area-inset-bottom)); }
+    .side-nav { left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(5, 1fr); padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); background: color-mix(in srgb, var(--surface) 92%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-top: 1px solid var(--line); }
+    .side-nav .sn-logo, .side-nav .sn-sep, .side-nav .sn-desk { display: none; }
+    .sn-btn { width: auto; font-size: 10.5px; }
+  }
+  /* "More" sheet on phones: every page as a tile */
+  .sn-sheet .info-box { max-width: 520px; }
+  .sn-sheet h2 { font-size: 18px; margin: 0 0 4px; }
+  .sn-sheet-cap { font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-faint); margin: 16px 0 8px; }
+  .sn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .sn-tile { all: unset; box-sizing: border-box; cursor: pointer; display: flex; flex-direction: column; gap: 10px; padding: 14px; border-radius: 14px; background: var(--surface-alt); color: var(--ink); font-weight: 700; font-size: 14px; -webkit-tap-highlight-color: transparent; }
+  .sn-tile svg { width: 20px; height: 20px; }
+  .sn-tile small { display: block; font-size: 11.5px; font-weight: 500; color: var(--ink-soft); margin-top: 2px; line-height: 1.35; }
+  .sn-tile.active { outline: 2px solid var(--ink); }
+  @media (max-width: 899px) { .sn-sheet { align-items: flex-end; padding: 0; } .sn-sheet .info-box { border-radius: 20px 20px 0 0; max-width: none; padding-bottom: calc(20px + env(safe-area-inset-bottom)); } }
+
+  /* ---------- Watchlist / Activity / Net worth (Module 4, Nov 30) ---------- */
+  .pg-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-bottom: 6px; }
+  .pg-big { font-family: 'Manrope', sans-serif; font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; color: var(--ink); }
+  .pg-sub { font-size: 14px; font-weight: 700; color: var(--ink-soft); margin-top: 4px; }
+  .pg-sub.up { color: var(--mint-deep); } .pg-sub.down { color: var(--pink-deep); }
+  :root[data-theme="dark"] .pg-sub.up { color: #8FB0EC; } :root[data-theme="dark"] .pg-sub.down { color: #F2A766; }
+  .pg-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+  .pg-btns .gen-btn { padding: 10px 18px; }
+  .pg-btn-alt { background: var(--surface-alt) !important; color: var(--ink) !important; box-shadow: none !important; }
+  .pg-table { border-top: 1px solid var(--line); margin-top: 8px; }
+  .pg-row { display: flex; align-items: center; gap: 12px; padding: 13px 2px; border-bottom: 1px solid var(--line); }
+  .pg-row.tap { cursor: pointer; }
+  .pg-row .pg-main { flex: 1; min-width: 0; }
+  .pg-row .pg-t { font-size: 14.5px; font-weight: 800; color: var(--ink); }
+  .pg-row .pg-s { font-size: 12.5px; font-weight: 500; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pg-row .pg-r { text-align: right; flex: none; }
+  .pg-row .pg-v { font-size: 14.5px; font-weight: 800; color: var(--ink); }
+  .pg-tag { display: inline-block; font-size: 10.5px; font-weight: 800; color: var(--ink-soft); background: var(--surface-alt); border-radius: 999px; padding: 2px 7px; margin-left: 6px; vertical-align: 1px; }
+  .pg-h { font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-faint); margin: 22px 0 0; }
+  .pg-empty { font-size: 14px; color: var(--ink-soft); font-weight: 500; line-height: 1.5; margin: 12px 0; }
+  .pg-chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 10px 0 4px; }
+  .pg-note { font-size: 11.5px; color: var(--ink-faint); font-weight: 500; margin: 12px 0 0; }
+  .wl-search { position: relative; max-width: 520px; margin: 4px 0 6px; }
+  .wl-search input { font: inherit; font-size: 16px; font-weight: 600; color: var(--ink); background: var(--surface-alt); border: 1px solid transparent; border-radius: 999px; padding: 11px 16px 11px 40px; width: 100%; box-sizing: border-box; outline: none; }
+  .wl-search input:focus { border-color: var(--ink-faint); background: var(--surface); }
+  .wl-search > svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 17px; height: 17px; color: var(--ink-faint); }
+  .wl-search .pf-sug { max-height: 320px; overflow-y: auto; }
+  .wl-spark { flex: none; width: 70px; height: 26px; }
+  @media (max-width: 520px) { .wl-spark { display: none; } .pg-big { font-size: 34px; } }
+  .act-ic { flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 800; background: var(--surface-alt); color: var(--ink-soft); }
+  .act-ic.add { background: var(--mint-soft); color: var(--mint-deep); }
+  .act-ic.remove { background: var(--pink-soft); color: var(--pink-deep); }
+  .act-ic svg { width: 15px; height: 15px; }
+  .nw-bars { margin: 18px 0 6px; display: flex; flex-direction: column; gap: 10px; }
+  .nw-bar-row { display: grid; grid-template-columns: 56px 1fr; align-items: center; gap: 10px; font-size: 12px; font-weight: 700; color: var(--ink-soft); }
+  .nw-bar { display: flex; gap: 3px; height: 14px; }
+  .nw-bar span { display: block; height: 100%; border-radius: 4px; min-width: 4px; }
+  .nw-bar.none span { background: var(--surface-alt); width: 100%; }
+  .nw-chart { width: 100%; height: 90px; display: block; margin-top: 10px; }
+  .nw-pop .pf-form { margin-top: 12px; }
+  .nw-pop .pf-msg { font-size: 13px; color: var(--pink-deep); margin: 10px 0 0; min-height: 1em; }
+  .nw-pop-btns { display: flex; gap: 8px; margin-top: 16px; }
 </style>
 <script>try{var L=new URLSearchParams(location.search).get('layout');if(L==='flow'||L==='cards')localStorage.setItem('ds-layout',L);if((L||localStorage.getItem('ds-layout'))==='flow')document.documentElement.classList.add('flow');}catch(e){}</script>
 </head>
@@ -1194,6 +1268,9 @@ function svgIcon(pathData, viewBox) {
   return svg;
 }
 const ICONS = {
+  star: 'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z',
+  wallet: 'M4 7h14a2 2 0 012 2v9a2 2 0 01-2 2H6a2 2 0 01-2-2V7zM4 7l11-3v3M16 13.5h1.5',
+  menu: 'M4 6h16M4 12h16M4 18h16',
   pulse: 'M2 12h4l2.5-7 4 14L15 9l2 3h5',
   themes: 'M4 4h16v4H4zM4 10h10v10H4zM16 10h4v10h-4z',
   sectors: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',
@@ -3293,7 +3370,7 @@ function pfDraw() {
       if (h.type !== 'cash') right.appendChild(el('div', { className: 'pf-chg ' + (v.day > 0 ? 'up' : v.day < 0 ? 'down' : ''), text: v.live || v.day ? (v.day > 0 ? '▲ ' : v.day < 0 ? '▼ ' : '') + pfSigned(v.day) + ' today' : (h.manualPrice != null ? 'your price' : 'price unavailable') }));
       top.appendChild(right);
       const del = el('button', { className: 'pf-del', text: '×' }); del.type = 'button'; del.setAttribute('aria-label', 'Remove ' + (h.sym || h.name));
-      del.onclick = () => { pfSave(pfLoad().filter(x => x.id !== h.id)); pfDraw(); };
+      del.onclick = () => { pfSave(pfLoad().filter(x => x.id !== h.id)); actLog('portfolio', 'remove', 'Removed ' + pfLabel(h), pfActSub(h), v.value || undefined); pfDraw(); };
       top.appendChild(del);
       r.appendChild(top);
       const bar = el('div', { className: 'pf-bar' }); const fill = el('span'); fill.style.width = (total ? v.value / total * 100 : 0).toFixed(1) + '%'; fill.style.background = PF_CATS[v.cat].color; bar.appendChild(fill); r.appendChild(bar);
@@ -3322,11 +3399,332 @@ function pfDraw() {
   setPageNotes(notes);
   if (holdings.length) {
     const clr = el('button', { className: 'info-btn', text: 'Clear my portfolio' }); clr.type = 'button';
-    clr.onclick = () => { if (clr.dataset.sure) { pfSave([]); pfDraw(); } else { clr.dataset.sure = '1'; clr.textContent = 'Tap again to delete everything'; } };
+    clr.onclick = () => { if (clr.dataset.sure) { actLog('portfolio', 'remove', 'Cleared portfolio', holdings.length + ' holding' + (holdings.length === 1 ? '' : 's') + ' removed'); pfSave([]); pfDraw(); } else { clr.dataset.sure = '1'; clr.textContent = 'Tap again to delete everything'; } };
     foot.appendChild(clr);
   }
   mainPanel.appendChild(foot);
 }
+// ---------- Watchlist, Activity, Net worth (Module 4, Nov 30) — saved only in this browser ----------
+const WL_KEY = 'tds-watchlist', ACT_KEY = 'tds-activity', NW_KEY = 'tds-networth';
+const lsGet = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } };
+const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage blocked */ } };
+function pfLabel(h) { return h.type === 'cash' ? (h.name || 'Cash') : h.type === 'option' ? (h.sym || '').toUpperCase() + ' ' + h.strike + (h.right === 'P' ? 'P' : 'C') : (h.sym || h.name || '').toUpperCase(); }
+
+// Activity log: everything you add, remove or change on Portfolio, Watchlist and Net worth.
+function actLoad() {
+  let a = lsGet(ACT_KEY, null);
+  if (!Array.isArray(a)) { // first visit: start the log with what's already in the portfolio
+    a = pfLoad().filter(h => /^\d{12,}$/.test(h.id || '')).map(h => ({ t: +h.id, area: 'portfolio', kind: 'add', text: 'Added ' + pfLabel(h), sub: h.acct || '' })).sort((x, y) => y.t - x.t);
+    lsSet(ACT_KEY, a);
+  }
+  return a;
+}
+function actLog(area, kind, text, sub, amount) {
+  const a = actLoad(); a.unshift({ t: Date.now(), area, kind, text, sub: sub || '', amount: amount == null ? undefined : amount });
+  lsSet(ACT_KEY, a.slice(0, 500));
+}
+function pfActSub(h) {
+  const bits = [];
+  if (h.type === 'cash') bits.push(pfMoney(h.amount || 0) + (h.rate ? ' at ' + h.rate + '%' : ''));
+  else if (h.qty) bits.push(fmtQty(h.qty) + (h.type === 'crypto' ? ' coins' : h.type === 'option' || h.type === 'future' ? ' contracts' : ' shares') + (h.cost ? ' at ' + pfMoney(h.cost, h.cur) : ''));
+  if (h.acct) bits.push(h.acct);
+  return bits.join(' · ');
+}
+
+// ----- Watchlist -----
+const wlLoad = () => lsGet(WL_KEY, []);
+const wlSave = l => lsSet(WL_KEY, l);
+const WL_POPULAR = [['RY', 'TSX'], ['TD', 'TSX'], ['SHOP', 'TSX'], ['ENB', 'TSX'], ['XEQT', 'TSX'], ['VFV', 'TSX'], ['AAPL', 'US'], ['NVDA', 'US'], ['c:bitcoin'], ['c:ethereum']];
+function wlInfo(it) { // live price for one watchlist item
+  if (it.kind === 'c') { const c = PF.coins && PF.coins.find(x => x.id === it.cgId); return c ? { p: c.current_price, cur: 'CAD', pct: c.price_change_percentage_24h || 0, live: true } : null; }
+  const q = PF.quotes && (PF.quotes.quotes || []).find(x => x.s === it.s && x.x === it.x);
+  return q ? { p: q.p, cur: q.c, pct: q.pc ? (q.p - q.pc) / q.pc * 100 : 0, live: !q.stale } : null;
+}
+function wlHas(it) { return wlLoad().some(w => w.kind === it.kind && (it.kind === 'c' ? w.cgId === it.cgId : w.s === it.s && w.x === it.x)); }
+function wlAdd(it) {
+  if (wlHas(it)) return;
+  it.id = Date.now() + ''; wlSave(wlLoad().concat(it));
+  actLog('watchlist', 'add', 'Started watching ' + it.s, it.n || '');
+}
+function wlFromQuote(q) { return { kind: 'q', s: q.s, x: q.x, n: pfNice(q.n || '') }; }
+function wlFromCoin(c) { return { kind: 'c', s: c.symbol.toUpperCase(), cgId: c.id, n: c.name }; }
+function wlSpark(it, up) {
+  const r = it.kind === 'q' && PF.hist && PF.hist.s[it.x + ':' + it.s] ? PF.hist.s[it.x + ':' + it.s].r : null;
+  if (!r || r.length < 6) return null;
+  const pts = [1]; r.slice(-13).forEach(x => pts.push(pts[pts.length - 1] * (1 + x)));
+  const mn = Math.min(...pts), mx = Math.max(...pts), W = 70, H = 26;
+  const svg = pfSvg(W, H); svg.setAttribute('class', 'wl-spark'); svg.setAttribute('aria-hidden', 'true');
+  pfS(svg, 'polyline', { points: pts.map((v, i) => (i / (pts.length - 1) * W).toFixed(1) + ',' + (H - 2 - (mx > mn ? (v - mn) / (mx - mn) : 0.5) * (H - 4)).toFixed(1)).join(' '), fill: 'none', stroke: pts[pts.length - 1] >= 1 ? '#2F63D6' : '#D9722C', 'stroke-width': 1.6, 'stroke-linejoin': 'round' });
+  return svg;
+}
+let WL_SORT = 'added';
+async function renderWatchlist() {
+  dateline.textContent = 'Watchlist · keep an eye on things you don’t own (yet)';
+  mainPanel.innerHTML = '';
+  const w = el('div', { className: 'widget w-span-12' }); w.appendChild(el('p', { className: 'item-summary', text: 'Loading prices…' })); mainPanel.appendChild(w);
+  await Promise.all([pfLoadQuotes(), pfLoadCoins(), pfLoadHistory()]);
+  if (activeTab !== 'watchlist') return;
+  wlDraw();
+  clearInterval(PF.wlTimer);
+  PF.wlTimer = setInterval(async () => {
+    if (activeTab !== 'watchlist') { clearInterval(PF.wlTimer); return; }
+    if (document.activeElement && document.activeElement.closest && document.activeElement.closest('.wl-search')) return;
+    await Promise.all([pfLoadQuotes(), pfLoadCoins()]); if (activeTab === 'watchlist') wlDraw();
+  }, 60e3);
+}
+function wlDraw() {
+  mainPanel.innerHTML = '';
+  const list = wlLoad(), owned = pfLoad();
+  const card = widgetShell('w-span-12', 'star', 'var(--pink-soft)', 'var(--pink-deep)', 'Watchlist', list.length || undefined);
+  // Search bar: type a name or symbol, tap to add
+  const sb = el('div', { className: 'wl-search' }); sb.appendChild(svgIcon(ICONS.watch));
+  const inp = el('input'); inp.type = 'search'; inp.placeholder = 'Search name or symbol'; inp.setAttribute('aria-label', 'Search name or symbol to watch'); inp.autocomplete = 'off';
+  const sug = el('div', { className: 'pf-sug' }); sb.appendChild(inp); sb.appendChild(sug);
+  inp.oninput = () => {
+    const v = inp.value.trim(), V = v.toUpperCase(), lv = v.toLowerCase(); sug.innerHTML = '';
+    if (!v) return;
+    const qs = ((PF.quotes && PF.quotes.quotes) || []).filter(q => q.t !== 'i' && (q.s.startsWith(V) || (q.n || '').toLowerCase().includes(lv)))
+      .sort((a, b) => (b.s === V) - (a.s === V) || (b.s.startsWith(V)) - (a.s.startsWith(V)) || (a.x === 'TSX' ? -1 : 0) - (b.x === 'TSX' ? -1 : 0)).slice(0, 7).map(q => [wlFromQuote(q), q.x === 'FUT' ? 'Futures' : q.x === 'TSX' ? 'TSX' : 'U.S.', pfMoney(q.p, q.c)]);
+    const cs = (PF.coins || []).filter(c => c.symbol.toUpperCase().startsWith(V) || c.name.toLowerCase().includes(lv)).slice(0, 3).map(c => [wlFromCoin(c), 'Crypto', pfMoney(c.current_price)]);
+    const rows = qs.concat(cs);
+    if (!rows.length) { sug.appendChild(el('div', { className: 'pf-sug-item', text: 'Nothing found for “' + v + '”' })); return; }
+    rows.forEach(([it, where, price]) => {
+      const b = el('button', { className: 'pf-sug-item' }); b.type = 'button';
+      const l = el('span'); l.appendChild(el('b', { text: it.s + ' ' })); l.appendChild(el('span', { text: (it.n || '') + ' · ' + where })); b.appendChild(l);
+      b.appendChild(el('span', { className: 'pf-sug-price', text: wlHas(it) ? '✓ Watching' : price }));
+      b.onclick = () => { wlAdd(it); wlDraw(); };
+      sug.appendChild(b);
+    });
+  };
+  card.appendChild(sb);
+  if (!list.length) {
+    card.appendChild(el('p', { className: 'pg-empty', text: 'Nothing on your watchlist yet. Search above, or tap a popular pick to start:' }));
+    const chips = el('div', { className: 'pg-chips' });
+    WL_POPULAR.forEach(([s, x]) => {
+      let it = null;
+      if (s.startsWith('c:')) { const c = (PF.coins || []).find(c => c.id === s.slice(2)); if (c) it = wlFromCoin(c); }
+      else { const q = ((PF.quotes && PF.quotes.quotes) || []).find(q => q.s === s && q.x === x); if (q) it = wlFromQuote(q); }
+      if (!it) return;
+      const c = el('button', { className: 'chip', text: '+ ' + it.s }); c.type = 'button'; c.title = it.n;
+      c.onclick = () => { wlAdd(it); wlDraw(); }; chips.appendChild(c);
+    });
+    card.appendChild(chips);
+  } else {
+    const sorts = el('div', { className: 'pg-chips' });
+    [['added', 'Order added'], ['up', 'Biggest gains'], ['down', 'Biggest drops']].forEach(([k, t]) => {
+      const c = el('button', { className: 'chip' + (WL_SORT === k ? ' active' : ''), text: t }); c.type = 'button'; c.onclick = () => { WL_SORT = k; wlDraw(); }; sorts.appendChild(c);
+    });
+    card.appendChild(sorts);
+    const rows = list.map(it => ({ it, i: wlInfo(it) }));
+    if (WL_SORT !== 'added') rows.sort((a, b) => ((b.i ? b.i.pct : -999) - (a.i ? a.i.pct : -999)) * (WL_SORT === 'up' ? 1 : -1));
+    const tbl = el('div', { className: 'pg-table' });
+    rows.forEach(({ it, i }) => {
+      const r = el('div', { className: 'pg-row' });
+      const m = el('div', { className: 'pg-main' });
+      const t = el('div', { className: 'pg-t', text: it.s });
+      const own = owned.some(h => it.kind === 'c' ? h.cgId === it.cgId : (h.sym || '').toUpperCase() === it.s && h.x === it.x);
+      if (own) t.appendChild(el('span', { className: 'pg-tag', text: 'You own this' }));
+      m.appendChild(t); m.appendChild(el('div', { className: 'pg-s', text: (it.n || '') + (it.kind === 'c' ? ' · Crypto' : it.x === 'TSX' ? ' · TSX' : it.x === 'US' ? ' · U.S.' : '') }));
+      r.appendChild(m);
+      const sp = wlSpark(it); if (sp) r.appendChild(sp);
+      const rt = el('div', { className: 'pg-r' });
+      rt.appendChild(el('div', { className: 'pg-v', text: i ? pfMoney(i.p, i.cur) : '—' }));
+      if (i) rt.appendChild(el('span', { className: 'delta-pill ' + (i.pct > 0.005 ? 'up' : i.pct < -0.005 ? 'down' : 'flat'), text: pfPct(i.pct) + ' today' }));
+      r.appendChild(rt);
+      const del = el('button', { className: 'pf-del', text: '×' }); del.type = 'button'; del.setAttribute('aria-label', 'Stop watching ' + it.s);
+      del.onclick = () => { wlSave(wlLoad().filter(w => w.id !== it.id)); actLog('watchlist', 'remove', 'Stopped watching ' + it.s, it.n || ''); wlDraw(); };
+      r.appendChild(del);
+      tbl.appendChild(r);
+    });
+    card.appendChild(tbl);
+    const q = PF.quotes;
+    card.appendChild(el('p', { className: 'pg-note', text: 'Lines show the past 3 months where history is available · stocks & ETFs from Yahoo Finance' + (q ? ', updated ' + q.generated_at : '') + ' (delayed) · crypto live from CoinGecko in C$' }));
+  }
+  mainPanel.appendChild(card);
+  const foot = el('div', { className: 'pf-foot' });
+  foot.appendChild(el('p', { text: 'Your watchlist is saved only in this browser on this device. Watching something is not a recommendation to buy it.' }));
+  setPageNotes(foot);
+}
+
+// ----- Activity -----
+let ACT_FILTER = 'all';
+function renderActivity() {
+  dateline.textContent = 'Activity · everything you’ve added, removed or changed';
+  mainPanel.innerHTML = '';
+  const all = actLoad();
+  const card = widgetShell('w-span-12', 'history', 'var(--sky-soft)', 'var(--sky)', 'Activity', all.length || undefined);
+  const chips = el('div', { className: 'pg-chips' });
+  [['all', 'All'], ['portfolio', 'Portfolio'], ['watchlist', 'Watchlist'], ['networth', 'Net worth']].forEach(([k, t]) => {
+    const c = el('button', { className: 'chip' + (ACT_FILTER === k ? ' active' : ''), text: t }); c.type = 'button'; c.onclick = () => { ACT_FILTER = k; renderActivity(); }; chips.appendChild(c);
+  });
+  card.appendChild(chips);
+  const items = all.filter(a => ACT_FILTER === 'all' || a.area === ACT_FILTER);
+  if (!items.length) {
+    card.appendChild(el('p', { className: 'pg-empty', text: all.length ? 'Nothing here for this filter yet.' : 'Nothing yet. When you add or remove investments, watchlist picks or net worth items, they show up here with the date and time.' }));
+    const go = el('button', { className: 'info-btn', text: 'Go to Portfolio' }); go.type = 'button'; go.onclick = () => switchTab('portfolio'); card.appendChild(go);
+  } else {
+    const dayName = t => { const d = new Date(t), n = new Date(); const k = x => x.toDateString(); const y = new Date(n); y.setDate(n.getDate() - 1);
+      return k(d) === k(n) ? 'Today' : k(d) === k(y) ? 'Yesterday' : d.toLocaleDateString('en-CA', { weekday: 'short', month: 'short', day: 'numeric', year: d.getFullYear() === n.getFullYear() ? undefined : 'numeric' }); };
+    const areaName = { portfolio: 'Portfolio', watchlist: 'Watchlist', networth: 'Net worth' };
+    let last = '', tbl = null;
+    items.forEach(a => {
+      const dn = dayName(a.t);
+      if (dn !== last) { card.appendChild(el('div', { className: 'pg-h', text: dn })); tbl = el('div', { className: 'pg-table' }); card.appendChild(tbl); last = dn; }
+      const r = el('div', { className: 'pg-row' });
+      const ic = el('div', { className: 'act-ic ' + (a.kind === 'add' ? 'add' : a.kind === 'remove' ? 'remove' : '') });
+      ic.appendChild(svgIcon(ICONS[a.area === 'watchlist' ? 'star' : a.area === 'networth' ? 'wallet' : 'pie']));
+      r.appendChild(ic);
+      const m = el('div', { className: 'pg-main' });
+      m.appendChild(el('div', { className: 'pg-t', text: a.text }));
+      m.appendChild(el('div', { className: 'pg-s', text: [new Date(a.t).toLocaleTimeString('en-CA', { hour: 'numeric', minute: '2-digit' }), areaName[a.area], a.sub].filter(Boolean).join(' · ') }));
+      r.appendChild(m);
+      if (a.amount != null) { const rt = el('div', { className: 'pg-r' }); rt.appendChild(el('div', { className: 'pg-v', text: pfMoney(a.amount) })); r.appendChild(rt); }
+      tbl.appendChild(r);
+    });
+  }
+  mainPanel.appendChild(card);
+  const foot = el('div', { className: 'pf-foot' });
+  foot.appendChild(el('p', { text: 'Your activity is saved only in this browser on this device. It tracks what you enter on TDS, not real trades.' }));
+  if (all.length) {
+    const clr = el('button', { className: 'info-btn', text: 'Clear activity' }); clr.type = 'button';
+    clr.onclick = () => { if (clr.dataset.sure) { lsSet(ACT_KEY, []); renderActivity(); } else { clr.dataset.sure = '1'; clr.textContent = 'Tap again to clear all activity'; } };
+    mainPanel.appendChild(el('div', { className: 'pf-foot' })).appendChild(clr);
+  }
+  setPageNotes(foot);
+}
+
+// ----- Net worth: TDS portfolio + things you add yourself (assets minus debts) -----
+const NW_TYPES = {
+  asset: [['chequing', 'Chequing'], ['savings', 'Savings'], ['home', 'Home'], ['vehicle', 'Vehicle'], ['otherA', 'Other asset']],
+  debt: [['card', 'Credit card'], ['loc', 'Line of credit'], ['carloan', 'Car loan'], ['student', 'Student loan'], ['mortgage', 'Mortgage'], ['otherD', 'Other debt']]
+};
+const NW_COLORS = { asset: ['#1C2E52', '#2F63D6', '#5A86E0', '#8FB0EC', '#0F8B8D', '#4B2E6B'], debt: ['#D9722C', '#A6591F', '#F2A766', '#C0392B', '#E8B38A', '#8E909A'] };
+const nwLoad = () => { const d = lsGet(NW_KEY, {}); return { items: Array.isArray(d.items) ? d.items : [], snaps: d.snaps && typeof d.snaps === 'object' ? d.snaps : {} }; };
+const nwSave = d => lsSet(NW_KEY, d);
+const nwTypeName = (side, k) => ((NW_TYPES[side].find(t => t[0] === k) || [])[1]) || (side === 'asset' ? 'Asset' : 'Debt');
+async function renderNetWorth() {
+  dateline.textContent = 'Net worth · what you own minus what you owe';
+  mainPanel.innerHTML = '';
+  const w = el('div', { className: 'widget w-span-12' }); w.appendChild(el('p', { className: 'item-summary', text: 'Loading prices…' })); mainPanel.appendChild(w);
+  if (pfLoad().length) await Promise.all([pfLoadQuotes(), pfLoadCoins()]);
+  if (activeTab === 'networth') nwDraw();
+}
+function nwDraw() {
+  mainPanel.innerHTML = '';
+  const d = nwLoad(), fx = pfFx(), holdings = pfLoad();
+  const pfTotal = holdings.reduce((s, h) => s + pfValue(h, fx).value, 0);
+  const assets = d.items.filter(i => i.side === 'asset'), debts = d.items.filter(i => i.side === 'debt');
+  const aTot = assets.reduce((s, i) => s + i.amount, 0) + Math.max(0, pfTotal), dTot = debts.reduce((s, i) => s + i.amount, 0);
+  const net = aTot - dTot, today = todayKey();
+  if (holdings.length || d.items.length) { d.snaps[today] = Math.round(net * 100) / 100; const ks = Object.keys(d.snaps).sort(); ks.slice(0, Math.max(0, ks.length - 400)).forEach(k => delete d.snaps[k]); nwSave(d); }
+
+  const card = widgetShell('w-span-12', 'wallet', 'var(--mint-soft)', 'var(--mint-deep)', 'Net worth');
+  const top = el('div', { className: 'pg-top' });
+  const left = el('div');
+  left.appendChild(el('div', { className: 'pg-big', text: (net < 0 ? '−' : '') + pfMoney(Math.abs(net)) }));
+  const keys = Object.keys(d.snaps).sort(), past = keys.filter(k => k < today);
+  const ref = past.length ? past.filter(k => k >= new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10))[0] || past[past.length - 1] : null;
+  if (ref) { const ch = net - d.snaps[ref]; left.appendChild(el('div', { className: 'pg-sub ' + (ch > 0 ? 'up' : ch < 0 ? 'down' : ''), text: (ch > 0 ? '▲ ' : ch < 0 ? '▼ ' : '') + pfSigned(ch) + ' since ' + new Date(ref + 'T12:00:00').toLocaleDateString('en-CA', { month: 'short', day: 'numeric' }) })); }
+  else left.appendChild(el('div', { className: 'pg-sub', text: 'Assets ' + pfMoney(aTot) + ' · Debts ' + pfMoney(dTot) }));
+  top.appendChild(left);
+  const btns = el('div', { className: 'pg-btns' });
+  const ba = el('button', { className: 'gen-btn', text: '+ Add asset' }); ba.type = 'button'; ba.onclick = () => nwModal('asset');
+  const bd = el('button', { className: 'gen-btn pg-btn-alt', text: '+ Add debt' }); bd.type = 'button'; bd.onclick = () => nwModal('debt');
+  btns.appendChild(ba); btns.appendChild(bd); top.appendChild(btns);
+  card.appendChild(top);
+
+  // Two bars: assets and debts on the same scale, one segment per item
+  const scale = Math.max(aTot, dTot) || 1;
+  const bars = el('div', { className: 'nw-bars' });
+  const pfRow = pfTotal > 0 ? [{ name: 'TDS portfolio', amount: pfTotal }] : [];
+  [['Assets', pfRow.concat(assets), 'asset', aTot], ['Debts', debts, 'debt', dTot]].forEach(([lbl, arr, side, tot]) => {
+    const row = el('div', { className: 'nw-bar-row' }); row.appendChild(el('span', { text: lbl }));
+    const bar = el('div', { className: 'nw-bar' + (tot ? '' : ' none') });
+    bar.style.width = tot ? Math.max(2, tot / scale * 100) + '%' : '100%';
+    if (!tot) bar.appendChild(el('span'));
+    arr.forEach((it, i) => { const s = el('span'); s.style.flex = String(it.amount); s.style.background = NW_COLORS[side][i % 6]; s.title = it.name + ' · ' + pfMoney(it.amount); bar.appendChild(s); });
+    row.appendChild(bar); bars.appendChild(row);
+  });
+  card.appendChild(bars);
+
+  // Over time (one point per day you open this page)
+  if (keys.length >= 2) {
+    const W = 600, H = 90, vs = keys.map(k => d.snaps[k]), mn = Math.min(...vs), mx = Math.max(...vs);
+    const svg = pfSvg(W, H); svg.setAttribute('class', 'nw-chart'); svg.setAttribute('preserveAspectRatio', 'none'); svg.setAttribute('aria-label', 'Net worth over time');
+    pfS(svg, 'polyline', { points: vs.map((v, i) => (i / (vs.length - 1) * W).toFixed(1) + ',' + (H - 6 - (mx > mn ? (v - mn) / (mx - mn) : 0.5) * (H - 12)).toFixed(1)).join(' '), fill: 'none', stroke: '#2F63D6', 'stroke-width': 2, 'vector-effect': 'non-scaling-stroke', 'stroke-linejoin': 'round' });
+    card.appendChild(svg);
+    card.appendChild(el('p', { className: 'pg-note', text: 'Saved once a day when you open this page · since ' + new Date(keys[0] + 'T12:00:00').toLocaleDateString('en-CA', { month: 'short', day: 'numeric', year: 'numeric' }) }));
+  }
+
+  const table = (title, side, rows, extra) => {
+    card.appendChild(el('div', { className: 'pg-h', text: title + ' · ' + pfMoney(side === 'asset' ? aTot : dTot) }));
+    const tbl = el('div', { className: 'pg-table' });
+    if (extra) tbl.appendChild(extra);
+    rows.forEach((it, i) => {
+      const r = el('div', { className: 'pg-row tap' }); r.tabIndex = 0; r.setAttribute('role', 'button'); r.setAttribute('aria-label', 'Edit ' + it.name);
+      const dot = el('span', { className: 'pf-dot' }); dot.style.background = NW_COLORS[side][(i + (side === 'asset' && pfTotal > 0 ? 1 : 0)) % 6]; r.appendChild(dot);
+      const m = el('div', { className: 'pg-main' }); m.appendChild(el('div', { className: 'pg-t', text: it.name })); m.appendChild(el('div', { className: 'pg-s', text: nwTypeName(side, it.type) + ' · tap to edit' })); r.appendChild(m);
+      const rt = el('div', { className: 'pg-r' }); rt.appendChild(el('div', { className: 'pg-v', text: (side === 'debt' ? '−' : '') + pfMoney(it.amount) })); r.appendChild(rt);
+      r.onclick = () => nwModal(side, it); r.onkeydown = e => { if (e.key === 'Enter') nwModal(side, it); };
+      tbl.appendChild(r);
+    });
+    if (!rows.length && !extra) tbl.appendChild(el('p', { className: 'pg-empty', text: side === 'asset' ? 'Add chequing, savings, a car or a home.' : 'No debts added. Add a credit card balance, student loan or car loan if you have one.' }));
+    card.appendChild(tbl);
+  };
+  let pfLine = null;
+  if (holdings.length) {
+    pfLine = el('div', { className: 'pg-row tap' }); pfLine.tabIndex = 0; pfLine.setAttribute('role', 'button');
+    const dot = el('span', { className: 'pf-dot' }); dot.style.background = NW_COLORS.asset[0]; pfLine.appendChild(dot);
+    const m = el('div', { className: 'pg-main' }); const t = el('div', { className: 'pg-t', text: 'TDS portfolio' }); t.appendChild(el('span', { className: 'pg-tag', text: 'Live' })); m.appendChild(t);
+    m.appendChild(el('div', { className: 'pg-s', text: holdings.length + ' holding' + (holdings.length === 1 ? '' : 's') + ' · updates with prices · tap to open' })); pfLine.appendChild(m);
+    const rt = el('div', { className: 'pg-r' }); rt.appendChild(el('div', { className: 'pg-v', text: pfMoney(pfTotal) })); pfLine.appendChild(rt);
+    pfLine.onclick = () => switchTab('portfolio'); pfLine.onkeydown = e => { if (e.key === 'Enter') switchTab('portfolio'); };
+  }
+  table('Assets', 'asset', assets, pfLine);
+  table('Debts', 'debt', debts);
+  if (!holdings.length) { const go = el('button', { className: 'info-btn', text: 'Add investments on Portfolio' }); go.type = 'button'; go.style.marginTop = '14px'; go.onclick = () => switchTab('portfolio'); card.appendChild(go); }
+  mainPanel.appendChild(card);
+  const foot = el('div', { className: 'pf-foot' });
+  foot.appendChild(el('p', { text: 'Net worth = everything you own minus everything you owe. Amounts other than your TDS portfolio are what you type in; update them now and then. Saved only in this browser on this device.' }));
+  setPageNotes(foot);
+}
+function nwModal(side, item) {
+  const old = document.querySelector('.nw-overlay'); if (old) old.remove();
+  const overlay = el('div', { className: 'info-overlay nw-overlay' });
+  const box = el('div', { className: 'info-box card-pop pf-add-pop pf-add nw-pop' });
+  box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true');
+  const x = el('button', { className: 'pf-pop-x', text: '×' }); x.type = 'button'; x.setAttribute('aria-label', 'Close'); box.appendChild(x);
+  box.appendChild(el('h2', { text: (item ? 'Edit ' : 'Add ') + (side === 'asset' ? 'an asset' : 'a debt') }));
+  let type = item ? item.type : NW_TYPES[side][0][0];
+  const pills = el('div', { className: 'pg-chips pf-pills' });
+  const drawPills = () => { pills.innerHTML = ''; NW_TYPES[side].forEach(([k, t]) => { const c = el('button', { className: 'chip' + (type === k ? ' active' : ''), text: t }); c.type = 'button'; c.onclick = () => { const auto = !name.value || name.value === nwTypeName(side, type); type = k; if (auto) name.value = t; drawPills(); }; pills.appendChild(c); }); };
+  const form = el('div', { className: 'pf-form' });
+  const f1 = el('label', { className: 'pf-field', text: 'Name' }); const name = el('input'); name.value = item ? item.name : nwTypeName(side, type); name.maxLength = 40; f1.appendChild(name);
+  const f2 = el('label', { className: 'pf-field', text: side === 'asset' ? 'What it’s worth (C$)' : 'What you owe (C$)' }); const amt = el('input'); amt.type = 'number'; amt.inputMode = 'decimal'; amt.min = '0'; amt.step = '0.01'; amt.placeholder = '0.00'; if (item) amt.value = item.amount; f2.appendChild(amt);
+  form.appendChild(f1); form.appendChild(f2);
+  drawPills(); box.appendChild(pills); box.appendChild(form);
+  const msg = el('p', { className: 'pf-msg' }); box.appendChild(msg);
+  const bt = el('div', { className: 'nw-pop-btns' });
+  const save = el('button', { className: 'gen-btn', text: item ? 'Save' : 'Add' }); save.type = 'button';
+  bt.appendChild(save);
+  if (item) { const del = el('button', { className: 'gen-btn pg-btn-alt', text: 'Delete' }); del.type = 'button'; bt.appendChild(del);
+    del.onclick = () => { const d = nwLoad(); d.items = d.items.filter(i => i.id !== item.id); nwSave(d); actLog('networth', 'remove', 'Removed ' + item.name, nwTypeName(side, item.type), item.amount); shut(); nwDraw(); }; }
+  box.appendChild(bt);
+  save.onclick = () => {
+    const a = parseFloat(amt.value); if (!(a >= 0) || amt.value === '') { msg.textContent = 'Enter an amount.'; amt.focus(); return; }
+    const nm = name.value.trim() || nwTypeName(side, type), d = nwLoad();
+    if (item) { const it = d.items.find(i => i.id === item.id); if (it) { const was = it.amount; Object.assign(it, { name: nm, type, amount: a }); actLog('networth', 'edit', 'Updated ' + nm, was !== a ? pfMoney(was) + ' → ' + pfMoney(a) : nwTypeName(side, type), a); } }
+    else { d.items.push({ id: Date.now() + '', side, type, name: nm, amount: a }); actLog('networth', 'add', 'Added ' + nm, (side === 'debt' ? 'Debt · ' : 'Asset · ') + nwTypeName(side, type), a); }
+    nwSave(d); shut(); nwDraw();
+  };
+  overlay.appendChild(box); document.body.appendChild(overlay);
+  const onKey = e => { if (e.key === 'Escape') shut(); else if (e.key === 'Enter' && e.target.tagName === 'INPUT') save.click(); };
+  const shut = () => { overlay.remove(); document.removeEventListener('keydown', onKey); };
+  x.onclick = shut; overlay.addEventListener('click', e => { if (e.target === overlay) shut(); });
+  document.addEventListener('keydown', onKey);
+  if (matchMedia('(hover: hover)').matches) (item ? amt : amt).focus();
+}
+
 // ---------- Insights tab: risk & reward + news that could reach your portfolio (same holdings, own tab) ----------
 async function renderInsights() {
   dateline.textContent = 'Insights · risk and reward for what you own';
@@ -4116,6 +4514,7 @@ function pfAddModal(type) {
 }
 function pfAdded(h) {
   pfSave(pfLoad().concat(h));
+  try { actLog('portfolio', 'add', 'Added ' + pfLabel(h), pfActSub(h), pfValue(h, pfFx()).value || undefined); } catch (e) { /* log is optional */ }
   const o = document.querySelector('.pf-add-overlay'); if (o) o.remove();
   PF.lastAdded = h.sym || h.name || 'it'; pfDraw();
 }
@@ -4391,6 +4790,9 @@ const TAB_CONFIG = {
   canada: { label: 'Canada', icon: 'maple', color: '#D52B1E', data: TODAYS_CANADA, render: renderCanada },
   government: { label: 'Industry Moves from Ottawa', icon: 'parliament', color: '#7B4FB8', data: TODAYS_GOV, render: (d, k) => TAB_CONFIG.news.render(TAB_CONFIG.news.data, k), hidden: true }, // shown inside News
   portfolio: { label: 'Portfolio', icon: 'pie', color: '#7B4FB8', data: {}, render: renderPortfolio, isStatic: true },
+  watchlist: { label: 'Watchlist', icon: 'star', color: '#D9722C', data: {}, render: renderWatchlist, isStatic: true },
+  activity: { label: 'Activity', icon: 'history', color: '#5A5D68', data: {}, render: renderActivity, isStatic: true },
+  networth: { label: 'Net worth', icon: 'wallet', color: '#1C2E52', data: {}, render: renderNetWorth, isStatic: true },
   insights: { label: 'Insights', icon: 'shield', color: '#7B4FB8', data: {}, render: renderInsights, isStatic: true },
   mynews: { label: 'My News', icon: 'newspaper', color: '#2F63D6', data: {}, render: renderMyNews, isStatic: true },
   why: { label: 'Why TDS', icon: 'lightbulb', color: '#0F8B8D', data: {}, render: renderWhy, isStatic: true, inHeader: true } // button beside the title, not in the tab row
@@ -4407,22 +4809,67 @@ function renderTabBar() {
     if (!wt.firstChild || wt.firstChild.nodeType === 3) { const ic = svgIcon(ICONS.lightbulb); ic.style.color = TAB_CONFIG.why.color; wt.prepend(ic); }
     wt.onclick = () => switchTab(activeTab === 'why' ? 'markets' : 'why');
   }
-  Object.keys(TAB_CONFIG).forEach(key => {
-    const cfg = TAB_CONFIG[key];
-    if (cfg.hidden || cfg.inHeader) return;
-    const btn = el('button', { className: 'tab-btn' + (key === activeTab ? ' active' : '') });
-    const ic = svgIcon(ICONS[cfg.icon]);
-    if (cfg.color) ic.style.color = cfg.color; // coloured tab icon
-    btn.appendChild(ic);
-    btn.appendChild(document.createTextNode(cfg.label));
-    btn.onclick = () => switchTab(key);
-    bar.appendChild(btn);
+  renderSideNav();
+}
+// Sidebar (desktop) / bottom bar (phone): each button opens that tab as its own page (Nov 30).
+const NAV_GROUPS = [['Briefing', ['markets', 'crypto', 'news', 'canada']], ['You', ['portfolio', 'watchlist', 'activity', 'networth', 'insights', 'mynews']]];
+const NAV_PHONE = ['markets', 'crypto', 'news', 'portfolio'];
+const NAV_DESC = { markets: 'Stocks, indexes and sectors today', crypto: 'Coins and crypto themes', news: 'Headlines, Ottawa and policy', canada: 'Daily Canadian numbers',
+  portfolio: 'What you own, in plain numbers', watchlist: 'Things you’re keeping an eye on', activity: 'What you added or changed', networth: 'Own minus owe',
+  insights: 'Risk and reward for your mix', mynews: 'Stories that could reach you' };
+function navBtn(key, cls) {
+  const cfg = TAB_CONFIG[key];
+  const b = el('button', { className: 'sn-btn' + (cls ? ' ' + cls : '') + (key === activeTab ? ' active' : '') }); b.type = 'button';
+  b.appendChild(svgIcon(ICONS[cfg.icon])); b.appendChild(el('span', { text: cfg.label }));
+  b.title = cfg.label + ' · ' + (NAV_DESC[key] || '');
+  if (key === activeTab) b.setAttribute('aria-current', 'page');
+  b.onclick = () => switchTab(key);
+  return b;
+}
+function renderSideNav() {
+  let nav = document.getElementById('sideNav');
+  if (!nav) { nav = document.createElement('nav'); nav.id = 'sideNav'; nav.className = 'side-nav'; nav.setAttribute('aria-label', 'Pages'); document.body.appendChild(nav); }
+  nav.innerHTML = '';
+  nav.appendChild(el('div', { className: 'sn-logo', text: 'TDS' }));
+  NAV_GROUPS.forEach(([, keys], gi) => {
+    if (gi) nav.appendChild(el('div', { className: 'sn-sep' }));
+    keys.forEach(k => nav.appendChild(navBtn(k, NAV_PHONE.includes(k) ? '' : 'sn-desk')));
   });
+  const inMore = !NAV_PHONE.includes(activeTab) && activeTab !== 'why';
+  const more = el('button', { className: 'sn-btn sn-more' + (inMore ? ' active' : '') }); more.type = 'button';
+  more.appendChild(svgIcon(ICONS.menu)); more.appendChild(el('span', { text: inMore ? TAB_CONFIG[activeTab].label : 'More' }));
+  more.setAttribute('aria-label', 'More pages'); more.onclick = openNavSheet;
+  nav.appendChild(more);
+}
+function openNavSheet() {
+  const overlay = el('div', { className: 'info-overlay sn-sheet' });
+  const box = el('div', { className: 'info-box card-pop' }); box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'All pages');
+  box.appendChild(el('h2', { text: 'All pages' }));
+  NAV_GROUPS.forEach(([cap, keys]) => {
+    box.appendChild(el('div', { className: 'sn-sheet-cap', text: cap }));
+    const g = el('div', { className: 'sn-grid' });
+    keys.forEach(k => {
+      const t = el('button', { className: 'sn-tile' + (k === activeTab ? ' active' : '') }); t.type = 'button';
+      const ic = svgIcon(ICONS[TAB_CONFIG[k].icon]); ic.style.color = TAB_CONFIG[k].color; t.appendChild(ic);
+      const txt = el('span', { text: TAB_CONFIG[k].label }); txt.appendChild(el('small', { text: NAV_DESC[k] })); t.appendChild(txt);
+      t.onclick = () => { shut(); switchTab(k); };
+      g.appendChild(t);
+    });
+    box.appendChild(g);
+  });
+  overlay.appendChild(box); document.body.appendChild(overlay);
+  const onKey = e => { if (e.key === 'Escape') shut(); };
+  const shut = () => { overlay.remove(); document.removeEventListener('keydown', onKey); };
+  overlay.addEventListener('click', e => { if (e.target === overlay) shut(); });
+  document.addEventListener('keydown', onKey);
 }
 
-async function switchTab(key) {
+async function switchTab(key, fromHistory) {
+  if (!TAB_CONFIG[key] || TAB_CONFIG[key].hidden) key = 'markets';
   if (key === activeTab) return;
   activeTab = key;
+  if (!fromHistory) { try { history.pushState({ tab: key }, '', key === 'markets' ? location.pathname + location.search : '#' + key); } catch (e) { /* file:// or blocked */ } }
+  window.scrollTo(0, 0);
   tabSwitched = true;
   renderTabBar();
   mainPanel.innerHTML = ''; setPageNotes();
@@ -4454,6 +4901,7 @@ async function generateBriefing() {
   try {
     await loadPastList(activeTab);
   } catch (e) { /* handled inside loadPastList */ }
+  if (TAB_CONFIG[activeTab].isStatic) return; // personal pages opened from a link skip the briefing note
   const note = el('div', { className: 'error-box note-box' });
   note.textContent = "Prices refresh every few minutes · analysis updated at 7:35 AM, 12:35 PM and 4:35 PM ET";
   mainPanel.prepend(note);
@@ -4541,6 +4989,9 @@ setInterval(loadAllLive, 3 * 60 * 1000);
 setInterval(function () { if (['markets', 'crypto', 'government'].includes(activeTab) && document.querySelector('.key-times') && (generatedToday || tabSwitched)) { const w = document.querySelector('.key-times'); w.replaceWith(buildKeyTimes(activeTab)); } }, 60 * 1000);
 
 (async function init() {
+  const start = location.hash.slice(1);
+  if (TAB_CONFIG[start] && !TAB_CONFIG[start].hidden) activeTab = start; // links like …/#watchlist open that page
+  window.addEventListener('popstate', () => switchTab(location.hash.slice(1) || 'markets', true));
   renderTabBar();
   generateBriefing(); // show the briefing automatically (loads behind the loading screen)
 })();
