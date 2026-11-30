@@ -1119,17 +1119,28 @@
   .pf-seg2 button.active { background: var(--surface); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
   .pf-dash { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 0; }
   .pf-home-main { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
-  @media (min-width: 1000px) {
-    .pf-home { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 28px; align-items: start; }
+  @media (min-width: 1100px) {
+    .pf-home { display: grid; grid-template-columns: 220px minmax(0, 1fr) 220px; gap: 22px; align-items: start; }
     .pf-home-side { position: sticky; top: 16px; }
+    .pf-home-side .pf-dash { gap: 10px; }
+    .pf-home-side .pf-card { padding: 12px 14px; gap: 7px; border-radius: 14px; }
+    .pf-home-side .pf-card-h { font-size: 13px; gap: 6px; }
+    .pf-home-side .pf-card-h svg { width: 15px; height: 15px; }
+    .pf-home-side .pf-card-h .go { font-size: 0; } .pf-home-side .pf-card-h .go::after { content: '›'; font-size: 16px; }
+    .pf-home-side .pf-card-big { font-size: 20px; }
+    .pf-home-side .pf-card-sub { font-size: 11.5px; }
+    .pf-home-side .pf-card-row { font-size: 12px; padding: 5px 0; gap: 6px; }
+    .pf-home-side .pf-card-row small { display: none; }
+    .pf-home-side .delta-pill { font-size: 10.5px; padding: 2px 6px; }
+    .pf-home-side .nw-bar-row { grid-template-columns: 40px 1fr; font-size: 10.5px; }
   }
-  @media (max-width: 999px) {
+  @media (max-width: 1099px) {
     .pf-home { display: flex; flex-direction: column; gap: 16px; }
     .pf-home-main { display: contents; }
     .pf-home-main > * { order: 2; } .pf-home-main > .pf-early { order: 0; } .pf-home-side { order: 1; }
-    .pf-dash { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .pf-home-side .pf-dash { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
-  @media (max-width: 700px) { .pf-dash { grid-template-columns: 1fr; gap: 10px; } }
+  @media (max-width: 700px) { .pf-dash, .pf-home-side .pf-dash { grid-template-columns: 1fr; gap: 10px; } }
   .pf-card { all: unset; box-sizing: border-box; cursor: pointer; display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 16px 18px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-sm); color: var(--ink); -webkit-tap-highlight-color: transparent; }
   .pf-card:focus-visible { outline: 2px solid var(--ink-faint); }
   .pf-card-h { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 800; }
@@ -1140,6 +1151,7 @@
   .pf-card-rows { display: flex; flex-direction: column; }
   .pf-card-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 0; border-top: 1px solid var(--line); font-size: 13px; font-weight: 700; }
   .pf-card-row:first-child { border-top: none; padding-top: 0; }
+  .pf-card-row > span:last-child { white-space: nowrap; flex: none; }
   .pf-card-row span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .pf-card-row small { font-weight: 500; color: var(--ink-faint); margin-left: 6px; }
   .pf-card .nw-bars { margin: 2px 0 0; gap: 6px; } .pf-card .nw-bar { height: 8px; } .pf-card .nw-bar-row { grid-template-columns: 46px 1fr; font-size: 11px; }
@@ -3459,11 +3471,16 @@ function pfDraw() {
   // Layout (Nov 30): the four preview cards sit in a right-hand sidebar on wide screens; on phones they come right after "Why your portfolio moved".
   const dash = mainPanel.querySelector('.pf-dash');
   if (dash) {
-    const home = el('div', { className: 'w-span-12 pf-home' }), main = el('div', { className: 'pf-home-main' }), side = el('aside', { className: 'pf-home-side' });
-    side.setAttribute('aria-label', 'Net worth, Watchlist, Activity and Analysis');
+    // Two compact cards on each side: Net worth + Activity on the left, Watchlist + Analysis on the right.
+    const home = el('div', { className: 'w-span-12 pf-home' }), main = el('div', { className: 'pf-home-main' });
+    const sideL = el('aside', { className: 'pf-home-side pf-side-l' }), sideR = el('aside', { className: 'pf-home-side pf-side-r' });
+    sideL.setAttribute('aria-label', 'Net worth and Activity'); sideR.setAttribute('aria-label', 'Watchlist and Analysis');
     const kids = [...mainPanel.children], di = kids.indexOf(dash);
     kids.forEach((c, i) => { if (c === dash) return; if (i <= di + 1) c.classList.add('pf-early'); main.appendChild(c); });
-    side.appendChild(dash); home.appendChild(main); home.appendChild(side); mainPanel.appendChild(home);
+    const cards = [...dash.children], dl = el('div', { className: 'pf-dash' }), dr = el('div', { className: 'pf-dash' });
+    [cards[0], cards[2]].forEach(c => c && dl.appendChild(c)); [cards[1], cards[3]].forEach(c => c && dr.appendChild(c));
+    sideL.appendChild(dl); sideR.appendChild(dr);
+    home.appendChild(sideL); home.appendChild(main); home.appendChild(sideR); mainPanel.appendChild(home);
   }
 }
 // ---------- Watchlist, Activity, Net worth (Module 4, Nov 30) — saved only in this browser ----------
@@ -3836,9 +3853,9 @@ function pfDashCards(vals, total) {
     if (!vals.length) { c.appendChild(el('div', { className: 'pf-card-sub', text: 'Risk & reward and the news that could reach what you own, once you add investments.' })); return; }
     const rows = el('div', { className: 'pf-card-rows' });
     let R = null; try { R = pfRisk(vals, total); } catch (e) { /* no history */ }
-    if (R && !R.empty && R.past) { const r = el('div', { className: 'pf-card-row' }); r.appendChild(el('span', { text: 'Ups and downs (past year)' })); r.appendChild(el('span', { text: '±' + (R.past.vol * 100).toFixed(0) + '% a year' })); rows.appendChild(r); }
+    if (R && !R.empty && R.past) { const r = el('div', { className: 'pf-card-row' }); r.appendChild(el('span', { text: 'Ups & downs (1Y)' })); r.appendChild(el('span', { text: '±' + (R.past.vol * 100).toFixed(0) + '%' })); r.title = 'How much your mix moved up and down over the past year (volatility)'; rows.appendChild(r); }
     let n = 0; try { n = pfIndirect(vals, total).length; } catch (e) { /* no news yet */ }
-    const r2 = el('div', { className: 'pf-card-row' }); r2.appendChild(el('span', { text: 'Stories that could reach you' })); r2.appendChild(el('span', { text: String(n) + ' today' })); rows.appendChild(r2);
+    const r2 = el('div', { className: 'pf-card-row' }); r2.appendChild(el('span', { text: 'Stories for you' })); r2.appendChild(el('span', { text: String(n) + ' today' })); rows.appendChild(r2);
     c.appendChild(rows);
   });
   return wrap;
