@@ -1108,24 +1108,30 @@
   html.no-boxes .pf-add-pop .widget, html.no-boxes[data-theme="dark"] .pf-add-pop .widget { padding: 0; border-bottom: none; }
   html.no-boxes .info-box, html.no-boxes .pf-sug { --surface-alt: #E8E8EC; }
   html.no-boxes[data-theme="dark"] .info-box, html.no-boxes[data-theme="dark"] .pf-sug { --surface-alt: #232731; }
-  /* ---------- Portfolio section sidebar (Nov 30): Portfolio, Watchlist, Activity, Net worth, Insights, My News ---------- */
-  .pf-nav { display: none; font-family: 'Manrope', sans-serif; }
+  /* ---------- Portfolio section (Nov 30, v3): dashboard home + grouped pages with a back bar ---------- */
+  .pf-nav { display: none; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: -4px 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--line); font-family: 'Manrope', sans-serif; }
   .pf-mode .pf-nav { display: flex; }
-  .pf-nav-btn { all: unset; box-sizing: border-box; cursor: pointer; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; color: var(--ink-soft); font-size: 14px; font-weight: 700; white-space: nowrap; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
-  .pf-nav-btn svg { width: 18px; height: 18px; flex: none; }
-  .pf-nav-btn:hover { color: var(--ink); }
-  .pf-nav-btn.active { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-sm); }
-  .pf-nav-btn:focus-visible { outline: 2px solid var(--ink-faint); }
-  @media (min-width: 900px) {
-    .pf-mode #pageBody { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 28px; align-items: start; }
-    .pf-nav { flex-direction: column; gap: 2px; position: sticky; top: 18px; padding: 8px 18px 8px 0; border-right: 1px solid var(--line); }
-  }
-  @media (max-width: 899px) {
-    .pf-nav { gap: 4px; overflow-x: auto; margin: -6px -20px 14px; padding: 4px 20px 10px; scrollbar-width: none; border-bottom: 1px solid var(--line); }
-    .pf-nav::-webkit-scrollbar { display: none; }
-    .pf-nav-btn { flex-direction: column; gap: 4px; padding: 8px 10px; font-size: 11.5px; min-width: 64px; }
-    .pf-nav-btn svg { width: 19px; height: 19px; }
-  }
+  .pf-back { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 700; color: var(--ink-soft); padding: 6px 10px 6px 4px; border-radius: 999px; -webkit-tap-highlight-color: transparent; }
+  .pf-back:hover { color: var(--ink); }
+  .pf-back b { font-size: 20px; line-height: 1; font-weight: 600; margin-top: -2px; }
+  .pf-seg2 { display: inline-flex; gap: 2px; background: var(--surface-alt); border-radius: 999px; padding: 3px; }
+  .pf-seg2 button { all: unset; cursor: pointer; font-size: 13px; font-weight: 700; color: var(--ink-soft); padding: 6px 14px; border-radius: 999px; -webkit-tap-highlight-color: transparent; }
+  .pf-seg2 button.active { background: var(--surface); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+  .pf-dash { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0 0 8px; }
+  @media (max-width: 700px) { .pf-dash { grid-template-columns: 1fr; gap: 10px; } }
+  .pf-card { all: unset; box-sizing: border-box; cursor: pointer; display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 16px 18px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-sm); color: var(--ink); -webkit-tap-highlight-color: transparent; }
+  .pf-card:focus-visible { outline: 2px solid var(--ink-faint); }
+  .pf-card-h { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 800; }
+  .pf-card-h svg { width: 17px; height: 17px; color: var(--ink-soft); }
+  .pf-card-h .go { margin-left: auto; font-size: 13px; font-weight: 700; color: var(--ink-faint); }
+  .pf-card-big { font-family: 'Manrope', sans-serif; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; }
+  .pf-card-sub { font-size: 12.5px; font-weight: 600; color: var(--ink-soft); line-height: 1.4; }
+  .pf-card-rows { display: flex; flex-direction: column; }
+  .pf-card-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 0; border-top: 1px solid var(--line); font-size: 13px; font-weight: 700; }
+  .pf-card-row:first-child { border-top: none; padding-top: 0; }
+  .pf-card-row span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .pf-card-row small { font-weight: 500; color: var(--ink-faint); margin-left: 6px; }
+  .pf-card .nw-bars { margin: 2px 0 0; gap: 6px; } .pf-card .nw-bar { height: 8px; } .pf-card .nw-bar-row { grid-template-columns: 46px 1fr; font-size: 11px; }
   /* ---------- Watchlist / Activity / Net worth (Module 4, Nov 30) ---------- */
   .pg-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-bottom: 6px; }
   .pg-big { font-family: 'Manrope', sans-serif; font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; color: var(--ink); }
@@ -3338,6 +3344,7 @@ function pfDraw() {
     sum.appendChild(stats);
   }
   mainPanel.appendChild(sum);
+  mainPanel.appendChild(pfDashCards(vals, total));
   if (holdings.length) mainPanel.appendChild(pfWhyWidget(vals, total));
 
   if (holdings.length) {
@@ -3689,6 +3696,16 @@ function nwDraw() {
   }
   table('Assets', 'asset', assets, pfLine);
   table('Debts', 'debt', debts);
+  const recent = actLoad().slice(0, 5);
+  if (recent.length) {
+    const hd = el('div', { className: 'pg-h', text: 'Recent activity' }); card.appendChild(hd);
+    const tbl = el('div', { className: 'pg-table' });
+    recent.forEach(a => { const r = el('div', { className: 'pg-row' }); const m = el('div', { className: 'pg-main' }); m.appendChild(el('div', { className: 'pg-t', text: a.text }));
+      m.appendChild(el('div', { className: 'pg-s', text: new Date(a.t).toLocaleString('en-CA', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + (a.sub ? ' · ' + a.sub : '') })); r.appendChild(m);
+      if (a.amount != null) { const rt = el('div', { className: 'pg-r' }); rt.appendChild(el('div', { className: 'pg-v', text: pfMoney(a.amount) })); r.appendChild(rt); } tbl.appendChild(r); });
+    card.appendChild(tbl);
+    const all = el('button', { className: 'info-btn', text: 'See all activity' }); all.type = 'button'; all.style.marginTop = '12px'; all.onclick = () => switchTab('activity'); card.appendChild(all);
+  }
   if (!holdings.length) { const go = el('button', { className: 'info-btn', text: 'Add investments on Portfolio' }); go.type = 'button'; go.style.marginTop = '14px'; go.onclick = () => switchTab('portfolio'); card.appendChild(go); }
   mainPanel.appendChild(card);
   const foot = el('div', { className: 'pf-foot' });
@@ -3732,6 +3749,76 @@ function nwModal(side, item) {
   if (matchMedia('(hover: hover)').matches) (item ? amt : amt).focus();
 }
 
+// ---------- Portfolio home: preview cards that open the other pages (Nov 30) ----------
+function pfDashCards(vals, total) {
+  const wrap = el('div', { className: 'w-span-12 pf-dash' });
+  const card = (key, icon, title, build) => {
+    const c = el('button', { className: 'pf-card' }); c.type = 'button'; c.setAttribute('aria-label', 'Open ' + title);
+    const h = el('div', { className: 'pf-card-h' }); h.appendChild(svgIcon(ICONS[icon])); h.appendChild(el('span', { text: title })); h.appendChild(el('span', { className: 'go', text: 'See all ›' }));
+    c.appendChild(h); build(c); c.onclick = () => switchTab(key); wrap.appendChild(c);
+  };
+  // Net worth
+  card('networth', 'wallet', 'Net worth', c => {
+    const d = nwLoad(), a = d.items.filter(i => i.side === 'asset').reduce((s, i) => s + i.amount, 0) + Math.max(0, total), o = d.items.filter(i => i.side === 'debt').reduce((s, i) => s + i.amount, 0);
+    c.appendChild(el('div', { className: 'pf-card-big', text: (a - o < 0 ? '−' : '') + pfMoney(Math.abs(a - o)) }));
+    if (!d.items.length) { c.appendChild(el('div', { className: 'pf-card-sub', text: 'Add savings, a car or any debts to see your whole picture.' })); return; }
+    const sc = Math.max(a, o) || 1, bars = el('div', { className: 'nw-bars' });
+    [['Assets', a, NW_COLORS.asset[1]], ['Debts', o, NW_COLORS.debt[0]]].forEach(([l, v, col]) => { const r = el('div', { className: 'nw-bar-row' }); r.appendChild(el('span', { text: l })); const b = el('div', { className: 'nw-bar' + (v ? '' : ' none') }); const sp = el('span'); sp.style.flex = '1'; if (v) sp.style.background = col; b.style.width = v ? Math.max(2, v / sc * 100) + '%' : '100%'; b.appendChild(sp); r.appendChild(b); bars.appendChild(r); });
+    c.appendChild(bars);
+  });
+  // Watchlist: biggest movers
+  card('watchlist', 'star', 'Watchlist', c => {
+    const list = wlLoad().map(it => ({ it, i: wlInfo(it) })).filter(x => x.i).sort((x, y) => Math.abs(y.i.pct) - Math.abs(x.i.pct)).slice(0, 3);
+    if (!list.length) { c.appendChild(el('div', { className: 'pf-card-sub', text: 'Keep an eye on stocks, ETFs or crypto you don’t own yet.' })); return; }
+    const rows = el('div', { className: 'pf-card-rows' });
+    list.forEach(({ it, i }) => { const r = el('div', { className: 'pf-card-row' }); const l = el('span', { text: it.s }); l.appendChild(el('small', { text: pfMoney(i.p, i.cur) })); r.appendChild(l); r.appendChild(el('span', { className: 'delta-pill ' + (i.pct > 0.005 ? 'up' : i.pct < -0.005 ? 'down' : 'flat'), text: pfPct(i.pct) })); rows.appendChild(r); });
+    c.appendChild(rows);
+  });
+  // Activity: latest three
+  card('activity', 'history', 'Activity', c => {
+    const a = actLoad().slice(0, 3);
+    if (!a.length) { c.appendChild(el('div', { className: 'pf-card-sub', text: 'What you add, remove or change shows up here.' })); return; }
+    const ago = t => { const m = Math.round((Date.now() - t) / 60e3); return m < 1 ? 'just now' : m < 60 ? m + ' min ago' : m < 1440 ? Math.round(m / 60) + ' h ago' : Math.round(m / 1440) + ' d ago'; };
+    const rows = el('div', { className: 'pf-card-rows' });
+    a.forEach(x => { const r = el('div', { className: 'pf-card-row' }); r.appendChild(el('span', { text: x.text })); const t = el('small', { text: ago(x.t) }); r.appendChild(t); rows.appendChild(r); });
+    c.appendChild(rows);
+  });
+  // Analysis: bumpiness + stories that could reach you
+  card('analysis', 'shield', 'Analysis', c => {
+    if (!vals.length) { c.appendChild(el('div', { className: 'pf-card-sub', text: 'Risk & reward and the news that could reach what you own, once you add investments.' })); return; }
+    const rows = el('div', { className: 'pf-card-rows' });
+    let R = null; try { R = pfRisk(vals, total); } catch (e) { /* no history */ }
+    if (R && !R.empty && R.past) { const r = el('div', { className: 'pf-card-row' }); r.appendChild(el('span', { text: 'Ups and downs (past year)' })); r.appendChild(el('span', { text: '±' + (R.past.vol * 100).toFixed(0) + '% a year' })); rows.appendChild(r); }
+    let n = 0; try { n = pfIndirect(vals, total).length; } catch (e) { /* no news yet */ }
+    const r2 = el('div', { className: 'pf-card-row' }); r2.appendChild(el('span', { text: 'Stories that could reach you' })); r2.appendChild(el('span', { text: String(n) + ' today' })); rows.appendChild(r2);
+    c.appendChild(rows);
+  });
+  return wrap;
+}
+// ---------- Analysis page: Insights (risk & reward) + My News on one page (Nov 30) ----------
+async function renderAnalysis() {
+  dateline.textContent = 'Analysis · risk, reward and the news that could reach what you own';
+  mainPanel.innerHTML = '';
+  const w = el('div', { className: 'widget w-span-12' }); w.appendChild(el('p', { className: 'item-summary', text: 'Loading prices…' })); mainPanel.appendChild(w);
+  await Promise.all([pfLoadQuotes(), pfLoadCoins(), pfLoadHistory(), liveLoaded.news ? null : loadLive('news'), liveLoaded.government ? null : loadLive('government'), liveLoaded.canada ? null : loadLive('canada')]);
+  await pfLoadCoinHistory(pfLoad().filter(h => h.type === 'crypto').map(h => h.cgId));
+  if (activeTab !== 'analysis') return;
+  const holdings = pfLoad(), fx = pfFx();
+  mainPanel.innerHTML = '';
+  if (!holdings.length) {
+    const e = widgetShell('w-span-12', 'shield', 'var(--lavender-soft)', 'var(--lavender)', 'Analysis');
+    e.appendChild(el('p', { className: 'item-summary why-p', text: 'Add what you own on Portfolio, and this page shows how risky your mix is and which of today’s stories could reach your holdings, even when they don’t name them.' }));
+    const go = el('button', { className: 'info-btn', text: 'Go to Portfolio' }); go.type = 'button'; go.onclick = () => switchTab('portfolio');
+    e.appendChild(go); mainPanel.appendChild(e); return;
+  }
+  const vals = holdings.map(h => ({ h, v: pfValue(h, fx) }));
+  const total = vals.reduce((s, x) => s + x.v.value, 0);
+  const risk = pfRiskWidget(vals, total); risk.id = 'pf-a-risk'; mainPanel.appendChild(risk);
+  const news = pfIndirectWidget(vals, total, true); news.id = 'pf-a-news'; mainPanel.appendChild(news);
+  const foot = el('div', { className: 'pf-foot' });
+  foot.appendChild(el('p', { text: 'Built from the holdings on your Portfolio page, saved only in this browser, and today’s TDS headlines. Suggestions come from past data, not personal investment advice.' }));
+  setPageNotes(foot);
+}
 // ---------- Insights tab: risk & reward + news that could reach your portfolio (same holdings, own tab) ----------
 async function renderInsights() {
   dateline.textContent = 'Insights · risk and reward for what you own';
@@ -4883,8 +4970,9 @@ const TAB_CONFIG = {
   watchlist: { label: 'Watchlist', icon: 'star', color: '#D9722C', data: {}, render: renderWatchlist, isStatic: true },
   activity: { label: 'Activity', icon: 'history', color: '#5A5D68', data: {}, render: renderActivity, isStatic: true },
   networth: { label: 'Net worth', icon: 'wallet', color: '#1C2E52', data: {}, render: renderNetWorth, isStatic: true },
-  insights: { label: 'Insights', icon: 'shield', color: '#7B4FB8', data: {}, render: renderInsights, isStatic: true },
-  mynews: { label: 'My News', icon: 'newspaper', color: '#2F63D6', data: {}, render: renderMyNews, isStatic: true },
+  analysis: { label: 'Analysis', icon: 'shield', color: '#7B4FB8', data: {}, render: renderAnalysis, isStatic: true },
+  insights: { hidden: true, label: 'Insights', icon: 'shield', color: '#7B4FB8', data: {}, render: renderInsights, isStatic: true },
+  mynews: { hidden: true, label: 'My News', icon: 'newspaper', color: '#2F63D6', data: {}, render: renderMyNews, isStatic: true },
   why: { label: 'Why TDS', icon: 'lightbulb', color: '#0F8B8D', data: {}, render: renderWhy, isStatic: true, inHeader: true } // button beside the title, not in the tab row
 };
 let activeTab = 'markets';
@@ -4913,25 +5001,25 @@ function renderTabBar() {
   });
   renderPfNav();
 }
-// Portfolio section: its own sidebar (desktop) / scrolling row (phone); each button opens a full page (Nov 30).
-const PF_PAGES = ['portfolio', 'watchlist', 'activity', 'networth', 'insights', 'mynews'];
+// Portfolio section (Nov 30, v3): Portfolio is a dashboard home; Watchlist, Money (Net worth + Activity) and Analysis
+// (Insights + My News) open as full pages with a "‹ Portfolio" bar on top.
+const PF_PAGES = ['portfolio', 'watchlist', 'networth', 'activity', 'analysis'];
 function renderPfNav() {
-  const nav = document.getElementById('pfNav'), on = PF_PAGES.includes(activeTab);
+  const nav = document.getElementById('pfNav'), on = PF_PAGES.includes(activeTab) && activeTab !== 'portfolio';
   document.querySelector('.wrap').classList.toggle('pf-mode', on);
   nav.innerHTML = '';
   if (!on) return;
-  PF_PAGES.forEach(k => {
-    const cfg = TAB_CONFIG[k];
-    const b = el('button', { className: 'pf-nav-btn' + (k === activeTab ? ' active' : '') }); b.type = 'button';
-    b.appendChild(svgIcon(ICONS[cfg.icon])); b.appendChild(el('span', { text: cfg.label }));
-    if (k === activeTab) b.setAttribute('aria-current', 'page');
-    b.onclick = () => switchTab(k);
-    nav.appendChild(b);
-  });
-  const act = nav.querySelector('.active'); if (act && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = act.offsetLeft - 20;
+  const back = el('button', { className: 'pf-back' }); back.type = 'button';
+  back.appendChild(el('b', { text: '‹' })); back.appendChild(document.createTextNode('Portfolio'));
+  back.onclick = () => switchTab('portfolio'); nav.appendChild(back);
+  const seg = (pairs) => { const g = el('div', { className: 'pf-seg2' }); pairs.forEach(([k, t]) => { const b = el('button', { className: k === activeTab ? 'active' : '', text: t }); b.type = 'button'; if (k === activeTab) b.setAttribute('aria-current', 'page'); b.onclick = () => switchTab(k); g.appendChild(b); }); nav.appendChild(g); };
+  if (activeTab === 'watchlist') seg([['portfolio', 'Holdings'], ['watchlist', 'Watchlist']]);
+  if (activeTab === 'networth' || activeTab === 'activity') seg([['networth', 'Net worth'], ['activity', 'Activity']]);
+  if (activeTab === 'analysis') { const g = el('div', { className: 'pf-seg2' }); [['pf-a-risk', 'Risk & reward'], ['pf-a-news', 'My News']].forEach(([id, t]) => { const b = el('button', { text: t }); b.type = 'button'; b.onclick = () => { const n = document.getElementById(id); if (n) n.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; g.appendChild(b); }); nav.appendChild(g); }
 }
 
 async function switchTab(key, fromHistory) {
+  if (key === 'insights' || key === 'mynews') key = 'analysis'; // merged into Analysis (Nov 30)
   if (!TAB_CONFIG[key] || TAB_CONFIG[key].hidden) key = 'markets';
   if (key === activeTab) return;
   activeTab = key;
@@ -5057,7 +5145,8 @@ setInterval(function () { if (['markets', 'crypto', 'government'].includes(activ
 
 (async function init() {
   const start = location.hash.slice(1);
-  if (TAB_CONFIG[start] && !TAB_CONFIG[start].hidden) activeTab = start; // links like …/#watchlist open that page
+  if (TAB_CONFIG[start] && !TAB_CONFIG[start].hidden) activeTab = start;
+  if (start === 'insights' || start === 'mynews') activeTab = 'analysis'; // links like …/#watchlist open that page
   window.addEventListener('popstate', () => switchTab(location.hash.slice(1) || 'markets', true));
   renderTabBar();
   generateBriefing(); // show the briefing automatically (loads behind the loading screen)
