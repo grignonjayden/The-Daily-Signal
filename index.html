@@ -1120,6 +1120,7 @@
   .pf-dash { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 0; }
   .pf-home-main { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
   .pf-quick { display: none; }
+  .pf-rail { display: none; }
   @media (max-width: 700px) {
     .pf-home-side { display: none !important; }
     .pf-quick { display: flex; gap: 6px; overflow-x: auto; margin: 0 -20px; padding: 2px 20px 4px; scrollbar-width: none; order: 0; }
@@ -1135,8 +1136,18 @@
   .pf-why-pop { max-width: 820px; }
   .info-box.pf-why-pop p.live-updated { font-size: 11.5px; line-height: 1.5; font-weight: 500; color: var(--ink-faint); margin: 14px 0 0; }
   @media (min-width: 1100px) {
-    .pf-home { --pfw: min(1500px, calc(100vw - 64px)); position: relative; left: 50%; width: var(--pfw); margin-left: calc(var(--pfw) / -2);
-      display: grid; grid-template-columns: 184px minmax(0, 1fr) 184px; gap: 20px; align-items: start; }
+    .pf-home { --pfw: min(1412px, calc(100vw - 64px)); position: relative; left: 50%; width: var(--pfw); margin-left: calc(var(--pfw) / -2);
+      display: grid; grid-template-columns: 48px minmax(0, 1fr) 184px; gap: 20px; align-items: start; }
+    .pf-side-l .pf-dash, .pf-side-r .pf-card[data-k="analysis"] { display: none; }
+    .pf-side-r { display: flex; flex-direction: column; gap: 10px; } .pf-side-r .pf-rail { flex-direction: row; justify-content: flex-end; order: 2; }
+    .pf-rail { display: flex; flex-direction: column; gap: 10px; align-items: center; }
+    .pf-rail-btn { all: unset; box-sizing: border-box; position: relative; cursor: pointer; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-sm); color: var(--ink-soft); }
+    .pf-rail-btn svg { width: 19px; height: 19px; }
+    .pf-rail-btn:hover, .pf-rail-btn:focus-visible { color: var(--ink); }
+    .pf-rail-btn:focus-visible { outline: 2px solid var(--ink-soft); outline-offset: 2px; }
+    .pf-rail-tip { position: absolute; top: 50%; transform: translateY(-50%); white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity .15s; background: var(--ink); color: var(--surface); font-family: 'Manrope', sans-serif; font-size: 11.5px; font-weight: 700; padding: 4px 8px; border-radius: 6px; z-index: 5; }
+    .pf-side-l .pf-rail-tip { left: calc(100% + 8px); } .pf-side-r .pf-rail-tip { top: auto; bottom: calc(100% + 6px); right: 0; transform: none; }
+    .pf-rail-btn:hover .pf-rail-tip, .pf-rail-btn:focus-visible .pf-rail-tip { opacity: 1; }
     .pf-home-side .pf-card-big { font-size: 17px !important; }
     .pf-home-side .pf-card-why .delta-pill { font-size: 10px; }
     .pf-home-side { position: sticky; top: 16px; }
@@ -3510,6 +3521,17 @@ function pfDraw() {
       b.onclick = () => c.click(); quick.appendChild(b);
     });
     main.prepend(quick); quick.classList.add('pf-early');
+    // Wide screens (Nov 30, Jayden): side widgets shrink to small icon buttons (Watchlist stays a full card); each opens the same page or pop-up.
+    [[sideL, ['why', 'networth', 'activity']], [sideR, ['analysis']]].forEach(([side, keys]) => {
+      const rail = el('nav', { className: 'pf-rail' }); rail.setAttribute('aria-label', side.getAttribute('aria-label'));
+      keys.forEach(k => {
+        const c = home.querySelector('.pf-card[data-k="' + k + '"]'); if (!c) return;
+        const b = el('button', { className: 'pf-rail-btn' }); b.type = 'button'; b.setAttribute('aria-label', QK[k][1]);
+        b.appendChild(svgIcon(ICONS[QK[k][0]])); b.appendChild(el('span', { className: 'pf-rail-tip', text: QK[k][1] }));
+        b.onclick = () => c.click(); rail.appendChild(b);
+      });
+      side.prepend(rail);
+    });
   }
 }
 // ---------- Watchlist, Activity, Net worth (Module 4, Nov 30) — saved only in this browser ----------
