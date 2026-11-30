@@ -1,7 +1,7 @@
 {
-  "generated_at": "Nov 30, 2026, 4:51 AM ET",
+  "generated_at": "Nov 30, 2026, 4:55 AM ET",
   "date_key": "2026-11-30",
-  "updated_ts": 1796032292793,
+  "updated_ts": 1796032506063,
   "articles": [
     {
       "title": "What Jensen Huang tells Congress is pivotal for the AI trade. Here's what's ahead",
@@ -107,6 +107,15 @@
       "ts": 1795979700000
     },
     {
+      "title": "Why is Vår Energi stock climbing today?",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-var-energi-stock-climbing-today-93CH-5055201",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/LYNXNPEB6U08A_M.jpg",
+      "time": "Nov 30, 4:35 AM",
+      "ts": 1796031348000
+    },
+    {
       "title": "Why is Novartis stock sliding today?",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/why-is-novartis-stock-sliding-today-93CH-5055200",
@@ -114,15 +123,6 @@
       "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg",
       "time": "Nov 30, 4:34 AM",
       "ts": 1796031299000
-    },
-    {
-      "title": "Indonesia stocks higher at close of trade; IDX Composite Index up 1.05%",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-105-5055193",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/IndonesiaStockExchange_800x533_L_1743078574.jpg",
-      "time": "Nov 30, 4:30 AM",
-      "ts": 1796031003000
     },
     {
       "title": "Are tech founders and CEOs 'too big to fail?' Jensen Huang’s Nvidia return sparks debate",
@@ -226,12 +226,27 @@
   ],
   "ticker": [
     {
+      "time": "4:51 AM",
+      "title": "CNBC — The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "ts": 1796032289000,
+      "snippet": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108296706-1777015790399-gettyimages-2195904316-TFSPI_28012025-4051.jpeg?v=1777016004&w=1920&h=1080"
+    },
+    {
       "time": "4:42 AM",
       "title": "WSJ Markets — Treasury, Eurozone Bond Yields Trade Mixed",
       "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-as-risk-sentiment-improves-oil-gains-c8506af2?mod=rss_markets_main",
       "ts": 1796031720000,
       "snippet": "Treasury yields trimmed earlier gains Monday, with long-end yields turning marginally lower.",
       "image": "https://images.wsj.net/im-32734767"
+    },
+    {
+      "time": "4:30 AM",
+      "title": "Investing.com — Indonesia stocks higher at close of trade; IDX Composite Index up 1.05%",
+      "url": "https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-105-5055193",
+      "ts": 1796031003000,
+      "image": "https://content-media.investing.com/news/IndonesiaStockExchange_800x533_L_1743078574.jpg"
     },
     {
       "time": "4:28 AM",
@@ -301,22 +316,6 @@
       "url": "https://www.investing.com/news/stock-market-news/why-is-vistry-stock-collapsing-today-93CH-5055171",
       "ts": 1796029366000,
       "image": "https://content-media.investing.com/news/LYNXNPEC3B0CQ_M.jpg"
-    },
-    {
-      "time": "4:01 AM",
-      "title": "Investing.com — CYBER MONDAY SALE: Don’t miss 60% off InvestingPro before time runs out",
-      "url": "https://www.investing.com/news/stock-market-news/cyber-monday-sale-dont-miss-60-off-investingpro-before-time-runs-out-5055169",
-      "ts": 1796029302000,
-      "image": "https://content-media.investing.com/news/moved_LYNXNPEL530PP_L.jpg"
-    },
-    {
-      "time": "4:01 AM",
-      "title": "WSJ Markets — Spain’s Banks, Property, Data-Center Stocks to Gain From Election Results",
-      "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-5-led-by-chip-stocks-27f714ce?mod=rss_markets_main",
-      "ts": 1796029260000,
-      "snippet": "Banks, REITs and developers and companies linked to data centers were the main stock-market winners from Spain’s elections.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
