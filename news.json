@@ -1,7 +1,7 @@
 {
-  "generated_at": "Nov 30, 2026, 5:28 AM ET",
+  "generated_at": "Nov 30, 2026, 5:32 AM ET",
   "date_key": "2026-11-30",
-  "updated_ts": 1796034532248,
+  "updated_ts": 1796034739921,
   "articles": [
     {
       "title": "What Jensen Huang tells Congress is pivotal for the AI trade. Here's what's ahead",
@@ -56,6 +56,16 @@
       "ts": 1795978800000
     },
     {
+      "title": "Private Equity Ate Up the Accounting Industry. Now It’s Circling Big Law.",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/investing/private-equity-ate-up-the-accounting-industry-now-its-circling-big-law-80d75361?mod=rss_markets_main",
+      "snippet": "Legal firms remain one of the last untapped white-collar areas for PE takeovers.",
+      "image": "https://images.wsj.net/im-80661030",
+      "time": "Nov 30, 5:30 AM",
+      "coverage": 2,
+      "ts": 1796034600000
+    },
+    {
       "title": "Retail Traders Chase APL Apollo-Tata Steel Swings With Leverage",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/retail-traders-chase-apl-apollo-tata-steel-swings-with-leverage",
@@ -84,16 +94,6 @@
       "time": "Nov 30, 5:02 AM",
       "coverage": 2,
       "ts": 1796032920000
-    },
-    {
-      "title": "U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main",
-      "snippet": "Major U.S. stock indexes were on course to open in the green, as Friday’s rebound in the AI trade continued into the new week.",
-      "image": "https://images.wsj.net/im-07773491",
-      "time": "Nov 30, 5:00 AM",
-      "coverage": 2,
-      "ts": 1796032800000
     },
     {
       "title": "Carl, 47, worries about funding a retirement split between Calgary and his European home country",
@@ -225,6 +225,30 @@
   ],
   "ticker": [
     {
+      "time": "5:31 AM",
+      "title": "CNBC — Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
+      "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+      "ts": 1796034708000,
+      "snippet": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560460-1796008326419-gettyimages-2306700633-AFP_D8W8684.jpeg?v=1796008356&w=1920&h=1080"
+    },
+    {
+      "time": "5:31 AM",
+      "title": "CNBC — United Fidelity Bank shut in biggest U.S. bank failure in 2 years, First Citizens buys assets",
+      "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
+      "ts": 1796034687000,
+      "snippet": "United Fidelity Bank was closed by U.S. regulators on Friday, with First Citizens Bank buying the lender's assets.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560372-17959046402026-11-28t181153z_749263046_rc26xoa7culm_rtrmadp_0_united-fidelity-bank-m-a-first-citizens-bank.jpeg?v=1795904670&w=1920&h=1080"
+    },
+    {
+      "time": "5:30 AM",
+      "title": "WSJ Markets — The Dot-Com Crash Was Good for Housing Stocks. Investors Are Betting on a Repeat.",
+      "url": "https://www.wsj.com/finance/stocks/the-dot-com-crash-was-good-for-housing-stocks-investors-are-betting-on-a-repeat-015cb2bf?mod=rss_markets_main",
+      "ts": 1796034600000,
+      "snippet": "Shares in home builders are rallying as a rush into bonds puts downward pressure on mortgage rates.",
+      "image": "https://images.wsj.net/im-65926053"
+    },
+    {
       "time": "5:21 AM",
       "title": "CNBC — Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates",
       "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
@@ -283,46 +307,20 @@
       "image": "https://images.mktw.net/im-22611902"
     },
     {
+      "time": "5:00 AM",
+      "title": "WSJ Markets — U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main",
+      "ts": 1796032800000,
+      "snippet": "Major U.S. stock indexes were on course to open in the green, as Friday’s rebound in the AI trade continued into the new week.",
+      "image": "https://images.wsj.net/im-07773491"
+    },
+    {
       "time": "4:59 AM",
       "title": "Bloomberg — The Tech Comeback Trade Is Roaring Again: Market Analysis",
       "url": "https://www.bloomberg.com/news/videos/2026-11-30/the-tech-comeback-trade-is-roaring-again-3-minutes-mliv-video",
       "ts": 1796032797000,
       "snippet": "Guy Johnson, Tom Mackenzie and Paul Dobson break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" For up to the minute market intelligence and insight, click MLIV . (Source:…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "4:56 AM",
-      "title": "CNBC — Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
-      "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
-      "ts": 1796032595000,
-      "snippet": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560460-1796008326419-gettyimages-2306700633-AFP_D8W8684.jpeg?v=1796008356&w=1920&h=1080"
-    },
-    {
-      "time": "4:51 AM",
-      "title": "CNBC — The U.S. shut a chip loophole. Could China’s AI momentum stall?",
-      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-      "ts": 1796032289000,
-      "snippet": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108296706-1777015790399-gettyimages-2195904316-TFSPI_28012025-4051.jpeg?v=1777016004&w=1920&h=1080"
-    },
-    {
-      "time": "4:46 AM",
-      "title": "Bloomberg — Morgan Stanley’s Wilson Says Buy Stocks Before Fed Risks Clear",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear",
-      "ts": 1796031985000,
-      "snippet": "Investors should buy US stocks now, according to Morgan Stanley strategists, who see a rally coming because the Federal Reserve isn’t likely to raise interest interest by as much as markets expect.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "4:43 AM",
-      "title": "WSJ Markets — U.S. Treasury Yield Could Trade Above 5% in 2027",
-      "url": "https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main",
-      "ts": 1796031780000,
-      "snippet": "The 10-year Treasury yield was lower. BNP Paribas expects the 10-year Treasury yield to be above 5% next year and government bond yields in developed countries to be higher than those of this year.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     }
   ]
