@@ -1,7 +1,7 @@
 {
-  "generated_at": "Nov 30, 2026, 12:40 PM ET",
+  "generated_at": "Nov 30, 2026, 12:43 PM ET",
   "date_key": "2026-11-30",
-  "updated_ts": 1796060420878,
+  "updated_ts": 1796060622317,
   "articles": [
     {
       "title": "Nvidia strengthens AI chip oversight ahead of Jensen Huang’s Congressional testimony",
@@ -10,7 +10,7 @@
       "snippet": "Chipmaker has added AI chip-tracking technology and created three senior security roles as it faces intense scrutiny over chip exports",
       "image": "https://www.theglobeandmail.com/resizer/v2/4KYLNPDRU5CSHCDISQV67IVAYU.jpg?auth=aa09f873996865be73d4661052af67ff84a137ff9942eab939d7f4946c7a8bd7&smart=true&width=5604&height=3736",
       "time": "Nov 30, 12:14 PM",
-      "coverage": 4,
+      "coverage": 5,
       "ts": 1796058864000
     },
     {
@@ -20,8 +20,29 @@
       "snippet": "Nvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.",
       "image": "https://image.cnbcfm.com/api/v1/image/108558510-17955382252025-12-03t204444z_113434763_rc279ia3tyb1_rtrmadp_0_nvidia-huang-congress.jpeg?v=1795538273&w=1920&h=1080",
       "time": "Nov 30, 11:01 AM",
-      "coverage": 4,
+      "coverage": 5,
       "ts": 1796054473000
+    },
+    {
+      "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-to-deploy-tracking-tools-to-curb-chip-smuggling-5056198",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT176_L.jpg",
+      "time": "Nov 30, 12:24 PM",
+      "coverage": 5,
+      "ts": 1796059482000
+    },
+    {
+      "title": "Stocks Rise as Lawmakers Prepare to Grill Nvidia Boss Jensen Huang",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/bloomberg-surveillance-11-30-2026-video",
+      "snippet": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Nov 30, 11:31 AM",
+      "coverage": 5,
+      "ts": 1796056277000
     },
     {
       "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
@@ -32,16 +53,6 @@
       "time": "Nov 30, 12:28 PM",
       "coverage": 3,
       "ts": 1796059731000
-    },
-    {
-      "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-to-deploy-tracking-tools-to-curb-chip-smuggling-5056198",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT176_L.jpg",
-      "time": "Nov 30, 12:24 PM",
-      "coverage": 4,
-      "ts": 1796059482000
     },
     {
       "title": "Dollar Rises as Tech Stocks Recover, Markets Bet on December Fed Rate Rise",
@@ -105,17 +116,6 @@
       "time": "Nov 30, 6:10 AM",
       "coverage": 2,
       "ts": 1796037023000
-    },
-    {
-      "title": "Connecticut Plans $1.2 Billion Debt Sale for Transit Upgrades",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/connecticut-plans-1-2-billion-debt-sale-for-transit-upgrades",
-      "snippet": "The state of Connecticut is looking to sell $1.2 billion of bonds this week to help fund transportation infrastructure upgrades.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Nov 30, 12:01 PM",
-      "coverage": 2,
-      "ts": 1796058082000
     },
     {
       "title": "Economic Outlook 2027: The best-and worst-case scenarios for the year ahead",
@@ -227,6 +227,14 @@
   ],
   "ticker": [
     {
+      "time": "12:37 PM",
+      "title": "CNBC — Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
+      "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
+      "ts": 1796060250000,
+      "snippet": "Costco shares are historically expensive as they head into earnings. But options are comparatively cheap.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108415077-1792082548621-gettyimages-2298322115-dsc0251_costco01_10022026.jpeg?v=1795017291&w=1920&h=1080"
+    },
+    {
       "time": "12:36 PM",
       "title": "WSJ Markets — U.S. Stocks Rise as Tech Stocks Keep Regaining Ground",
       "url": "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main",
@@ -311,14 +319,6 @@
       "ts": 1796058972000,
       "snippet": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
       "image": "https://image.cnbcfm.com/api/v1/image/108560397-1795978106948-gettyimages-2188101069-776246284_02_ujevay1k.jpeg?v=1795978172&w=1920&h=1080"
-    },
-    {
-      "time": "12:15 PM",
-      "title": "CNBC — Cramer likes this transport stock and sees knock-on benefits from Anthropic's comeback",
-      "url": "https://www.cnbc.com/investingclub/2026/11/30/cramer-likes-this-transport-stock-and-sees-knock-on-benefits-from-anthropics-comeback.html",
-      "ts": 1796058929000,
-      "snippet": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108325792-1782248070129-gettyimages-2282993115-_04a9117_qr8jidfc.jpeg?v=1782248250&w=1920&h=1080"
     }
   ]
 }
