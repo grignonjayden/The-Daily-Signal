@@ -1,7 +1,7 @@
 {
-  "generated_at": "Nov 30, 2026, 4:14 AM ET",
+  "generated_at": "Nov 30, 2026, 4:17 AM ET",
   "date_key": "2026-11-30",
-  "updated_ts": 1796030071817,
+  "updated_ts": 1796030272492,
   "articles": [
     {
       "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
@@ -95,16 +95,6 @@
       "ts": 1796025000000
     },
     {
-      "title": "ArcelorMittal to Sell Majority Stake in South African Unit to State-Owned IDC",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/investing/arcelormittal-to-sell-majority-stake-in-south-african-unit-to-state-owned-idc-1468695c?mod=rss_markets_main",
-      "snippet": "The steelmaker said the transaction is intended to strengthen Arcelormittal’s South Africa’s balance sheet and preserve its long-term financial and operational sustainability.",
-      "image": "https://images.wsj.net/im-68336038",
-      "time": "Nov 30, 2:48 AM",
-      "coverage": 2,
-      "ts": 1796024880000
-    },
-    {
       "title": "Carl, 47, worries about funding a retirement split between Calgary and his European home country",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/investing/personal-finance/article-worried-about-retirement-split-between-calgary-and-europe/",
@@ -123,6 +113,16 @@
       "time": "Nov 29, 2:15 PM",
       "coverage": 3,
       "ts": 1795979700000
+    },
+    {
+      "title": "Asian Stocks Rise as Chips Fuel Tech Rally",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99?mod=rss_markets_main",
+      "snippet": "Asian equities started the week higher, tracking U.S. gains as the tech-stock rebound continued to gather steam.",
+      "image": "https://images.wsj.net/im-27355722",
+      "time": "Nov 29, 9:42 PM",
+      "coverage": 2,
+      "ts": 1796006520000
     },
     {
       "title": "Are tech founders and CEOs 'too big to fail?' Jensen Huang’s Nvidia return sparks debate",
@@ -226,6 +226,13 @@
   ],
   "ticker": [
     {
+      "time": "4:10 AM",
+      "title": "Investing.com — DBV Technologies shares plunge as FDA sets standard review for allergy patch",
+      "url": "https://www.investing.com/news/stock-market-news/dbv-technologies-shares-plunge-as-fda-sets-standard-review-for-allergy-patch-5055176",
+      "ts": 1796029813000,
+      "image": "https://content-media.investing.com/news/LYNXMPEB230DM_M.jpg"
+    },
+    {
       "time": "4:02 AM",
       "title": "Bloomberg — Bain, GIC-Backed WHI Downsizes Biggest 2026 Japan IPO",
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/bain-gic-backed-whi-downsizes-japan-s-biggest-ipo-of-2026",
@@ -233,6 +240,27 @@
       "snippet": "WHI Holdings Inc. and its backers are downsizing the biggest initial public offering in Japan in a year, a sign of subdued demand for the human resources software developer’s shares.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
+    },
+    {
+      "time": "4:02 AM",
+      "title": "Investing.com — Why is Nokia stock rallying today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-nokia-stock-rallying-today-93CH-5055172",
+      "ts": 1796029367000,
+      "image": "https://content-media.investing.com/news/LYNXMPED1Q0L6_M.jpg"
+    },
+    {
+      "time": "4:02 AM",
+      "title": "Investing.com — Why is Vistry stock collapsing today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-vistry-stock-collapsing-today-93CH-5055171",
+      "ts": 1796029366000,
+      "image": "https://content-media.investing.com/news/LYNXNPEC3B0CQ_M.jpg"
+    },
+    {
+      "time": "4:01 AM",
+      "title": "Investing.com — CYBER MONDAY SALE: Don’t miss 60% off InvestingPro before time runs out",
+      "url": "https://www.investing.com/news/stock-market-news/cyber-monday-sale-dont-miss-60-off-investingpro-before-time-runs-out-5055169",
+      "ts": 1796029302000,
+      "image": "https://content-media.investing.com/news/moved_LYNXNPEL530PP_L.jpg"
     },
     {
       "time": "4:01 AM",
@@ -262,61 +290,32 @@
       "fallback_image": true
     },
     {
+      "time": "3:59 AM",
+      "title": "Investing.com — Why is Rockhopper Exploration stock surging today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-rockhopper-exploration-stock-surging-today-93CH-5055164",
+      "ts": 1796029160000,
+      "image": "https://content-media.investing.com/news/LYNXNPEB9M0BY_M.jpg"
+    },
+    {
+      "time": "3:54 AM",
+      "title": "Investing.com — Valneva jumps 6% after $53 mln U.S. military vaccine supply deal",
+      "url": "https://www.investing.com/news/stock-market-news/valneva-jumps-6-after-53-mln-us-military-vaccine-supply-deal-5055163",
+      "ts": 1796028889000,
+      "image": "https://content-media.investing.com/news/LYNXMPEDAF0IH_M.jpg"
+    },
+    {
+      "time": "3:54 AM",
+      "title": "Investing.com — Why is Tharisa stock gaining today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-tharisa-stock-gaining-today-93CH-5055162",
+      "ts": 1796028869000,
+      "image": "https://content-media.investing.com/news/LYNXMPEDAF0IH_M.jpg"
+    },
+    {
       "time": "3:48 AM",
       "title": "Investing.com — Jefferies initiates Alfa Laval at Buy, sees 22% upside on AI cooling, shipbuilding",
       "url": "https://www.investing.com/news/stock-market-news/jefferies-initiates-alfa-laval-at-buy-sees-22-upside-on-ai-cooling-shipbuilding-5055157",
       "ts": 1796028532000,
       "image": "https://content-media.investing.com/news/moved_LYNXNPEKB40S6_L.jpg"
-    },
-    {
-      "time": "3:44 AM",
-      "title": "Investing.com — Spanish bank stocks climb after conservative election victory",
-      "url": "https://www.investing.com/news/stock-market-news/spanish-bank-stocks-climb-after-conservative-election-victory-93CH-5055145",
-      "ts": 1796028244000,
-      "image": "https://content-media.investing.com/news/LYNXNPEB8506G_M.jpg"
-    },
-    {
-      "time": "3:41 AM",
-      "title": "WSJ Markets — Oil Prices Rise as Traders Assess OPEC+ Decision, Supply Outlook",
-      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-traders-assess-opec-decision-supply-outlook-778ed06c?mod=rss_markets_main",
-      "ts": 1796028060000,
-      "snippet": "Oil prices rose as traders assessed OPEC+’s decision to defer key production discussions until next year, amid growing concerns over a global supply surplus.",
-      "image": "https://images.wsj.net/im-09588804"
-    },
-    {
-      "time": "3:39 AM",
-      "title": "Investing.com — ArcelorMittal sells majority South Africa stake to IDC",
-      "url": "https://www.investing.com/news/stock-market-news/arcelormittal-sells-majority-south-africa-stake-to-idc-93CH-5055142",
-      "ts": 1796027985000,
-      "image": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg"
-    },
-    {
-      "time": "3:36 AM",
-      "title": "Investing.com — UK defence firms wait as 1,000-day war-readiness clock ticks",
-      "url": "https://www.investing.com/news/stock-market-news/uk-defence-firms-wait-as-1000day-warreadiness-clock-ticks-5055138",
-      "ts": 1796027792000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT0LE_L.jpg"
-    },
-    {
-      "time": "3:34 AM",
-      "title": "Investing.com — Riverlane raises $140M, valued at $1.2B in quantum computing push",
-      "url": "https://www.investing.com/news/stock-market-news/riverlane-raises-140m-valued-at-12b-in-quantum-computing-push-93CH-5055133",
-      "ts": 1796027645000,
-      "image": "https://content-media.investing.com/news/LYNXNPEC0K08U_M.jpg"
-    },
-    {
-      "time": "3:33 AM",
-      "title": "Investing.com — Why is Verisure stock sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-verisure-stock-sliding-today-93CH-5055132",
-      "ts": 1796027601000,
-      "image": "https://content-media.investing.com/news/LYNXNPEB9606Q_M.jpg"
-    },
-    {
-      "time": "3:32 AM",
-      "title": "Investing.com — Why is Odfjell Drilling stock climbing today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-odfjell-drilling-stock-climbing-today-93CH-5055128",
-      "ts": 1796027538000,
-      "image": "https://content-media.investing.com/news/LYNXMPEDAF0IH_M.jpg"
     }
   ]
 }
