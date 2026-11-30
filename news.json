@@ -1,8 +1,18 @@
 {
-  "generated_at": "Nov 29, 2026, 8:50 PM ET",
+  "generated_at": "Nov 29, 2026, 8:53 PM ET",
   "date_key": "2026-11-29",
-  "updated_ts": 1796003414712,
+  "updated_ts": 1796003615544,
   "articles": [
+    {
+      "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+      "snippet": "The Nasdaq Composite surged 6.7% last week.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108557499-1795526617938-108557499-17954511872026-11-23t162257z_1550746027_rc2ptoat6i37_rtrmadp_0_usa-stocks.jpg?v=1795526628&w=1920&h=1080",
+      "time": "Nov 29, 8:51 PM",
+      "coverage": 4,
+      "ts": 1796003465000
+    },
     {
       "title": "U.S. Dollar Seen Supported Unless Jobs Data Cools",
       "source": "WSJ Markets",
@@ -23,16 +33,6 @@
       "time": "Nov 29, 7:42 PM",
       "coverage": 4,
       "ts": 1795999360000
-    },
-    {
-      "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
-      "snippet": "The Nasdaq Composite surged 6.7% last week.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108557499-1795526617938-108557499-17954511872026-11-23t162257z_1550746027_rc2ptoat6i37_rtrmadp_0_usa-stocks.jpg?v=1795526628&w=1920&h=1080",
-      "time": "Nov 29, 7:10 PM",
-      "coverage": 4,
-      "ts": 1795997409000
     },
     {
       "title": "Asian Stocks, Nasdaq Futures Rise as AI Rebounds: Markets Wrap",
@@ -228,6 +228,13 @@
   ],
   "ticker": [
     {
+      "time": "8:42 PM",
+      "title": "Investing.com — SpaceX says report Iran used Starlink to attack US forces is ’patently false’",
+      "url": "https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432",
+      "ts": 1796002959000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAR0J8_L.jpg"
+    },
+    {
       "time": "8:40 PM",
       "title": "CNBC — China's factory activity expectedly contracts for a second month in November",
       "url": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
@@ -270,13 +277,6 @@
       "fallback_image": true
     },
     {
-      "time": "8:12 PM",
-      "title": "Investing.com — SpaceX says report Iran used Starlink to attack US forces is ’patently false’",
-      "url": "https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432",
-      "ts": 1796001174000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAR0J8_L.jpg"
-    },
-    {
       "time": "8:00 PM",
       "title": "Bloomberg — India Growth Seen Near 8% Again With More Rate Hikes Ahead",
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/india-growth-seen-near-8-again-with-more-rate-hikes-ahead",
@@ -313,7 +313,7 @@
       "title": "Bloomberg — South Korean Stocks Climb on Potential Doubling of Rescue Fund",
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/south-korean-stocks-climb-on-potential-doubling-of-rescue-fund",
       "ts": 1795997383000,
-      "snippet": "South Korean stocks advanced after reports of the possible doubling of a market stabilization fund to around $15 billion, after months of wild volatility.",
+      "snippet": "South Korean stocks advanced on reports of the possible doubling of a market stabilization fund to around $15 billion following months of wild volatility.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     },
