@@ -1,7 +1,7 @@
 {
-  "generated_at": "Nov 30, 2026, 2:02 PM ET",
+  "generated_at": "Nov 30, 2026, 2:05 PM ET",
   "date_key": "2026-11-30",
-  "updated_ts": 1796065336736,
+  "updated_ts": 1796065537764,
   "articles": [
     {
       "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
@@ -65,17 +65,6 @@
       "ts": 1796058864000
     },
     {
-      "title": "Dollar Rises as Tech Stocks Recover, Markets Bet on December Fed Rate Rise",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
-      "snippet": "The dollar rose as tech stocks recovered and the markets bet on a December Fed rate rise.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Nov 30, 7:11 AM",
-      "coverage": 4,
-      "ts": 1796040660000
-    },
-    {
       "title": "This chip stock is Morgan Stanley’s new top pick — after Nvidia got the boot",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036?mod=mw_rss_topstories",
@@ -104,6 +93,17 @@
       "time": "Nov 30, 1:48 PM",
       "coverage": 3,
       "ts": 1796064526000
+    },
+    {
+      "title": "U.S. Natural Gas Futures Extend Losses on Weather Outlook",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-losses-on-weather-outlook-1788d1f7?mod=rss_markets_main",
+      "snippet": "U.S. natural gas futures fell, with a mild December weather outlook weighing on expectations for heating demand.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Nov 30, 9:18 AM",
+      "coverage": 2,
+      "ts": 1796048280000
     },
     {
       "title": "CVS CEO David Joyner on Health Care, Drug Costs | The David Rubenstein Show",
@@ -225,6 +225,14 @@
   ],
   "ticker": [
     {
+      "time": "2:02 PM",
+      "title": "CNBC — House intelligence panel leadership dropped from Huang interview",
+      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+      "ts": 1796065344000,
+      "snippet": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+      "image": "https://image.cnbcfm.com/api/v1/image/106868901-1618499456649-jim.jpg?v=1796065206&w=1920&h=1080"
+    },
+    {
       "time": "2:00 PM",
       "title": "Globe and Mail — A retiree on why income investing is so popular, even if it’s a second-best approach",
       "url": "https://www.theglobeandmail.com/investing/personal-finance/article-income-investing-popularity-covered-call-etf/",
@@ -309,15 +317,6 @@
       "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-as-markets-look-to-bigger-rebound-in-tech-5054779",
       "ts": 1796063017000,
       "image": "https://content-media.investing.com/news/LYNXMPEM4K17E_1200_L.jpg"
-    },
-    {
-      "time": "1:22 PM",
-      "title": "Bloomberg — California Targets Private Equity as Youth Sports Costs Soar",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/california-targets-private-equity-as-youth-sports-costs-soar",
-      "ts": 1796062956000,
-      "snippet": "California officials have opened an investigation into private equity’s role in youth sports, examining whether investment firms may have played in driving up participation costs for families.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
