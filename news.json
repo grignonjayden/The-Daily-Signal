@@ -1,7 +1,7 @@
 {
-  "generated_at": "Nov 30, 2026, 9:42 AM ET",
+  "generated_at": "Nov 30, 2026, 9:46 AM ET",
   "date_key": "2026-11-30",
-  "updated_ts": 1796049771620,
+  "updated_ts": 1796049970678,
   "articles": [
     {
       "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
@@ -9,9 +9,9 @@
       "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
       "snippet": "Monday's trading action saw technology names continue to gain some ground following a strong week for investors.",
       "image": "https://image.cnbcfm.com/api/v1/image/108557499-1795526617938-108557499-17954511872026-11-23t162257z_1550746027_rc2ptoat6i37_rtrmadp_0_usa-stocks.jpg?v=1795526628&w=1920&h=1080",
-      "time": "Nov 30, 9:35 AM",
+      "time": "Nov 30, 9:42 AM",
       "coverage": 5,
-      "ts": 1796049338000
+      "ts": 1796049770000
     },
     {
       "title": "Here are Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Roblox, Goldman Sachs & more",
@@ -57,6 +57,27 @@
       "ts": 1796044117000
     },
     {
+      "title": "Anthropic CEO details plan to slow AI’s ability to improve itself",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/technology/article-anthropic-ceo-details-plan-to-slow-ais-ability-to-improve-itself/",
+      "snippet": "Company will adopt a waiting period before deploying frontier models to improve the capabilities of future AI models, Amodei says",
+      "image": "https://www.theglobeandmail.com/resizer/v2/GYBFJS3W5BA7DF47F6SCFU36QQ.JPG?auth=e58692c045fa7811e7d59181a002104f3c394d6505a3436b30d636e32d1e8b33&smart=true&width=3979&height=2653",
+      "time": "Nov 30, 9:41 AM",
+      "coverage": 2,
+      "ts": 1796049712000
+    },
+    {
+      "title": "Oil Futures Rise As OPEC+ Puts Off 2027 Output Decisions",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-may-be-buoyed-by-supply-concerns-bc5f4300?mod=rss_markets_main",
+      "snippet": "Oil futures rose as the market digested the OPEC+ decision to continue discussing 2027 output policy through March, with a decision on production targets planned for early June.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Nov 30, 9:41 AM",
+      "coverage": 2,
+      "ts": 1796049660000
+    },
+    {
       "title": "Best Buy led holiday-week returns among Black Friday retailers",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/best-buy-led-holidayweek-returns-among-black-friday-retailers-93CH-5056246",
@@ -75,17 +96,6 @@
       "time": "Nov 30, 9:31 AM",
       "coverage": 2,
       "ts": 1796049091000
-    },
-    {
-      "title": "U.S. Natural Gas Futures Extend Losses on Weather Outlook",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-losses-on-weather-outlook-1788d1f7?mod=rss_markets_main",
-      "snippet": "U.S. natural gas futures fell, with a mild December weather outlook weighing on expectations for heating demand.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Nov 30, 9:18 AM",
-      "coverage": 2,
-      "ts": 1796048280000
     },
     {
       "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
@@ -116,16 +126,6 @@
       "time": "Nov 30, 7:09 AM",
       "coverage": 2,
       "ts": 1796040540000
-    },
-    {
-      "title": "Canada’s GDP grows 2.2% in third quarter led by government, business spending",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-september-and-third-quarter-gdp-numbers-statistics-canada/",
-      "snippet": "Better-than-expected growth likely to increase chances of a rate hike next month",
-      "image": "https://www.theglobeandmail.com/resizer/v2/NK5WXXMCGVFODKQNBPMSLDPS74.jpg?auth=d6d011930c36ca96d8003a067002aa6968078a34961f4b81d3c17746062a786d&smart=true&width=6500&height=4653",
-      "time": "Nov 30, 6:49 AM",
-      "coverage": 2,
-      "ts": 1796039373000
     },
     {
       "title": "Are tech founders and CEOs 'too big to fail?' Jensen Huang’s Nvidia return sparks debate",
@@ -298,6 +298,15 @@
       "image": "https://content-media.investing.com/news/moved_LYNXMPEG1C0LL_L.jpg"
     },
     {
+      "time": "9:18 AM",
+      "title": "WSJ Markets — U.S. Natural Gas Futures Extend Losses on Weather Outlook",
+      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-losses-on-weather-outlook-1788d1f7?mod=rss_markets_main",
+      "ts": 1796048280000,
+      "snippet": "U.S. natural gas futures fell, with a mild December weather outlook weighing on expectations for heating demand.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "9:15 AM",
       "title": "Investing.com — European shares hover at one-week highs ahead of key inflation data",
       "url": "https://www.investing.com/news/stock-market-news/european-shares-extend-rally-to-hit-oneweek-highs-ahead-of-key-inflation-data-5055101",
@@ -310,13 +319,6 @@
       "url": "https://www.investing.com/news/stock-market-news/anthropic-to-adopt-waiting-period-before-using-frontier-ai-to-improve-future-ai-models-5056133",
       "ts": 1796048030000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT16I_L.jpg"
-    },
-    {
-      "time": "9:13 AM",
-      "title": "Investing.com — Nvidia to deploy tracking tools to curb chip smuggling",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-to-deploy-tracking-tools-to-curb-chip-smuggling-5056198",
-      "ts": 1796048014000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT176_L.jpg"
     }
   ]
 }
