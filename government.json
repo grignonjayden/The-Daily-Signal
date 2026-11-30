@@ -1,5 +1,5 @@
 {
-  "generated_at": "Nov 30, 2026, 3:58 PM ET",
+  "generated_at": "Nov 30, 2026, 4:32 PM ET",
   "date_key": "2026-11-30",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -12,7 +12,19 @@
       "analysis": false,
       "sector": "Infrastructure",
       "time": "Nov 30",
-      "date": "2026-11-30T23:45:28.000Z",
+      "date": "2026-12-01T01:26:36.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "AI minister announces $52M for Ottawa businesses in tech, manufacturing, defence",
+      "url": "https://www.cp24.com/news/canada/2026/11/30/ai-minister-announces-52m-for-ottawa-businesses-in-tech-manufacturing-defence/",
+      "image": "https://www.cp24.com/resizer/v2/SGNFQNWLJBFHLCRP5PYBRXCRHU.JPG?auth=e0cd4b636671a6e054f74ba4c875a72fc9cd8c3c24f0aec20940f249311f6416&smart=true&width=5725&height=3220",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Defence",
+      "time": "Nov 30",
+      "date": "2026-11-30T21:07:47.000Z",
       "group": "sector"
     },
     {
@@ -225,14 +237,14 @@
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
+    },
+    {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
     },
     {
       "source": "Canada Media Fund",
@@ -245,11 +257,6 @@
       "kept": 2
     },
     {
-      "source": "CDEV",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
@@ -257,7 +264,12 @@
     {
       "source": "CP24",
       "fetched": 200,
-      "kept": 2
+      "kept": 3
+    },
+    {
+      "source": "CDEV",
+      "fetched": 20,
+      "kept": 0
     }
   ]
 }
