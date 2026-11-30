@@ -1,7 +1,7 @@
 {
-  "generated_at": "Nov 30, 2026, 2:33 PM ET",
+  "generated_at": "Nov 30, 2026, 2:36 PM ET",
   "date_key": "2026-11-30",
-  "updated_ts": 1796067186104,
+  "updated_ts": 1796067405849,
   "articles": [
     {
       "title": "Nasdaq rises as Tesla and Anthropic help build on last week’s tech comeback: Live updates",
@@ -9,9 +9,9 @@
       "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
       "snippet": "Monday's trading action saw technology names continue to gain some ground following a strong week for investors.",
       "image": "https://image.cnbcfm.com/api/v1/image/108557486-1795449758810-gettyimages-2306507012-anotherday41812403_hs4scjlw.jpeg?v=1795449858&w=1920&h=1080",
-      "time": "Nov 30, 2:19 PM",
+      "time": "Nov 30, 2:34 PM",
       "coverage": 5,
-      "ts": 1796066368000
+      "ts": 1796067261000
     },
     {
       "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
@@ -90,9 +90,9 @@
       "url": "https://www.investing.com/news/stock-market-news/teslaspacex-merger-key-synergies-opportunities-and-risks-for-investors-5056575",
       "snippet": "",
       "image": "https://content-media.investing.com/news/moved_LYNXMPEM4J1V4_1200_L.jpg",
-      "time": "Nov 30, 1:48 PM",
+      "time": "Nov 30, 2:24 PM",
       "coverage": 3,
-      "ts": 1796064526000
+      "ts": 1796066685000
     },
     {
       "title": "U.S. Natural Gas Futures Extend Losses on Weather Outlook",
@@ -225,6 +225,15 @@
   ],
   "ticker": [
     {
+      "time": "2:33 PM",
+      "title": "WSJ Markets — Gold Futures Fall for Third Straight Month in November",
+      "url": "https://www.wsj.com/finance/commodities-futures/golds-rebound-likely-to-remain-uneven-7e11b5f6?mod=rss_markets_main",
+      "ts": 1796067180000,
+      "snippet": "Gold futures gave back early gains and settled 0.1% lower at $3,637.70 troy ounce, closing the month with a 6.4% loss. “The $3,700-per-ounce level has emerged as a significant psychological and technical barrier for…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "2:31 PM",
       "title": "CNBC — Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
       "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
@@ -241,12 +250,42 @@
       "image": "https://images.mktw.net/im-59772288"
     },
     {
+      "time": "2:29 PM",
+      "title": "Bloomberg — Manufacturing Association Head Urges Permitting Bill Passage",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/manufacturing-group-head-urges-permitting-bill-passage-video",
+      "ts": 1796066960000,
+      "snippet": "Jay Timmons, CEO of the National Association of Manufacturers, said that the US manufacturers could immediately save $4 billion on lost energy costs if Congress passes the permitting reform bill that is about to be…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "2:25 PM",
       "title": "CNBC — Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
       "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
       "ts": 1796066719000,
       "snippet": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
       "image": "https://image.cnbcfm.com/api/v1/image/108560543-1796022840625-gettyimages-2301068668-cfoto-oilstora261022_npI2v.jpeg?v=1796024071&w=1920&h=1080"
+    },
+    {
+      "time": "2:24 PM",
+      "title": "Investing.com — IATA launches investigation over workplace conduct after Walsh allegations",
+      "url": "https://www.investing.com/news/stock-market-news/iata-launches-investigation-over-workplace-conduct-after-walsh-allegations-5056610",
+      "ts": 1796066677000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT1OX_L.jpg"
+    },
+    {
+      "time": "2:24 PM",
+      "title": "Investing.com — OpenAI calls for shared AI safety standards as Anthropic tightens safeguards",
+      "url": "https://www.investing.com/news/stock-market-news/openai-calls-for-shared-ai-safety-standards-as-anthropic-tightens-safeguards-5056617",
+      "ts": 1796066673000,
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM54006_L.jpg"
+    },
+    {
+      "time": "2:24 PM",
+      "title": "Investing.com — Crux AI seeks to expand $22B AI chips loan to $29B - report",
+      "url": "https://www.investing.com/news/stock-market-news/crux-ai-seeks-to-expand-22b-ai-chips-loan-to-29b--report-5056603",
+      "ts": 1796066657000,
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEJ4G0FJ_L.jpg"
     },
     {
       "time": "2:20 PM",
@@ -273,48 +312,12 @@
       "image": "https://images.mktw.net/im-80088083"
     },
     {
-      "time": "2:14 PM",
-      "title": "Investing.com — Crux AI seeks to expand $22B AI chips loan to $29B - report",
-      "url": "https://www.investing.com/news/stock-market-news/crux-ai-seeks-to-expand-22b-ai-chips-loan-to-29b--report-5056603",
-      "ts": 1796066040000,
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEJ4G0FJ_L.jpg"
-    },
-    {
       "time": "2:13 PM",
       "title": "CNBC — House intelligence panel leadership dropped from Huang interview",
       "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
       "ts": 1796065985000,
       "snippet": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
       "image": "https://image.cnbcfm.com/api/v1/image/106868901-1618499456649-jim.jpg?v=1796065206&w=1920&h=1080"
-    },
-    {
-      "time": "2:12 PM",
-      "title": "Investing.com — Exclusive-Anthropic plans announcement around the security of post-quantum encryption, sources say",
-      "url": "https://www.investing.com/news/stock-market-news/exclusiveanthropic-plans-announcement-around-the-security-of-postquantum-encryption-sources-say-5056376",
-      "ts": 1796065979000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT1EM_L.jpg"
-    },
-    {
-      "time": "2:06 PM",
-      "title": "Globe and Mail — Canadians concerned about complexity of grocery pricing practices, watchdog says",
-      "url": "https://www.theglobeandmail.com/business/article-canadians-concerned-about-complexity-of-grocery-pricing-practices/",
-      "ts": 1796065579000,
-      "snippet": "In consultations, respondents flagged issues with personalized pricing, loyalty discounts, dynamic pricing and multibuy promotions",
-      "image": "https://www.theglobeandmail.com/resizer/v2/YHXRZF4AARHN5C3NNIWVLXJCWE.jpg?auth=6e01181e402e2cf3c615b23c23cf3f7d174f880a4d9174363e9d870ac5c48fa1&smart=true&width=6929&height=4619"
-    },
-    {
-      "time": "2:05 PM",
-      "title": "Investing.com — Palo Alto Networks and Anthropic among market cap stock movers on Monday",
-      "url": "https://www.investing.com/news/stock-market-news/palo-alto-networks-and-anthropic-among-market-cap-stock-movers-on-monday-93CH-5056592",
-      "ts": 1796065546000,
-      "image": "https://content-media.investing.com/news/NirZukFounderCTOatPaloAltoNetworks_800x533_L_1639489254.jpg"
-    },
-    {
-      "time": "2:05 PM",
-      "title": "Investing.com — Nasdaq, S&P jumps amid rejuvenated AI trade sentiment",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-as-markets-look-to-bigger-rebound-in-tech-5054779",
-      "ts": 1796065502000,
-      "image": "https://content-media.investing.com/news/LYNXMPEM4K17E_1200_L.jpg"
     }
   ]
 }
