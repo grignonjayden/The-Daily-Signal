@@ -1,7 +1,7 @@
 {
-  "generated_at": "Nov 30, 2026, 10:16 AM ET",
+  "generated_at": "Nov 30, 2026, 10:20 AM ET",
   "date_key": "2026-11-30",
-  "updated_ts": 1796051801739,
+  "updated_ts": 1796052003180,
   "articles": [
     {
       "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
@@ -57,13 +57,15 @@
       "ts": 1796045637000
     },
     {
-      "title": "Why is Nebius stock surging today?",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-nebius-stock-surging-today-93CH-5056310",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXNPEC0Q0MJ_M.jpg",
-      "time": "Nov 30, 10:06 AM",
-      "ts": 1796051217000
+      "title": "Dollar Rises as Tech Stocks Recover, Markets Bet on December Fed Rate Rise",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
+      "snippet": "The dollar rose as tech stocks recovered and the markets bet on a December Fed rate rise.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Nov 30, 7:11 AM",
+      "coverage": 3,
+      "ts": 1796040660000
     },
     {
       "title": "Why is Western Digital stock surging today?",
@@ -75,6 +77,15 @@
       "ts": 1796051059000
     },
     {
+      "title": "Why is IREN stock surging today?",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-iren-stock-surging-today-93CH-5056305",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/LYNXNPEC0E0NI_M.jpg",
+      "time": "Nov 30, 10:02 AM",
+      "ts": 1796050956000
+    },
+    {
       "title": "My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
@@ -83,17 +94,6 @@
       "time": "Nov 30, 9:49 AM",
       "coverage": 2,
       "ts": 1796050140000
-    },
-    {
-      "title": "Oil Futures Rise As OPEC+ Puts Off 2027 Output Decisions",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-may-be-buoyed-by-supply-concerns-bc5f4300?mod=rss_markets_main",
-      "snippet": "Oil futures rose as the market digested the OPEC+ decision to continue discussing 2027 output policy through March, with a decision on production targets planned for early June.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Nov 30, 9:41 AM",
-      "coverage": 2,
-      "ts": 1796049660000
     },
     {
       "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
@@ -225,6 +225,14 @@
   ],
   "ticker": [
     {
+      "time": "10:17 AM",
+      "title": "CNBC — Summit shares soar more than 70% after lung cancer drug cuts risk of disease progression in late-stage trial",
+      "url": "https://www.cnbc.com/2026/11/30/summits-lung-cancer-drug-cuts-risk-of-disease-progression.html",
+      "ts": 1796051841000,
+      "snippet": "Summit shares surged more than 70% in premarket trading, weeks after the FDA declined to approve ivonescimab for a different group of lung cancer patients.",
+      "image": "https://image.cnbcfm.com/api/v1/image/107200426-1677524799648-gettyimages-103046683-9a587c39-1730-4231-8f68-7125ea697788.jpeg?v=1796046518&w=1920&h=1080"
+    },
+    {
       "time": "10:10 AM",
       "title": "Investing.com — Why is Coherent stock rallying today?",
       "url": "https://www.investing.com/news/stock-market-news/why-is-coherent-stock-rallying-today-93CH-5056316",
@@ -269,11 +277,11 @@
       "fallback_image": true
     },
     {
-      "time": "10:02 AM",
-      "title": "Investing.com — Why is IREN stock surging today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-iren-stock-surging-today-93CH-5056305",
-      "ts": 1796050956000,
-      "image": "https://content-media.investing.com/news/LYNXNPEC0E0NI_M.jpg"
+      "time": "10:06 AM",
+      "title": "Investing.com — Why is Nebius stock surging today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-nebius-stock-surging-today-93CH-5056310",
+      "ts": 1796051217000,
+      "image": "https://content-media.investing.com/news/LYNXNPEC0Q0MJ_M.jpg"
     },
     {
       "time": "10:01 AM",
@@ -304,13 +312,6 @@
       "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288",
       "ts": 1796050476000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT0SY_L.jpg"
-    },
-    {
-      "time": "9:54 AM",
-      "title": "Investing.com — US daily air passengers top 3 million for first time since November 2025",
-      "url": "https://www.investing.com/news/stock-market-news/us-daily-air-passengers-top-3-million-for-first-time-since-november-2025-5056238",
-      "ts": 1796050464000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT18G_L.jpg"
     }
   ]
 }
