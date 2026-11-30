@@ -1117,7 +1117,18 @@
   .pf-seg2 { display: inline-flex; gap: 2px; background: var(--surface-alt); border-radius: 999px; padding: 3px; }
   .pf-seg2 button { all: unset; cursor: pointer; font-size: 13px; font-weight: 700; color: var(--ink-soft); padding: 6px 14px; border-radius: 999px; -webkit-tap-highlight-color: transparent; }
   .pf-seg2 button.active { background: var(--surface); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
-  .pf-dash { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0 0 8px; }
+  .pf-dash { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 0; }
+  .pf-home-main { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+  @media (min-width: 1000px) {
+    .pf-home { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 28px; align-items: start; }
+    .pf-home-side { position: sticky; top: 16px; }
+  }
+  @media (max-width: 999px) {
+    .pf-home { display: flex; flex-direction: column; gap: 16px; }
+    .pf-home-main { display: contents; }
+    .pf-home-main > * { order: 2; } .pf-home-main > .pf-early { order: 0; } .pf-home-side { order: 1; }
+    .pf-dash { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
   @media (max-width: 700px) { .pf-dash { grid-template-columns: 1fr; gap: 10px; } }
   .pf-card { all: unset; box-sizing: border-box; cursor: pointer; display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 16px 18px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-sm); color: var(--ink); -webkit-tap-highlight-color: transparent; }
   .pf-card:focus-visible { outline: 2px solid var(--ink-faint); }
@@ -3445,6 +3456,15 @@ function pfDraw() {
     foot.appendChild(clr);
   }
   mainPanel.appendChild(foot);
+  // Layout (Nov 30): the four preview cards sit in a right-hand sidebar on wide screens; on phones they come right after "Why your portfolio moved".
+  const dash = mainPanel.querySelector('.pf-dash');
+  if (dash) {
+    const home = el('div', { className: 'w-span-12 pf-home' }), main = el('div', { className: 'pf-home-main' }), side = el('aside', { className: 'pf-home-side' });
+    side.setAttribute('aria-label', 'Net worth, Watchlist, Activity and Analysis');
+    const kids = [...mainPanel.children], di = kids.indexOf(dash);
+    kids.forEach((c, i) => { if (c === dash) return; if (i <= di + 1) c.classList.add('pf-early'); main.appendChild(c); });
+    side.appendChild(dash); home.appendChild(main); home.appendChild(side); mainPanel.appendChild(home);
+  }
 }
 // ---------- Watchlist, Activity, Net worth (Module 4, Nov 30) — saved only in this browser ----------
 const WL_KEY = 'tds-watchlist', ACT_KEY = 'tds-activity', NW_KEY = 'tds-networth';
