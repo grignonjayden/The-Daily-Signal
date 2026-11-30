@@ -1,7 +1,7 @@
 {
-  "generated_at": "Nov 30, 2026, 12:02 PM ET",
+  "generated_at": "Nov 30, 2026, 12:06 PM ET",
   "date_key": "2026-11-30",
-  "updated_ts": 1796058156274,
+  "updated_ts": 1796058372720,
   "articles": [
     {
       "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
@@ -9,9 +9,9 @@
       "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
       "snippet": "Monday's trading action saw technology names continue to gain some ground following a strong week for investors.",
       "image": "https://image.cnbcfm.com/api/v1/image/108557486-1795449758810-gettyimages-2306507012-anotherday41812403_hs4scjlw.jpeg?v=1795449858&w=1920&h=1080",
-      "time": "Nov 30, 12:00 PM",
+      "time": "Nov 30, 12:04 PM",
       "coverage": 3,
-      "ts": 1796058022000
+      "ts": 1796058273000
     },
     {
       "title": "Targa strikes $13.3 billion deal for Kinetik, boosting Permian gas processing",
@@ -226,6 +226,15 @@
   ],
   "ticker": [
     {
+      "time": "12:01 PM",
+      "title": "Bloomberg — Connecticut Plans $1.2 Billion Debt Sale for Transit Upgrades",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/connecticut-plans-1-2-billion-debt-sale-for-transit-upgrades",
+      "ts": 1796058082000,
+      "snippet": "The state of Connecticut is looking to sell $1.2 billion of bonds this week to help fund transportation infrastructure upgrades.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "12:00 PM",
       "title": "MarketWatch — These were the worst-performing stocks during a November marked by market mood swings",
       "url": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
@@ -312,13 +321,6 @@
       "ts": 1796056200000,
       "snippet": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
       "image": "https://images.mktw.net/im-59772288"
-    },
-    {
-      "time": "11:25 AM",
-      "title": "Investing.com — Exclusive-Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-      "url": "https://www.investing.com/news/stock-market-news/exclusiveoverwhelmed-cyber-firms-turn-away-hack-victims-as-aipowered-attacks-surge-5055355",
-      "ts": 1796055914000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT0VA_L.jpg"
     }
   ]
 }
