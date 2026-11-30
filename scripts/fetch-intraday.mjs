@@ -20,8 +20,8 @@ async function bars(symbol) { // [[ms, close], ...] for range=5d interval=15m
   }
   return null;
 }
-// Price at or just before t (within 3 days), so a quiet stock keeps its last trade.
-function at(series, t) { let v = null; for (const [ts, p] of series) { if (ts <= t + 60e3) v = p; else break; } return v; }
+// Price at or just before t, so a quiet stock keeps its last trade; before its first bar, use its first price.
+function at(series, t) { let v = null; for (const [ts, p] of series) { if (ts <= t + 60e3) v = p; else break; } return v == null && series.length ? series[0][1] : v; }
 
 const quotes = (existsSync('quotes.json') ? JSON.parse(readFileSync('quotes.json', 'utf8')).quotes || [] : []).filter(q => q.h && (q.x === 'TSX' || q.x === 'US'));
 if (!quotes.length) { console.error('No quotes.json yet; skipping intraday.'); process.exit(0); }
@@ -41,7 +41,10 @@ for (let i = 0; i < quotes.length; i += 10) {
     const ser = await bars(q.x === 'TSX' ? q.s + '.TO' : q.s); if (!ser || ser.length < 5) return;
     const last = ser[ser.length - 1][1];
     const ratio = grid => grid.map(t => { const p = at(ser, t); return p == null ? null : Math.round(p / last * 10000); });
-    out[q.x + ':' + q.s] = { d: ratio(d1), w: ratio(w1) };
+    const d = ratio(d1);
+    // 1D starts from this stock's own previous close (the TSX can trade on U.S. holidays and vice versa).
+    const own = ser.filter(([t]) => t < session[0]); if (before.length && own.length) d[0] = Math.round(own[own.length - 1][1] / last * 10000);
+    out[q.x + ':' + q.s] = { d, w: ratio(w1) };
   }));
 }
 if (Object.keys(out).length < 20) { console.error('Too few intraday series; keeping intraday.json unchanged.'); process.exit(0); }
