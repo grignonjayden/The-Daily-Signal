@@ -1108,38 +1108,24 @@
   html.no-boxes .pf-add-pop .widget, html.no-boxes[data-theme="dark"] .pf-add-pop .widget { padding: 0; border-bottom: none; }
   html.no-boxes .info-box, html.no-boxes .pf-sug { --surface-alt: #E8E8EC; }
   html.no-boxes[data-theme="dark"] .info-box, html.no-boxes[data-theme="dark"] .pf-sug { --surface-alt: #232731; }
-  /* ---------- Sidebar navigation (Nov 30): each tab opens as its own page ---------- */
-  #tabBar { display: none !important; }
-  .side-nav { position: fixed; z-index: 900; font-family: 'Manrope', sans-serif; }
-  .sn-logo { font-weight: 800; font-size: 15px; letter-spacing: -0.02em; color: var(--ink); margin: 4px 0 16px; }
-  .sn-btn { all: unset; box-sizing: border-box; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 70px; padding: 9px 2px 8px; border-radius: 14px; color: var(--ink-soft); font-size: 10.5px; font-weight: 700; letter-spacing: -0.01em; text-align: center; white-space: nowrap; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
-  .sn-btn svg { width: 20px; height: 20px; }
-  .sn-btn:hover { color: var(--ink); }
-  .sn-btn.active { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-sm); }
-  .sn-btn:focus-visible { outline: 2px solid var(--ink-faint); outline-offset: 1px; }
-  .sn-sep { width: 34px; height: 1px; background: var(--line); margin: 8px 0; flex: none; }
+  /* ---------- Portfolio section sidebar (Nov 30): Portfolio, Watchlist, Activity, Net worth, Insights, My News ---------- */
+  .pf-nav { display: none; font-family: 'Manrope', sans-serif; }
+  .pf-mode .pf-nav { display: flex; }
+  .pf-nav-btn { all: unset; box-sizing: border-box; cursor: pointer; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; color: var(--ink-soft); font-size: 14px; font-weight: 700; white-space: nowrap; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+  .pf-nav-btn svg { width: 18px; height: 18px; flex: none; }
+  .pf-nav-btn:hover { color: var(--ink); }
+  .pf-nav-btn.active { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-sm); }
+  .pf-nav-btn:focus-visible { outline: 2px solid var(--ink-faint); }
   @media (min-width: 900px) {
-    body { padding-left: 86px; }
-    .side-nav { top: 0; left: 0; bottom: 0; width: 86px; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 18px 0; border-right: 1px solid var(--line); background: color-mix(in srgb, var(--bg) 85%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); overflow-y: auto; }
-    .sn-more { display: none !important; }
+    .pf-mode #pageBody { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 28px; align-items: start; }
+    .pf-nav { flex-direction: column; gap: 2px; position: sticky; top: 18px; padding: 8px 18px 8px 0; border-right: 1px solid var(--line); }
   }
   @media (max-width: 899px) {
-    body { padding-bottom: calc(74px + env(safe-area-inset-bottom)); }
-    .side-nav { left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(5, 1fr); padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); background: color-mix(in srgb, var(--surface) 92%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-top: 1px solid var(--line); }
-    .side-nav .sn-logo, .side-nav .sn-sep, .side-nav .sn-desk { display: none; }
-    .sn-btn { width: auto; font-size: 10.5px; }
+    .pf-nav { gap: 4px; overflow-x: auto; margin: -6px -20px 14px; padding: 4px 20px 10px; scrollbar-width: none; border-bottom: 1px solid var(--line); }
+    .pf-nav::-webkit-scrollbar { display: none; }
+    .pf-nav-btn { flex-direction: column; gap: 4px; padding: 8px 10px; font-size: 11.5px; min-width: 64px; }
+    .pf-nav-btn svg { width: 19px; height: 19px; }
   }
-  /* "More" sheet on phones: every page as a tile */
-  .sn-sheet .info-box { max-width: 520px; }
-  .sn-sheet h2 { font-size: 18px; margin: 0 0 4px; }
-  .sn-sheet-cap { font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-faint); margin: 16px 0 8px; }
-  .sn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-  .sn-tile { all: unset; box-sizing: border-box; cursor: pointer; display: flex; flex-direction: column; gap: 10px; padding: 14px; border-radius: 14px; background: var(--surface-alt); color: var(--ink); font-weight: 700; font-size: 14px; -webkit-tap-highlight-color: transparent; }
-  .sn-tile svg { width: 20px; height: 20px; }
-  .sn-tile small { display: block; font-size: 11.5px; font-weight: 500; color: var(--ink-soft); margin-top: 2px; line-height: 1.35; }
-  .sn-tile.active { outline: 2px solid var(--ink); }
-  @media (max-width: 899px) { .sn-sheet { align-items: flex-end; padding: 0; } .sn-sheet .info-box { border-radius: 20px 20px 0 0; max-width: none; padding-bottom: calc(20px + env(safe-area-inset-bottom)); } }
-
   /* ---------- Watchlist / Activity / Net worth (Module 4, Nov 30) ---------- */
   .pg-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-bottom: 6px; }
   .pg-big { font-family: 'Manrope', sans-serif; font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; color: var(--ink); }
@@ -1212,12 +1198,16 @@
 
   <div class="tab-bar" id="tabBar"></div>
 
+  <div id="pageBody">
+  <nav class="pf-nav" id="pfNav" aria-label="Portfolio pages"></nav>
   <div id="mainPanel">
     <div class="widget w-span-12">
       <div class="empty">
         <p>Loading today's briefing… Nothing here is a recommendation — it's a starting point for your own thinking.</p>
       </div>
     </div>
+  </div>
+
   </div>
 
   <details class="disclaimer" id="pageFoot"><summary>Disclaimer &amp; notes</summary><div id="pageNotes"></div><p>This is a research digest generated from current news, not investment advice. It does not recommend buying or selling any security. Market news is noisy — a single day's headlines rarely justify a large change in belief. Always do your own research and consider talking to a licensed financial advisor before making investment decisions.</p></details>
@@ -4809,59 +4799,36 @@ function renderTabBar() {
     if (!wt.firstChild || wt.firstChild.nodeType === 3) { const ic = svgIcon(ICONS.lightbulb); ic.style.color = TAB_CONFIG.why.color; wt.prepend(ic); }
     wt.onclick = () => switchTab(activeTab === 'why' ? 'markets' : 'why');
   }
-  renderSideNav();
+  Object.keys(TAB_CONFIG).forEach(key => {
+    const cfg = TAB_CONFIG[key];
+    if (cfg.hidden || cfg.inHeader || (PF_PAGES.includes(key) && key !== 'portfolio')) return;
+    const on = key === activeTab || (key === 'portfolio' && PF_PAGES.includes(activeTab));
+    const btn = el('button', { className: 'tab-btn' + (on ? ' active' : '') });
+    const ic = svgIcon(ICONS[cfg.icon]);
+    if (cfg.color) ic.style.color = cfg.color; // coloured tab icon
+    btn.appendChild(ic);
+    btn.appendChild(document.createTextNode(cfg.label));
+    btn.onclick = () => switchTab(key);
+    bar.appendChild(btn);
+  });
+  renderPfNav();
 }
-// Sidebar (desktop) / bottom bar (phone): each button opens that tab as its own page (Nov 30).
-const NAV_GROUPS = [['Briefing', ['markets', 'crypto', 'news', 'canada']], ['You', ['portfolio', 'watchlist', 'activity', 'networth', 'insights', 'mynews']]];
-const NAV_PHONE = ['markets', 'crypto', 'news', 'portfolio'];
-const NAV_DESC = { markets: 'Stocks, indexes and sectors today', crypto: 'Coins and crypto themes', news: 'Headlines, Ottawa and policy', canada: 'Daily Canadian numbers',
-  portfolio: 'What you own, in plain numbers', watchlist: 'Things you’re keeping an eye on', activity: 'What you added or changed', networth: 'Own minus owe',
-  insights: 'Risk and reward for your mix', mynews: 'Stories that could reach you' };
-function navBtn(key, cls) {
-  const cfg = TAB_CONFIG[key];
-  const b = el('button', { className: 'sn-btn' + (cls ? ' ' + cls : '') + (key === activeTab ? ' active' : '') }); b.type = 'button';
-  b.appendChild(svgIcon(ICONS[cfg.icon])); b.appendChild(el('span', { text: cfg.label }));
-  b.title = cfg.label + ' · ' + (NAV_DESC[key] || '');
-  if (key === activeTab) b.setAttribute('aria-current', 'page');
-  b.onclick = () => switchTab(key);
-  return b;
-}
-function renderSideNav() {
-  let nav = document.getElementById('sideNav');
-  if (!nav) { nav = document.createElement('nav'); nav.id = 'sideNav'; nav.className = 'side-nav'; nav.setAttribute('aria-label', 'Pages'); document.body.appendChild(nav); }
+// Portfolio section: its own sidebar (desktop) / scrolling row (phone); each button opens a full page (Nov 30).
+const PF_PAGES = ['portfolio', 'watchlist', 'activity', 'networth', 'insights', 'mynews'];
+function renderPfNav() {
+  const nav = document.getElementById('pfNav'), on = PF_PAGES.includes(activeTab);
+  document.querySelector('.wrap').classList.toggle('pf-mode', on);
   nav.innerHTML = '';
-  nav.appendChild(el('div', { className: 'sn-logo', text: 'TDS' }));
-  NAV_GROUPS.forEach(([, keys], gi) => {
-    if (gi) nav.appendChild(el('div', { className: 'sn-sep' }));
-    keys.forEach(k => nav.appendChild(navBtn(k, NAV_PHONE.includes(k) ? '' : 'sn-desk')));
+  if (!on) return;
+  PF_PAGES.forEach(k => {
+    const cfg = TAB_CONFIG[k];
+    const b = el('button', { className: 'pf-nav-btn' + (k === activeTab ? ' active' : '') }); b.type = 'button';
+    b.appendChild(svgIcon(ICONS[cfg.icon])); b.appendChild(el('span', { text: cfg.label }));
+    if (k === activeTab) b.setAttribute('aria-current', 'page');
+    b.onclick = () => switchTab(k);
+    nav.appendChild(b);
   });
-  const inMore = !NAV_PHONE.includes(activeTab) && activeTab !== 'why';
-  const more = el('button', { className: 'sn-btn sn-more' + (inMore ? ' active' : '') }); more.type = 'button';
-  more.appendChild(svgIcon(ICONS.menu)); more.appendChild(el('span', { text: inMore ? TAB_CONFIG[activeTab].label : 'More' }));
-  more.setAttribute('aria-label', 'More pages'); more.onclick = openNavSheet;
-  nav.appendChild(more);
-}
-function openNavSheet() {
-  const overlay = el('div', { className: 'info-overlay sn-sheet' });
-  const box = el('div', { className: 'info-box card-pop' }); box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'All pages');
-  box.appendChild(el('h2', { text: 'All pages' }));
-  NAV_GROUPS.forEach(([cap, keys]) => {
-    box.appendChild(el('div', { className: 'sn-sheet-cap', text: cap }));
-    const g = el('div', { className: 'sn-grid' });
-    keys.forEach(k => {
-      const t = el('button', { className: 'sn-tile' + (k === activeTab ? ' active' : '') }); t.type = 'button';
-      const ic = svgIcon(ICONS[TAB_CONFIG[k].icon]); ic.style.color = TAB_CONFIG[k].color; t.appendChild(ic);
-      const txt = el('span', { text: TAB_CONFIG[k].label }); txt.appendChild(el('small', { text: NAV_DESC[k] })); t.appendChild(txt);
-      t.onclick = () => { shut(); switchTab(k); };
-      g.appendChild(t);
-    });
-    box.appendChild(g);
-  });
-  overlay.appendChild(box); document.body.appendChild(overlay);
-  const onKey = e => { if (e.key === 'Escape') shut(); };
-  const shut = () => { overlay.remove(); document.removeEventListener('keydown', onKey); };
-  overlay.addEventListener('click', e => { if (e.target === overlay) shut(); });
-  document.addEventListener('keydown', onKey);
+  const act = nav.querySelector('.active'); if (act && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = act.offsetLeft - 20;
 }
 
 async function switchTab(key, fromHistory) {
