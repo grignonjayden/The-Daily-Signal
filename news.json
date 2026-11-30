@@ -1,7 +1,7 @@
 {
-  "generated_at": "Nov 29, 2026, 7:09 PM ET",
+  "generated_at": "Nov 29, 2026, 7:12 PM ET",
   "date_key": "2026-11-29",
-  "updated_ts": 1795997344987,
+  "updated_ts": 1795997548977,
   "articles": [
     {
       "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
@@ -24,14 +24,25 @@
       "ts": 1795978800000
     },
     {
-      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+      "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-      "snippet": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108114154-1741710289993-gettyimages-2203965898-porzycki-starlink250311_npDzQ.jpeg?v=1741710333&w=1920&h=1080",
-      "time": "Nov 29, 6:43 PM",
+      "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+      "snippet": "The Nasdaq Composite surged 6.7% last week.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108557499-1795526617938-108557499-17954511872026-11-23t162257z_1550746027_rc2ptoat6i37_rtrmadp_0_usa-stocks.jpg?v=1795526628&w=1920&h=1080",
+      "time": "Nov 29, 7:10 PM",
       "coverage": 3,
-      "ts": 1795995822000
+      "ts": 1795997409000
+    },
+    {
+      "title": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data",
+      "snippet": "Gold extended gains as a revival in risk sentiment eased liquidity pressures ahead of a slate of US jobs data that will shape interest rate expectations.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Nov 29, 6:58 PM",
+      "coverage": 3,
+      "ts": 1795996705000
     },
     {
       "title": "Microchip Technology to spin off, seek IPO for data center unit",
@@ -53,17 +64,6 @@
       "time": "Nov 29, 5:03 PM",
       "coverage": 3,
       "ts": 1795989780000
-    },
-    {
-      "title": "Brazil’s Wall Street Revels in Getting Its Banker on the Inside",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/brazil-s-wall-street-revels-in-getting-its-banker-on-the-inside",
-      "snippet": "After weeks of brushing aside warnings — from investors, economists and even some of his closest advisers — as Brazil’s financial markets cratered, President Luiz Inacio Lula da Silva couldn’t afford to stand by any…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Nov 29, 3:00 PM",
-      "coverage": 3,
-      "ts": 1795982400000
     },
     {
       "title": "Carl, 47, worries about funding a retirement split between Calgary and his European home country",
@@ -225,6 +225,15 @@
   ],
   "ticker": [
     {
+      "time": "7:01 PM",
+      "title": "Bloomberg — Service Charge Bills for London Flats Top £3,000 for First Time",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/service-charge-bills-for-london-flats-top-3-000-for-first-time",
+      "ts": 1795996860000,
+      "snippet": "Service charges on London apartments rose 5.4% in 2026, according to data from real estate agent Hamptons, topping £3,000 ($3,930) a year on average for the first time.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "6:59 PM",
       "title": "Bloomberg — Japan’s Factory Output Unexpectedly Falls in October",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/japan-s-factory-output-unexpectedly-falls-in-october",
@@ -234,12 +243,12 @@
       "fallback_image": true
     },
     {
-      "time": "6:41 PM",
-      "title": "CNBC — Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
-      "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
-      "ts": 1795995662000,
-      "snippet": "The Nasdaq Composite surged 6.7% last week.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108557499-1795526617938-108557499-17954511872026-11-23t162257z_1550746027_rc2ptoat6i37_rtrmadp_0_usa-stocks.jpg?v=1795526628&w=1920&h=1080"
+      "time": "6:43 PM",
+      "title": "CNBC — Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "ts": 1795995822000,
+      "snippet": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108114154-1741710289993-gettyimages-2203965898-porzycki-starlink250311_npDzQ.jpeg?v=1741710333&w=1920&h=1080"
     },
     {
       "time": "6:17 PM",
@@ -316,13 +325,6 @@
       "ts": 1795988276000,
       "snippet": "A couple of things happened that should make you think twice about the doom and gloom that brought us to this place.",
       "image": "https://image.cnbcfm.com/api/v1/image/108549916-1794487528395-gettyimages-2212776462-_d1_0371_ey3o2xbd.jpeg?v=1795450267&w=1920&h=1080"
-    },
-    {
-      "time": "4:20 PM",
-      "title": "Investing.com — Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-      "url": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5054715",
-      "ts": 1795987203000,
-      "image": "https://content-media.investing.com/news/MoscowExchange_800x533_L_1523197750.jpg"
     }
   ]
 }
