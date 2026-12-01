@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 1:35 PM ET",
+  "generated_at": "Dec 1, 2026, 1:38 PM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796150126848,
+  "updated_ts": 1796150327986,
   "articles": [
     {
       "title": "Advent calendars are bigger than ever — now that they contain wine, tinned fish and lingerie",
@@ -14,14 +14,24 @@
       "ts": 1796126461000
     },
     {
-      "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
+      "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
-      "snippet": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108526738-1793896871976-gettyimages-2299540672-TECHCRUNCH_DISRUPT.jpeg?v=1793896900&w=1920&h=1080",
-      "time": "Dec 1, 1:23 PM",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "snippet": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561444-1796132763325-108561444-1796132600591-gettyimages-2307680307-kbd15747_s41hkdxi.jpg?v=1796134471&w=1920&h=1080",
+      "time": "Dec 1, 1:35 PM",
       "coverage": 3,
-      "ts": 1796149406000
+      "ts": 1796150132000
+    },
+    {
+      "title": "Nvidia CFO says ’everything is intact’ as CEO Huang denies sharing secrets",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB03YK_L.jpg",
+      "time": "Dec 1, 1:30 PM",
+      "coverage": 3,
+      "ts": 1796149829000
     },
     {
       "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
@@ -72,15 +82,6 @@
       "time": "Dec 1, 7:56 AM",
       "coverage": 3,
       "ts": 1796129760000
-    },
-    {
-      "title": "Anthropic shakes off post-IPO slump to surpass debut opening price",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-shakes-off-postipo-slump-to-briefly-reclaim-debut-opening-price-5059329",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB03W9_L.jpg",
-      "time": "Dec 1, 1:00 PM",
-      "ts": 1796148028000
     },
     {
       "title": "Nvidia’s Jensen Huang says he does not believe he shared ‘sensitive’ information with alleged spy",
@@ -237,12 +238,57 @@
   ],
   "ticker": [
     {
+      "time": "1:37 PM",
+      "title": "CNBC — SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+      "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+      "ts": 1796150252000,
+      "snippet": "SpaceX and CoreWeave are turning to special purpose vehicles and chip-backed loans as AI financing expands beyond corporate bonds.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108432660-1792419718910-gettyimages-2283937543-260703_dcfairbrand_199.jpeg?v=1796082948&w=1920&h=1080"
+    },
+    {
+      "time": "1:35 PM",
+      "title": "CNBC — Trump Accounts get billions from major donors, but most children still haven't claimed funds",
+      "url": "https://www.cnbc.com/2026/12/01/trump-accounts-unclaimed-donations.html",
+      "ts": 1796150154000,
+      "snippet": "Trump Accounts hit $9 billion in assets one year after the Dells' $6.25 billion pledge, but millions of families still haven’t claimed their accounts.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108330858-1783348267692-gettyimages-2284334499-AFP_B9DX2YZ.jpeg?v=1796149518&w=1920&h=1080"
+    },
+    {
       "time": "1:34 PM",
       "title": "CNBC — Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93",
       "url": "https://www.cnbc.com/2026/12/01/michael-caine-the-oscar-winning-actor-whose-career-spanned-nearly-8-decades-has-died-at-93.html",
       "ts": 1796150053000,
       "snippet": "Sir Michael Caine, who rose from poverty in London to become a prolific, Oscar-winning actor with memorable roles in \"Alfie,\" \"Educating Rita\" and dozens of other films, has died at 93.",
       "image": "https://image.cnbcfm.com/api/v1/image/108561629-1796145407905-108561629-1796145202186-gettyimages-1234779659-b02v5029_200821.jpg?v=1796145415&w=1920&h=1080"
+    },
+    {
+      "time": "1:31 PM",
+      "title": "Investing.com — Amazon aims to raise $13 billion through convertible bonds sale",
+      "url": "https://www.investing.com/news/stock-market-news/amazon-aims-to-raise-13-billion-through-convertible-bonds-sale-5058832",
+      "ts": 1796149876000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB03DT_L.jpg"
+    },
+    {
+      "time": "1:31 PM",
+      "title": "Investing.com — FAA chief faults L3Harris installation in ground stop",
+      "url": "https://www.investing.com/news/stock-market-news/faa-chief-urges-congress-to-approve-501-billion-for-air-traffic-control-airports-5059018",
+      "ts": 1796149861000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB03HN_L.jpg"
+    },
+    {
+      "time": "1:24 PM",
+      "title": "Investing.com — US Army agrees to delay resumption of Washington-area helicopter flights",
+      "url": "https://www.investing.com/news/stock-market-news/us-army-agrees-to-delay-resumption-of-washingtonarea-helicopter-flights-5059378",
+      "ts": 1796149496000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB03YY_L.jpg"
+    },
+    {
+      "time": "1:23 PM",
+      "title": "CNBC — Cerebras stock soars 19% on Nvidia AI inference partnership",
+      "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+      "ts": 1796149406000,
+      "snippet": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108526738-1793896871976-gettyimages-2299540672-TECHCRUNCH_DISRUPT.jpeg?v=1793896900&w=1920&h=1080"
     },
     {
       "time": "1:22 PM",
@@ -253,20 +299,19 @@
       "image": "https://images.mktw.net/im-06958134"
     },
     {
-      "time": "1:21 PM",
-      "title": "CNBC — Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-      "ts": 1796149276000,
-      "snippet": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561444-1796132763325-108561444-1796132600591-gettyimages-2307680307-kbd15747_s41hkdxi.jpg?v=1796134471&w=1920&h=1080"
-    },
-    {
       "time": "1:20 PM",
       "title": "CNBC — S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
       "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
       "ts": 1796149255000,
       "snippet": "Markets are looking ahead to data on job openings and manufacturing orders.",
       "image": "https://image.cnbcfm.com/api/v1/image/108558519-17955384902026-11-24t163505z_1683283490_rc2duoa01v45_rtrmadp_0_usa-stocks.jpeg?v=1796047764&w=1920&h=1080"
+    },
+    {
+      "time": "1:19 PM",
+      "title": "Investing.com — Tesla registrations rise across Europe in November, Norway bucks trend",
+      "url": "https://www.investing.com/news/stock-market-news/tesla-registration-data-shows-mixed-november-sales-in-some-european-markets-5057722",
+      "ts": 1796149187000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB02O6_L.jpg"
     },
     {
       "time": "1:16 PM",
@@ -282,52 +327,6 @@
       "url": "https://www.bloomberg.com/news/videos/2026-12-01/franklin-templeton-s-dudley-sees-strong-year-for-stocks-video",
       "ts": 1796148964000,
       "snippet": "Katrina Dudley, senior investment strategist at Franklin Templeton, expects a strong year for stocks in 2027. She also speaks about Nvidia's CEO Jensen Huang appearing before lawmakers on Capitol Hill. (Source:…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "1:16 PM",
-      "title": "CNBC — Stocks making the biggest moves midday: Bloom Energy, Marvell Technology, Cardinal Health, Nvidia & more",
-      "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html",
-      "ts": 1796148963000,
-      "snippet": "Follow along as CNBC highlights the big stock market moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108464728-1793030532915-gettyimages-2201261043-omarques_24022025_phone_tech-12.jpeg?v=1793030835&w=1920&h=1080"
-    },
-    {
-      "time": "1:13 PM",
-      "title": "Investing.com — Tesla registrations rise across Europe in November, Norway bucks trend",
-      "url": "https://www.investing.com/news/stock-market-news/tesla-registration-data-shows-mixed-november-sales-in-some-european-markets-5057722",
-      "ts": 1796148831000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB02O6_L.jpg"
-    },
-    {
-      "time": "1:13 PM",
-      "title": "Investing.com — Google allocating chips to be at AI frontier \"forever,\" infrastructure chief says",
-      "url": "https://www.investing.com/news/stock-market-news/google-allocating-chips-to-be-ai-frontier-forever-infrastructure-chief-says-5059339",
-      "ts": 1796148786000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB03WW_L.jpg"
-    },
-    {
-      "time": "1:12 PM",
-      "title": "Investing.com — Goldman Sachs hires Morgan Stanley’s Mary Kelly as managing director in TMT group, memo shows",
-      "url": "https://www.investing.com/news/stock-market-news/goldman-sachs-hires-morgan-stanleys-mary-kelly-as-managing-director-in-tmt-group-memo-shows-5059248",
-      "ts": 1796148760000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB03SE_L.jpg"
-    },
-    {
-      "time": "1:11 PM",
-      "title": "CNBC — Year-end is approaching. JPMorgan likes these stocks going into 2027",
-      "url": "https://www.cnbc.com/2026/12/01/year-end-is-approaching-jpmorgan-likes-these-stocks-going-into-2027-.html",
-      "ts": 1796148678000,
-      "snippet": "The Wall Street investment bank shares its equity analysts' top ideas across sectors, including technology, industrials and media.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556547-1795190092364-gettyimages-2305402107-GTA_VI_RELEASE.jpeg?v=1795190131&w=1920&h=1080"
-    },
-    {
-      "time": "1:02 PM",
-      "title": "Bloomberg — Soldier Claims Betting on Secrets Is Common in Military, US Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/soldier-claims-betting-on-secrets-is-common-in-military-us-says",
-      "ts": 1796148157000,
-      "snippet": "A US soldier charged with making winning Polymarket bets on the ouster of Venezuelan President Nicolás Maduro plans to argue that it’s “common” for military personnel to trade based on confidential information,…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     }
