@@ -1,8 +1,20 @@
 {
-  "generated_at": "Nov 30, 2026, 10:02 PM ET",
+  "generated_at": "Nov 30, 2026, 10:36 PM ET",
   "date_key": "2026-11-30",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Cause of U.S. FAA systems failure that grounded flights nationwide identified, contractor says",
+      "url": "https://www.cp24.com/news/world/2026/12/01/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/",
+      "image": "https://www.cp24.com/resizer/v2/LJV5PGQUVRCF7CZZKTISGHJKCI.JPG?auth=9870930a7c95ad914d4c167f213ab746b18ce0e64c2c4145178304ccd0587069&smart=true&width=3000&height=2024",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 1",
+      "date": "2026-12-01T07:05:34.000Z",
+      "group": "sector"
+    },
     {
       "title": "Funeral director charged after hundreds of cremated human remains found in desert",
       "url": "https://www.cp24.com/news/world/2026/12/01/funeral-director-charged-after-hundreds-of-cremated-human-remains-found-in-desert/",
@@ -13,18 +25,6 @@
       "sector": "General",
       "time": "Nov 30",
       "date": "2026-12-01T04:36:17.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Air Canada reaches agreement to resolve thousands of complaints over English-only video",
-      "url": "https://www.cp24.com/news/canada/2026/11/30/air-canada-reaches-agreement-to-resolve-thousands-of-complaints-over-english-only-video/",
-      "image": "https://www.cp24.com/resizer/v2/NMJTW22HDO3MB5CN5MJK5E5DU4.jpg?auth=68537782990adf34615ebeda3d7dd4093f8407caed3e3bf3c8d1266344a8466a&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Nov 30",
-      "date": "2026-12-01T01:54:59.000Z",
       "group": "sector"
     },
     {
@@ -232,23 +232,8 @@
   ],
   "feed_status": [
     {
-      "source": "CDEV",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "Bank of Canada",
       "fetched": 20,
-      "kept": 3
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
       "kept": 3
     },
     {
@@ -257,9 +242,24 @@
       "kept": 4
     },
     {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "CDEV",
+      "fetched": 20,
+      "kept": 0
+    },
+    {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 0
+    },
+    {
+      "source": "C.D. Howe Institute",
+      "fetched": 24,
+      "kept": 4
     },
     {
       "source": "ISED",
@@ -267,9 +267,9 @@
       "kept": 2
     },
     {
-      "source": "C.D. Howe Institute",
-      "fetched": 24,
-      "kept": 4
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
     }
   ]
 }
