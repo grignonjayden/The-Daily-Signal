@@ -1,18 +1,8 @@
 {
-  "generated_at": "Dec 1, 2026, 4:48 PM ET",
+  "generated_at": "Dec 1, 2026, 4:51 PM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796161700182,
+  "updated_ts": 1796161901018,
   "articles": [
-    {
-      "title": "Stocks making the biggest moves Tuesday: Bloom Energy, Marvell Technology, Cardinal Health, Nvidia & more",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html",
-      "snippet": "Follow along as CNBC highlights the big stock market moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108188153-1755626290174-gettyimages-2210271570-TFSPI_17042025-6586.jpeg?v=1792606746&w=1920&h=1080",
-      "time": "Dec 1, 4:45 PM",
-      "coverage": 4,
-      "ts": 1796161535000
-    },
     {
       "title": "Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal",
       "source": "MarketWatch",
@@ -20,19 +10,8 @@
       "snippet": "A potential team-up may amount to around $15 billion in sales for Bloom, analysts say.",
       "image": "https://images.mktw.net/im-90077932",
       "time": "Dec 1, 4:27 PM",
-      "coverage": 3,
+      "coverage": 2,
       "ts": 1796160420000
-    },
-    {
-      "title": "SpaceX Data Center Project Risks Straining Bloom Energy’s Output",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/bloom-surges-on-deal-to-supply-power-systems-for-spacex-project",
-      "snippet": "Bloom Energy Corp. faces its biggest manufacturing challenge yet from a potential deal to supply power systems for a $24 billion SpaceX data center in Texas.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 1, 10:21 AM",
-      "coverage": 3,
-      "ts": 1796138471000
     },
     {
       "title": "A permitting-reform bill for energy projects is poised to become law — and generate higher costs for AI data centers",
@@ -63,6 +42,27 @@
       "time": "Dec 1, 3:32 PM",
       "coverage": 3,
       "ts": 1796157175000
+    },
+    {
+      "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "snippet": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561717-1796150045217-108561717-1796149942949-gettyimages-2307681480-wmr58342_djp3i2u4.jpeg?v=1796150073&w=1920&h=1080",
+      "time": "Dec 1, 2:51 PM",
+      "coverage": 3,
+      "ts": 1796154677000
+    },
+    {
+      "title": "SpaceX Data Center Project Risks Straining Bloom Energy’s Output",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/bloom-surges-on-deal-to-supply-power-systems-for-spacex-project",
+      "snippet": "Bloom Energy Corp. faces its biggest manufacturing challenge yet from a potential deal to supply power systems for a $24 billion SpaceX data center in Texas.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 1, 10:21 AM",
+      "coverage": 2,
+      "ts": 1796138471000
     },
     {
       "title": "Siblings build on parents’ vision for artisanal wine and cheese maker",
@@ -238,6 +238,22 @@
   ],
   "ticker": [
     {
+      "time": "4:51 PM",
+      "title": "CNBC — Stocks making the biggest moves after hours: Okta, MongoDB, Marvell Technology, Asana & more",
+      "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796161864000,
+      "snippet": "Follow along as CNBC highlights the big stock market moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108188153-1755626290174-gettyimages-2210271570-TFSPI_17042025-6586.jpeg?v=1792606746&w=1920&h=1080"
+    },
+    {
+      "time": "4:47 PM",
+      "title": "MarketWatch — Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
+      "url": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
+      "ts": 1796161620000,
+      "snippet": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings.",
+      "image": "https://images.mktw.net/im-08108156"
+    },
+    {
       "time": "4:44 PM",
       "title": "MarketWatch — Cerebras’s stock posts big gains following Nvidia partnership",
       "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
@@ -313,20 +329,6 @@
       "ts": 1796160600000,
       "snippet": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
       "image": "https://images.mktw.net/im-47129320"
-    },
-    {
-      "time": "4:29 PM",
-      "title": "Investing.com — Why is Marvell Technology stock sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-marvell-technology-stock-sliding-today-93CH-5059686",
-      "ts": 1796160574000,
-      "image": "https://content-media.investing.com/news/fa8a2f803ea2ddf92359d55091dcde0a_M.jpg"
-    },
-    {
-      "time": "4:27 PM",
-      "title": "Investing.com — Why is Okta stock sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-okta-stock-sliding-today-93CH-5059672",
-      "ts": 1796160422000,
-      "image": "https://content-media.investing.com/news/LYNXNPEB9M0BY_M.jpg"
     }
   ]
 }
