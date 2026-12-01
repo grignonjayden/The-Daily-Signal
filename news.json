@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 10:32 AM ET",
+  "generated_at": "Dec 1, 2026, 10:36 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796139172564,
+  "updated_ts": 1796139371826,
   "articles": [
     {
       "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
@@ -43,6 +43,17 @@
       "time": "Dec 1, 6:35 AM",
       "coverage": 4,
       "ts": 1796124921000
+    },
+    {
+      "title": "Bloom Surges on Deal to Supply Power Systems for SpaceX Project",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/bloom-surges-on-deal-to-supply-power-systems-for-spacex-project",
+      "snippet": "Bloom Energy Corp. shares surged on reports that the company will supply power systems for a $24 billion SpaceX data center project in Texas, the company’s biggest deal to date.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 1, 10:21 AM",
+      "coverage": 2,
+      "ts": 1796138471000
     },
     {
       "title": "Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal",
@@ -93,17 +104,6 @@
       "time": "Dec 1, 7:56 AM",
       "coverage": 3,
       "ts": 1796129760000
-    },
-    {
-      "title": "What the Latest Manufacturing and Job Openings Data Mean for the Fed",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-01/what-ism-manufacturing-job-openings-data-mean-for-fed-video",
-      "snippet": "The Institute for Supply Management's manufacturing gauge ticked down 0.1 point to 55.4, according to data released Tuesday, while job openings rose. Michael McKee reports on \"Bloomberg Open Interest.\" (Source:…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 1, 10:14 AM",
-      "coverage": 2,
-      "ts": 1796138042000
     },
     {
       "title": "Exclusive: Zeta Global CEO on AI, sustaining growth and expanding beyond marketing",
@@ -238,12 +238,20 @@
   ],
   "ticker": [
     {
-      "time": "10:28 AM",
+      "time": "10:35 AM",
       "title": "CNBC — Job openings rose in October to highest level in more than two years",
       "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-      "ts": 1796138915000,
+      "ts": 1796139307000,
       "snippet": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
       "image": "https://image.cnbcfm.com/api/v1/image/108546754-1794253886039-gettyimages-2303396522-AFP_D6Q93QK.jpeg?v=1794253914&w=1920&h=1080"
+    },
+    {
+      "time": "10:34 AM",
+      "title": "CNBC — Stocks making the biggest moves early Tuesday: Robinhood, GSK, Nvidia & more",
+      "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796139263000,
+      "snippet": "Follow along as CNBC highlights the big stock market moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108464728-1793030532915-gettyimages-2201261043-omarques_24022025_phone_tech-12.jpeg?v=1793030835&w=1920&h=1080"
     },
     {
       "time": "10:28 AM",
@@ -311,6 +319,15 @@
       "image": "https://images.mktw.net/im-59772288"
     },
     {
+      "time": "10:14 AM",
+      "title": "Bloomberg — What the Latest Manufacturing and Job Openings Data Mean for the Fed",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-01/what-ism-manufacturing-job-openings-data-mean-for-fed-video",
+      "ts": 1796138042000,
+      "snippet": "The Institute for Supply Management's manufacturing gauge ticked down 0.1 point to 55.4, according to data released Tuesday, while job openings rose. Michael McKee reports on \"Bloomberg Open Interest.\" (Source:…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "10:13 AM",
       "title": "Bloomberg — California Sues Berkshire Over Alleged Gas Manipulation Scheme",
       "url": "https://www.bloomberg.com/news/articles/2026-12-01/california-sues-berkshire-over-alleged-gas-manipulation-scheme",
@@ -318,22 +335,6 @@
       "snippet": "California sued Berkshire Hathaway Inc. units, including Pilot Travel Centers, alleging they manipulated gas prices in the state and cost consumers hundreds of millions of dollars.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "10:10 AM",
-      "title": "Globe and Mail — Splitting the bill: Can friendships survive the income gap?",
-      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-splitting-the-bill-can-friendships-survive-the-income-gap/",
-      "ts": 1796137859000,
-      "snippet": "As careers advance, hanging out can come with a heavy price tag",
-      "image": "https://www.theglobeandmail.com/resizer/v2/XQQ7ZTG2WREQHBQUHALUQROCJA.jpg?auth=3fd3e22061e8c703617fdaaaea01d5ec391eda23f979e5cee1d6a2e658ab2be7&smart=true&width=2946&height=1800"
-    },
-    {
-      "time": "10:10 AM",
-      "title": "MarketWatch — Trump reportedly wants a U.S. stake in Nvidia. Here’s how past bets have paid off.",
-      "url": "https://www.marketwatch.com/story/trump-reportedly-wants-a-u-s-stake-in-nvidia-heres-how-past-bets-have-paid-off-3e5b3677?mod=mw_rss_topstories",
-      "ts": 1796137800000,
-      "snippet": "The Trump administration has taken stakes in U.S. companies like Intel and MP Materials viewed as critical to U.S. technological dominance.",
-      "image": "https://images.mktw.net/im-96418474"
     }
   ]
 }
