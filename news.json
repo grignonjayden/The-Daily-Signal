@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 1, 2026, 3:33 AM ET",
+  "generated_at": "Dec 1, 2026, 3:36 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796113982941,
+  "updated_ts": 1796114195025,
   "articles": [
+    {
+      "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
+      "snippet": "Treasury yields rose across the board on Tuesday, following Monday’s rebound in equities.",
+      "image": "https://images.wsj.net/im-59413584",
+      "time": "Dec 1, 2:17 AM",
+      "coverage": 5,
+      "ts": 1796109420000
+    },
     {
       "title": "Tax Season Is Coming—And Wall Street Left TurboTax Maker at 15x P/E",
       "source": "Investing.com",
@@ -12,16 +22,6 @@
       "time": "Dec 1, 2:39 AM",
       "coverage": 4,
       "ts": 1796110775000
-    },
-    {
-      "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
-      "snippet": "Treasury yields rose across the board on Tuesday, following Monday’s rebound in equities.",
-      "image": "https://images.wsj.net/im-59413584",
-      "time": "Dec 1, 2:17 AM",
-      "coverage": 4,
-      "ts": 1796109420000
     },
     {
       "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
@@ -55,6 +55,17 @@
       "ts": 1796110941000
     },
     {
+      "title": "Top Economists See Bigger India Rate Hike on GDP, Inflation",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/top-economists-see-bigger-india-rate-hike-on-growth-inflation",
+      "snippet": "India’s stronger-than-expected economic growth is adding momentum to calls for the central bank to deliver an outsized interest-rate increase this week, as policymakers confront broadening inflation pressures.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 1, 12:59 AM",
+      "coverage": 3,
+      "ts": 1796104754000
+    },
+    {
       "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?mod=rss_markets_main",
@@ -73,17 +84,6 @@
       "time": "Nov 30, 9:39 PM",
       "coverage": 3,
       "ts": 1796092780000
-    },
-    {
-      "title": "Goldman Says Euro to Fall on Hawkish Fed, France Risks",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-01/goldman-says-euro-to-fall-on-hawkish-fed-france-risks-video",
-      "snippet": "Kamakshya Trivedi, chief FX and emerging markets strategist at Goldman Sachs, discusses the outlook for the dollar and euro. Trivedi says he expects the euro to fall to $1.08 over the next three months as French…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 1, 3:06 AM",
-      "coverage": 2,
-      "ts": 1796112378000
     },
     {
       "title": "Energy Minister talks pipelines, China in Washington",
@@ -116,13 +116,14 @@
       "ts": 1796074020000
     },
     {
-      "title": "Federal government detects AI-assisted cyberattack, warns some public services may go offline",
+      "title": "Economy grows 2.2% in third quarter, laying path for December rate hike",
       "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/technology/article-federal-government-detects-ai-assisted-cyberattack/",
-      "snippet": "Any individuals or organizations affected will be notified ‘as quickly as possible,’ Ottawa says",
-      "image": "https://www.theglobeandmail.com/resizer/v2/SCB5G3KRHVFTXF2DIQNOY46FXY.JPG?auth=161499181bbca625d42fa4879a7e920345485097584a26846ec6dc7e56995647&smart=true&width=7373&height=5067",
-      "time": "Nov 30, 10:13 PM",
-      "ts": 1796094818000
+      "url": "https://www.theglobeandmail.com/business/article-september-and-third-quarter-gdp-numbers-statistics-canada/",
+      "snippet": "Better-than-expected annualized GDP growth comes despite September decline; full-year growth outlook improves",
+      "image": "https://www.theglobeandmail.com/resizer/v2/NK5WXXMCGVFODKQNBPMSLDPS74.jpg?auth=d6d011930c36ca96d8003a067002aa6968078a34961f4b81d3c17746062a786d&smart=true&width=6500&height=4653",
+      "time": "Nov 30, 6:49 AM",
+      "coverage": 3,
+      "ts": 1796039373000
     },
     {
       "title": "Stocks wrap up negative November on a positive note",
@@ -225,10 +226,18 @@
   ],
   "ticker": [
     {
-      "time": "3:32 AM",
+      "time": "3:33 AM",
+      "title": "CNBC — Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+      "url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
+      "ts": 1796114000000,
+      "snippet": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561266-1796109369291-gettyimages-2290416457-INDIA_TATA.jpeg?v=1796109396&w=1920&h=1080"
+    },
+    {
+      "time": "3:33 AM",
       "title": "CNBC — Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
       "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
-      "ts": 1796113943000,
+      "ts": 1796113995000,
       "snippet": "Markets are looking ahead to data on job openings and manufacturing orders.",
       "image": "https://image.cnbcfm.com/api/v1/image/108560794-1796054475012-gettyimages-2307526673-mms16984_grcdfcqv.jpeg?v=1796054501&w=1920&h=1080"
     },
@@ -239,14 +248,6 @@
       "ts": 1796113652000,
       "snippet": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
       "image": "https://image.cnbcfm.com/api/v1/image/108561267-1796109615143-gettyimages-2237289199-ryu-southkor250926_npb6n.jpeg?v=1796109650&w=1920&h=1080"
-    },
-    {
-      "time": "3:27 AM",
-      "title": "CNBC — Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
-      "url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
-      "ts": 1796113636000,
-      "snippet": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561266-1796109369291-gettyimages-2290416457-INDIA_TATA.jpeg?v=1796109396&w=1920&h=1080"
     },
     {
       "time": "3:23 AM",
@@ -281,6 +282,15 @@
       "image": "https://content-media.investing.com/news/moved_LYNXMPEM6L1PR_1200_L.jpg"
     },
     {
+      "time": "3:06 AM",
+      "title": "Bloomberg — Goldman Says Euro to Fall on Hawkish Fed, France Risks",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-01/goldman-says-euro-to-fall-on-hawkish-fed-france-risks-video",
+      "ts": 1796112378000,
+      "snippet": "Kamakshya Trivedi, chief FX and emerging markets strategist at Goldman Sachs, discusses the outlook for the dollar and euro. Trivedi says he expects the euro to fall to $1.08 over the next three months as French…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "3:03 AM",
       "title": "Investing.com — RWE and TotalEnergies form 5 GW offshore wind hub in Germany",
       "url": "https://www.investing.com/news/stock-market-news/rwe-and-totalenergies-form-5-gw-offshore-wind-hub-in-germany-93CH-5057633",
@@ -309,15 +319,6 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-broader-market-bank-funding-rate-gap-hits-five-month-high",
       "ts": 1796111735000,
       "snippet": "The gap in overnight borrowing costs between China’s broader market and banks climbed to a five-month high, signaling tighter funding conditions for non-bank financial institutions.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "2:53 AM",
-      "title": "Bloomberg — India Scales Back Emergency Dollar Window for State Oil Refiners",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/india-scales-back-emergency-dollar-window-for-state-oil-refiners",
-      "ts": 1796111618000,
-      "snippet": "India’s central bank reduced the amount of dollars state oil refiners can buy from a special emergency window rolled out by the central bank with the currency rebounding sharply last month.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     }
