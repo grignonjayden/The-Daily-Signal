@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 8:22 AM ET",
+  "generated_at": "Dec 1, 2026, 8:25 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796131344792,
+  "updated_ts": 1796131544701,
   "articles": [
     {
       "title": "Stocks Rise on Trump Nvidia Stake Report; Huang Heads to Capitol Hill",
@@ -226,12 +226,27 @@
   ],
   "ticker": [
     {
+      "time": "8:24 AM",
+      "title": "CNBC — Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+      "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+      "ts": 1796131443000,
+      "snippet": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
+      "image": "https://image.cnbcfm.com/api/v1/image/102699258-GettyImages-551986589.jpg?v=1716403158&w=1920&h=1080"
+    },
+    {
       "time": "8:19 AM",
       "title": "CNBC — Comeback quandary: Why this market bounce may have trouble keeping momentum",
       "url": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
       "ts": 1796131149000,
       "snippet": "A bigger Nasdaq comeback from here would likely lift Treasury yields and force the Fed to act more aggressively.",
       "image": "https://image.cnbcfm.com/api/v1/image/108559385-1795622824065-gettyimages-2306838330-anotherday43813056_7qbcsvlf.jpeg?v=1795622864&w=1920&h=1080"
+    },
+    {
+      "time": "8:18 AM",
+      "title": "Investing.com — Tesla registrations rise across Europe in November, Norway bucks trend",
+      "url": "https://www.investing.com/news/stock-market-news/tesla-registration-data-shows-mixed-november-sales-in-some-european-markets-5057722",
+      "ts": 1796131134000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB02O6_L.jpg"
     },
     {
       "time": "8:18 AM",
@@ -283,6 +298,13 @@
     },
     {
       "time": "8:13 AM",
+      "title": "Investing.com — Why is Infleqtion stock surging today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-infleqtion-stock-surging-today-93CH-5058557",
+      "ts": 1796130805000,
+      "image": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg"
+    },
+    {
+      "time": "8:13 AM",
       "title": "Bloomberg — Dangote’s Fortune Soars to $68.3 Billion on Giant Refinery IPO",
       "url": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-s-fortune-soars-to-68-3-billion-on-giant-refinery-ipo",
       "ts": 1796130795000,
@@ -291,36 +313,11 @@
       "fallback_image": true
     },
     {
-      "time": "8:11 AM",
-      "title": "CNBC — Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-      "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
-      "ts": 1796130711000,
-      "snippet": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108065656-1732110532687-gettyimages-2185099372-20090101241120-99-93138.jpeg?v=1736371123&w=1920&h=1080"
-    },
-    {
-      "time": "8:11 AM",
-      "title": "CNBC — Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
-      "ts": 1796130686000,
-      "snippet": "Markets are looking ahead to data on job openings and manufacturing orders.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560794-1796054475012-gettyimages-2307526673-mms16984_grcdfcqv.jpeg?v=1796054501&w=1920&h=1080"
-    },
-    {
-      "time": "8:11 AM",
-      "title": "WSJ Markets — Oil Prices Rise as Supply Concerns Persist",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main",
-      "ts": 1796130660000,
-      "snippet": "Oil prices rose as traders weighed fresh attacks on Saudi energy infrastructure and persistent threats to shipping in the Strait of Hormuz against expectations of a global supply surplus.",
-      "image": "https://images.wsj.net/im-65515140"
-    },
-    {
-      "time": "8:04 AM",
-      "title": "CNBC — The Devil Wears… ‘1913 Group’? Prada fashion group changes its name",
-      "url": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
-      "ts": 1796130247000,
-      "snippet": "Prada Group is rebranding as 1913 Group after its Versace acquisition, separating the parent company from its expanding luxury brand portfolio.",
-      "image": "https://image.cnbcfm.com/api/v1/image/102197253-455184188.jpg?v=1703085767&w=1920&h=1080"
+      "time": "8:13 AM",
+      "title": "Investing.com — China’s BYD sales growth slows as export momentum weakens",
+      "url": "https://www.investing.com/news/stock-market-news/chinas-byd-sales-growth-slows-as-export-momentum-weakens-5058298",
+      "ts": 1796130791000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB036U_L.jpg"
     }
   ]
 }
