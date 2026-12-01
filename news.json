@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 1:15 AM ET",
+  "generated_at": "Dec 1, 2026, 1:18 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796105705829,
+  "updated_ts": 1796105904959,
   "articles": [
     {
       "title": "Asia Extends AI Trade Rebound; Nvidia’s Huang to Face US Congress",
@@ -107,13 +107,13 @@
       "ts": 1796075400000
     },
     {
-      "title": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.78%",
+      "title": "JP Morgan picks top 7 EU telecom stocks for 2027",
       "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-078-5057458",
+      "url": "https://www.investing.com/news/stock-market-news/jp-morgan-picks-top-7-eu-telecom-stocks-for-2027-5057491",
       "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXNPEA8T00R_M.jpg",
-      "time": "Dec 1, 12:30 AM",
-      "ts": 1796103004000
+      "image": "https://content-media.investing.com/news/LYNXNPEC231EF_M.jpg",
+      "time": "Dec 1, 1:13 AM",
+      "ts": 1796105638000
     },
     {
       "title": "Energy Minister talks pipelines, China in Washington",
@@ -226,6 +226,13 @@
   ],
   "ticker": [
     {
+      "time": "1:05 AM",
+      "title": "Investing.com — Taiwan stocks higher at close of trade; Taiwan Weighted up 1.19%",
+      "url": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-119-5057488",
+      "ts": 1796105103000,
+      "image": "https://content-media.investing.com/news/Taiwan_M_1440053344.jpg"
+    },
+    {
       "time": "1:00 AM",
       "title": "CNBC — Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
       "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
@@ -257,6 +264,13 @@
       "ts": 1796103180000,
       "snippet": "Optimism around the AI trade was tempered by the Anthropic chief executive’s call to limit the pace of AI model development.",
       "image": "https://images.wsj.net/im-17015714"
+    },
+    {
+      "time": "12:30 AM",
+      "title": "Investing.com — Australia stocks higher at close of trade; S&P/ASX 200 up 0.78%",
+      "url": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-078-5057458",
+      "ts": 1796103004000,
+      "image": "https://content-media.investing.com/news/LYNXNPEA8T00R_M.jpg"
     },
     {
       "time": "12:21 AM",
@@ -305,24 +319,6 @@
       "ts": 1796101201000,
       "snippet": "Xpeng President Brian Gu joins Arjun Kharpal to discuss how Chinese EV makers are expanding beyond cars into AI, robotaxis and humanoid robots. He explains Xpeng’s global ambitions, self-developed AI chips and why…",
       "image": "https://image.cnbcfm.com/api/v1/image/108560064-TD_XPeng_Web00_35_18_01Still002.jpg?v=1795782550&w=1920&h=1080"
-    },
-    {
-      "time": "Nov 30",
-      "title": "Bloomberg — Rupee Starts December With Gains After Best Month in Eight Years",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/rupee-starts-december-with-gains-after-best-month-in-eight-years",
-      "ts": 1796100863000,
-      "snippet": "The Indian rupee extended its Asia-beating rally, breaching the 92-per-dollar mark, powered by a faster-than-expected economic growth and foreign inflows.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "Nov 30",
-      "title": "Bloomberg — Chinese LGFV Offers Higher Yield After Bond Sale Falls Through",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through",
-      "ts": 1796100592000,
-      "snippet": "A Chinese municipal financing arm has taken the rare step of offering a higher yield to lure investors on a bond sale days after an initial attempt fell through at the last minute.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
