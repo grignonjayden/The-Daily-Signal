@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 1, 2026, 6:40 AM ET",
+  "generated_at": "Dec 1, 2026, 6:43 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796125212348,
+  "updated_ts": 1796125412019,
   "articles": [
+    {
+      "title": "Nvidia’s Jensen Huang to face Congress as probes over affair with suspected Chinese spy begin",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-nvidia-jensen-huang-congress-probes-spy-scandal/",
+      "snippet": "He’s under scrutiny over whether Nvidia’s most advanced technology has been making its way to China, in violation of U.S. export controls",
+      "image": "https://www.theglobeandmail.com/resizer/v2/SHI7AIMQXVGGJATRBJX4W5V5YA.jpg?auth=6c928f55f95d5844aa4145dd6841063ee86fb7720173d01e83277152f105b22f&smart=true&width=5853&height=3966",
+      "time": "Dec 1, 6:35 AM",
+      "coverage": 5,
+      "ts": 1796124921000
+    },
     {
       "title": "Nvidia’s Huang to face Congress after spy scandal triggered leadership crisis",
       "source": "Investing.com",
@@ -86,14 +96,14 @@
       "ts": 1796104754000
     },
     {
-      "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+      "title": "Stock-market rebounds are a trap, says strategist who warns the bull run has already peaked",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-      "snippet": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-      "image": "https://images.mktw.net/im-47129320",
-      "time": "Dec 1, 6:15 AM",
+      "url": "https://www.marketwatch.com/story/stock-market-rebounds-are-a-trap-says-strategist-who-warns-the-bull-run-has-already-peaked-d9c36335?mod=mw_rss_topstories",
+      "snippet": "BCA’s Arthur Budaghyan has been bearish for a while, but now sees a rising number of risks such as potential overinvestment in AI capex that’s starting to show up in credit markets.",
+      "image": "https://images.mktw.net/im-10192136",
+      "time": "Dec 1, 6:39 AM",
       "coverage": 2,
-      "ts": 1796123700000
+      "ts": 1796125140000
     },
     {
       "title": "U.S. stock futures edge higher ahead of Huang meeting with U.S. lawmakers",
@@ -114,15 +124,6 @@
       "time": "Dec 1, 6:00 AM",
       "coverage": 2,
       "ts": 1796122800000
-    },
-    {
-      "title": "Business Brief: Let’s go for another hike",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-business-brief-lets-go-for-another-hike/",
-      "snippet": "Not the fun kind",
-      "image": "https://www.theglobeandmail.com/resizer/v2/Y4XLPDPDDJHXVDR6AYIWDGG3HI.JPG?auth=ff5208b232363964276d282c72667171032e7c8b4867e02dc5bb91186c3c7801&smart=true&width=6061&height=3906",
-      "time": "Dec 1, 6:21 AM",
-      "ts": 1796124074000
     },
     {
       "title": "Stocks wrap up negative November on a positive note",
@@ -225,6 +226,14 @@
   ],
   "ticker": [
     {
+      "time": "6:41 AM",
+      "title": "CNBC — Bernstein says Palantir is primed to jump 60%. Here's why",
+      "url": "https://www.cnbc.com/2026/12/01/palantir-bernstein-price-target.html",
+      "ts": 1796125317000,
+      "snippet": "Bernstein initiated Palantir at outperform with a $274 target, arguing its AI decision-making platform can win more large-enterprise customers.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108475769-1793208858282-gettyimages-2300837371-SKOREA_PALANTIR.jpeg?v=1793208894&w=1920&h=1080"
+    },
+    {
       "time": "6:34 AM",
       "title": "WSJ Markets — The Fed Could Spoil a Surprisingly Decent Year for Stocks",
       "url": "https://www.wsj.com/finance/stocks/the-fed-could-spoil-a-surprisingly-decent-year-for-stocks-5e7c9143?mod=rss_markets_main",
@@ -258,11 +267,27 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108560794-1796054475012-gettyimages-2307526673-mms16984_grcdfcqv.jpeg?v=1796054501&w=1920&h=1080"
     },
     {
+      "time": "6:21 AM",
+      "title": "Globe and Mail — Business Brief: Let’s go for another hike",
+      "url": "https://www.theglobeandmail.com/business/article-business-brief-lets-go-for-another-hike/",
+      "ts": 1796124074000,
+      "snippet": "Not the fun kind",
+      "image": "https://www.theglobeandmail.com/resizer/v2/Y4XLPDPDDJHXVDR6AYIWDGG3HI.JPG?auth=ff5208b232363964276d282c72667171032e7c8b4867e02dc5bb91186c3c7801&smart=true&width=6061&height=3906"
+    },
+    {
       "time": "6:17 AM",
       "title": "Investing.com — J.P. Morgan names top European software picks as ’SaaSpocalypse’ theme fades",
       "url": "https://www.investing.com/news/stock-market-news/jp-morgan-names-top-european-software-picks-as-saaspocalypse-theme-fades-5058025",
       "ts": 1796123855000,
       "image": "https://content-media.investing.com/news/LYNXNPEC2S0MO_M.jpg"
+    },
+    {
+      "time": "6:15 AM",
+      "title": "MarketWatch — My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+      "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+      "ts": 1796123700000,
+      "snippet": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+      "image": "https://images.mktw.net/im-47129320"
     },
     {
       "time": "6:13 AM",
@@ -292,30 +317,6 @@
       "url": "https://www.investing.com/news/stock-market-news/trumps-latest-ftc-commissioner-pick-faces-senate-hearing-5057979",
       "ts": 1796123219000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB02ZK_L.jpg"
-    },
-    {
-      "time": "6:06 AM",
-      "title": "Investing.com — Nvidia debuts supercomputer for space data centers amid lawmakers’ scrutiny of CEO",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo-5057842",
-      "ts": 1796123204000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB02TK_L.jpg"
-    },
-    {
-      "time": "6:06 AM",
-      "title": "WSJ Markets — Chips Now Matter More Than Oil",
-      "url": "https://www.wsj.com/arts-culture/books/chips-now-matter-more-than-oil-6bb27415?mod=rss_markets_main",
-      "ts": 1796123160000,
-      "snippet": "Plus, what awaits Jensen Huang, AI comes for historians, and drug-price distortions.",
-      "image": "https://images.wsj.net/im-84466651"
-    },
-    {
-      "time": "6:00 AM",
-      "title": "Bloomberg — Trump’s Immigration Crackdown Poised to Shrink US Population for the First Time",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/trump-s-immigration-crackdown-poised-to-shrink-us-population-for-the-first-time",
-      "ts": 1796122800000,
-      "snippet": "The US population will probably shrink this year for the first time in its history, a milestone now estimated to arrive decades earlier than anticipated as a result of President Donald Trump’s immigration policies.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
