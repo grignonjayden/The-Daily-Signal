@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 3:14 PM ET",
+  "generated_at": "Dec 1, 2026, 3:18 PM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796156092145,
+  "updated_ts": 1796156319678,
   "articles": [
     {
       "title": "Stocks making the biggest moves Tuesday: Bloom Energy, Marvell Technology, Cardinal Health, Nvidia & more",
@@ -65,15 +65,6 @@
       "ts": 1796138471000
     },
     {
-      "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/exclusiveanthropic-plans-announcement-around-the-security-of-postquantum-encryption-sources-say-5056376",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT1EM_L.jpg",
-      "time": "Dec 1, 2:25 PM",
-      "ts": 1796153110000
-    },
-    {
       "title": "Nvidia’s Jensen Huang says he does not believe he shared ‘sensitive’ information with alleged spy",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-nvidia-jensen-huang-congress-probes-spy-scandal/",
@@ -92,6 +83,16 @@
       "time": "Dec 1, 3:03 PM",
       "coverage": 2,
       "ts": 1796155380000
+    },
+    {
+      "title": "Rubrik earnings analysis: questions answered and next catalysts",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/rubrik-earnings-analysis-questions-answered-and-next-catalysts-93CH-5059475",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg",
+      "time": "Dec 1, 3:02 PM",
+      "coverage": 2,
+      "ts": 1796155376000
     },
     {
       "title": "Bets For Faster Fed Rate Hikes Keep Dollar Supported",
@@ -238,6 +239,28 @@
   ],
   "ticker": [
     {
+      "time": "3:15 PM",
+      "title": "MarketWatch — ‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "ts": 1796156100000,
+      "snippet": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "image": "https://images.mktw.net/im-88187690"
+    },
+    {
+      "time": "3:08 PM",
+      "title": "Investing.com — Strong software earnings could lift sector sentiment, with Salesforce as the bellwether",
+      "url": "https://www.investing.com/news/stock-market-news/strong-software-earnings-could-lift-sector-sentiment-with-salesforce-as-the-bellwether-93CH-5059484",
+      "ts": 1796155684000,
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEI180BE_L.jpg"
+    },
+    {
+      "time": "3:07 PM",
+      "title": "Investing.com — AMD’s Waymo deal: strategic credibility win but limited near-term earnings impact",
+      "url": "https://www.investing.com/news/stock-market-news/amds-waymo-deal-strategic-credibility-win-but-limited-nearterm-earnings-impact-93CH-5059483",
+      "ts": 1796155653000,
+      "image": "https://content-media.investing.com/news/moved_LYNXNPEKB40RK_L.jpg"
+    },
+    {
       "time": "3:07 PM",
       "title": "Bloomberg — CD&R’s Cornerstone Eyes Chapter 11 to Execute Restructuring Plan",
       "url": "https://www.bloomberg.com/news/articles/2026-12-01/cd-r-s-cornerstone-eyes-chapter-11-to-execute-restructuring-plan",
@@ -245,6 +268,13 @@
       "snippet": "Cornerstone Building Brands Inc. is weighing filing for bankruptcy as part of a deal with lenders that would slash the embattled company’s debt load and raise fresh cash, according to people with knowledge of the matter.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
+    },
+    {
+      "time": "3:07 PM",
+      "title": "Investing.com — Marvell earnings: key metrics to watch ahead of the print",
+      "url": "https://www.investing.com/news/stock-market-news/marvell-earnings-key-metrics-to-watch-ahead-of-the-print-93CH-5059482",
+      "ts": 1796155623000,
+      "image": "https://content-media.investing.com/news/LYNXMPEC0409P_M.jpg"
     },
     {
       "time": "3:04 PM",
@@ -256,12 +286,26 @@
     },
     {
       "time": "3:02 PM",
+      "title": "Investing.com — Nio earnings analysis: questions answered and next catalysts",
+      "url": "https://www.investing.com/news/stock-market-news/nio-earnings-analysis-questions-answered-and-next-catalysts-93CH-5059474",
+      "ts": 1796155354000,
+      "image": "https://content-media.investing.com/news/NIO_800x533_L_1608135062jpg_800x533_L_1628868264.jpg"
+    },
+    {
+      "time": "3:02 PM",
       "title": "Bloomberg — South Africa Central Bank Moves to Unlock Billions for Short-Term Funding",
       "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-to-free-up-billions-to-boost-short-term-funding",
       "ts": 1796155347000,
       "snippet": "South Africa’s central bank plans to speed up efforts to free up hundreds of billions of rand in assets, making it easier for financial institutions to borrow and lend in short-term funding markets.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
+    },
+    {
+      "time": "3:02 PM",
+      "title": "Investing.com — Copart earnings analysis: questions answered and next catalysts",
+      "url": "https://www.investing.com/news/stock-market-news/copart-earnings-analysis-questions-answered-and-next-catalysts-93CH-5059472",
+      "ts": 1796155334000,
+      "image": "https://content-media.investing.com/news/LYNXNPEC0L0PD_M.jpg"
     },
     {
       "time": "3:00 PM",
@@ -286,53 +330,6 @@
       "ts": 1796155058000,
       "snippet": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
       "image": "https://image.cnbcfm.com/api/v1/image/108312120-1779821426997-gettyimages-2277720954-AFP_B44A7JU.jpeg?v=1779821490&w=1920&h=1080"
-    },
-    {
-      "time": "2:55 PM",
-      "title": "CNBC — FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month",
-      "url": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
-      "ts": 1796154932000,
-      "snippet": "An \"incompatibility\" between network routers caused the Nov. 13 U.S. air traffic shutdown, L3Harris Technologies said Monday.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561590-1796142429365-gettyimages-2307204293-FAA_CONGRESS.jpeg?v=1796142458&w=1920&h=1080"
-    },
-    {
-      "time": "2:51 PM",
-      "title": "CNBC — Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-      "ts": 1796154677000,
-      "snippet": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561717-1796150045217-108561717-1796149942949-gettyimages-2307681480-wmr58342_djp3i2u4.jpeg?v=1796150073&w=1920&h=1080"
-    },
-    {
-      "time": "2:47 PM",
-      "title": "Bloomberg — Massive LA Storm Charged by El Niño Threatens Deadly Floods",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-01/massive-la-storm-fueled-by-el-nino-risks-deadly-floods-video",
-      "ts": 1796154440000,
-      "snippet": "A powerful Pacific storm is bringing torrential rain to Los Angeles, forcing evacuations and putting fire-scarred neighborhoods at risk of dangerous mudslides. (Source: Bloomberg)",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "2:42 PM",
-      "title": "Investing.com — FAA chief faults L3Harris installation in ground stop",
-      "url": "https://www.investing.com/news/stock-market-news/faa-chief-urges-congress-to-approve-501-billion-for-air-traffic-control-airports-5059018",
-      "ts": 1796154142000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB03HN_L.jpg"
-    },
-    {
-      "time": "2:41 PM",
-      "title": "Investing.com — A 32% rebound in this beaten-down cable stock is a trade no one is taking about",
-      "url": "https://www.investing.com/news/stock-market-news/a-32-rebound-in-this-beatendown-cable-stock-is-a-trade-no-one-is-taking-about-93CH-5059451",
-      "ts": 1796154076000,
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEE6Q1LK_L.jpg"
-    },
-    {
-      "time": "2:38 PM",
-      "title": "CNBC — Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93",
-      "url": "https://www.cnbc.com/2026/12/01/michael-caine-the-oscar-winning-actor-whose-career-spanned-nearly-8-decades-has-died-at-93.html",
-      "ts": 1796153929000,
-      "snippet": "Sir Michael Caine, who rose from poverty in London to become a prolific, Oscar-winning actor with memorable roles in \"Alfie,\" \"Educating Rita\" and dozens of other films, has died at 93.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561629-1796145407905-108561629-1796145202186-gettyimages-1234779659-b02v5029_200821.jpg?v=1796145415&w=1920&h=1080"
     }
   ]
 }
