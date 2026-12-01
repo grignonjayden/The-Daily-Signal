@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 4:37 PM ET",
+  "generated_at": "Dec 1, 2026, 4:41 PM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796161074764,
+  "updated_ts": 1796161275803,
   "articles": [
     {
       "title": "Stocks making the biggest moves Tuesday: Bloom Energy, Marvell Technology, Cardinal Health, Nvidia & more",
@@ -55,14 +55,14 @@
       "ts": 1796159201000
     },
     {
-      "title": "Advent calendars are bigger than ever — now that they contain wine, tinned fish and lingerie",
+      "title": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/advent-calendars-retail-sales-trend.html",
-      "snippet": "Advent calendars are booming in categories like food, toys and beauty. Retail experts credit a trend toward self-gifting, social media and little indulgences.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560216-1795796955516-gettyimages-2306021842-AFP_D8D87B6.jpeg?v=1795797062&w=1920&h=1080",
-      "time": "Dec 1, 7:01 AM",
-      "coverage": 4,
-      "ts": 1796126461000
+      "url": "https://www.cnbc.com/investingclub/2026/12/01/its-a-new-era-for-nvidia-as-jensen-huang-testifies-during-the-chipmakers-splashy-conference.html",
+      "snippet": "This is unlike any other Tuesday in Nvidia's history.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561716-1796149948798-gettyimages-2307199005-huang_TW_004_120126.jpeg?v=1796150017&w=1920&h=1080",
+      "time": "Dec 1, 3:48 PM",
+      "coverage": 3,
+      "ts": 1796158091000
     },
     {
       "title": "Nvidia CFO Colette Kress says growth plans 'completely still intact' after Jensen Huang turmoil",
@@ -237,12 +237,29 @@
   ],
   "ticker": [
     {
+      "time": "4:38 PM",
+      "title": "WSJ Markets — Jensen Speaks",
+      "url": "https://www.wsj.com/finance/stocks/jensen-speaks-083137f4?mod=rss_markets_main",
+      "ts": 1796161080000,
+      "snippet": "Plus, stocks rise and bond yields jump",
+      "image": "https://images.wsj.net/im-54730284"
+    },
+    {
       "time": "4:33 PM",
       "title": "CNBC — Okta sinks 8% as Q3 earnings beat but guidance comes in light",
       "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
       "ts": 1796160785000,
       "snippet": "Okta and cybersecurity shares have surged this year as businesses rush to secure AI agents",
       "image": "https://image.cnbcfm.com/api/v1/image/108026679-1724864737408-gettyimages-1239761005-OKTA_MCKINNON.jpeg?v=1724864772&w=1920&h=1080"
+    },
+    {
+      "time": "4:30 PM",
+      "title": "Bloomberg — Vale Sets Sights on Joining Copper’s Exclusive Million-Ton Club",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/vale-sets-sights-on-joining-copper-s-exclusive-million-ton-club",
+      "ts": 1796160619000,
+      "snippet": "Vale SA is seeking to join an elite group of million-ton copper producers that includes BHP Group, Freeport-McMoRan Inc. and Chile’s Codelco.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "4:30 PM",
@@ -314,20 +331,6 @@
       "url": "https://www.investing.com/news/stock-market-news/onemain-must-face-us-states-claims-over-addonsfor-subprime-borrowers-5059615",
       "ts": 1796159564000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB047Q_L.jpg"
-    },
-    {
-      "time": "4:12 PM",
-      "title": "Investing.com — Amazon settles California claims over hazardous waste disposal, to pay more than $20 million",
-      "url": "https://www.investing.com/news/stock-market-news/amazon-settles-california-claims-over-hazardous-waste-disposal-to-pay-more-than-20-million-5059541",
-      "ts": 1796159550000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB046P_L.jpg"
-    },
-    {
-      "time": "4:10 PM",
-      "title": "Investing.com — Nasdaq adds over 1% as AI trade extends rebound, traders eye strong December rally",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-wall-st-logs-deep-nov-losses-nvidia-in-focus-5057133",
-      "ts": 1796159443000,
-      "image": "https://content-media.investing.com/news/LYNXMPEM5F17R_1200_L.jpg"
     }
   ]
 }
