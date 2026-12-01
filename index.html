@@ -3006,6 +3006,12 @@ function renderBenefits() {
   cap.appendChild(document.createTextNode('Money can take a few days to arrive; wait 5–10 business days before calling. Dates: '));
   cap.appendChild(el('a', { href: 'https://www.canada.ca/en/services/benefits/calendar.html', text: 'canada.ca' }));
   rw.appendChild(cap);
+  // Dec 1 (Jayden): payment dates collapsed by default; open/closed is remembered while answering
+  const body = el('div'); [...rw.children].filter(c => !c.classList.contains('widget-head')).forEach(c => body.appendChild(c)); rw.appendChild(body);
+  makeCollapsible(rw, body);
+  const tb = rw.querySelector('.widget-head .info-btn');
+  if (NEWS_UI.open['ben-pay']) { body.hidden = false; tb.textContent = 'Hide'; tb.setAttribute('aria-expanded', 'true'); }
+  tb.addEventListener('click', () => { NEWS_UI.open['ben-pay'] = !body.hidden; });
   mainPanel.appendChild(rw);
   setPageNotes(el('p', { text: 'Likely and Maybe are rough estimates from simple rules, not a decision from the government. Rules, income limits and amounts change; check each program on canada.ca or with the CRA. Your answers stay in this browser and are never sent anywhere.' }));
 }
