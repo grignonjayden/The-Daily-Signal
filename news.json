@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 5:29 PM ET",
+  "generated_at": "Dec 1, 2026, 5:32 PM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796164161271,
+  "updated_ts": 1796164362202,
   "articles": [
     {
       "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
@@ -95,6 +95,16 @@
       "ts": 1796133600000
     },
     {
+      "title": "FAA says Airbus A220 jets cannot take off in freezing fog",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/faa-says-airbus-a220s-cannot-take-off-in-freezing-fog-5057030",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT1VR_L.jpg",
+      "time": "Dec 1, 5:19 PM",
+      "coverage": 2,
+      "ts": 1796163572000
+    },
+    {
       "title": "Asian Stocks to Climb on AI Rally, Treasuries Fall: Markets Wrap",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates",
@@ -124,15 +134,6 @@
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB04AN_L.jpg",
       "time": "Dec 1, 5:24 PM",
       "ts": 1796163875000
-    },
-    {
-      "title": "Collegium Pharmaceutical stock drops on $200M convertible notes plan",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/collegium-pharmaceutical-stock-drops-on-200m-convertible-notes-plan-5059889",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEM2T0WR_1200_L.jpg",
-      "time": "Dec 1, 5:22 PM",
-      "ts": 1796163753000
     },
     {
       "title": "Stocks wrap up negative November on a positive note",
@@ -236,12 +237,27 @@
   ],
   "ticker": [
     {
+      "time": "5:25 PM",
+      "title": "Globe and Mail — Airbus A220 jets cannot take off in freezing fog, FAA says",
+      "url": "https://www.theglobeandmail.com/business/article-airbus-a220-jets-cannot-take-off-in-freezing-fog-faa-says/",
+      "ts": 1796163959000,
+      "snippet": "Directive stems from risk of the jet’s Pratt & Whitney-made geared turbofan engines stalling",
+      "image": "https://www.theglobeandmail.com/resizer/v2/ZHPSUUXNGJDAHB2BTR4C3UA5RM.JPG?auth=f8e32518e99247f759916b492707c06728336be3e449d093aa87e137e4de70ba&smart=true&width=4884&height=3351"
+    },
+    {
       "time": "5:23 PM",
       "title": "CNBC — Stocks making the biggest moves Tuesday: Rocket Companies, Okta, MongoDB, Marvell, Asana & more",
       "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html",
       "ts": 1796163833000,
       "snippet": "Follow along as CNBC highlights the big stock market moves of the day.",
       "image": "https://image.cnbcfm.com/api/v1/image/108188153-1755626290174-gettyimages-2210271570-TFSPI_17042025-6586.jpeg?v=1792606746&w=1920&h=1080"
+    },
+    {
+      "time": "5:22 PM",
+      "title": "Investing.com — Collegium Pharmaceutical stock drops on $200M convertible notes plan",
+      "url": "https://www.investing.com/news/stock-market-news/collegium-pharmaceutical-stock-drops-on-200m-convertible-notes-plan-5059889",
+      "ts": 1796163753000,
+      "image": "https://content-media.investing.com/news/LYNXMPEM2T0WR_1200_L.jpg"
     },
     {
       "time": "5:21 PM",
@@ -251,13 +267,6 @@
       "snippet": "The WSJ Dollar Index rose 0.3%, up for four consecutive trading days.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "5:19 PM",
-      "title": "Investing.com — FAA says Airbus A220 jets cannot take off in freezing fog",
-      "url": "https://www.investing.com/news/stock-market-news/faa-says-airbus-a220s-cannot-take-off-in-freezing-fog-5057030",
-      "ts": 1796163572000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT1VR_L.jpg"
     },
     {
       "time": "5:19 PM",
@@ -279,6 +288,15 @@
       "url": "https://www.investing.com/news/stock-market-news/guerrilla-rf-stock-falls-after-announcing-25m-share-offering-5059870",
       "ts": 1796163506000,
       "image": "https://content-media.investing.com/news/LYNXMPEM350U8_1200_L.jpg"
+    },
+    {
+      "time": "5:17 PM",
+      "title": "Bloomberg — Moody’s Revises Outlook on General Motors Ratings to Positive",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/moody-s-revises-outlook-on-general-motors-ratings-to-positive",
+      "ts": 1796163467000,
+      "snippet": "Moody’s Ratings changed the outlook on General Motors’ bond ratings to positive from stable, a preliminary step toward upgrading the automaker within the next 18 months, citing improving profitability and declining…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "5:15 PM",
@@ -309,22 +327,6 @@
       "ts": 1796162938000,
       "snippet": "The crypto market, despite its seeming maturation, still remains vulnerable to volatility and financial risks that have long plagued the sector.",
       "image": "https://image.cnbcfm.com/api/v1/image/108182038-1754428092261-gettyimages-2227968862-raa-donaldtr250805_npHP0.jpeg?v=1796160687&w=1920&h=1080"
-    },
-    {
-      "time": "5:06 PM",
-      "title": "Investing.com — Investors see geopolitics moving markets in 2027",
-      "url": "https://www.investing.com/news/stock-market-news/investors-see-geopolitics-moving-markets-in-2027-5059814",
-      "ts": 1796162797000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB049M_L.jpg"
-    },
-    {
-      "time": "5:02 PM",
-      "title": "Bloomberg — Trabuco acena ao mercado com promessa de disciplina fiscal",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-01/trabuco-acena-ao-mercado-com-promessa-de-fiscal-video",
-      "ts": 1796162524000,
-      "snippet": "Mariana Lumy conta como foi o primeiro discurso do Luiz Carlos Trabuco, futuro ministro da Fazenda do presidente Lula. Com produção de Patricia Xavier e Matheus Piovesana e edição de Mariana Lumy. (Source: Bloomberg)",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
