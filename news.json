@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 8:32 AM ET",
+  "generated_at": "Dec 1, 2026, 8:36 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796131947074,
+  "updated_ts": 1796132169597,
   "articles": [
     {
       "title": "Stocks Rise on Trump Nvidia Stake Report; Huang Heads to Capitol Hill",
@@ -45,16 +45,6 @@
       "ts": 1796129100000
     },
     {
-      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-      "snippet": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108254052-1768890973736-gettyimages-2253332247-AFP_89BK4ZQ.jpeg?v=1768890986&w=1920&h=1080",
-      "time": "Dec 1, 6:23 AM",
-      "coverage": 4,
-      "ts": 1796124198000
-    },
-    {
       "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
@@ -63,6 +53,16 @@
       "time": "Dec 1, 5:00 AM",
       "coverage": 4,
       "ts": 1796119201000
+    },
+    {
+      "title": "Here are Tuesday's biggest analyst calls: SpaceX, Tesla, Anthropic, Meta, Teva, Palantir, Block, Synchrony & more",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/biggest-analyst-calls-tuesday-from-stocks-like-spacex.html",
+      "snippet": "Here are Tuesday's biggest calls on Wall Street.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108175988-17533017312025-07-23t200056z_1661286788_rc2jsfa3aito_rtrmadp_0_tesla-results.jpeg?v=1753301796&w=1920&h=1080",
+      "time": "Dec 1, 8:26 AM",
+      "coverage": 2,
+      "ts": 1796131613000
     },
     {
       "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
@@ -226,6 +226,30 @@
   ],
   "ticker": [
     {
+      "time": "8:33 AM",
+      "title": "CNBC — Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+      "ts": 1796132013000,
+      "snippet": "Markets are looking ahead to data on job openings and manufacturing orders.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108558519-17955384902026-11-24t163505z_1683283490_rc2duoa01v45_rtrmadp_0_usa-stocks.jpeg?v=1796047764&w=1920&h=1080"
+    },
+    {
+      "time": "8:32 AM",
+      "title": "Bloomberg — Estonia Shuts Bridge to Russia as Europe Tightens Border (Video)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-01/estonia-shuts-bridge-to-russia-as-europe-tightens-border-video",
+      "ts": 1796131974000,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "8:32 AM",
+      "title": "CNBC — Bidding for commercial real estate weakens, despite ample credit. Here's why",
+      "url": "https://www.cnbc.com/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html",
+      "ts": 1796131944000,
+      "snippet": "Two indices from JLL measuring bid intensity and credit intensity tell the inside story of how investors are thinking about future deals.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560899-1796062487524-gettyimages-2241476217-anotherday129720131_ryzc8i7z.jpeg?v=1796062493&w=1920&h=1080"
+    },
+    {
       "time": "8:30 AM",
       "title": "CNBC — The Devil Wears… 1913 Group? Prada fashion group changes its name",
       "url": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
@@ -235,19 +259,11 @@
     },
     {
       "time": "8:30 AM",
-      "title": "CNBC — Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
-      "ts": 1796131802000,
-      "snippet": "Markets are looking ahead to data on job openings and manufacturing orders.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108558519-17955384902026-11-24t163505z_1683283490_rc2duoa01v45_rtrmadp_0_usa-stocks.jpeg?v=1796047764&w=1920&h=1080"
-    },
-    {
-      "time": "8:26 AM",
-      "title": "CNBC — Here are Tuesday's biggest analyst calls: SpaceX, Tesla, Anthropic, Meta, Teva, Palantir, Block, Synchrony & more",
-      "url": "https://www.cnbc.com/2026/12/01/biggest-analyst-calls-tuesday-from-stocks-like-spacex.html",
-      "ts": 1796131613000,
-      "snippet": "Here are Tuesday's biggest calls on Wall Street.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108175988-17533017312025-07-23t200056z_1661286788_rc2jsfa3aito_rtrmadp_0_tesla-results.jpeg?v=1753301796&w=1920&h=1080"
+      "title": "MarketWatch — ‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "ts": 1796131800000,
+      "snippet": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "image": "https://images.mktw.net/im-88187690"
     },
     {
       "time": "8:24 AM",
@@ -282,14 +298,6 @@
     },
     {
       "time": "8:18 AM",
-      "title": "CNBC — Property Play: Bidding for commercial real estate weakens, despite ample credit. Here's why",
-      "url": "https://www.cnbc.com/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html",
-      "ts": 1796131102000,
-      "snippet": "Two indices from JLL measuring bid intensity and credit intensity tell the inside story of how investors are thinking about future deals.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560899-1796062487524-gettyimages-2241476217-anotherday129720131_ryzc8i7z.jpeg?v=1796062493&w=1920&h=1080"
-    },
-    {
-      "time": "8:18 AM",
       "title": "CNBC — Stocks making the biggest moves premarket: Robinhood, GSK, Nvidia & more",
       "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html",
       "ts": 1796131092000,
@@ -311,14 +319,6 @@
       "ts": 1796130946000,
       "snippet": "Triton has more than 400 employees across B.C. and Alberta",
       "image": "https://www.theglobeandmail.com/resizer/v2/4F5HECJ655FXJBKF2XM2OFBAZU.JPG?auth=3caaebd44a46c9731e1235ce91ac6a883ecb0064842f9e714a198a8cbc0c1e54&smart=true&width=6493&height=4329"
-    },
-    {
-      "time": "8:15 AM",
-      "title": "CNBC — This charitable tax break could be a 'lost deduction' for 2026, advisor says — how to claim it",
-      "url": "https://www.cnbc.com/2026/12/01/charitable-deduction-nonitemizers-2026.html",
-      "ts": 1796130901000,
-      "snippet": "President Donald Trump's \"big beautiful bill\" added a charitable deduction for taxpayers who don't itemize for 2026. Here's how to qualify for the tax break.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108557473-1795449049300-gettyimages-1171685312-dsc09209.jpeg?v=1795449080&w=1920&h=1080"
     }
   ]
 }
