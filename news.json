@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 10:01 AM ET",
+  "generated_at": "Dec 1, 2026, 10:05 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796137296359,
+  "updated_ts": 1796137511139,
   "articles": [
     {
       "title": "U.S. stocks open higher as Nvidia rises, with all eyes on CEO Huang’s testimony",
@@ -235,6 +235,23 @@
   ],
   "ticker": [
     {
+      "time": "10:04 AM",
+      "title": "CNBC — Stocks rise as December trading kicks off on a positive note for AI trade: Live updates",
+      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+      "ts": 1796137445000,
+      "snippet": "Markets are looking ahead to data on job openings and manufacturing orders.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108558519-17955384902026-11-24t163505z_1683283490_rc2duoa01v45_rtrmadp_0_usa-stocks.jpeg?v=1796047764&w=1920&h=1080"
+    },
+    {
+      "time": "10:01 AM",
+      "title": "Bloomberg — JPM’s Michele Sees Bond Market ‘As Good As It Gets’",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-01/jpm-s-michele-sees-bond-market-as-good-as-it-gets-video",
+      "ts": 1796137313000,
+      "snippet": "Bob Michele, global head of fixed income at JPMorgan Asset Management, explains why the bond market is “about perfect right now” and says the risk of a US recession remains low for next year. He speaks on “Bloomberg…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "9:54 AM",
       "title": "Bloomberg — US 10-Year Yield Rises Past 5% as Risk Assets Recover, Oil Gains",
       "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
@@ -258,14 +275,6 @@
       "ts": 1796136720000,
       "snippet": "Doing your homework during open enrollment can help you get some of your paycheck back each month. Plus, savvy ways to use your FSA.",
       "image": "https://images.mktw.net/im-83507810"
-    },
-    {
-      "time": "9:51 AM",
-      "title": "CNBC — Stocks rise as December trading kicks off on a positive note for AI trade: Live updates",
-      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
-      "ts": 1796136711000,
-      "snippet": "Markets are looking ahead to data on job openings and manufacturing orders.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108558519-17955384902026-11-24t163505z_1683283490_rc2duoa01v45_rtrmadp_0_usa-stocks.jpeg?v=1796047764&w=1920&h=1080"
     },
     {
       "time": "9:51 AM",
@@ -321,14 +330,6 @@
       "url": "https://www.investing.com/news/stock-market-news/why-is-aehr-test-systems-stock-surging-today-93CH-5058945",
       "ts": 1796135657000,
       "image": "https://content-media.investing.com/news/LYNXNPEC0K08U_M.jpg"
-    },
-    {
-      "time": "9:32 AM",
-      "title": "CNBC — Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-      "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
-      "ts": 1796135574000,
-      "snippet": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
-      "image": "https://image.cnbcfm.com/api/v1/image/102699258-GettyImages-551986589.jpg?v=1716403158&w=1920&h=1080"
     }
   ]
 }
