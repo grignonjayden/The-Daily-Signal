@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 12:51 AM ET",
+  "generated_at": "Dec 1, 2026, 12:54 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796104298745,
+  "updated_ts": 1796104497767,
   "articles": [
     {
       "title": "Asia Extends AI Trade Rebound; Nvidia’s Huang to Face US Congress",
@@ -35,17 +35,6 @@
       "ts": 1796079420000
     },
     {
-      "title": "Copper Rises After Posting Biggest Monthly Decline in 15 Years",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/copper-rises-after-posting-biggest-monthly-decline-in-15-years",
-      "snippet": "Copper rose as the dollar softened and momentum returned to the artificial intelligence trade, giving the metal a more positive start to December after its worst month since 2011.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 1, 12:09 AM",
-      "coverage": 2,
-      "ts": 1796101755000
-    },
-    {
       "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
@@ -54,6 +43,17 @@
       "time": "Dec 1, 12:07 AM",
       "coverage": 2,
       "ts": 1796101625000
+    },
+    {
+      "title": "Rupee Starts December With Gains After Best Month in Eight Years",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/rupee-starts-december-with-gains-after-best-month-in-eight-years",
+      "snippet": "The Indian rupee extended its Asia-beating rally, breaching the 92-per-dollar mark, powered by a faster-than-expected economic growth and foreign inflows.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Nov 30, 11:54 PM",
+      "coverage": 2,
+      "ts": 1796100863000
     },
     {
       "title": "NIO November deliveries fall 5.4% as ONVO and main brand weaken",
@@ -226,6 +226,14 @@
   ],
   "ticker": [
     {
+      "time": "12:50 AM",
+      "title": "CNBC — Firm blamed for U.S. air-traffic stoppage last month points to router failure",
+      "url": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+      "ts": 1796104251000,
+      "snippet": "An \"incompatibility\" between network routers caused the Nov. 13 U.S. air traffic shutdown, L3Harris Technologies said.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108551471-17946086502026-11-13t221120z_842918042_rc29noa49dtf_rtrmadp_0_usa-faa-ground-stop.jpeg?v=1794608746&w=1920&h=1080"
+    },
+    {
       "time": "12:33 AM",
       "title": "WSJ Markets — Asian Stocks Mixed as Call for AI Development Slowdown Cools Tech Rally",
       "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-call-for-ai-development-slowdown-cools-tech-rally-ae693806?mod=rss_markets_main",
@@ -246,6 +254,15 @@
       "url": "https://www.investing.com/news/stock-market-news/openai-struggles-to-close-20-billion-fundraise-as-investor-doubts-grow-ft-reports-5057454",
       "ts": 1796102320000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB02B9_L.jpg"
+    },
+    {
+      "time": "12:09 AM",
+      "title": "Bloomberg — Copper Rises After Posting Biggest Monthly Decline in 15 Years",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/copper-rises-after-posting-biggest-monthly-decline-in-15-years",
+      "ts": 1796101755000,
+      "snippet": "Copper rose as the dollar softened and momentum returned to the artificial intelligence trade, giving the metal a more positive start to December after its worst month since 2011.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "12:07 AM",
@@ -271,15 +288,6 @@
       "ts": 1796101201000,
       "snippet": "Xpeng President Brian Gu joins Arjun Kharpal to discuss how Chinese EV makers are expanding beyond cars into AI, robotaxis and humanoid robots. He explains Xpeng’s global ambitions, self-developed AI chips and why…",
       "image": "https://image.cnbcfm.com/api/v1/image/108560064-TD_XPeng_Web00_35_18_01Still002.jpg?v=1795782550&w=1920&h=1080"
-    },
-    {
-      "time": "Nov 30",
-      "title": "Bloomberg — Rupee Starts December With Gains After Best Month in Eight Years",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/rupee-starts-december-with-gains-after-best-month-in-eight-years",
-      "ts": 1796100863000,
-      "snippet": "The Indian rupee extended its Asia-beating rally, breaching the 92-per-dollar mark, powered by a faster-than-expected economic growth and foreign inflows.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     },
     {
       "time": "Nov 30",
@@ -314,13 +322,6 @@
       "snippet": "North Korean leader Kim Jong Un left Pyongyang on his private train for a state visit to China at the invitation of President Xi Jinping. Bloomberg's Minmin Low has more. (Source: Bloomberg)",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "Nov 30",
-      "title": "Investing.com — Air New Zealand targets $600M earnings boost amid fuel cost pressure",
-      "url": "https://www.investing.com/news/stock-market-news/air-new-zealand-targets-600m-earnings-boost-amid-fuel-cost-pressure-93CH-5057425",
-      "ts": 1796098753000,
-      "image": "https://content-media.investing.com/news/LYNXNPEB7Q0U9_M.jpg"
     }
   ]
 }
