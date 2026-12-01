@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 11:34 AM ET",
+  "generated_at": "Dec 1, 2026, 11:38 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796142893944,
+  "updated_ts": 1796143097095,
   "articles": [
     {
       "title": "Wall Street Journal seeks $1 million in legal fees from Trump after defeating lawsuit",
@@ -12,16 +12,6 @@
       "time": "Dec 1, 11:13 AM",
       "coverage": 4,
       "ts": 1796141628000
-    },
-    {
-      "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
-      "snippet": "Treasury yields and eurozone government bond yields rose following Monday’s U.S. equity rebound as expectations for more interest-rate hikes by central banks remained firm.",
-      "image": "https://images.wsj.net/im-59413584",
-      "time": "Dec 1, 7:56 AM",
-      "coverage": 4,
-      "ts": 1796129760000
     },
     {
       "title": "Bloom Energy Up on SpaceX News; Cerebras Moves on Partnership | Stock Movers",
@@ -75,6 +65,16 @@
       "ts": 1796133600000
     },
     {
+      "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
+      "snippet": "Treasury yields and eurozone government bond yields rose following Monday’s U.S. equity rebound as expectations for more interest-rate hikes by central banks remained firm.",
+      "image": "https://images.wsj.net/im-59413584",
+      "time": "Dec 1, 7:56 AM",
+      "coverage": 3,
+      "ts": 1796129760000
+    },
+    {
       "title": "Advent calendars are bigger than ever — now that they contain wine, tinned fish and lingerie",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/01/advent-calendars-retail-sales-trend.html",
@@ -95,14 +95,14 @@
       "ts": 1796138471000
     },
     {
-      "title": "Nvidia CFO says export curbs, leadership turmoil have not dented growth plans",
+      "title": "California sues Berkshire’s Pilot unit for allegedly manipulating gas prices",
       "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-5059098",
+      "url": "https://www.investing.com/news/stock-market-news/california-sues-berkshires-pilot-unit-for-allegedly-manipulating-gas-prices-5059048",
       "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB03L5_L.jpg",
-      "time": "Dec 1, 11:12 AM",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB03IT_L.jpg",
+      "time": "Dec 1, 11:31 AM",
       "coverage": 2,
-      "ts": 1796141565000
+      "ts": 1796142685000
     },
     {
       "title": "U.S. Natural Gas Futures Rebound With Help From Weather",
@@ -238,12 +238,60 @@
   ],
   "ticker": [
     {
+      "time": "11:36 AM",
+      "title": "CNBC — Jensen Huang repeated his apologies before Congress—here’s what a truly accountable leader would do, says expert",
+      "url": "https://www.cnbc.com/make-it/2026/12/01/jensen-huang-apology-accountability.html",
+      "ts": 1796142976000,
+      "snippet": "Jensen Huang’s all-hands ‘apology’ sounded more like a victory speech, says Minda Zetlin. Here are three steps she says a truly accountable leader would take.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561435-1796131759356-gettyimages-2307194999-AFP_D96Q923.jpeg?v=1796132864&w=1920&h=1080"
+    },
+    {
+      "time": "11:36 AM",
+      "title": "CNBC — Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+      "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+      "ts": 1796142968000,
+      "snippet": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561509-1796136456315-gettyimages-2307198839-AFP_D96X93F.jpeg?v=1796136480&w=1920&h=1080"
+    },
+    {
+      "time": "11:31 AM",
+      "title": "Investing.com — FedEx orders 16 Boeing cargo jets ahead of MD-11 retirement",
+      "url": "https://www.investing.com/news/stock-market-news/fedex-orders-16-boeing-cargo-jets-ahead-of-md11-retirement-5059138",
+      "ts": 1796142671000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB03KL_L.jpg"
+    },
+    {
       "time": "11:30 AM",
       "title": "CNBC — Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
       "url": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html",
       "ts": 1796142618000,
       "snippet": "It comes two weeks after Trump withdrew the nomination of Heidi Overton for FDA commissioner due to insufficient support among Senate Republicans.",
       "image": "https://image.cnbcfm.com/api/v1/image/108561456-17961333492025-11-10t164254z_1318187582_rc2sthanuejq_rtrmadp_0_health-usa-hormone-replacement.jpeg?v=1796134729&w=1920&h=1080"
+    },
+    {
+      "time": "11:30 AM",
+      "title": "Investing.com — Denmark stocks higher at close of trade; OMX Copenhagen 20 up 1.97%",
+      "url": "https://www.investing.com/news/stock-market-news/denmark-stocks-higher-at-close-of-trade-omx-copenhagen-20-up-197-5059207",
+      "ts": 1796142604000,
+      "image": "https://content-media.investing.com/news/Traders_800x533_L_1661164569.jpg"
+    },
+    {
+      "time": "11:27 AM",
+      "title": "Bloomberg — Sanofi Weighs $35 Billion Bond Offering to Replace Insmed Loan",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/sanofi-weighs-35-billion-bond-offering-to-replace-insmed-loan",
+      "ts": 1796142447000,
+      "snippet": "Sanofi SA is considering a jumbo bond sale for as early as the first quarter to replace the $35 billion bridge loan it took out to finance the acquisition of Insmed Inc., according to people with knowledge of the matter.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "11:27 AM",
+      "title": "Bloomberg — Bond Traders Eye Jobs for Fed Rate-Hike Path Clues",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-01/bond-traders-eye-jobs-for-fed-rate-hike-path-clues-video",
+      "ts": 1796142432000,
+      "snippet": "Bond traders are looking to this week’s employment report for guidance on how much further the Federal Reserve is likely to raise interest rates. With the market fully pricing in expectations that the central bank…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "11:26 AM",
@@ -255,12 +303,25 @@
       "fallback_image": true
     },
     {
+      "time": "11:19 AM",
+      "title": "Investing.com — Nvidia CEO statement ahead of congressional testimony",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-ceo-statement-ahead-of-congressional-testimony-5059197",
+      "ts": 1796141958000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB03PZ_L.jpg"
+    },
+    {
+      "time": "11:19 AM",
+      "title": "Investing.com — S&P downgrades Weibo to ’BBB-’ on user engagement and ad revenue headwinds",
+      "url": "https://www.investing.com/news/stock-market-news/sp-downgrades-weibo-to-bbb-on-user-engagement-and-ad-revenue-headwinds-5059196",
+      "ts": 1796141954000,
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEHB701V_L.jpg"
+    },
+    {
       "time": "11:17 AM",
-      "title": "CNBC — Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-      "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
-      "ts": 1796141864000,
-      "snippet": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561509-1796136456315-gettyimages-2307198839-AFP_D96X93F.jpeg?v=1796136480&w=1920&h=1080"
+      "title": "Investing.com — Exclusive: Zeta Global CEO on AI, sustaining growth and expanding beyond marketing",
+      "url": "https://www.investing.com/news/stock-market-news/exclusive-zeta-global-ceo-on-ai-sustaining-growth-and-expanding-beyond-marketing-5059023",
+      "ts": 1796141863000,
+      "image": "https://content-media.investing.com/news/ZetaGlobal_800x533_L_1796128576.png"
     },
     {
       "time": "11:13 AM",
@@ -269,71 +330,6 @@
       "ts": 1796141580000,
       "snippet": "IRMAA sneaks up on a lot of people when notices come around the holidays.",
       "image": "https://images.mktw.net/im-84785596"
-    },
-    {
-      "time": "11:11 AM",
-      "title": "CNBC — S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
-      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
-      "ts": 1796141474000,
-      "snippet": "Markets are looking ahead to data on job openings and manufacturing orders.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108558519-17955384902026-11-24t163505z_1683283490_rc2duoa01v45_rtrmadp_0_usa-stocks.jpeg?v=1796047764&w=1920&h=1080"
-    },
-    {
-      "time": "11:10 AM",
-      "title": "Bloomberg — Socar’s Refinery in Turkey Ditches Russian Crude for Iraqi Oil",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/socar-s-refinery-in-turkey-ditches-russian-crude-for-iraqi-oil",
-      "ts": 1796141423000,
-      "snippet": "Socar’s Star refinery in Turkey has halted seaborne imports of Russian crude in recent months and switched to alternatives including Iraqi oil, potentially opening the door for it to ramp up fuel exports to Europe.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "11:10 AM",
-      "title": "Investing.com — Micron sees memory shortages deepening through 2028 as AI demand reshapes industry",
-      "url": "https://www.investing.com/news/stock-market-news/micron-sees-memory-shortages-deepening-through-2028-as-ai-demand-reshapes-industry-5059182",
-      "ts": 1796141413000,
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEM5O0TY_L.jpg"
-    },
-    {
-      "time": "11:08 AM",
-      "title": "MarketWatch — Most Americans believe their finances will get better next year. Here’s how to make that happen.",
-      "url": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
-      "ts": 1796141280000,
-      "snippet": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.",
-      "image": "https://images.mktw.net/im-57522023"
-    },
-    {
-      "time": "11:07 AM",
-      "title": "Bloomberg — Dangote Makes Historywith Africa’s BiggestDebut After Record IPO",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-01/dangote-makes-history-with-africa-s-biggest-ipo-debut-video",
-      "ts": 1796141253000,
-      "snippet": "Africa’s richest man, Aliko Dangote, made history with the trading debut of his refinery business after a blockbuster IPO. Jennifer Zabasajja explains why Dangote Refinery’s listing is a watershed moment for Nigeria…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "11:04 AM",
-      "title": "CNBC — Black Friday and Cyber Monday spending stays strong despite inflation",
-      "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-      "ts": 1796141052000,
-      "snippet": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560243-1795801488919-gettyimages-2306576726-dsc04391.jpeg?v=1795801529&w=1920&h=1080"
-    },
-    {
-      "time": "11:03 AM",
-      "title": "MarketWatch — More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
-      "url": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
-      "ts": 1796140980000,
-      "snippet": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
-      "image": "https://images.mktw.net/im-10581942"
-    },
-    {
-      "time": "11:01 AM",
-      "title": "CNBC — Job openings rose in October to highest level in more than two years",
-      "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-      "ts": 1796140899000,
-      "snippet": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108300171-1777569700351-gettyimages-2273898394-jr_17633_euk4z7nd.jpeg?v=1777569740&w=1920&h=1080"
     }
   ]
 }
