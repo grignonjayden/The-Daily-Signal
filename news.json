@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 6:06 AM ET",
+  "generated_at": "Dec 1, 2026, 6:09 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796123171725,
+  "updated_ts": 1796123372536,
   "articles": [
     {
       "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
@@ -32,6 +32,16 @@
       "time": "Dec 1, 5:53 AM",
       "coverage": 3,
       "ts": 1796122380000
+    },
+    {
+      "title": "Trump serious about U.S. taking potential stake in Nvidia - Semafor",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/trump-serious-about-us-taking-potential-stake-in-nvidia--semafor-5057886",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/moved_LYNXNPEMAN0YV_1200_L.jpg",
+      "time": "Dec 1, 5:36 AM",
+      "coverage": 3,
+      "ts": 1796121408000
     },
     {
       "title": "Stock Futures Hold on to Gains as Nvidia CEO Readies for Congress",
@@ -81,28 +91,19 @@
       "url": "https://www.investing.com/news/stock-market-news/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo-5057842",
       "snippet": "",
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB02TK_L.jpg",
-      "time": "Dec 1, 5:18 AM",
+      "time": "Dec 1, 5:36 AM",
       "coverage": 2,
-      "ts": 1796120319000
+      "ts": 1796121387000
     },
     {
-      "title": "U.S. stock futures edge higher ahead of Huang meeting with U.S. lawmakers",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-wall-st-logs-deep-nov-losses-nvidia-in-focus-5057133",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEM5F17R_1200_L.jpg",
-      "time": "Dec 1, 5:03 AM",
-      "coverage": 2,
-      "ts": 1796119425000
-    },
-    {
-      "title": "Novo Nordisk to begin selling Plosbrio, a lower-price rebranding of Ozempic, in Canada",
+      "title": "Nvidia expands compliance measures as U.S. Congress probes chip export controls",
       "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/economy/article-novo-nordisk-plosbrio-lower-price-rebranding-ozempic-in-canada/",
-      "snippet": "Danish drug maker said it will be available in Quebec pharmacies starting Tuesday after being approved by Health Canada months ago",
-      "image": "https://www.theglobeandmail.com/resizer/v2/XND2TTNVOJATFBBQKJVQOKEA6Q.JPG?auth=60accbda24a2d696d32b3c0cb9e7242dd51025a435002d8f4ba1eb44a997d83c&smart=true&width=4997&height=3183",
-      "time": "Dec 1, 6:00 AM",
-      "ts": 1796122800000
+      "url": "https://www.theglobeandmail.com/business/article-nvidia-ai-chip-oversight-jensen-huang-congressional-hearings/",
+      "snippet": "Move to place compliance chief under CEO Jensen Huang raises governance concerns",
+      "image": "https://www.theglobeandmail.com/resizer/v2/4KYLNPDRU5CSHCDISQV67IVAYU.jpg?auth=aa09f873996865be73d4661052af67ff84a137ff9942eab939d7f4946c7a8bd7&smart=true&width=5604&height=3736",
+      "time": "Nov 30, 12:14 PM",
+      "coverage": 3,
+      "ts": 1796058864000
     },
     {
       "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
@@ -223,6 +224,28 @@
   ],
   "ticker": [
     {
+      "time": "6:07 AM",
+      "title": "CNBC — Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+      "ts": 1796123231000,
+      "snippet": "Markets are looking ahead to data on job openings and manufacturing orders.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560794-1796054475012-gettyimages-2307526673-mms16984_grcdfcqv.jpeg?v=1796054501&w=1920&h=1080"
+    },
+    {
+      "time": "6:06 AM",
+      "title": "WSJ Markets — Chips Now Matter More Than Oil",
+      "url": "https://www.wsj.com/arts-culture/books/chips-now-matter-more-than-oil-6bb27415?mod=rss_markets_main",
+      "ts": 1796123160000,
+      "image": "https://images.wsj.net/im-84466651"
+    },
+    {
+      "time": "6:01 AM",
+      "title": "Investing.com — Prada owner to rebrand as 1913 Group",
+      "url": "https://www.investing.com/news/stock-market-news/prada-owner-to-rebrand-as-1913-group-5057951",
+      "ts": 1796122898000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB02Y6_L.jpg"
+    },
+    {
       "time": "6:00 AM",
       "title": "Bloomberg — Trump’s Immigration Crackdown Poised to Shrink US Population for the First Time",
       "url": "https://www.bloomberg.com/news/articles/2026-12-01/trump-s-immigration-crackdown-poised-to-shrink-us-population-for-the-first-time",
@@ -233,11 +256,33 @@
     },
     {
       "time": "6:00 AM",
+      "title": "Globe and Mail — Novo Nordisk to begin selling Plosbrio, a lower-price rebranding of Ozempic, in Canada",
+      "url": "https://www.theglobeandmail.com/business/economy/article-novo-nordisk-plosbrio-lower-price-rebranding-ozempic-in-canada/",
+      "ts": 1796122800000,
+      "snippet": "Danish drug maker said it will be available in Quebec pharmacies starting Tuesday after being approved by Health Canada months ago",
+      "image": "https://www.theglobeandmail.com/resizer/v2/XND2TTNVOJATFBBQKJVQOKEA6Q.JPG?auth=60accbda24a2d696d32b3c0cb9e7242dd51025a435002d8f4ba1eb44a997d83c&smart=true&width=4997&height=3183"
+    },
+    {
+      "time": "6:00 AM",
       "title": "Globe and Mail — Telecom software disruptor gaiia raises US$62.5-million to fund soaring growth plan",
       "url": "https://www.theglobeandmail.com/business/article-gaiia-raises-62-million-to-fund-growth-plan/",
       "ts": 1796122800000,
       "snippet": "Quebec vendor spun out of internet service provider oxio when it sold to Cogeco for $100-million in 2023",
       "image": "https://www.theglobeandmail.com/resizer/v2/7MIYIDRJNRHIJCTIP3RJY7PWHE.jpg?auth=8f97b9f3918a7a35611c673bbde374b053f3f51dd7a43207104c82fa15616ab8&smart=true&width=4325&height=2883"
+    },
+    {
+      "time": "5:54 AM",
+      "title": "Investing.com — Ford to stop producing cars in Germany due to high costs, Chinese rivalry",
+      "url": "https://www.investing.com/news/stock-market-news/ford-to-stop-producing-cars-in-germany-due-to-high-costs-chinese-rivalry-5057934",
+      "ts": 1796122498000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB02XI_L.jpg"
+    },
+    {
+      "time": "5:52 AM",
+      "title": "Investing.com — GSK shares fall 3% as BofA flags weak growth, few catalysts",
+      "url": "https://www.investing.com/news/stock-market-news/gsk-shares-fall-3-as-bofa-flags-weak-growth-few-catalysts-5057931",
+      "ts": 1796122332000,
+      "image": "https://content-media.investing.com/news/LYNXMPEA6207W_M.jpg"
     },
     {
       "time": "5:43 AM",
@@ -249,72 +294,25 @@
       "fallback_image": true
     },
     {
-      "time": "5:33 AM",
-      "title": "WSJ Markets — Eurozone Bond Yields, Euro Show Subdued Reaction to Inflation Data",
-      "url": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
-      "ts": 1796121180000,
-      "snippet": "Eurozone government bond yields and the euro-dollar exchange rate remained higher, showing little reaction after eurozone inflation data came in lower than expected.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
+      "time": "5:42 AM",
+      "title": "Investing.com — Exclusive-AirAsia gets improved payment terms from Petronas, airport operator, sources say",
+      "url": "https://www.investing.com/news/stock-market-news/exclusiveairasia-gets-improved-payment-terms-from-petronas-airport-operator-sources-say-5057402",
+      "ts": 1796121756000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB028K_L.jpg"
     },
     {
-      "time": "5:30 AM",
+      "time": "5:38 AM",
+      "title": "Investing.com — CTA selling in global stocks near exhaustion, Goldman says",
+      "url": "https://www.investing.com/news/stock-market-news/cta-selling-in-global-stocks-near-exhaustion-goldman-says-93CH-5057887",
+      "ts": 1796121485000,
+      "image": "https://content-media.investing.com/news/SP500StandardandPoors500Index_800x533_L_1657544297.jpg"
+    },
+    {
+      "time": "5:36 AM",
       "title": "Investing.com — Ford to end vehicle production in Germany after nearly a century, source says",
       "url": "https://www.investing.com/news/stock-market-news/ford-to-end-vehicle-production-in-germany-ntv-reports-5057814",
-      "ts": 1796121021000,
+      "ts": 1796121414000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB02RV_L.jpg"
-    },
-    {
-      "time": "5:30 AM",
-      "title": "Investing.com — India stocks lower at close of trade; Nifty 50 down 0.98%",
-      "url": "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-098-5057865",
-      "ts": 1796121006000,
-      "image": "https://content-media.investing.com/news/BSESensex_800x533_L_1603114516.jpg"
-    },
-    {
-      "time": "5:30 AM",
-      "title": "WSJ Markets — The Bond Market Is Flashing a New Warning on AI",
-      "url": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0?mod=rss_markets_main",
-      "ts": 1796121000000,
-      "snippet": "Seemingly calm credit markets are concealing underlying troubles.",
-      "image": "https://images.wsj.net/im-20378411"
-    },
-    {
-      "time": "5:25 AM",
-      "title": "WSJ Markets — Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal",
-      "url": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b?mod=rss_markets_main",
-      "ts": 1796120700000,
-      "snippet": "The acquisition allows the French company to expand its water-technology business in Asia.",
-      "image": "https://images.wsj.net/im-35170031"
-    },
-    {
-      "time": "5:24 AM",
-      "title": "Investing.com — Wall St futures gain as AI stocks extend recovery",
-      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-gain-as-ai-stocks-extend-recovery-5057856",
-      "ts": 1796120659000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB02VK_L.jpg"
-    },
-    {
-      "time": "5:18 AM",
-      "title": "Investing.com — Citi downgrades Sekisui House stock rating on weak U.S. housing outlook",
-      "url": "https://www.investing.com/news/stock-market-news/citi-downgrades-sekisui-house-stock-rating-on-weak-us-housing-outlook-93CH-5057852",
-      "ts": 1796120289000,
-      "image": "https://content-media.investing.com/news/LYNXNPEB9606Q_M.jpg"
-    },
-    {
-      "time": "5:15 AM",
-      "title": "CNBC — S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-      "url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
-      "ts": 1796120118000,
-      "snippet": "From U.S. President Donald Trump resigning to humans not being allowed to drive on the road, Saxo Bank laid out its most outrageous 2027 predictions on Monday.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108558891-17955580042026-11-24t220218z_1455087937_rc2kuoayz91p_rtrmadp_0_usa-trump.jpeg?v=1795558033&w=1920&h=1080"
-    },
-    {
-      "time": "5:08 AM",
-      "title": "Investing.com — J.P. Morgan starts bullish Savills coverage on Eastdil earnings potential",
-      "url": "https://www.investing.com/news/stock-market-news/jp-morgan-starts-bullish-savills-coverage-on-eastdil-earnings-potential-5057845",
-      "ts": 1796119689000,
-      "image": "https://content-media.investing.com/news/LYNXMPED790AX_M.jpg"
     }
   ]
 }
