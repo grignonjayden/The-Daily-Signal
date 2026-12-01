@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 10:56 AM ET",
+  "generated_at": "Dec 1, 2026, 11:00 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796140610354,
+  "updated_ts": 1796140829246,
   "articles": [
     {
       "title": "Nasdaq climbs nearly 1% as Nvidia CEO Huang says company complied with U.S. rules",
@@ -54,7 +54,7 @@
       "ts": 1796129760000
     },
     {
-      "title": "Nvidia’s Jensen Huang says he does not believe he shared ‘sensitive information’ with alleged spy",
+      "title": "Nvidia’s Jensen Huang says he does not believe he shared ‘sensitive’ information with alleged spy",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-nvidia-jensen-huang-congress-probes-spy-scandal/",
       "snippet": "In prepared remarks to Congress, CEO insists chipmaker complied with U.S. export controls",
@@ -116,15 +116,15 @@
       "ts": 1796139778000
     },
     {
-      "title": "Treasury Yields Rise; 10-Year Touches 5% Again",
+      "title": "Bets For Faster Fed Rate Hikes Keep Dollar Supported",
       "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
-      "snippet": "Treasury yields rose with the 10-year yield topping 5% again as investors awaited labor and other indicators to gauge how much tightening the Fed is likely to add in coming months.",
+      "url": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8?mod=rss_markets_main",
+      "snippet": "The dollar edged higher and the recent run of stronger-than-expected U.S economic activity and inflation data, along with signals about further tightening from Fed officials, have lifted the dollar into more…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 1, 9:09 AM",
+      "time": "Dec 1, 9:46 AM",
       "coverage": 2,
-      "ts": 1796134140000
+      "ts": 1796136360000
     },
     {
       "title": "Stocks wrap up negative November on a positive note",
@@ -239,12 +239,27 @@
   ],
   "ticker": [
     {
+      "time": "10:58 AM",
+      "title": "CNBC — Democrats elect Chuck Schumer as Senate majority leader over Chris Van Hollen",
+      "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+      "ts": 1796140714000,
+      "image": "https://image.cnbcfm.com/api/v1/image/108561509-1796136456315-gettyimages-2307198839-AFP_D96X93F.jpeg?v=1796136480&w=1920&h=1080"
+    },
+    {
       "time": "10:55 AM",
       "title": "WSJ Markets — The Forgotten Prehistory of Private Funds",
       "url": "https://www.wsj.com/finance/investing/the-forgotten-prehistory-of-private-funds-66b6a2b0?mod=rss_markets_main",
       "ts": 1796140500000,
       "snippet": "Plus, is there any way of escaping the AI trade?",
       "image": "https://images.wsj.net/im-46025790"
+    },
+    {
+      "time": "10:51 AM",
+      "title": "Globe and Mail — Some government-held data compromised in AI-enabled cyberattack, Carney says",
+      "url": "https://www.theglobeandmail.com/business/article-cyberattack-canada-ai-enabled-mark-carney-government-data-compromised/",
+      "ts": 1796140264000,
+      "snippet": "Prime Minister says government will contact organizations and individuals affected",
+      "image": "https://www.theglobeandmail.com/resizer/v2/V2XFFFMGIJFTJI6PETCN3UO3BM.JPG?auth=912e374e73dac812b1a146adcdabf430e88c9b14a8b0ee8d3ce838acfb551012&smart=true&width=7289&height=4816"
     },
     {
       "time": "10:50 AM",
@@ -312,22 +327,6 @@
       "ts": 1796139720000,
       "snippet": "If Nvidia doesn’t submit its 10-Q filing by Dec. 4, it could further fuel uncertainty, experts say",
       "image": "https://images.mktw.net/im-61305338"
-    },
-    {
-      "time": "10:41 AM",
-      "title": "Investing.com — Why is Norwegian Cruise Line stock surging today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-norwegian-cruise-line-stock-surging-today-93CH-5059130",
-      "ts": 1796139688000,
-      "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
-    },
-    {
-      "time": "10:40 AM",
-      "title": "Bloomberg — Petrobras Eyes Rare Budget Review as Turbulence Clouds Outlook",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/petrobras-eyes-rare-budget-review-as-turbulence-clouds-outlook",
-      "ts": 1796139619000,
-      "snippet": "Petroleo Brasileiro SA will take the unusual step of reviewing its $122 billion investment plan just six months after unveiling it, as the Brazilian oil major aims to keep spending in check amid volatile crude prices…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
