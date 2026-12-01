@@ -720,6 +720,21 @@
   .pf-bar { height: 6px; border-radius: 3px; background: var(--surface-alt); margin: 10px 0 6px 20px; overflow: hidden; }
   .pf-bar span { display: block; height: 100%; border-radius: 3px; }
   .pf-det { font-size: 12px; color: var(--ink-soft); font-weight: 500; margin-left: 20px; }
+  /* Registered accounts section (Nov 30): TFSA / RRSP / RESP / FHSA, ruled rows, tap to see what's inside */
+  .pf-acct { border-bottom: 1px solid var(--line); }
+  .pf-acct:last-of-type { border-bottom: none; }
+  .pf-acct-top { all: unset; box-sizing: border-box; width: 100%; display: flex; align-items: center; gap: 10px; padding: 13px 4px; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .pf-acct-top .pf-sub { white-space: normal; }
+  .pf-acct-chev { color: var(--ink-faint); font-size: 16px; width: 14px; text-align: center; transition: transform .15s; flex: none; }
+  .pf-acct.open .pf-acct-chev { transform: rotate(90deg); }
+  .pf-acct-body { display: none; padding: 0 4px 12px 24px; }
+  .pf-acct.open .pf-acct-body { display: block; }
+  .pf-acct-line { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; font-weight: 600; padding: 5px 0; border-top: 1px solid var(--line); }
+  .pf-acct-line span:last-child { color: var(--ink-soft); white-space: nowrap; }
+  .pf-acct-empty { font-size: 12.5px; color: var(--ink-soft); display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  @media (max-width: 700px) { .pf-acct-why { display: none; } } /* iPhone: short text (rule 17) */
+  .pf-acct-other { font-size: 12px; color: var(--ink-faint); font-weight: 600; margin: 8px 4px 0; }
+  @media (prefers-reduced-motion: reduce) { .pf-acct-chev { transition: none; } }
   .pf-seg { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
   .pf-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px 14px; }
   .pf-field { display: flex; flex-direction: column; gap: 5px; font-size: 12px; font-weight: 700; color: var(--ink-soft); }
@@ -3459,6 +3474,46 @@ function pfDraw() {
       const grp = el('div', { className: 'pf-total-tools' }); row0.appendChild(grp); grp.appendChild(mb); if (vs) grp.appendChild(vs);
     }
 
+    // 2b) Registered accounts (Nov 30, Jayden): TFSA, RRSP, RESP, FHSA — totals from each holding's optional Account
+    const AC = [['TFSA', 'Tax-Free Savings Account · growth and withdrawals are tax-free'], ['RRSP', 'Registered Retirement Savings Plan · lowers your taxes now, taxed when you take it out'], ['RESP', 'Registered Education Savings Plan · saving for a child’s school, with government grants'], ['FHSA', 'First Home Savings Account · tax-free savings toward your first home']];
+    const accts = widgetShell('w-span-12', 'bank', 'var(--sky-soft)', 'var(--sky)', 'Accounts');
+    AC.forEach(([a, about]) => {
+      const inA = vals.filter(x => x.h.acct === a), av = inA.reduce((s2, x) => s2 + x.v.value, 0), ad = inA.reduce((s2, x) => s2 + x.v.day, 0);
+      const row = el('div', { className: 'pf-acct' + (NEWS_UI.open['pf-acct-' + a] ? ' open' : '') });
+      const top = el('button', { className: 'pf-acct-top' }); top.type = 'button'; top.setAttribute('aria-expanded', row.classList.contains('open') ? 'true' : 'false');
+      top.appendChild(el('span', { className: 'pf-acct-chev', text: '›' }));
+      const nm = el('div', { className: 'pf-name' }), nt = el('div');
+      nt.appendChild(el('div', { className: 'pf-sym', text: a }));
+      const sub = el('div', { className: 'pf-sub' }); const [full, why] = about.split(' · '); sub.appendChild(el('span', { text: full })); sub.appendChild(el('span', { className: 'pf-acct-why', text: ' · ' + why })); nt.appendChild(sub);
+      nm.appendChild(nt); top.appendChild(nm);
+      const right = el('div', { className: 'pf-right' });
+      right.appendChild(el('div', { className: 'pf-val', text: inA.length ? pfMoney(av) : '—' }));
+      right.appendChild(el('div', { className: 'pf-chg ' + (ad > 0 ? 'up' : ad < 0 ? 'down' : ''), text: inA.length ? (ad ? (ad > 0 ? '▲ ' : '▼ ') + pfSigned(ad) + ' today' : inA.length + ' holding' + (inA.length === 1 ? '' : 's')) : 'Nothing yet' }));
+      top.appendChild(right);
+      top.onclick = () => { const o = row.classList.toggle('open'); NEWS_UI.open['pf-acct-' + a] = o; top.setAttribute('aria-expanded', o ? 'true' : 'false'); };
+      row.appendChild(top);
+      const body = el('div', { className: 'pf-acct-body' });
+      if (inA.length) {
+        inA.slice().sort((x, y) => y.v.value - x.v.value).forEach(({ h, v }) => {
+          const ln = el('div', { className: 'pf-acct-line' });
+          ln.appendChild(el('span', { text: pfLabel(h) }));
+          ln.appendChild(el('span', { text: pfMoney(v.value) + ' · ' + (av ? (v.value / av * 100).toFixed(0) : 0) + '%' }));
+          body.appendChild(ln);
+        });
+        body.appendChild(el('p', { className: 'pf-acct-other', text: (total ? (av / total * 100).toFixed(1) : 0) + '% of your portfolio' }));
+      } else {
+        const e = el('div', { className: 'pf-acct-empty' });
+        e.appendChild(el('span', { text: 'No holdings in your ' + a + ' yet.' }));
+        const add = el('button', { className: 'info-btn', text: '+ Add to ' + a }); add.type = 'button';
+        add.onclick = () => { PF.presetAcct = a; pfAddModal(); PF.presetAcct = null; };
+        e.appendChild(add); body.appendChild(e);
+      }
+      row.appendChild(body); accts.appendChild(row);
+    });
+    const rest = vals.filter(x => !AC.some(([a]) => a === x.h.acct)), rv = rest.reduce((s2, x) => s2 + x.v.value, 0);
+    if (rest.length) accts.appendChild(el('p', { className: 'pf-acct-other', text: 'Other or no account: ' + pfMoney(rv) + ' (' + rest.length + ' holding' + (rest.length === 1 ? '' : 's') + '). Pick an account when you add a holding to see it here.' }));
+    mainPanel.appendChild(accts);
+
     // 3) Holdings
     const list = widgetShell('w-span-12', 'watch', 'var(--sky-soft)', 'var(--sky)', 'What you own', holdings.length);
     vals.slice().sort((a, b) => b.v.value - a.v.value).forEach(({ h, v }) => {
@@ -4820,6 +4875,7 @@ const PF_ACCTS = ['TFSA', 'RRSP', 'FHSA', 'RESP', 'RRIF', 'LIRA', 'Non-registere
 function pfAcctSelect() {
   const s = document.createElement('select');
   [['', 'Choose…']].concat(PF_ACCTS.map(a => [a, a])).forEach(([v, t]) => { const o = document.createElement('option'); o.value = v; o.textContent = t; s.appendChild(o); });
+  if (PF.presetAcct) s.value = PF.presetAcct; // "+ Add to TFSA" etc. from the Accounts section
   return s;
 }
 // The add form opens in a pop-up from the "+ Add" button on the Portfolio tab.
