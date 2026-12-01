@@ -1,7 +1,7 @@
 {
-  "generated_at": "Nov 30, 2026, 9:01 PM ET",
+  "generated_at": "Nov 30, 2026, 9:04 PM ET",
   "date_key": "2026-11-30",
-  "updated_ts": 1796090500434,
+  "updated_ts": 1796090699621,
   "articles": [
     {
       "title": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus",
@@ -24,6 +24,16 @@
       "ts": 1796082878000
     },
     {
+      "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+      "snippet": "Markets are looking ahead to data on job openings and manufacturing orders.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560794-1796054475012-gettyimages-2307526673-mms16984_grcdfcqv.jpeg?v=1796054501&w=1920&h=1080",
+      "time": "Nov 30, 9:03 PM",
+      "coverage": 4,
+      "ts": 1796090639000
+    },
+    {
       "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
@@ -32,16 +42,6 @@
       "time": "Nov 30, 5:29 PM",
       "coverage": 3,
       "ts": 1796077740000
-    },
-    {
-      "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
-      "snippet": "Markets are looking ahead to data on job openings and manufacturing orders.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560794-1796054475012-gettyimages-2307526673-mms16984_grcdfcqv.jpeg?v=1796054501&w=1920&h=1080",
-      "time": "Nov 30, 8:19 PM",
-      "coverage": 4,
-      "ts": 1796087981000
     },
     {
       "title": "U.S. Natural Gas Futures Decline on Mild Near-Term Weather",
@@ -226,6 +226,14 @@
   ],
   "ticker": [
     {
+      "time": "9:00 PM",
+      "title": "WSJ Markets — An Upside-Down Lending Trap Is Punishing Apartment Investors",
+      "url": "https://www.wsj.com/real-estate/an-upside-down-lending-trap-is-punishing-apartment-investors-de68b9ae?mod=rss_markets_main",
+      "ts": 1796090400000,
+      "snippet": "Many property owners face debt costs that exceed their buildings’ rental income, which puts pressure on landlords to raise rents.",
+      "image": "https://images.wsj.net/im-95021225"
+    },
+    {
       "time": "8:54 PM",
       "title": "Investing.com — L3Harris blames router ’incompatibility’ in US ground stop",
       "url": "https://www.investing.com/news/stock-market-news/l3harris-blames-router-incompatibility-in-us-ground-stop-5057253",
@@ -315,15 +323,6 @@
       "ts": 1796085840000,
       "snippet": "Japan’s Nikkei Stock Average was up 0.1% in early trade as gains in technology stocks offset losses in retailers.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "7:39 PM",
-      "title": "Bloomberg — US-China Trade Tensions Simmer Ahead of G20 Summit",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-01/us-china-trade-tensions-simmer-ahead-of-g20-summit-video",
-      "ts": 1796085580000,
-      "snippet": "Several US government agencies have warned American companies about a “significant deterioration” in China’s business environment due to a series of decrees from China’s State Council that have “fundamentally…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     }
   ]
