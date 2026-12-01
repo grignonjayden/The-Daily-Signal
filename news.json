@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 8:25 AM ET",
+  "generated_at": "Dec 1, 2026, 8:29 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796131544701,
+  "updated_ts": 1796131746019,
   "articles": [
     {
       "title": "Stocks Rise on Trump Nvidia Stake Report; Huang Heads to Capitol Hill",
@@ -226,12 +226,28 @@
   ],
   "ticker": [
     {
+      "time": "8:26 AM",
+      "title": "CNBC — Here are Tuesday's biggest analyst calls: SpaceX, Tesla, Anthropic, Meta, Teva, Palantir, Block, Synchrony & more",
+      "url": "https://www.cnbc.com/2026/12/01/biggest-analyst-calls-tuesday-from-stocks-like-spacex.html",
+      "ts": 1796131613000,
+      "snippet": "Here are Tuesday's biggest calls on Wall Street.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108175988-17533017312025-07-23t200056z_1661286788_rc2jsfa3aito_rtrmadp_0_tesla-results.jpeg?v=1753301796&w=1920&h=1080"
+    },
+    {
       "time": "8:24 AM",
       "title": "CNBC — Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
       "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
       "ts": 1796131443000,
       "snippet": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
       "image": "https://image.cnbcfm.com/api/v1/image/102699258-GettyImages-551986589.jpg?v=1716403158&w=1920&h=1080"
+    },
+    {
+      "time": "8:20 AM",
+      "title": "CNBC — Anthropic has room to run even as AI sentiment sours, Baird says",
+      "url": "https://www.cnbc.com/2026/12/01/anthropic-stock-baird-outperform-ai.html",
+      "ts": 1796131217000,
+      "snippet": "Baird initiated Anthropic at outperform with a $125 target, citing enterprise demand, new models and a stronger 2027 AI spending outlook.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556475-1795186492969-gettyimages-2305372283-AFP_D8394NG.jpeg?v=1795186549&w=1920&h=1080"
     },
     {
       "time": "8:19 AM",
@@ -302,22 +318,6 @@
       "url": "https://www.investing.com/news/stock-market-news/why-is-infleqtion-stock-surging-today-93CH-5058557",
       "ts": 1796130805000,
       "image": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg"
-    },
-    {
-      "time": "8:13 AM",
-      "title": "Bloomberg — Dangote’s Fortune Soars to $68.3 Billion on Giant Refinery IPO",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-s-fortune-soars-to-68-3-billion-on-giant-refinery-ipo",
-      "ts": 1796130795000,
-      "snippet": "Aliko Dangote’s wealth surged $29.4 billion after shares of his giant refinery jumped in their trading debut.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "8:13 AM",
-      "title": "Investing.com — China’s BYD sales growth slows as export momentum weakens",
-      "url": "https://www.investing.com/news/stock-market-news/chinas-byd-sales-growth-slows-as-export-momentum-weakens-5058298",
-      "ts": 1796130791000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB036U_L.jpg"
     }
   ]
 }
