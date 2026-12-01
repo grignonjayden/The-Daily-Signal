@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 2:42 AM ET",
+  "generated_at": "Dec 1, 2026, 2:46 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796110955174,
+  "updated_ts": 1796111163617,
   "articles": [
     {
       "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations",
@@ -35,6 +35,27 @@
       "ts": 1796108563000
     },
     {
+      "title": "Stocks making the biggest moves Monday: Bloom Energy, Anthropic, CrowdStrike, Netlist, Bath & Body Works and more",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html",
+      "snippet": "Follow along as CNBC highlights the big stock market moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108555255-17950986542026-11-19t143002z_1555294391_rc21roaxz2px_rtrmadp_0_anthropic-ipo-debut.jpeg?v=1795098670&w=1920&h=1080",
+      "time": "Nov 30, 4:48 PM",
+      "coverage": 3,
+      "ts": 1796075318000
+    },
+    {
+      "title": "UK House Prices Hit by High Energy Costs and Interest Rates",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/uk-house-prices-hit-by-high-energy-costs-and-interest-rates",
+      "snippet": "Plus, the pound and the FTSE 250 had a tough November",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 1, 2:42 AM",
+      "coverage": 3,
+      "ts": 1796110950000
+    },
+    {
       "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
@@ -53,27 +74,6 @@
       "time": "Dec 1, 2:30 AM",
       "coverage": 3,
       "ts": 1796110233000
-    },
-    {
-      "title": "Washington Warns of Growing Business Risks in China",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-01/the-china-show-12-1-2026-video",
-      "snippet": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Yvonne Man and David Ingles give global investors unique…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 1, 1:10 AM",
-      "coverage": 3,
-      "ts": 1796105424000
-    },
-    {
-      "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
-      "snippet": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108559274-1795616819098-gettyimages-2306584360-vcg111684383907.jpeg?v=1795616838&w=1920&h=1080",
-      "time": "Nov 30, 9:39 PM",
-      "coverage": 3,
-      "ts": 1796092780000
     },
     {
       "title": "Oil Prices Rise as Middle East Supply Disruption Concerns Persist",
@@ -106,14 +106,13 @@
       "ts": 1796076000000
     },
     {
-      "title": "Economy grows 2.2% in third quarter, laying path for December rate hike",
+      "title": "Federal government detects AI-assisted cyberattack, warns some public services may go offline",
       "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-september-and-third-quarter-gdp-numbers-statistics-canada/",
-      "snippet": "Better-than-expected annualized GDP growth comes despite September decline; full-year growth outlook improves",
-      "image": "https://www.theglobeandmail.com/resizer/v2/NK5WXXMCGVFODKQNBPMSLDPS74.jpg?auth=d6d011930c36ca96d8003a067002aa6968078a34961f4b81d3c17746062a786d&smart=true&width=6500&height=4653",
-      "time": "Nov 30, 6:49 AM",
-      "coverage": 3,
-      "ts": 1796039373000
+      "url": "https://www.theglobeandmail.com/business/technology/article-federal-government-detects-ai-assisted-cyberattack/",
+      "snippet": "Any individuals or organizations affected will be notified ‘as quickly as possible,’ Ottawa says",
+      "image": "https://www.theglobeandmail.com/resizer/v2/SCB5G3KRHVFTXF2DIQNOY46FXY.JPG?auth=161499181bbca625d42fa4879a7e920345485097584a26846ec6dc7e56995647&smart=true&width=7373&height=5067",
+      "time": "Nov 30, 10:13 PM",
+      "ts": 1796094818000
     },
     {
       "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
