@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 4:20 PM ET",
+  "generated_at": "Dec 1, 2026, 4:24 PM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796160046281,
+  "updated_ts": 1796160250232,
   "articles": [
     {
       "title": "A permitting-reform bill for energy projects is poised to become law — and generate higher costs for AI data centers",
@@ -126,15 +126,15 @@
       "ts": 1796153456000
     },
     {
-      "title": "Stubborn Funding Costs Boost Odds Fed Will Resume Bill Purchases",
+      "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/stubborn-funding-costs-boost-odds-fed-will-resume-bill-purchases",
-      "snippet": "US funding costs have been stubbornly high even after pressures related to month-end activity eased, strengthening the case for the Federal Reserve to resume purchases of Treasury bills as early as this month.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
+      "snippet": "Treasuries fell, pushing the yield on the 10-year note back above 5%, as expectations for Federal Reserve interest-rate hikes mounted following stock-market gains, higher oil prices and a strong labor-market indicator.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 1, 1:49 PM",
+      "time": "Dec 1, 9:54 AM",
       "coverage": 2,
-      "ts": 1796150950000
+      "ts": 1796136841000
     },
     {
       "title": "Stocks wrap up negative November on a positive note",
@@ -238,12 +238,37 @@
   ],
   "ticker": [
     {
+      "time": "4:20 PM",
+      "title": "WSJ Markets — U.S. Stocks Rise on Continued AI Strength",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-on-continued-ai-strength-3035cd33?mod=rss_markets_main",
+      "ts": 1796160000000,
+      "snippet": "U.S. stocks rose as traders continued a rotation back into artificial-intelligence bets, even as a resurgence in oil prices and Treasury yields kept a lid on gains.",
+      "image": "https://images.wsj.net/im-52683974"
+    },
+    {
+      "time": "4:20 PM",
+      "title": "MarketWatch — Amazon turns to a dot-com-era financing move to fund its AI push",
+      "url": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
+      "ts": 1796160000000,
+      "snippet": "Amazon plans to raise as much as $15 billion through the issuance of convertible notes.",
+      "image": "https://images.mktw.net/im-63619026"
+    },
+    {
       "time": "4:18 PM",
       "title": "MarketWatch — Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’",
       "url": "https://www.marketwatch.com/story/anthropics-stock-keeps-rising-and-this-analyst-says-its-time-to-own-the-leader-7e2c2312?mod=mw_rss_topstories",
       "ts": 1796159880000,
       "snippet": "There is increasing optimism on Wall Street about the prospects of the AI lab.",
       "image": "https://images.mktw.net/im-91816851"
+    },
+    {
+      "time": "4:10 PM",
+      "title": "Bloomberg — Chile Central Bank Chief Says She’ll Resign in February",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/chile-central-bank-chief-says-she-ll-resign-in-february",
+      "ts": 1796159435000,
+      "snippet": "Chile central bank chief Rosanna Costa submitted her resignation and will leave the post on February 3, the monetary authority said in a statement Tuesday.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "4:10 PM",
@@ -304,28 +329,6 @@
       "ts": 1796158091000,
       "snippet": "This is unlike any other Tuesday in Nvidia's history.",
       "image": "https://image.cnbcfm.com/api/v1/image/108561716-1796149948798-gettyimages-2307199005-huang_TW_004_120126.jpeg?v=1796150017&w=1920&h=1080"
-    },
-    {
-      "time": "3:40 PM",
-      "title": "Investing.com — Moody’s affirms GM’s Baa2 rating, revises outlook to positive on profit trajectory",
-      "url": "https://www.investing.com/news/stock-market-news/moodys-affirms-gms-baa2-rating-revises-outlook-to-positive-on-profit-trajectory-5059521",
-      "ts": 1796157622000,
-      "image": "https://content-media.investing.com/news/LYNXNPEB602IE_M.jpg"
-    },
-    {
-      "time": "3:38 PM",
-      "title": "MarketWatch — Amazon turns to a dot-com-era financing move to fund its AI push",
-      "url": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
-      "ts": 1796157480000,
-      "snippet": "Amazon plans to raise as much as $15 billion through the issuance of convertible notes.",
-      "image": "https://images.mktw.net/im-63619026"
-    },
-    {
-      "time": "3:31 PM",
-      "title": "Investing.com — TSMC vs ASML: which chip stock offers better value",
-      "url": "https://www.investing.com/news/stock-market-news/tsmc-vs-asml-which-chip-stock-offers-better-value-93CH-5059512",
-      "ts": 1796157064000,
-      "image": "https://content-media.investing.com/news/TaiwanSemiconductorManufacturingCompanyTSMC_800x533_L_1637448916.jpg"
     }
   ]
 }
