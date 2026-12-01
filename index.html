@@ -768,6 +768,9 @@
   .pf-add-pop .pf-sug { max-height: 280px; overflow-y: auto; }
   .pf-pills { gap: 6px; margin-bottom: 10px; }
   .pf-pills .chip { padding: 7px 12px; }
+  .pf-field:has(.pf-acct-pills) { grid-column: 1 / -1; }
+  .pf-acct-pills { display: flex; flex-wrap: wrap; gap: 5px; }
+  .pf-acct-pills .chip { padding: 4px 10px; font-size: 12px; cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
   .pf-region { display: inline-flex; gap: 2px; background: var(--surface-alt); border-radius: 999px; padding: 3px; margin: 0 0 10px; }
   .pf-rg { all: unset; cursor: pointer; font-size: 12px; font-weight: 700; color: var(--ink-soft); padding: 5px 12px; border-radius: 999px; -webkit-tap-highlight-color: transparent; }
   .pf-rg.active { background: var(--surface); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
@@ -4872,11 +4875,19 @@ function pfSmlChart(R) {
 }
 
 const PF_ACCTS = ['TFSA', 'RRSP', 'FHSA', 'RESP', 'RRIF', 'LIRA', 'Non-registered', 'Other'];
-function pfAcctSelect() {
-  const s = document.createElement('select');
-  [['', 'Choose…']].concat(PF_ACCTS.map(a => [a, a])).forEach(([v, t]) => { const o = document.createElement('option'); o.value = v; o.textContent = t; s.appendChild(o); });
-  if (PF.presetAcct) s.value = PF.presetAcct; // "+ Add to TFSA" etc. from the Accounts section
-  return s;
+function pfAcctSelect() { // Dec 1 (Jayden): small pills instead of a dropdown; tap again to clear. Keeps a .value like the old <select>.
+  const g = el('div', { className: 'pf-acct-pills' }); g.setAttribute('role', 'radiogroup'); g.setAttribute('aria-label', 'Account');
+  let val = '';
+  const pills = PF_ACCTS.map(a => {
+    const b = el('span', { className: 'chip', text: a }); b.setAttribute('role', 'radio'); b.tabIndex = 0;
+    const pick = e => { e.preventDefault(); set(val === a ? '' : a); };
+    b.addEventListener('click', pick); b.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') pick(e); });
+    g.appendChild(b); return b;
+  });
+  const set = v => { val = v; pills.forEach(b => { const on = b.textContent === v; b.classList.toggle('active', on); b.setAttribute('aria-checked', on ? 'true' : 'false'); }); };
+  Object.defineProperty(g, 'value', { get: () => val, set });
+  set(PF.presetAcct || ''); // "+ Add to TFSA" etc. from the Accounts section
+  return g;
 }
 // The add form opens in a pop-up from the "+ Add" button on the Portfolio tab.
 function pfAddModal(type) {
@@ -4999,7 +5010,7 @@ function pfAddWidget(type) {
   manual.appendChild(el('small', { text: 'Not in our list, so enter its current price yourself (it won’t update on its own):' }));
   const mr = el('div', { className: 'pf-manual-row' }); mr.appendChild(mPrice); mr.appendChild(mCur); manual.appendChild(mr);
   form.appendChild(manual);
-  const acct = field('Account (optional)', pfAcctSelect(), 'TFSA, RRSP, FHSA, etc. Shown next to the holding.');
+  const acct = field('Account (optional)', pfAcctSelect(), 'Shown next to the holding. Tap again to clear.');
   const prev = el('p', { className: 'pf-preview' });
   const build = () => {
     const q = parseFloat(qty.value); if (!picked || !(q > 0) || picked.type === 'index') return null;
