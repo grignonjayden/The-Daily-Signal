@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 1, 2026, 2:23 PM ET",
+  "generated_at": "Dec 1, 2026, 2:26 PM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796152982198,
+  "updated_ts": 1796153205193,
   "articles": [
+    {
+      "title": "Stocks making the biggest moves Tuesday: Bloom Energy, Marvell Technology, Cardinal Health, Nvidia & more",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html",
+      "snippet": "Follow along as CNBC highlights the big stock market moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108188153-1755626290174-gettyimages-2210271570-TFSPI_17042025-6586.jpeg?v=1792606746&w=1920&h=1080",
+      "time": "Dec 1, 2:00 PM",
+      "coverage": 2,
+      "ts": 1796151652000
+    },
     {
       "title": "Advent calendars are bigger than ever — now that they contain wine, tinned fish and lingerie",
       "source": "CNBC",
@@ -12,16 +22,6 @@
       "time": "Dec 1, 7:01 AM",
       "coverage": 4,
       "ts": 1796126461000
-    },
-    {
-      "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
-      "snippet": "Markets are looking ahead to data on job openings and manufacturing orders.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108557483-1796151562030-108557483-1795449764335-gettyimages-2306506638-anotherday41812360_cs7dnjjq.jpg?v=1796151576&w=1920&h=1080",
-      "time": "Dec 1, 2:19 PM",
-      "coverage": 3,
-      "ts": 1796152767000
     },
     {
       "title": "Nvidia CFO says ’everything is intact’ as CEO Huang denies sharing secrets",
@@ -42,6 +42,17 @@
       "time": "Dec 1, 2:00 PM",
       "coverage": 3,
       "ts": 1796151600000
+    },
+    {
+      "title": "SpaceX Data Center Project Risks Straining Bloom Energy’s Output",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/bloom-surges-on-deal-to-supply-power-systems-for-spacex-project",
+      "snippet": "Bloom Energy Corp. faces its biggest manufacturing challenge yet from a potential deal to supply power systems for a $24 billion SpaceX data center in Texas.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 1, 10:21 AM",
+      "coverage": 2,
+      "ts": 1796138471000
     },
     {
       "title": "U.S. job openings reach more than 2-year high; layoffs drop further",
@@ -114,17 +125,6 @@
       "time": "Dec 1, 12:55 PM",
       "coverage": 2,
       "ts": 1796147711000
-    },
-    {
-      "title": "Xi Pledges Stronger Ties With North Korea During Kim Visit",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-01/xi-pledges-stronger-ties-with-north-korea-in-kim-visit-video",
-      "snippet": "Chinese President Xi Jinping called for stronger economic cooperation and closer ties with Pyongyang during talks with North Korean leader Kim Jong Un on his state visit to Beijing. (Source: Bloomberg)",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 1, 12:54 PM",
-      "coverage": 2,
-      "ts": 1796147673000
     },
     {
       "title": "Stocks wrap up negative November on a positive note",
@@ -239,6 +239,22 @@
   ],
   "ticker": [
     {
+      "time": "2:24 PM",
+      "title": "CNBC — S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
+      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+      "ts": 1796153056000,
+      "snippet": "Markets are looking ahead to data on job openings and manufacturing orders.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108557483-1796151562030-108557483-1795449764335-gettyimages-2306506638-anotherday41812360_cs7dnjjq.jpg?v=1796151576&w=1920&h=1080"
+    },
+    {
+      "time": "2:20 PM",
+      "title": "WSJ Markets — Nasdaq Rises as Markets Continue to Stabilize",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
+      "ts": 1796152800000,
+      "snippet": "U.S. stocks climbed, with chip and crypto-linked stocks leading gains.",
+      "image": "https://images.wsj.net/im-29059739"
+    },
+    {
       "time": "2:13 PM",
       "title": "MarketWatch — Launch of ‘GTA 6’ was so big it kept people from going to the gym",
       "url": "https://www.marketwatch.com/story/launch-of-gta-6-was-so-big-it-kept-people-from-going-to-the-gym-eac8cb7e?mod=mw_rss_topstories",
@@ -315,21 +331,6 @@
       "url": "https://www.investing.com/news/stock-market-news/google-expects-more-partnerships-to-sell-its-tpu-chips-infrastructure-chief-says-5059370",
       "ts": 1796151776000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB03Y7_L.jpg"
-    },
-    {
-      "time": "2:02 PM",
-      "title": "Investing.com — Google seeks shorter lead times for infrastructure buildout",
-      "url": "https://www.investing.com/news/stock-market-news/google-seeks-shorter-lead-times-for-infrastructure-buildout-5059330",
-      "ts": 1796151760000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB03W4_L.jpg"
-    },
-    {
-      "time": "2:00 PM",
-      "title": "CNBC — Stocks making the biggest moves Tuesday: Bloom Energy, Marvell Technology, Cardinal Health, Nvidia & more",
-      "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html",
-      "ts": 1796151652000,
-      "snippet": "Follow along as CNBC highlights the big stock market moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108188153-1755626290174-gettyimages-2210271570-TFSPI_17042025-6586.jpeg?v=1792606746&w=1920&h=1080"
     }
   ]
 }
