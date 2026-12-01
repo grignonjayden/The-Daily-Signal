@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 3:29 AM ET",
+  "generated_at": "Dec 1, 2026, 3:33 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796113782843,
+  "updated_ts": 1796113982941,
   "articles": [
     {
       "title": "Tax Season Is Coming—And Wall Street Left TurboTax Maker at 15x P/E",
@@ -22,6 +22,16 @@
       "time": "Dec 1, 2:17 AM",
       "coverage": 4,
       "ts": 1796109420000
+    },
+    {
+      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+      "snippet": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
+      "image": "https://image.cnbcfm.com/api/v1/image/102699258-GettyImages-551986589.jpg?v=1716403158&w=1920&h=1080",
+      "time": "Dec 1, 3:30 AM",
+      "coverage": 2,
+      "ts": 1796113814000
     },
     {
       "title": "UK House Prices Hit by High Energy Costs and Interest Rates",
@@ -45,6 +55,16 @@
       "ts": 1796110941000
     },
     {
+      "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?mod=rss_markets_main",
+      "snippet": "New findings point to risks for future systems, fueling broader concerns that AI might undermine the encryption that protects valuable data.",
+      "image": "https://images.wsj.net/im-31899905",
+      "time": "Nov 30, 7:14 PM",
+      "coverage": 2,
+      "ts": 1796084040000
+    },
+    {
       "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
@@ -53,16 +73,6 @@
       "time": "Nov 30, 9:39 PM",
       "coverage": 3,
       "ts": 1796092780000
-    },
-    {
-      "title": "Stocks making the biggest moves Monday: Bloom Energy, Anthropic, CrowdStrike, Netlist, Bath & Body Works and more",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html",
-      "snippet": "Follow along as CNBC highlights the big stock market moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108555255-17950986542026-11-19t143002z_1555294391_rc21roaxz2px_rtrmadp_0_anthropic-ipo-debut.jpeg?v=1795098670&w=1920&h=1080",
-      "time": "Nov 30, 4:48 PM",
-      "coverage": 2,
-      "ts": 1796075318000
     },
     {
       "title": "Goldman Says Euro to Fall on Hawkish Fed, France Risks",
@@ -84,15 +94,6 @@
       "time": "Nov 30, 2:42 PM",
       "coverage": 3,
       "ts": 1796067750000
-    },
-    {
-      "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?mod=rss_markets_main",
-      "snippet": "New findings point to risks for future systems, fueling broader concerns that AI might undermine the encryption that protects valuable data.",
-      "image": "https://images.wsj.net/im-31899905",
-      "time": "Nov 30, 7:14 PM",
-      "ts": 1796084040000
     },
     {
       "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
@@ -224,6 +225,39 @@
   ],
   "ticker": [
     {
+      "time": "3:32 AM",
+      "title": "CNBC — Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+      "ts": 1796113943000,
+      "snippet": "Markets are looking ahead to data on job openings and manufacturing orders.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560794-1796054475012-gettyimages-2307526673-mms16984_grcdfcqv.jpeg?v=1796054501&w=1920&h=1080"
+    },
+    {
+      "time": "3:27 AM",
+      "title": "CNBC — South Korea exports more than double in November as chip shipments surge 265%",
+      "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+      "ts": 1796113652000,
+      "snippet": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561267-1796109615143-gettyimages-2237289199-ryu-southkor250926_npb6n.jpeg?v=1796109650&w=1920&h=1080"
+    },
+    {
+      "time": "3:27 AM",
+      "title": "CNBC — Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+      "url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
+      "ts": 1796113636000,
+      "snippet": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561266-1796109369291-gettyimages-2290416457-INDIA_TATA.jpeg?v=1796109396&w=1920&h=1080"
+    },
+    {
+      "time": "3:23 AM",
+      "title": "Bloomberg — Eurogroup Optimistic About Europe’s Fiscal Outlook",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-01/eurogroup-optimistic-about-europe-s-fiscal-outlook-video",
+      "ts": 1796113408000,
+      "snippet": "Eurogroup CEO Kyriakos Pierrakakis expressed optimism around Europe’s fiscal outlook, discussing France’s contentious 2027 budget and the recent wave of financial professionals returning to Greece. He joins Bloomberg…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "3:15 AM",
       "title": "Bloomberg — Big Pharma Bets on Chinese Cancer Drugs as Deals Surge",
       "url": "https://www.bloomberg.com/news/videos/2026-12-01/big-pharma-bets-on-chinese-cancer-drugs-as-deals-surge-video",
@@ -286,38 +320,6 @@
       "snippet": "India’s central bank reduced the amount of dollars state oil refiners can buy from a special emergency window rolled out by the central bank with the currency rebounding sharply last month.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "2:53 AM",
-      "title": "Bloomberg — South Africa Stocks Beat EM Peers as They Skip Worst of AI Drama",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-africa-stocks-beat-em-peers-as-they-skip-worst-of-ai-drama",
-      "ts": 1796111600000,
-      "snippet": "South African equities managed to post gains in November, outperforming their emerging peers as the Johannesburg market escaped the worst of the turmoil in the AI trade.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "2:49 AM",
-      "title": "WSJ Markets — Eurozone Govt Bond Yields Edge Lower Ahead of Inflation Data",
-      "url": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
-      "ts": 1796111340000,
-      "snippet": "Eurozone 10-year government bond yields edged lower with the focus on the flash estimate November eurozone inflation data to be released by Eurostat at 1000 GMT.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "2:40 AM",
-      "title": "Investing.com — Washington Energy Battles Knocked First Solar Down to 8.6x Earnings",
-      "url": "https://www.investing.com/news/stock-market-news/washington-energy-battles-knocked-first-solar-down-to-86x-earnings-5056127",
-      "ts": 1796110830000,
-      "image": "https://content-media.investing.com/news/LYNXMPEB4I0Z8_M.jpg"
-    },
-    {
-      "time": "2:39 AM",
-      "title": "Investing.com — Wall Street Says AI Will Kill Adobe—Yet Shares Trade at 12x Earnings",
-      "url": "https://www.investing.com/news/stock-market-news/wall-street-says-ai-will-kill-adobeyet-shares-trade-at-12x-earnings-5056125",
-      "ts": 1796110789000,
-      "image": "https://content-media.investing.com/news/LYNXMPEM1O173_1200_L.jpg"
     }
   ]
 }
