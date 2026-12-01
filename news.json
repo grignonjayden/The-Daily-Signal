@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 11:10 AM ET",
+  "generated_at": "Dec 1, 2026, 11:13 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796141434504,
+  "updated_ts": 1796141635647,
   "articles": [
     {
       "title": "Nasdaq climbs nearly 1% as Nvidia CEO Huang says company complied with U.S. rules",
@@ -100,10 +100,21 @@
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-nvidia-jensen-huang-congress-probes-spy-scandal/",
       "snippet": "In prepared remarks to Congress, CEO insists chipmaker complied with U.S. export controls",
-      "image": "https://www.theglobeandmail.com/resizer/v2/J5LBT22UYZDSHNUHBNS6P6J4DM.jpg?auth=66f8a59e153619b12c2e88c947de0cf0accc6f2ff16452baf66eeffab4ed218c&smart=true&width=4612&height=3133",
+      "image": "https://www.theglobeandmail.com/resizer/v2/KNU45ZNSFVAIVNZQCFJZA23TCU.JPG?auth=a213419d7d7ea0f687a9727bc9722801956798c1f8584231df61a032fc37318b&smart=true&width=5500&height=3667",
       "time": "Dec 1, 6:35 AM",
       "coverage": 3,
       "ts": 1796124921000
+    },
+    {
+      "title": "U.S. Natural Gas Futures Rebound With Help From Weather",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-rebound-with-help-from-weather-8119d62e?mod=rss_markets_main",
+      "snippet": "U.S. natural gas futures were higher as near-term weather forecasts added some cold.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 1, 11:08 AM",
+      "coverage": 2,
+      "ts": 1796141280000
     },
     {
       "title": "California sues Berkshire’s Pilot unit for allegedly manipulating gas prices",
@@ -114,17 +125,6 @@
       "time": "Dec 1, 10:42 AM",
       "coverage": 2,
       "ts": 1796139778000
-    },
-    {
-      "title": "Bets For Faster Fed Rate Hikes Keep Dollar Supported",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8?mod=rss_markets_main",
-      "snippet": "The dollar edged higher and the recent run of stronger-than-expected U.S economic activity and inflation data, along with signals about further tightening from Fed officials, have lifted the dollar into more…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 1, 9:46 AM",
-      "coverage": 2,
-      "ts": 1796136360000
     },
     {
       "title": "Stocks wrap up negative November on a positive note",
@@ -239,12 +239,20 @@
   ],
   "ticker": [
     {
-      "time": "11:09 AM",
-      "title": "CNBC — S&P 500 rises as December trading kicks off on a positive note for AI trade: Live updates",
+      "time": "11:11 AM",
+      "title": "CNBC — S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
       "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
-      "ts": 1796141368000,
+      "ts": 1796141474000,
       "snippet": "Markets are looking ahead to data on job openings and manufacturing orders.",
       "image": "https://image.cnbcfm.com/api/v1/image/108558519-17955384902026-11-24t163505z_1683283490_rc2duoa01v45_rtrmadp_0_usa-stocks.jpeg?v=1796047764&w=1920&h=1080"
+    },
+    {
+      "time": "11:08 AM",
+      "title": "MarketWatch — Most Americans believe their finances will get better next year. Here’s how to make that happen.",
+      "url": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+      "ts": 1796141280000,
+      "snippet": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.",
+      "image": "https://images.mktw.net/im-57522023"
     },
     {
       "time": "11:07 AM",
@@ -325,13 +333,6 @@
       "snippet": "Gilts are set to get a boost from the government’s latest borrowing plan as net bond supply drops the most in four years at the end of the financial year.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "10:43 AM",
-      "title": "Investing.com — Why is Galaxy Digital stock surging today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-galaxy-digital-stock-surging-today-93CH-5059139",
-      "ts": 1796139808000,
-      "image": "https://content-media.investing.com/news/LYNXNPEBAG0BO_M.jpg"
     }
   ]
 }
