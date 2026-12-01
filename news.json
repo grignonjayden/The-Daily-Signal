@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 5:11 AM ET",
+  "generated_at": "Dec 1, 2026, 5:15 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796119914425,
+  "updated_ts": 1796120115285,
   "articles": [
     {
       "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate-Hike Expectations",
@@ -34,6 +34,16 @@
       "ts": 1796113814000
     },
     {
+      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "snippet": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108254052-1768890973736-gettyimages-2253332247-AFP_89BK4ZQ.jpeg?v=1768890986&w=1920&h=1080",
+      "time": "Dec 1, 5:08 AM",
+      "coverage": 3,
+      "ts": 1796119689000
+    },
+    {
       "title": "Gold Futures Edge Higher Ahead of U.S. Jobs Data",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
@@ -43,16 +53,6 @@
       "time": "Dec 1, 4:02 AM",
       "coverage": 3,
       "ts": 1796115720000
-    },
-    {
-      "title": "Treasury yields inch higher as investors await jobs data",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
-      "snippet": "Treasury yields inched higher early on Tuesday ahead of October's JOLTS job openings report and data on manufacturing activity, both due later in the session.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108559385-1795622824065-gettyimages-2306838330-anotherday43813056_7qbcsvlf.jpeg?v=1795622864&w=1920&h=1080",
-      "time": "Dec 1, 3:56 AM",
-      "coverage": 3,
-      "ts": 1796115404000
     },
     {
       "title": "Tech Stocks’ Rebound Slows as Oil and Yields Rise: Markets Wrap",
@@ -66,6 +66,17 @@
       "ts": 1796076369000
     },
     {
+      "title": "Top Economists See Bigger India Rate Hike on GDP, Inflation",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/top-economists-see-bigger-india-rate-hike-on-growth-inflation",
+      "snippet": "India’s stronger-than-expected economic growth is adding momentum to calls for the central bank to deliver an outsized interest-rate increase this week, as policymakers confront broadening inflation pressures.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 1, 12:59 AM",
+      "coverage": 3,
+      "ts": 1796104754000
+    },
+    {
       "title": "Ontario to charge data centres higher electricity rate under new AI strategy",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/technology/article-ontario-data-centres-high-electricity-rate-ai-strategy/",
@@ -74,17 +85,6 @@
       "time": "Nov 30, 5:55 PM",
       "coverage": 3,
       "ts": 1796079338000
-    },
-    {
-      "title": "Oil Market Risks ‘Big, Big Surplus’ in 2027, Rystad Warns",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/global-oil-market-risks-big-big-surplus-in-2027-rystad-warns",
-      "snippet": "The oil market faces a major surplus next year that stands to drag prices lower, which may spur OPEC+ to cut supply, Rystad Energy said.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 1, 1:33 AM",
-      "coverage": 2,
-      "ts": 1796106790000
     },
     {
       "title": "Ontario to charge data centres higher electricity rates as part of provincial strategy",
@@ -233,6 +233,14 @@
     },
     {
       "time": "5:00 AM",
+      "title": "CNBC — Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+      "ts": 1796119201000,
+      "snippet": "The announcement reinforces Nvidia's role as the biggest corporate backer of open-weight models.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560985-1796067850648-gettyimages-2249114561-HUANG_SENATE.jpeg?v=1796067867&w=1920&h=1080"
+    },
+    {
+      "time": "5:00 AM",
       "title": "CNBC — Nvidia develops GPU system for space that will launch next year with SpaceX",
       "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
       "ts": 1796119201000,
@@ -311,13 +319,6 @@
       "url": "https://www.investing.com/news/stock-market-news/mall-operator-westfield-to-use-cctv-data-on-shoppers-to-drive-growth-5057822",
       "ts": 1796118535000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB02S1_L.jpg"
-    },
-    {
-      "time": "4:48 AM",
-      "title": "Investing.com — Ford to end vehicle production in Germany, local media say",
-      "url": "https://www.investing.com/news/stock-market-news/ford-to-end-vehicle-production-in-germany-ntv-reports-5057814",
-      "ts": 1796118504000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB02RV_L.jpg"
     }
   ]
 }
