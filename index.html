@@ -1024,6 +1024,21 @@
   .ben-row.open .ben-more { display: block; }
   .ben-row .ben-more a { display: inline-block; margin-top: 4px; font-weight: 600; }
   .ben-row .pulse-chip-top { justify-content: space-between; gap: 10px; }
+  .ben-qs { border-top: 1px solid color-mix(in srgb, var(--ink) 10%, transparent); }
+  .ben-q { display: grid; grid-template-columns: minmax(180px, 280px) 1fr; gap: 6px 20px; align-items: center; padding: 11px 2px; border-bottom: 1px solid color-mix(in srgb, var(--ink) 10%, transparent); }
+  .ben-q-lbl { font-size: 13.5px; font-weight: 700; color: var(--ink); }
+  .ben-q-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .ben-q-chips .chip { padding: 6px 11px; font-size: 12.5px; }
+  @media (max-width: 700px) { .ben-q { grid-template-columns: 1fr; } }
+  .ben-clear { all: unset; cursor: pointer; margin-top: 10px; font-size: 12px; font-weight: 600; color: var(--ink-faint); }
+  .ben-clear:hover { color: var(--ink-soft); }
+  .ben-st { display: inline-block; margin-left: 8px; padding: 2px 7px; border-radius: 999px; font-size: 10.5px; font-weight: 700; vertical-align: 1px; }
+  .ben-st.yes { background: color-mix(in srgb, #2F63D6 14%, transparent); color: #2F63D6; }
+  .ben-st.maybe { background: color-mix(in srgb, #F2930F 16%, transparent); color: #C26F00; }
+  .ben-hint { font-size: 13px; color: var(--ink-soft); margin: 0 0 10px; }
+  .ben-other { margin-top: 12px; }
+  .ben-other summary { cursor: pointer; font-size: 13px; font-weight: 700; color: var(--ink-soft); padding: 6px 0; }
+  .ben-more .ben-dates { margin-top: 4px; }
   .live-updated { font-variant-numeric: tabular-nums; }
 
 
@@ -1369,6 +1384,7 @@ function svgIcon(pathData, viewBox) {
   return svg;
 }
 const ICONS = {
+  check: 'M10 6h10M10 12h10M10 18h10M3.5 6l1.5 1.5L8 4.5M3.5 12l1.5 1.5L8 10.5M3.5 18l1.5 1.5L8 16.5',
   star: 'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z',
   wallet: 'M4 7h14a2 2 0 012 2v9a2 2 0 01-2 2H6a2 2 0 01-2-2V7zM4 7l11-3v3M16 13.5h1.5',
   menu: 'M4 6h16M4 12h16M4 18h16',
@@ -2887,37 +2903,111 @@ const BENEFIT_DATES = [
   { name: 'N.L. Disability Benefit (NL)', who: 'Lower-income adults with a disability living in Newfoundland and Labrador.', url: 'https://www.canada.ca/en/services/benefits/calendar.html',
     d: ['2026-12-24', '2027-01-25', '2027-02-25', '2027-03-25', '2027-04-23', '2027-05-25', '2027-06-25', '2027-07-23', '2027-08-25', '2027-09-24', '2027-10-25', '2027-11-25', '2027-12-24'] }
 ];
-function buildBenefitDates() {
-  const today = todayKey();
+// Benefits tab (Dec 1, Jayden): its own pill. A short checklist sorts each payment into Likely / Maybe / Other.
+// Simple rules only, labelled as estimates. Answers stay in this browser (localStorage tds-benefits).
+const BEN_KEYS = ['ccb', 'cpp', 'oas', 'cgeb', 'cdb', 'acwb', 'vet', 'otb', 'acfb', 'nldb'];
+BENEFIT_DATES.forEach((b, i) => { b.k = BEN_KEYS[i]; });
+const BEN_Q = [
+  ['age', 'Your age', [['u18', 'Under 18'], ['18', '18'], ['19', '19–59'], ['60', '60–64'], ['65', '65+']]],
+  ['prov', 'Province or territory', ['ON', 'QC', 'BC', 'AB', 'MB', 'SK', 'NS', 'NB', 'NL', 'PE', 'YT', 'NT', 'NU'].map(x => [x, x])],
+  ['inc', 'Household income before tax', [['0', 'Under $25k'], ['1', '$25k–50k'], ['2', '$50k–100k'], ['3', 'Over $100k']]],
+  ['kids', 'Kids under 18 living with you', [['y', 'Yes'], ['n', 'No']]],
+  ['work', 'You earn money from a job or self-employment', [['y', 'Yes'], ['n', 'No']]],
+  ['cpp', 'You paid into CPP from past work', [['y', 'Yes'], ['n', 'No']], a => a.age === '60' || a.age === '65'],
+  ['dtc', 'Approved for the Disability Tax Credit', [['y', 'Yes'], ['n', 'No']]],
+  ['vet', 'Veteran or RCMP member with a service-related injury', [['y', 'Yes'], ['n', 'No']]],
+  ['tax', 'Filed your taxes last year', [['y', 'Yes'], ['n', 'No']]]
+];
+function benLoad() { try { return JSON.parse(localStorage.getItem('tds-benefits')) || {}; } catch (e) { return {}; } }
+function benSave(a) { try { localStorage.setItem('tds-benefits', JSON.stringify(a)); } catch (e) { /* private mode */ } }
+// Returns [status, reason]: status 'yes' | 'maybe' | 'no' | null (needs more answers).
+function benCheck(k, a) {
+  const age = a.age, inc = a.inc == null ? null : +a.inc, adult = age && age !== 'u18', wa = age === '18' || age === '19' || age === '60'; // working age 18–64
+  const byInc = (lo, mid, why) => inc == null ? [null] : inc <= lo ? ['yes', why] : inc <= mid ? ['maybe', why + ' Your income may lower or end it.'] : ['no', 'Your income is likely above the limit.'];
+  switch (k) {
+    case 'ccb': return a.kids == null ? [null] : a.kids === 'n' ? ['no', 'For families with kids under 18.'] : inc === 3 ? ['maybe', 'You have kids; at higher incomes the amount gets small.'] : ['yes', 'You have kids under 18; the amount depends on income.'];
+    case 'cpp': return !age ? [null] : !(age === '60' || age === '65') ? ['no', 'CPP can start at 60 at the earliest.'] : a.cpp == null ? [null] : a.cpp === 'y' ? ['yes', 'You’re 60+ and paid into CPP. Apply; it doesn’t start on its own.'] : ['no', 'Only for people who paid into CPP from work.'];
+    case 'oas': return !age ? [null] : age === '65' ? ['yes', 'You’re 65+. You also need 10+ years living in Canada after 18.'] : ['no', 'OAS starts at 65.'];
+    case 'cgeb': if (age === 'u18' && a.kids !== 'y') return ['no', 'Starts at 19.']; if (age === '18') return ['maybe', 'Starts at 19. File your taxes so it starts on time.']; return a.kids === 'y' && inc === 2 ? ['maybe', 'Families with kids can still get some at this income.'] : byInc(0, 1, 'Paid every 3 months to lower-income people who file taxes.');
+    case 'cdb': return a.dtc == null ? [null] : a.dtc === 'n' ? ['no', 'You need the Disability Tax Credit first.'] : age && !wa ? ['no', 'For adults 18–64.'] : byInc(0, 1, 'You have the Disability Tax Credit.');
+    case 'acwb': return a.work == null ? [null] : a.work === 'n' ? ['no', 'Only for people earning work income.'] : (age === 'u18' || age === '18') ? ['no', 'For workers 19+ (or living with a spouse or child).'] : byInc(0, 1, 'For lower-income workers; part of the Canada Workers Benefit paid early.');
+    case 'vet': return a.vet == null ? [null] : a.vet === 'y' ? ['yes', 'Apply through Veterans Affairs Canada.'] : ['no', 'Only for veterans and RCMP members.'];
+    case 'otb': return !a.prov ? [null] : a.prov !== 'ON' ? ['no', 'Ontario residents only.'] : age === 'u18' ? ['no', 'For adults 18+.'] : byInc(1, 2, 'You live in Ontario; it covers energy, property tax and sales tax credits.');
+    case 'acfb': return !a.prov ? [null] : a.prov !== 'AB' ? ['no', 'Alberta residents only.'] : a.kids == null ? [null] : a.kids === 'n' ? ['no', 'For Alberta families with kids.'] : byInc(0, 2, 'You’re an Alberta family with kids.');
+    case 'nldb': return !a.prov ? [null] : a.prov !== 'NL' ? ['no', 'Newfoundland and Labrador only.'] : a.dtc == null ? [null] : a.dtc === 'n' ? ['no', 'For people with a disability.'] : ['maybe', 'You live in N.L. and have the Disability Tax Credit; income limits apply.'];
+  }
+  return [null];
+}
+function renderBenefits() {
+  dateline.textContent = 'Benefits · payment dates through Dec 2027';
+  mainPanel.innerHTML = '';
+  const a = benLoad(), today = todayKey();
   const fmt = (k, yr) => new Date(k + 'T12:00:00').toLocaleDateString('en-CA', yr ? { month: 'short', day: 'numeric', year: 'numeric' } : { month: 'short', day: 'numeric' });
   const days = k => Math.round((new Date(k + 'T12:00:00') - new Date(today + 'T12:00:00')) / 864e5);
-  const rows = BENEFIT_DATES.map(b => ({ b, up: b.d.filter(k => k >= today) })).filter(r => r.up.length).sort((a, c) => a.up[0] < c.up[0] ? -1 : a.up[0] > c.up[0] ? 1 : 0);
-  const widget = widgetShell('w-span-12', 'parliament', 'var(--lavender-soft)', 'var(--lavender)', 'Government Payment Dates', rows.length);
-  const list = el('div', { className: 'pro-list' });
-  rows.forEach(({ b, up }) => {
-    const row = el('div', { className: 'pulse-chip pro-row ben-row' });
-    row.setAttribute('role', 'button'); row.tabIndex = 0;
+  // Checklist
+  const qs = BEN_Q.filter(q => !q[3] || q[3](a));
+  const done = qs.filter(q => a[q[0]] != null).length;
+  const qw = widgetShell('w-span-12', 'check', 'var(--sky-soft)', 'var(--sky)', 'What you may qualify for', done + '/' + qs.length);
+  const qlist = el('div', { className: 'ben-qs' });
+  qs.forEach(([key, label, opts]) => {
+    const row = el('div', { className: 'ben-q' });
+    row.appendChild(el('div', { className: 'ben-q-lbl', text: label }));
+    const chips = el('div', { className: 'ben-q-chips' });
+    opts.forEach(([v, t]) => {
+      const c = el('button', { className: 'chip' + (a[key] === v ? ' active' : ''), text: t }); c.type = 'button';
+      c.onclick = () => { if (a[key] === v) delete a[key]; else a[key] = v; benSave(a); const y = window.scrollY; renderBenefits(); window.scrollTo(0, y); };
+      chips.appendChild(c);
+    });
+    row.appendChild(chips); qlist.appendChild(row);
+  });
+  qw.appendChild(qlist);
+  if (done) { const clr = el('button', { className: 'ben-clear', text: 'Clear my answers' }); clr.type = 'button'; clr.onclick = () => { benSave({}); renderBenefits(); }; qw.appendChild(clr); }
+  mainPanel.appendChild(qw);
+  // Results
+  const rows = BENEFIT_DATES.map(b => { const [st, why] = benCheck(b.k, a); return { b, st, why, up: b.d.filter(k => k >= today) }; }).filter(r => r.up.length);
+  if (a.tax === 'n') rows.forEach(r => { if ((r.st === 'yes' || r.st === 'maybe') && !['cpp', 'oas', 'vet'].includes(r.b.k)) { r.st = 'maybe'; r.why = 'File your taxes first; the CRA uses your return to pay this.'; } });
+  const byDate = (x, y) => x.up[0] < y.up[0] ? -1 : x.up[0] > y.up[0] ? 1 : 0;
+  const mine = rows.filter(r => r.st === 'yes' || r.st === 'maybe').sort((x, y) => (x.st !== y.st ? (x.st === 'yes' ? -1 : 1) : byDate(x, y)));
+  const other = rows.filter(r => !(r.st === 'yes' || r.st === 'maybe')).sort(byDate);
+  const rowEl = r => {
+    const row = el('div', { className: 'pulse-chip pro-row ben-row' }); row.setAttribute('role', 'button'); row.tabIndex = 0;
     const top = el('div', { className: 'pulse-chip-top' });
-    top.appendChild(el('div', { className: 'idx', text: b.name }));
-    const n = days(up[0]);
-    top.appendChild(el('span', { className: 'delta-pill ' + (n <= 7 ? 'up' : 'flat'), text: fmt(up[0]) + ' · ' + (n === 0 ? 'today' : n === 1 ? 'tomorrow' : 'in ' + n + ' days') }));
+    const nm = el('div', { className: 'idx', text: r.b.name });
+    if (r.st === 'yes' || r.st === 'maybe') nm.appendChild(el('span', { className: 'ben-st ' + r.st, text: r.st === 'yes' ? 'Likely' : 'Maybe' }));
+    top.appendChild(nm);
+    const n = days(r.up[0]);
+    top.appendChild(el('span', { className: 'delta-pill ' + (n <= 7 ? 'up' : 'flat'), text: fmt(r.up[0]) + ' · ' + (n === 0 ? 'today' : n === 1 ? 'tomorrow' : 'in ' + n + ' days') }));
     row.appendChild(top);
-    row.appendChild(el('div', { className: 'note', text: b.who }));
-    if (up.length > 1) row.appendChild(el('span', { className: 'cite', text: 'Then ' + up.slice(1, 3).map(k => fmt(k)).join(', ') + (up.length > 3 ? ' · tap for all dates' : '') }));
+    row.appendChild(el('div', { className: 'note', text: r.why || r.b.who }));
     const more = el('div', { className: 'ben-more' });
-    more.appendChild(el('div', { className: 'ben-dates', text: up.map(k => fmt(k, true)).join(' · ') }));
-    more.appendChild(el('a', { href: b.url, text: 'Who qualifies and how to apply ›' }));
+    if (r.why) more.appendChild(el('div', { text: r.b.who }));
+    more.appendChild(el('div', { className: 'ben-dates', text: 'All dates: ' + r.up.map(k => fmt(k, true)).join(' · ') }));
+    more.appendChild(el('a', { href: r.b.url, text: 'Who qualifies and how to apply ›' }));
     row.appendChild(more);
     const tog = e => { if (e.target.closest('a')) return; row.classList.toggle('open'); };
     row.onclick = tog; row.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tog(e); } };
-    list.appendChild(row);
-  });
-  widget.appendChild(list);
+    return row;
+  };
+  const rw = widgetShell('w-span-12', 'parliament', 'var(--lavender-soft)', 'var(--lavender)', done ? 'Your payments' : 'All payment dates', done ? mine.length : rows.length);
+  if (!done) {
+    rw.appendChild(el('p', { className: 'ben-hint', text: 'Answer the questions above to see which of these fit you. Tap a row for all its dates.' }));
+    const l = el('div', { className: 'pro-list' }); rows.sort(byDate).forEach(r => l.appendChild(rowEl(r))); rw.appendChild(l);
+  } else {
+    if (mine.length) { const l = el('div', { className: 'pro-list' }); mine.forEach(r => l.appendChild(rowEl(r))); rw.appendChild(l); }
+    else rw.appendChild(el('p', { className: 'ben-hint', text: done < qs.length ? 'Nothing matches yet. Keep answering above.' : 'None of these payments look like a fit from your answers.' }));
+    if (other.length) {
+      const d = el('details', { className: 'ben-other' });
+      d.appendChild(el('summary', { text: 'Other payments (' + other.length + ')' }));
+      const l = el('div', { className: 'pro-list' }); other.forEach(r => l.appendChild(rowEl(r))); d.appendChild(l);
+      rw.appendChild(d);
+    }
+  }
   const cap = el('p', { className: 'live-updated' });
-  cap.appendChild(document.createTextNode('Soonest first. Money can take a few days to arrive; wait 5–10 business days before calling. Dates: '));
+  cap.appendChild(document.createTextNode('Money can take a few days to arrive; wait 5–10 business days before calling. Dates: '));
   cap.appendChild(el('a', { href: 'https://www.canada.ca/en/services/benefits/calendar.html', text: 'canada.ca' }));
-  widget.appendChild(cap);
-  return widget;
+  rw.appendChild(cap);
+  mainPanel.appendChild(rw);
+  setPageNotes(el('p', { text: 'Likely and Maybe are rough estimates from simple rules, not a decision from the government. Rules, income limits and amounts change; check each program on canada.ca or with the CRA. Your answers stay in this browser and are never sent anywhere.' }));
 }
 function renderCanada(data, dateKey) {
   dateline.textContent = 'Canada for ' + fmtDateHuman(data.date_key || dateKey) + (data.generated_at ? ' · updated ' + data.generated_at : '');
@@ -2952,7 +3042,6 @@ function renderCanada(data, dateKey) {
     widget.appendChild(scroll);
     if (sec.caption) widget.appendChild(el('p', { className: 'live-updated', text: sec.caption + ' · tap a card for its source' }));
     mainPanel.appendChild(widget);
-    if (sec.key === 'daily') mainPanel.appendChild(buildBenefitDates()); // Dec 1 (Jayden): government payment dates under Today in Canada
   });
   const note = el('p', { className: 'live-updated' });
   note.appendChild(document.createTextNode('Sources: '));
@@ -5232,6 +5321,7 @@ const TAB_CONFIG = {
   news: { label: 'News', icon: 'frontpage', color: '#2F63D6', data: TODAYS_NEWS, render: renderNews },
   canada: { label: 'Canada', icon: 'maple', color: '#D52B1E', data: TODAYS_CANADA, render: renderCanada },
   government: { label: 'Industry Moves from Ottawa', icon: 'parliament', color: '#7B4FB8', data: TODAYS_GOV, render: (d, k) => TAB_CONFIG.news.render(TAB_CONFIG.news.data, k), hidden: true }, // shown inside News
+  benefits: { label: 'Benefits', icon: 'parliament', color: '#0F8B8D', data: {}, render: renderBenefits, isStatic: true }, // Dec 1 (Jayden): own pill
   portfolio: { label: 'Portfolio', icon: 'pie', color: '#7B4FB8', data: {}, render: renderPortfolio, isStatic: true },
   watchlist: { label: 'Watchlist', icon: 'star', color: '#D9722C', data: {}, render: renderWatchlist, isStatic: true },
   activity: { label: 'Activity', icon: 'history', color: '#5A5D68', data: {}, render: renderActivity, isStatic: true },
