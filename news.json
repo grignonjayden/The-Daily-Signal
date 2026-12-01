@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 5:32 AM ET",
+  "generated_at": "Dec 1, 2026, 5:35 AM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796121134441,
+  "updated_ts": 1796121334296,
   "articles": [
     {
       "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
@@ -10,18 +10,8 @@
       "snippet": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
       "image": "https://image.cnbcfm.com/api/v1/image/108254052-1768890973736-gettyimages-2253332247-AFP_89BK4ZQ.jpeg?v=1768890986&w=1920&h=1080",
       "time": "Dec 1, 5:21 AM",
-      "coverage": 3,
+      "coverage": 4,
       "ts": 1796120472000
-    },
-    {
-      "title": "Nvidia debuts supercomputer for space data centers amid lawmakers’ scrutiny of CEO",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo-5057842",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB02TK_L.jpg",
-      "time": "Dec 1, 5:07 AM",
-      "coverage": 3,
-      "ts": 1796119623000
     },
     {
       "title": "Stock Futures Hold on to Gains as Nvidia CEO Readies for Congress",
@@ -32,6 +22,16 @@
       "time": "Dec 1, 5:06 AM",
       "coverage": 3,
       "ts": 1796119560000
+    },
+    {
+      "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+      "snippet": "The announcement reinforces Nvidia's role as the biggest corporate backer of open-weight models.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560985-1796067850648-gettyimages-2249114561-HUANG_SENATE.jpeg?v=1796067867&w=1920&h=1080",
+      "time": "Dec 1, 5:00 AM",
+      "coverage": 3,
+      "ts": 1796119201000
     },
     {
       "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate-Hike Expectations",
@@ -66,14 +66,14 @@
       "ts": 1796104754000
     },
     {
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "snippet": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561170-1796089847099-gettyimages-2294914356-AFP_C8D49U8.jpeg?v=1796089895&w=1920&h=1080",
-      "time": "Nov 30, 9:56 PM",
-      "coverage": 3,
-      "ts": 1796093764000
+      "title": "Nvidia debuts supercomputer for space data centers amid lawmakers’ scrutiny of CEO",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo-5057842",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB02TK_L.jpg",
+      "time": "Dec 1, 5:07 AM",
+      "coverage": 2,
+      "ts": 1796119623000
     },
     {
       "title": "U.S. stock futures edge higher ahead of Huang meeting with U.S. lawmakers",
@@ -222,6 +222,23 @@
   ],
   "ticker": [
     {
+      "time": "5:33 AM",
+      "title": "WSJ Markets — Eurozone Bond Yields, Euro Show Subdued Reaction to Inflation Data",
+      "url": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
+      "ts": 1796121180000,
+      "snippet": "Eurozone government bond yields and the euro-dollar exchange rate remained higher, showing little reaction after eurozone inflation data came in lower than expected.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "5:30 AM",
+      "title": "WSJ Markets — The Bond Market Is Flashing a New Warning on AI",
+      "url": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0?mod=rss_markets_main",
+      "ts": 1796121000000,
+      "snippet": "Seemingly calm credit markets are concealing underlying troubles.",
+      "image": "https://images.wsj.net/im-20378411"
+    },
+    {
       "time": "5:25 AM",
       "title": "WSJ Markets — Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal",
       "url": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b?mod=rss_markets_main",
@@ -259,14 +276,6 @@
       "snippet": "Memory and storage companies started the year as the hottest stocks in the market. But after a massive second-half selloff, some Wall Street pros are thinking there’s an attractive opening to get in on these…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "5:00 AM",
-      "title": "CNBC — Nvidia develops GPU system for space that will launch next year with SpaceX",
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
-      "ts": 1796119201000,
-      "snippet": "Nvidia's Kyber Galaxy technology will launch into space next year with SpaceX, Nvidia said.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108369873-17907160632026-09-29t210354z_2006332199_rc28tnaciom1_rtrmadp_0_usa-ai-whitehouse.jpeg?v=1795450583&w=1920&h=1080"
     },
     {
       "time": "5:00 AM",
@@ -308,15 +317,6 @@
       "url": "https://www.investing.com/news/stock-market-news/why-is-forvia-stock-rallying-today-93CH-5057825",
       "ts": 1796118721000,
       "image": "https://content-media.investing.com/news/LYNXNPEB8506G_M.jpg"
-    },
-    {
-      "time": "4:50 AM",
-      "title": "Bloomberg — Tata Steel to Rework APL Deal to Ease Debt Burden After Backlash",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/tata-steel-to-rework-apl-deal-to-ease-debt-burden-after-backlash",
-      "ts": 1796118640000,
-      "snippet": "Tata Steel Ltd. may accept staggered payments from APL Apollo Tubes Ltd. for specialty businesses it is selling to the group, part of an effort to placate investors as it attempts to take over its smaller rival.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
