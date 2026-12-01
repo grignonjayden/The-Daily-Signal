@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 1, 2026, 3:36 PM ET",
+  "generated_at": "Dec 1, 2026, 4:10 PM ET",
   "date_key": "2026-12-01",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -18,7 +18,7 @@
     {
       "title": "CMF and SODEC invest $291,178 in 10 Quebec literary adaptation projects",
       "url": "https://cmf-fmc.ca/news/cmf-and-sodec-invest-291178-in-10-quebec-literary-adaptation-projects/",
-      "image": "https://cmf-fmc.ca/wp-content/uploads/2023/04/social-sharing-blue.jpg",
+      "image": "https://cmf-fmc.ca/wp-content/uploads/2023/11/6230-CMF-Toolkit-Website-Modules-1920x1080_TypingBubble-700x394.jpg",
       "source": "Canada Media Fund",
       "badge": "CMF",
       "analysis": false,
@@ -244,18 +244,13 @@
   ],
   "feed_status": [
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 3
-    },
-    {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "Bank of Canada",
       "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "CBC News",
+      "fetched": 40,
       "kept": 3
     },
     {
@@ -264,19 +259,24 @@
       "kept": 3
     },
     {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
+    },
+    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
     },
     {
-      "source": "ISED",
-      "fetched": 20,
-      "kept": 2
-    },
-    {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 1
+    },
+    {
+      "source": "ISED",
+      "fetched": 20,
+      "kept": 2
     },
     {
       "source": "C.D. Howe Institute",
