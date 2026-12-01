@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 1:48 PM ET",
+  "generated_at": "Dec 1, 2026, 1:52 PM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796150930282,
+  "updated_ts": 1796151148923,
   "articles": [
     {
       "title": "Advent calendars are bigger than ever — now that they contain wine, tinned fish and lingerie",
@@ -238,6 +238,23 @@
   ],
   "ticker": [
     {
+      "time": "1:50 PM",
+      "title": "CNBC — Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+      "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+      "ts": 1796151033000,
+      "snippet": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561509-1796136456315-gettyimages-2307198839-AFP_D96X93F.jpeg?v=1796141201&w=1920&h=1080"
+    },
+    {
+      "time": "1:49 PM",
+      "title": "Bloomberg — Stubborn Funding Costs Boost Odds Fed Will Resume Bill Purchases",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/stubborn-funding-costs-boost-odds-fed-will-resume-bill-purchases",
+      "ts": 1796150950000,
+      "snippet": "US funding costs have been stubbornly high even after pressures related to month-end activity eased, strengthening the case for the Federal Reserve to resume purchases of Treasury bills as early as this month.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "1:42 PM",
       "title": "Globe and Mail — Harbour Air completes purchase of Pacific Coastal Airlines",
       "url": "https://www.theglobeandmail.com/business/article-harbour-air-completes-purchase-of-pacific-coastal-airlines/",
@@ -314,21 +331,6 @@
       "ts": 1796149255000,
       "snippet": "Markets are looking ahead to data on job openings and manufacturing orders.",
       "image": "https://image.cnbcfm.com/api/v1/image/108558519-17955384902026-11-24t163505z_1683283490_rc2duoa01v45_rtrmadp_0_usa-stocks.jpeg?v=1796047764&w=1920&h=1080"
-    },
-    {
-      "time": "1:19 PM",
-      "title": "Investing.com — Tesla registrations rise across Europe in November, Norway bucks trend",
-      "url": "https://www.investing.com/news/stock-market-news/tesla-registration-data-shows-mixed-november-sales-in-some-european-markets-5057722",
-      "ts": 1796149187000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB02O6_L.jpg"
-    },
-    {
-      "time": "1:16 PM",
-      "title": "CNBC — Black Friday and Cyber Monday spending stays strong despite inflation",
-      "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-      "ts": 1796148970000,
-      "snippet": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560243-1795801488919-gettyimages-2306576726-dsc04391.jpeg?v=1796147651&w=1920&h=1080"
     }
   ]
 }
