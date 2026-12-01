@@ -1,7 +1,7 @@
 {
-  "generated_at": "Nov 30, 2026, 10:29 PM ET",
+  "generated_at": "Nov 30, 2026, 10:32 PM ET",
   "date_key": "2026-11-30",
-  "updated_ts": 1796095777380,
+  "updated_ts": 1796095977730,
   "articles": [
     {
       "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China",
@@ -223,6 +223,23 @@
   ],
   "ticker": [
     {
+      "time": "10:28 PM",
+      "title": "CNBC — Morgan Stanley calls the bottom in Chinese stocks after Beijing’s market support pledge",
+      "url": "https://www.cnbc.com/2026/12/01/morgan-stanley-china-stocks-market-bottom.html",
+      "ts": 1796095702000,
+      "snippet": "Chinese stocks have bottomed and are poised to rebound in the near term, according to Morgan Stanley.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108127463-1744026700999-gettyimages-2208383128-AFP_39CU8WD.jpeg?v=1744026720&w=1920&h=1080"
+    },
+    {
+      "time": "10:24 PM",
+      "title": "Bloomberg — Wheat Rebounds as Black Sea Disruptions Offset Weak US Exports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/wheat-rebounds-as-black-sea-disruptions-offset-weak-us-exports",
+      "ts": 1796095474000,
+      "snippet": "Wheat futures rose on Tuesday, rebounding from a 0.3% drop the prior session, as the market weighs continued export disruptions from the Black Sea against slack demand for US grain.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "10:19 PM",
       "title": "CNBC — Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
       "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
@@ -300,24 +317,6 @@
       "url": "https://www.investing.com/news/stock-market-news/akeso-shares-surge-to-nearly-7week-high-after-positive-lung-cancer-trial-data-5057292",
       "ts": 1796091694000,
       "image": "https://content-media.investing.com/news/HappyTrader_800x533_L_1661164904.jpg"
-    },
-    {
-      "time": "9:21 PM",
-      "title": "WSJ Markets — Southeast Asian Stocks’ Focus Shifting to Borrowing Costs",
-      "url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-1-led-by-tech-stocks-e4e46cac?mod=rss_markets_main",
-      "ts": 1796091660000,
-      "snippet": "Rising interest rates, rather than oil, are now weighing on Southeast Asian stocks, according to Citi.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "9:16 PM",
-      "title": "WSJ Markets — Asian Currencies Broadly Weaker Ahead of U.S. Data",
-      "url": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8?mod=rss_markets_main",
-      "ts": 1796091360000,
-      "snippet": "Asian currencies were broadly weaker against the dollar in early trade, ahead of the U.S. labor and manufacturing data due later Tuesday.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
