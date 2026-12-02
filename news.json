@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 2, 2026, 4:12 PM ET",
+  "generated_at": "Dec 2, 2026, 4:15 PM ET",
   "date_key": "2026-12-02",
-  "updated_ts": 1796245940828,
+  "updated_ts": 1796246142487,
   "articles": [
     {
       "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
@@ -104,14 +104,14 @@
       "ts": 1796233080000
     },
     {
-      "title": "Virtu Financial shares fall 5% as company abandons brokerage sale",
+      "title": "Salesforce and Snowflake earnings: AI metrics and guidance in focus",
       "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/virtu-financial-shares-fall-5-as-company-abandons-brokerage-sale-5062463",
+      "url": "https://www.investing.com/news/stock-market-news/salesforce-and-snowflake-earnings-ai-metrics-and-guidance-in-focus-93CH-5062474",
       "snippet": "",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEM6R1S0_L.jpg",
-      "time": "Dec 2, 3:44 PM",
+      "image": "https://content-media.investing.com/news/LYNXMPEA9Q0PN_M.jpg",
+      "time": "Dec 2, 3:47 PM",
       "coverage": 3,
-      "ts": 1796244299000
+      "ts": 1796244429000
     },
     {
       "title": "Nvidia CFO Colette Kress says growth plans 'completely still intact' after Jensen Huang turmoil",
@@ -237,12 +237,28 @@
   ],
   "ticker": [
     {
+      "time": "4:12 PM",
+      "title": "CNBC — Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+      "ts": 1796245927000,
+      "snippet": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108363592-1789562853937-gettyimages-2294958190-train0827.jpeg?v=1796241874&w=1920&h=1080"
+    },
+    {
       "time": "4:10 PM",
       "title": "CNBC — Dow posts longest win streak since May 2025; Nasdaq slips as tech sector falters: Live updates",
       "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
       "ts": 1796245846000,
       "snippet": "Selling pressure resumed in key stocks related to the artificial intelligence trade after they kicked off December's trading on a winning note.",
       "image": "https://image.cnbcfm.com/api/v1/image/108558517-17955384902026-11-24t163620z_668368453_rc2duoa4bjw8_rtrmadp_0_usa-stocks.jpeg?v=1795538604&w=1920&h=1080"
+    },
+    {
+      "time": "4:10 PM",
+      "title": "MarketWatch — Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+      "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+      "ts": 1796245800000,
+      "snippet": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
+      "image": "https://images.mktw.net/im-52891768"
     },
     {
       "time": "4:05 PM",
@@ -315,22 +331,6 @@
       "url": "https://www.investing.com/news/stock-market-news/hasbro-vs-mattel-value-and-momentum-compared-heading-into-the-holidays-93CH-5062476",
       "ts": 1796244599000,
       "image": "https://content-media.investing.com/news/LYNXMPEE1611O_M.jpg"
-    },
-    {
-      "time": "3:47 PM",
-      "title": "Bloomberg — Investors Watch For Tesla, SpaceX Merger",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-02/investors-watch-for-tesla-spacex-merger-video",
-      "ts": 1796244440000,
-      "snippet": "Bloomberg’s Jordan Fitzgerald joins Dani Burger on “Bloomberg Deals.” Shares of Tesla Inc. gained Monday after the Wall Street Journal reported the electric vehicle maker is getting closer to a tie-up with SpaceX.…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "3:47 PM",
-      "title": "Investing.com — Salesforce and Snowflake earnings: AI metrics and guidance in focus",
-      "url": "https://www.investing.com/news/stock-market-news/salesforce-and-snowflake-earnings-ai-metrics-and-guidance-in-focus-93CH-5062474",
-      "ts": 1796244429000,
-      "image": "https://content-media.investing.com/news/LYNXMPEA9Q0PN_M.jpg"
     }
   ]
 }
