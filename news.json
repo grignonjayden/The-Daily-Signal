@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 2, 2026, 11:56 AM ET",
+  "generated_at": "Dec 2, 2026, 12:00 PM ET",
   "date_key": "2026-12-02",
-  "updated_ts": 1796230593337,
+  "updated_ts": 1796230807250,
   "articles": [
     {
       "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
@@ -9,9 +9,9 @@
       "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
       "snippet": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
       "image": "https://image.cnbcfm.com/api/v1/image/108562447-1796220352983-108562447-1796220292436-gettyimages-2307294696-NVIDIA_CONGRESS.jpg?v=1796220359&w=1920&h=1080",
-      "time": "Dec 2, 11:54 AM",
+      "time": "Dec 2, 11:56 AM",
       "coverage": 6,
-      "ts": 1796230451000
+      "ts": 1796230616000
     },
     {
       "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.",
@@ -236,20 +236,29 @@
   ],
   "ticker": [
     {
+      "time": "11:58 AM",
+      "title": "CNBC — Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+      "ts": 1796230692000,
+      "snippet": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108562585-1796227278560-gettyimages-2307306676-AFP_D9AC9HW.jpeg?v=1796227302&w=1920&h=1080"
+    },
+    {
+      "time": "11:56 AM",
+      "title": "Bloomberg — Warren Buffett's Enduring Investing Legacy",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-s-enduring-investing-legacy-video",
+      "ts": 1796230577000,
+      "snippet": "“One of the legacies that I think Warren left us all with is to become an educated investor.” NYSE President Lynn Martin spoke with Dani Burger about the mark Warren Buffett left on the investing world (Source:…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "11:55 AM",
       "title": "CNBC — Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
       "ts": 1796230546000,
       "snippet": "Follow live updates on Warren Buffett’s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.",
       "image": "https://image.cnbcfm.com/api/v1/image/103602759-1796218259626-103602759-IMG_8969.jpg?v=1796218271&w=1920&h=1080"
-    },
-    {
-      "time": "11:55 AM",
-      "title": "CNBC — Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-      "ts": 1796230504000,
-      "snippet": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108562585-1796227278560-gettyimages-2307306676-AFP_D9AC9HW.jpeg?v=1796227302&w=1920&h=1080"
     },
     {
       "time": "11:53 AM",
@@ -320,15 +329,6 @@
       "url": "https://www.investing.com/news/stock-market-news/l3harris-refuses-to-turn-over-logs-from-november-ground-stop-issue-us-says-5062142",
       "ts": 1796229758000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB11P2_L.jpg"
-    },
-    {
-      "time": "11:38 AM",
-      "title": "Bloomberg — Travolta Says New Movie 1963 About JFK Assassination Is 'Dark'",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-02/travolta-says-new-movie-1963-is-dark-video",
-      "ts": 1796229497000,
-      "snippet": "John Travolta sits down with David Rubenstein to discuss his new film, November 1963, which explores the assassination of President John F. Kennedy from the perspective of organized crime. Travolta talks about how he…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
