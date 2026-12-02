@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 2, 2026, 8:40 AM ET",
+  "generated_at": "Dec 2, 2026, 8:43 AM ET",
   "date_key": "2026-12-02",
-  "updated_ts": 1796218808019,
+  "updated_ts": 1796219007713,
   "articles": [
     {
       "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
@@ -9,9 +9,19 @@
       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
       "snippet": "Follow live updates on Warren Buffett’s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.",
       "image": "https://image.cnbcfm.com/api/v1/image/108335257-1784117182377-OEZO09jg.jpg?v=1784127953&w=1920&h=1080",
-      "time": "Dec 2, 8:36 AM",
+      "time": "Dec 2, 8:40 AM",
       "coverage": 6,
-      "ts": 1796218567000
+      "ts": 1796218800000
+    },
+    {
+      "title": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
+      "snippet": "Major investors pay tribute to the late Warren Buffett, who has died just as markets are grappling with uncertainty around one of the biggest investment themes in decades.",
+      "image": "https://images.mktw.net/im-69312383",
+      "time": "Dec 2, 8:40 AM",
+      "coverage": 6,
+      "ts": 1796218800000
     },
     {
       "title": "Warren Buffett Dodged Enron Investment, European Adviser Says",
@@ -33,16 +43,6 @@
       "time": "Dec 2, 8:06 AM",
       "coverage": 6,
       "ts": 1796216761000
-    },
-    {
-      "title": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
-      "snippet": "Major investors pay tribute to the late Warren Buffett, who has died just as markets are grappling with uncertainty around one of the biggest investment themes in decades.",
-      "image": "https://images.mktw.net/im-69312383",
-      "time": "Dec 2, 7:54 AM",
-      "coverage": 6,
-      "ts": 1796216040000
     },
     {
       "title": "What’s next for Berkshire Hathaway after Warren Buffett’s death?",
@@ -237,6 +237,23 @@
   ],
   "ticker": [
     {
+      "time": "8:42 AM",
+      "title": "CNBC — Macy's posts sixth straight quarter of comparable sales growth",
+      "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+      "ts": 1796218975000,
+      "snippet": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561775-1796154389448-108561775-1796154267764-gettyimages-2307560768-macysincnysemthirdquarterearningsreport0011.jpg?v=1796154397&w=1920&h=1080"
+    },
+    {
+      "time": "8:37 AM",
+      "title": "Bloomberg — US Companies Added 76,000 Jobs in November: ADP",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/us-companies-added-76-000-jobs-in-november-adp-video",
+      "ts": 1796218620000,
+      "snippet": "US private-sector payrolls rose by 76,000 last month after a revised 67,000 increase in October, according to ADP Research data out Wednesday. The median estimate in a Bloomberg survey of economists called for an…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "8:34 AM",
       "title": "CNBC — Nasdaq futures drop as investors move out of chip stocks: Live updates",
       "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
@@ -315,22 +332,6 @@
       "ts": 1796217756000,
       "snippet": "Here are Wednesday's biggest calls on Wall Street.",
       "image": "https://image.cnbcfm.com/api/v1/image/108550153-17944988012026-11-12t154212z_1716616601_rc2micatdla6_rtrmadp_0_nvidia-ceo-stocks.jpeg?v=1794498822&w=1920&h=1080"
-    },
-    {
-      "time": "8:22 AM",
-      "title": "Investing.com — Weir Group shares jump 4% on takeover speculation",
-      "url": "https://www.investing.com/news/stock-market-news/weir-group-shares-jump-4-on-takeover-speculation-93CH-5061608",
-      "ts": 1796217745000,
-      "image": "https://content-media.investing.com/news/LYNXNPEC0E0NG_M.jpg"
-    },
-    {
-      "time": "8:22 AM",
-      "title": "Bloomberg — Stock Market’s Rally Above Support Looks Fragile to Technicians",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/stock-market-s-rally-above-support-looks-fragile-to-technicians",
-      "ts": 1796217729000,
-      "snippet": "US stocks have quickly recouped half of their losses from last month’s bruising rout. Reclaiming the other half will be an arduous task.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
