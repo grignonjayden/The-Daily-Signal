@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 2, 2026, 10:44 AM ET",
+  "generated_at": "Dec 2, 2026, 10:47 AM ET",
   "date_key": "2026-12-02",
-  "updated_ts": 1796226256379,
+  "updated_ts": 1796226457814,
   "articles": [
     {
       "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
@@ -9,9 +9,9 @@
       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
       "snippet": "Follow live updates on Warren Buffett’s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.",
       "image": "https://image.cnbcfm.com/api/v1/image/103602759-1796218259626-103602759-IMG_8969.jpg?v=1796218271&w=1920&h=1080",
-      "time": "Dec 2, 10:43 AM",
+      "time": "Dec 2, 10:45 AM",
       "coverage": 5,
-      "ts": 1796226206000
+      "ts": 1796226314000
     },
     {
       "title": "Warren Buffett’s Secret to Investing Success",
@@ -235,10 +235,18 @@
   ],
   "ticker": [
     {
-      "time": "10:43 AM",
+      "time": "10:45 AM",
+      "title": "CNBC — CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
+      "url": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
+      "ts": 1796226315000,
+      "snippet": "Follow the CNBC CFO Council Summit as business leaders and lawmakers discuss AI, jobs, regulation, the national debt and the 2027 economic outlook.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108557646-1795458071771-gettyimages-2305212170-AA_18112026_3052810.jpeg?v=1795472368&w=1920&h=1080"
+    },
+    {
+      "time": "10:44 AM",
       "title": "CNBC — Jensen Huang makes surprise appearance at Nvidia’s GTC DC after Capitol Hill visit",
       "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-      "ts": 1796226185000,
+      "ts": 1796226242000,
       "snippet": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
       "image": "https://image.cnbcfm.com/api/v1/image/108561717-1796150045217-108561717-1796149942949-gettyimages-2307681480-wmr58342_djp3i2u4.jpeg?v=1796150073&w=1920&h=1080"
     },
@@ -249,14 +257,6 @@
       "ts": 1796226020000,
       "snippet": "Sarah Kapnick, JPMorgan’s global head of Climate Advisory, joins the Property Play Podcast to discuss how extreme weather is reshaping property values.",
       "image": "https://image.cnbcfm.com/api/v1/image/108562424-1796218700199-frame_1.png?v=1796218778&w=1920&h=1080"
-    },
-    {
-      "time": "10:40 AM",
-      "title": "CNBC — CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
-      "url": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
-      "ts": 1796226010000,
-      "snippet": "Follow the CNBC CFO Council Summit as business leaders and lawmakers discuss AI, jobs, regulation, the national debt and the 2027 economic outlook.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108557646-1795458071771-gettyimages-2305212170-AA_18112026_3052810.jpeg?v=1795472368&w=1920&h=1080"
     },
     {
       "time": "10:38 AM",
@@ -281,6 +281,15 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-02/us-money-market-assets-rise-to-record-8-52-trillion-crane-says",
       "ts": 1796225434000,
       "snippet": "US money-market funds now have more than $8.5 trillion under management, a milestone for an industry that’s seen its standout pace of growth begin to slow in recent months.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "10:30 AM",
+      "title": "Bloomberg — UBS Faces Fresh Scrutiny Over US Bank Charter After FinCEN Fine",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/ubs-faces-fresh-scrutiny-over-us-bank-charter-after-fincen-fine",
+      "ts": 1796225409000,
+      "snippet": "UBS Group AG faces fresh scrutiny after a leading US senator urged the Treasury Secretary to investigate how the Swiss bank was awarded a US bank charter just months before UBS’s brokerage arm was fined $125 million…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     },
@@ -326,13 +335,6 @@
       "snippet": "Kenyan lawmakers instructed the government not to make payments to investors who were awarded deals to build high-voltage transmission lines until the projects are completed.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "10:16 AM",
-      "title": "Investing.com — Campbell’s options imply 4.6% stock move around Dec. 9 earnings",
-      "url": "https://www.investing.com/news/stock-market-news/campbells-options-imply-46-stock-move-around-dec-9-earnings-93CH-5061993",
-      "ts": 1796224619000,
-      "image": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg"
     }
   ]
 }
