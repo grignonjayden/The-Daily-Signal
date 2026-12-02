@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 2, 2026, 12:23 AM ET",
+  "generated_at": "Dec 2, 2026, 12:27 AM ET",
   "date_key": "2026-12-02",
-  "updated_ts": 1796189037351,
+  "updated_ts": 1796189239094,
   "articles": [
     {
       "title": "Warren Buffett’s Advice for Living a Financially Savvy Life",
@@ -34,6 +34,16 @@
       "ts": 1796185266000
     },
     {
+      "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+      "snippet": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108562063-1796176416309-gettyimages-2307261499-AFP_D98A9H7.jpeg?v=1796181788&w=1920&h=1080",
+      "time": "Dec 1, 10:32 PM",
+      "coverage": 6,
+      "ts": 1796182328000
+    },
+    {
       "title": "The Singular Life of Warren Buffett, Told Through the WSJ Archives",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/articles/the-singular-life-of-warren-buffett-told-through-the-wsj-archives-a116d648?mod=rss_markets_main",
@@ -42,16 +52,6 @@
       "time": "Dec 1, 9:03 PM",
       "coverage": 6,
       "ts": 1796176980000
-    },
-    {
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "snippet": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
-      "image": "https://image.cnbcfm.com/api/v1/image/104864179-20150331-0014-1180.jpg?v=1784647282&w=1920&h=1080",
-      "time": "Dec 1, 8:10 PM",
-      "coverage": 6,
-      "ts": 1796173827000
     },
     {
       "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
@@ -238,6 +238,14 @@
   ],
   "ticker": [
     {
+      "time": "12:23 AM",
+      "title": "WSJ Markets — Asian Equities Off Their Highs After Nvidia CEO’s Testimony",
+      "url": "https://www.wsj.com/finance/stocks/asian-equities-climb-as-ai-optimism-persists-6458d996?mod=rss_markets_main",
+      "ts": 1796188980000,
+      "snippet": "Asian equities pared their gains on Wednesday, as Nvidia chief executive Jensen Huang’s congressional testimony raised concerns there could be more regulatory scrutiny on the chip maker.",
+      "image": "https://images.wsj.net/im-55720733"
+    },
+    {
       "time": "12:10 AM",
       "title": "CNBC — S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
       "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
@@ -323,13 +331,6 @@
       "snippet": "Warren Buffett, famously christened the Oracle of Omaha, has died at 96. Here's a selection of his quotes — on investing, management and finding a life vocation — from Bloomberg TV archives. (Source: Bloomberg)",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "Dec 1",
-      "title": "Investing.com — Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters",
-      "url": "https://www.investing.com/news/stock-market-news/asian-stocks-lose-momentum-as-nvidia-scrutiny-revives-ai-trade-jitters-5060310",
-      "ts": 1796185492000,
-      "image": "https://content-media.investing.com/news/LYNXMPEB310J3_M.jpg"
     }
   ]
 }
