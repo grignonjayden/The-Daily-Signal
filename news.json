@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 8:13 PM ET",
+  "generated_at": "Dec 1, 2026, 8:17 PM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796174025312,
+  "updated_ts": 1796174238085,
   "articles": [
     {
       "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
@@ -238,12 +238,20 @@
   ],
   "ticker": [
     {
-      "time": "8:12 PM",
+      "time": "8:15 PM",
       "title": "CNBC — Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
       "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-      "ts": 1796173920000,
+      "ts": 1796174117000,
       "snippet": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
       "image": "https://image.cnbcfm.com/api/v1/image/108561980-1796167903855-gettyimages-2305957853-AUSTRALIA_ECONOMY.jpeg?v=1796168081&w=1920&h=1080"
+    },
+    {
+      "time": "8:14 PM",
+      "title": "CNBC — S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
+      "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+      "ts": 1796174051000,
+      "snippet": "The three major averages rose in Tuesday's trading as stocks linked to artificial intelligence climbed to start the new month.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556540-17951897842026-11-20t154510z_724308925_rc2proaof0e8_rtrmadp_0_usa-stocks.jpeg?v=1795189801&w=1920&h=1080"
     },
     {
       "time": "8:07 PM",
@@ -325,15 +333,6 @@
       "ts": 1796172130000,
       "snippet": "The nearly daylong Outlook outage will result in credits for affected clients, as Microsoft faces emerging competition in productivity software.",
       "image": "https://image.cnbcfm.com/api/v1/image/108260969-1770152588357-Screenshot_2026-02-03_at_346.jpg?v=1796171937&w=1920&h=1080"
-    },
-    {
-      "time": "7:39 PM",
-      "title": "Bloomberg — Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/blackstone-plans-720-million-cmbs-for-amazon-leased-data-center",
-      "ts": 1796171977000,
-      "snippet": "Blackstone Inc.’s Digital Infrastructure Trust is planning to raise about $720 million via the commercial mortgage-backed securities market to help finance its acquisition of a majority stake in a portfolio of data…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
