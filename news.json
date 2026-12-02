@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 2, 2026, 2:20 PM ET",
+  "generated_at": "Dec 2, 2026, 2:23 PM ET",
   "date_key": "2026-12-02",
-  "updated_ts": 1796239210719,
+  "updated_ts": 1796239428392,
   "articles": [
+    {
+      "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
+      "snippet": "Follow live updates on Warren Buffett’s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108285324-1796226226277-108285324-1774960544951-vxs4jnvw.jpg?v=1796226234&w=1920&h=1080",
+      "time": "Dec 2, 2:20 PM",
+      "coverage": 6,
+      "ts": 1796239213000
+    },
     {
       "title": "What Warren Buffett can teach families about estate planning",
       "source": "MarketWatch",
@@ -22,16 +32,6 @@
       "time": "Dec 2, 2:02 PM",
       "coverage": 6,
       "ts": 1796238120000
-    },
-    {
-      "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
-      "snippet": "Follow live updates on Warren Buffett’s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108285324-1796226226277-108285324-1774960544951-vxs4jnvw.jpg?v=1796226234&w=1920&h=1080",
-      "time": "Dec 2, 1:58 PM",
-      "coverage": 6,
-      "ts": 1796237896000
     },
     {
       "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
@@ -236,6 +236,39 @@
   ],
   "ticker": [
     {
+      "time": "2:21 PM",
+      "title": "CNBC — CNBC CFO Summit live updates: The future of AI, policy and the economy",
+      "url": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
+      "ts": 1796239311000,
+      "snippet": "Follow the CNBC CFO Council Summit as business leaders and lawmakers discuss AI, jobs, regulation, the national debt and the 2027 economic outlook.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108562489-1796222929536-8qpcbbgL.jpg?v=1796223017&w=1920&h=1080"
+    },
+    {
+      "time": "2:20 PM",
+      "title": "CNBC — Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+      "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+      "ts": 1796239234000,
+      "snippet": "Trump has sought to block renewable energy, particularly wind power, while expanding oil and gas production since taking office.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108562593-1796228427326-gettyimages-2307016609-20261122_jlc_joshua_tree_np_l96666.jpeg?v=1796228471&w=1920&h=1080"
+    },
+    {
+      "time": "2:20 PM",
+      "title": "Bloomberg — US Warns Russia’s War in Ukraine Is at Risk of Expanding",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/us-warns-russia-s-war-in-ukraine-is-at-risk-of-expanding-video",
+      "ts": 1796239207000,
+      "snippet": "Russia’s war in Ukraine is threatening to spread across Europe, US Secretary of State Marco Rubio warned as he pushed allies to take action. (Source: Bloomberg)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "2:19 PM",
+      "title": "MarketWatch — Tesla, Google and Amazon are duking it out with robotaxis on the streets of Miami",
+      "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_rss_topstories",
+      "ts": 1796239140000,
+      "snippet": "Amazon’s Zoox and Google’s Waymo also operate in Miami.",
+      "image": "https://images.mktw.net/im-74392946"
+    },
+    {
       "time": "2:13 PM",
       "title": "CNBC — Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
       "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
@@ -259,14 +292,6 @@
       "snippet": "Gold futures picked up after two days of declines, settling higher despite a rise in U.S. yields and the dollar.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "2:07 PM",
-      "title": "CNBC — Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-      "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
-      "ts": 1796238430000,
-      "snippet": "Trump has sought to block renewable energy, particularly wind power, while expanding oil and gas production since taking office.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108562593-1796228427326-gettyimages-2307016609-20261122_jlc_joshua_tree_np_l96666.jpeg?v=1796228471&w=1920&h=1080"
     },
     {
       "time": "2:06 PM",
@@ -305,29 +330,6 @@
       "ts": 1796238000000,
       "snippet": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
       "image": "https://images.mktw.net/im-50910665"
-    },
-    {
-      "time": "1:57 PM",
-      "title": "CNBC — Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
-      "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
-      "ts": 1796237876000,
-      "snippet": "Sens. Elizabeth Warren and Ron Wyden are questioning whether Nvidia changed its accounting practices to conceal chip sales tied to suspected smuggling to China.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561715-1796149945888-gettyimages-2307194878-NVIDIA_CONGRESS.jpeg?v=1796237064&w=1920&h=1080"
-    },
-    {
-      "time": "1:54 PM",
-      "title": "Investing.com — UPS CEO says early holiday package shipment volume at or above retailer forecasts",
-      "url": "https://www.investing.com/news/stock-market-news/ups-ceo-says-healthcare-tech-products-power-growth-in-shift-from-amazon-5062025",
-      "ts": 1796237680000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB11IA_L.jpg"
-    },
-    {
-      "time": "1:52 PM",
-      "title": "CNBC — CNBC CFO Summit live updates: The future of AI, policy and the economy",
-      "url": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
-      "ts": 1796237556000,
-      "snippet": "Follow the CNBC CFO Council Summit as business leaders and lawmakers discuss AI, jobs, regulation, the national debt and the 2027 economic outlook.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108562489-1796222929536-8qpcbbgL.jpg?v=1796223017&w=1920&h=1080"
     }
   ]
 }
