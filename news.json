@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 2, 2026, 9:59 AM ET",
+  "generated_at": "Dec 2, 2026, 10:02 AM ET",
   "date_key": "2026-12-02",
-  "updated_ts": 1796223560608,
+  "updated_ts": 1796223762631,
   "articles": [
     {
       "title": "CNBC CFO Summit live updates: 'AI czar' Jay Clayton speaks on Warren Buffet, Jensen Huang",
@@ -22,16 +22,6 @@
       "time": "Dec 2, 9:53 AM",
       "coverage": 5,
       "ts": 1796223221000
-    },
-    {
-      "title": "Nasdaq drops at the open as Nvidia declines after Huang appears before lawmakers",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-5060130",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEM381B2_1200_L.jpg",
-      "time": "Dec 2, 9:35 AM",
-      "coverage": 5,
-      "ts": 1796222108000
     },
     {
       "title": "Nvidia CEO Jensen Huang on Capitol Hill again on Wednesday morning",
@@ -103,6 +93,16 @@
       "time": "Dec 2, 6:02 AM",
       "coverage": 5,
       "ts": 1796209320000
+    },
+    {
+      "title": "Nasdaq drops at the open as Nvidia declines after Huang appears before lawmakers",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-5060130",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/LYNXMPEM381B2_1200_L.jpg",
+      "time": "Dec 2, 9:35 AM",
+      "coverage": 4,
+      "ts": 1796222108000
     },
     {
       "title": "Nvidia stock slides as lawmakers accuse Huang of \"willful blindness\"",
@@ -237,12 +237,28 @@
   ],
   "ticker": [
     {
-      "time": "9:58 AM",
+      "time": "10:01 AM",
       "title": "CNBC — Dow jumps 400 points, but Nasdaq falls as Nvidia struggles: Live updates",
       "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
-      "ts": 1796223521000,
+      "ts": 1796223700000,
       "snippet": "Selling pressure resumed in key stocks related to the artificial intelligence trade after they kicked off December's trading on a winning note.",
       "image": "https://image.cnbcfm.com/api/v1/image/108556540-17951897842026-11-20t154510z_724308925_rc2proaof0e8_rtrmadp_0_usa-stocks.jpeg?v=1795189801&w=1920&h=1080"
+    },
+    {
+      "time": "9:58 AM",
+      "title": "WSJ Markets — Tech Rebound Stalls After Jensen Huang’s Testimony",
+      "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?mod=rss_markets_main",
+      "ts": 1796223480000,
+      "snippet": "Tech stocks opened lower after lawmakers voiced dissatisfaction with Nvidia CEO Jensen Huang’s closed-doors testimony, underscoring the bipartisan political furor over the chip giant’s dealings with China.",
+      "image": "https://images.wsj.net/im-90980135"
+    },
+    {
+      "time": "9:57 AM",
+      "title": "CNBC — Ford recalls 704,000 U.S. SUVs for carbon monoxide leaks following two deaths",
+      "url": "https://www.cnbc.com/2026/12/02/ford-recalls-704000-us-suvs-for-carbon-monoxide-leaks.html",
+      "ts": 1796223469000,
+      "snippet": "The recall for a cracked catalyst inlet cone covers some 2021-2024 model year Bronco Sport models and 2020-2022 Escape models equipped with 1.5L engines.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108133963-1745239331005-gettyimages-2210922831-l1052973_6sh4osaj.jpeg?v=1745239358&w=1920&h=1080"
     },
     {
       "time": "9:50 AM",
@@ -315,22 +331,6 @@
       "snippet": "Oil futures added to the previous session’s gains as traders put some Middle East risk premium back in the price.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "9:40 AM",
-      "title": "CNBC — Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-      "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-      "ts": 1796222414000,
-      "snippet": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108562246-1796202272201-gettyimages-2307802889-ohv_7359_ehiitmkn.jpeg?v=1796205954&w=1920&h=1080"
-    },
-    {
-      "time": "9:39 AM",
-      "title": "CNBC — Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
-      "ts": 1796222388000,
-      "snippet": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108562434-17962197382026-12-02t135145z_1104490697_rc2pzoa38q8g_rtrmadp_0_nvidia-ceo-lawyer.jpeg?v=1796221148&w=1920&h=1080"
     }
   ]
 }
