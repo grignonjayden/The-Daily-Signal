@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 2, 2026, 6:07 PM ET",
+  "generated_at": "Dec 2, 2026, 6:11 PM ET",
   "date_key": "2026-12-02",
-  "updated_ts": 1796252859545,
+  "updated_ts": 1796253061104,
   "articles": [
     {
       "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
@@ -237,12 +237,21 @@
   ],
   "ticker": [
     {
-      "time": "6:04 PM",
+      "time": "6:09 PM",
       "title": "CNBC — Salesforce stock sinks 10% on weak earnings and revenue forecast",
       "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-      "ts": 1796252699000,
+      "ts": 1796252961000,
       "snippet": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
       "image": "https://image.cnbcfm.com/api/v1/image/108363592-1789562853937-gettyimages-2294958190-train0827.jpeg?v=1796241874&w=1920&h=1080"
+    },
+    {
+      "time": "6:03 PM",
+      "title": "Bloomberg — Latest Oil Market News and Analysis for Dec. 3",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/latest-oil-market-news-and-analysis-for-dec-3",
+      "ts": 1796252611000,
+      "snippet": "Oil extended a two-day advance after a report of an increase in clashes between the US and Iran over the Strait of Hormuz.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "6:01 PM",
@@ -323,14 +332,6 @@
       "url": "https://www.investing.com/news/stock-market-news/patria-expands-in-colombia-and-chile-with-1-billion-unitedhealth-deal--bloomberg-5062774",
       "ts": 1796250282000,
       "image": "https://content-media.investing.com/news/moved_LYNXMPEM8O0Y3_L.jpg"
-    },
-    {
-      "time": "5:21 PM",
-      "title": "MarketWatch — Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
-      "url": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
-      "ts": 1796250060000,
-      "snippet": "Buffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.",
-      "image": "https://images.mktw.net/im-68737578"
     }
   ]
 }
