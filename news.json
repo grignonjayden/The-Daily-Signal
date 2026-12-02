@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 2, 2026, 12:13 PM ET",
+  "generated_at": "Dec 2, 2026, 12:17 PM ET",
   "date_key": "2026-12-02",
-  "updated_ts": 1796231614627,
+  "updated_ts": 1796231834247,
   "articles": [
     {
       "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.",
@@ -14,6 +14,16 @@
       "ts": 1796229960000
     },
     {
+      "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html",
+      "snippet": "Sports superstars LeBron James, Alex Rodriguez and Billie Jean King pay tribute to Warren Buffett for advice he gave them about money, life beyond athletics.",
+      "image": "https://image.cnbcfm.com/api/v1/image/102472179-AP824769006928.jpg?v=1529467896&w=1920&h=1080",
+      "time": "Dec 2, 12:11 PM",
+      "coverage": 6,
+      "ts": 1796231487000
+    },
+    {
       "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
@@ -22,16 +32,6 @@
       "time": "Dec 2, 12:03 PM",
       "coverage": 6,
       "ts": 1796230984000
-    },
-    {
-      "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
-      "snippet": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108562447-1796220352983-108562447-1796220292436-gettyimages-2307294696-NVIDIA_CONGRESS.jpg?v=1796220359&w=1920&h=1080",
-      "time": "Dec 2, 11:56 AM",
-      "coverage": 6,
-      "ts": 1796230616000
     },
     {
       "title": "Warren Buffett’s AI caution foresaw growing dichotomy in its development",
@@ -236,6 +236,14 @@
   ],
   "ticker": [
     {
+      "time": "12:14 PM",
+      "title": "CNBC — Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+      "ts": 1796231673000,
+      "snippet": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108562585-1796227278560-gettyimages-2307306676-AFP_D9AC9HW.jpeg?v=1796227302&w=1920&h=1080"
+    },
+    {
       "time": "12:12 PM",
       "title": "CNBC — Dow jumps 400 points, but Nasdaq falls as Nvidia struggles: Live updates",
       "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
@@ -258,14 +266,6 @@
       "ts": 1796231227000,
       "snippet": "Commerce Secretary Howard Lutnick will face questions on his handling of intelligence relating to Nivida CEO Jensen Huang and the chipmaker's ties to Megaspeed.",
       "image": "https://image.cnbcfm.com/api/v1/image/108558700-1795550155629-gettyimages-2306197008-TRUMP_TURKEY_PARDON.jpeg?v=1796162576&w=1920&h=1080"
-    },
-    {
-      "time": "12:04 PM",
-      "title": "CNBC — Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-      "ts": 1796231096000,
-      "snippet": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108562585-1796227278560-gettyimages-2307306676-AFP_D9AC9HW.jpeg?v=1796227302&w=1920&h=1080"
     },
     {
       "time": "12:02 PM",
@@ -299,6 +299,14 @@
     },
     {
       "time": "11:56 AM",
+      "title": "CNBC — Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+      "ts": 1796230616000,
+      "snippet": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108562447-1796220352983-108562447-1796220292436-gettyimages-2307294696-NVIDIA_CONGRESS.jpg?v=1796220359&w=1920&h=1080"
+    },
+    {
+      "time": "11:56 AM",
       "title": "Bloomberg — Warren Buffett's Enduring Investing Legacy",
       "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-s-enduring-investing-legacy-video",
       "ts": 1796230577000,
@@ -319,13 +327,6 @@
       "url": "https://www.investing.com/news/stock-market-news/macys-raises-annual-comparable-sales-forecast-as-premium-banners-fuel-holiday-optimism-5061175",
       "ts": 1796230493000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB112R_L.jpg"
-    },
-    {
-      "time": "11:54 AM",
-      "title": "Investing.com — Ford recalls 800,000 Bronco Sport, Escape SUVs after deaths linked to exhaust part leaks",
-      "url": "https://www.investing.com/news/stock-market-news/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-inside-cabin-5060608",
-      "ts": 1796230479000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB10MK_L.jpg"
     }
   ]
 }
