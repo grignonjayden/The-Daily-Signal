@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 2, 2026, 4:02 PM ET",
+  "generated_at": "Dec 2, 2026, 4:36 PM ET",
   "date_key": "2026-12-02",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -25,6 +25,18 @@
       "sector": "AI & tech",
       "time": "Dec 2",
       "date": "2026-12-03T00:35:43.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Carney government showing 'degree of arrogance' with lack of sunset clause in C-39: senator",
+      "url": "https://www.cbc.ca/news/politics/liberals-c-39-vote-caucus-9.7445292?cmp=rss",
+      "image": "https://i.cbc.ca/ais/0de53bf8-db9a-4ffd-b0d3-ac5df3dba9bd,1796244083207/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C193%2C5119%2C2879%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Defence",
+      "time": "Dec 2",
+      "date": "2026-12-02T20:06:01.000Z",
       "group": "sector"
     },
     {
@@ -85,18 +97,6 @@
       "sector": "Media",
       "time": "Dec 1",
       "date": "2026-12-01T19:23:48.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Liberals limit debate on controversial major projects legislation",
-      "url": "https://www.cbc.ca/news/politics/bill-c-39-report-debate-third-reading-9.7442244?cmp=rss",
-      "image": "https://i.cbc.ca/ais/21be7d2b-f5d7-40fb-8aaa-29e77cb337f3,1796068552024/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C5492%2C3089%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Infrastructure",
-      "time": "Nov 30",
-      "date": "2026-11-30T19:58:47.000Z",
       "group": "sector"
     },
     {
@@ -237,19 +237,19 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 3
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 24,
+      "kept": 1
     },
     {
       "source": "CDEV",
@@ -257,9 +257,9 @@
       "kept": 0
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 1
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
     },
     {
       "source": "ISED",
