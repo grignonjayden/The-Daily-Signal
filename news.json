@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 2, 2026, 2:40 PM ET",
+  "generated_at": "Dec 2, 2026, 2:44 PM ET",
   "date_key": "2026-12-02",
-  "updated_ts": 1796240444285,
+  "updated_ts": 1796240644562,
   "articles": [
     {
       "title": "Jensen Huang attends Nvidia GTC conference, Fox Business reports",
@@ -75,6 +75,17 @@
       "ts": 1796221429000
     },
     {
+      "title": "S&P 500 Rises as Nvidia’s Huang Triggers Rotation Out of Tech",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/nasdaq-futures-fall-with-chips-under-pressure-after-marvell-miss",
+      "snippet": "US stocks are mixed on Wednesday as investors rotated out of chipmakers and into other sectors amid scrutiny of Nvidia Corp. Chief Executive Officer Jensen Huang’s conduct.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 2, 7:41 AM",
+      "coverage": 7,
+      "ts": 1796215307000
+    },
+    {
       "title": "The advice Warren Buffett left shareholders in his final letter",
       "source": "Fox Business",
       "url": "https://www.foxbusiness.com/markets/advice-warren-buffett-left-shareholders-his-final-letter",
@@ -124,17 +135,6 @@
       "time": "Dec 2, 12:38 PM",
       "coverage": 6,
       "ts": 1796233080000
-    },
-    {
-      "title": "Titans of Business Mourn Warren Buffett",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-02/titans-of-business-mourn-warren-buffett-video",
-      "snippet": "Warren Buffett influenced titans of industry, heads of state and thousands of adoring fans during his long career as one of the world’s most successful investors. Tributes to the stock-picking legend, who died on…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 2, 12:29 PM",
-      "coverage": 6,
-      "ts": 1796232585000
     },
     {
       "title": "Nvidia CFO Colette Kress says growth plans 'completely still intact' after Jensen Huang turmoil",
@@ -238,6 +238,22 @@
   ],
   "ticker": [
     {
+      "time": "2:42 PM",
+      "title": "WSJ Markets — Tech Stocks Pare Losses After Huang’s Surprise Appearance",
+      "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?mod=rss_markets_main",
+      "ts": 1796240520000,
+      "snippet": "Tech stocks pared losses after Nvidia CEO Jensen Huang made a surprise appearance at the chip maker’s GTC Conference in Washington this morning.",
+      "image": "https://images.wsj.net/im-90980135"
+    },
+    {
+      "time": "2:41 PM",
+      "title": "CNBC — Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
+      "ts": 1796240488000,
+      "snippet": "Follow live updates on Warren Buffett’s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108285324-1796226226277-108285324-1774960544951-vxs4jnvw.jpg?v=1796226234&w=1920&h=1080"
+    },
+    {
       "time": "2:38 PM",
       "title": "CNBC — LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
       "url": "https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html",
@@ -296,14 +312,6 @@
     },
     {
       "time": "2:20 PM",
-      "title": "CNBC — Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
-      "ts": 1796239213000,
-      "snippet": "Follow live updates on Warren Buffett’s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108285324-1796226226277-108285324-1774960544951-vxs4jnvw.jpg?v=1796226234&w=1920&h=1080"
-    },
-    {
-      "time": "2:20 PM",
       "title": "Bloomberg — US Warns Russia’s War in Ukraine Is at Risk of Expanding",
       "url": "https://www.bloomberg.com/news/videos/2026-12-02/us-warns-russia-s-war-in-ukraine-is-at-risk-of-expanding-video",
       "ts": 1796239207000,
@@ -325,13 +333,6 @@
       "url": "https://www.investing.com/news/stock-market-news/us-senator-questions-ubs-bank-charter-over-historic-nazilinked-accounts-5062346",
       "ts": 1796239117000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB11W6_L.jpg"
-    },
-    {
-      "time": "2:18 PM",
-      "title": "Investing.com — Meta nears AI chip deals worth tens of billions with Crux AI, Google - report",
-      "url": "https://www.investing.com/news/stock-market-news/meta-nears-ai-chip-deals-worth-tens-of-billions-with-crux-ai-google--report-5062345",
-      "ts": 1796239105000,
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEL3M0EV_L.jpg"
     }
   ]
 }
