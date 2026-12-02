@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 9:50 PM ET",
+  "generated_at": "Dec 1, 2026, 9:53 PM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796179813629,
+  "updated_ts": 1796180013487,
   "articles": [
     {
       "title": "Tributes pour in for Warren Buffett after legendary investor dies",
@@ -64,17 +64,6 @@
       "ts": 1796170500000
     },
     {
-      "title": "Reflecting on Warren Buffett’s Investing Legacy",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-02/reflecting-on-warren-buffett-s-investing-legacy-video",
-      "snippet": "Bloomberg's Sunny Bangia discusses Warren Buffett's legacy and says Warren Buffett inspired investors worldwide as both an investing icon and a mentor. (Source: Bloomberg)",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 1, 7:08 PM",
-      "coverage": 6,
-      "ts": 1796170133000
-    },
-    {
       "title": "Warren Buffett dies at 96, Berkshire Hathaway says",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-warren-buffett-dead-obit-berkshire-hathaway/",
@@ -104,6 +93,17 @@
       "time": "Dec 1, 9:24 PM",
       "coverage": 5,
       "ts": 1796178278000
+    },
+    {
+      "title": "Buffett’s Oracle Calls, Big Wins and Rare Flops Built His Legacy",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/buffett-s-oracle-calls-big-wins-and-rare-flops-built-his-legacy",
+      "snippet": "Warren Buffett was famously christened the Oracle of Omaha — and on many occasions, he lived up to the label.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 1, 8:32 PM",
+      "coverage": 5,
+      "ts": 1796175158000
     },
     {
       "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
@@ -238,6 +238,23 @@
   ],
   "ticker": [
     {
+      "time": "9:52 PM",
+      "title": "CNBC — Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+      "ts": 1796179925000,
+      "snippet": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108285632-1774986309800-cnbc_versant_share.png?v=1774986411&w=1920&h=1080"
+    },
+    {
+      "time": "9:45 PM",
+      "title": "Bloomberg — Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/yen-s-slide-past-160-tests-tokyo-as-traders-eye-fed-decision",
+      "ts": 1796179501000,
+      "snippet": "The yen’s slide past 160 per dollar is testing Japanese authorities’ tolerance for further weakness, with traders betting Tokyo may hold off on intervention until after next week’s Federal Reserve decision.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "9:44 PM",
       "title": "Bloomberg — How Hong Kong's Family Offices Are Changing",
       "url": "https://www.bloomberg.com/news/videos/2026-12-02/how-hong-kong-s-family-offices-are-changing-video",
@@ -245,13 +262,6 @@
       "snippet": "Some Hong Kong family offices are looking more like hedge funds and private equity firms, hiring Wall Street talent and raising outside capital as the city overtakes Switzerland as the top offshore wealth hub.…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "9:42 PM",
-      "title": "CNBC — Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-      "ts": 1796179376000,
-      "image": "https://image.cnbcfm.com/api/v1/image/108285632-1774986309800-cnbc_versant_share.png?v=1774986411&w=1920&h=1080"
     },
     {
       "time": "9:42 PM",
@@ -325,14 +335,6 @@
       "snippet": "The risks of tighter Fed policy, uncertainty ahead of upcoming U.S. labor market data, and the chance of an escalation in the Middle East conflict challenged the possibility of a sustainable recovery.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "9:16 PM",
-      "title": "WSJ Markets — Asian Equities Climb as AI Optimism Persists",
-      "url": "https://www.wsj.com/finance/stocks/asian-equities-climb-as-ai-optimism-persists-6458d996?mod=rss_markets_main",
-      "ts": 1796177760000,
-      "snippet": "Asian equities broadly advanced early Wednesday, tracking Wall Street gains as enthusiasm for artificial intelligence continued.",
-      "image": "https://images.wsj.net/im-55720733"
     }
   ]
 }
