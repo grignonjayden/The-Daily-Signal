@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 2, 2026, 4:36 PM ET",
+  "generated_at": "Dec 2, 2026, 5:10 PM ET",
   "date_key": "2026-12-02",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -28,6 +28,18 @@
       "group": "sector"
     },
     {
+      "title": "Federal government to end Own The Podium funding next year",
+      "url": "https://www.cbc.ca/sports/olympics/federal-government-own-the-podium-funding-9.7445434?cmp=rss",
+      "image": "https://i.cbc.ca/ais/e6dfe02a-4352-474b-9679-c7b0b860dde9,1796247708111/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C69%2C2842%2C1598%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Media",
+      "time": "Dec 2",
+      "date": "2026-12-02T21:31:34.000Z",
+      "group": "sector"
+    },
+    {
       "title": "Carney government showing 'degree of arrogance' with lack of sunset clause in C-39: senator",
       "url": "https://www.cbc.ca/news/politics/liberals-c-39-vote-caucus-9.7445292?cmp=rss",
       "image": "https://i.cbc.ca/ais/0de53bf8-db9a-4ffd-b0d3-ac5df3dba9bd,1796244083207/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C193%2C5119%2C2879%29%3B",
@@ -37,18 +49,6 @@
       "sector": "Defence",
       "time": "Dec 2",
       "date": "2026-12-02T20:06:01.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "A deal to soften Trump's tariffs could come soon, says Carney's diplomat in Washington",
-      "url": "https://www.cbc.ca/news/politics/trump-tariff-deal-canada-progress-9.7445269?cmp=rss",
-      "image": "https://i.cbc.ca/ais/a21f3ecf-8264-4b7c-8ece-cbe7b492b7fb,1796239584841/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C477%2C8545%2C4806%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 2",
-      "date": "2026-12-02T20:01:13.000Z",
       "group": "sector"
     },
     {
@@ -124,6 +124,18 @@
       "group": "sector"
     },
     {
+      "title": "Poilievre says tax code is holding back Canadian economic growth",
+      "url": "https://www.cp24.com/politics/2026/12/02/conservatives-push-for-reform-of-canadas-overly-complex-tax-code/",
+      "image": "https://www.cp24.com/resizer/v2/LNPANTBYOG3YLMJX4HZ5CS5JPM.jpg?auth=5bc7cbfee6cc375b6e47159fffec33df84546d6393d343dedd6b10f4ff574ace&smart=true&width=1400&height=941",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Fiscal",
+      "time": "Dec 2",
+      "date": "2026-12-03T01:45:49.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Former Bank of Canada head Poloz backs Carney's push to stoke investment",
       "url": "https://www.cp24.com/news/money/2026/12/02/former-bank-of-canada-head-poloz-backs-carneys-push-to-stoke-investment/",
       "image": "https://www.cp24.com/resizer/v2/JBZYIU7XCI6JGJCPAFJM6RQ4XQ.jpg?auth=3e88cce28363c7bef3e1f4cd5b66335f6d00f25ced45efa85ac17fba9dcaac8c&smart=true&width=1400&height=817",
@@ -133,18 +145,6 @@
       "sector": "Monetary",
       "time": "Dec 2",
       "date": "2026-12-03T00:52:45.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Poilievre says tax code is holding back Canadian economic growth",
-      "url": "https://www.cp24.com/politics/2026/12/02/conservatives-push-for-reform-of-canadas-overly-complex-tax-code/",
-      "image": "https://www.cp24.com/resizer/v2/LNPANTBYOG3YLMJX4HZ5CS5JPM.jpg?auth=5bc7cbfee6cc375b6e47159fffec33df84546d6393d343dedd6b10f4ff574ace&smart=true&width=1400&height=941",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Dec 2",
-      "date": "2026-12-02T22:29:17.000Z",
       "group": "policy"
     },
     {
@@ -247,19 +247,14 @@
       "kept": 3
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 1
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
+      "source": "Canada Media Fund",
+      "fetched": 24,
+      "kept": 1
     },
     {
       "source": "ISED",
@@ -269,6 +264,11 @@
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
+      "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
       "kept": 4
     }
   ]
