@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 1, 2026, 7:01 PM ET",
+  "generated_at": "Dec 1, 2026, 7:36 PM ET",
   "date_key": "2026-12-01",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -85,18 +85,6 @@
       "sector": "AI & tech",
       "time": "Nov 30",
       "date": "2026-11-30T14:56:51.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Canada is spending billions on defence. But is it getting ready for war?",
-      "url": "https://www.cbc.ca/news/politics/defence-canada-nato-europe-war-russia-9.7439845?cmp=rss",
-      "image": "https://i.cbc.ca/ais/f28fb50a-1d81-48d8-a013-855920226c7f,1795826143370/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C502%2C8485%2C4772%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Defence",
-      "time": "Nov 28",
-      "date": "2026-11-28T09:00:00.000Z",
       "group": "sector"
     },
     {
@@ -232,17 +220,17 @@
   ],
   "feed_status": [
     {
-      "source": "Finance Canada",
+      "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
     },
     {
       "source": "CBC News",
       "fetched": 40,
-      "kept": 3
+      "kept": 2
     },
     {
-      "source": "Bank of Canada",
+      "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
     },
@@ -250,11 +238,6 @@
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
     },
     {
       "source": "Canada Media Fund",
@@ -270,6 +253,11 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
     }
   ]
 }
