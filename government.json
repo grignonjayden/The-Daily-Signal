@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 2, 2026, 9:21 AM ET",
+  "generated_at": "Dec 2, 2026, 9:55 AM ET",
   "date_key": "2026-12-02",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -112,6 +112,18 @@
       "group": "sector"
     },
     {
+      "title": "Canadian dollar seen rebounding as fiscal spending boosts growth outlook",
+      "url": "https://www.cp24.com/news/money/2026/12/02/canadian-dollar-seen-rebounding-as-fiscal-spending-boosts-growth-outlook/",
+      "image": "https://www.cp24.com/resizer/v2/RD3QM3ZVCRCLBBOFT727KWQMZY.jpg?auth=50de10f5a2a521cdb7a1fc0ccab0c99e488e9473d3608d93932308e09a7a2b7b&smart=true&width=2800&height=1679",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Fiscal",
+      "time": "Dec 2",
+      "date": "2026-12-02T18:43:36.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Dental care eating up growing share of federal spending: budget watchdog",
       "url": "https://www.cp24.com/news/canada/2026/12/01/budget-watchdog-says-federal-government-lacks-adequate-checks-to-prevent-rising-dental-costs/",
       "image": "https://www.cp24.com/resizer/v2/JEYMTMLVFOSF4D437DOFICRSDI.jpg?auth=5fb090f0c2ead7bf71aaec60e80222846bc20bb0a07cee6823fedf7e11a77332&smart=true&width=1400&height=933",
@@ -170,18 +182,6 @@
       "time": "Nov 30",
       "date": "2026-11-30T14:35:35.000Z",
       "group": "policy"
-    },
-    {
-      "title": "Minister Champagne introduces legislation to implement Budget 2026: Masters of our destiny",
-      "url": "https://www.canada.ca/en/department-finance/news/2026/11/minister-champagne-introduces-legislation-to-implement-budget-2026-masters-of-our-destiny.html",
-      "image": "",
-      "source": "Finance Canada",
-      "badge": "FIN",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Nov 26",
-      "date": "2026-11-26T16:29:55.000Z",
-      "group": "policy"
     }
   ],
   "sources": [
@@ -220,11 +220,6 @@
   ],
   "feed_status": [
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 2
-    },
-    {
       "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
@@ -235,9 +230,9 @@
       "kept": 3
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 2
     },
     {
       "source": "CDEV",
@@ -245,19 +240,24 @@
       "kept": 0
     },
     {
-      "source": "ISED",
-      "fetched": 20,
-      "kept": 2
-    },
-    {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 1
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
+    },
+    {
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
+    },
+    {
+      "source": "ISED",
+      "fetched": 20,
+      "kept": 2
     }
   ]
 }
