@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 1, 2026, 6:27 PM ET",
+  "generated_at": "Dec 1, 2026, 7:01 PM ET",
   "date_key": "2026-12-01",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -124,18 +124,6 @@
       "group": "sector"
     },
     {
-      "title": "Joint statement by the Minister of Industry of Canada and the Minister responsible for Canada Economic Development for Quebec Regions, and the Minister of Science, Technology and Innovation of South Africa on advancing bilateral cooperation in science, technology, and innovation",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/joint-statement-by-the-minister-of-industry-of-canada-and-the-minister-responsible-for-canada-economic-development-for-quebec-regions-and-the-minis.html",
-      "image": "",
-      "source": "ISED",
-      "badge": "ISED",
-      "analysis": false,
-      "sector": "AI & tech",
-      "time": "Nov 24",
-      "date": "2026-11-24T23:37:17.000Z",
-      "group": "sector"
-    },
-    {
       "title": "Budget watchdog says federal government lacks adequate checks to prevent rising dental costs",
       "url": "https://www.cp24.com/news/canada/2026/12/01/budget-watchdog-says-federal-government-lacks-adequate-checks-to-prevent-rising-dental-costs/",
       "image": "https://www.cp24.com/resizer/v2/JEYMTMLVFOSF4D437DOFICRSDI.jpg?auth=5fb090f0c2ead7bf71aaec60e80222846bc20bb0a07cee6823fedf7e11a77332&smart=true&width=1400&height=933",
@@ -244,11 +232,6 @@
   ],
   "feed_status": [
     {
-      "source": "Bank of Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
@@ -259,19 +242,24 @@
       "kept": 3
     },
     {
+      "source": "Bank of Canada",
+      "fetched": 20,
+      "kept": 3
+    },
+    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 1
-    },
-    {
       "source": "CP24",
       "fetched": 200,
       "kept": 3
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 24,
+      "kept": 1
     },
     {
       "source": "ISED",
