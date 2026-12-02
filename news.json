@@ -1,18 +1,8 @@
 {
-  "generated_at": "Dec 2, 2026, 10:29 AM ET",
+  "generated_at": "Dec 2, 2026, 10:33 AM ET",
   "date_key": "2026-12-02",
-  "updated_ts": 1796225396256,
+  "updated_ts": 1796225638974,
   "articles": [
-    {
-      "title": "CNBC CFO Summit live updates: 'AI czar' Jay Clayton speaks on Warren Buffet, Jensen Huang",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
-      "snippet": "Follow the CNBC CFO Council Summit as business leaders and lawmakers discuss AI, jobs, regulation, the national debt and the 2027 economic outlook.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108557646-1795458071771-gettyimages-2305212170-AA_18112026_3052810.jpeg?v=1795472368&w=1920&h=1080",
-      "time": "Dec 2, 10:20 AM",
-      "coverage": 4,
-      "ts": 1796224832000
-    },
     {
       "title": "Warren Buffett Believed in People and Institutions, NYSE's Martin Says",
       "source": "Bloomberg",
@@ -56,6 +46,16 @@
       "ts": 1796224380000
     },
     {
+      "title": "Warren Buffett: 3 investing lessons I learned from covering the 'Oracle of Omaha'",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/02/warren-buffett-dead-investing-lessons.html",
+      "snippet": "The longtime chairman and CEO of Berkshire Hathaway was the one person whose wisdom our readers couldn't get enough of.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561975-17961675652026-12-01t232319z_919321280_rc2bzoanll73_rtrmadp_0_people-warren-buffett.jpeg?v=1796167605&w=1920&h=1080",
+      "time": "Dec 2, 9:23 AM",
+      "coverage": 5,
+      "ts": 1796221395000
+    },
+    {
       "title": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
@@ -76,16 +76,6 @@
       "ts": 1796214742000
     },
     {
-      "title": "Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4?mod=mw_rss_topstories",
-      "snippet": "The investment world is remembering the late, great Warren Buffett.",
-      "image": "https://images.mktw.net/im-51289472",
-      "time": "Dec 2, 7:21 AM",
-      "coverage": 5,
-      "ts": 1796214060000
-    },
-    {
       "title": "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha', dies at 96",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/world/video-warren-buffett-berkshire-hathaways-oracle-of-omaha-dies-at-96/",
@@ -104,6 +94,16 @@
       "time": "Dec 2, 6:40 AM",
       "coverage": 5,
       "ts": 1796211600000
+    },
+    {
+      "title": "Berkshire Hathaway’s stock falls — why Buffett thought it would rise after his passing",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+      "snippet": "Buffett said once he thought the stock would rise after he passed, because investors would start speculating about a potential breakup of the company.",
+      "image": "https://images.mktw.net/im-97341072",
+      "time": "Dec 2, 10:22 AM",
+      "coverage": 4,
+      "ts": 1796224920000
     },
     {
       "title": "Wells Fargo lifts Amgen, cuts Gilead: Here’s why",
@@ -155,6 +155,25 @@
   ],
   "official": [
     {
+      "title": "Oral health in Canada: Latest findings indicate ongoing challenges for lower-income households and those without private dental insurance, 2022 to 2024",
+      "source": "Statistics Canada",
+      "url": "https://www.statcan.gc.ca/daily-quotidien/261202/dq261202a-eng.htm",
+      "snippet": "New analysis of the 2022 to 2024 Canadian Health Measures Survey provides a more detailed picture of oral health in Canada. The findings reveal important differences in oral health care access and in direct measures…",
+      "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261202/cg261202a001-eng.png",
+      "time": "Dec 2, 8:30 AM",
+      "ts": 1796218200000
+    },
+    {
+      "title": "Canadian Coroner and Medical Examiner Database, January 2006 to September 2026",
+      "source": "Statistics Canada",
+      "url": "https://www.statcan.gc.ca/daily-quotidien/261202/dq261202b-eng.htm",
+      "snippet": "Today, Statistics Canada is releasing new data from the Canadian Coroner and Medical Examiner Database (CCMED). The CCMED is a database developed at Statistics Canada in collaboration with the provincial and…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/TunneysPasture2022.jpg/330px-TunneysPasture2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 2, 8:30 AM",
+      "ts": 1796218200000
+    },
+    {
       "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
       "source": "U.S. SEC",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
@@ -183,26 +202,6 @@
       "fallback_image": true,
       "time": "Dec 1, 3:30 PM",
       "ts": 1796157011000
-    },
-    {
-      "title": "Canadian Health Survey on Children and Youth, 2025",
-      "source": "Statistics Canada",
-      "url": "https://www.statcan.gc.ca/daily-quotidien/261201/dq261201a-eng.htm",
-      "snippet": "Today, Statistics Canada is releasing new data from the 2025 Canadian Health Survey on Children and Youth (CHSCY). Additionally, updated health indicator estimates, for children and youth aged 1 to 17, are now available.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/TunneysPasture2022.jpg/330px-TunneysPasture2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 1, 8:30 AM",
-      "ts": 1796131800000
-    },
-    {
-      "title": "Gross domestic expenditures on research and development",
-      "source": "Statistics Canada",
-      "url": "https://www.statcan.gc.ca/daily-quotidien/261201/dq261201b-eng.htm",
-      "snippet": "Data on the gross domestic expenditures on research and development are now available for 2024 (final), 2025 (preliminary) and 2026 (intentions).",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/TunneysPasture2022.jpg/330px-TunneysPasture2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 1, 8:30 AM",
-      "ts": 1796131800000
     },
     {
       "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
@@ -236,10 +235,43 @@
   ],
   "ticker": [
     {
-      "time": "10:27 AM",
+      "time": "10:33 AM",
+      "title": "CNBC — Jensen Huang makes surprise appearance at Nvidia’s GTC DC after Capitol Hill visit",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+      "ts": 1796225583000,
+      "snippet": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561717-1796150045217-108561717-1796149942949-gettyimages-2307681480-wmr58342_djp3i2u4.jpeg?v=1796150073&w=1920&h=1080"
+    },
+    {
+      "time": "10:32 AM",
+      "title": "CNBC — CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
+      "url": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
+      "ts": 1796225562000,
+      "snippet": "Follow the CNBC CFO Council Summit as business leaders and lawmakers discuss AI, jobs, regulation, the national debt and the 2027 economic outlook.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108557646-1795458071771-gettyimages-2305212170-AA_18112026_3052810.jpeg?v=1795472368&w=1920&h=1080"
+    },
+    {
+      "time": "10:31 AM",
+      "title": "Bloomberg — Big Take: How All-Night US Stock Trading Will Change Global Markets",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/big-take-how-all-night-us-stock-trading-will-change-global-markets",
+      "ts": 1796225460000,
+      "snippet": "Twenty-three hour trading launches this coming Sunday on Nasdaq, NYSE Arca and other US exchanges. Traders in Asia are heralding the development. But US investors are wary, even though the move is likely to solidify…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "10:30 AM",
+      "title": "MarketWatch — Is it rude to ask people to give me cash — and only cash — this Christmas?",
+      "url": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
+      "ts": 1796225400000,
+      "snippet": "‘No one knows what I want more than me, and what I want depends on so many variables.’",
+      "image": "https://images.mktw.net/im-85613195"
+    },
+    {
+      "time": "10:29 AM",
       "title": "CNBC — Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
       "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
-      "ts": 1796225252000,
+      "ts": 1796225381000,
       "snippet": "Selling pressure resumed in key stocks related to the artificial intelligence trade after they kicked off December's trading on a winning note.",
       "image": "https://image.cnbcfm.com/api/v1/image/108556540-17951897842026-11-20t154510z_724308925_rc2proaof0e8_rtrmadp_0_usa-stocks.jpeg?v=1795189801&w=1920&h=1080"
     },
@@ -259,14 +291,6 @@
       "snippet": "Kenyan lawmakers instructed the government not to make payments to investors who were awarded deals to build high-voltage transmission lines until the projects are completed.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "10:22 AM",
-      "title": "MarketWatch — Berkshire Hathaway’s stock falls — why Buffett thought it would rise after his passing",
-      "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-      "ts": 1796224920000,
-      "snippet": "Buffett said once he thought the stock would rise after he passed, because investors would start speculating about a potential breakup of the company.",
-      "image": "https://images.mktw.net/im-97341072"
     },
     {
       "time": "10:19 AM",
@@ -304,27 +328,6 @@
       "ts": 1796224500000,
       "snippet": "“I’ve read that this strategy is not always as successful as it sounds.”",
       "image": "https://images.mktw.net/im-90868481"
-    },
-    {
-      "time": "10:14 AM",
-      "title": "Investing.com — Why is Netflix stock sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-netflix-stock-sliding-today-93CH-5061989",
-      "ts": 1796224496000,
-      "image": "https://content-media.investing.com/news/LYNXMPED1P0OE_M.jpg"
-    },
-    {
-      "time": "10:14 AM",
-      "title": "Investing.com — Why is Cerence stock rallying today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-cerence-stock-rallying-today-93CH-5061988",
-      "ts": 1796224473000,
-      "image": "https://content-media.investing.com/news/LYNXNPEC0D0AP_M.jpg"
-    },
-    {
-      "time": "10:14 AM",
-      "title": "Investing.com — Why is Neptune Insurance stock sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-neptune-insurance-stock-sliding-today-93CH-5061987",
-      "ts": 1796224469000,
-      "image": "https://content-media.investing.com/news/LYNXNPEC0K08U_M.jpg"
     }
   ]
 }
