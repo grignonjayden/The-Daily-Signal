@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 1, 2026, 9:33 PM ET",
+  "generated_at": "Dec 1, 2026, 9:36 PM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796178783876,
+  "updated_ts": 1796178983556,
   "articles": [
     {
       "title": "Warren Buffett, legendary investor who built Berkshire Hathaway, dies at 96",
@@ -238,11 +238,28 @@
   ],
   "ticker": [
     {
-      "time": "9:29 PM",
+      "time": "9:35 PM",
+      "title": "CNBC — S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
+      "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+      "ts": 1796178930000,
+      "snippet": "The three major averages rose in Tuesday's trading as stocks linked to artificial intelligence climbed to start the new month.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556540-17951897842026-11-20t154510z_724308925_rc2proaof0e8_rtrmadp_0_usa-stocks.jpeg?v=1795189801&w=1920&h=1080"
+    },
+    {
+      "time": "9:35 PM",
       "title": "CNBC — Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
       "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-      "ts": 1796178595000,
+      "ts": 1796178907000,
       "image": "https://image.cnbcfm.com/api/v1/image/108285632-1774986309800-cnbc_versant_share.png?v=1774986411&w=1920&h=1080"
+    },
+    {
+      "time": "9:32 PM",
+      "title": "Bloomberg — Record Foreign Buying of India Stocks Meets Unprecedented Domestic Selling",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/record-foreign-buying-of-india-stocks-meets-unprecedented-domestic-selling",
+      "ts": 1796178778000,
+      "snippet": "Equity mutual funds accounted for more than half the domestic selling.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "9:28 PM",
@@ -313,21 +330,6 @@
       "ts": 1796176800000,
       "snippet": "The AI rich skew younger, making them more likely to be single and without the traditional markers of adulthood.",
       "image": "https://images.wsj.net/im-48756842"
-    },
-    {
-      "time": "8:42 PM",
-      "title": "Investing.com — OpenAI eyes SB Energy data center for ’Jalapeno’ AI chips, The Information reports",
-      "url": "https://www.investing.com/news/stock-market-news/openai-eyes-sb-energy-data-center-for-jalapeno-ai-chips-the-information-reports-5060157",
-      "ts": 1796175755000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB103W_L.jpg"
-    },
-    {
-      "time": "8:36 PM",
-      "title": "CNBC — S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
-      "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
-      "ts": 1796175368000,
-      "snippet": "The three major averages rose in Tuesday's trading as stocks linked to artificial intelligence climbed to start the new month.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556540-17951897842026-11-20t154510z_724308925_rc2proaof0e8_rtrmadp_0_usa-stocks.jpeg?v=1795189801&w=1920&h=1080"
     }
   ]
 }
