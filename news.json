@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 1, 2026, 11:12 PM ET",
+  "generated_at": "Dec 1, 2026, 11:15 PM ET",
   "date_key": "2026-12-01",
-  "updated_ts": 1796184720679,
+  "updated_ts": 1796184921508,
   "articles": [
+    {
+      "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
+      "snippet": "Berkshire has accumulated paper gains of nearly 130%, excluding dividends, from its investments in five Japanese trading houses.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108140490-1746283733049-BUFFETT_3.jpg?v=1747341825&w=1920&h=1080",
+      "time": "Dec 1, 11:13 PM",
+      "coverage": 6,
+      "ts": 1796184835000
+    },
     {
       "title": "Tributes pour in for Warren Buffett after legendary investor dies",
       "source": "Investing.com",
@@ -32,16 +42,6 @@
       "time": "Dec 1, 8:10 PM",
       "coverage": 6,
       "ts": 1796173827000
-    },
-    {
-      "title": "Warren Buffett was the best investor in history. He taught us all the wonders of the stock market",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-jim-cramer-tribute.html",
-      "snippet": "Warren Buffett taught generations how to follow \"your dreams to great wealth through the stock market,\" CNBC's Jim Cramer wrote Tuesday.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108140589-1746452074826-108140589-17462990522025-05-03t185121z_880885241_rc2iaeab02cu_rtrmadp_0_berkshire-buffett.jpg?v=1754407778&w=1920&h=1080",
-      "time": "Dec 1, 8:08 PM",
-      "coverage": 6,
-      "ts": 1796173682000
     },
     {
       "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
@@ -238,6 +238,22 @@
   ],
   "ticker": [
     {
+      "time": "11:12 PM",
+      "title": "CNBC — Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "ts": 1796184762000,
+      "snippet": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561717-1796150045217-108561717-1796149942949-gettyimages-2307681480-wmr58342_djp3i2u4.jpeg?v=1796150073&w=1920&h=1080"
+    },
+    {
+      "time": "11:11 PM",
+      "title": "WSJ Markets — Yen’s Weakness Past 160 Fuels Intervention, Rate-Hike Bets",
+      "url": "https://www.wsj.com/finance/currencies/yens-weakness-past-160-fuels-intervention-rate-hike-bets-23aaa925?mod=rss_markets_main",
+      "ts": 1796184660000,
+      "snippet": "Markets are back on yen-intervention alert after the currency weakened to four-month lows against the dollar, approaching levels seen as a line in the sand for Japanese authorities.",
+      "image": "https://images.wsj.net/im-48969544"
+    },
+    {
       "time": "10:48 PM",
       "title": "Investing.com — Buffett’s big bet on Japan trading companies helped launch world-beating Nikkei rally",
       "url": "https://www.investing.com/news/stock-market-news/buffetts-big-bet-on-japan-trading-companies-helped-launch-worldbeating-nikkei-rally-5060168",
@@ -315,24 +331,6 @@
       "ts": 1796180400000,
       "snippet": "Both exchanges are launching their own plans to offer investors digital tokens that represent traditional shares.",
       "image": "https://images.wsj.net/im-61517124"
-    },
-    {
-      "time": "9:56 PM",
-      "title": "Bloomberg — China Bond Yields Resume Grind Lower on Weak Data, Rate-Cut Hope",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/china-bond-yields-resume-grind-lower-on-weak-data-rate-cut-hope",
-      "ts": 1796180187000,
-      "snippet": "Chinese government bonds are recovering from a selloff last month, sending yields back to record lows as investors refocus on a struggling economy and signs of a more accommodative monetary policy.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "9:54 PM",
-      "title": "Bloomberg — Warren Buffet's Japan Investment Legacy",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffet-s-japan-investment-legacy-video",
-      "ts": 1796180089000,
-      "snippet": "In Japan, Warren Buffet's multibillion-dollar bet on the country's five major trading houses became one of his most closely watched investments abroad. Bloomberg's Alice French reflects on how the famed investor…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
