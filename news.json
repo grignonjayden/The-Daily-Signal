@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 2, 2026, 2:33 PM ET",
+  "generated_at": "Dec 2, 2026, 2:37 PM ET",
   "date_key": "2026-12-02",
-  "updated_ts": 1796240031034,
+  "updated_ts": 1796240232587,
   "articles": [
     {
       "title": "Jensen Huang attends Nvidia GTC conference, Fox Business reports",
@@ -238,6 +238,23 @@
   ],
   "ticker": [
     {
+      "time": "2:35 PM",
+      "title": "CNBC — Anthropic gives the encryption industry a scare. What investors need to know",
+      "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+      "ts": 1796240111000,
+      "snippet": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556475-1795186492969-gettyimages-2305372283-AFP_D8394NG.jpeg?v=1795186549&w=1920&h=1080"
+    },
+    {
+      "time": "2:31 PM",
+      "title": "Bloomberg — Nasdaq CEO: What Investors Can Expect From 24-Hour Trading",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/nasdaq-what-investors-can-expect-from-24-hour-trading-video",
+      "ts": 1796239902000,
+      "snippet": "The era of 24-hour trading is rapidly approaching. Adena Friedman, Nasdaq’s CEO, talked to Bloomberg’s Dani Burger what that might look like and what investors can expect (Source: Bloomberg)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "2:30 PM",
       "title": "MarketWatch — I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
       "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
@@ -252,14 +269,6 @@
       "ts": 1796239796000,
       "snippet": "Jenny Van Leeuwen Harrington names three stocks she believes can weather market uncertainty.",
       "image": "https://image.cnbcfm.com/api/v1/image/108303155-1778088375924-gettyimages-2274260527-US_STOCKS.jpeg?v=1778088434&w=1920&h=1080"
-    },
-    {
-      "time": "2:24 PM",
-      "title": "CNBC — Anthropic gives the encryption industry a scare. What investors need to know",
-      "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
-      "ts": 1796239468000,
-      "snippet": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556475-1795186492969-gettyimages-2305372283-AFP_D8394NG.jpeg?v=1795186549&w=1920&h=1080"
     },
     {
       "time": "2:21 PM",
@@ -322,14 +331,6 @@
       "url": "https://www.investing.com/news/stock-market-news/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-inside-cabin-5060608",
       "ts": 1796239103000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB10MK_L.jpg"
-    },
-    {
-      "time": "2:18 PM",
-      "title": "MarketWatch — What Warren Buffett can teach families about estate planning",
-      "url": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
-      "ts": 1796239080000,
-      "snippet": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
-      "image": "https://images.mktw.net/im-23419945"
     }
   ]
 }
