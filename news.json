@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 3, 2026, 2:22 PM ET",
+  "generated_at": "Dec 3, 2026, 2:26 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796325762011,
+  "updated_ts": 1796325963802,
   "articles": [
+    {
+      "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+      "snippet": "Investors looked past concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080",
+      "time": "Dec 3, 2:24 PM",
+      "coverage": 6,
+      "ts": 1796325892000
+    },
     {
       "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
       "source": "CNBC",
@@ -12,16 +22,6 @@
       "time": "Dec 3, 2:19 PM",
       "coverage": 6,
       "ts": 1796325597000
-    },
-    {
-      "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-      "snippet": "Investors looked past concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080",
-      "time": "Dec 3, 2:17 PM",
-      "coverage": 6,
-      "ts": 1796325469000
     },
     {
       "title": "How to invest your retirement account like Warren Buffett",
@@ -236,6 +236,14 @@
   ],
   "ticker": [
     {
+      "time": "2:22 PM",
+      "title": "CNBC — Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+      "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
+      "ts": 1796325762000,
+      "snippet": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108098116-17387917892023-05-21t083157z_1189618985_rc2p11a5ypyh_rtrmadp_0_usa-bitcoin.jpeg?v=1796320848&w=1920&h=1080"
+    },
+    {
       "time": "2:20 PM",
       "title": "CNBC — Bitcoin drops 13% as quantum security worries grow",
       "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
@@ -320,14 +328,6 @@
       "ts": 1796324400000,
       "snippet": "Trillion-dollar companies and tech-stock tumult helped define markets so far in 2026. Let’s see how well you’ve kept up.",
       "image": "https://images.wsj.net/im-24771814"
-    },
-    {
-      "time": "1:55 PM",
-      "title": "WSJ Markets — Bitcoin Drops on NSA Encryption Warning",
-      "url": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main",
-      "ts": 1796324100000,
-      "snippet": "Bitcoin fell 12% to its lowest level in over two years after a government agency sounded the alarm on the underlying encryption technology behind the flagship cryptocurrency.",
-      "image": "https://images.wsj.net/im-73877597"
     }
   ]
 }
