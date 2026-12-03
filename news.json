@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 1:44 PM ET",
+  "generated_at": "Dec 3, 2026, 1:48 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796323493147,
+  "updated_ts": 1796323696284,
   "articles": [
     {
       "title": "Jensen Huang testimony live updates: Nvidia CEO’s Senate grilling on China, affair ends",
@@ -12,6 +12,16 @@
       "time": "Dec 3, 1:28 PM",
       "coverage": 6,
       "ts": 1796322491000
+    },
+    {
+      "title": "Huang in public Senate hearing says computers with Nvidia chips were smuggled",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-slip-ahead-of-huang-appearance-before-senate-committee-5064148",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/moved_LYNXNPEMAG1HA_L.jpg",
+      "time": "Dec 3, 1:25 PM",
+      "coverage": 6,
+      "ts": 1796322314000
     },
     {
       "title": "S&P 500 reverses high, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
@@ -94,16 +104,6 @@
       "time": "Dec 3, 7:43 AM",
       "coverage": 6,
       "ts": 1796301780000
-    },
-    {
-      "title": "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-as-soon-as-possible-5063298",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB20CF_L.jpg",
-      "time": "Dec 3, 12:48 PM",
-      "coverage": 4,
-      "ts": 1796320137000
     },
     {
       "title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
@@ -236,12 +236,35 @@
   ],
   "ticker": [
     {
+      "time": "1:44 PM",
+      "title": "WSJ Markets — Comex Gold Settles 2.52% Higher at $3743.80",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-stays-under-pressure-from-firm-dollar-higher-oil-f236f27c?mod=rss_markets_main",
+      "ts": 1796323440000,
+      "snippet": "Gold settled 2.5% higher and silver rose 3.8%, with both metals up for a second-consecutive session.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "1:33 PM",
       "title": "CNBC — Billionaire family offices bet on robotics startups outside the U.S.",
       "url": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
       "ts": 1796322803000,
       "snippet": "Despite a Wall Street slump, the maker of a glove-wearing robot raised $500 million from three billionaire family offices.",
       "image": "https://image.cnbcfm.com/api/v1/image/108562510-1796224305957-gettyimages-2306005567-20261014-a7401226.jpeg?v=1796224313&w=1920&h=1080"
+    },
+    {
+      "time": "1:32 PM",
+      "title": "Investing.com — Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
+      "url": "https://www.investing.com/news/stock-market-news/hunterbrook-and-bear-cave-allege-softbank-props-up-arm-amid-ai-debt-strain-5065219",
+      "ts": 1796322766000,
+      "image": "https://content-media.investing.com/news/ARMSoftbank_800x533_L_1644305527.jpg"
+    },
+    {
+      "time": "1:30 PM",
+      "title": "Investing.com — Lawsuit seeks $31 billion in refunds from US for expired global tariffs",
+      "url": "https://www.investing.com/news/stock-market-news/lawsuit-seeks-31-billion-in-refunds-from-us-for-expired-global-tariffs-5065209",
+      "ts": 1796322618000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB21TR_L.jpg"
     },
     {
       "time": "1:26 PM",
@@ -307,28 +330,6 @@
       "ts": 1796321051000,
       "snippet": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone.",
       "image": "https://image.cnbcfm.com/api/v1/image/108098116-17387917892023-05-21t083157z_1189618985_rc2p11a5ypyh_rtrmadp_0_usa-bitcoin.jpeg?v=1796320848&w=1920&h=1080"
-    },
-    {
-      "time": "1:03 PM",
-      "title": "Investing.com — TD Cowen names a best idea in biotech for 2027 on cancer drug potential",
-      "url": "https://www.investing.com/news/stock-market-news/td-cowen-names-a-best-idea-in-biotech-for-2027-on-cancer-drug-potential-5065191",
-      "ts": 1796321008000,
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEM72155_L.jpg"
-    },
-    {
-      "time": "1:01 PM",
-      "title": "CNBC — Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-      "ts": 1796320891000,
-      "snippet": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108563033-1796253531135-gettyimages-2149356945-ChineseTodayCHINA-JILIN-CHANGCHUN-SATELLITE-OPTICAL_DEVICE-RD_CN.jpeg?v=1796253630&w=1920&h=1080"
-    },
-    {
-      "time": "1:01 PM",
-      "title": "Investing.com — NHTSA opens defect petition into more than 261,000 Jeep SUVs over electric brake booster failure",
-      "url": "https://www.investing.com/news/stock-market-news/nhtsa-opens-defect-petition-into-over-261000-jeep-vehicles-over-electric-brake-booster-failure-5063855",
-      "ts": 1796320876000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB20W7_L.jpg"
     }
   ]
 }
