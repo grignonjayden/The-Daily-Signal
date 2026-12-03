@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 5:06 AM ET",
+  "generated_at": "Dec 3, 2026, 5:10 AM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796292417666,
+  "updated_ts": 1796292618393,
   "articles": [
     {
       "title": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
@@ -14,14 +14,14 @@
       "ts": 1796272560000
     },
     {
-      "title": "What Warren Buffett can teach families about estate planning",
+      "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
-      "snippet": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
-      "image": "https://images.mktw.net/im-23419945",
-      "time": "Dec 2, 7:24 PM",
-      "coverage": 5,
-      "ts": 1796257440000
+      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+      "snippet": "Anthropic, Microsoft and OpenAI among those saying organizations must beef up security now",
+      "image": "https://images.mktw.net/im-20749866",
+      "time": "Dec 3, 4:31 AM",
+      "coverage": 4,
+      "ts": 1796290260000
     },
     {
       "title": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach",
@@ -114,14 +114,14 @@
       "ts": 1796291300000
     },
     {
-      "title": "Snowflake surges 7% on strong revenue beat, raised guidance",
+      "title": "’Do not ignore this’ — Big Tech warns world to adopt advanced encryption as AI advances",
       "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/snowflake-surges-8-on-strong-revenue-beat-raised-guidance-5062554",
+      "url": "https://www.investing.com/news/stock-market-news/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-as-soon-as-possible-5063298",
       "snippet": "",
-      "image": "https://content-media.investing.com/news/Snowflake_800x533_L_1600330294.jpg",
-      "time": "Dec 3, 4:54 AM",
-      "coverage": 2,
-      "ts": 1796291650000
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB20CF_L.jpg",
+      "time": "Dec 3, 4:36 AM",
+      "coverage": 3,
+      "ts": 1796290598000
     },
     {
       "title": "Dollar Hedging Costs Hit Eight-Month High as US Data, Fed Loom",
@@ -237,6 +237,23 @@
   ],
   "ticker": [
     {
+      "time": "5:05 AM",
+      "title": "WSJ Markets — Dollar to Stay Strong Through First Quarter of 2027, Weaken Thereafter",
+      "url": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03?mod=rss_markets_main",
+      "ts": 1796292300000,
+      "snippet": "The DXY dollar index stayed elevated after earlier hitting a 21-month high. BNP Paribas said the greenback was expected to maintain its strength through the first quarter of 2027.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "5:03 AM",
+      "title": "WSJ Markets — Stock Market Today: Stock Futures Edge Lower as AI Rally Pauses",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
+      "ts": 1796292205000,
+      "snippet": "Investors await Nvidia CEO testimony, tomorrow's jobs report for clues on where AI trade goes from here",
+      "image": "https://images.wsj.net/im-925351"
+    },
+    {
       "time": "5:03 AM",
       "title": "WSJ Markets — Bitcoin Sinks to Two-Year Low as Cryptography Fears Grow",
       "url": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main",
@@ -254,6 +271,14 @@
     },
     {
       "time": "5:00 AM",
+      "title": "CNBC — 'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "ts": 1796292054000,
+      "snippet": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556053-1795128045103-gettyimages-2305372223-AFP_D8394NH.jpeg?v=1795128098&w=1920&h=1080"
+    },
+    {
+      "time": "5:00 AM",
       "title": "Globe and Mail — Breaking up with diesel is hard to do, the Yukon’s latest power project shows",
       "url": "https://www.theglobeandmail.com/business/article-whitehorse-power-centres-yukon-energy-diesel/",
       "ts": 1796292000000,
@@ -267,6 +292,13 @@
       "ts": 1796291940000,
       "snippet": "Tech traders largely sat on their hands ahead of Huang’s hotly anticipated public testimony, as Nasdaq futures traded flat and other major indexes weakened.",
       "image": "https://images.wsj.net/im-98554493"
+    },
+    {
+      "time": "4:54 AM",
+      "title": "Investing.com — Snowflake surges 7% on strong revenue beat, raised guidance",
+      "url": "https://www.investing.com/news/stock-market-news/snowflake-surges-8-on-strong-revenue-beat-raised-guidance-5062554",
+      "ts": 1796291650000,
+      "image": "https://content-media.investing.com/news/Snowflake_800x533_L_1600330294.jpg"
     },
     {
       "time": "4:53 AM",
@@ -299,36 +331,6 @@
       "ts": 1796291272000,
       "snippet": "November's highly anticipated jobs report is due on Friday.",
       "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080"
-    },
-    {
-      "time": "4:47 AM",
-      "title": "WSJ Markets — AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
-      "url": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=rss_markets_main",
-      "ts": 1796291220000,
-      "snippet": "Prominent figures in crypto and cybersecurity worry that AI-fueled discoveries could undermine encryption tools used by digital currencies.",
-      "image": "https://images.wsj.net/im-40669279"
-    },
-    {
-      "time": "4:36 AM",
-      "title": "Investing.com — ’Do not ignore this’ — Big Tech warns world to adopt advanced encryption as AI advances",
-      "url": "https://www.investing.com/news/stock-market-news/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-as-soon-as-possible-5063298",
-      "ts": 1796290598000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB20CF_L.jpg"
-    },
-    {
-      "time": "4:35 AM",
-      "title": "Investing.com — Indonesia stocks lower at close of trade; IDX Composite Index down 0.44%",
-      "url": "https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-044-5063755",
-      "ts": 1796290503000,
-      "image": "https://content-media.investing.com/news/IndonesiaStockExchange_800x533_L_1743078273.jpg"
-    },
-    {
-      "time": "4:31 AM",
-      "title": "MarketWatch — Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
-      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
-      "ts": 1796290260000,
-      "snippet": "Anthropic, Microsoft and OpenAI among those saying organizations must beef up security now",
-      "image": "https://images.mktw.net/im-20749866"
     }
   ]
 }
