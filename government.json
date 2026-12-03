@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 3, 2026, 3:55 PM ET",
+  "generated_at": "Dec 3, 2026, 4:29 PM ET",
   "date_key": "2026-12-03",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -12,13 +12,13 @@
       "analysis": false,
       "sector": "General",
       "time": "Dec 3",
-      "date": "2026-12-03T21:56:13.000Z",
+      "date": "2026-12-04T01:09:53.000Z",
       "group": "sector"
     },
     {
       "title": "Carney's key major projects bill passes House despite heavy criticism",
       "url": "https://www.cbc.ca/news/politics/final-vote-major-projects-bill-house-9.7446931?cmp=rss",
-      "image": "https://i.cbc.ca/ais/fec0b130-23b6-4815-9650-8496627f6601,1796327174049/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C123%2C3720%2C2092%29%3B",
+      "image": "https://i.cbc.ca/ais/08f77fcd-d30b-4f3d-8de6-9eadd3db3a49,1796332555591/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C594%2C7214%2C4057%29%3B",
       "source": "CBC News",
       "badge": "CBC",
       "analysis": false,
@@ -232,7 +232,7 @@
   ],
   "feed_status": [
     {
-      "source": "Bank of Canada",
+      "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
     },
@@ -242,7 +242,7 @@
       "kept": 4
     },
     {
-      "source": "Finance Canada",
+      "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
     },
@@ -262,14 +262,14 @@
       "kept": 3
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
-    },
-    {
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
     }
   ]
 }
