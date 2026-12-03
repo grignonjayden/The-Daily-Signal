@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 1:55 PM ET",
+  "generated_at": "Dec 3, 2026, 1:58 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796324103628,
+  "updated_ts": 1796324316846,
   "articles": [
     {
       "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
@@ -9,9 +9,9 @@
       "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
       "snippet": "Investors looked past concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
       "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080",
-      "time": "Dec 3, 1:54 PM",
+      "time": "Dec 3, 1:56 PM",
       "coverage": 6,
-      "ts": 1796324055000
+      "ts": 1796324198000
     },
     {
       "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
@@ -19,9 +19,19 @@
       "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
       "snippet": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
       "image": "https://image.cnbcfm.com/api/v1/image/108563485-1796308585703-108563485-17963085022026-12-03t143309z_804398041_rc2e0pau240i_rtrmadp_0_nvidia-ceo-congress.jpg?v=1796308592&w=1920&h=1080",
+      "time": "Dec 3, 1:55 PM",
+      "coverage": 6,
+      "ts": 1796324151000
+    },
+    {
+      "title": "How to invest your retirement account like Warren Buffett",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
+      "snippet": "These three principles don’t have much to do with stock picking or market timing.",
+      "image": "https://images.mktw.net/im-80904107",
       "time": "Dec 3, 1:54 PM",
       "coverage": 6,
-      "ts": 1796324049000
+      "ts": 1796324040000
     },
     {
       "title": "Huang in public Senate hearing says computers with Nvidia chips were smuggled",
@@ -134,16 +144,6 @@
       "time": "Dec 2, 2:18 PM",
       "coverage": 6,
       "ts": 1796239103000
-    },
-    {
-      "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-      "snippet": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-      "image": "https://images.mktw.net/im-47129320",
-      "time": "Dec 3, 12:15 PM",
-      "coverage": 3,
-      "ts": 1796318100000
     }
   ],
   "outlets": [
@@ -236,6 +236,14 @@
   ],
   "ticker": [
     {
+      "time": "1:55 PM",
+      "title": "WSJ Markets — Bitcoin Drops on NSA Encryption Warning",
+      "url": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main",
+      "ts": 1796324100000,
+      "snippet": "Bitcoin fell 12% to its lowest level in over two years after a government agency sounded the alarm on the underlying encryption technology behind the flagship cryptocurrency.",
+      "image": "https://images.wsj.net/im-73877597"
+    },
+    {
       "time": "1:44 PM",
       "title": "WSJ Markets — Comex Gold Settles 2.52% Higher at $3743.80",
       "url": "https://www.wsj.com/finance/commodities-futures/gold-stays-under-pressure-from-firm-dollar-higher-oil-f236f27c?mod=rss_markets_main",
@@ -323,14 +331,6 @@
       "ts": 1796321239000,
       "snippet": "Any deal that leads to industry consolidation could necessitate divesting assets",
       "image": "https://www.theglobeandmail.com/resizer/v2/5MIBVU3WFBDW3EVQP3HQPYEVOM.JPG?auth=346b7b1f7da2f0ccf1e1af9fed0d43fee9d4ec58163133f15496ace048b3430a&smart=true&width=3936&height=2632"
-    },
-    {
-      "time": "1:06 PM",
-      "title": "CNBC — IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
-      "url": "https://www.cnbc.com/2026/12/03/ibm-shares-are-up-on-the-encryption-fears-why-big-blue-could-be-a-winner-here.html",
-      "ts": 1796321199000,
-      "snippet": "IBM's security software, enterprise ties and quantum investments could position it to benefit as post-quantum cryptography adoption accelerates.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108437537-1792505935354-gettyimages-2285488530-US_STOCKS.jpeg?v=1792505956&w=1920&h=1080"
     }
   ]
 }
