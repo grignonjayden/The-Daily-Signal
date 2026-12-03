@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 6:46 PM ET",
+  "generated_at": "Dec 3, 2026, 6:50 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796341607031,
+  "updated_ts": 1796341809594,
   "articles": [
     {
       "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
@@ -116,6 +116,16 @@
       "ts": 1796340259000
     },
     {
+      "title": "DoorDash says AI-powered attack exposed user contact information",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/doordash-says-aipowered-attack-exposed-user-contact-information-5065782",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB226Y_L.jpg",
+      "time": "Dec 3, 6:12 PM",
+      "coverage": 2,
+      "ts": 1796339542000
+    },
+    {
       "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
@@ -124,16 +134,6 @@
       "time": "Dec 3, 6:00 PM",
       "coverage": 2,
       "ts": 1796338800000
-    },
-    {
-      "title": "Why is Veeva Systems stock sliding today?",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-veeva-systems-stock-sliding-today-93CH-5065750",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXNPEC0Q0MJ_M.jpg",
-      "time": "Dec 3, 5:54 PM",
-      "coverage": 2,
-      "ts": 1796338481000
     },
     {
       "title": "The advice Warren Buffett left shareholders in his final letter",
@@ -236,6 +236,31 @@
   ],
   "ticker": [
     {
+      "time": "6:47 PM",
+      "title": "CNBC — AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "ts": 1796341676000,
+      "snippet": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+      "image": "https://image.cnbcfm.com/api/v1/image/108214040-1760962317394-gettyimages-2237193977-BIZ-CPT-QUANTUM-COMPUTER-OHARE-TB.jpeg?v=1776184347&w=1920&h=1080"
+    },
+    {
+      "time": "6:47 PM",
+      "title": "WSJ Markets — Gold Drops Amid Interest-Rate Headwinds",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
+      "ts": 1796341620000,
+      "snippet": "Gold edged lower in Asian trade. The yellow metal could be facing headwinds from rising interest rates while also being caught up in the recent liquidity-driven sell off, said Neuberger.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "6:43 PM",
+      "title": "Globe and Mail — DoorDash says AI-powered attack exposed user contact information",
+      "url": "https://www.theglobeandmail.com/business/article-doordash-says-ai-powered-attack-exposed-user-contact-information/",
+      "ts": 1796341408000,
+      "snippet": "No full bank account information, payment card details or passwords were compromised, food delivery firm says",
+      "image": "https://www.theglobeandmail.com/resizer/v2/EQQFDWIDTZCE3DTMB7V7L5WKUU.JPG?auth=9c68a4a68aecdf5c4bea243bef6b5efa6c93fd0e9bd54c07ac23126257dec556&smart=true&width=3000&height=2000"
+    },
+    {
       "time": "6:31 PM",
       "title": "Investing.com — DoorDash-Instacart deal violates antitrust laws, lawmakers say- Reuters",
       "url": "https://www.investing.com/news/stock-market-news/doordashinstacart-deal-violates-antitrust-laws-lawmakers-say-reuters-5065814",
@@ -257,13 +282,6 @@
       "ts": 1796339700000,
       "snippet": "“She had unmonitored access to their entire estate but denied taking anything.”",
       "image": "https://images.mktw.net/im-88187690"
-    },
-    {
-      "time": "6:12 PM",
-      "title": "Investing.com — DoorDash says AI-powered attack exposed user contact information",
-      "url": "https://www.investing.com/news/stock-market-news/doordash-says-aipowered-attack-exposed-user-contact-information-5065782",
-      "ts": 1796339542000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB226Y_L.jpg"
     },
     {
       "time": "6:07 PM",
@@ -292,6 +310,13 @@
     },
     {
       "time": "5:54 PM",
+      "title": "Investing.com — Why is Veeva Systems stock sliding today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-veeva-systems-stock-sliding-today-93CH-5065750",
+      "ts": 1796338481000,
+      "image": "https://content-media.investing.com/news/LYNXNPEC0Q0MJ_M.jpg"
+    },
+    {
+      "time": "5:54 PM",
       "title": "Investing.com — Why is SentinelOne stock surging today?",
       "url": "https://www.investing.com/news/stock-market-news/why-is-sentinelone-stock-surging-today-93CH-5065748",
       "ts": 1796338451000,
@@ -303,29 +328,6 @@
       "url": "https://www.investing.com/news/stock-market-news/why-is-pagerduty-stock-surging-today-93CH-5065747",
       "ts": 1796338443000,
       "image": "https://content-media.investing.com/news/LYNXNPEC0E0NI_M.jpg"
-    },
-    {
-      "time": "5:53 PM",
-      "title": "Investing.com — Why is Guidewire Software stock tumbling today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-guidewire-software-stock-tumbling-today-93CH-5065746",
-      "ts": 1796338434000,
-      "image": "https://content-media.investing.com/news/LYNXNPEC0K08U_M.jpg"
-    },
-    {
-      "time": "5:50 PM",
-      "title": "CNBC — Trump says he received phone call from Warsh ahead of Fed meeting",
-      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "ts": 1796338201000,
-      "snippet": "Trump said the pair discussed the economy and the labor market.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108322707-1781633947699-gettyimages-2277156886-WARSH_SWEAR_IN.jpeg?v=1781633968&w=1920&h=1080"
-    },
-    {
-      "time": "5:49 PM",
-      "title": "CNBC — Stocks making the biggest moves Thursday: SentinelOne, Guidewire, Veeva Systems, PagerDuty & more",
-      "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
-      "ts": 1796338193000,
-      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108313815-1780063604648-gettyimages-2268814319-AFP_A6HE867.jpeg?v=1780063638&w=1920&h=1080"
     }
   ]
 }
