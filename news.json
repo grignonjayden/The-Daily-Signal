@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 3, 2026, 4:22 PM ET",
+  "generated_at": "Dec 3, 2026, 4:25 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796332939725,
+  "updated_ts": 1796333141592,
   "articles": [
+    {
+      "title": "Huang in public Senate hearing says computers with Nvidia chips were smuggled",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-slip-ahead-of-huang-appearance-before-senate-committee-5064148",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/moved_LYNXNPEMAG1HA_L.jpg",
+      "time": "Dec 3, 4:12 PM",
+      "coverage": 7,
+      "ts": 1796332345000
+    },
     {
       "title": "Nvidia CEO said he was not ’in love’ with Alice Huang during affair",
       "source": "Investing.com",
@@ -12,16 +22,6 @@
       "time": "Dec 3, 4:01 PM",
       "coverage": 7,
       "ts": 1796331690000
-    },
-    {
-      "title": "Nvidia’s policy overhang shifts shape after Huang’s congressional testimony",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/nvidias-policy-overhang-shifts-shape-after-huangs-congressional-testimony-93CH-5065353",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/moved_LYNXNPEK1J0CD_L.jpg",
-      "time": "Dec 3, 3:38 PM",
-      "coverage": 7,
-      "ts": 1796330301000
     },
     {
       "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
@@ -105,14 +105,14 @@
       "ts": 1796328293000
     },
     {
-      "title": "Bitcoin Drops on NSA Encryption Warning",
+      "title": "U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto",
       "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main",
-      "snippet": "Bitcoin fell 12% to its lowest level in over two years after a government agency sounded the alarm on the underlying encryption technology behind the flagship cryptocurrency.",
-      "image": "https://images.wsj.net/im-73877597",
-      "time": "Dec 3, 1:55 PM",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=rss_markets_main",
+      "snippet": "U.S. stocks were mixed amid a selloff in crypto assets after warnings about risks to the encryption technology that secures digital currencies.",
+      "image": "https://images.wsj.net/im-98554493",
+      "time": "Dec 3, 2:34 PM",
       "coverage": 4,
-      "ts": 1796324100000
+      "ts": 1796326440000
     },
     {
       "title": "S&P 500 Erases Losses as Huang’s ‘Hurricane’ Testimony Continues",
@@ -236,12 +236,66 @@
   ],
   "ticker": [
     {
+      "time": "4:24 PM",
+      "title": "CNBC — Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
+      "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796333086000,
+      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108190507-1756156470006-gettyimages-2196389826-TFSPI_31012025-4158.jpeg?v=1796319145&w=1920&h=1080"
+    },
+    {
+      "time": "4:23 PM",
+      "title": "WSJ Markets — U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-after-nvidia-ceos-senate-testimony-e08c4470?mod=rss_markets_main",
+      "ts": 1796332980000,
+      "snippet": "U.S. stocks finished mixed in choppy trading as traders viewed Nvidia’s difficulty as its rivals’ opportunity, rotating out of the artificial-intelligence leader and into other chip makers.",
+      "image": "https://images.wsj.net/im-83523939"
+    },
+    {
+      "time": "4:20 PM",
+      "title": "Investing.com — Russia stocks higher at close of trade; MOEX Russia Index up 0.15%",
+      "url": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-015-5065460",
+      "ts": 1796332803000,
+      "image": "https://content-media.investing.com/news/LYNXNPEC602WR_M.jpg"
+    },
+    {
+      "time": "4:19 PM",
+      "title": "Bloomberg — Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/argentina-s-pampa-energia-nears-deal-for-2-7-billion-fertilizer-plant",
+      "ts": 1796332784000,
+      "snippet": "Pampa Energia SA is on the cusp of securing financing for Argentina’s first large-scale urea fertilizer plant in 25 years, according to people familiar with the matter.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "4:19 PM",
       "title": "CNBC — Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares",
       "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
       "ts": 1796332755000,
       "snippet": "Investors looked past concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
       "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080"
+    },
+    {
+      "time": "4:13 PM",
+      "title": "CNBC — Trump says he received phone call from Warsh ahead of Fed meeting",
+      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "ts": 1796332429000,
+      "snippet": "Trump said the pair discussed the economy and the labor market.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108322707-1781633947699-gettyimages-2277156886-WARSH_SWEAR_IN.jpeg?v=1781633968&w=1920&h=1080"
+    },
+    {
+      "time": "4:12 PM",
+      "title": "Investing.com — Ulta Beauty stock rises 2% as earnings and revenue top estimates",
+      "url": "https://www.investing.com/news/stock-market-news/ulta-beauty-stock-rises-2-as-earnings-and-revenue-top-estimates-5065411",
+      "ts": 1796332344000,
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM721MT_L.jpg"
+    },
+    {
+      "time": "4:11 PM",
+      "title": "Investing.com — Wall Street ends mixed amid crypto rout, Nasdaq shrugs off Huang’s Senate grilling",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5062959",
+      "ts": 1796332264000,
+      "image": "https://content-media.investing.com/news/LYNXMPEM3K18K_1200_L.jpg"
     },
     {
       "time": "4:09 PM",
@@ -260,77 +314,19 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080"
     },
     {
+      "time": "4:06 PM",
+      "title": "Investing.com — DoorDash-Instacart deal appears illegal, top Senate Democrats tell DOJ",
+      "url": "https://www.investing.com/news/stock-market-news/doordashinstacart-deal-appears-illegal-top-senate-democrats-tell-doj-5065369",
+      "ts": 1796332013000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB221U_L.jpg"
+    },
+    {
       "time": "4:03 PM",
       "title": "CNBC — Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
       "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
       "ts": 1796331804000,
       "snippet": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
       "image": "https://image.cnbcfm.com/api/v1/image/108563830-1796328759171-Sankaet-Pathak-Phantom-MKII-02.jpg?v=1796328777&w=1920&h=1080"
-    },
-    {
-      "time": "4:02 PM",
-      "title": "Globe and Mail — Canada's China dilemma | Talking Heads with Andrew Coyne",
-      "url": "https://www.theglobeandmail.com/canada/video-canadas-china-dilemma-talking-heads-with-andrew-coyne/",
-      "ts": 1796331774000,
-      "snippet": "Reducing Canada’s economic dependence on the United States could mean deepening its ties with China. But how can Canada diversify its trade relationships without exchanging one vulnerability for another? In the…",
-      "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-03-2026%2Ft_88ad2eb706f24bcfbbccb7d8c7d78ad6_name_file_1080x1920_5400_.jpg?auth=54fabd3e48f00a42b89d6d63cb23755c9418d5c6249ba962805caf1899932a8b&smart=true&width=1080&height=1920"
-    },
-    {
-      "time": "4:02 PM",
-      "title": "WSJ Markets — Natural Gas Gains 3% After Storage Report",
-      "url": "https://www.wsj.com/finance/commodities-futures/natural-gas-lower-on-mild-december-weather-outlook-dcd12bc4?mod=rss_markets_main",
-      "ts": 1796331720000,
-      "snippet": "Natural gas futures climbed amid evidence of steady supply and demand despite the milder weather forecasts for much of the Midwest and Northeast U.S.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "4:01 PM",
-      "title": "Investing.com — DoorDash-Instacart deal appears illegal, top Senate Democrats tell DOJ",
-      "url": "https://www.investing.com/news/stock-market-news/doordashinstacart-deal-appears-illegal-top-senate-democrats-tell-doj-5065369",
-      "ts": 1796331660000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB221U_L.jpg"
-    },
-    {
-      "time": "4:00 PM",
-      "title": "Globe and Mail — B.C. wildfires caused $540-million in insured losses, data show",
-      "url": "https://www.theglobeandmail.com/canada/article-bc-wildfires-damage-losses-weather/",
-      "ts": 1796331645000,
-      "snippet": "There were 1,482 wildfires this season, burning nearly 4,800 square kilometres, BC Wildfire Service says",
-      "image": "https://www.theglobeandmail.com/resizer/v2/OGJUHOUG4VARRDD3A2WWLUWMFY.jpg?auth=b7183ebb394753c175723afa4f5bc540081393f87e65fc240aff8a45864fb8c3&smart=true&width=6500&height=4333"
-    },
-    {
-      "time": "4:00 PM",
-      "title": "WSJ Markets — Wealthfront Aims to Make a Popular Tax-Saving Trade More Mainstream",
-      "url": "https://www.wsj.com/finance/investing/wealthfront-aims-to-make-a-popular-tax-saving-trade-more-mainstream-58b0b4e9?mod=rss_markets_main",
-      "ts": 1796331600000,
-      "snippet": "The tax-aware long-short strategy has grown into a nearly $200 billion industry as investors try to harvest stock-market gains without all the taxes",
-      "image": "https://images.wsj.net/im-92790382"
-    },
-    {
-      "time": "4:00 PM",
-      "title": "Bloomberg — Japanese Households Snap Up Government Bonds as Yields Rise",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-households-snap-up-government-bonds-as-yields-rise",
-      "ts": 1796331600000,
-      "snippet": "For years, Japanese savers had little reason to buy government bonds. Now, with yields near their highest in a generation, households are piling in.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "3:59 PM",
-      "title": "CNBC — Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-      "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-      "ts": 1796331581000,
-      "snippet": "The Bipartisan American Affordability and Jobs Act, or BAAJA, passed the Republican-controlled Congress with substantial support from Democratic lawmakers.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108528045-1793913495051-gettyimages-2303227251-AFP_D6KY833.jpeg?v=1793913625&w=1920&h=1080"
-    },
-    {
-      "time": "3:55 PM",
-      "title": "CNBC — Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
-      "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
-      "ts": 1796331347000,
-      "snippet": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108293845-1776683259489-gettyimages-2271539084-AA_19042026_2746088.jpeg?v=1796330595&w=1920&h=1080"
     }
   ]
 }
