@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 3, 2026, 11:55 AM ET",
+  "generated_at": "Dec 3, 2026, 12:29 PM ET",
   "date_key": "2026-12-03",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -112,30 +112,6 @@
       "group": "sector"
     },
     {
-      "title": "Government of Canada boosts AI innovation from Canadian SMEs with $700 million expansion of the AI Compute Access Fund",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
-      "image": "",
-      "source": "ISED",
-      "badge": "ISED",
-      "analysis": false,
-      "sector": "AI & tech",
-      "time": "Nov 26",
-      "date": "2026-11-26T16:57:42.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Poilievre says tax code is holding back Canadian economic growth",
-      "url": "https://www.cp24.com/politics/2026/12/02/conservatives-push-for-reform-of-canadas-overly-complex-tax-code/",
-      "image": "https://www.cp24.com/resizer/v2/LNPANTBYOG3YLMJX4HZ5CS5JPM.jpg?auth=5bc7cbfee6cc375b6e47159fffec33df84546d6393d343dedd6b10f4ff574ace&smart=true&width=1400&height=941",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Dec 2",
-      "date": "2026-12-03T01:45:49.000Z",
-      "group": "policy"
-    },
-    {
       "title": "The Bank of Canada Gets Back to Anti-Inflation Basics",
       "url": "https://cdhowe.org/publication/the-bank-of-canada-gets-back-to-anti-inflation-basics/",
       "image": "https://cdhowe.org/wp-content/uploads/2026/12/Op-Ed-Template-6-2.png",
@@ -194,6 +170,18 @@
       "time": "Nov 26",
       "date": "2026-11-26T16:29:55.000Z",
       "group": "policy"
+    },
+    {
+      "title": "Bank of Canada announces 2026-27 scholarship recipients",
+      "url": "https://www.bankofcanada.ca/2026/11/bank-of-canada-announces-2026-27-scholarship-recipients/",
+      "image": "https://www.bankofcanada.ca/wp-content/uploads/2018/05/4.jpg",
+      "source": "Bank of Canada",
+      "badge": "BoC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Nov 26",
+      "date": "2026-11-26T10:00:15.000Z",
+      "group": "policy"
     }
   ],
   "sources": [
@@ -247,14 +235,14 @@
       "kept": 3
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
     },
     {
       "source": "ISED",
