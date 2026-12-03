@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 12:25 AM ET",
+  "generated_at": "Dec 3, 2026, 12:29 AM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796275537256,
+  "updated_ts": 1796275753972,
   "articles": [
     {
       "title": "Berkshire-Backed Sumitomo's CEO on Working With Warren Buffett, Greg Abel",
@@ -115,6 +115,17 @@
       "ts": 1796233080000
     },
     {
+      "title": "US Lawmakers Say Nvidia’s Top Lawyer Contradicted Jensen Huang",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-asia-trade-12-3-2026-video",
+      "snippet": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Singapore with Haidi Stroud-Watts and Paul Allen, getting…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 2, 11:38 PM",
+      "coverage": 4,
+      "ts": 1796272693000
+    },
+    {
       "title": "Northern Star jumps to nearly three-week high after revised Gold Fields offer",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/northern-star-jumps-to-nearly-threeweek-high-after-revised-gold-fields-offer-5063257",
@@ -133,17 +144,6 @@
       "time": "Dec 2, 11:46 PM",
       "coverage": 2,
       "ts": 1796273181000
-    },
-    {
-      "title": "Japan’s Waning Power to Defend Yen Raises Intervention Bar",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-yen-defense-faces-scrutiny-as-intervention-bar-rises",
-      "snippet": "Japan’s ability to defend the yen is coming under scrutiny as the currency slides deeper past 160 per dollar, with broad-based strength in the greenback and limited opportunity to burn speculative traders.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 2, 10:33 PM",
-      "coverage": 2,
-      "ts": 1796268819000
     }
   ],
   "outlets": [
@@ -237,6 +237,14 @@
   ],
   "ticker": [
     {
+      "time": "12:24 AM",
+      "title": "WSJ Markets — BHP, Lundin Approve $8.7 Billion Copper Project in Argentina",
+      "url": "https://www.wsj.com/finance/commodities-futures/bhp-lundin-approve-8-7-billion-copper-project-in-argentina-6ab6c493?mod=rss_markets_main",
+      "ts": 1796275440000,
+      "snippet": "The companies say the project could become one of the world’s largest sources of the metal, which is used in electric vehicles and data centers.",
+      "image": "https://images.wsj.net/im-81599680"
+    },
+    {
       "time": "12:08 AM",
       "title": "Investing.com — Why is Tokyo Electric Power stock rallying today?",
       "url": "https://www.investing.com/news/stock-market-news/why-is-tokyo-electric-power-stock-rallying-today-93CH-5063264",
@@ -322,15 +330,6 @@
       "url": "https://www.investing.com/news/stock-market-news/south-korean-chip-rebound-key-risks-and-what-could-derail-the-rally-93CH-5063210",
       "ts": 1796272132000,
       "image": "https://content-media.investing.com/news/LYNXNPEB9M0BY_M.jpg"
-    },
-    {
-      "time": "Dec 2",
-      "title": "Bloomberg — Why Are Australian House Prices Falling? What’s Behind the Property Downturn",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/why-are-australian-house-prices-falling-what-s-behind-the-property-downturn",
-      "ts": 1796271149000,
-      "snippet": "For the past three decades, Australia’s property market has been on a seemingly unstoppable run, with prices surging despite periodic downturns. In the past seven years alone, national house prices have risen by…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
