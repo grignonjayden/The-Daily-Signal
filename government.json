@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 3, 2026, 1:04 PM ET",
+  "generated_at": "Dec 3, 2026, 1:38 PM ET",
   "date_key": "2026-12-03",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -112,6 +112,18 @@
       "group": "sector"
     },
     {
+      "title": "Poilievre talks carbon taxes, avoids criticizing Carney at conservative forum in D.C.",
+      "url": "https://www.cbc.ca/news/politics/poilievre-washington-dc-trip-9.7446663?cmp=rss",
+      "image": "https://i.cbc.ca/ais/3db23a49-054c-4ea8-a195-d4888d7221c9,1796319613832/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C319%2C5927%2C3333%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Fiscal",
+      "time": "Dec 3",
+      "date": "2026-12-03T18:06:59.000Z",
+      "group": "policy"
+    },
+    {
       "title": "The Bank of Canada Gets Back to Anti-Inflation Basics",
       "url": "https://cdhowe.org/publication/the-bank-of-canada-gets-back-to-anti-inflation-basics/",
       "image": "https://cdhowe.org/wp-content/uploads/2026/12/Op-Ed-Template-6-2.png",
@@ -170,18 +182,6 @@
       "time": "Nov 26",
       "date": "2026-11-26T16:29:55.000Z",
       "group": "policy"
-    },
-    {
-      "title": "Bank of Canada announces 2026-27 scholarship recipients",
-      "url": "https://www.bankofcanada.ca/2026/11/bank-of-canada-announces-2026-27-scholarship-recipients/",
-      "image": "https://www.bankofcanada.ca/wp-content/uploads/2018/05/4.jpg",
-      "source": "Bank of Canada",
-      "badge": "BoC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Nov 26",
-      "date": "2026-11-26T10:00:15.000Z",
-      "group": "policy"
     }
   ],
   "sources": [
@@ -220,6 +220,11 @@
   ],
   "feed_status": [
     {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
+    },
+    {
       "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
@@ -230,24 +235,19 @@
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 3
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
     },
     {
-      "source": "ISED",
-      "fetched": 20,
-      "kept": 2
-    },
-    {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 1
+    },
+    {
+      "source": "ISED",
+      "fetched": 20,
+      "kept": 2
     },
     {
       "source": "C.D. Howe Institute",
