@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 3:13 PM ET",
+  "generated_at": "Dec 3, 2026, 3:17 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796328834911,
+  "updated_ts": 1796329036237,
   "articles": [
     {
       "title": "Jensen Huang admits Nvidia chips have been smuggled to China at contentious hearing",
@@ -14,6 +14,16 @@
       "ts": 1796297776000
     },
     {
+      "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+      "snippet": "Investors looked past concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080",
+      "time": "Dec 3, 3:16 PM",
+      "coverage": 6,
+      "ts": 1796328989000
+    },
+    {
       "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
@@ -22,16 +32,6 @@
       "time": "Dec 3, 2:57 PM",
       "coverage": 6,
       "ts": 1796327820000
-    },
-    {
-      "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-      "snippet": "Investors looked past concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080",
-      "time": "Dec 3, 2:28 PM",
-      "coverage": 6,
-      "ts": 1796326112000
     },
     {
       "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
@@ -252,6 +252,15 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108560243-1795801488919-gettyimages-2306576726-dsc04391.jpeg?v=1796147651&w=1920&h=1080"
     },
     {
+      "time": "3:11 PM",
+      "title": "WSJ Markets — Crude Oil Settles Lower on Supply View",
+      "url": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-rising-middle-east-tensions-16afefae?mod=rss_markets_main",
+      "ts": 1796328660000,
+      "snippet": "Crude oil futures settled down, following data released by the EIA showing a 3.3 million uptick in commercial crude stocks through the week ended Nov. 27.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "3:04 PM",
       "title": "CNBC — Gold jumps almost 3% as bitcoin slides on latest encryption panic",
       "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
@@ -274,6 +283,15 @@
       "ts": 1796327757000,
       "snippet": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
       "image": "https://image.cnbcfm.com/api/v1/image/108408835-1791987962972-gettyimages-2297261280-TRUMP_AMERICAGOV.jpeg?v=1791987994&w=1920&h=1080"
+    },
+    {
+      "time": "2:54 PM",
+      "title": "Bloomberg — NZ Is ‘on Sale’ as Weak Kiwi Widens Rural-Urban Economic Split",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/nz-is-on-sale-as-weak-kiwi-widens-rural-urban-economic-split",
+      "ts": 1796327665000,
+      "snippet": "New Zealand’s battered dollar is deepening an economic divide, with farmers and tourism operators thriving while urban businesses and consumers struggle with rising costs. It’s a reversal of a pattern in recent…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "2:52 PM",
@@ -314,23 +332,6 @@
       "url": "https://www.investing.com/news/stock-market-news/waymo-eyes-140-billion-valuation-in-500-million-employee-share-sale--bloomberg-5065286",
       "ts": 1796326769000,
       "image": "https://content-media.investing.com/news/LYNXNPED4E12F_M.jpg"
-    },
-    {
-      "time": "2:34 PM",
-      "title": "WSJ Markets — U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto",
-      "url": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=rss_markets_main",
-      "ts": 1796326440000,
-      "snippet": "U.S. stocks were mixed amid a selloff in crypto assets after warnings about risks to the encryption technology that secures digital currencies.",
-      "image": "https://images.wsj.net/im-98554493"
-    },
-    {
-      "time": "2:33 PM",
-      "title": "Bloomberg — Kalshi Delays CPI Futures Launch as It Seeks More Institutions",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/kalshi-delays-cpi-futures-launch-as-it-seeks-more-institutions",
-      "ts": 1796326420000,
-      "snippet": "Kalshi Inc. is delaying the start of a new market for futures tied to US inflation as it seeks to onboard more institutional investors before the launch.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
