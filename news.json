@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 9:07 AM ET",
+  "generated_at": "Dec 3, 2026, 9:11 AM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796306862679,
+  "updated_ts": 1796307062750,
   "articles": [
     {
       "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
@@ -94,16 +94,6 @@
       "ts": 1796239103000
     },
     {
-      "title": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
-      "snippet": "Anthropic, Microsoft and OpenAI are among those saying organizations must beef up security now.",
-      "image": "https://images.mktw.net/im-20749866",
-      "time": "Dec 3, 7:56 AM",
-      "coverage": 3,
-      "ts": 1796302560000
-    },
-    {
       "title": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
@@ -113,6 +103,16 @@
       "time": "Dec 3, 7:47 AM",
       "coverage": 3,
       "ts": 1796302048000
+    },
+    {
+      "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
+      "snippet": "A Goldman Sachs analyst believes that Micron’s stock has been unfairly beaten down, but he’s taking a more cautious view of Seagate shares.",
+      "image": "https://images.mktw.net/im-03096780",
+      "time": "Dec 3, 9:07 AM",
+      "coverage": 2,
+      "ts": 1796306820000
     },
     {
       "title": "Arrowhead Pharmaceuticals stock ticks higher on ARO-ALK7 clinical data",
@@ -236,12 +236,28 @@
   ],
   "ticker": [
     {
+      "time": "9:08 AM",
+      "title": "CNBC — Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
+      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+      "ts": 1796306895000,
+      "snippet": "Stock futures were lower Thursday, weighed by a decline in Nvidia as well as concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080"
+    },
+    {
       "time": "9:05 AM",
       "title": "CNBC — Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
       "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
       "ts": 1796306740000,
       "snippet": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
       "image": "https://image.cnbcfm.com/api/v1/image/108563033-1796253531135-gettyimages-2149356945-ChineseTodayCHINA-JILIN-CHANGCHUN-SATELLITE-OPTICAL_DEVICE-RD_CN.jpeg?v=1796253630&w=1920&h=1080"
+    },
+    {
+      "time": "9:05 AM",
+      "title": "CNBC — Our top 10 things to watch in the stock market Thursday",
+      "url": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+      "ts": 1796306732000,
+      "snippet": "Cybersecurity concerns are crushing bitcoin and hurting the stock market.",
+      "image": "https://image.cnbcfm.com/api/v1/image/107420718-1716909881251-gettyimages-1247605254-jung-thirdday230301_np0Lv.jpeg?v=1723835035&w=1920&h=1080"
     },
     {
       "time": "9:04 AM",
@@ -274,14 +290,6 @@
       "ts": 1796306400000,
       "snippet": "Your job in conversation is not to impress. It’s to discover, Vanessa Van Edwards says",
       "image": "https://www.theglobeandmail.com/resizer/v2/NUQEV2M7GVGYJI6CLBGYCCOXRI.jpg?auth=650564772046ec48d84c88413e4bc8534a00a841dd65865545542e3df5497417&smart=true&width=2120&height=1414"
-    },
-    {
-      "time": "8:56 AM",
-      "title": "CNBC — Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
-      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-      "ts": 1796306182000,
-      "snippet": "Stock futures were lower Thursday, weighed by a decline in Nvidia as well as concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080"
     },
     {
       "time": "8:55 AM",
@@ -322,13 +330,6 @@
       "snippet": "Actor, writer, director & producer John Travolta, known for his iconic films including Saturday Night Fever, Grease and Pulp Fiction, sits down with David Rubenstein at the Library of Congress. Ahead of receiving the…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "8:51 AM",
-      "title": "Investing.com — Why is Endeavour Silver stock rallying today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-endeavour-silver-stock-rallying-today-93CH-5064587",
-      "ts": 1796305900000,
-      "image": "https://content-media.investing.com/news/LYNXNPEC0E0NG_M.jpg"
     }
   ]
 }
