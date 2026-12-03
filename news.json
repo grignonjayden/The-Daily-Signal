@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 4:53 PM ET",
+  "generated_at": "Dec 3, 2026, 4:56 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796334799815,
+  "updated_ts": 1796334999704,
   "articles": [
     {
       "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
@@ -55,6 +55,16 @@
       "ts": 1796330784000
     },
     {
+      "title": "Top tech investor Dan Ives talks questions Nvidia CEO Jensen Huang still needs to answer",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/video/2026/12/03/top-tech-investor-dan-ives-talks-questions-nvidia-ceo-jensen-huang-still-needs-to-answer.html",
+      "snippet": "Dan Ives, Yorkville Ives partner and senior managing director, joins 'Closing Bell' to talk Nvidia CEO Jensen Huang's testimony in front of the Senate.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564008-17963295761796329573-50019290382-1080pnbcnews.jpg?v=1796329575&w=1920&h=1080",
+      "time": "Dec 3, 3:30 PM",
+      "coverage": 7,
+      "ts": 1796329850000
+    },
+    {
       "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
@@ -104,16 +114,6 @@
       "time": "Dec 3, 4:28 PM",
       "coverage": 6,
       "ts": 1796333280000
-    },
-    {
-      "title": "Bitcoin drops 12% as quantum security worries grow",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-      "snippet": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080",
-      "time": "Dec 3, 4:49 PM",
-      "coverage": 3,
-      "ts": 1796334573000
     },
     {
       "title": "NSA and Big Tech sound alarm over AI threat to encryption",
@@ -236,6 +236,30 @@
   ],
   "ticker": [
     {
+      "time": "4:54 PM",
+      "title": "CNBC — Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
+      "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796334845000,
+      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108190507-1756156470006-gettyimages-2196389826-TFSPI_31012025-4158.jpeg?v=1796319145&w=1920&h=1080"
+    },
+    {
+      "time": "4:54 PM",
+      "title": "WSJ Markets — U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-after-nvidia-ceos-senate-testimony-e08c4470?mod=rss_markets_main",
+      "ts": 1796334840000,
+      "snippet": "U.S. stocks finished mixed in choppy trading as traders viewed Nvidia’s difficulty as its rivals’ opportunity, rotating out of the artificial-intelligence leader and into other chip makers.",
+      "image": "https://images.wsj.net/im-83523939"
+    },
+    {
+      "time": "4:53 PM",
+      "title": "WSJ Markets — Financial Services Roundup: Market Talk",
+      "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-a2cce236?mod=rss_markets_main",
+      "ts": 1796334780000,
+      "snippet": "Find insight on MA Financial, Coinbase, Saudi and Qatari stocks and more in the latest Market Talks covering Financial Services.",
+      "image": "https://images.wsj.net/im-49803959"
+    },
+    {
       "time": "4:51 PM",
       "title": "Bloomberg — Why Ukraine Is Bracing For Its Toughest Winter",
       "url": "https://www.bloomberg.com/news/videos/2026-12-03/why-ukraine-is-bracing-for-its-toughest-winter-video",
@@ -245,20 +269,20 @@
       "fallback_image": true
     },
     {
+      "time": "4:49 PM",
+      "title": "CNBC — Bitcoin drops 12% as quantum security worries grow",
+      "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "ts": 1796334573000,
+      "snippet": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080"
+    },
+    {
       "time": "4:48 PM",
       "title": "CNBC — Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
       "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
       "ts": 1796334538000,
       "snippet": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone.",
       "image": "https://image.cnbcfm.com/api/v1/image/108098116-17387917892023-05-21t083157z_1189618985_rc2p11a5ypyh_rtrmadp_0_usa-bitcoin.jpeg?v=1796320848&w=1920&h=1080"
-    },
-    {
-      "time": "4:46 PM",
-      "title": "CNBC — Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
-      "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
-      "ts": 1796334390000,
-      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108190507-1756156470006-gettyimages-2196389826-TFSPI_31012025-4158.jpeg?v=1796319145&w=1920&h=1080"
     },
     {
       "time": "4:45 PM",
@@ -306,30 +330,6 @@
       "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-s-docu-path-veev-gwre-iot-ulta-432SI-5065558",
       "ts": 1796333881000,
       "image": "https://content-media.investing.com/news/LYNXNPEC0E0NG_M.jpg"
-    },
-    {
-      "time": "4:37 PM",
-      "title": "CNBC — Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-      "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-      "ts": 1796333834000,
-      "snippet": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108013466-1722342640910-gettyimages-1726779631-AUSTRALIA_SXSW.jpeg?v=1722342663&w=1920&h=1080"
-    },
-    {
-      "time": "4:34 PM",
-      "title": "CNBC — Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares",
-      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-      "ts": 1796333696000,
-      "snippet": "Investors looked past concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080"
-    },
-    {
-      "time": "4:33 PM",
-      "title": "Globe and Mail — Is your portfolio too exposed to AI?",
-      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-is-your-portfolio-too-exposed-to-ai/",
-      "ts": 1796333599000,
-      "snippet": "The AI push has caused certain companies to have an outsized impact on the stock market, and that’s a problem",
-      "image": "https://www.theglobeandmail.com/resizer/v2/P6HRG5WYMVB6TBPOXYHKIADVJU.jpg?auth=eb753138fe66a89e026fc245cfb8271722865cc8b90950ec485a2cd100c4a588&smart=true&width=5568&height=3416"
     }
   ]
 }
