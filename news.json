@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 2, 2026, 9:15 PM ET",
+  "generated_at": "Dec 2, 2026, 9:18 PM ET",
   "date_key": "2026-12-02",
-  "updated_ts": 1796264111120,
+  "updated_ts": 1796264312193,
   "articles": [
     {
       "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
@@ -141,9 +141,9 @@
       "url": "https://www.investing.com/news/stock-market-news/openai-reverses-plan-to-cut-spacexowned-grok-build-access-to-its-models-5063024",
       "snippet": "",
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB2007_L.jpg",
-      "time": "Dec 2, 8:18 PM",
+      "time": "Dec 2, 9:00 PM",
       "coverage": 2,
-      "ts": 1796260705000
+      "ts": 1796263220000
     }
   ],
   "outlets": [
@@ -237,6 +237,13 @@
   ],
   "ticker": [
     {
+      "time": "9:12 PM",
+      "title": "Investing.com — Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports",
+      "url": "https://www.investing.com/news/stock-market-news/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-the-information-reports-5062978",
+      "ts": 1796263941000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB201X_L.jpg"
+    },
+    {
       "time": "9:09 PM",
       "title": "CNBC — U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
       "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
@@ -254,12 +261,35 @@
       "fallback_image": true
     },
     {
+      "time": "9:08 PM",
+      "title": "Investing.com — CYBER MONDAY EXTENDED: Shopping deals fade, but good investments can compound",
+      "url": "https://www.investing.com/news/stock-market-news/cyber-monday-extended-shopping-deals-fade-but-good-investments-can-compound-5063071",
+      "ts": 1796263711000,
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM6N0VQ_L.jpg"
+    },
+    {
+      "time": "9:00 PM",
+      "title": "Bloomberg — Malaysian Students to Retake Major Exams Following Papers Leak",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/malaysian-students-to-retake-major-exams-following-papers-leak",
+      "ts": 1796263233000,
+      "snippet": "Malaysia’s national secondary-school exams, involving more than 400,000 students, will require retakes in papers across six subjects after a leak, according to local media.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "9:00 PM",
       "title": "WSJ Markets — Who Is—and Who Isn’t—Getting the Biggest Piece of the Booming Economy",
       "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236?mod=rss_markets_main",
       "ts": 1796263200000,
       "snippet": "Hint: Workers are getting the smallest share of economic output in nearly a century.",
       "image": "https://images.wsj.net/im-85469455"
+    },
+    {
+      "time": "8:54 PM",
+      "title": "Investing.com — Northern Star says no view yet on Gold Fields’ revised $25.6 billion offer",
+      "url": "https://www.investing.com/news/stock-market-news/northern-star-says-no-view-yet-on-gold-fields-revised-256-billion-offer-5063056",
+      "ts": 1796262881000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB1241_L.jpg"
     },
     {
       "time": "8:37 PM",
@@ -288,13 +318,6 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108563048-1796255320406-gettyimages-2307294439-NVIDIA_CONGRESS.jpeg?v=1796255351&w=1920&h=1080"
     },
     {
-      "time": "8:18 PM",
-      "title": "Investing.com — Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports",
-      "url": "https://www.investing.com/news/stock-market-news/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-the-information-reports-5062978",
-      "ts": 1796260718000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB201X_L.jpg"
-    },
-    {
       "time": "8:08 PM",
       "title": "WSJ Markets — Oil Gains Amid Rising Middle East Tensions",
       "url": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-rising-middle-east-tensions-16afefae?mod=rss_markets_main",
@@ -309,30 +332,6 @@
       "url": "https://www.investing.com/news/stock-market-news/ai-cyberattacks-stir-business-leaders-on-who-should-shoulder-the-costs-5062964",
       "ts": 1796260010000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB201A_L.jpg"
-    },
-    {
-      "time": "8:06 PM",
-      "title": "MarketWatch — Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-      "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-      "ts": 1796259960000,
-      "snippet": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
-      "image": "https://images.mktw.net/im-52891768"
-    },
-    {
-      "time": "8:05 PM",
-      "title": "MarketWatch — Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-      "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-      "ts": 1796259900000,
-      "snippet": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
-      "image": "https://images.mktw.net/im-69632231"
-    },
-    {
-      "time": "8:04 PM",
-      "title": "Globe and Mail — Canada's ambassador to the U.S. optimistic about trade talks",
-      "url": "https://www.theglobeandmail.com/business/video-canadas-ambassador-to-the-us-optimistic-about-trade-talks/",
-      "ts": 1796259859000,
-      "snippet": "Canada's Ambassador to the United States Mark Wiseman said he was optimistic about trade talks but cautioned the Trump administration is committed to tariffs during an event hosted by the Canadian Club of Ottawa.",
-      "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-03-2026%2Ft_0a661bef67a749c4a3de744140391301_name_b384ff84c7733e075be8819acb0464d199b8c4c89c5951f0da860bfd54770ae8.jpg?auth=9ecb7417b77f780a7114221a49d292058ed3224c51ac4d38c7ce713a983bd520&smart=true&width=8545&height=5760"
     }
   ]
 }
