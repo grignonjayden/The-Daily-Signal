@@ -1,18 +1,8 @@
 {
-  "generated_at": "Dec 3, 2026, 5:07 PM ET",
+  "generated_at": "Dec 3, 2026, 5:10 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796335624046,
+  "updated_ts": 1796335827754,
   "articles": [
-    {
-      "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-      "snippet": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108563750-1796317024272-gettyimages-2307454543-NVIDIA_SENATE.jpeg?v=1796327671&w=1920&h=1080",
-      "time": "Dec 3, 4:59 PM",
-      "coverage": 7,
-      "ts": 1796335158000
-    },
     {
       "title": "Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning.",
       "source": "MarketWatch",
@@ -103,6 +93,16 @@
       "time": "Dec 3, 4:28 PM",
       "coverage": 6,
       "ts": 1796333280000
+    },
+    {
+      "title": "Bitcoin drops 12% as quantum security worries grow",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "snippet": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080",
+      "time": "Dec 3, 4:49 PM",
+      "coverage": 3,
+      "ts": 1796334573000
     },
     {
       "title": "NSA and Big Tech sound alarm over AI threat to encryption",
@@ -236,6 +236,22 @@
   ],
   "ticker": [
     {
+      "time": "5:09 PM",
+      "title": "CNBC — Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
+      "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796335744000,
+      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108190507-1756156470006-gettyimages-2196389826-TFSPI_31012025-4158.jpeg?v=1796319145&w=1920&h=1080"
+    },
+    {
+      "time": "5:08 PM",
+      "title": "CNBC — ‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+      "ts": 1796335689000,
+      "snippet": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108563750-1796317024272-gettyimages-2307454543-NVIDIA_SENATE.jpeg?v=1796327671&w=1920&h=1080"
+    },
+    {
       "time": "5:00 PM",
       "title": "Bloomberg — US Stock Exchanges Prepare for 23-Hour Trading as Wall Street Warns of Risks",
       "url": "https://www.bloomberg.com/news/features/2026-12-03/us-stock-exchanges-prepare-for-23-hour-trading-as-wall-street-warns-of-risks",
@@ -243,14 +259,6 @@
       "snippet": "Growing ranks of Asian, American day traders and always-open crypto markets inspire US exchanges to open for 23 hours a day. Critics warn of volatility amid thin liquidity.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "4:58 PM",
-      "title": "CNBC — Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
-      "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
-      "ts": 1796335089000,
-      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108190507-1756156470006-gettyimages-2196389826-TFSPI_31012025-4158.jpeg?v=1796319145&w=1920&h=1080"
     },
     {
       "time": "4:57 PM",
@@ -316,14 +324,6 @@
       "snippet": "Russia’s Vladimir Putin is trying to break Ukraine just as the US under Donald Trump retreats from its once-robust defensive assistance. This has left the battered European nation facing what could be its toughest…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "4:49 PM",
-      "title": "CNBC — Bitcoin drops 12% as quantum security worries grow",
-      "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-      "ts": 1796334573000,
-      "snippet": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080"
     },
     {
       "time": "4:49 PM",
