@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 11:37 AM ET",
+  "generated_at": "Dec 3, 2026, 11:41 AM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796315873892,
+  "updated_ts": 1796316076864,
   "articles": [
     {
       "title": "What to know ahead of Nvidia CEO Jensen Huang’s public testimony on Capitol Hill",
@@ -19,9 +19,9 @@
       "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
       "snippet": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
       "image": "https://image.cnbcfm.com/api/v1/image/108563485-1796308585703-108563485-17963085022026-12-03t143309z_804398041_rc2e0pau240i_rtrmadp_0_nvidia-ceo-congress.jpg?v=1796308592&w=1920&h=1080",
-      "time": "Dec 3, 11:36 AM",
+      "time": "Dec 3, 11:40 AM",
       "coverage": 6,
-      "ts": 1796315810000
+      "ts": 1796316003000
     },
     {
       "title": "Alice Schroeder on Warren Buffett’s Legacy",
@@ -236,20 +236,37 @@
   ],
   "ticker": [
     {
-      "time": "11:36 AM",
+      "time": "11:40 AM",
+      "title": "CNBC — S&P 500 fights higher, shaking off Nvidia pressure and encryption security scare: Live updates",
+      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+      "ts": 1796316028000,
+      "snippet": "Stocks were weighed by a decline in Nvidia as well as concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080"
+    },
+    {
+      "time": "11:39 AM",
+      "title": "CNBC — Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "ts": 1796315941000,
+      "snippet": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108408835-1791987962972-gettyimages-2297261280-TRUMP_AMERICAGOV.jpeg?v=1791987994&w=1920&h=1080"
+    },
+    {
+      "time": "11:38 AM",
       "title": "CNBC — Stocks making the biggest moves Thursday: Strategy, Salesforce, Snowflake, Five Below, CrowdStrike & more",
       "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
-      "ts": 1796315770000,
+      "ts": 1796315899000,
       "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
       "image": "https://image.cnbcfm.com/api/v1/image/108353412-1787591104242-gettyimages-2274356264-33a6094_esb07_04302026.jpeg?v=1787591265&w=1920&h=1080"
     },
     {
-      "time": "11:31 AM",
-      "title": "CNBC — Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-      "ts": 1796315497000,
-      "snippet": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108408835-1791987962972-gettyimages-2297261280-TRUMP_AMERICAGOV.jpeg?v=1791987994&w=1920&h=1080"
+      "time": "11:38 AM",
+      "title": "WSJ Markets — Natural Gas Storage Thins by 24 Bcf",
+      "url": "https://www.wsj.com/finance/commodities-futures/natural-gas-lower-on-mild-december-weather-outlook-dcd12bc4?mod=rss_markets_main",
+      "ts": 1796315880000,
+      "snippet": "Natural gas futures were down with a mild December weather outlook. Inventories of natural gas declined as of Nov. 27, according to EIA data.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "11:30 AM",
@@ -258,14 +275,6 @@
       "ts": 1796315458000,
       "snippet": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
       "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080"
-    },
-    {
-      "time": "11:30 AM",
-      "title": "CNBC — S&P 500 fights higher, shaking off Nvidia pressure and encryption security scare: Live updates",
-      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-      "ts": 1796315437000,
-      "snippet": "Stocks were weighed by a decline in Nvidia as well as concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080"
     },
     {
       "time": "11:29 AM",
@@ -282,6 +291,15 @@
       "ts": 1796315319000,
       "snippet": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
       "image": "https://image.cnbcfm.com/api/v1/image/108371025-1790862914516-sanjay1.jpg?v=1790863046&w=1920&h=1080"
+    },
+    {
+      "time": "11:22 AM",
+      "title": "Bloomberg — Calpers Votes Against Musk’s Pay Package Ahead of Annual Meeting",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/calpers-votes-against-musk-s-pay-package-ahead-of-annual-meeting",
+      "ts": 1796314975000,
+      "snippet": "The California Public Employees’ Retirement System voted against Elon Musk’s 2025 compensation package ahead of Tesla Inc.’s annual meeting Thursday.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "11:18 AM",
@@ -313,22 +331,6 @@
       "ts": 1796314478000,
       "snippet": "Post-quantum cryptography, a higher standard of code, is recommended following undisclosed advances in AI",
       "image": "https://www.theglobeandmail.com/resizer/v2/DE334J3O2BFFNMYPJQQB3YE7QQ.JPG?auth=8ae597c8c95efe3737c7896b7617cb84b43050f4a2f891a334007a2cb11a5178&smart=true&width=6016&height=4016"
-    },
-    {
-      "time": "11:13 AM",
-      "title": "CNBC — Josh Brown breaks down what makes Berkshire Hathaway one of the Best Stocks in the Market",
-      "url": "https://www.cnbc.com/2026/12/03/berkshire-hathaway-stock-outlook.html",
-      "ts": 1796314403000,
-      "snippet": "Josh Brown and Sean Russo examine Berkshire Hathaway after Warren Buffett's death, including Q3 results, buybacks and key technical risk levels.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108301141-1777766463864-_57A7312.jpg?v=1777766483&w=1920&h=1080"
-    },
-    {
-      "time": "11:13 AM",
-      "title": "CNBC — Major crypto political donors lend Trump Media $450 million to help repay debt",
-      "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-      "ts": 1796314398000,
-      "snippet": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108360980-1789007313713-gettyimages-2290597034-AFP_C62U9KQ.jpeg?v=1796301713&w=1920&h=1080"
     }
   ]
 }
