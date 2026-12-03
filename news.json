@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 3, 2026, 6:26 PM ET",
+  "generated_at": "Dec 3, 2026, 6:29 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796340384735,
+  "updated_ts": 1796340584719,
   "articles": [
+    {
+      "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
+      "snippet": "A man who once lectured lawmakers about export controls was reduced to begging for just a few more words.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108563938-1796325250303-gettyimages-2308115612-_s013951_vjs0nq6g_20261203104719_iialxpgbef_fvg5mhg0_2026120.jpeg?v=1796334760&w=1920&h=1080",
+      "time": "Dec 3, 6:12 PM",
+      "coverage": 5,
+      "ts": 1796339537000
+    },
     {
       "title": "Jensen Huang Testimony Analysis",
       "source": "CNBC",
@@ -55,16 +65,6 @@
       "ts": 1796330784000
     },
     {
-      "title": "Top tech investor Dan Ives talks questions Nvidia CEO Jensen Huang still needs to answer",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/video/2026/12/03/top-tech-investor-dan-ives-talks-questions-nvidia-ceo-jensen-huang-still-needs-to-answer.html",
-      "snippet": "Dan Ives, Yorkville Ives partner and senior managing director, joins 'Closing Bell' to talk Nvidia CEO Jensen Huang's testimony in front of the Senate.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564008-17963295761796329573-50019290382-1080pnbcnews.jpg?v=1796329575&w=1920&h=1080",
-      "time": "Dec 3, 3:30 PM",
-      "coverage": 5,
-      "ts": 1796329850000
-    },
-    {
       "title": "Nvidia CEO Jensen Huang apologizes during public hearing",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/world/video-nvidia-ceo-jensen-huang-apologizes-during-public-hearing/",
@@ -83,16 +83,6 @@
       "time": "Dec 3, 7:43 AM",
       "coverage": 5,
       "ts": 1796301780000
-    },
-    {
-      "title": "Why BHP is investing in copper smelting as the West retreats",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/why-bhp-is-investing-in-copper-smelting-as-the-west-retreats-5065718",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB225M_L.jpg",
-      "time": "Dec 3, 5:42 PM",
-      "coverage": 3,
-      "ts": 1796337751000
     },
     {
       "title": "S&P 500 Erases Losses as Huang’s ‘Hurricane’ Testimony Continues",
@@ -114,6 +104,16 @@
       "time": "Dec 2, 4:41 PM",
       "coverage": 5,
       "ts": 1796247717000
+    },
+    {
+      "title": "DoorDash-Instacart deal appears illegal, top Senate Democrats tell DOJ",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/doordashinstacart-deal-appears-illegal-top-senate-democrats-tell-doj-5065369",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB221U_L.jpg",
+      "time": "Dec 3, 6:24 PM",
+      "coverage": 2,
+      "ts": 1796340259000
     },
     {
       "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
@@ -252,6 +252,13 @@
       "image": "https://images.mktw.net/im-88187690"
     },
     {
+      "time": "6:12 PM",
+      "title": "Investing.com — DoorDash says AI-powered attack exposed user contact information",
+      "url": "https://www.investing.com/news/stock-market-news/doordash-says-aipowered-attack-exposed-user-contact-information-5065782",
+      "ts": 1796339542000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB226Y_L.jpg"
+    },
+    {
       "time": "6:07 PM",
       "title": "WSJ Markets — Dollar Strongest in 19 Months",
       "url": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03?mod=rss_markets_main",
@@ -259,6 +266,13 @@
       "snippet": "The WSJ Dollar Index rose to its highest level since April 2025.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
+    },
+    {
+      "time": "6:06 PM",
+      "title": "Investing.com — News Corp, Brave end US copyright dispute over news article scraping for AI",
+      "url": "https://www.investing.com/news/stock-market-news/news-corp-brave-end-us-copyright-dispute-over-news-article-scraping-for-ai-5065772",
+      "ts": 1796339201000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB226Q_L.jpg"
     },
     {
       "time": "6:02 PM",
@@ -314,21 +328,6 @@
       "ts": 1796338193000,
       "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
       "image": "https://image.cnbcfm.com/api/v1/image/108313815-1780063604648-gettyimages-2268814319-AFP_A6HE867.jpeg?v=1780063638&w=1920&h=1080"
-    },
-    {
-      "time": "5:48 PM",
-      "title": "Investing.com — Nvidia issues fast-vesting stock grants to retain staff after rout, Bloomberg says",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-issues-fastvesting-stock-grants-to-retain-staff-after-rout-bloomberg-says-5065733",
-      "ts": 1796338100000,
-      "image": "https://content-media.investing.com/news/moved_LYNXNPEK330I8_L.jpg"
-    },
-    {
-      "time": "5:46 PM",
-      "title": "MarketWatch — ‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-      "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-      "ts": 1796337960000,
-      "snippet": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-      "image": "https://images.mktw.net/im-87728424"
     }
   ]
 }
