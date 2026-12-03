@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 3, 2026, 10:19 AM ET",
+  "generated_at": "Dec 3, 2026, 10:53 AM ET",
   "date_key": "2026-12-03",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Competition and Sovereignty Policies Must Work Together",
+      "url": "https://cdhowe.org/publication/competition-and-sovereignty-policies-must-work-together/",
+      "image": "https://cdhowe.org/wp-content/uploads/2026/12/Op-Ed-Template-6-6.png",
+      "source": "C.D. Howe Institute",
+      "badge": "CDH",
+      "analysis": true,
+      "sector": "General",
+      "time": "Dec 3",
+      "date": "2026-12-03T15:39:49.000Z",
+      "group": "sector"
+    },
     {
       "title": "Federal government to end funding for Olympic program ‘Own the Podium’ next year",
       "url": "https://www.cp24.com/news/sports/2026/12/02/federal-government-to-end-funding-for-own-the-podium-next-year/",
@@ -61,18 +73,6 @@
       "sector": "AI & tech",
       "time": "Dec 2",
       "date": "2026-12-02T11:00:51.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "A Healthy Return: AI, Healthcare Productivity, and Economic Growth in Canada",
-      "url": "https://cdhowe.org/publication/a-healthy-return-ai-healthcare-productivity-and-economic-growth-in-canada/",
-      "image": "https://cdhowe.org/wp-content/uploads/2026/12/Single-Image-Template-88.png",
-      "source": "C.D. Howe Institute",
-      "badge": "CDH",
-      "analysis": true,
-      "sector": "AI & tech",
-      "time": "Dec 2",
-      "date": "2026-12-02T11:00:08.000Z",
       "group": "sector"
     },
     {
@@ -237,13 +237,13 @@
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
+      "source": "Finance Canada",
+      "fetched": 20,
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
+      "source": "CBC News",
+      "fetched": 40,
       "kept": 3
     },
     {
@@ -262,13 +262,13 @@
       "kept": 2
     },
     {
-      "source": "C.D. Howe Institute",
-      "fetched": 24,
+      "source": "CP24",
+      "fetched": 200,
       "kept": 4
     },
     {
-      "source": "CP24",
-      "fetched": 200,
+      "source": "C.D. Howe Institute",
+      "fetched": 24,
       "kept": 4
     }
   ]
