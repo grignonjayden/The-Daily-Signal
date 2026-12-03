@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 7:12 AM ET",
+  "generated_at": "Dec 3, 2026, 7:15 AM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796299950680,
+  "updated_ts": 1796300159635,
   "articles": [
     {
       "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
@@ -9,9 +9,9 @@
       "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
       "snippet": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
       "image": "https://image.cnbcfm.com/api/v1/image/108560981-1796067719950-gettyimages-2249132831-nvidia_BC_056_120325JPG.jpeg?v=1796067771&w=1920&h=1080",
-      "time": "Dec 3, 7:11 AM",
+      "time": "Dec 3, 7:14 AM",
       "coverage": 6,
-      "ts": 1796299884000
+      "ts": 1796300084000
     },
     {
       "title": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
@@ -29,9 +29,19 @@
       "url": "https://www.investing.com/news/stock-market-news/key-takeaways-from-nvidias-testimony-in-congress-5064005",
       "snippet": "",
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB210C_L.jpg",
-      "time": "Dec 3, 6:48 AM",
+      "time": "Dec 3, 7:01 AM",
       "coverage": 4,
-      "ts": 1796298504000
+      "ts": 1796299275000
+    },
+    {
+      "title": "U.S. futures slide, Bitcoin tumbles as AI security warnings dent risk appetite",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5062959",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/LYNXMPEM3K18K_1200_L.jpg",
+      "time": "Dec 3, 7:01 AM",
+      "coverage": 4,
+      "ts": 1796299262000
     },
     {
       "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
@@ -76,14 +86,14 @@
       "ts": 1796296503000
     },
     {
-      "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+      "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns of encryption dangers",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-      "snippet": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
-      "image": "https://images.mktw.net/im-69632231",
-      "time": "Dec 2, 8:05 PM",
-      "coverage": 5,
-      "ts": 1796259900000
+      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+      "snippet": "Anthropic, Microsoft and OpenAI are among those saying organizations must beef up security now.",
+      "image": "https://images.mktw.net/im-20749866",
+      "time": "Dec 3, 5:48 AM",
+      "coverage": 4,
+      "ts": 1796294880000
     },
     {
       "title": "What we learned from Jensen Huang’s congressional testimony ahead of public hearing",
@@ -124,16 +134,6 @@
       "time": "Dec 2, 2:18 PM",
       "coverage": 5,
       "ts": 1796239103000
-    },
-    {
-      "title": "Crypto prices tumble as US tech companies warn on quantum security",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB20IV_L.jpg",
-      "time": "Dec 3, 6:49 AM",
-      "coverage": 3,
-      "ts": 1796298550000
     },
     {
       "title": "‘Warren Will Call You’: How Our WSJ Reporters Got to Know Buffett Over Decades",
@@ -237,6 +237,58 @@
   ],
   "ticker": [
     {
+      "time": "7:13 AM",
+      "title": "CNBC — Stock futures decline after Dow extends gains for a seventh day: Live updates",
+      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+      "ts": 1796300010000,
+      "snippet": "November's highly anticipated jobs report is due on Friday.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080"
+    },
+    {
+      "time": "7:13 AM",
+      "title": "CNBC — Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+      "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
+      "ts": 1796300004000,
+      "snippet": "Russia urged foreign governments to evacuate their diplomatic missions from Kyiv, as Ukraine called on allies to speed up air-defense support.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108563188-1796287248236-gettyimages-2307299152-20090101261202-99-458141.jpeg?v=1796287408&w=1920&h=1080"
+    },
+    {
+      "time": "7:12 AM",
+      "title": "Investing.com — Hershey to buy protein bar maker Built for $2.8 billion",
+      "url": "https://www.investing.com/news/stock-market-news/hershey-to-buy-protein-bar-maker-built-in-28-billion-deal-wsj-reports-5064073",
+      "ts": 1796299970000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB2114_L.jpg"
+    },
+    {
+      "time": "7:12 AM",
+      "title": "Investing.com — From Hormuz to Huang, the most mispronounced words of a difficult year",
+      "url": "https://www.investing.com/news/stock-market-news/from-hormuz-to-huang-the-most-mispronounced-words-of-a-difficult-year-5064107",
+      "ts": 1796299957000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB2123_L.jpg"
+    },
+    {
+      "time": "7:12 AM",
+      "title": "Investing.com — UBS upgrades Sanofi as Insmed deal strengthens drug pipeline",
+      "url": "https://www.investing.com/news/stock-market-news/ubs-upgrades-sanofi-as-insmed-deal-strengthens-drug-pipeline-5064102",
+      "ts": 1796299931000,
+      "image": "https://content-media.investing.com/news/LYNXMPEA5P0CB_M.jpg"
+    },
+    {
+      "time": "7:11 AM",
+      "title": "MarketWatch — The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
+      "url": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories",
+      "ts": 1796299860000,
+      "snippet": "Of the major Wall Street investment banks, Bank of America’s index target for 2027 is the most conservative, while Jefferies and Deutsche Bank are the most bullish.",
+      "image": "https://images.mktw.net/im-80194598"
+    },
+    {
+      "time": "7:08 AM",
+      "title": "Investing.com — Biogen stock whipsaws after mixed Phase 3 lupus results",
+      "url": "https://www.investing.com/news/stock-market-news/biogen-stock-whipsaws-after-mixed-phase-3-lupus-results-5064072",
+      "ts": 1796299727000,
+      "image": "https://content-media.investing.com/news/LYNXNPEE2B11L_M.jpg"
+    },
+    {
       "time": "7:07 AM",
       "title": "CNBC — Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
       "url": "https://www.cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html",
@@ -253,83 +305,25 @@
       "image": "https://www.theglobeandmail.com/resizer/v2/MB6PZVGI7NPFVH3D5KNO2QFMEQ.JPG?auth=63787d3b3239f7d79f18dc9724e3b6d5416f21e6f534049c96331b599aa62251&smart=true&width=4963&height=3277"
     },
     {
-      "time": "7:00 AM",
-      "title": "CNBC — Bitcoin vs. AI: Inside the high-stakes competition for capital",
-      "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-      "ts": 1796299201000,
-      "snippet": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108562921-1796247020572-gettyimages-2164916507-w575_1.jpeg?v=1796247245&w=1920&h=1080"
+      "time": "7:06 AM",
+      "title": "Investing.com — ’Do not ignore this’ — Big Tech warns world to adopt advanced encryption as AI advances",
+      "url": "https://www.investing.com/news/stock-market-news/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-as-soon-as-possible-5063298",
+      "ts": 1796299581000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB20CF_L.jpg"
+    },
+    {
+      "time": "7:03 AM",
+      "title": "Investing.com — Why is Umicore stock rallying today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-umicore-stock-rallying-today-93CH-5064050",
+      "ts": 1796299392000,
+      "image": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg"
     },
     {
       "time": "7:00 AM",
-      "title": "Globe and Mail — Supporting mental health at work goes beyond assistance programs",
-      "url": "https://www.theglobeandmail.com/business/careers/article-supporting-mental-health-at-work-goes-beyond-assistance-programs/",
-      "ts": 1796299200000,
-      "snippet": "Employers can contribute to their staff’s well-being by creating a culture of inclusion and more",
-      "image": "https://www.theglobeandmail.com/resizer/v2/ZC62E6PZPJEZJO2RR7TNZM2KRI.jpeg?auth=9ca0ec900617a5f960915a5178a3a149dd2f75cd01494206e1ff709bb2bb0a41&smart=true&width=900&height=1350"
-    },
-    {
-      "time": "6:54 AM",
-      "title": "Bloomberg — European Power Tops €800 as Lack of Wind Draws on Gas Stockpiles",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/european-power-tops-800-as-lack-of-wind-draws-on-gas-stockpiles",
-      "ts": 1796298865000,
-      "snippet": "European electricity prices soared as a lack of wind increased the continent’s reliance on costlier fossil-fuel plants, boosting gas-fired generation in Germany to a 10-month high.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "6:52 AM",
-      "title": "WSJ Markets — Dollar Likely Nearing Peak But Further Gains Possible",
-      "url": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03?mod=rss_markets_main",
-      "ts": 1796298720000,
-      "snippet": "The DXY dollar index rose and ING said it the greenback was probably nearing its peak.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "6:50 AM",
-      "title": "Investing.com — Why is Crescent Biopharma stock sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-crescent-biopharma-stock-sliding-today-93CH-5064011",
-      "ts": 1796298602000,
-      "image": "https://content-media.investing.com/news/LYNXNPEC0K08U_M.jpg"
-    },
-    {
-      "time": "6:49 AM",
-      "title": "Investing.com — Citigroup sees S&P 500 index hitting 8,300 by end of 2027",
-      "url": "https://www.investing.com/news/stock-market-news/citigroup-sees-sp-500-index-hitting-8300-by-end-of-2027-5064007",
-      "ts": 1796298568000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB2107_L.jpg"
-    },
-    {
-      "time": "6:48 AM",
-      "title": "Investing.com — Meta faces fines as EU accuses it of failing to protect Facebook, Instagram users from scammers",
-      "url": "https://www.investing.com/news/stock-market-news/meta-faces-fines-as-eu-accuses-it-of-failing-to-protect-facebook-instagram-users-from-scammers-5063875",
-      "ts": 1796298520000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB20WN_L.jpg"
-    },
-    {
-      "time": "6:47 AM",
-      "title": "CNBC — Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-      "ts": 1796298455000,
-      "snippet": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108563033-1796253531135-gettyimages-2149356945-ChineseTodayCHINA-JILIN-CHANGCHUN-SATELLITE-OPTICAL_DEVICE-RD_CN.jpeg?v=1796253630&w=1920&h=1080"
-    },
-    {
-      "time": "6:47 AM",
-      "title": "CNBC — Goldman Sachs sees a comeback in this beaten-down chip stock",
-      "url": "https://www.cnbc.com/2026/12/03/micron-goldman-sachs-upgrade-buy-dram.html",
-      "ts": 1796298438000,
-      "snippet": "Goldman Sachs upgraded Micron to buy, citing tight DRAM supply, resilient server demand and a more favorable risk-reward setup.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108523978-1793864802357-gettyimages-2267888508-TSCHNEIDER_63849_Micron_P8412031.jpeg?v=1794512544&w=1920&h=1080"
-    },
-    {
-      "time": "6:41 AM",
-      "title": "Globe and Mail — TD Bank profit rises on robust interest income, capital markets",
-      "url": "https://www.theglobeandmail.com/business/article-td-bank-profit-rises-on-robust-interest-income-capital-markets/",
-      "ts": 1796298109000,
-      "snippet": "Lender hikes quarterly dividend to $1.16 per common share",
-      "image": "https://www.theglobeandmail.com/resizer/v2/EDXMTCMPDVEJNIBAYYAZUE52LA.JPG?auth=ba8b96a5fb96ab1615500ad41f6062c0dbcfd61105293a30c1f094b885e09598&smart=true&width=3374&height=2153"
+      "title": "Investing.com — Audi, Volkswagen to hold crunch talks on planned US plant next week, sources say",
+      "url": "https://www.investing.com/news/stock-market-news/audi-volkswagen-to-hold-board-meetings-on-us-plant-next-week-source-says-5063788",
+      "ts": 1796299243000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB20RY_L.jpg"
     }
   ]
 }
