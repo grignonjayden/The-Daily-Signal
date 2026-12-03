@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 12:36 PM ET",
+  "generated_at": "Dec 3, 2026, 12:40 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796319402909,
+  "updated_ts": 1796319603035,
   "articles": [
     {
       "title": "Greg Abel on his own at Berkshire following Warren Buffett’s death",
@@ -44,16 +44,6 @@
       "time": "Dec 3, 11:00 AM",
       "coverage": 7,
       "ts": 1796313600000
-    },
-    {
-      "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
-      "snippet": "Buffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.",
-      "image": "https://images.mktw.net/im-68737578",
-      "time": "Dec 3, 10:09 AM",
-      "coverage": 7,
-      "ts": 1796310540000
     },
     {
       "title": "Warren Buffett mourned as far more than a great investor",
@@ -134,6 +124,16 @@
       "time": "Dec 2, 12:38 PM",
       "coverage": 7,
       "ts": 1796233080000
+    },
+    {
+      "title": "They lined up at 3:45 a.m. for the Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories",
+      "snippet": "The Nvidia CEO’s public hearing on Thursday attracted high school and college students, stock-market investors, artificial-intelligence researchers and safety activists.",
+      "image": "https://images.mktw.net/im-79524349",
+      "time": "Dec 3, 10:31 AM",
+      "coverage": 4,
+      "ts": 1796311860000
     },
     {
       "title": "Nvidia faces fresh scrutiny as CBS reports Lutnick interference in chip probes",
@@ -236,20 +236,36 @@
   ],
   "ticker": [
     {
+      "time": "12:37 PM",
+      "title": "CNBC — Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+      "ts": 1796319478000,
+      "snippet": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108563485-1796308585703-108563485-17963085022026-12-03t143309z_804398041_rc2e0pau240i_rtrmadp_0_nvidia-ceo-congress.jpg?v=1796308592&w=1920&h=1080"
+    },
+    {
+      "time": "12:37 PM",
+      "title": "CNBC — Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "ts": 1796319454000,
+      "snippet": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108184328-1754934160177-gettyimages-2207845202-20090101250404-99-437465.jpeg?v=1796315353&w=1920&h=1080"
+    },
+    {
+      "time": "12:36 PM",
+      "title": "MarketWatch — Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+      "url": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
+      "ts": 1796319360000,
+      "snippet": "Schwab’s chief investment strategist explains why the economy is vulnerable if AI spending slows, why the S&P 500 hides much deeper losses in the average stock and how to rebalance.",
+      "image": "https://images.mktw.net/im-84567712"
+    },
+    {
       "time": "12:35 PM",
       "title": "CNBC — Bitcoin drops 10% as quantum security worries grow",
       "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
       "ts": 1796319353000,
       "snippet": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
       "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080"
-    },
-    {
-      "time": "12:34 PM",
-      "title": "CNBC — Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-      "ts": 1796319253000,
-      "snippet": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108563485-1796308585703-108563485-17963085022026-12-03t143309z_804398041_rc2e0pau240i_rtrmadp_0_nvidia-ceo-congress.jpg?v=1796308592&w=1920&h=1080"
     },
     {
       "time": "12:33 PM",
@@ -315,21 +331,6 @@
       "url": "https://www.investing.com/news/stock-market-news/american-eagle-falls-as-concerns-around-womens-denim-business-linger-5064016",
       "ts": 1796318665000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB210O_L.jpg"
-    },
-    {
-      "time": "12:23 PM",
-      "title": "WSJ Markets — Financial Services Roundup: Market Talk",
-      "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-a2cce236?mod=rss_markets_main",
-      "ts": 1796318580000,
-      "snippet": "Find insight on Toronto-Dominion Bank, Royal Bank of Canada, Canadian Imperial Bank of Commerce and more in the latest Market Talks covering Financial Services.",
-      "image": "https://images.wsj.net/im-49803959"
-    },
-    {
-      "time": "12:22 PM",
-      "title": "Investing.com — Portugal’s Caixa Geral enters bidding for BNP Paribas’s Cetelem unit - Bloomberg",
-      "url": "https://www.investing.com/news/stock-market-news/portugals-caixa-geral-enters-bidding-for-bnp-paribass-cetelem-unit--bloomberg-5065142",
-      "ts": 1796318538000,
-      "image": "https://content-media.investing.com/news/LYNXMPED2F0KJ_M.jpg"
     }
   ]
 }
