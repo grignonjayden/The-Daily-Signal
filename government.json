@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 3, 2026, 5:28 PM ET",
+  "generated_at": "Dec 3, 2026, 6:02 PM ET",
   "date_key": "2026-12-03",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "What you need to know about the controversial major projects Bill C-39",
+      "url": "https://www.cp24.com/news/canada/2026/12/03/what-you-need-to-know-about-the-controversial-major-projects-bill-c-39/",
+      "image": "https://www.cp24.com/resizer/v2/TGMOC4RMSOEAEI35M5ATJXDYRY.jpg?auth=14eb556cc2ecd2664f23c66af7078581dc30631ffa7e1791646bb7916e0b6636&smart=true&width=1400&height=924",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Infrastructure",
+      "time": "Dec 3",
+      "date": "2026-12-04T02:52:39.000Z",
+      "group": "sector"
+    },
     {
       "title": "Carney unveils new climate plan, says Canada won’t meet previous emissions target",
       "url": "https://www.cp24.com/news/canada/2026/12/03/pm-carneys-climate-plan-released-via-video-address/",
@@ -13,6 +25,18 @@
       "sector": "General",
       "time": "Dec 3",
       "date": "2026-12-04T01:09:53.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Carney says he sees a potential 'landing zone' for a trade deal with Trump",
+      "url": "https://www.cbc.ca/news/politics/trump-carney-tariff-landing-zone-9.7447297?cmp=rss",
+      "image": "https://i.cbc.ca/ais/7b2dbb0b-40ae-4c0f-8d87-99e3399a708b,1796338120556/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C213%2C6783%2C3815%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Trade",
+      "time": "Dec 3",
+      "date": "2026-12-03T22:54:23.000Z",
       "group": "sector"
     },
     {
@@ -49,30 +73,6 @@
       "sector": "General",
       "time": "Dec 3",
       "date": "2026-12-03T15:39:49.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Federal government to end funding for Olympic program ‘Own the Podium’ next year",
-      "url": "https://www.cp24.com/news/sports/2026/12/02/federal-government-to-end-funding-for-own-the-podium-next-year/",
-      "image": "https://www.cp24.com/resizer/v2/4STNTTDMRVDJNNZAJQEPFU3S4Q.jpg?auth=42177a79031680ea1ac51522c2db21a6743a5a3399a68a2a1ddf9494d916ab58&smart=true&width=5699&height=3799",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 3",
-      "date": "2026-12-03T14:48:34.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Canada won't meet 2030 climate targets, will lean on yearly indicators instead, Carney says",
-      "url": "https://www.cbc.ca/news/politics/carney-canada-climate-targets-9.7446239?cmp=rss",
-      "image": "https://i.cbc.ca/ais/2a65c21e-3360-4cf9-809e-760a75042a9f,1796308577576/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C239%2C8126%2C4570%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 3",
-      "date": "2026-12-03T14:41:42.000Z",
       "group": "sector"
     },
     {
@@ -247,14 +247,14 @@
       "kept": 4
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
+    },
+    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
-    },
-    {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 1
     },
     {
       "source": "ISED",
@@ -262,14 +262,14 @@
       "kept": 3
     },
     {
+      "source": "Canada Media Fund",
+      "fetched": 24,
+      "kept": 1
+    },
+    {
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
     }
   ]
 }
