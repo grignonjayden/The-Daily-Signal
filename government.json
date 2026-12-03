@@ -1,10 +1,10 @@
 {
-  "generated_at": "Dec 3, 2026, 11:27 AM ET",
+  "generated_at": "Dec 3, 2026, 11:55 AM ET",
   "date_key": "2026-12-03",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
     {
-      "title": "Canada won’t meet 2030 climate targets, instead leaning on new yearly indicators",
+      "title": "Carney unveils new climate plan, says Canada won’t meet previous emissions target",
       "url": "https://www.cp24.com/news/canada/2026/12/03/pm-carneys-climate-plan-released-via-video-address/",
       "image": "https://www.cp24.com/resizer/v2/FMYEWQLPEKXWSF6W6FY7LUUMYU.jpg?auth=dd0ef08cfb6bd37287f5480e66c98c7a7db8879f396b57514eefbab748bd7922&smart=true&width=1400&height=869",
       "source": "CP24",
@@ -12,7 +12,7 @@
       "analysis": false,
       "sector": "General",
       "time": "Dec 3",
-      "date": "2026-12-03T20:08:23.000Z",
+      "date": "2026-12-03T20:46:55.000Z",
       "group": "sector"
     },
     {
@@ -40,6 +40,18 @@
       "group": "sector"
     },
     {
+      "title": "Canada won't meet 2030 climate targets, will lean on yearly indicators instead, Carney says",
+      "url": "https://www.cbc.ca/news/politics/carney-canada-climate-targets-9.7446239?cmp=rss",
+      "image": "https://i.cbc.ca/ais/2a65c21e-3360-4cf9-809e-760a75042a9f,1796308577576/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C239%2C8126%2C4570%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 3",
+      "date": "2026-12-03T14:41:42.000Z",
+      "group": "sector"
+    },
+    {
       "title": "Federal government to end Own The Podium funding next year",
       "url": "https://www.cbc.ca/sports/olympics/federal-government-own-the-podium-funding-9.7445434?cmp=rss",
       "image": "https://i.cbc.ca/ais/e6dfe02a-4352-474b-9679-c7b0b860dde9,1796247708111/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C69%2C2842%2C1598%29%3B",
@@ -49,18 +61,6 @@
       "sector": "Media",
       "time": "Dec 2",
       "date": "2026-12-02T21:31:34.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Carney government showing 'degree of arrogance' with lack of sunset clause in C-39: senator",
-      "url": "https://www.cbc.ca/news/politics/liberals-c-39-vote-caucus-9.7445292?cmp=rss",
-      "image": "https://i.cbc.ca/ais/0de53bf8-db9a-4ffd-b0d3-ac5df3dba9bd,1796244083207/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C193%2C5119%2C2879%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Defence",
-      "time": "Dec 2",
-      "date": "2026-12-02T20:06:01.000Z",
       "group": "sector"
     },
     {
@@ -247,14 +247,14 @@
       "kept": 3
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
+    },
+    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
-    },
-    {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 1
     },
     {
       "source": "ISED",
@@ -262,14 +262,14 @@
       "kept": 2
     },
     {
+      "source": "Canada Media Fund",
+      "fetched": 24,
+      "kept": 1
+    },
+    {
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
     }
   ]
 }
