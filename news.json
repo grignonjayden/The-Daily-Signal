@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 2:01 PM ET",
+  "generated_at": "Dec 3, 2026, 2:05 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796324517720,
+  "updated_ts": 1796324719591,
   "articles": [
     {
       "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
@@ -236,6 +236,14 @@
   ],
   "ticker": [
     {
+      "time": "2:02 PM",
+      "title": "CNBC — Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+      "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+      "ts": 1796324533000,
+      "snippet": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108293845-1776683259489-gettyimages-2271539084-AA_19042026_2746088.jpeg?v=1776702916&w=1920&h=1080"
+    },
+    {
       "time": "2:00 PM",
       "title": "WSJ Markets — How Well Did You Follow the Stock Market This Year? Take Our Quiz",
       "url": "https://www.wsj.com/finance/stocks/stock-market-2026-quiz-f3ac090e?mod=rss_markets_main",
@@ -323,14 +331,6 @@
       "snippet": "Wall Street’s biggest banks expect the US Treasury market to stage a recovery in 2027 after yields surged to multi-decade highs earlier this year.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "1:10 PM",
-      "title": "WSJ Markets — TD Bank Dividend Lifted as Quarterly Earnings Climb",
-      "url": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main",
-      "ts": 1796321400000,
-      "snippet": "Toronto-Dominion Bank is lifting its dividend payout for a second time this year as the Canadian lender chases greater efficiencies and cost savings and leans into artificial intelligence.",
-      "image": "https://images.wsj.net/im-48414489"
     }
   ]
 }
