@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 12:42 AM ET",
+  "generated_at": "Dec 3, 2026, 12:46 AM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796276556345,
+  "updated_ts": 1796276769946,
   "articles": [
     {
       "title": "Berkshire-Backed Sumitomo's CEO on Working With Warren Buffett, Greg Abel",
@@ -237,6 +237,23 @@
   ],
   "ticker": [
     {
+      "time": "12:43 AM",
+      "title": "CNBC — Iran threatens to retaliate regionwide if its energy sites are hit",
+      "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+      "ts": 1796276608000,
+      "snippet": "Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108563118-1796267891471-gettyimages-2306387635-AFP_D8NX3MP.jpeg?v=1796267903&w=1920&h=1080"
+    },
+    {
+      "time": "12:31 AM",
+      "title": "Bloomberg — Razorpay Seeks Up to $290 Million From New Shares as Part of IPO",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/razorpay-seeks-up-to-290-million-from-new-shares-as-part-of-ipo",
+      "ts": 1796275916000,
+      "snippet": "Razorpay Software Ltd. is seeking to raise as much as 27 billion rupees ($290 million) from the sale of new shares as part of its upcoming listing in Mumbai that will also include an offering by existing shareholders.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "12:30 AM",
       "title": "Investing.com — US tech companies tell organizations to migrate to advanced encryption ’as soon as possible’",
       "url": "https://www.investing.com/news/stock-market-news/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-as-soon-as-possible-5063298",
@@ -314,22 +331,6 @@
       "snippet": "Kaja Kallas was born in Soviet-occupied Estonia and is now vice president of the EU Commission, charged with the union's security. She discusses the future of multilateralism with Francine Lacqua. (Source: Bloomberg)",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "12:01 AM",
-      "title": "CNBC — Stock futures slide after Dow extends gains for a seventh day: Live updates",
-      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-      "ts": 1796274062000,
-      "snippet": "November's highly anticipated jobs report is due on Friday.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080"
-    },
-    {
-      "time": "12:01 AM",
-      "title": "MarketWatch — Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
-      "url": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
-      "ts": 1796274060000,
-      "snippet": "We were planning to get married next fall, but I just got laid off and lost my health coverage. What are my options?",
-      "image": "https://images.mktw.net/im-65298137"
     }
   ]
 }
