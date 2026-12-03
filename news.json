@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 2, 2026, 7:40 PM ET",
+  "generated_at": "Dec 2, 2026, 7:43 PM ET",
   "date_key": "2026-12-02",
-  "updated_ts": 1796258408481,
+  "updated_ts": 1796258610007,
   "articles": [
     {
       "title": "What Warren Buffett can teach families about estate planning",
@@ -237,6 +237,23 @@
   ],
   "ticker": [
     {
+      "time": "7:42 PM",
+      "title": "CNBC — Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+      "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+      "ts": 1796258548000,
+      "snippet": "Huang, the embattled CEO of the company at the forefront of the global AI race, is scheduled to publicly testify before the Senate banking committee Thursday.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108563048-1796255320406-gettyimages-2307294439-NVIDIA_CONGRESS.jpeg?v=1796255351&w=1920&h=1080"
+    },
+    {
+      "time": "7:41 PM",
+      "title": "WSJ Markets — Nikkei Rises 0.3%, Led by AI-Related Stocks",
+      "url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-3-led-by-ai-related-stocks-7dfcf8fc?mod=rss_markets_main",
+      "ts": 1796258460000,
+      "snippet": "Japanese stocks were higher as artificial intelligence-related stocks continued to recover from their recent losses despite uncertainty over energy and borrowing costs.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "7:39 PM",
       "title": "CNBC — Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
       "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
@@ -260,12 +277,13 @@
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB201A_L.jpg"
     },
     {
-      "time": "7:22 PM",
-      "title": "CNBC — Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
-      "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
-      "ts": 1796257354000,
-      "snippet": "Huang, the embattled CEO of the company at the forefront of the global AI race, is scheduled to publicly testify before the Senate banking committee Thursday.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108563048-1796255320406-gettyimages-2307294439-NVIDIA_CONGRESS.jpeg?v=1796255351&w=1920&h=1080"
+      "time": "7:17 PM",
+      "title": "Bloomberg — Wynn, Ross Get DOJ Backing in Challenge to NY Pied-A-Terre Tax",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/wynn-ross-get-doj-backing-in-challenge-to-ny-pied-a-terre-tax",
+      "ts": 1796257078000,
+      "snippet": "Casino magnate Steve Wynn and former US Commerce Secretary Wilbur Ross got the backing of the US Department of Justice in their suit against New York’s controversial new tax on second homes.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "7:13 PM",
@@ -317,24 +335,6 @@
       "ts": 1796256000000,
       "snippet": "A leasing plan promised to lower costs, but when the company failed, winemakers were hit with millions of dollars in unexpected fees.",
       "image": "https://images.wsj.net/im-75882734"
-    },
-    {
-      "time": "7:00 PM",
-      "title": "Bloomberg — China Bond Redemption Drives Fund Losses, Record ETF Outflows",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-bond-redemption-drives-fund-losses-record-etf-outflows",
-      "ts": 1796256000000,
-      "snippet": "A selloff in Chinese corporate bonds has triggered record redemptions at some funds, rattling the wealth management industry.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "7:00 PM",
-      "title": "Bloomberg — Singapore Swap Rate Gap Will Narrow From Record, Strategists Say",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/singapore-swap-rate-gap-will-narrow-from-record-strategists-say",
-      "ts": 1796256000000,
-      "snippet": "Singapore’s swap rates are poised to rise from a record low relative to their US peers as tighter domestic liquidity and solid credit growth put upward pressure on local borrowing costs, according to strategists.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
