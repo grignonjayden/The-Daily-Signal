@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 6:32 AM ET",
+  "generated_at": "Dec 3, 2026, 6:35 AM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796297522691,
+  "updated_ts": 1796297723052,
   "articles": [
     {
       "title": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
@@ -115,6 +115,17 @@
       "ts": 1796293800000
     },
     {
+      "title": "Global Bonds Rally as Bitcoin Plunge Spurs Demand for Havens",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/global-bonds-rally-as-bitcoin-plunge-spurs-demand-for-havens",
+      "snippet": "Global government bonds gained after concerns about AI security triggered a steep selloff in Bitcoin and stocks, raising demand for safer assets.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 3, 6:18 AM",
+      "coverage": 2,
+      "ts": 1796296719000
+    },
+    {
       "title": "Forget Overpriced AI Chips: This U.S. Solar Giant Trades at 9x P/E",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/forget-overpriced-ai-chips-this-us-solar-giant-trades-at-9x-pe-5061444",
@@ -133,17 +144,6 @@
       "time": "Dec 3, 6:07 AM",
       "coverage": 2,
       "ts": 1796296074000
-    },
-    {
-      "title": "Toronto Home Sales Plunged in November as Rate Hike Put Off Buyers",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/toronto-home-sales-plunged-in-november-as-rate-hike-put-off-buyers",
-      "snippet": "Toronto home sales slumped in November as buyers held back after Canada’s central bank hiked interest rates.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 3, 5:00 AM",
-      "coverage": 2,
-      "ts": 1796292000000
     }
   ],
   "outlets": [
@@ -237,6 +237,23 @@
   ],
   "ticker": [
     {
+      "time": "6:31 AM",
+      "title": "CNBC — Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "ts": 1796297495000,
+      "snippet": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108563033-1796253531135-gettyimages-2149356945-ChineseTodayCHINA-JILIN-CHANGCHUN-SATELLITE-OPTICAL_DEVICE-RD_CN.jpeg?v=1796253630&w=1920&h=1080"
+    },
+    {
+      "time": "6:30 AM",
+      "title": "WSJ Markets — The Importance of Buffett’s Philosophy",
+      "url": "https://www.wsj.com/finance/investing/the-importance-of-buffetts-philosophy-a41dd44d?mod=rss_markets_main",
+      "ts": 1796297400000,
+      "snippet": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "6:27 AM",
       "title": "Bloomberg — Charts Point to a Tough Road for US Stocks Rebound",
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/charts-point-to-a-tough-road-for-us-stocks-rebound",
@@ -311,22 +328,6 @@
       "url": "https://www.investing.com/news/stock-market-news/main-street-businesses-run-on-hubspotyet-shares-fell-14-this-month-5061432",
       "ts": 1796296493000,
       "image": "https://content-media.investing.com/news/fa8a2f803ea2ddf92359d55091dcde0a_M.jpg"
-    },
-    {
-      "time": "6:14 AM",
-      "title": "Bloomberg — Danish Stocks Hit Record as Investors Look Beyond Novo’s Woes",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/danish-stocks-hit-record-as-investors-look-beyond-novo-s-woes",
-      "ts": 1796296449000,
-      "snippet": "Danish stocks climbed to a record for the first time in more than two years on Thursday, as gains across a broad range of companies helped the local market shake off a prolonged slump in the shares of its biggest…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "6:13 AM",
-      "title": "Investing.com — Meta faces fines as EU accuses it of failing to protect Facebook, Instagram users from scammers",
-      "url": "https://www.investing.com/news/stock-market-news/meta-faces-fines-as-eu-accuses-it-of-failing-to-protect-facebook-instagram-users-from-scammers-5063875",
-      "ts": 1796296416000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB20WN_L.jpg"
     }
   ]
 }
