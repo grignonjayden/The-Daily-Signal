@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 8:10 AM ET",
+  "generated_at": "Dec 3, 2026, 8:13 AM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796303409961,
+  "updated_ts": 1796303611157,
   "articles": [
     {
       "title": "What will happen to Warren Buffett’s $158 billion fortune?",
@@ -237,12 +237,28 @@
   ],
   "ticker": [
     {
+      "time": "8:12 AM",
+      "title": "CNBC — Bitcoin plunges 13% as quantum security worries grow",
+      "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "ts": 1796303533000,
+      "snippet": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080"
+    },
+    {
       "time": "8:08 AM",
       "title": "CNBC — Tech companies give markets a scare about encryption. What investors need to know",
       "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
       "ts": 1796303317000,
       "snippet": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
       "image": "https://image.cnbcfm.com/api/v1/image/108556053-1795128045103-gettyimages-2305372223-AFP_D8394NH.jpeg?v=1795128098&w=1920&h=1080"
+    },
+    {
+      "time": "8:07 AM",
+      "title": "WSJ Markets — Bitcoin Plunges to Two-Year Low on Mounting Cryptography Security Fears",
+      "url": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main",
+      "ts": 1796303220000,
+      "snippet": "Bitcoin slid as much as 14% to its lowest price in over two years after the U.S. government warned of weaknesses in present-day encryption systems, which sparked fears of a threat to digital currencies.",
+      "image": "https://images.wsj.net/im-73877597"
     },
     {
       "time": "8:05 AM",
@@ -317,22 +333,6 @@
       "ts": 1796302707000,
       "snippet": "Hershey has agreed to buy protein-bar maker Built for $2.8 billion in cash, the chocolate and candy giant said on Thursday.",
       "image": "https://image.cnbcfm.com/api/v1/image/108036816-1726783068095-gettyimages-1249148632-HERSHEY_FACTORY.jpeg?v=1733839982&w=1920&h=1080"
-    },
-    {
-      "time": "7:56 AM",
-      "title": "CNBC — Stocks making the biggest moves premarket: Salesforce, Snowflake, Five Below, CrowdStrike & more",
-      "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
-      "ts": 1796302579000,
-      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108353412-1787591104242-gettyimages-2274356264-33a6094_esb07_04302026.jpeg?v=1787591265&w=1920&h=1080"
-    },
-    {
-      "time": "7:55 AM",
-      "title": "CNBC — Citigroup has tumbled over the past three months. Baird says it's time to buy",
-      "url": "https://www.cnbc.com/2026/12/03/citigroup-baird-outperform-price-target.html",
-      "ts": 1796302549000,
-      "snippet": "Citigroup's shares are looking cheap relative to those of other bank stocks, per Baird.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108418808-1792143417316-gettyimages-2299307716-CITI_EARNS.jpeg?v=1792165332&w=1920&h=1080"
     }
   ]
 }
