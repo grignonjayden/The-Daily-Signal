@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 8:13 AM ET",
+  "generated_at": "Dec 3, 2026, 8:16 AM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796303611157,
+  "updated_ts": 1796303812463,
   "articles": [
     {
       "title": "What will happen to Warren Buffett’s $158 billion fortune?",
@@ -22,26 +22,6 @@
       "time": "Dec 3, 7:56 AM",
       "coverage": 5,
       "ts": 1796302560000
-    },
-    {
-      "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
-      "snippet": "Huang, the embattled CEO of the company at the forefront of the global AI race, is scheduled to publicly testify before the Senate banking committee Thursday.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108563048-1796255320406-gettyimages-2307294439-NVIDIA_CONGRESS.jpeg?v=1796255351&w=1920&h=1080",
-      "time": "Dec 3, 6:37 AM",
-      "coverage": 5,
-      "ts": 1796297871000
-    },
-    {
-      "title": "Nvidia’s Jensen Huang to testify publicly over affair with alleged Chinese spy",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-nvidia-jensen-huang-testify-ai-chip-exports/",
-      "snippet": "Hearing is also meant to focus on the debate over AI technology restrictions and how the U.S. can preserve a competitive advantage",
-      "image": "https://www.theglobeandmail.com/resizer/v2/T65347VBKBC4RDD3L4YVYGJYVU.jpg?auth=c5c95382f5d7422d6fd9e7775890bb259ff1fd3eb9933764824c787f136feae8&smart=true&width=5065&height=3377",
-      "time": "Dec 3, 6:36 AM",
-      "coverage": 5,
-      "ts": 1796297776000
     },
     {
       "title": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
@@ -74,15 +54,24 @@
       "ts": 1796301743000
     },
     {
-      "title": "Anthropic, Apple Join Call For Encryption Overhaul; Jensen Huang in Washington",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-opening-trade-12-03-2026-video",
-      "snippet": "Anthropic, Apple and other major technology companies backed a call by the US government to overhaul how encryption works due to rapidly evolving threats from artificial intelligence. Nvidia General Counsel Tim…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 3, 6:28 AM",
+      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "snippet": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556053-1795128045103-gettyimages-2305372223-AFP_D8394NH.jpeg?v=1795128098&w=1920&h=1080",
+      "time": "Dec 3, 6:46 AM",
       "coverage": 4,
-      "ts": 1796297293000
+      "ts": 1796298376000
+    },
+    {
+      "title": "Nvidia’s Jensen Huang to testify publicly over affair with alleged Chinese spy",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-nvidia-jensen-huang-testify-ai-chip-exports/",
+      "snippet": "Hearing is also meant to focus on the debate over AI technology restrictions and how the U.S. can preserve a competitive advantage",
+      "image": "https://www.theglobeandmail.com/resizer/v2/T65347VBKBC4RDD3L4YVYGJYVU.jpg?auth=c5c95382f5d7422d6fd9e7775890bb259ff1fd3eb9933764824c787f136feae8&smart=true&width=5065&height=3377",
+      "time": "Dec 3, 6:36 AM",
+      "coverage": 4,
+      "ts": 1796297776000
     },
     {
       "title": "What we learned from Jensen Huang’s congressional testimony ahead of public hearing",
@@ -134,6 +123,17 @@
       "time": "Dec 3, 7:47 AM",
       "coverage": 3,
       "ts": 1796302048000
+    },
+    {
+      "title": "CVC Credit Closes €1 Billion Private Debt Continuation Fund",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/cvc-credit-closes-1-billion-private-debt-continuation-fund",
+      "snippet": "CVC Credit has created a new continuation vehicle of about €1 billion ($1.1 billion) to buy assets from several of its European direct lending funds, according to people familiar with the matter.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 3, 7:59 AM",
+      "coverage": 2,
+      "ts": 1796302752000
     },
     {
       "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 0.15%",
@@ -237,12 +237,29 @@
   ],
   "ticker": [
     {
-      "time": "8:12 AM",
+      "time": "8:13 AM",
       "title": "CNBC — Bitcoin plunges 13% as quantum security worries grow",
       "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-      "ts": 1796303533000,
+      "ts": 1796303614000,
       "snippet": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
       "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080"
+    },
+    {
+      "time": "8:11 AM",
+      "title": "Bloomberg — The Fed Isn’t Coming to Save This Market, Amoroso Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-fed-isn-t-coming-to-save-this-market-amoroso-says-video",
+      "ts": 1796303495000,
+      "snippet": "Anastasia Amoroso, chief investment strategist at Partners Group, explains why she doesn’t expect equity markets to rally into the end of the year. She speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "8:11 AM",
+      "title": "Globe and Mail — TD raises targets, dividend payout after quarterly earnings miss",
+      "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
+      "ts": 1796303480000,
+      "snippet": "Net income up 28% in fourth quarter, despite weaker-than-expected earnings across some business lines",
+      "image": "https://www.theglobeandmail.com/resizer/v2/OURGSGQGXZAEXCM2CSPC7FSRUA.JPG?auth=2ee6d2a70e8727c373349cab6d45beeebcf67f5f3f675789d3f59c103b8e28b2&smart=true&width=6192&height=3920"
     },
     {
       "time": "8:08 AM",
@@ -281,7 +298,7 @@
       "title": "Globe and Mail — Apollo, CPPIB to take Capital Power private in $14-billion deal",
       "url": "https://www.theglobeandmail.com/business/article-apollo-cppib-to-take-capital-power-private-in-14-billion-deal/",
       "ts": 1796303035000,
-      "snippet": "Pension fund is paying $5-billion for a 35 per cent stake in Capital Power, which will be controlled by Apollo",
+      "snippet": "If shareholders approve, it would be the largest private equity takeover of a public company ever competed in Canada",
       "image": "https://www.theglobeandmail.com/resizer/v2/YGHKNGUAINHX5N5STFGV67FJP4.jpg?auth=ee807558fb4e573b79daf854878bcbd414514125765b044bfc9f7a92f5d5ad5b&smart=true&width=8597&height=5429"
     },
     {
@@ -316,23 +333,6 @@
       "ts": 1796302790000,
       "snippet": "Automaker is recalling nearly 800,000 Bronco and Escape sport utility vehicles worldwide over an exhaust system defect",
       "image": "https://www.theglobeandmail.com/resizer/v2/B5JT252NBNFF3AEUN63OD4RMMU.JPG?auth=22bc74c954dc50f667bca824681c38e4aadbb6a981c465536586ceb58599d1f6&smart=true&width=5500&height=3564"
-    },
-    {
-      "time": "7:59 AM",
-      "title": "Bloomberg — Economist Sahm Sees ‘Good’ US Jobs Picture, Fed Tension on Rate Path",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-03/economist-sahm-sees-good-jobs-picture-fed-rate-tension-video",
-      "ts": 1796302778000,
-      "snippet": "Claudia Sahm, chief economist at New Century Advisors, says the overall jobs picture “is a good one,” ahead of Friday’s November employment report. She also discusses her concerns over communication from the Federal…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "7:58 AM",
-      "title": "CNBC — Hershey to buy protein-bar maker Built for $2.8 billion",
-      "url": "https://www.cnbc.com/2026/12/03/hershey-to-buy-protein-bar-maker-built-for-2point8-billion.html",
-      "ts": 1796302707000,
-      "snippet": "Hershey has agreed to buy protein-bar maker Built for $2.8 billion in cash, the chocolate and candy giant said on Thursday.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108036816-1726783068095-gettyimages-1249148632-HERSHEY_FACTORY.jpeg?v=1733839982&w=1920&h=1080"
     }
   ]
 }
