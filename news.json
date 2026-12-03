@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 8:06 AM ET",
+  "generated_at": "Dec 3, 2026, 8:10 AM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796303210655,
+  "updated_ts": 1796303409961,
   "articles": [
     {
       "title": "What will happen to Warren Buffett’s $158 billion fortune?",
@@ -237,6 +237,14 @@
   ],
   "ticker": [
     {
+      "time": "8:08 AM",
+      "title": "CNBC — Tech companies give markets a scare about encryption. What investors need to know",
+      "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+      "ts": 1796303317000,
+      "snippet": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556053-1795128045103-gettyimages-2305372223-AFP_D8394NH.jpeg?v=1795128098&w=1920&h=1080"
+    },
+    {
       "time": "8:05 AM",
       "title": "CNBC — Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
       "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
@@ -254,11 +262,20 @@
     },
     {
       "time": "8:03 AM",
-      "title": "CNBC — Tech companies give markets a scare about encryption. What investors need to know",
-      "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
-      "ts": 1796303004000,
-      "snippet": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556053-1795128045103-gettyimages-2305372223-AFP_D8394NH.jpeg?v=1795128098&w=1920&h=1080"
+      "title": "Globe and Mail — Apollo, CPPIB to take Capital Power private in $14-billion deal",
+      "url": "https://www.theglobeandmail.com/business/article-apollo-cppib-to-take-capital-power-private-in-14-billion-deal/",
+      "ts": 1796303035000,
+      "snippet": "Pension fund is paying $5-billion for a 35 per cent stake in Capital Power, which will be controlled by Apollo",
+      "image": "https://www.theglobeandmail.com/resizer/v2/YGHKNGUAINHX5N5STFGV67FJP4.jpg?auth=ee807558fb4e573b79daf854878bcbd414514125765b044bfc9f7a92f5d5ad5b&smart=true&width=8597&height=5429"
+    },
+    {
+      "time": "8:02 AM",
+      "title": "Bloomberg — US Data Center Trade 'Very Late Stage:' Orchard Global",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/us-data-center-trade-very-late-stage-orchard-global-video",
+      "ts": 1796302940000,
+      "snippet": "Orchard Global CEO Paul Horvath discusses why the US data center trade is past its prime and where the credit investor is putting its money instead on The Opening Trade. \"Now in Europe, there is much less software in…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "8:02 AM",
@@ -316,22 +333,6 @@
       "ts": 1796302549000,
       "snippet": "Citigroup's shares are looking cheap relative to those of other bank stocks, per Baird.",
       "image": "https://image.cnbcfm.com/api/v1/image/108418808-1792143417316-gettyimages-2299307716-CITI_EARNS.jpeg?v=1792165332&w=1920&h=1080"
-    },
-    {
-      "time": "7:52 AM",
-      "title": "Investing.com — Why is Galaxy Digital stock crashing today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-galaxy-digital-stock-crashing-today-93CH-5064294",
-      "ts": 1796302350000,
-      "image": "https://content-media.investing.com/news/CryptoBitcoindigital_800x533_L_1641975060.jpg"
-    },
-    {
-      "time": "7:52 AM",
-      "title": "Bloomberg — Sweden Suspends Approval of New Data Center Grid Connections",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/sweden-suspends-approval-of-new-data-center-grid-connections",
-      "ts": 1796302346000,
-      "snippet": "Sweden suspended approvals for major new electricity connections until the end of June as a surge in data-center demand threatens to overwhelm the grid and drive power prices even higher.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
