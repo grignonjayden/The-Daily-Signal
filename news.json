@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 3, 2026, 2:15 PM ET",
+  "generated_at": "Dec 3, 2026, 2:19 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796325344302,
+  "updated_ts": 1796325560320,
   "articles": [
+    {
+      "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+      "snippet": "Investors looked past concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080",
+      "time": "Dec 3, 2:17 PM",
+      "coverage": 6,
+      "ts": 1796325469000
+    },
     {
       "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
       "source": "CNBC",
@@ -12,16 +22,6 @@
       "time": "Dec 3, 2:10 PM",
       "coverage": 6,
       "ts": 1796325037000
-    },
-    {
-      "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-      "snippet": "Investors looked past concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080",
-      "time": "Dec 3, 1:56 PM",
-      "coverage": 6,
-      "ts": 1796324198000
     },
     {
       "title": "How to invest your retirement account like Warren Buffett",
@@ -236,6 +236,14 @@
   ],
   "ticker": [
     {
+      "time": "2:15 PM",
+      "title": "MarketWatch — My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "ts": 1796325300000,
+      "snippet": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+      "image": "https://images.mktw.net/im-59772288"
+    },
+    {
       "time": "2:14 PM",
       "title": "CNBC — Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
       "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
@@ -250,6 +258,15 @@
       "ts": 1796325082000,
       "snippet": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
       "image": "https://image.cnbcfm.com/api/v1/image/108293845-1776683259489-gettyimages-2271539084-AA_19042026_2746088.jpeg?v=1776702916&w=1920&h=1080"
+    },
+    {
+      "time": "2:04 PM",
+      "title": "Bloomberg — Cable One Lays Groundwork for Possible Bankruptcy as Deal Stalls",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/cable-one-lays-groundwork-for-possible-bankruptcy-as-deal-stalls",
+      "ts": 1796324688000,
+      "snippet": "Cable One Inc. is making early preparations for a possible Chapter 11 bankruptcy filing, according to people familiar with the matter, as its planned acquisition of an equity stake in Mega Broadband Investments…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "2:00 PM",
@@ -310,21 +327,6 @@
       "snippet": "Gold settled 2.5% higher and silver rose 3.8%, with both metals up for a second-consecutive session.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "1:33 PM",
-      "title": "CNBC — Billionaire family offices bet on robotics startups outside the U.S.",
-      "url": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
-      "ts": 1796322803000,
-      "snippet": "Despite a Wall Street slump, the maker of a glove-wearing robot raised $500 million from three billionaire family offices.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108562510-1796224305957-gettyimages-2306005567-20261014-a7401226.jpeg?v=1796224313&w=1920&h=1080"
-    },
-    {
-      "time": "1:32 PM",
-      "title": "Investing.com — Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
-      "url": "https://www.investing.com/news/stock-market-news/hunterbrook-and-bear-cave-allege-softbank-props-up-arm-amid-ai-debt-strain-5065219",
-      "ts": 1796322766000,
-      "image": "https://content-media.investing.com/news/ARMSoftbank_800x533_L_1644305527.jpg"
     }
   ]
 }
