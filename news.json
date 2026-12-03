@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 4:29 PM ET",
+  "generated_at": "Dec 3, 2026, 4:32 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796333341631,
+  "updated_ts": 1796333566806,
   "articles": [
     {
       "title": "Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning.",
@@ -106,6 +106,16 @@
       "ts": 1796301780000
     },
     {
+      "title": "Jensen Huang Faces Tough Questions",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/jensen-huang-faces-tough-questions-dbbcefdd?mod=rss_markets_main",
+      "snippet": "Plus, crypto gets slammed while cybersecurity plays rally.",
+      "image": "https://images.wsj.net/im-68711597",
+      "time": "Dec 3, 4:28 PM",
+      "coverage": 6,
+      "ts": 1796333280000
+    },
+    {
       "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
@@ -114,16 +124,6 @@
       "time": "Dec 3, 3:04 PM",
       "coverage": 4,
       "ts": 1796328293000
-    },
-    {
-      "title": "U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=rss_markets_main",
-      "snippet": "U.S. stocks were mixed amid a selloff in crypto assets after warnings about risks to the encryption technology that secures digital currencies.",
-      "image": "https://images.wsj.net/im-98554493",
-      "time": "Dec 3, 2:34 PM",
-      "coverage": 4,
-      "ts": 1796326440000
     },
     {
       "title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
@@ -236,20 +236,36 @@
   ],
   "ticker": [
     {
+      "time": "4:31 PM",
+      "title": "CNBC — Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
+      "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796333489000,
+      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108190507-1756156470006-gettyimages-2196389826-TFSPI_31012025-4158.jpeg?v=1796319145&w=1920&h=1080"
+    },
+    {
+      "time": "4:29 PM",
+      "title": "MarketWatch — Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.",
+      "url": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
+      "ts": 1796333340000,
+      "snippet": "Investor overconfidence may signal the top of a bull market",
+      "image": "https://images.mktw.net/im-45030342"
+    },
+    {
+      "time": "4:28 PM",
+      "title": "CNBC — The big November jobs report will be released Friday. Here's what to expect",
+      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+      "ts": 1796333290000,
+      "snippet": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561027-1796071026298-gettyimages-2307115851-CYBER_MONDAY_2026.jpeg?v=1796071069&w=1920&h=1080"
+    },
+    {
       "time": "4:25 PM",
       "title": "CNBC — Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
       "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
       "ts": 1796333114000,
       "snippet": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
       "image": "https://image.cnbcfm.com/api/v1/image/108563830-1796328759171-Sankaet-Pathak-Phantom-MKII-02.jpg?v=1796328777&w=1920&h=1080"
-    },
-    {
-      "time": "4:24 PM",
-      "title": "CNBC — Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
-      "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
-      "ts": 1796333086000,
-      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108190507-1756156470006-gettyimages-2196389826-TFSPI_31012025-4158.jpeg?v=1796319145&w=1920&h=1080"
     },
     {
       "time": "4:23 PM",
@@ -312,21 +328,6 @@
       "ts": 1796332170000,
       "snippet": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone.",
       "image": "https://image.cnbcfm.com/api/v1/image/108098116-17387917892023-05-21t083157z_1189618985_rc2p11a5ypyh_rtrmadp_0_usa-bitcoin.jpeg?v=1796320848&w=1920&h=1080"
-    },
-    {
-      "time": "4:06 PM",
-      "title": "CNBC — Bitcoin drops 12% as quantum security worries grow",
-      "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-      "ts": 1796332013000,
-      "snippet": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080"
-    },
-    {
-      "time": "4:06 PM",
-      "title": "Investing.com — DoorDash-Instacart deal appears illegal, top Senate Democrats tell DOJ",
-      "url": "https://www.investing.com/news/stock-market-news/doordashinstacart-deal-appears-illegal-top-senate-democrats-tell-doj-5065369",
-      "ts": 1796332013000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB221U_L.jpg"
     }
   ]
 }
