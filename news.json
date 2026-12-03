@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 9:28 AM ET",
+  "generated_at": "Dec 3, 2026, 9:31 AM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796308088012,
+  "updated_ts": 1796308297551,
   "articles": [
     {
       "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
@@ -44,16 +44,6 @@
       "ts": 1796302797000
     },
     {
-      "title": "Stock Futures Fall as Investors Focus on Huang Testimony, Cryptography Concerns",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=rss_markets_main",
-      "snippet": "U.S. stock futures dropped ahead of the appearance of Nvidia’s Jensen Huang before the Senate Banking Committee, while concerns around cryptography prompted a slump in digital assets.",
-      "image": "https://images.wsj.net/im-98554493",
-      "time": "Dec 3, 8:28 AM",
-      "coverage": 4,
-      "ts": 1796304480000
-    },
-    {
       "title": "The Morning Risk Report: Congress Wants to Shape Nvidia Narrative With Huang Hearings",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-wants-to-shape-nvidia-narrative-with-huang-hearings-0eea136f?mod=rss_markets_main",
@@ -82,6 +72,16 @@
       "time": "Dec 2, 4:41 PM",
       "coverage": 5,
       "ts": 1796247717000
+    },
+    {
+      "title": "How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/investing/how-warren-buffett-and-charlie-munger-built-the-greatest-business-partnership-ever-26c911de?mod=rss_markets_main",
+      "snippet": "The secret to Berkshire Hathaway’s investing success lay in the creative ways its two leaders managed to work together.",
+      "image": "https://images.wsj.net/im-07034962",
+      "time": "Dec 2, 2:52 PM",
+      "coverage": 5,
+      "ts": 1796241120000
     },
     {
       "title": "The advice Warren Buffett left shareholders in his final letter",
@@ -236,12 +236,20 @@
   ],
   "ticker": [
     {
-      "time": "9:26 AM",
-      "title": "CNBC — Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
+      "time": "9:31 AM",
+      "title": "CNBC — Stocks decline on Nvidia drop, encryption security concerns: Live updates",
       "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-      "ts": 1796307986000,
+      "ts": 1796308264000,
       "snippet": "Stock futures were lower Thursday, weighed by a decline in Nvidia as well as concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
       "image": "https://image.cnbcfm.com/api/v1/image/108560750-1796051228015-gettyimages-2307058832-AFP_D9373ZM.jpeg?v=1796051861&w=1920&h=1080"
+    },
+    {
+      "time": "9:28 AM",
+      "title": "Globe and Mail — U.S. weekly jobless claims drop to more than 57-year low",
+      "url": "https://www.theglobeandmail.com/business/article-us-weekly-jobless-claims-drop-to-more-than-57-year-low/",
+      "ts": 1796308129000,
+      "snippet": "Report includes Thanksgiving, and claims can be volatile around public holidays",
+      "image": "https://www.theglobeandmail.com/resizer/v2/4T72U6AMQRBP5IFOWM6O3N6SX4.JPG?auth=c16a4f61ce08fc409ddf872c533490b6760ec5453167061f909ceca39f951d26&smart=true&width=4194&height=2796"
     },
     {
       "time": "9:23 AM",
@@ -257,6 +265,15 @@
       "url": "https://www.investing.com/news/stock-market-news/why-is-sailpoint-stock-surging-today-93CH-5064728",
       "ts": 1796307594000,
       "image": "https://content-media.investing.com/news/LYNXNPEBAG0BO_M.jpg"
+    },
+    {
+      "time": "9:18 AM",
+      "title": "Bloomberg — Whey Prices Plunge as Companies Turn to Protein Alternatives",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/whey-prices-plunge-as-companies-turn-to-protein-alternatives",
+      "ts": 1796307495000,
+      "snippet": "Whey prices are collapsing worldwide, even as the global appetite for protein shows no signs of slowing.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "9:18 AM",
@@ -307,21 +324,6 @@
       "url": "https://www.investing.com/news/stock-market-news/why-is-santacruz-silver-mining-stock-rallying-today-93CH-5064696",
       "ts": 1796307245000,
       "image": "https://content-media.investing.com/news/LYNXNPEC0E0NI_M.jpg"
-    },
-    {
-      "time": "9:13 AM",
-      "title": "CNBC — Tech companies give markets a scare about encryption. What investors need to know",
-      "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
-      "ts": 1796307237000,
-      "snippet": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
-      "image": "https://image.cnbcfm.com/api/v1/image/108555902-1795122301476-gettyimages-2305371475-ANTHROPIC_IPO.jpeg?v=1795122467&w=1920&h=1080"
-    },
-    {
-      "time": "9:13 AM",
-      "title": "Investing.com — Why is Bitmine Immersion stock sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-bitmine-immersion-stock-sliding-today-93CH-5064695",
-      "ts": 1796307213000,
-      "image": "https://content-media.investing.com/news/LYNXMPEDAF0IH_M.jpg"
     }
   ]
 }
