@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 10:56 AM ET",
+  "generated_at": "Dec 3, 2026, 11:00 AM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796313419718,
+  "updated_ts": 1796313630086,
   "articles": [
     {
       "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
@@ -9,9 +9,9 @@
       "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
       "snippet": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
       "image": "https://image.cnbcfm.com/api/v1/image/108563485-1796308585703-108563485-17963085022026-12-03t143309z_804398041_rc2e0pau240i_rtrmadp_0_nvidia-ceo-congress.jpg?v=1796308592&w=1920&h=1080",
-      "time": "Dec 3, 10:52 AM",
+      "time": "Dec 3, 10:58 AM",
       "coverage": 5,
-      "ts": 1796313166000
+      "ts": 1796313516000
     },
     {
       "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
@@ -84,16 +84,6 @@
       "ts": 1796247717000
     },
     {
-      "title": "Governments, central banks push for encryption upgrade plans as AI risks mount",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/governments-central-banks-push-for-encryption-upgrade-plans-as-ai-risks-mount-5064994",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB21IS_L.jpg",
-      "time": "Dec 3, 10:36 AM",
-      "coverage": 3,
-      "ts": 1796312184000
-    },
-    {
       "title": "How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/investing/how-warren-buffett-and-charlie-munger-built-the-greatest-business-partnership-ever-26c911de?mod=rss_markets_main",
@@ -123,6 +113,16 @@
       "time": "Dec 3, 7:47 AM",
       "coverage": 3,
       "ts": 1796302048000
+    },
+    {
+      "title": "Governments, central banks push for encryption upgrade plans as AI risks mount",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/governments-central-banks-push-for-encryption-upgrade-plans-as-ai-risks-mount-5064994",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB21IS_L.jpg",
+      "time": "Dec 3, 10:36 AM",
+      "coverage": 2,
+      "ts": 1796312184000
     },
     {
       "title": "Crowdstrike and Cisco among market cap stock movers on Thursday",
@@ -236,10 +236,18 @@
   ],
   "ticker": [
     {
-      "time": "10:55 AM",
+      "time": "10:59 AM",
+      "title": "CNBC — AI, quantum computing and encryption security explained",
+      "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+      "ts": 1796313594000,
+      "snippet": "Cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. Let's break down what's happened and what it all means.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560932-17960640772026-11-30t174028z_920986081_rc29loa39wgh_rtrmadp_0_usa-anthropic-cryptography.jpeg?v=1796064101&w=1920&h=1080"
+    },
+    {
+      "time": "10:58 AM",
       "title": "CNBC — Major crypto political donors lend Trump Media $450 million to help repay debt",
       "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-      "ts": 1796313339000,
+      "ts": 1796313498000,
       "snippet": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
       "image": "https://image.cnbcfm.com/api/v1/image/108360980-1789007313713-gettyimages-2290597034-AFP_C62U9KQ.jpeg?v=1796301713&w=1920&h=1080"
     },
@@ -318,13 +326,6 @@
       "url": "https://www.investing.com/news/stock-market-news/tetra-tech-stock-ticks-higher-on-14b-nasa-logistics-contract-5064982",
       "ts": 1796311850000,
       "image": "https://content-media.investing.com/news/LYNXMPEM3J15O_1200_L.jpg"
-    },
-    {
-      "time": "10:30 AM",
-      "title": "Investing.com — Turkey stocks lower at close of trade; BIST 100 down 1.98%",
-      "url": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-198-5064975",
-      "ts": 1796311804000,
-      "image": "https://content-media.investing.com/news/Istanbul_Stock_Exchange_M_1440056261.jpg"
     }
   ]
 }
