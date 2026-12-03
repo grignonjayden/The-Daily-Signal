@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 3:10 PM ET",
+  "generated_at": "Dec 3, 2026, 3:13 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796328633198,
+  "updated_ts": 1796328834911,
   "articles": [
     {
       "title": "Jensen Huang admits Nvidia chips have been smuggled to China at contentious hearing",
@@ -236,12 +236,20 @@
   ],
   "ticker": [
     {
-      "time": "3:09 PM",
-      "title": "CNBC — Trump signs permit reform law that speeds up energy projects, streamlines environmental reviews",
+      "time": "3:12 PM",
+      "title": "CNBC — Trump signs permit reform law to speed energy projects, streamline environmental reviews",
       "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-      "ts": 1796328584000,
+      "ts": 1796328741000,
       "snippet": "The Bipartisan American Affordability and Jobs Act, or BAAJA, passed the Republican-controlled Congress with substantial support from Democratic lawmakers.",
       "image": "https://image.cnbcfm.com/api/v1/image/108528045-1793913495051-gettyimages-2303227251-AFP_D6KY833.jpeg?v=1793913625&w=1920&h=1080"
+    },
+    {
+      "time": "3:11 PM",
+      "title": "CNBC — AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+      "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+      "ts": 1796328719000,
+      "snippet": "Data from Black Friday shows that AI agent purchases accounted for just \"a sliver\" of total sales.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560243-1795801488919-gettyimages-2306576726-dsc04391.jpeg?v=1796147651&w=1920&h=1080"
     },
     {
       "time": "3:04 PM",
@@ -323,13 +331,6 @@
       "snippet": "Kalshi Inc. is delaying the start of a new market for futures tied to US inflation as it seeks to onboard more institutional investors before the launch.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "2:30 PM",
-      "title": "Investing.com — Northern Star says no view yet on Gold Fields’ revised $25.6 billion offer",
-      "url": "https://www.investing.com/news/stock-market-news/northern-star-says-no-view-yet-on-gold-fields-revised-256-billion-offer-5063056",
-      "ts": 1796326244000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB1241_L.jpg"
     }
   ]
 }
