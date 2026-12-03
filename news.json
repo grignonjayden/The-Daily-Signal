@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 3, 2026, 2:19 PM ET",
+  "generated_at": "Dec 3, 2026, 2:22 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796325560320,
+  "updated_ts": 1796325762011,
   "articles": [
+    {
+      "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+      "snippet": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108563485-1796308585703-108563485-17963085022026-12-03t143309z_804398041_rc2e0pau240i_rtrmadp_0_nvidia-ceo-congress.jpg?v=1796308592&w=1920&h=1080",
+      "time": "Dec 3, 2:19 PM",
+      "coverage": 6,
+      "ts": 1796325597000
+    },
     {
       "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
       "source": "CNBC",
@@ -12,16 +22,6 @@
       "time": "Dec 3, 2:17 PM",
       "coverage": 6,
       "ts": 1796325469000
-    },
-    {
-      "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-      "snippet": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108563485-1796308585703-108563485-17963085022026-12-03t143309z_804398041_rc2e0pau240i_rtrmadp_0_nvidia-ceo-congress.jpg?v=1796308592&w=1920&h=1080",
-      "time": "Dec 3, 2:10 PM",
-      "coverage": 6,
-      "ts": 1796325037000
     },
     {
       "title": "How to invest your retirement account like Warren Buffett",
@@ -236,6 +236,14 @@
   ],
   "ticker": [
     {
+      "time": "2:20 PM",
+      "title": "CNBC — Bitcoin drops 13% as quantum security worries grow",
+      "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "ts": 1796325648000,
+      "snippet": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080"
+    },
+    {
       "time": "2:15 PM",
       "title": "MarketWatch — My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
       "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
@@ -250,6 +258,15 @@
       "ts": 1796325275000,
       "snippet": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
       "image": "https://image.cnbcfm.com/api/v1/image/108408835-1791987962972-gettyimages-2297261280-TRUMP_AMERICAGOV.jpeg?v=1791987994&w=1920&h=1080"
+    },
+    {
+      "time": "2:11 PM",
+      "title": "Bloomberg — Goldman’s Flood Says Stock Investors Are Ready to Reload on Risk",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/goldman-s-flood-says-stock-investors-are-ready-to-reload-on-risk",
+      "ts": 1796325116000,
+      "snippet": "US stock investors are ready to start putting money back to work after spending much of the second half of 2026 bracing for the next market shock as returns dwindled, according to Goldman Sachs Group Inc.’s John Flood.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "2:11 PM",
@@ -311,22 +328,6 @@
       "ts": 1796324100000,
       "snippet": "Bitcoin fell 12% to its lowest level in over two years after a government agency sounded the alarm on the underlying encryption technology behind the flagship cryptocurrency.",
       "image": "https://images.wsj.net/im-73877597"
-    },
-    {
-      "time": "1:45 PM",
-      "title": "Investing.com — Hosking Partners, Kelso back Saga as potential long-term ’special’ company",
-      "url": "https://www.investing.com/news/stock-market-news/hosking-partners-kelso-back-saga-as-potential-longterm-special-company-5065230",
-      "ts": 1796323548000,
-      "image": "https://content-media.investing.com/news/Cruiseships_800x533_L_1641489547.jpg"
-    },
-    {
-      "time": "1:44 PM",
-      "title": "WSJ Markets — Comex Gold Settles 2.52% Higher at $3743.80",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-stays-under-pressure-from-firm-dollar-higher-oil-f236f27c?mod=rss_markets_main",
-      "ts": 1796323440000,
-      "snippet": "Gold settled 2.5% higher and silver rose 3.8%, with both metals up for a second-consecutive session.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
