@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 9:48 PM ET",
+  "generated_at": "Dec 3, 2026, 9:51 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796352482982,
+  "updated_ts": 1796352682503,
   "articles": [
     {
       "title": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
@@ -115,15 +115,15 @@
       "ts": 1796347099000
     },
     {
-      "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
+      "title": "Stocks Decline on OpenAI Report, Bitcoin Falls: Markets Wrap",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/traders-eye-jobs-data-as-test-for-rate-volatility-and-fed-path",
-      "snippet": "A softer-than-forecast employment report looms as a potential fresh trigger for rate volatility that would force traders to reassess their Federal Reserve expectations for 2027.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+      "snippet": "Asian stocks declined with US equity-index futures after a report on OpenAI falling behind internal targets raised questions about how much further the recovery in the AI trade can run. Bitcoin dropped for a third…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 3, 7:21 PM",
-      "coverage": 3,
-      "ts": 1796343661000
+      "time": "Dec 3, 5:25 PM",
+      "coverage": 2,
+      "ts": 1796336757000
     },
     {
       "title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
@@ -236,6 +236,23 @@
   ],
   "ticker": [
     {
+      "time": "9:48 PM",
+      "title": "CNBC — Moody's downgrades Nike on prolonged turnaround, weak cash flow",
+      "url": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
+      "ts": 1796352510000,
+      "snippet": "Moody's cut Nike's senior unsecured rating to A3 from A2 and kept its outlook negative, citing a prolonged turnaround and pressure in Greater China.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108368266-1790359794492-gettyimages-2279041096-img_9363.jpeg?v=1790359907&w=1920&h=1080"
+    },
+    {
+      "time": "9:46 PM",
+      "title": "WSJ Markets — Reversing Yen Weakness Hinges on Japan’s Own Policy Moves",
+      "url": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main",
+      "ts": 1796352360000,
+      "snippet": "A fundamental reversal of the yen’s depreciation will require Japan’s own efforts, such as restoring fiscal credibility and delivering steady interest-rate increases by the Bank of Japan, said Nomura.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "9:39 PM",
       "title": "Investing.com — OpenAI falls short of Q4 revenue targets amid GPT-6.2 slowdown- WSJ",
       "url": "https://www.investing.com/news/stock-market-news/openai-falls-short-of-q4-revenue-targets-amid-gpt62-slowdown-wsj-5065995",
@@ -308,22 +325,6 @@
       "url": "https://www.investing.com/news/stock-market-news/41-since-picked-10-in-3-days-ais-tech-picks-ride-chip-rebound-5065959",
       "ts": 1796350168000,
       "image": "https://content-media.investing.com/news/moved_LYNXMPEM721MT_L.jpg"
-    },
-    {
-      "time": "9:09 PM",
-      "title": "CNBC — S&P 500 futures are flat as traders await big November jobs report: Live updates",
-      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-      "ts": 1796350160000,
-      "snippet": "Traders looked ahead to November's payrolls report, which is due on Friday morning.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556478-1795186653493-108556478-1795186592615-gettyimages-2305474808-US_STOCKS.jpg?v=1795186665&w=1920&h=1080"
-    },
-    {
-      "time": "9:04 PM",
-      "title": "WSJ Markets — Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
-      "url": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=rss_markets_main",
-      "ts": 1796349840000,
-      "snippet": "CEO Greg Abel faces investors far less tolerant of what makes Berkshire different—and far more willing to share those views when the stock underperforms",
-      "image": "https://images.wsj.net/im-14238852"
     }
   ]
 }
