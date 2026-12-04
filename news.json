@@ -1,8 +1,28 @@
 {
-  "generated_at": "Dec 4, 2026, 12:31 PM ET",
+  "generated_at": "Dec 4, 2026, 12:34 PM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796405480073,
+  "updated_ts": 1796405681722,
   "articles": [
+    {
+      "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+      "snippet": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
+      "image": "https://images.mktw.net/im-94348381",
+      "time": "Dec 4, 10:03 AM",
+      "coverage": 5,
+      "ts": 1796396580000
+    },
+    {
+      "title": "U.S. Stocks Fall as OpenAI Slowdown Sparks Tech Slide",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
+      "snippet": "U.S. stocks fell after signs of slowing growth at OpenAI put tech stocks under pressure.",
+      "image": "https://images.wsj.net/im-92044888",
+      "time": "Dec 4, 12:30 PM",
+      "coverage": 4,
+      "ts": 1796405400000
+    },
     {
       "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
       "source": "CNBC",
@@ -12,16 +32,6 @@
       "time": "Dec 4, 12:26 PM",
       "coverage": 4,
       "ts": 1796405163000
-    },
-    {
-      "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
-      "snippet": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
-      "image": "https://images.mktw.net/im-94348381",
-      "time": "Dec 4, 10:03 AM",
-      "coverage": 4,
-      "ts": 1796396580000
     },
     {
       "title": "Trump says he hopes Nvidia’s Jensen Huang will stay while telling Republicans to press him as they wish",
@@ -96,25 +106,15 @@
       "ts": 1796398800000
     },
     {
-      "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
-      "snippet": "Treasury and European government bond yields extended their falls on Friday after a sharp miss in November’s employment report.",
-      "image": "https://images.wsj.net/im-63308618",
-      "time": "Dec 4, 9:14 AM",
-      "coverage": 3,
-      "ts": 1796393640000
-    },
-    {
-      "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
+      "title": "US Stocks Fall on Tech-Driven Slide as Nvidia Shares Tumble",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
-      "snippet": "Gold advanced as Treasuries rallied and the dollar weakened after data showing an unexpected contraction in US job openings.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+      "snippet": "US stocks fell on Friday as tech megacaps slid on deepening concerns about the artificial intelligence trade.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 3, 6:49 PM",
-      "coverage": 4,
-      "ts": 1796341791000
+      "time": "Dec 4, 7:26 AM",
+      "coverage": 3,
+      "ts": 1796387166000
     },
     {
       "title": "Blackstone’s $74.5 billion private credit fund sees fewer withdrawal requests",
@@ -238,6 +238,14 @@
   ],
   "ticker": [
     {
+      "time": "12:33 PM",
+      "title": "CNBC — Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "ts": 1796405631000,
+      "snippet": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108260298-1777376883274-108260298-1770055713191-gettyimages-2255992809-boivin-notitle260116_npFWg.jpg?v=1779296408&w=1920&h=1080"
+    },
+    {
       "time": "12:29 PM",
       "title": "CNBC — Stocks making the biggest moves Friday: Ulta, CoreWeave, Oracle, Nvidia & more",
       "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
@@ -320,13 +328,6 @@
       "ts": 1796404080000,
       "snippet": "AI will decimate jobs. But these two stocks could capitalize on a field that will grow thanks to the AI trade.",
       "image": "https://images.mktw.net/im-58282125"
-    },
-    {
-      "time": "12:07 PM",
-      "title": "Investing.com — Netherlands stocks higher at close of trade; AEX up 0.11%",
-      "url": "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-011-5067761",
-      "ts": 1796404058000,
-      "image": "https://content-media.investing.com/news/LYNXNPEB660A4_M.jpg"
     }
   ]
 }
