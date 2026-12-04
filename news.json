@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 7:38 AM ET",
+  "generated_at": "Dec 4, 2026, 7:41 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796387896341,
+  "updated_ts": 1796388106225,
   "articles": [
     {
       "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
@@ -65,6 +65,17 @@
       "ts": 1796385600000
     },
     {
+      "title": "Futures Slip on OpenAI Revenue Worries, Looming US Jobs Report",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+      "snippet": "US futures and big-tech companies declined ahead of the bell on Friday as news OpenAI is falling short of its revenue goal spurs concerns about the artificial intelligence trade. Traders will also focus on this…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 4, 7:26 AM",
+      "coverage": 4,
+      "ts": 1796387166000
+    },
+    {
       "title": "Nasdaq futures drop as OpenAI report sparks fresh doubts over AI returns",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
@@ -73,17 +84,6 @@
       "time": "Dec 4, 7:14 AM",
       "coverage": 4,
       "ts": 1796386469000
-    },
-    {
-      "title": "OpenAI Revenue Shortfall Report Sparks Fresh AI Stock Selloff",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-pulse-12-4-2026-video",
-      "snippet": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 4, 6:23 AM",
-      "coverage": 4,
-      "ts": 1796383383000
     },
     {
       "title": "Nvidia CEO Jensen Huang apologizes during public hearing",
@@ -235,6 +235,14 @@
   ],
   "ticker": [
     {
+      "time": "7:35 AM",
+      "title": "CNBC — This historic automaker is trading in the red. Morgan Stanley says it can stage a comeback",
+      "url": "https://www.cnbc.com/2026/12/04/ford-is-trading-in-the-red-morgan-stanley-says-it-can-bounce-back.html",
+      "ts": 1796387704000,
+      "snippet": "Ford Motor has struggled over the past year, but the stock could rally now as its energy subsidiary grows, the investment bank says.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561494-1796135287171-108561494-1796135173607-gettyimages-2185118899-20090101241120-99-95099.jpg?v=1796135299&w=1920&h=1080"
+    },
+    {
       "time": "7:29 AM",
       "title": "MarketWatch — Micron’s stock tends to look cheapest right before a bust. Is this time different?",
       "url": "https://www.marketwatch.com/story/microns-stock-tends-to-look-cheapest-right-before-a-bust-is-this-time-different-7d1e5b85?mod=mw_rss_topstories",
@@ -316,14 +324,6 @@
       "url": "https://www.investing.com/news/stock-market-news/why-is-iren-stock-sliding-today-93CH-5067116",
       "ts": 1796386452000,
       "image": "https://content-media.investing.com/news/LYNXNPEB8506G_M.jpg"
-    },
-    {
-      "time": "7:14 AM",
-      "title": "MarketWatch — Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
-      "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
-      "ts": 1796386440000,
-      "snippet": "Tech giants are sounding the alarm on cybersecurity. Here’s what consumers should do — and not do.",
-      "image": "https://images.mktw.net/im-08704240"
     }
   ]
 }
