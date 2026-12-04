@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 4, 2026, 12:51 PM ET",
+  "generated_at": "Dec 4, 2026, 1:25 PM ET",
   "date_key": "2026-12-04",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -148,6 +148,30 @@
       "group": "policy"
     },
     {
+      "title": "Bank of Canada set for rate hike after November broke ‘ugly streak’ for jobs: BMO",
+      "url": "https://www.cp24.com/news/canada/2026/12/04/bank-of-canada-set-for-rate-hike-after-november-broke-ugly-streak-for-jobs-bmo/",
+      "image": "https://www.cp24.com/resizer/v2/UXKKGE7A36ZLURHV5ELGZXSNEY.jpg?auth=baecf6e5490bc8901571056a55c4570a461e208cbae2aaeef22c3afc8af19fde&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 4",
+      "date": "2026-12-04T22:06:27.000Z",
+      "group": "policy"
+    },
+    {
+      "title": "Parliamentary Secretary Noormohamed highlights Government of Canada investments from Budget 2026: Masters of our destiny to support a healthy and secure future",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/parliamentary-secretary-noormohamed-highlights-government-of-canada-investments-from-budget-2026-masters-of-our-destiny-to-support-a-healthy-and-se.html",
+      "image": "",
+      "source": "ISED",
+      "badge": "ISED",
+      "analysis": false,
+      "sector": "Fiscal",
+      "time": "Dec 4",
+      "date": "2026-12-04T18:15:17.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Bank of Canada Should Raise Overnight Rate to 2.75 Percent and Maintain It Through Next Year, Says C.D. Howe Institute Monetary Policy Council",
       "url": "https://cdhowe.org/publication/mpcdecember2026/",
       "image": "https://cdhowe.org/wp-content/uploads/2026/12/Communique_MPC_2026_Dec-3-150x150.jpg",
@@ -169,30 +193,6 @@
       "sector": "Fiscal",
       "time": "Dec 3",
       "date": "2026-12-03T19:00:01.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Poilievre talks carbon taxes, avoids criticizing Carney at conservative forum in D.C.",
-      "url": "https://www.cbc.ca/news/politics/poilievre-washington-dc-trip-9.7446663?cmp=rss",
-      "image": "https://i.cbc.ca/ais/3db23a49-054c-4ea8-a195-d4888d7221c9,1796319613832/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C319%2C5927%2C3333%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Dec 3",
-      "date": "2026-12-03T18:06:59.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "The Bank of Canada Gets Back to Anti-Inflation Basics",
-      "url": "https://cdhowe.org/publication/the-bank-of-canada-gets-back-to-anti-inflation-basics/",
-      "image": "https://cdhowe.org/wp-content/uploads/2026/12/Op-Ed-Template-6-2.png",
-      "source": "C.D. Howe Institute",
-      "badge": "CDH",
-      "analysis": true,
-      "sector": "Monetary",
-      "time": "Dec 1",
-      "date": "2026-12-01T14:39:04.000Z",
       "group": "policy"
     }
   ],
@@ -237,14 +237,19 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
+    },
+    {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
     },
     {
       "source": "CDEV",
@@ -257,14 +262,9 @@
       "kept": 1
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 1
-    },
-    {
       "source": "ISED",
       "fetched": 20,
-      "kept": 3
+      "kept": 4
     },
     {
       "source": "C.D. Howe Institute",
