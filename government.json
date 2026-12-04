@@ -1,10 +1,10 @@
 {
-  "generated_at": "Dec 4, 2026, 12:17 PM ET",
+  "generated_at": "Dec 4, 2026, 12:51 PM ET",
   "date_key": "2026-12-04",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
     {
-      "title": "Ottawa awards $17M contract to deliver sea-mine drone to Royal Canadian Navy",
+      "title": "Defence firm wins $17M contract to build mine-detecting drone for Canadian military",
       "url": "https://www.cp24.com/news/canada/2026/12/04/ottawa-awards-17m-contract-to-deliver-sea-mine-drone-to-royal-canadian-navy/",
       "image": "https://www.cp24.com/resizer/v2/QRONT2SQLH5HOAZKI4LXK4JJN4.jpg?auth=5f06b93007a5e59e10a4fb8dcc15e91e5d4abf19cffc889a136c41f713b1394e&smart=true&width=1400&height=933",
       "source": "CP24",
@@ -237,14 +237,14 @@
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
+    },
+    {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
     },
     {
       "source": "CDEV",
@@ -257,6 +257,11 @@
       "kept": 1
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 1
+    },
+    {
       "source": "ISED",
       "fetched": 20,
       "kept": 3
@@ -265,11 +270,6 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 1
     }
   ]
 }
