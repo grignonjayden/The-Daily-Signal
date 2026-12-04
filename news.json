@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 9:13 AM ET",
+  "generated_at": "Dec 4, 2026, 9:17 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796393627950,
+  "updated_ts": 1796393829737,
   "articles": [
     {
       "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
@@ -167,6 +167,25 @@
       "ts": 1796392500000
     },
     {
+      "title": "Labour Force Survey, November 2026",
+      "source": "Statistics Canada",
+      "url": "https://www.statcan.gc.ca/daily-quotidien/261204/dq261204a-eng.htm",
+      "snippet": "Employment edged up in November (+24,000; +0.1%) and the employment rate was unchanged at 60.5%.",
+      "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/cg261204a001-eng.png",
+      "time": "Dec 4, 8:30 AM",
+      "ts": 1796391000000
+    },
+    {
+      "title": "Production of principal field crops, November 2026",
+      "source": "Statistics Canada",
+      "url": "https://www.statcan.gc.ca/daily-quotidien/261204/dq261204b-eng.htm",
+      "snippet": "In 2026, Canadian farmers reported producing more corn for grain, soybeans and barley, but less wheat, canola, oats, dry peas and lentils.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/TunneysPasture2022.jpg/330px-TunneysPasture2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 4, 8:30 AM",
+      "ts": 1796391000000
+    },
+    {
       "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
       "source": "U.S. SEC",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
@@ -175,24 +194,6 @@
       "fallback_image": true,
       "time": "Dec 4, 6:47 AM",
       "ts": 1796384822000
-    },
-    {
-      "title": "Indigenous people with disabilities in Canada: Updated findings for First Nations people living off reserve, Métis and Inuit, 2022",
-      "source": "Statistics Canada",
-      "url": "https://www.statcan.gc.ca/daily-quotidien/261203/dq261203a-eng.htm",
-      "snippet": "Disability prevalence among Indigenous people increased from 2017 to 2022 among First Nations people living off reserve (+8 percentage points to 40%), Métis (+10 percentage points to 40%) and Inuit (+7 percentage…",
-      "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261203/cg261203a001-eng.png",
-      "time": "Dec 3, 8:30 AM",
-      "ts": 1796304600000
-    },
-    {
-      "title": "Labour productivity, hourly compensation and unit labour cost, third quarter 2026",
-      "source": "Statistics Canada",
-      "url": "https://www.statcan.gc.ca/daily-quotidien/261203/dq261203b-eng.htm",
-      "snippet": "The labour productivity of Canadian businesses decreased 0.6% in the third quarter, after rising 1.2% in the second quarter. The decrease in the third quarter was the result of hours worked (+1.2%) increasing faster…",
-      "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261203/cg261203b001-eng.png",
-      "time": "Dec 3, 8:30 AM",
-      "ts": 1796304600000
     },
     {
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
@@ -236,20 +237,20 @@
   ],
   "ticker": [
     {
-      "time": "9:12 AM",
-      "title": "CNBC — Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-      "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-      "ts": 1796393562000,
-      "snippet": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564529-1796391466204-108564529-17963912532026-12-04t132831z_588947940_rc211pag09e1_rtrmadp_0_usa-trump.jpg?v=1796391495&w=1920&h=1080"
-    },
-    {
-      "time": "9:10 AM",
-      "title": "CNBC — Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+      "time": "9:14 AM",
+      "title": "CNBC — Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
       "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "ts": 1796393420000,
+      "ts": 1796393698000,
       "snippet": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
       "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080"
+    },
+    {
+      "time": "9:13 AM",
+      "title": "CNBC — Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+      "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+      "ts": 1796393612000,
+      "snippet": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564529-1796391466204-108564529-17963912532026-12-04t132831z_588947940_rc211pag09e1_rtrmadp_0_usa-trump.jpg?v=1796391495&w=1920&h=1080"
     },
     {
       "time": "9:07 AM",
