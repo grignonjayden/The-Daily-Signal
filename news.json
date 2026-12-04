@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 8:53 AM ET",
+  "generated_at": "Dec 4, 2026, 8:56 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796392388443,
+  "updated_ts": 1796392590438,
   "articles": [
     {
       "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
@@ -235,11 +235,19 @@
   ],
   "ticker": [
     {
-      "time": "8:49 AM",
+      "time": "8:55 AM",
       "title": "CNBC — Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
       "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-      "ts": 1796392143000,
+      "ts": 1796392553000,
       "image": "https://image.cnbcfm.com/api/v1/image/108564529-1796391466204-108564529-17963912532026-12-04t132831z_588947940_rc211pag09e1_rtrmadp_0_usa-trump.jpg?v=1796391495&w=1920&h=1080"
+    },
+    {
+      "time": "8:54 AM",
+      "title": "CNBC — Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "ts": 1796392480000,
+      "snippet": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080"
     },
     {
       "time": "8:45 AM",
@@ -248,14 +256,6 @@
       "ts": 1796391939000,
       "snippet": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
       "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080"
-    },
-    {
-      "time": "8:45 AM",
-      "title": "CNBC — Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
-      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "ts": 1796391925000,
-      "snippet": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080"
     },
     {
       "time": "8:44 AM",
@@ -278,6 +278,15 @@
       "url": "https://www.investing.com/news/stock-market-news/why-is-alvotech-stock-surging-today-93CH-5067434",
       "ts": 1796391889000,
       "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
+    },
+    {
+      "time": "8:40 AM",
+      "title": "Bloomberg — Short Covering Makes Traders Wonder If Rebound Is Doomed to Fail",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/short-covering-makes-traders-wonder-if-rebound-is-doomed-to-fail",
+      "ts": 1796391611000,
+      "snippet": "Short covering and mechanical position shuffling have contributed to the stock market’s quick rebound. Now investors are wondering if the rally has anything more fundamental going for it.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "8:40 AM",
@@ -316,14 +325,6 @@
       "url": "https://www.investing.com/news/stock-market-news/ingram-micro-stock-falls-as-platinum-equity-prices-share-offering-5067407",
       "ts": 1796391199000,
       "image": "https://content-media.investing.com/news/LYNXMPEM502AK_1200_L.jpg"
-    },
-    {
-      "time": "8:32 AM",
-      "title": "Globe and Mail — A breakdown of the big banks’ fourth-quarter earnings",
-      "url": "https://www.theglobeandmail.com/business/article-canada-banks-earnings-fourth-quarter-results-2026/",
-      "ts": 1796391149000,
-      "snippet": "It was a mixed quarter for Canada’s largest lenders, with some reporting a rare earnings miss",
-      "image": "https://www.theglobeandmail.com/resizer/v2/ZUIBGW5DGZEB3AZJVN6NK362AE.JPG?auth=8e3a67a711160cf85dc7b4694f205efa6a2d2724e2ca4504274dece1888ed713&smart=true&width=6019&height=4128"
     }
   ]
 }
