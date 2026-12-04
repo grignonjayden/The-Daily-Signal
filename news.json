@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 9:17 AM ET",
+  "generated_at": "Dec 4, 2026, 9:20 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796393829737,
+  "updated_ts": 1796394029893,
   "articles": [
     {
       "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
@@ -75,6 +75,16 @@
       "ts": 1796385600000
     },
     {
+      "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
+      "snippet": "Treasury and European government bond yields extended their falls on Friday after a sharp miss in November’s employment report.",
+      "image": "https://images.wsj.net/im-63308618",
+      "time": "Dec 4, 9:14 AM",
+      "coverage": 4,
+      "ts": 1796393640000
+    },
+    {
       "title": "U.S. unexpectedly shed jobs in November; unemployment rate falls to 4.0%",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-slower-pace-of-us-job-growth-expected-in-november-after-octobers-surge/",
@@ -93,16 +103,6 @@
       "time": "Dec 3, 11:46 AM",
       "coverage": 6,
       "ts": 1796316374000
-    },
-    {
-      "title": "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
-      "snippet": "Treasury and European government bond yields fell as equity and cryptocurrency market jitters continued.",
-      "image": "https://images.wsj.net/im-63308618",
-      "time": "Dec 4, 5:02 AM",
-      "coverage": 4,
-      "ts": 1796378520000
     },
     {
       "title": "Thursday’s top insider buys and sells: Airbnb, Palantir, Six Flags",
@@ -237,6 +237,14 @@
   ],
   "ticker": [
     {
+      "time": "9:15 AM",
+      "title": "MarketWatch — ‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "ts": 1796393700000,
+      "snippet": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+      "image": "https://images.mktw.net/im-50910665"
+    },
+    {
       "time": "9:14 AM",
       "title": "CNBC — Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
       "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
@@ -245,12 +253,29 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080"
     },
     {
+      "time": "9:14 AM",
+      "title": "WSJ Markets — Dollar Falls as Dismal Payrolls Weigh on Fed Outlook",
+      "url": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main",
+      "ts": 1796393640000,
+      "snippet": "The dollar weakened alongside Treasury yields, as disappointing payrolls data reduced the prospect of prolonged monetary tightening.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "9:13 AM",
       "title": "CNBC — Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
       "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
       "ts": 1796393612000,
       "snippet": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
       "image": "https://image.cnbcfm.com/api/v1/image/108564529-1796391466204-108564529-17963912532026-12-04t132831z_588947940_rc211pag09e1_rtrmadp_0_usa-trump.jpg?v=1796391495&w=1920&h=1080"
+    },
+    {
+      "time": "9:10 AM",
+      "title": "CNBC — SpaceX shares to nearly double as it starts sending data centers to space, says Bernstein",
+      "url": "https://www.cnbc.com/2026/12/04/spacex-shares-to-double-on-space-data-center-plans-says-bernstein.html",
+      "ts": 1796393454000,
+      "snippet": "SpaceX's shares could nearly double as it takes more steps toward sending critical data center infrastructure to space, according to Bernstein.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108551966-1794838275971-gettyimages-2305307391-vcg111682496862.jpeg?v=1794838318&w=1920&h=1080"
     },
     {
       "time": "9:07 AM",
@@ -294,42 +319,18 @@
     },
     {
       "time": "9:00 AM",
+      "title": "CNBC — Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
+      "url": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
+      "ts": 1796392832000,
+      "snippet": "CNBC is now accepting nominations for its annual Changemakers list of women leading and disrupting in business, from the S&P 500 to sports and philanthropy.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108130161-1744300984020-NUP_207394_03487.jpg?v=1744301546&w=1920&h=1080"
+    },
+    {
+      "time": "9:00 AM",
       "title": "Investing.com — Why is Zumiez stock sliding today?",
       "url": "https://www.investing.com/news/stock-market-news/why-is-zumiez-stock-sliding-today-93CH-5067467",
       "ts": 1796392830000,
       "image": "https://content-media.investing.com/news/LYNXNPEB9606Q_M.jpg"
-    },
-    {
-      "time": "9:00 AM",
-      "title": "Globe and Mail — Vast majority of workers would prefer a cash payment to a holiday party",
-      "url": "https://www.theglobeandmail.com/business/careers/article-vast-majority-of-workers-would-prefer-a-cash-payment-to-a-holiday/",
-      "ts": 1796392800000,
-      "snippet": "Workers may overestimate how much their company spends and underestimate the benefit of the annual gathering",
-      "image": "https://www.theglobeandmail.com/resizer/v2/XX3NCLJHGJDKXCQ4ZCAA7VEMCE.jpg?auth=ad4ee707f6b822c38bb5f18a407486f329fcd49a1d63dbcc04bf18fbc915da2d&smart=true&width=2120&height=1414"
-    },
-    {
-      "time": "8:58 AM",
-      "title": "CNBC — The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
-      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-      "ts": 1796392693000,
-      "snippet": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
-      "image": "https://image.cnbcfm.com/api/v1/image/107422893-1717184417711-gettyimages-1437761046-dsc04600.jpeg?v=1772567367&w=1920&h=1080"
-    },
-    {
-      "time": "8:57 AM",
-      "title": "Investing.com — Why is Freedom Holding stock collapsing today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-freedom-holding-stock-collapsing-today-93CH-5067458",
-      "ts": 1796392639000,
-      "image": "https://content-media.investing.com/news/LYNXNPEC3B0CQ_M.jpg"
-    },
-    {
-      "time": "8:57 AM",
-      "title": "WSJ Markets — Gold Recoups Some Losses After U.S. Nonfarm Payrolls",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
-      "ts": 1796392620000,
-      "snippet": "Gold prices clawed back a portion of earlier losses as a surprisingly soft U.S. nonfarm payrolls report weighed on the dollar.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
