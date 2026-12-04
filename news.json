@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 12:51 PM ET",
+  "generated_at": "Dec 4, 2026, 12:55 PM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796406692842,
+  "updated_ts": 1796406908269,
   "articles": [
     {
       "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
@@ -12,6 +12,16 @@
       "time": "Dec 4, 10:03 AM",
       "coverage": 5,
       "ts": 1796396580000
+    },
+    {
+      "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "snippet": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556478-1795186653493-108556478-1795186592615-gettyimages-2305474808-US_STOCKS.jpg?v=1795186665&w=1920&h=1080",
+      "time": "Dec 4, 12:51 PM",
+      "coverage": 4,
+      "ts": 1796406694000
     },
     {
       "title": "Gold Futures Turn Positive as U.S. Jobs Data Hit Dollar, Yields",
@@ -33,16 +43,6 @@
       "time": "Dec 4, 12:30 PM",
       "coverage": 4,
       "ts": 1796405400000
-    },
-    {
-      "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-      "snippet": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556478-1795186653493-108556478-1795186592615-gettyimages-2305474808-US_STOCKS.jpg?v=1795186665&w=1920&h=1080",
-      "time": "Dec 4, 12:26 PM",
-      "coverage": 4,
-      "ts": 1796405163000
     },
     {
       "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
@@ -238,12 +238,37 @@
   ],
   "ticker": [
     {
-      "time": "12:50 PM",
+      "time": "12:53 PM",
       "title": "CNBC — Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
       "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "ts": 1796406656000,
+      "ts": 1796406838000,
       "snippet": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
       "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080"
+    },
+    {
+      "time": "12:53 PM",
+      "title": "CNBC — Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+      "url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
+      "ts": 1796406834000,
+      "snippet": "Wealthy investors have rushed into tax-aware long short portfolios. Competition for assets among rival brokers follows Schwab and Fidelity changes.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108563855-1796320915302-gettyimages-669417408-CHARLES_SCHWAB_EARNS.jpeg?v=1796320929&w=1920&h=1080"
+    },
+    {
+      "time": "12:49 PM",
+      "title": "MarketWatch — This hedge-fund manager says these two stocks could be the real AI play",
+      "url": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
+      "ts": 1796406540000,
+      "snippet": "AI will decimate jobs. But these two stocks could capitalize on a field that will grow thanks to the AI trade.",
+      "image": "https://images.mktw.net/im-58282125"
+    },
+    {
+      "time": "12:46 PM",
+      "title": "Bloomberg — Lamborghini CEO: Why We’re Staying in Italy",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/lamborghini-ceo-why-we-re-staying-in-italy-video",
+      "ts": 1796406384000,
+      "snippet": "Lamborghini CEO Stephan Winkelmann joins Bloomberg Open Interest to reveal why the Italian supercar maker refuses to shift production to America, how Trump-era tariffs and currency swings threaten profit margins, and…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "12:38 PM",
@@ -306,29 +331,6 @@
       "ts": 1796404980000,
       "snippet": "Find insight on BMW, Michelin and more in the latest Market Talks covering the auto and transport sector..",
       "image": "https://images.wsj.net/im-38727190"
-    },
-    {
-      "time": "12:20 PM",
-      "title": "CNBC — 'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
-      "url": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
-      "ts": 1796404807000,
-      "snippet": "Elon Musk donated roughly $515 million trying to keep Republicans in power in 2026. Now, even the billionaire is questioning whether it was worth it.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564646-1796400864576-108564646-17963963092025-03-31t013232z_861938462_rc2znda7jijk_rtrmadp_0_usa-election-wisconsin-musk.jpg?v=1796403501&w=1920&h=1080"
-    },
-    {
-      "time": "12:16 PM",
-      "title": "CNBC — Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
-      "url": "https://www.cnbc.com/2026/12/04/nvidia-broadcom-micron-profit-growth.html",
-      "ts": 1796404565000,
-      "snippet": "The chip makers at the heart of AI are fueling nearly 40% of S&P profit growth. Why that could be a problem.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108563750-1796333848085-108563750-1796317024272-gettyimages-2307454543-NVIDIA_SENATE.jpeg?v=1796333878&w=1920&h=1080"
-    },
-    {
-      "time": "12:12 PM",
-      "title": "Investing.com — Large-cap dividend stocks with yields above 3%",
-      "url": "https://www.investing.com/news/stock-market-news/largecap-dividend-stocks-with-yields-above-3-93CH-5067773",
-      "ts": 1796404377000,
-      "image": "https://content-media.investing.com/news/LYNXMPEM5H10K_1200_L.jpg"
     }
   ]
 }
