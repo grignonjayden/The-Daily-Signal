@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 3, 2026, 9:03 PM ET",
+  "generated_at": "Dec 3, 2026, 9:06 PM ET",
   "date_key": "2026-12-03",
-  "updated_ts": 1796349813073,
+  "updated_ts": 1796350012639,
   "articles": [
     {
       "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
@@ -115,15 +115,14 @@
       "ts": 1796342818000
     },
     {
-      "title": "Korean Won Advances to Two-Year High, Defying Dollar Strength",
+      "title": "Asian Stocks Rise as Korea Rallies, Bitcoin Sinks: Markets Wrap",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-won-advances-to-two-year-high-defying-dollar-strength",
-      "snippet": "South Korea’s won advanced to its highest level against the dollar in more than two years as the nation’s giant chipmakers converted their foreign-exchange earnings into local currency and as overseas buyers bought…",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+      "snippet": "Asian stocks rose as gains in chipmakers bolstered sentiment and helped sustain the recovery in the artificial intelligence trade following November’s turmoil. Bitcoin traded near a two-year low after plunging on…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 3, 8:45 PM",
-      "coverage": 2,
-      "ts": 1796348750000
+      "time": "Dec 3, 5:25 PM",
+      "ts": 1796336757000
     },
     {
       "title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
@@ -236,6 +235,14 @@
   ],
   "ticker": [
     {
+      "time": "9:04 PM",
+      "title": "WSJ Markets — Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
+      "url": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=rss_markets_main",
+      "ts": 1796349840000,
+      "snippet": "CEO Greg Abel faces investors far less tolerant of what makes Berkshire different—and far more willing to share those views when the stock underperforms",
+      "image": "https://images.wsj.net/im-14238852"
+    },
+    {
       "time": "9:02 PM",
       "title": "WSJ Markets — Oil Muted as Positive Supply Signs Vie With War Risks",
       "url": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97?mod=rss_markets_main",
@@ -259,6 +266,15 @@
       "ts": 1796348880000,
       "snippet": "The yen’s renewed weakness has raised alarm over possible currency intervention, but some analysts are doubtful about the effectiveness of such action.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "8:45 PM",
+      "title": "Bloomberg — Korean Won Advances to Two-Year High, Defying Dollar Strength",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-won-advances-to-two-year-high-defying-dollar-strength",
+      "ts": 1796348750000,
+      "snippet": "South Korea’s won advanced to its highest level against the dollar in more than two years as the nation’s giant chipmakers converted their foreign-exchange earnings into local currency and as overseas buyers bought…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     },
     {
@@ -313,24 +329,6 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat",
       "ts": 1796345380000,
       "snippet": "Philippine inflation eased in November for the first time in three months thanks to lower prices for fuel and food, as well as a series of interest rate hikes by the central bank.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "7:41 PM",
-      "title": "Bloomberg — Beijing HyperStrong CEO on CATL Parnership",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/beijing-hyperstrong-ceo-on-catl-parnership-video",
-      "ts": 1796344880000,
-      "snippet": "Chinese energy-storage firm, Beijing HyperStrong, is ramping up its global ambitions, saying it expects overseas markets to account for half its revenue by around 2029. CEO, Jianhui Zhang, told Bloomberg’s Annabelle…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "7:41 PM",
-      "title": "Bloomberg — Korean Stocks Rise 20% In Just Seven Sessions as AI Fears Ease",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb",
-      "ts": 1796344862000,
-      "snippet": "South Korean stocks advanced, pushing the benchmark index’s gain from a November low to more than 20% as traders piled back into the AI trade after a steep selloff made valuations attractive.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     }
