@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 8:19 AM ET",
+  "generated_at": "Dec 4, 2026, 8:22 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796390350064,
+  "updated_ts": 1796390549877,
   "articles": [
     {
       "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
@@ -12,16 +12,6 @@
       "time": "Dec 4, 7:26 AM",
       "coverage": 6,
       "ts": 1796387191000
-    },
-    {
-      "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-      "snippet": "The Wall Street Journal reported that OpenAI was struggling to meet its internal revenue targets for the fourth quarter.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556478-1795186653493-108556478-1795186592615-gettyimages-2305474808-US_STOCKS.jpg?v=1795186665&w=1920&h=1080",
-      "time": "Dec 4, 8:15 AM",
-      "coverage": 5,
-      "ts": 1796390134000
     },
     {
       "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
@@ -75,6 +65,16 @@
       "ts": 1796385600000
     },
     {
+      "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "snippet": "The Wall Street Journal reported that OpenAI was struggling to meet its internal revenue targets for the fourth quarter.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556478-1795186653493-108556478-1795186592615-gettyimages-2305474808-US_STOCKS.jpg?v=1795186665&w=1920&h=1080",
+      "time": "Dec 4, 8:15 AM",
+      "coverage": 4,
+      "ts": 1796390134000
+    },
+    {
       "title": "TSX futures inch higher ahead of U.S., Canadian jobs data",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/tsx-futures-inch-higher-ahead-of-us-canadian-jobs-data-5067195",
@@ -106,14 +106,15 @@
       "ts": 1796316374000
     },
     {
-      "title": "Stock Futures Lower as Tech Jitters Return on OpenAI Revenue Concerns",
+      "title": "Gold Futures Drop on Stronger Dollar, With Focus on U.S. Jobs Data",
       "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
-      "snippet": "U.S. stock futures were lower on revived fears over the sustainability of a tech-led market rebound.",
-      "image": "https://images.wsj.net/im-92044888",
-      "time": "Dec 4, 4:32 AM",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
+      "snippet": "Gold prices fell on a stronger dollar ahead of U.S. nonfarm payrolls expected later on Friday.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 4, 4:18 AM",
       "coverage": 4,
-      "ts": 1796376720000
+      "ts": 1796375880000
     },
     {
       "title": "What to know ahead of Nvidia CEO Jensen Huang’s public testimony on Capitol Hill",
@@ -236,20 +237,28 @@
   ],
   "ticker": [
     {
+      "time": "8:20 AM",
+      "title": "CNBC — Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
+      "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796390401000,
+      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108548936-1794404591072-gettyimages-2304380294-vcg111680932158.jpeg?v=1794404627&w=1920&h=1080"
+    },
+    {
+      "time": "8:20 AM",
+      "title": "WSJ Markets — Stock Futures Mostly Lower as Tech Jitters Return",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
+      "ts": 1796390400000,
+      "snippet": "U.S. stock futures were mostly lower on revived fears over the sustainability of a tech-led market rebound, but European stocks recovered after opening lower.",
+      "image": "https://images.wsj.net/im-92044888"
+    },
+    {
       "time": "8:15 AM",
       "title": "MarketWatch — We have $4 million in a traditional 401(k) after 50 years of marriage. Do we face astronomical taxes?",
       "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
       "ts": 1796390100000,
       "snippet": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
       "image": "https://images.mktw.net/im-35031093"
-    },
-    {
-      "time": "8:12 AM",
-      "title": "CNBC — Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
-      "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
-      "ts": 1796389966000,
-      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108548936-1794404591072-gettyimages-2304380294-vcg111680932158.jpeg?v=1794404627&w=1920&h=1080"
     },
     {
       "time": "8:11 AM",
@@ -322,14 +331,6 @@
       "ts": 1796388673000,
       "snippet": "Bitcoin kept falling Friday after slumping 9% overnight, dragging the global crypto market's value below US$2-trillion, after an unusual call from U.S. technology firms for stronger cryptography fuelled concerns…",
       "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-04-2026%2Ft_6085390eaafb4626952a7132eeab2c5e_name_2026_12_04T071940Z_1_LOP320704122026RP1_RTRMADP_BASEIMAGE_960X540_FINTECH_CRYPTO_CAPTIONED.JPG?auth=081216d47215e062190e76b23513b1a471627d892b5e9d66256623304b053b27&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "7:50 AM",
-      "title": "CNBC — Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
-      "url": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
-      "ts": 1796388603000,
-      "snippet": "Russia has accused European governments of discussing plans to blockade and potentially annex Kaliningrad.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564430-1796382128853-gettyimages-2307294376-AFP_D99V2BW.jpeg?v=1796382174&w=1920&h=1080"
     }
   ]
 }
