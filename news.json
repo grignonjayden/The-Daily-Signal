@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 5:07 PM ET",
+  "generated_at": "Dec 4, 2026, 5:11 PM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796422070629,
+  "updated_ts": 1796422271449,
   "articles": [
     {
       "title": "NVIDIA delays quarterly filing amid Huang probe and control failures",
@@ -14,6 +14,16 @@
       "ts": 1796421456000
     },
     {
+      "title": "Nvidia says quarterly earnings filing will be delayed",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "snippet": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564924-1796413952895-108564924-1796413037347-gettyimages-2308180081-vcg111686792037.jpg?v=1796413966&w=1920&h=1080",
+      "time": "Dec 4, 5:08 PM",
+      "coverage": 6,
+      "ts": 1796422120000
+    },
+    {
       "title": "Nvidia shares slide as Semafor reports company expected to delay 10-Q filing",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502",
@@ -22,16 +32,6 @@
       "time": "Dec 4, 5:01 PM",
       "coverage": 6,
       "ts": 1796421706000
-    },
-    {
-      "title": "Nvidia says quarterly earnings filing will be delayed",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-      "snippet": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564924-1796413952895-108564924-1796413037347-gettyimages-2308180081-vcg111686792037.jpg?v=1796413966&w=1920&h=1080",
-      "time": "Dec 4, 4:58 PM",
-      "coverage": 6,
-      "ts": 1796421496000
     },
     {
       "title": "Nvidia to Delay SEC Report in Wake of Jensen Huang Scandal",
@@ -237,20 +237,28 @@
   ],
   "ticker": [
     {
+      "time": "5:09 PM",
+      "title": "WSJ Markets — Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+      "ts": 1796422140000,
+      "snippet": "The AI chip maker had promised in investors on Nov. 17 that the filing to the SEC would be sent in the coming weeks.",
+      "image": "https://images.wsj.net/im-61049744"
+    },
+    {
+      "time": "5:09 PM",
+      "title": "WSJ Markets — Financial Services Roundup: Market Talk",
+      "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-62e0fa44?mod=rss_markets_main",
+      "ts": 1796422140000,
+      "snippet": "Find insight on National Bank, Deutsche Bank, U.K. bank stocks and more in the latest Market Talks covering financial services.",
+      "image": "https://images.wsj.net/im-49803959"
+    },
+    {
       "time": "5:03 PM",
       "title": "CNBC — TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
       "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
       "ts": 1796421816000,
       "snippet": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
       "image": "https://image.cnbcfm.com/api/v1/image/108564991-1796417525009-gettyimages-2308304197-aw1a9492_z355lnx4.jpeg?v=1796417569&w=1920&h=1080"
-    },
-    {
-      "time": "5:03 PM",
-      "title": "WSJ Markets — Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
-      "ts": 1796421780000,
-      "snippet": "The AI chipmaker had promised in investors on Nov. 17 that the filing to the SEC would be filed in the coming weeks.",
-      "image": "https://images.wsj.net/im-61049744"
     },
     {
       "time": "5:00 PM",
@@ -323,15 +331,6 @@
       "ts": 1796420578000,
       "snippet": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
       "image": "https://image.cnbcfm.com/api/v1/image/108564593-1796394400292-gettyimages-2281669178-dsc01282.jpeg?v=1796394455&w=1920&h=1080"
-    },
-    {
-      "time": "4:42 PM",
-      "title": "Bloomberg — Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
-      "ts": 1796420529000,
-      "snippet": "A US federal judge has dismissed the Department of Justice’s effort to sell an oil supertanker seized last year during a blockade of Venezuela, drawing into question the Trump administration’s strategy of capturing…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
