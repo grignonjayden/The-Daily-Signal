@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 10:22 AM ET",
+  "generated_at": "Dec 4, 2026, 10:25 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796397743394,
+  "updated_ts": 1796397944711,
   "articles": [
     {
       "title": "U.S. unexpectedly shed jobs in November; unemployment rate falls to 4.0%",
@@ -96,6 +96,16 @@
       "ts": 1796396183000
     },
     {
+      "title": "Nasdaq to pay $8 million to settle US SEC charges over microcap IPOs",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/nasdaq-to-pay-8million-to-settle-us-sec-charges-over-microcap-ipo-applications-5067513",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB316W_L.jpg",
+      "time": "Dec 4, 9:54 AM",
+      "coverage": 2,
+      "ts": 1796396094000
+    },
+    {
       "title": "Unemployment Rate Is What Matters to Economist Dutta",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/videos/2026-12-04/unemployment-rate-is-what-matters-to-economist-dutta-video",
@@ -115,15 +125,6 @@
       "time": "Dec 4, 8:31 AM",
       "coverage": 2,
       "ts": 1796391060000
-    },
-    {
-      "title": "Why is Space Exploration Technologies stock sliding today?",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-space-exploration-technologies-stock-sliding-today-93CH-5067619",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXNPEC180BO_M.jpg",
-      "time": "Dec 4, 10:03 AM",
-      "ts": 1796396607000
     },
     {
       "title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
@@ -237,6 +238,14 @@
   ],
   "ticker": [
     {
+      "time": "10:23 AM",
+      "title": "CNBC — Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "ts": 1796397797000,
+      "snippet": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080"
+    },
+    {
       "time": "10:21 AM",
       "title": "CNBC — S&P 500 falls after Nvidia shares drop, report of lackluster growth at OpenAI: Live updates",
       "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
@@ -245,12 +254,13 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108556478-1795186653493-108556478-1795186592615-gettyimages-2305474808-US_STOCKS.jpg?v=1795186665&w=1920&h=1080"
     },
     {
-      "time": "10:21 AM",
-      "title": "CNBC — Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "ts": 1796397676000,
-      "snippet": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080"
+      "time": "10:19 AM",
+      "title": "Bloomberg — BlackRock's Rieder Says AI Debt Boom Creating Investor 'Nirvana'",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/blackrock-s-rieder-debt-boom-creating-investor-nirvana-video",
+      "ts": 1796397588000,
+      "snippet": "Rick Rieder, BlackRock's chief investment officer of global fixed income, says the AI-driven debt boom is creating some of the best fixed-income opporunities in years during an interview on \"Bloomberg Open Interest.\"…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "10:16 AM",
@@ -285,6 +295,13 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080"
     },
     {
+      "time": "10:03 AM",
+      "title": "Investing.com — Why is Space Exploration Technologies stock sliding today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-space-exploration-technologies-stock-sliding-today-93CH-5067619",
+      "ts": 1796396607000,
+      "image": "https://content-media.investing.com/news/LYNXNPEC180BO_M.jpg"
+    },
+    {
       "time": "10:02 AM",
       "title": "CNBC — Bitcoin sell-off tests Trump Media’s new $200 million loan",
       "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
@@ -312,23 +329,6 @@
       "url": "https://www.investing.com/news/stock-market-news/moodys-downgrades-nike-to-a3-on-prolonged-turnaround-keeps-negative-outlook-5065994",
       "ts": 1796396446000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB305D_L.jpg"
-    },
-    {
-      "time": "10:00 AM",
-      "title": "WSJ Markets — Crude Futures Extend Losses As Oil Flows Continue",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97?mod=rss_markets_main",
-      "ts": 1796396400000,
-      "snippet": "Crude futures were in the red with oil flows continuing out of the Middle East despite shipping risks.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "10:00 AM",
-      "title": "MarketWatch — We have $4 million in a traditional 401(k) after 50 years of marriage. Do we face astronomical taxes?",
-      "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-      "ts": 1796396400000,
-      "snippet": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
-      "image": "https://images.mktw.net/im-35031093"
     }
   ]
 }
