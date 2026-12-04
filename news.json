@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 4:06 PM ET",
+  "generated_at": "Dec 4, 2026, 4:09 PM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796418361440,
+  "updated_ts": 1796418562347,
   "articles": [
     {
       "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
@@ -120,9 +120,9 @@
       "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
       "snippet": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
       "image": "https://images.mktw.net/im-03171916",
-      "time": "Dec 4, 1:33 PM",
+      "time": "Dec 4, 4:07 PM",
       "coverage": 3,
-      "ts": 1796409180000
+      "ts": 1796418420000
     },
     {
       "title": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
@@ -237,6 +237,22 @@
   ],
   "ticker": [
     {
+      "time": "4:08 PM",
+      "title": "CNBC — TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "ts": 1796418497000,
+      "snippet": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $365 billion",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564991-1796417525009-gettyimages-2308304197-aw1a9492_z355lnx4.jpeg?v=1796417569&w=1920&h=1080"
+    },
+    {
+      "time": "4:05 PM",
+      "title": "CNBC — CFTC finalizes rules for reviewing prediction-market event contracts",
+      "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+      "ts": 1796418359000,
+      "snippet": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108228651-1763585732393-gettyimages-2246902897-ah808798.jpeg?v=1779394127&w=1920&h=1080"
+    },
+    {
       "time": "4:02 PM",
       "title": "CNBC — Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off: Live updates",
       "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
@@ -287,6 +303,13 @@
       "fallback_image": true
     },
     {
+      "time": "3:50 PM",
+      "title": "Investing.com — S&P lowers Carter’s rating to ’BB’, cites demographic and competitive pressures",
+      "url": "https://www.investing.com/news/stock-market-news/sp-lowers-carters-rating-to-bb-cites-demographic-and-competitive-pressures-5067972",
+      "ts": 1796417415000,
+      "image": "https://content-media.investing.com/news/LYNXMPEM310T5_1200_L.jpg"
+    },
+    {
       "time": "3:44 PM",
       "title": "CNBC — John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
       "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
@@ -302,35 +325,11 @@
       "image": "https://content-media.investing.com/news/moved_LYNXMPEL5C0YE_L.jpg"
     },
     {
-      "time": "3:42 PM",
-      "title": "CNBC — CFTC finalizes rules for reviewing prediction-market event contracts",
-      "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
-      "ts": 1796416946000,
-      "snippet": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108228651-1763585732393-gettyimages-2246902897-ah808798.jpeg?v=1779394127&w=1920&h=1080"
-    },
-    {
       "time": "3:41 PM",
       "title": "Investing.com — January-effect small-cap tax-loss rebound candidates for 2027",
       "url": "https://www.investing.com/news/stock-market-news/januaryeffect-smallcap-taxloss-rebound-candidates-for-2027-93CH-5067956",
       "ts": 1796416882000,
       "image": "https://content-media.investing.com/news/moved_LYNXMPEM72155_L.jpg"
-    },
-    {
-      "time": "3:38 PM",
-      "title": "Bloomberg — Secret CAMELS Bank Rating Changes Finalized by US Regulators",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/secret-camels-bank-rating-changes-finalized-by-us-regulators",
-      "ts": 1796416708000,
-      "snippet": "US regulators finalized changes to how they rate banks via a secret system known as CAMELS, in another win for lenders since President Donald Trump returned to the White House.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "3:36 PM",
-      "title": "Investing.com — Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
-      "ts": 1796416580000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB31PX_L.jpg"
     }
   ]
 }
