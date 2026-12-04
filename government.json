@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 4, 2026, 11:09 AM ET",
+  "generated_at": "Dec 4, 2026, 11:43 AM ET",
   "date_key": "2026-12-04",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Ottawa awards $17M contract to deliver sea-mine drone to Royal Canadian Navy",
+      "url": "https://www.cp24.com/news/canada/2026/12/04/ottawa-awards-17m-contract-to-deliver-sea-mine-drone-to-royal-canadian-navy/",
+      "image": "https://www.cp24.com/resizer/v2/QRONT2SQLH5HOAZKI4LXK4JJN4.jpg?auth=5f06b93007a5e59e10a4fb8dcc15e91e5d4abf19cffc889a136c41f713b1394e&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Defence",
+      "time": "Dec 4",
+      "date": "2026-12-04T19:52:09.000Z",
+      "group": "sector"
+    },
     {
       "title": "Liberal MPs pass contentious Bill C-39, legislation set to go to Senate",
       "url": "https://www.cp24.com/news/canada/2026/12/03/liberal-mps-pass-contentious-bill-c-39-legislation-set-to-go-to-senate/",
@@ -13,18 +25,6 @@
       "sector": "General",
       "time": "Dec 3",
       "date": "2026-12-04T03:09:26.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "What you need to know about the controversial major projects Bill C-39",
-      "url": "https://www.cp24.com/news/canada/2026/12/03/what-you-need-to-know-about-the-controversial-major-projects-bill-c-39/",
-      "image": "https://www.cp24.com/resizer/v2/TGMOC4RMSOEAEI35M5ATJXDYRY.jpg?auth=14eb556cc2ecd2664f23c66af7078581dc30631ffa7e1791646bb7916e0b6636&smart=true&width=1400&height=924",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Infrastructure",
-      "time": "Dec 3",
-      "date": "2026-12-04T02:52:39.000Z",
       "group": "sector"
     },
     {
@@ -269,11 +269,6 @@
       "kept": 0
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
-    },
-    {
       "source": "ISED",
       "fetched": 20,
       "kept": 3
@@ -282,6 +277,11 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
     }
   ]
 }
