@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 7:28 AM ET",
+  "generated_at": "Dec 4, 2026, 7:31 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796387289600,
+  "updated_ts": 1796387492327,
   "articles": [
     {
       "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
@@ -55,6 +55,16 @@
       "ts": 1796385600000
     },
     {
+      "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "snippet": "The Wall Street Journal reported that OpenAI was struggling to meet its internal revenue targets for the fourth quarter.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556478-1795186653493-108556478-1795186592615-gettyimages-2305474808-US_STOCKS.jpg?v=1795186665&w=1920&h=1080",
+      "time": "Dec 4, 6:01 AM",
+      "coverage": 5,
+      "ts": 1796382089000
+    },
+    {
       "title": "Nasdaq futures drop as OpenAI report sparks fresh doubts over AI returns",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
@@ -74,16 +84,6 @@
       "time": "Dec 4, 6:23 AM",
       "coverage": 4,
       "ts": 1796383383000
-    },
-    {
-      "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-      "snippet": "The Wall Street Journal reported that OpenAI was struggling to meet its internal revenue targets for the fourth quarter.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556478-1795186653493-108556478-1795186592615-gettyimages-2305474808-US_STOCKS.jpg?v=1795186665&w=1920&h=1080",
-      "time": "Dec 4, 6:01 AM",
-      "coverage": 4,
-      "ts": 1796382089000
     },
     {
       "title": "Nvidia CEO Jensen Huang apologizes during public hearing",
@@ -235,6 +235,22 @@
   ],
   "ticker": [
     {
+      "time": "7:29 AM",
+      "title": "MarketWatch — Micron’s stock tends to look cheapest right before a bust. Is this time different?",
+      "url": "https://www.marketwatch.com/story/microns-stock-tends-to-look-cheapest-right-before-a-bust-is-this-time-different-7d1e5b85?mod=mw_rss_topstories",
+      "ts": 1796387340000,
+      "snippet": "A simple math exercise shows just how resilient Micron shares would be if the boom in memory-chip prices subsided.",
+      "image": "https://images.mktw.net/im-19395705"
+    },
+    {
+      "time": "7:28 AM",
+      "title": "MarketWatch — Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+      "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+      "ts": 1796387280000,
+      "snippet": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
+      "image": "https://images.mktw.net/im-94348381"
+    },
+    {
       "time": "7:21 AM",
       "title": "CNBC — Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
       "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
@@ -308,20 +324,6 @@
       "ts": 1796386440000,
       "snippet": "Tech giants are sounding the alarm on cybersecurity. Here’s what consumers should do — and not do.",
       "image": "https://images.mktw.net/im-08704240"
-    },
-    {
-      "time": "7:13 AM",
-      "title": "Investing.com — Why is CleanSpark stock sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-cleanspark-stock-sliding-today-93CH-5067115",
-      "ts": 1796386417000,
-      "image": "https://content-media.investing.com/news/LYNXNPEC3B0CQ_M.jpg"
-    },
-    {
-      "time": "7:12 AM",
-      "title": "Investing.com — US warns Britain not to extend BBC TV licence to streaming users",
-      "url": "https://www.investing.com/news/stock-market-news/us-warns-britain-not-to-extend-bbc-tv-licence-to-streaming-users-5066863",
-      "ts": 1796386345000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB30RS_L.jpg"
     }
   ]
 }
