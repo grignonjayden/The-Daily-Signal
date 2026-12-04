@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 8:59 AM ET",
+  "generated_at": "Dec 4, 2026, 9:03 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796392793037,
+  "updated_ts": 1796392994754,
   "articles": [
     {
       "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
@@ -75,6 +75,16 @@
       "ts": 1796382758000
     },
     {
+      "title": "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
+      "snippet": "Treasury and European government bond yields fell as equity and cryptocurrency market jitters continued.",
+      "image": "https://images.wsj.net/im-63308618",
+      "time": "Dec 4, 5:02 AM",
+      "coverage": 5,
+      "ts": 1796378520000
+    },
+    {
       "title": "Nasdaq futures dip as OpenAI report revives AI payoff doubts; U.S. sheds jobs",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
@@ -104,16 +114,6 @@
       "time": "Dec 3, 11:46 AM",
       "coverage": 6,
       "ts": 1796316374000
-    },
-    {
-      "title": "Jobs Report Today: Yields Slip on Stalling Labor Market; OpenAI Slowdown Sparks Tech Slide",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
-      "snippet": "The U.S. unexpectedly lost 6,000 jobs, but the unemployment rate fell",
-      "image": "https://images.wsj.net/im-925370",
-      "time": "Dec 4, 5:21 AM",
-      "coverage": 4,
-      "ts": 1796379705000
     },
     {
       "title": "SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say",
@@ -236,6 +236,30 @@
   ],
   "ticker": [
     {
+      "time": "9:01 AM",
+      "title": "CNBC — Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
+      "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796392905000,
+      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108548936-1794404591072-gettyimages-2304380294-vcg111680932158.jpeg?v=1794404627&w=1920&h=1080"
+    },
+    {
+      "time": "9:01 AM",
+      "title": "CNBC — Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "ts": 1796392883000,
+      "snippet": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080"
+    },
+    {
+      "time": "9:00 AM",
+      "title": "Globe and Mail — Vast majority of workers would prefer a cash payment to a holiday party",
+      "url": "https://www.theglobeandmail.com/business/careers/article-vast-majority-of-workers-would-prefer-a-cash-payment-to-a-holiday/",
+      "ts": 1796392800000,
+      "snippet": "Workers may overestimate how much their company spends and underestimate the benefit of the annual gathering",
+      "image": "https://www.theglobeandmail.com/resizer/v2/XX3NCLJHGJDKXCQ4ZCAA7VEMCE.jpg?auth=ad4ee707f6b822c38bb5f18a407486f329fcd49a1d63dbcc04bf18fbc915da2d&smart=true&width=2120&height=1414"
+    },
+    {
       "time": "8:58 AM",
       "title": "CNBC — The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
       "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
@@ -251,12 +275,13 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108564529-1796391466204-108564529-17963912532026-12-04t132831z_588947940_rc211pag09e1_rtrmadp_0_usa-trump.jpg?v=1796391495&w=1920&h=1080"
     },
     {
-      "time": "8:54 AM",
-      "title": "CNBC — Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
-      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "ts": 1796392480000,
-      "snippet": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080"
+      "time": "8:57 AM",
+      "title": "WSJ Markets — Gold Recoups Some Losses After U.S. Nonfarm Payrolls",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
+      "ts": 1796392620000,
+      "snippet": "Gold prices clawed back a portion of earlier losses as a surprisingly soft U.S. nonfarm payrolls report weighed on the dollar.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "8:53 AM",
@@ -273,14 +298,6 @@
       "ts": 1796391939000,
       "snippet": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
       "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080"
-    },
-    {
-      "time": "8:44 AM",
-      "title": "CNBC — Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
-      "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
-      "ts": 1796391898000,
-      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108548936-1794404591072-gettyimages-2304380294-vcg111680932158.jpeg?v=1794404627&w=1920&h=1080"
     },
     {
       "time": "8:44 AM",
@@ -309,22 +326,6 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/short-covering-makes-traders-wonder-if-rebound-is-doomed-to-fail",
       "ts": 1796391611000,
       "snippet": "Short covering and mechanical position shuffling have contributed to the stock market’s quick rebound. Now investors are wondering if the rally has anything more fundamental going for it.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "8:40 AM",
-      "title": "Investing.com — Farmland Partners stock rises on strategic review announcement",
-      "url": "https://www.investing.com/news/stock-market-news/farmland-partners-stock-rises-on-strategic-review-announcement-5067424",
-      "ts": 1796391607000,
-      "image": "https://content-media.investing.com/news/LYNXMPEM5F12L_1200_L.jpg"
-    },
-    {
-      "time": "8:40 AM",
-      "title": "Bloomberg — Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets",
-      "ts": 1796391604000,
-      "snippet": "Treasuries rallied after a surprisingly weak US jobs report prompted traders to scale back bets on how aggressively the Federal Reserve will tighten monetary policy to curb inflation.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     }

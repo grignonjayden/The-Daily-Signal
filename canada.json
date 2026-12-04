@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 4, 2026, 8:29 AM ET",
+  "generated_at": "Dec 4, 2026, 9:03 AM ET",
   "date_key": "2026-12-04",
   "sections": [
     {
@@ -132,12 +132,12 @@
           "name": "5-year Canada bond yield",
           "value": "3.61%",
           "delta": {
-            "value": "5 bps",
+            "value": "0 bps",
             "label": "vs day before",
-            "dir": "up"
+            "dir": "flat"
           },
           "note": "Fixed mortgage rates tend to follow this yield.",
-          "as_of": "Bank of Canada · Dec 2, 2026",
+          "as_of": "Bank of Canada · Dec 3, 2026",
           "url": "https://www.bankofcanada.ca/rates/interest-rates/bond-yields/benchmark-bond-yields/"
         }
       ]
@@ -214,8 +214,7 @@
           },
           "note": "How much prices overall rose over the past 12 months. The Bank of Canada aims for 2%.",
           "as_of": "Statistics Canada · October 2026",
-          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
-          "stale": true
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401"
         },
         {
           "name": "Food prices",
@@ -227,21 +226,19 @@
           },
           "note": "How much food prices rose over the past 12 months.",
           "as_of": "Statistics Canada · October 2026",
-          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
-          "stale": true
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401"
         },
         {
           "name": "Unemployment rate",
-          "value": "6.7%",
+          "value": "6.4%",
           "delta": {
-            "value": "0.2 pts",
+            "value": "0.3 pts",
             "label": "vs last month",
-            "dir": "up"
+            "dir": "down"
           },
           "note": "Share of people looking for work who can’t find a job.",
-          "as_of": "Statistics Canada · October 2026",
-          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028701",
-          "stale": true
+          "as_of": "Statistics Canada · November 2026",
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028701"
         }
       ]
     }
