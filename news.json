@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 8:42 AM ET",
+  "generated_at": "Dec 4, 2026, 8:46 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796391772106,
+  "updated_ts": 1796391975139,
   "articles": [
     {
       "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
@@ -75,15 +75,15 @@
       "ts": 1796390134000
     },
     {
-      "title": "Futures Slip on OpenAI Revenue Worries, Looming US Jobs Report",
+      "title": "OpenAI Revenue Shortfall Report Sparks Fresh AI Stock Selloff",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
-      "snippet": "US futures and big-tech companies declined ahead of the bell on Friday as news OpenAI is falling short of its revenue goal spurs concerns about the artificial intelligence trade. Traders will also focus on this…",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-pulse-12-4-2026-video",
+      "snippet": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 4, 7:26 AM",
+      "time": "Dec 4, 6:23 AM",
       "coverage": 4,
-      "ts": 1796387166000
+      "ts": 1796383383000
     },
     {
       "title": "Nvidia CEO Jensen Huang apologizes during public hearing",
@@ -236,19 +236,35 @@
   ],
   "ticker": [
     {
-      "time": "8:40 AM",
+      "time": "8:45 AM",
+      "title": "CNBC — Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "ts": 1796391925000,
+      "snippet": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080"
+    },
+    {
+      "time": "8:44 AM",
+      "title": "CNBC — Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
+      "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796391898000,
+      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108548936-1794404591072-gettyimages-2304380294-vcg111680932158.jpeg?v=1794404627&w=1920&h=1080"
+    },
+    {
+      "time": "8:44 AM",
       "title": "CNBC — Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
       "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-      "ts": 1796391608000,
+      "ts": 1796391893000,
       "image": "https://image.cnbcfm.com/api/v1/image/108564529-1796391466204-108564529-17963912532026-12-04t132831z_588947940_rc211pag09e1_rtrmadp_0_usa-trump.jpg?v=1796391495&w=1920&h=1080"
     },
     {
-      "time": "8:35 AM",
-      "title": "CNBC — U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
-      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "ts": 1796391339000,
-      "snippet": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080"
+      "time": "8:40 AM",
+      "title": "Globe and Mail — Dominion Dynamics wins contract to deliver sea-mine detector to Royal Canadian Navy",
+      "url": "https://www.theglobeandmail.com/business/article-dominion-dynamics-wins-sea-mine-detector-contract-royal-canadian-navy/",
+      "ts": 1796391600000,
+      "snippet": "Ottawa defence company will work with three partners to deliver a vessel named Desolation, in a test of federal defence innovation programs",
+      "image": "https://www.theglobeandmail.com/resizer/v2/23LV3CX7VNH7NGDMVMREU2TAVQ.JPG?auth=e8a3bae9d659e1bedda30c2522934d4199ae25a5b9169017d4fb9d9718c9d0c1&smart=true&width=4500&height=3000"
     },
     {
       "time": "8:32 AM",
@@ -306,26 +322,11 @@
     },
     {
       "time": "8:20 AM",
-      "title": "CNBC — Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
-      "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
-      "ts": 1796390401000,
-      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108548936-1794404591072-gettyimages-2304380294-vcg111680932158.jpeg?v=1794404627&w=1920&h=1080"
-    },
-    {
-      "time": "8:20 AM",
       "title": "WSJ Markets — Stock Futures Mostly Lower as Tech Jitters Return",
       "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
       "ts": 1796390400000,
       "snippet": "U.S. stock futures were mostly lower on revived fears over the sustainability of a tech-led market rebound, but European stocks recovered after opening lower.",
       "image": "https://images.wsj.net/im-92044888"
-    },
-    {
-      "time": "8:18 AM",
-      "title": "Investing.com — SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say",
-      "url": "https://www.investing.com/news/stock-market-news/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-5067332",
-      "ts": 1796390320000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB312T_L.jpg"
     }
   ]
 }
