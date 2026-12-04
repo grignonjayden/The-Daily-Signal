@@ -1,20 +1,8 @@
 {
-  "generated_at": "Dec 4, 2026, 10:01 AM ET",
+  "generated_at": "Dec 4, 2026, 10:35 AM ET",
   "date_key": "2026-12-04",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
-    {
-      "title": "Reality TV star Francesca Farago left L.A. behind for life in Ottawa, here’s why",
-      "url": "https://www.cp24.com/news/canada/2026/10/23/reality-tv-star-francesca-farago-left-la-behind-for-life-in-ottawa-heres-why/",
-      "image": "https://www.cp24.com/resizer/v2/XVN5Y2BBP5CVFCEPYCBK5XO4SA.png?auth=d71e086fac7ce6302ba817a28c04e717d63686d8cff5d31c4daa12c54791ac50&smart=true&width=1226&height=685",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Media",
-      "time": "Dec 4",
-      "date": "2026-12-04T14:00:00.000Z",
-      "group": "sector"
-    },
     {
       "title": "Liberal MPs pass contentious Bill C-39, legislation set to go to Senate",
       "url": "https://www.cp24.com/news/canada/2026/12/03/liberal-mps-pass-contentious-bill-c-39-legislation-set-to-go-to-senate/",
@@ -25,6 +13,18 @@
       "sector": "General",
       "time": "Dec 3",
       "date": "2026-12-04T03:09:26.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "What you need to know about the controversial major projects Bill C-39",
+      "url": "https://www.cp24.com/news/canada/2026/12/03/what-you-need-to-know-about-the-controversial-major-projects-bill-c-39/",
+      "image": "https://www.cp24.com/resizer/v2/TGMOC4RMSOEAEI35M5ATJXDYRY.jpg?auth=14eb556cc2ecd2664f23c66af7078581dc30631ffa7e1791646bb7916e0b6636&smart=true&width=1400&height=924",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Infrastructure",
+      "time": "Dec 3",
+      "date": "2026-12-04T02:52:39.000Z",
       "group": "sector"
     },
     {
@@ -244,7 +244,7 @@
   ],
   "feed_status": [
     {
-      "source": "Finance Canada",
+      "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
     },
@@ -252,6 +252,16 @@
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
+    },
+    {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
     },
     {
       "source": "Canada Media Fund",
@@ -264,17 +274,7 @@
       "kept": 0
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
-    },
-    {
       "source": "ISED",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
-      "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
     },
