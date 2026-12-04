@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 8:29 AM ET",
+  "generated_at": "Dec 4, 2026, 8:32 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796390950343,
+  "updated_ts": 1796391166216,
   "articles": [
     {
       "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
@@ -158,6 +158,16 @@
   ],
   "official": [
     {
+      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "source": "U.S. SEC",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "snippet": "The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/330px-US_Capitol_east_side.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 4, 6:47 AM",
+      "ts": 1796384822000
+    },
+    {
       "title": "Indigenous people with disabilities in Canada: Updated findings for First Nations people living off reserve, Métis and Inuit, 2022",
       "source": "Statistics Canada",
       "url": "https://www.statcan.gc.ca/daily-quotidien/261203/dq261203a-eng.htm",
@@ -184,16 +194,6 @@
       "fallback_image": true,
       "time": "Dec 2, 1:15 PM",
       "ts": 1796235300000
-    },
-    {
-      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
-      "source": "U.S. SEC",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
-      "snippet": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley &amp; Co. International PLC, and Morgan…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/330px-US_Capitol_east_side.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 1, 4:00 PM",
-      "ts": 1796158852000
     },
     {
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
@@ -236,6 +236,22 @@
     }
   ],
   "ticker": [
+    {
+      "time": "8:30 AM",
+      "title": "CNBC — U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "ts": 1796391059000,
+      "snippet": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080"
+    },
+    {
+      "time": "8:30 AM",
+      "title": "Globe and Mail — How another rate hike could affect mortgage rates, the Home of the Week and more top real estate stories",
+      "url": "https://www.theglobeandmail.com/business/article-real-estate-housing-news-december-4/",
+      "ts": 1796391000000,
+      "snippet": "Plus, this week’s lowest fixed and variable mortgage rates in Canada",
+      "image": "https://www.theglobeandmail.com/resizer/v2/KZSYHJJ5J5ASHHASHLXFQCY7HE.JPG?auth=85ca051c087b9158b3957c14bbf8fdd249bfa31ae2171fcf4ce8ad490e938160&smart=true&width=3600&height=2025"
+    },
     {
       "time": "8:26 AM",
       "title": "CNBC — Here are Friday's biggest analyst calls: SpaceX, Nvidia, Apple, Tesla, Ford, Monster, Biogen & more",
@@ -313,20 +329,6 @@
       "snippet": "Brookfield Asset Management is nearing a deal for a controlling stake in Middle Eastern eyewear retailer Eyewa, people familiar with the matter said, underscoring continuing interest in regional businesses despite…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "8:12 AM",
-      "title": "Investing.com — Trade Desk jumps 8% as YouTube considers opening ad inventory to third parties",
-      "url": "https://www.investing.com/news/stock-market-news/trade-desk-jumps-8-as-youtube-considers-opening-ad-inventory-to-third-parties-5067350",
-      "ts": 1796389947000,
-      "image": "https://content-media.investing.com/news/LYNXMPEM5L113_1200_L.jpg"
-    },
-    {
-      "time": "8:10 AM",
-      "title": "Investing.com — SK Hynix’s Solidigm drops $45B New York chip factory plan",
-      "url": "https://www.investing.com/news/stock-market-news/sk-hynixs-solidigm-drops-45b-new-york-chip-factory-plan-5067349",
-      "ts": 1796389857000,
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEM680H2_1200_L.jpg"
     }
   ]
 }
