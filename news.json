@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 4, 2026, 3:24 PM ET",
+  "generated_at": "Dec 4, 2026, 3:27 PM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796415861775,
+  "updated_ts": 1796416073169,
   "articles": [
+    {
+      "title": "S&P 500 falls almost 2%, Nasdaq slides nearly 3% as investors move out of Nvidia and other AI stocks: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "snippet": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556478-1795186653493-108556478-1795186592615-gettyimages-2305474808-US_STOCKS.jpg?v=1795186665&w=1920&h=1080",
+      "time": "Dec 4, 3:26 PM",
+      "coverage": 4,
+      "ts": 1796416001000
+    },
     {
       "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
       "source": "CNBC",
@@ -22,16 +32,6 @@
       "time": "Dec 4, 2:48 PM",
       "coverage": 4,
       "ts": 1796413736000
-    },
-    {
-      "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-      "snippet": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556478-1795186653493-108556478-1795186592615-gettyimages-2305474808-US_STOCKS.jpg?v=1795186665&w=1920&h=1080",
-      "time": "Dec 4, 2:42 PM",
-      "coverage": 4,
-      "ts": 1796413353000
     },
     {
       "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
@@ -54,6 +54,17 @@
       "ts": 1796412275000
     },
     {
+      "title": "OpenAI and Nvidia Add to AI Worries Ahead of Negative Payrolls Print",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-surveillance-12-4-2026-video",
+      "snippet": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 4, 12:30 PM",
+      "coverage": 4,
+      "ts": 1796405454000
+    },
+    {
       "title": "Warren Buffett buried in small ceremony attended by his children and sister",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/world/article-warren-buffett-burial-berkshire-hathaway/",
@@ -72,6 +83,16 @@
       "time": "Dec 4, 9:36 AM",
       "coverage": 4,
       "ts": 1796394969000
+    },
+    {
+      "title": "DocuSign earnings analysis: questions answered and next catalysts",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/docusign-earnings-analysis-questions-answered-and-next-catalysts-93CH-5067922",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/LYNXNPEB6U08A_M.jpg",
+      "time": "Dec 4, 3:11 PM",
+      "coverage": 3,
+      "ts": 1796415088000
     },
     {
       "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
@@ -95,17 +116,6 @@
       "ts": 1796407425000
     },
     {
-      "title": "OpenAI and Nvidia Add to AI Worries Ahead of Negative Payrolls Print",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-surveillance-12-4-2026-video",
-      "snippet": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 4, 12:30 PM",
-      "coverage": 3,
-      "ts": 1796405454000
-    },
-    {
       "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
@@ -124,16 +134,6 @@
       "time": "Dec 4, 2:15 PM",
       "coverage": 3,
       "ts": 1796411700000
-    },
-    {
-      "title": "OpenAI shifts focus to revenue after shortfall rattles AI stocks",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/openai-shifts-focus-to-revenue-after-shortfall-rattles-ai-stocks-5067882",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEM6L16G_L.jpg",
-      "time": "Dec 4, 2:16 PM",
-      "coverage": 2,
-      "ts": 1796411761000
     },
     {
       "title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
@@ -237,6 +237,36 @@
   ],
   "ticker": [
     {
+      "time": "3:24 PM",
+      "title": "Investing.com — Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
+      "ts": 1796415889000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB31PX_L.jpg"
+    },
+    {
+      "time": "3:24 PM",
+      "title": "Investing.com — Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push",
+      "url": "https://www.investing.com/news/stock-market-news/trump-to-break-ground-on-tsmc-arizona-expansion-at-heart-of-us-chipmaking-push-5066896",
+      "ts": 1796415873000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB30SO_L.jpg"
+    },
+    {
+      "time": "3:24 PM",
+      "title": "Investing.com — TSMC to invest additional $100 billion in US",
+      "url": "https://www.investing.com/news/stock-market-news/tsmc-to-invest-additional-100-billion-in-us-5067918",
+      "ts": 1796415860000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB31PT_L.jpg"
+    },
+    {
+      "time": "3:24 PM",
+      "title": "WSJ Markets — U.S. Natural Gas Futures Give Back Some Gains",
+      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-give-back-some-gains-65e64b7a?mod=rss_markets_main",
+      "ts": 1796415840000,
+      "snippet": "U.S. natural gas futures pulled back after three straight sessions of gains amid a mild start to the winter.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "3:23 PM",
       "title": "CNBC — John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
       "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
@@ -294,47 +324,11 @@
       "image": "https://images.mktw.net/im-24809461"
     },
     {
-      "time": "3:11 PM",
-      "title": "CNBC — Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
-      "url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
-      "ts": 1796415100000,
-      "snippet": "Buffett could have made more money by investing in stocks instead of buying his home, but he doesn't regret the purchase.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108562529-1796225238490-gettyimages-492444098-584455839MF00003_Fortune_s_.jpeg?v=1796414887&w=1920&h=1080"
-    },
-    {
-      "time": "3:09 PM",
-      "title": "Bloomberg — There’s A Myth That Things Are Broken: Michelle Meyer",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/there-s-a-myth-that-things-are-broken-michelle-meyer-video",
-      "ts": 1796414991000,
-      "snippet": "Michelle Meyer, chief economist at the Mastercard Economics Institute, joins Scarlet Fu and Tom Keene on “Bloomberg Money.” They discuss the state of the consumer as the holiday shopping season is in full swing.…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "2:59 PM",
-      "title": "Bloomberg — Only Stocks in My Retirement Account: PensionBee CEO",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/only-stocks-in-my-retirement-account-pensionbee-ceo-video",
-      "ts": 1796414371000,
-      "snippet": "Romi Savova, CEO of Pensionbee, joins Scarlet Fu and Tom Keene on “Bloomberg Money.” They discuss how Romi Savova handles her retirement accounts. (Source: Bloomberg)",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "2:58 PM",
-      "title": "Bloomberg — OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/openai-tells-staff-to-target-revenue-before-ipo-video",
-      "ts": 1796414323000,
-      "snippet": "Bloomberg's Rachel Metz reports that a new memo from OpenAI reveals the AI company is telling staff to target increasing revenue as it looks to IPO in 2027. Metz said that OpenAI is looking at what it means to…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "2:53 PM",
-      "title": "CNBC — Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
-      "url": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
-      "ts": 1796414017000,
-      "snippet": "Are zero-sugar foods and beverages actually sugar-free and healthier? Here's what nutrition experts say about the sweetener found in many of those products.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564933-1796413862036-gettyimages-2222324460-dsc09160.jpeg?v=1796413994&w=1920&h=1080"
+      "time": "3:12 PM",
+      "title": "Investing.com — Ulta Beauty earnings analysis: questions answered and next catalysts",
+      "url": "https://www.investing.com/news/stock-market-news/ulta-beauty-earnings-analysis-questions-answered-and-next-catalysts-93CH-5067925",
+      "ts": 1796415167000,
+      "image": "https://content-media.investing.com/news/fa8a2f803ea2ddf92359d55091dcde0a_M.jpg"
     }
   ]
 }
