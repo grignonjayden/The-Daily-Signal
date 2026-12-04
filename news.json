@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 12:25 AM ET",
+  "generated_at": "Dec 4, 2026, 12:29 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796361928155,
+  "updated_ts": 1796362141697,
   "articles": [
     {
       "title": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
@@ -98,7 +98,7 @@
       "title": "Stocks Slump on AI Revenue Concerns, Bitcoin Falls: Markets Wrap",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
-      "snippet": "Stocks dropped along with US equity-index futures and precious metals after a report that OpenAI was falling short of internal revenue targets revived doubts about the durability of the AI trade. Bitcoin’s losses…",
+      "snippet": "Stocks dropped along with US equity-index futures and precious metals after a report that OpenAI was falling short of internal revenue targets revived doubts about the durability of the AI trade. Bitcoin extended its…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 3, 5:25 PM",
@@ -125,6 +125,15 @@
       "ts": 1796239103000
     },
     {
+      "title": "Fear AI could break encryption sends investors chasing quantum-safe assets",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB309X_L.jpg",
+      "time": "Dec 4, 12:24 AM",
+      "ts": 1796361859000
+    },
+    {
       "title": "Why is SoftBank stock sliding today?",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/why-is-softbank-stock-sliding-today-93CH-5066114",
@@ -132,15 +141,6 @@
       "image": "https://content-media.investing.com/news/LYNXMPEC0409P_M.jpg",
       "time": "Dec 3, 11:32 PM",
       "ts": 1796358766000
-    },
-    {
-      "title": "Why is Metaplanet stock sliding today?",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-metaplanet-stock-sliding-today-93CH-5066113",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPECBE0OL_M.jpg",
-      "time": "Dec 3, 11:32 PM",
-      "ts": 1796358763000
     }
   ],
   "outlets": [
@@ -233,20 +233,20 @@
   ],
   "ticker": [
     {
+      "time": "12:26 AM",
+      "title": "CNBC — India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "ts": 1796361999000,
+      "snippet": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564272-1796349223298-gettyimages-2298413943-AFP_D2FY7DT.jpeg?v=1796349246&w=1920&h=1080"
+    },
+    {
       "time": "12:17 AM",
       "title": "CNBC — Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
       "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
       "ts": 1796361453000,
       "snippet": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
       "image": "https://image.cnbcfm.com/api/v1/image/108560546-1796023052671-IMG_5148.jpg?v=1796095575&w=1920&h=1080"
-    },
-    {
-      "time": "12:16 AM",
-      "title": "CNBC — India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
-      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "ts": 1796361367000,
-      "snippet": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564272-1796349223298-gettyimages-2298413943-AFP_D2FY7DT.jpeg?v=1796349246&w=1920&h=1080"
     },
     {
       "time": "12:06 AM",
@@ -280,6 +280,13 @@
       "ts": 1796360256000,
       "snippet": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up.",
       "image": "https://image.cnbcfm.com/api/v1/image/108534994-1794002033786-gettyimages-2303376025-US_STOCKS.jpeg?v=1794261179&w=1920&h=1080"
+    },
+    {
+      "time": "Dec 3",
+      "title": "Investing.com — Why is Metaplanet stock sliding today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-metaplanet-stock-sliding-today-93CH-5066113",
+      "ts": 1796358763000,
+      "image": "https://content-media.investing.com/news/LYNXMPECBE0OL_M.jpg"
     },
     {
       "time": "Dec 3",
@@ -317,13 +324,6 @@
       "snippet": "UBS Global Wealth Management Co-Head of Global Asset Allocation Adrian Zuercher says global central banks are nearing the end of their interest rate-hiking cycles. Speaking to Bloomberg TV, he suggests the Fed may…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "Dec 3",
-      "title": "Investing.com — +107% since picked: AI’s IT services pick doubles ahead of the jobs report",
-      "url": "https://www.investing.com/news/stock-market-news/107-since-picked-ais-it-services-pick-doubles-ahead-of-the-jobs-report-5066081",
-      "ts": 1796356812000,
-      "image": "https://content-media.investing.com/news/LYNXMPEM502AK_1200_L.jpg"
     }
   ]
 }
