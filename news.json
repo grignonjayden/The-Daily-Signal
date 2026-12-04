@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 5:00 PM ET",
+  "generated_at": "Dec 4, 2026, 5:04 PM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796421648394,
+  "updated_ts": 1796421869466,
   "articles": [
     {
       "title": "Nvidia says quarterly earnings filing will be delayed",
@@ -237,6 +237,22 @@
   ],
   "ticker": [
     {
+      "time": "5:03 PM",
+      "title": "CNBC — TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "ts": 1796421816000,
+      "snippet": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564991-1796417525009-gettyimages-2308304197-aw1a9492_z355lnx4.jpeg?v=1796417569&w=1920&h=1080"
+    },
+    {
+      "time": "5:00 PM",
+      "title": "MarketWatch — ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "ts": 1796421600000,
+      "snippet": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "image": "https://images.mktw.net/im-67672307"
+    },
+    {
       "time": "4:57 PM",
       "title": "WSJ Markets — Energy & Utilities Roundup: Market Talk",
       "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-4b6caff3?mod=rss_markets_main",
@@ -254,12 +270,13 @@
       "fallback_image": true
     },
     {
-      "time": "4:55 PM",
-      "title": "CNBC — TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-      "ts": 1796421310000,
-      "snippet": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564991-1796417525009-gettyimages-2308304197-aw1a9492_z355lnx4.jpeg?v=1796417569&w=1920&h=1080"
+      "time": "4:53 PM",
+      "title": "Bloomberg — Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus",
+      "ts": 1796421214000,
+      "snippet": "Bitcoin’s plunge this week may have pushed a $200 million loan taken out by President Donald Trump’s social media company past a threshold that would allow its lender to liquidate the cryptocurrency pledged as…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "4:53 PM",
@@ -316,22 +333,6 @@
       "ts": 1796420262000,
       "snippet": "The central bank is expected to raise its key rate again on Wednesday as it rethinks its approach to monetary policy",
       "image": "https://www.theglobeandmail.com/resizer/v2/AVXH76ZJD5GZVNFJ6BAT73Y6YQ.JPG?auth=b3cf5164832b6df9c04af4e1a24d376fcabe6800f499a84e17a761797dfd3af3&smart=true&width=8640&height=5760"
-    },
-    {
-      "time": "4:36 PM",
-      "title": "Investing.com — China-linked hackers used AI to breach US agencies, NYT reports",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
-      "ts": 1796420209000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB31PX_L.jpg"
-    },
-    {
-      "time": "4:36 PM",
-      "title": "Bloomberg — Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months",
-      "ts": 1796420192000,
-      "snippet": "Hedge funds piled into bullish bets on Brent oil at the fastest pace since August as violence escalated in the Middle East, forcing the spotlight away from oversupply concerns.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
