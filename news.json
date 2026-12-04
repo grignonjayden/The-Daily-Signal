@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 11:36 AM ET",
+  "generated_at": "Dec 4, 2026, 11:40 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796402216226,
+  "updated_ts": 1796402416562,
   "articles": [
     {
       "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
@@ -12,6 +12,16 @@
       "time": "Dec 4, 11:00 AM",
       "coverage": 4,
       "ts": 1796400000000
+    },
+    {
+      "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+      "snippet": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
+      "image": "https://images.mktw.net/im-94348381",
+      "time": "Dec 4, 10:03 AM",
+      "coverage": 4,
+      "ts": 1796396580000
     },
     {
       "title": "Trump says he hopes Nvidia’s Jensen Huang will stay while telling Republicans to press him as they wish",
@@ -74,14 +84,15 @@
       "ts": 1796382758000
     },
     {
-      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-      "snippet": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
-      "image": "https://images.mktw.net/im-03171916",
-      "time": "Dec 4, 11:16 AM",
+      "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Weigh on Investors",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
+      "snippet": "Nvidia Corp. shares slid the most in two weeks after concerns about the chipmaker’s slow-to-arrive quarterly financial filing and disappointing growth at OpenAI added to the anxiety surrounding the embattled chipmaker.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 4, 11:10 AM",
       "coverage": 3,
-      "ts": 1796400960000
+      "ts": 1796400606000
     },
     {
       "title": "Jobs Report Puts Hold on Fed Rate Hikes, BlackRock's Rieder Says",
@@ -93,17 +104,6 @@
       "time": "Dec 4, 9:56 AM",
       "coverage": 3,
       "ts": 1796396183000
-    },
-    {
-      "title": "Gold Trims Losses as Yields Fall After Surprise Drop in US Jobs",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
-      "snippet": "Gold trimmed losses as Treasuries rallied and the dollar weakened after data showing an unexpected contraction in US job openings.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 3, 6:49 PM",
-      "coverage": 4,
-      "ts": 1796341791000
     },
     {
       "title": "SK Hynix drops $45 billion-plus New York chip factory, sources say",
@@ -237,10 +237,26 @@
   ],
   "ticker": [
     {
+      "time": "11:39 AM",
+      "title": "CNBC — John Bolton, former Trump advisor, set for sentencing for retaining defense info",
+      "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+      "ts": 1796402376000,
+      "snippet": "Prosecutors are seeking a prison term of five years for Bolton, who also served as U.S. ambassador to the United Nations.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564541-1796391899999-gettyimages-2308240543-_s014492_3s7nezyz.jpeg?v=1796391922&w=1920&h=1080"
+    },
+    {
+      "time": "11:38 AM",
+      "title": "WSJ Markets — Freedom Holding Charged With Defrauding Investors Through Brokerage Firm",
+      "url": "https://www.wsj.com/finance/regulation/freedom-holding-charged-with-defrauding-investors-through-brokerage-firm-a60ebb7e?mod=rss_markets_main",
+      "ts": 1796402280000,
+      "snippet": "The SEC said the financial services company was misleading about its overseas brokerage business and financial condition, and now owes customers almost $4 billion.",
+      "image": "https://images.wsj.net/im-46412164"
+    },
+    {
       "time": "11:36 AM",
       "title": "CNBC — S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
       "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-      "ts": 1796402174000,
+      "ts": 1796402217000,
       "snippet": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
       "image": "https://image.cnbcfm.com/api/v1/image/108556478-1795186653493-108556478-1795186592615-gettyimages-2305474808-US_STOCKS.jpg?v=1795186665&w=1920&h=1080"
     },
@@ -277,16 +293,8 @@
       "image": "https://images.mktw.net/im-50910665"
     },
     {
-      "time": "11:27 AM",
-      "title": "CNBC — John Bolton, former Trump advisor, set for sentencing for retaining defense info",
-      "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-      "ts": 1796401659000,
-      "snippet": "Prosecutors are seeking a prison term of five years for Bolton, who also served as U.S. ambassador to the United Nations.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564541-1796391899999-gettyimages-2308240543-_s014492_3s7nezyz.jpeg?v=1796391922&w=1920&h=1080"
-    },
-    {
       "time": "11:24 AM",
-      "title": "Bloomberg — Hassett ‘Intrigued’ by Idea Fed Rate Cuts Could Lower Inflation",
+      "title": "Bloomberg — Hassett ‘Intrigued’ by Idea Rate Cuts Could Lower Inflation",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/hassett-intrigued-by-idea-fed-rate-cuts-could-lower-inflation",
       "ts": 1796401497000,
       "snippet": "White House National Economic Council Director Kevin Hassett called attention to an unorthodox argument that lower short-term interest rates could dampen inflation, and provide a basis for reducing the budget deficit.",
@@ -323,14 +331,6 @@
       "url": "https://www.investing.com/news/stock-market-news/exclusivecouchetard-in-exclusive-talks-to-buy-cumberland-farms-5067705",
       "ts": 1796401107000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB31G2_L.jpg"
-    },
-    {
-      "time": "11:15 AM",
-      "title": "MarketWatch — ‘We have $4,000 a month in interest we don’t even touch’: I’m 66 and financially secure. Why is it so hard to spend money?",
-      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-      "ts": 1796400900000,
-      "snippet": "“We live on a pension and Social Security, which is more than enough.”",
-      "image": "https://images.mktw.net/im-67672307"
     }
   ]
 }
