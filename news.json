@@ -1,18 +1,8 @@
 {
-  "generated_at": "Dec 4, 2026, 8:39 AM ET",
+  "generated_at": "Dec 4, 2026, 8:42 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796391569312,
+  "updated_ts": 1796391772106,
   "articles": [
-    {
-      "title": "S&P 500 futures fall after OpenAI report of lackluster growth, unexpected jobs loss in November: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-      "snippet": "The Wall Street Journal reported that OpenAI was struggling to meet its internal revenue targets for the fourth quarter.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556478-1795186653493-108556478-1795186592615-gettyimages-2305474808-US_STOCKS.jpg?v=1795186665&w=1920&h=1080",
-      "time": "Dec 4, 8:37 AM",
-      "coverage": 6,
-      "ts": 1796391456000
-    },
     {
       "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
       "source": "CNBC",
@@ -65,7 +55,7 @@
       "ts": 1796385600000
     },
     {
-      "title": "Jobs Report Today: U.S. Lost 6,000 Jobs in November; Slowdown at OpenAI Sparks Tech Slide",
+      "title": "Jobs Report Today: U.S. Lost 6,000 Jobs in November; OpenAI Slowdown Sparks Tech Slide",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
       "snippet": "Bond yields slip after weaker-than-expected labor data",
@@ -73,16 +63,6 @@
       "time": "Dec 4, 5:21 AM",
       "coverage": 5,
       "ts": 1796379705000
-    },
-    {
-      "title": "Nasdaq futures drop as OpenAI report sparks fresh doubts over AI returns",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEM4D1J3_1200_L.jpg",
-      "time": "Dec 4, 8:15 AM",
-      "coverage": 4,
-      "ts": 1796390136000
     },
     {
       "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
@@ -116,6 +96,16 @@
       "ts": 1796316374000
     },
     {
+      "title": "Here are Friday's biggest analyst calls: SpaceX, Nvidia, Apple, Tesla, Ford, Monster, Biogen & more",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/friday-biggest-analyst-calls-like-spacex-ford.html",
+      "snippet": "Here are the biggest calls on Wall Street on Friday.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108269905-17720332362026-02-25t143034z_1357522177_rc21tja8ftkn_rtrmadp_0_spain-antitrust-apple-amazon.jpeg?v=1772033262&w=1920&h=1080",
+      "time": "Dec 4, 8:26 AM",
+      "coverage": 2,
+      "ts": 1796390813000
+    },
+    {
       "title": "What to know ahead of Nvidia CEO Jensen Huang’s public testimony on Capitol Hill",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/world/video-what-to-know-ahead-of-nvidia-ceo-jensen-huangs-public-testimony-on/",
@@ -124,6 +114,16 @@
       "time": "Dec 3, 8:22 AM",
       "coverage": 6,
       "ts": 1796304128000
+    },
+    {
+      "title": "Nasdaq futures drop as OpenAI report sparks fresh doubts over AI returns",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/LYNXMPEM4D1J3_1200_L.jpg",
+      "time": "Dec 4, 8:15 AM",
+      "coverage": 3,
+      "ts": 1796390136000
     },
     {
       "title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
@@ -236,6 +236,13 @@
   ],
   "ticker": [
     {
+      "time": "8:40 AM",
+      "title": "CNBC — Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+      "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+      "ts": 1796391608000,
+      "image": "https://image.cnbcfm.com/api/v1/image/108564529-1796391466204-108564529-17963912532026-12-04t132831z_588947940_rc211pag09e1_rtrmadp_0_usa-trump.jpg?v=1796391495&w=1920&h=1080"
+    },
+    {
       "time": "8:35 AM",
       "title": "CNBC — U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
       "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
@@ -266,14 +273,6 @@
       "ts": 1796391000000,
       "snippet": "Plus, this week’s lowest fixed and variable mortgage rates in Canada",
       "image": "https://www.theglobeandmail.com/resizer/v2/KZSYHJJ5J5ASHHASHLXFQCY7HE.JPG?auth=85ca051c087b9158b3957c14bbf8fdd249bfa31ae2171fcf4ce8ad490e938160&smart=true&width=3600&height=2025"
-    },
-    {
-      "time": "8:26 AM",
-      "title": "CNBC — Here are Friday's biggest analyst calls: SpaceX, Nvidia, Apple, Tesla, Ford, Monster, Biogen & more",
-      "url": "https://www.cnbc.com/2026/12/04/friday-biggest-analyst-calls-like-spacex-ford.html",
-      "ts": 1796390813000,
-      "snippet": "Here are the biggest calls on Wall Street on Friday.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108269905-17720332362026-02-25t143034z_1357522177_rc21tja8ftkn_rtrmadp_0_spain-antitrust-apple-amazon.jpeg?v=1772033262&w=1920&h=1080"
     },
     {
       "time": "8:25 AM",
