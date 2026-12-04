@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 4, 2026, 1:25 PM ET",
+  "generated_at": "Dec 4, 2026, 1:59 PM ET",
   "date_key": "2026-12-04",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -49,18 +49,6 @@
       "sector": "Trade",
       "time": "Dec 3",
       "date": "2026-12-03T22:54:23.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Minister Joly to announce support for Canada’s automobile industry",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-to-announce-support-for-canadas-automobile-industry.html",
-      "image": "",
-      "source": "ISED",
-      "badge": "ISED",
-      "analysis": false,
-      "sector": "Autos",
-      "time": "Dec 3",
-      "date": "2026-12-03T20:20:29.000Z",
       "group": "sector"
     },
     {
@@ -242,11 +230,6 @@
       "kept": 4
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
@@ -270,6 +253,11 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
     }
   ]
 }
