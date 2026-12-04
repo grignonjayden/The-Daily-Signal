@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 3:17 PM ET",
+  "generated_at": "Dec 4, 2026, 3:21 PM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796415459028,
+  "updated_ts": 1796415660550,
   "articles": [
     {
       "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
@@ -237,20 +237,36 @@
   ],
   "ticker": [
     {
+      "time": "3:17 PM",
+      "title": "CNBC — TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "ts": 1796415462000,
+      "snippet": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564872-1796410603028-Trump-26338680523447-AP.jpg?v=1796410698&w=1920&h=1080"
+    },
+    {
+      "time": "3:16 PM",
+      "title": "MarketWatch — Oracle shares sink toward their worst year since 2001 as debt fears mount",
+      "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+      "ts": 1796415360000,
+      "snippet": "Fresh questions about OpenAI’s growth trajectory are hanging over Oracle’s stock and credit markets.",
+      "image": "https://images.mktw.net/im-48727439"
+    },
+    {
+      "time": "3:15 PM",
+      "title": "Globe and Mail — Toronto city council set to consider moratorium on data centres",
+      "url": "https://www.theglobeandmail.com/canada/toronto/article-toronto-city-council-data-centre-moratorium/",
+      "ts": 1796415343000,
+      "snippet": "Rush to build the energy-hungry facilities has put municipalities on the front lines of debate over how to regulate them",
+      "image": "https://www.theglobeandmail.com/resizer/v2/XTNPMQPFSJFQXHH73DPS3IYRIU.jpg?auth=b282f12f945252eb0ec773929e96f578b673e2dfb4a429355bbca9f72f6d0747&smart=true&width=6597&height=4400"
+    },
+    {
       "time": "3:15 PM",
       "title": "MarketWatch — Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
       "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
       "ts": 1796415300000,
       "snippet": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
       "image": "https://images.mktw.net/im-24809461"
-    },
-    {
-      "time": "3:13 PM",
-      "title": "CNBC — Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
-      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-      "ts": 1796415180000,
-      "snippet": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564872-1796410603028-Trump-26338680523447-AP.jpg?v=1796410698&w=1920&h=1080"
     },
     {
       "time": "3:11 PM",
@@ -319,22 +335,6 @@
       "snippet": "Romi Savova, CEO of Pensionbee, joins Scarlet Fu and Tom Keene on “Bloomberg Money.” They discuss the future of social security, how people need to start preparing earlier for retirement, and how she only owns…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "2:46 PM",
-      "title": "CNBC — Vanguard developing target-date fund with private assets for 401(k) savers",
-      "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
-      "ts": 1796413591000,
-      "snippet": "Vanguard is developing target-date investments with private assets alongside Blackstone, raising questions about fees, performance and liquidity.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564053-1796332137027-gettyimages-2292375241-US_STOCKS.jpeg?v=1796332155&w=1920&h=1080"
-    },
-    {
-      "time": "2:44 PM",
-      "title": "CNBC — Potential government shutdown could derail holiday travel",
-      "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
-      "ts": 1796413498000,
-      "snippet": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108558471-1795534994205-gettyimages-2306153007-THANKSGIVING_TRAVEL.jpeg?v=1796412048&w=1920&h=1080"
     }
   ]
 }
