@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 9:34 AM ET",
+  "generated_at": "Dec 4, 2026, 9:37 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796394841598,
+  "updated_ts": 1796395041708,
   "articles": [
     {
       "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
@@ -96,17 +96,6 @@
       "ts": 1796394000000
     },
     {
-      "title": "Jobs Data Key for Fed Rate Path",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-data-key-for-fed-rate-path-video",
-      "snippet": "Bloomberg's UK Markets Today Editor Morwenna Coniam speaks with Anna Edwards, Guy Johnson, and Tom Mackenzie about US jobs data out later today. Bloomberg economics expects US payroll gains to moderate in November,…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 4, 6:56 AM",
-      "coverage": 4,
-      "ts": 1796385394000
-    },
-    {
       "title": "TSX futures inch higher after mixed U.S., Canadian employment data",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/tsx-futures-inch-higher-ahead-of-us-canadian-jobs-data-5067195",
@@ -115,6 +104,17 @@
       "time": "Dec 4, 9:20 AM",
       "coverage": 3,
       "ts": 1796394009000
+    },
+    {
+      "title": "Futures Slip on OpenAI Revenue Worries, Payrolls Estimates Miss",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+      "snippet": "US futures and big-tech companies declined ahead of the bell on Friday as news OpenAI is falling short of its revenue goal spurs concerns about the artificial intelligence trade. US jobs data showed an unexpected…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 4, 7:26 AM",
+      "coverage": 3,
+      "ts": 1796387166000
     },
     {
       "title": "Nvidia CEO Jensen Huang apologizes during public hearing",
@@ -238,12 +238,37 @@
   ],
   "ticker": [
     {
+      "time": "9:36 AM",
+      "title": "CNBC — Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more",
+      "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796394974000,
+      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108548936-1794404591072-gettyimages-2304380294-vcg111680932158.jpeg?v=1794404627&w=1920&h=1080"
+    },
+    {
+      "time": "9:35 AM",
+      "title": "CNBC — S&P 500 falls after Nvidia shares drop, report of lackluster growth at OpenAI: Live updates",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "ts": 1796394936000,
+      "snippet": "The Wall Street Journal reported that OpenAI was struggling to meet its internal revenue targets for the fourth quarter.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556478-1795186653493-108556478-1795186592615-gettyimages-2305474808-US_STOCKS.jpg?v=1795186665&w=1920&h=1080"
+    },
+    {
       "time": "9:30 AM",
       "title": "CNBC — Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
       "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
       "ts": 1796394637000,
       "snippet": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
       "image": "https://image.cnbcfm.com/api/v1/image/108564529-1796391466204-108564529-17963912532026-12-04t132831z_588947940_rc211pag09e1_rtrmadp_0_usa-trump.jpg?v=1796391495&w=1920&h=1080"
+    },
+    {
+      "time": "9:30 AM",
+      "title": "Bloomberg — Goldman Sachs Bull UBS Says Buy the Stock Now After AI Rout",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/goldman-sachs-bull-ubs-says-buy-the-stock-now-after-ai-rout",
+      "ts": 1796394607000,
+      "snippet": "Goldman Sachs Group Inc. shares are “attractive” after an artificial intelligence-driven stock rout, according to UBS Group AG, adding that strong capital markets activity over the next two years will be a boon for…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "9:29 AM",
@@ -260,14 +285,6 @@
       "ts": 1796394540000,
       "snippet": "Japan’s Kioxia is targeting a U.S. listing, following in SK Hynix’s footsteps.",
       "image": "https://images.mktw.net/im-90530076"
-    },
-    {
-      "time": "9:20 AM",
-      "title": "CNBC — Our top 10 things to watch in the stock market Friday",
-      "url": "https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html",
-      "ts": 1796394033000,
-      "snippet": "The November jobs report came in shockingly weak.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108476512-1793219404860-gettyimages-2301922154-US_JOBLESS_CLAIMS.jpeg?v=1793219480&w=1920&h=1080"
     },
     {
       "time": "9:19 AM",
@@ -314,20 +331,6 @@
       "snippet": "The dollar weakened alongside Treasury yields, as disappointing payrolls data reduced the prospect of prolonged monetary tightening.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "9:13 AM",
-      "title": "Investing.com — Stocks most exposed to an AI selloff: CoreWeave leads the decline",
-      "url": "https://www.investing.com/news/stock-market-news/stocks-most-exposed-to-an-ai-selloff-coreweave-leads-the-decline-93CH-5067514",
-      "ts": 1796393621000,
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEL660HL_L.jpg"
-    },
-    {
-      "time": "9:12 AM",
-      "title": "Investing.com — Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push",
-      "url": "https://www.investing.com/news/stock-market-news/trump-to-break-ground-on-tsmc-arizona-expansion-at-heart-of-us-chipmaking-push-5066896",
-      "ts": 1796393569000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB30SO_L.jpg"
     }
   ]
 }
