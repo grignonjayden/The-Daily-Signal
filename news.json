@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 4, 2026, 9:37 AM ET",
+  "generated_at": "Dec 4, 2026, 9:41 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796395041708,
+  "updated_ts": 1796395262524,
   "articles": [
+    {
+      "title": "Trump says he hopes Nvidia’s Jensen Huang will stay while telling Republicans to press him as they wish",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-nvidia-jensen-huang-donald-trump-comments-after-congressional-hearing/",
+      "snippet": "U.S. President says he does not want to see the company lose its CEO, who was grilled during a congressional hearing on Thursday",
+      "image": "https://www.theglobeandmail.com/resizer/v2/CGADAPEAVBGDBAD7HPZ2EBIQGI.jpg?auth=df293fcf91b7b878e03e277d13c641a8d2163510b77215e17e1bb8417fcee276&smart=true&width=7777&height=5185",
+      "time": "Dec 4, 9:36 AM",
+      "coverage": 6,
+      "ts": 1796394969000
+    },
     {
       "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
       "source": "CNBC",
@@ -106,25 +116,15 @@
       "ts": 1796394009000
     },
     {
-      "title": "Futures Slip on OpenAI Revenue Worries, Payrolls Estimates Miss",
+      "title": "Trump Claims Fed’s Warsh Called Him to Praise US Economy",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
-      "snippet": "US futures and big-tech companies declined ahead of the bell on Friday as news OpenAI is falling short of its revenue goal spurs concerns about the artificial intelligence trade. US jobs data showed an unexpected…",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/trump-claims-fed-s-warsh-called-him-to-praise-us-economy-video",
+      "snippet": "President Donald Trump said Thursday that Federal Reserve Chairman Kevin Warsh called him to praise the state of the US economy. Trump’s comments come ahead of the November jobs report. Michael McKee reports on…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 4, 7:26 AM",
+      "time": "Dec 4, 7:42 AM",
       "coverage": 3,
-      "ts": 1796387166000
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang apologizes during public hearing",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-nvidia-ceo-jensen-huang-apologizes-during-public-hearing/",
-      "snippet": "Huang is testifying publicly for the first time since being reinstated as Nvidia CEO. His appearance Thursday before the Senate Banking Committee follows a marathon closed-door interview that frustrated House…",
-      "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-03-2026%2Ft_6b24b065ff3e4b4f854af1bf30083018_name_f72f2b2937dc4475a0f9e6fa613e20c0_thumbnail.jpg?auth=4585801293fa5c7d27cf087a6540363d997d1db65653bd9ba904a8dd6aa62f0e&smart=true&width=1280&height=720",
-      "time": "Dec 3, 11:46 AM",
-      "coverage": 5,
-      "ts": 1796316374000
+      "ts": 1796388133000
     },
     {
       "title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
@@ -238,6 +238,14 @@
   ],
   "ticker": [
     {
+      "time": "9:39 AM",
+      "title": "CNBC — Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "ts": 1796395197000,
+      "snippet": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080"
+    },
+    {
       "time": "9:36 AM",
       "title": "CNBC — Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more",
       "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
@@ -269,14 +277,6 @@
       "snippet": "Goldman Sachs Group Inc. shares are “attractive” after an artificial intelligence-driven stock rout, according to UBS Group AG, adding that strong capital markets activity over the next two years will be a boon for…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "9:29 AM",
-      "title": "CNBC — Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
-      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "ts": 1796394544000,
-      "snippet": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080"
     },
     {
       "time": "9:29 AM",
