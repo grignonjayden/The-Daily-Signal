@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 4, 2026, 9:37 AM ET",
+  "generated_at": "Dec 4, 2026, 10:01 AM ET",
   "date_key": "2026-12-04",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -136,6 +136,30 @@
       "group": "sector"
     },
     {
+      "title": "Press Conference: Policy Rate Announcement — December 2026",
+      "url": "https://www.bankofcanada.ca/multimedia/press-conference-policy-rate-announcement-december-2026/",
+      "image": "https://www.bankofcanada.ca/wp-content/uploads/2022/01/tiff-macklem-carolyn-rogers-feature-image.jpg",
+      "source": "Bank of Canada",
+      "badge": "BoC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 9",
+      "date": "2026-12-09T10:30:27.000Z",
+      "group": "policy"
+    },
+    {
+      "title": "Bank of Canada interest rate announcement",
+      "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/",
+      "image": "https://www.bankofcanada.ca/wp-content/uploads/2018/05/4.jpg",
+      "source": "Bank of Canada",
+      "badge": "BoC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 9",
+      "date": "2026-12-09T09:45:20.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Bank of Canada Should Raise Overnight Rate to 2.75 Percent and Maintain It Through Next Year, Says C.D. Howe Institute Monetary Policy Council",
       "url": "https://cdhowe.org/publication/mpcdecember2026/",
       "image": "https://cdhowe.org/wp-content/uploads/2026/12/Communique_MPC_2026_Dec-3-150x150.jpg",
@@ -182,30 +206,6 @@
       "time": "Dec 1",
       "date": "2026-12-01T14:39:04.000Z",
       "group": "policy"
-    },
-    {
-      "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
-      "url": "https://www.bankofcanada.ca/2026/12/bank-canada-announces-finalists-twelfth-annual-governors-challenge/",
-      "image": "https://www.bankofcanada.ca/wp-content/uploads/2018/05/4.jpg",
-      "source": "Bank of Canada",
-      "badge": "BoC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 1",
-      "date": "2026-12-01T10:00:54.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
-      "url": "https://www.cbc.ca/news/business/canada-gdp-q3-2026-9.7441555?cmp=rss",
-      "image": "https://i.cbc.ca/ais/5b4f1b88-2d2e-4d1d-87da-fb09c8419520,1796049000475/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C319%2C6500%2C3656%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Nov 30",
-      "date": "2026-11-30T14:35:35.000Z",
-      "group": "policy"
     }
   ],
   "sources": [
@@ -244,7 +244,7 @@
   ],
   "feed_status": [
     {
-      "source": "Bank of Canada",
+      "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
     },
@@ -254,9 +254,9 @@
       "kept": 4
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
+      "source": "Canada Media Fund",
+      "fetched": 24,
+      "kept": 1
     },
     {
       "source": "CDEV",
@@ -264,19 +264,19 @@
       "kept": 0
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
+    },
+    {
       "source": "ISED",
       "fetched": 20,
       "kept": 3
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 1
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
+      "source": "Bank of Canada",
+      "fetched": 20,
+      "kept": 3
     },
     {
       "source": "C.D. Howe Institute",
