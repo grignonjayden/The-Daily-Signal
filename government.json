@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 4, 2026, 4:09 PM ET",
+  "generated_at": "Dec 4, 2026, 4:44 PM ET",
   "date_key": "2026-12-04",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -12,7 +12,19 @@
       "analysis": false,
       "sector": "General",
       "time": "Dec 4",
-      "date": "2026-12-05T01:05:40.000Z",
+      "date": "2026-12-05T01:26:50.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Government of Canada announces investment with PACCAR to strengthen heavy-duty truck manufacturing in Quebec",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-announces-investment-with-paccar-to-strengthen-heavy-duty-truck-manufacturing-in-quebec.html",
+      "image": "",
+      "source": "ISED",
+      "badge": "ISED",
+      "analysis": false,
+      "sector": "Autos",
+      "time": "Dec 4",
+      "date": "2026-12-04T21:16:29.000Z",
       "group": "sector"
     },
     {
@@ -49,18 +61,6 @@
       "sector": "Trade",
       "time": "Dec 4",
       "date": "2026-12-04T16:33:28.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Minister Valdez announces funding for the Women Entrepreneurship Knowledge Hub and launches the 2026 State of Women’s Entrepreneurship in Canada report",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-valdez-announces-funding-for-the-women-entrepreneurship-knowledge-hub-and-launches-the-2026-state-of-womens-entrepreneurship-in-canada-report.html",
-      "image": "",
-      "source": "ISED",
-      "badge": "ISED",
-      "analysis": false,
-      "sector": "Housing",
-      "time": "Dec 3",
-      "date": "2026-12-03T23:02:10.000Z",
       "group": "sector"
     },
     {
@@ -264,6 +264,11 @@
       "kept": 3
     },
     {
+      "source": "CDEV",
+      "fetched": 20,
+      "kept": 0
+    },
+    {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 1
@@ -272,11 +277,6 @@
       "source": "ISED",
       "fetched": 20,
       "kept": 4
-    },
-    {
-      "source": "CDEV",
-      "fetched": 20,
-      "kept": 0
     },
     {
       "source": "C.D. Howe Institute",
