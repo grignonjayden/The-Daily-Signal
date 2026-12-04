@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 8:08 AM ET",
+  "generated_at": "Dec 4, 2026, 8:12 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796389734697,
+  "updated_ts": 1796389936256,
   "articles": [
     {
       "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
@@ -236,6 +236,22 @@
   ],
   "ticker": [
     {
+      "time": "8:11 AM",
+      "title": "CNBC — Trump says he received phone call from Warsh ahead of Fed meeting",
+      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "ts": 1796389874000,
+      "snippet": "Trump said the pair discussed the economy and the labor market.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108322707-1781633947699-gettyimages-2277156886-WARSH_SWEAR_IN.jpeg?v=1781633968&w=1920&h=1080"
+    },
+    {
+      "time": "8:09 AM",
+      "title": "MarketWatch — Read this before giving an AI agent access to your bank account. You’ll be on the hook if it misuses your money.",
+      "url": "https://www.marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c?mod=mw_rss_topstories",
+      "ts": 1796389740000,
+      "snippet": "Banks are concerned that consumers themselves are willingly handing their passwords over to AI agents.",
+      "image": "https://images.mktw.net/im-05067605"
+    },
+    {
       "time": "8:08 AM",
       "title": "CNBC — Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
       "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
@@ -261,11 +277,12 @@
     },
     {
       "time": "8:00 AM",
-      "title": "MarketWatch — Read this before giving an AI agent access to your bank account. You’ll be on the hook if it misuses your money.",
-      "url": "https://www.marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c?mod=mw_rss_topstories",
+      "title": "Bloomberg — Colombia Woos Investors Then Proposes to Hit Them With 40% Tax",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/colombia-woos-investors-then-proposes-to-hit-them-with-40-tax",
       "ts": 1796389200000,
-      "snippet": "Banks are concerned that consumers themselves are willingly handing their passwords over to AI agents.",
-      "image": "https://images.mktw.net/im-05067605"
+      "snippet": "Just weeks after Colombia’s vice president traveled to New York to court investors, the country is proposing to saddle businesses with one of the world’s highest corporate tax rates.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "7:59 AM",
@@ -313,21 +330,6 @@
       "snippet": "Some European countries, including Norway and Finland, have started using former Chelsea Football Club owner Roman Abramovich as an intermediary to establish communications with Vladimir Putin, according to people…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "7:43 AM",
-      "title": "WSJ Markets — PE Daily: Apollo, CPP Investments to Buy Capital Power for $9.8 Billion",
-      "url": "https://www.wsj.com/pro/private-equity/pe-daily-apollo-cpp-investments-to-buy-capital-power-for-9-8-billion-264fce34?mod=rss_markets_main",
-      "ts": 1796388180000,
-      "snippet": "Plus: Bain Capital sells Harrington to Core & Main for $2.05 billion.",
-      "image": "https://images.wsj.net/im-54581397"
-    },
-    {
-      "time": "7:42 AM",
-      "title": "Investing.com — Why is Advanced Micro Devices stock sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-sliding-today-93CH-5067244",
-      "ts": 1796388138000,
-      "image": "https://content-media.investing.com/news/AMD_800x533_L_1596452822.jpg"
     }
   ]
 }
