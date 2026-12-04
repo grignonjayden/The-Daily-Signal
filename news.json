@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 12:04 PM ET",
+  "generated_at": "Dec 4, 2026, 12:07 PM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796403847628,
+  "updated_ts": 1796404047967,
   "articles": [
     {
       "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
@@ -22,6 +22,16 @@
       "time": "Dec 4, 6:12 AM",
       "coverage": 5,
       "ts": 1796382758000
+    },
+    {
+      "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "snippet": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556478-1795186653493-108556478-1795186592615-gettyimages-2305474808-US_STOCKS.jpg?v=1795186665&w=1920&h=1080",
+      "time": "Dec 4, 12:05 PM",
+      "coverage": 4,
+      "ts": 1796403958000
     },
     {
       "title": "Stocks fall, bonds rise amid soft U.S. jobs data, revived AI anxieties",
@@ -75,24 +85,14 @@
       "ts": 1796394969000
     },
     {
-      "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
+      "title": "Seven Favorite Leadership Quotes From Warren Buffett",
       "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
-      "snippet": "Treasury and European government bond yields extended their falls on Friday after a sharp miss in November’s employment report.",
-      "image": "https://images.wsj.net/im-63308618",
-      "time": "Dec 4, 9:14 AM",
+      "url": "https://www.wsj.com/cfo-journal/seven-favorite-leadership-quotes-from-warren-buffett-ce64842a?mod=rss_markets_main",
+      "snippet": "Plus, key takeaways from Jensen Huang’s Capitol Hill grilling.",
+      "image": "https://images.wsj.net/im-66133810",
+      "time": "Dec 4, 7:00 AM",
       "coverage": 4,
-      "ts": 1796393640000
-    },
-    {
-      "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
-      "snippet": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564013-1796329859278-gettyimages-2308110806-kbd17903_lsdz8eqd.jpeg?v=1796329887&w=1920&h=1080",
-      "time": "Dec 4, 7:26 AM",
-      "coverage": 4,
-      "ts": 1796387191000
+      "ts": 1796385600000
     },
     {
       "title": "Gold Trims Losses as Yields Fall After Surprise Drop in US Jobs",
@@ -116,7 +116,7 @@
       "ts": 1796401824000
     },
     {
-      "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Weigh on Investors",
+      "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Add to Anxiety",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
       "snippet": "Nvidia Corp. shares slid the most in two weeks after concerns about the chipmaker’s slow-to-arrive quarterly financial filing and disappointing growth at OpenAI added to the anxiety surrounding the embattled chipmaker.",
@@ -238,6 +238,30 @@
   ],
   "ticker": [
     {
+      "time": "12:03 PM",
+      "title": "CNBC — Stocks making the biggest moves Friday: CoreWeave, Arm, Nvidia & more",
+      "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796403823000,
+      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108548936-1794404591072-gettyimages-2304380294-vcg111680932158.jpeg?v=1794404627&w=1920&h=1080"
+    },
+    {
+      "time": "12:03 PM",
+      "title": "WSJ Markets — Bitcoin Continues Slide on Mounting Encryption-Security Concerns",
+      "url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
+      "ts": 1796403780000,
+      "snippet": "Bitcoin touched a 28-month low on growing concerns over the security of the cryptography underpinning digital assets.",
+      "image": "https://images.wsj.net/im-451128"
+    },
+    {
+      "time": "12:02 PM",
+      "title": "WSJ Markets — NYSE and Nasdaq Are About to Open Overnight. It’s Only the Beginning.",
+      "url": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1?mod=rss_markets_main",
+      "ts": 1796403720000,
+      "snippet": "On the night of Dec. 6, exchanges including the Nasdaq and the New York Stock Exchange’s all-electronic sister exchange will open up a new overnight trading session for U.S. stocks and ETFs.",
+      "image": "https://images.wsj.net/im-47228057"
+    },
+    {
       "time": "12:01 PM",
       "title": "WSJ Markets — How One Walmart Executive Changed Card Fees Everywhere",
       "url": "https://www.wsj.com/business/walmart-mike-cook-credit-card-fees-visa-mastercard-fedffb2c?mod=rss_markets_main",
@@ -262,12 +286,12 @@
       "image": "https://images.mktw.net/im-88187690"
     },
     {
-      "time": "11:58 AM",
-      "title": "CNBC — Stocks making the biggest moves Friday: CoreWeave, Arm, Nvidia & more",
-      "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
-      "ts": 1796403514000,
-      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108548936-1794404591072-gettyimages-2304380294-vcg111680932158.jpeg?v=1794404627&w=1920&h=1080"
+      "time": "11:59 AM",
+      "title": "Globe and Mail — Banks raise staff bonus payouts as trading activity and dealmaking surged in 2026",
+      "url": "https://www.theglobeandmail.com/business/article-banks-raise-staff-bonus-payouts-in-2026/",
+      "ts": 1796403588000,
+      "snippet": "Performance-based compensation up 13% this year as capital markets operations prop up bank profits",
+      "image": "https://www.theglobeandmail.com/resizer/v2/NGRRU6H7MZD7HEASI5UBOMT7ME.JPG?auth=b075a88a9eb5c9f1cfe11be76b6935a1bd6ae60b9bb524b0828cafc6510a717e&smart=true&width=4399&height=2813"
     },
     {
       "time": "11:56 AM",
@@ -306,28 +330,6 @@
       "url": "https://www.investing.com/news/stock-market-news/australian-supermarket-woolworths-misled-consumers-over-discounts-court-finds-5065885",
       "ts": 1796402552000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB300Y_L.jpg"
-    },
-    {
-      "time": "11:42 AM",
-      "title": "Investing.com — Archer Aviation stock falls after cutting 20% of workforce",
-      "url": "https://www.investing.com/news/stock-market-news/archer-aviation-stock-falls-after-cutting-20-of-workforce-5067719",
-      "ts": 1796402541000,
-      "image": "https://content-media.investing.com/news/LYNXMPEM380VB_1200_L.jpg"
-    },
-    {
-      "time": "11:40 AM",
-      "title": "CNBC — S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
-      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-      "ts": 1796402425000,
-      "snippet": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556478-1795186653493-108556478-1795186592615-gettyimages-2305474808-US_STOCKS.jpg?v=1795186665&w=1920&h=1080"
-    },
-    {
-      "time": "11:40 AM",
-      "title": "Investing.com — Poland stocks higher at close of trade; WIG30 up 0.72%",
-      "url": "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-072-5067716",
-      "ts": 1796402404000,
-      "image": "https://content-media.investing.com/news/Warsaw_Stock_Exchange_M_1440056837.jpg"
     }
   ]
 }
