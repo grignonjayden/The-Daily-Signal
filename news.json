@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 4, 2026, 12:52 AM ET",
+  "generated_at": "Dec 4, 2026, 12:56 AM ET",
   "date_key": "2026-12-04",
-  "updated_ts": 1796363564982,
+  "updated_ts": 1796363765915,
   "articles": [
     {
       "title": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
@@ -95,14 +95,15 @@
       "ts": 1796333280000
     },
     {
-      "title": "Stocks Slump on AI Revenue Concerns, Bitcoin Falls: Markets Wrap",
+      "title": "Indonesia’s Prabowo Seeks to Contain Deadly Unrest in Papua",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
-      "snippet": "Stocks dropped along with US equity-index futures and precious metals after a report that OpenAI was falling short of internal revenue targets revived doubts about the durability of the AI trade. Bitcoin extended its…",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/indonesia-s-prabowo-seeks-to-contain-deadly-unrest-in-papua",
+      "snippet": "Indonesian President Prabowo Subianto ordered security forces to contain one of the most serious outbreaks of ethnically charged unrest in years, which has left dozens dead and thousands displaced.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 3, 5:25 PM",
-      "ts": 1796336757000
+      "time": "Dec 4, 12:29 AM",
+      "coverage": 2,
+      "ts": 1796362156000
     },
     {
       "title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
@@ -233,6 +234,14 @@
   ],
   "ticker": [
     {
+      "time": "12:50 AM",
+      "title": "CNBC — Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+      "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+      "ts": 1796363443000,
+      "snippet": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564243-1796342818111-gettyimages-2305255438-China_APEC.jpeg?v=1796342853&w=1920&h=1080"
+    },
+    {
       "time": "12:43 AM",
       "title": "Bloomberg — Aggressive RBI Policy to Lift Rupee",
       "url": "https://www.bloomberg.com/news/videos/2026-12-04/aggressive-rbi-policy-to-lift-rupee-video",
@@ -271,15 +280,6 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/eu-revamps-merger-guidelines-to-allow-more-big-deals-to-rival-us-china",
       "ts": 1796362200000,
       "snippet": "The European Union is set to open the door to big deals it might once have vetoed, as part of a push to forge regional heavyweights capable of taking on US and Chinese rivals.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "12:29 AM",
-      "title": "Bloomberg — Indonesia’s Prabowo Seeks to Contain Deadly Unrest in Papua",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/indonesia-s-prabowo-seeks-to-contain-deadly-unrest-in-papua",
-      "ts": 1796362156000,
-      "snippet": "Indonesian President Prabowo Subianto ordered security forces to contain one of the most serious outbreaks of ethnically charged unrest in years, which has left dozens dead and thousands displaced.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     },
