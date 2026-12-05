@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 5, 2026, 7:43 AM ET",
+  "generated_at": "Dec 5, 2026, 8:10 AM ET",
   "date_key": "2026-12-05",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Ottawa tossed out targets measuring climate success — here’s what it’s doing instead",
+      "url": "https://www.cp24.com/news/canada/2026/12/05/ottawa-tossed-out-targets-measuring-climate-success-heres-what-its-doing-instead/",
+      "image": "https://www.cp24.com/resizer/v2/2AKQFXSWQ72LU57UAOKRNYJCH4.jpg?auth=c7627709107374197b9a370ecc157bf2e2916f88c8e667758c087e4a28c2783b&smart=true&width=1400&height=972",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 5",
+      "date": "2026-12-05T16:40:43.000Z",
+      "group": "sector"
+    },
     {
       "title": "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
       "url": "https://www.cbc.ca/news/politics/c39-major-projects-carney-parliament-senate-analysis-9.7448906?cmp=rss",
@@ -25,18 +37,6 @@
       "sector": "General",
       "time": "Dec 5",
       "date": "2026-12-05T07:18:34.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Ottawa cuts funding for HIV organizations amid surging rates across the Prairies",
-      "url": "https://www.cp24.com/news/canada/2026/12/05/baffled-five-national-hiv-organizations-set-to-lose-federal-funding/",
-      "image": "https://www.cp24.com/resizer/v2/3ELQXBUVIHJHLKUGQFGZXUS2QY.jpg?auth=088cad2f9e6878f5fe6e62e47c3823a517552707ba4f06fae2435d16204bdcf3&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 5",
-      "date": "2026-12-05T07:17:20.000Z",
       "group": "sector"
     },
     {
@@ -249,18 +249,8 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
-      "kept": 3
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
       "kept": 3
     },
     {
@@ -269,14 +259,24 @@
       "kept": 0
     },
     {
-      "source": "ISED",
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
+    },
+    {
+      "source": "Finance Canada",
       "fetched": 20,
-      "kept": 4
+      "kept": 3
     },
     {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 1
+    },
+    {
+      "source": "ISED",
+      "fetched": 20,
+      "kept": 4
     },
     {
       "source": "C.D. Howe Institute",
