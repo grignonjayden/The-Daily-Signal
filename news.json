@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 5, 2026, 1:43 AM ET",
+  "generated_at": "Dec 5, 2026, 1:47 AM ET",
   "date_key": "2026-12-05",
-  "updated_ts": 1796453037822,
+  "updated_ts": 1796453235698,
   "articles": [
     {
       "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
@@ -75,16 +75,6 @@
       "ts": 1796394969000
     },
     {
-      "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
-      "snippet": "Sen. Kevin Cramer told CNBC that Nvidia CEO Jensen Huang downplayed the risks of doing business with China, as lawmakers scrutinize U.S. chip export controls.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108558356-1795529115951-gettyimages-2194532860-250121corumdougcollinsconfirmation-006.jpeg?v=1795529140&w=1920&h=1080",
-      "time": "Dec 4, 8:39 AM",
-      "coverage": 7,
-      "ts": 1796391592000
-    },
-    {
       "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
@@ -103,6 +93,16 @@
       "time": "Dec 4, 5:27 PM",
       "coverage": 5,
       "ts": 1796423220000
+    },
+    {
+      "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "snippet": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080",
+      "time": "Dec 4, 3:52 PM",
+      "coverage": 5,
+      "ts": 1796417556000
     },
     {
       "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
@@ -237,6 +237,29 @@
   ],
   "ticker": [
     {
+      "time": "1:36 AM",
+      "title": "Investing.com — TSMC says it has not increased investment in Arizona factory",
+      "url": "https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464",
+      "ts": 1796452578000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB402E_L.jpg"
+    },
+    {
+      "time": "1:00 AM",
+      "title": "CNBC — China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+      "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+      "ts": 1796450401000,
+      "snippet": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564453-1796384896229-gettyimages-2206416206-AFP_37WF6NR.jpeg?v=1796384980&w=1920&h=1080"
+    },
+    {
+      "time": "1:00 AM",
+      "title": "CNBC — 'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+      "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
+      "ts": 1796450401000,
+      "snippet": "Some consumers are opting in to \"granny core\" hobbies as a trade-off for more expensive leisure activities like traveling or eating at restaurants.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108562264-1796207479624-gettyimages-2255217250-jh_ct-genztathome_0007.jpeg?v=1796207486&w=1920&h=1080"
+    },
+    {
       "time": "Dec 4",
       "title": "Bloomberg — BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
       "url": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
@@ -278,13 +301,6 @@
     },
     {
       "time": "Dec 4",
-      "title": "Investing.com — TSMC says it has not increased investment in Arizona factory",
-      "url": "https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464",
-      "ts": 1796436025000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB402E_L.jpg"
-    },
-    {
-      "time": "Dec 4",
       "title": "WSJ Markets — Lessons From Years of Conversation With Warren Buffett",
       "url": "https://www.wsj.com/finance/investing/lessons-from-years-of-conversation-with-warren-buffett-4837a326?mod=rss_markets_main",
       "ts": 1796436000000,
@@ -313,21 +329,6 @@
       "url": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
       "ts": 1796435302000,
       "image": "https://content-media.investing.com/news/LYNXMPEC0409P_M.jpg"
-    },
-    {
-      "time": "Dec 4",
-      "title": "MarketWatch — I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-      "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "ts": 1796435100000,
-      "snippet": "“I’ve read that this strategy is not always as successful as it sounds.”",
-      "image": "https://images.mktw.net/im-90868481"
-    },
-    {
-      "time": "Dec 4",
-      "title": "Investing.com — China-linked hackers used AI to breach US agencies, NYT reports",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
-      "ts": 1796433192000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB31PX_L.jpg"
     }
   ]
 }
