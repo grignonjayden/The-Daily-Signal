@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 5, 2026, 3:45 AM ET",
+  "generated_at": "Dec 5, 2026, 4:19 AM ET",
   "date_key": "2026-12-05",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
+      "url": "https://www.cbc.ca/news/politics/c39-major-projects-carney-parliament-senate-analysis-9.7448906?cmp=rss",
+      "image": "https://i.cbc.ca/ais/c59c4534-96c0-4f8e-aff4-92c51ed73e4b,1796421846495/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C7843%2C4411%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 5",
+      "date": "2026-12-05T09:00:00.000Z",
+      "group": "sector"
+    },
     {
       "title": "Trump grants posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
       "url": "https://www.cp24.com/news/2026/12/05/trump-grants-posthumous-pardon-to-celebrated-singer-billie-holiday-for-a-federal-drug-conviction/",
@@ -61,18 +73,6 @@
       "sector": "Trade",
       "time": "Dec 4",
       "date": "2026-12-04T16:33:28.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Carney says he sees a potential 'landing zone' for a trade deal with Trump",
-      "url": "https://www.cbc.ca/news/politics/trump-carney-tariff-landing-zone-9.7447297?cmp=rss",
-      "image": "https://i.cbc.ca/ais/7b2dbb0b-40ae-4c0f-8d87-99e3399a708b,1796338120556/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C213%2C6783%2C3815%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 3",
-      "date": "2026-12-03T22:54:23.000Z",
       "group": "sector"
     },
     {
@@ -259,6 +259,11 @@
       "kept": 3
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
+    },
+    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
@@ -277,11 +282,6 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
     }
   ]
 }
