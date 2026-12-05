@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 5, 2026, 8:10 AM ET",
+  "generated_at": "Dec 5, 2026, 8:44 AM ET",
   "date_key": "2026-12-05",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "How the AI Cyberattack on the Government of Canada has left defence contractors vulnerable",
+      "url": "https://www.cp24.com/news/canada/2026/12/05/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "image": "https://www.cp24.com/resizer/v2/MN454NP3MNHH5MWXKCKEVUVDIY.png?auth=99d510411de01a6151292b025839a9557a1549596549156264380e14620449ec&smart=true&width=1920&height=1080",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Defence",
+      "time": "Dec 5",
+      "date": "2026-12-05T17:39:36.000Z",
+      "group": "sector"
+    },
     {
       "title": "Ottawa tossed out targets measuring climate success — here’s what it’s doing instead",
       "url": "https://www.cp24.com/news/canada/2026/12/05/ottawa-tossed-out-targets-measuring-climate-success-heres-what-its-doing-instead/",
@@ -12,7 +24,7 @@
       "analysis": false,
       "sector": "General",
       "time": "Dec 5",
-      "date": "2026-12-05T16:40:43.000Z",
+      "date": "2026-12-05T17:09:48.000Z",
       "group": "sector"
     },
     {
@@ -25,18 +37,6 @@
       "sector": "General",
       "time": "Dec 5",
       "date": "2026-12-05T09:00:00.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Trump grants posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
-      "url": "https://www.cp24.com/news/2026/12/05/trump-grants-posthumous-pardon-to-celebrated-singer-billie-holiday-for-a-federal-drug-conviction/",
-      "image": "https://www.cp24.com/resizer/v2/QYRSIHKGSBIZ2RW6QBGPCUAGRY.jpg?auth=b147cc5c36120ae9038837d4070cc9a2b1da7039e2dcd29f806efe9d7618ae38&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 5",
-      "date": "2026-12-05T07:18:34.000Z",
       "group": "sector"
     },
     {
@@ -254,19 +254,14 @@
       "kept": 3
     },
     {
-      "source": "CDEV",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
+    },
+    {
+      "source": "CDEV",
+      "fetched": 20,
+      "kept": 0
     },
     {
       "source": "Canada Media Fund",
@@ -277,6 +272,11 @@
       "source": "ISED",
       "fetched": 20,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
     },
     {
       "source": "C.D. Howe Institute",
