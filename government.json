@@ -1,10 +1,22 @@
 {
-  "generated_at": "Dec 4, 2026, 10:15 PM ET",
+  "generated_at": "Dec 4, 2026, 10:40 PM ET",
   "date_key": "2026-12-04",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
     {
-      "title": "‘Baffled’: Five national HIV organizations set to lose federal funding",
+      "title": "Trump grants posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+      "url": "https://www.cp24.com/news/2026/12/05/trump-grants-posthumous-pardon-to-celebrated-singer-billie-holiday-for-a-federal-drug-conviction/",
+      "image": "https://www.cp24.com/resizer/v2/QYRSIHKGSBIZ2RW6QBGPCUAGRY.jpg?auth=b147cc5c36120ae9038837d4070cc9a2b1da7039e2dcd29f806efe9d7618ae38&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 5",
+      "date": "2026-12-05T07:18:34.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Ottawa cuts funding for HIV organizations amid surging rates across the Prairies",
       "url": "https://www.cp24.com/news/canada/2026/12/05/baffled-five-national-hiv-organizations-set-to-lose-federal-funding/",
       "image": "https://www.cp24.com/resizer/v2/3ELQXBUVIHJHLKUGQFGZXUS2QY.jpg?auth=088cad2f9e6878f5fe6e62e47c3823a517552707ba4f06fae2435d16204bdcf3&smart=true&width=1400&height=933",
       "source": "CP24",
@@ -12,19 +24,7 @@
       "analysis": false,
       "sector": "General",
       "time": "Dec 5",
-      "date": "2026-12-05T05:27:18.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
-      "url": "https://www.cp24.com/news/2026/12/04/trump-awards-posthumous-pardon-to-celebrated-singer-billie-holiday-for-a-federal-drug-conviction/",
-      "image": "https://www.cp24.com/resizer/v2/QYRSIHKGSBIZ2RW6QBGPCUAGRY.jpg?auth=b147cc5c36120ae9038837d4070cc9a2b1da7039e2dcd29f806efe9d7618ae38&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 4",
-      "date": "2026-12-05T02:37:56.000Z",
+      "date": "2026-12-05T07:17:20.000Z",
       "group": "sector"
     },
     {
@@ -249,16 +249,6 @@
       "kept": 3
     },
     {
-      "source": "CDEV",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 3
@@ -269,9 +259,19 @@
       "kept": 1
     },
     {
-      "source": "ISED",
+      "source": "CDEV",
       "fetched": 20,
-      "kept": 4
+      "kept": 0
+    },
+    {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
     },
     {
       "source": "C.D. Howe Institute",
@@ -279,9 +279,9 @@
       "kept": 4
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
+      "source": "ISED",
+      "fetched": 20,
+      "kept": 4
     }
   ]
 }
