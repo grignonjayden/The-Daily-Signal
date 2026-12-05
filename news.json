@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 5, 2026, 10:49 AM ET",
+  "generated_at": "Dec 5, 2026, 10:52 AM ET",
   "date_key": "2026-12-05",
-  "updated_ts": 1796485752396,
+  "updated_ts": 1796485950372,
   "articles": [
     {
       "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
@@ -35,6 +35,16 @@
       "ts": 1796475782000
     },
     {
+      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "snippet": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108563771-1796317997524-gettyimages-2308100083-kbd27735_baiphn4f.jpeg?v=1796408880&w=1920&h=1080",
+      "time": "Dec 4, 5:49 PM",
+      "coverage": 6,
+      "ts": 1796424558000
+    },
+    {
       "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
@@ -44,16 +54,6 @@
       "time": "Dec 4, 4:54 PM",
       "coverage": 6,
       "ts": 1796421289000
-    },
-    {
-      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-      "snippet": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108098120-1738791949909-gettyimages-2162970675-BITCOIN_2024.jpeg?v=1770044287&w=1920&h=1080",
-      "time": "Dec 5, 10:23 AM",
-      "coverage": 4,
-      "ts": 1796484215000
     },
     {
       "title": "Jensen Huang’s Senate hearing, Bombardier workers reject tentative deal and Alberta opposes Quebecor’s takeover of Telus: Must-read business and investing stories",
@@ -96,14 +96,14 @@
       "ts": 1796395517000
     },
     {
-      "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
-      "source": "Fox Business",
-      "url": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets",
-      "snippet": "Bitcoin slid below $50,000 for the first time since August 2024 after the NSA warned operators to move encryption to post-quantum cryptography standards.",
-      "image": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/bitcoin-hacker-istock-1.jpg",
-      "time": "Dec 4, 2:48 PM",
-      "coverage": 5,
-      "ts": 1796413736000
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+      "snippet": "The AI chip maker says failures in the reporting of executives’ relationships mean that past audit reports can’t be relied upon.",
+      "image": "https://images.wsj.net/im-61049744",
+      "time": "Dec 4, 8:19 PM",
+      "coverage": 4,
+      "ts": 1796433540000
     },
     {
       "title": "Lessons From My Years of Conversation With Warren Buffett",
@@ -116,14 +116,14 @@
       "ts": 1796436000000
     },
     {
-      "title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_markets_main",
-      "snippet": "Plus, a pilot’s highflying “beef” with Cuba and John Bolton’s prison sentence.",
-      "image": "https://images.wsj.net/im-61049744",
-      "time": "Dec 4, 5:27 PM",
+      "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
+      "source": "Fox Business",
+      "url": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets",
+      "snippet": "Bitcoin slid below $50,000 for the first time since August 2024 after the NSA warned operators to move encryption to post-quantum cryptography standards.",
+      "image": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/bitcoin-hacker-istock-1.jpg",
+      "time": "Dec 4, 2:48 PM",
       "coverage": 4,
-      "ts": 1796423220000
+      "ts": 1796413736000
     },
     {
       "title": "Militants kill 5 at Barrick’s military-guarded Pakistan gold mine, foreign hostages held, 950 rescued",
@@ -237,6 +237,23 @@
   ],
   "ticker": [
     {
+      "time": "10:38 AM",
+      "title": "Bloomberg — Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/turnberry-s-soffer-art-basel-miami-helps-transform-city-video",
+      "ts": 1796485115000,
+      "snippet": "Jackie Soffer, chief executive officer of Turnberry Associates, spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about how she infuses art and culture into her real estate development projects and at the…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "10:23 AM",
+      "title": "CNBC — Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "ts": 1796484215000,
+      "snippet": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108098120-1738791949909-gettyimages-2162970675-BITCOIN_2024.jpeg?v=1770044287&w=1920&h=1080"
+    },
+    {
       "time": "10:11 AM",
       "title": "Bloomberg — Former Ambassadors Weigh Trump’s Global Strategy",
       "url": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
@@ -319,22 +336,6 @@
       "snippet": "Losses at Arini Capital Management’s main hedge fund continued in November, taking declines to 35% for the year, according to a person familiar with the matter.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "9:09 AM",
-      "title": "CNBC — Saudi Arabia says it destroyed ballistic missile launched by Iran-backed Houthis towards Riyadh region",
-      "url": "https://www.cnbc.com/2026/12/05/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-houthis.html",
-      "ts": 1796479771000,
-      "snippet": "Saudi Arabia's civil defense issued an alert warning of potential danger in the area, followed shortly by a second message saying the danger had passed.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108565201-1796477991724-gettyimages-2307085204-AFP_D93J39G.jpeg?v=1796478010&w=1920&h=1080"
-    },
-    {
-      "time": "9:07 AM",
-      "title": "Globe and Mail — Militants attack Barrick’s Pakistan copper-gold mine, killing five and taking foreigners hostage",
-      "url": "https://www.theglobeandmail.com/world/article-militants-attack-barricks-pakistan-copper-gold-mine-take-foreigners/",
-      "ts": 1796479670000,
-      "snippet": "Australian and South African nationals were among the hostages, ⁠according to the ​Baloch Liberation Front, which claimed responsibility for the attack",
-      "image": "https://www.theglobeandmail.com/resizer/v2/IMG4XHINJJASHB7IKVEBMKW7QY.JPG?auth=2f66a066bdbd366714d41e15a0eb03f0ff3d81accd3f0d4f5a0083f228d3bac2&smart=true&width=3500&height=2625"
     }
   ]
 }
