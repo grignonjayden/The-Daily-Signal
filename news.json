@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 6, 2026, 7:46 AM ET",
+  "generated_at": "Dec 6, 2026, 7:49 AM ET",
   "date_key": "2026-12-06",
-  "updated_ts": 1796561176728,
+  "updated_ts": 1796561378560,
   "articles": [
     {
       "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
@@ -34,16 +34,6 @@
       "ts": 1796552654000
     },
     {
-      "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
-      "snippet": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108563686-1796314675161-gettyimages-2308091882-cs015049_8ab6yjj2.jpeg?v=1796314692&w=1920&h=1080",
-      "time": "Dec 5, 8:52 AM",
-      "coverage": 4,
-      "ts": 1796478750000
-    },
-    {
       "title": "The Market’s Favorite Barometer Is Wrong—and Stocks Are Still Too Expensive",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main",
@@ -54,15 +44,25 @@
       "ts": 1796553000000
     },
     {
-      "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
+      "title": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
-      "snippet": "Former IBM CEO Sam Palmisano and Lise Buyer of Class V Group discuss what went wrong with Nvidia's corporate governance, why the board should have had a succession plan, and what the fallout means for AI companies…",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms",
+      "snippet": "Israel’s ultra-Orthodox United Torah Judaism party said Sunday that significant issues remain unresolved in coalition talks with Gadi Eisenkot, just hours before his initial deadline to form a government expires.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 5, 8:03 AM",
+      "time": "Dec 6, 7:24 AM",
+      "coverage": 2,
+      "ts": 1796559841000
+    },
+    {
+      "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+      "snippet": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561975-17961675652026-12-01t232319z_919321280_rc2bzoanll73_rtrmadp_0_people-warren-buffett.jpeg?v=1796254912&w=1920&h=1080",
+      "time": "Dec 5, 12:47 PM",
       "coverage": 4,
-      "ts": 1796475782000
+      "ts": 1796492878000
     },
     {
       "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
@@ -86,6 +86,16 @@
       "ts": 1796479200000
     },
     {
+      "title": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB502B_L.jpg",
+      "time": "Dec 6, 12:06 AM",
+      "coverage": 2,
+      "ts": 1796533577000
+    },
+    {
       "title": "Authentic Brands Group lines up banks for $25-$30 bln New York IPO - Sky News",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/authentic-brands-group-lines-up-banks-for-2530-bln-new-york-ipo--sky-news-5069617",
@@ -93,16 +103,6 @@
       "image": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg",
       "time": "Dec 6, 7:32 AM",
       "ts": 1796560369000
-    },
-    {
-      "title": "Is the tech sell-off creating buying opportunities? UBS highlights key risks",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/is-the-tech-selloff-creating-buying-opportunities-ubs-highlights-key-risks-5069398",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXNPEB7Q0U9_M.jpg",
-      "time": "Dec 5, 10:01 PM",
-      "coverage": 2,
-      "ts": 1796526075000
     },
     {
       "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
@@ -323,11 +323,12 @@
       "fallback_image": true
     },
     {
-      "time": "12:06 AM",
-      "title": "Investing.com — Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
-      "url": "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
-      "ts": 1796533577000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB502B_L.jpg"
+      "time": "Dec 5",
+      "title": "Globe and Mail — Canada’s cybersecurity agency presses for stronger encryption as AI capabilities advance",
+      "url": "https://www.theglobeandmail.com/business/technology/article-canada-cybersecurity-agency-presses-stronger-encryption-ai/",
+      "ts": 1796526892000,
+      "snippet": "New guidance follows a similar warning from U.S. authorities",
+      "image": "https://www.theglobeandmail.com/resizer/v2/KLVERNMO6NDEJFMNKKNFNVLVII.jpg?auth=507375fea8243c06fcdd754df4610652df976906200dbec4267cf9deb7ee45d5&smart=true&width=4928&height=3280"
     }
   ]
 }
