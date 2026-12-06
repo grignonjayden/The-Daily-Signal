@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 5, 2026, 8:20 PM ET",
+  "generated_at": "Dec 5, 2026, 8:54 PM ET",
   "date_key": "2026-12-05",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "‘Significant reservations’: Bill C-39 now before the Senate raises concerns among some groups",
+      "url": "https://www.cp24.com/news/canada/2026/12/06/significant-reservations-bill-c-39-now-before-the-senate-raises-concerns-among-some-groups/",
+      "image": "https://www.cp24.com/resizer/v2/SFNDNORQPEMAA5KDMSA27QJQC4.jpg?auth=cb0a931b4d54beb078bb7c8543b4299d3cac42414bd7525cfd3d72a5240d1595&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 6",
+      "date": "2026-12-06T05:48:36.000Z",
+      "group": "sector"
+    },
     {
       "title": "How the AI Cyberattack on the Government of Canada has left defence contractors vulnerable",
       "url": "https://www.cp24.com/news/canada/2026/12/05/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
@@ -13,18 +25,6 @@
       "sector": "Defence",
       "time": "Dec 5",
       "date": "2026-12-05T17:39:36.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Ottawa tossed out targets measuring climate success — here’s what it’s doing instead",
-      "url": "https://www.cp24.com/news/canada/2026/12/05/ottawa-tossed-out-targets-measuring-climate-success-heres-what-its-doing-instead/",
-      "image": "https://www.cp24.com/resizer/v2/2AKQFXSWQ72LU57UAOKRNYJCH4.jpg?auth=c7627709107374197b9a370ecc157bf2e2916f88c8e667758c087e4a28c2783b&smart=true&width=1400&height=972",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 5",
-      "date": "2026-12-05T17:09:48.000Z",
       "group": "sector"
     },
     {
@@ -249,14 +249,14 @@
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
+      "source": "Finance Canada",
+      "fetched": 20,
       "kept": 3
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 3
     },
     {
       "source": "CDEV",
@@ -269,9 +269,9 @@
       "kept": 1
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
     },
     {
       "source": "ISED",
