@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 6, 2026, 9:01 AM ET",
+  "generated_at": "Dec 6, 2026, 9:04 AM ET",
   "date_key": "2026-12-06",
-  "updated_ts": 1796565667838,
+  "updated_ts": 1796565869375,
   "articles": [
     {
       "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
@@ -66,6 +66,16 @@
       "ts": 1796553000000
     },
     {
+      "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+      "snippet": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
+      "image": "https://images.mktw.net/im-95620674",
+      "time": "Dec 6, 9:00 AM",
+      "coverage": 2,
+      "ts": 1796565600000
+    },
+    {
       "title": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
@@ -84,16 +94,6 @@
       "time": "Dec 6, 8:00 AM",
       "coverage": 2,
       "ts": 1796562021000
-    },
-    {
-      "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
-      "snippet": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
-      "image": "https://images.mktw.net/im-62916738",
-      "time": "Dec 6, 8:00 AM",
-      "coverage": 2,
-      "ts": 1796562000000
     },
     {
       "title": "Australian, South African nationals among eight killed in Pakistan’s Barrick’s gold mine attack",
@@ -237,6 +237,15 @@
   ],
   "ticker": [
     {
+      "time": "9:00 AM",
+      "title": "Bloomberg — CIA Says It Flagged Nvidia Security Concerns",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-says-it-flagged-nvidia-security-concerns-video",
+      "ts": 1796565650000,
+      "snippet": "Wall Street Journal national security reporter Vera Bergengruen joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss CIA Director John Ratcliffe’s acknowledgment that intelligence…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "8:53 AM",
       "title": "CNBC — I've studied over 200 kids: 6 ways parents accidentally make school way more stressful—what to do instead",
       "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
@@ -268,6 +277,14 @@
       "snippet": "In Denver, something unexpected is happening: market-rate apartments are renting for less than subsidized affordable housing units, leaving government-supported properties with rising vacancies. A post-Covid building…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
+    },
+    {
+      "time": "8:00 AM",
+      "title": "MarketWatch — U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+      "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+      "ts": 1796562000000,
+      "snippet": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
+      "image": "https://images.mktw.net/im-62916738"
     },
     {
       "time": "7:45 AM",
@@ -314,23 +331,6 @@
       "ts": 1796557920000,
       "snippet": "Plus, the fake scholarship offers clouding college football recruiting and the couple that let AI plan their wedding.",
       "image": "https://images.wsj.net/im-47609662"
-    },
-    {
-      "time": "6:30 AM",
-      "title": "CNBC — Thousands gather on Sydney's Bondi Beach for anniversary of deadly attack",
-      "url": "https://www.cnbc.com/2026/12/06/thousands-gather-in-sydney-for-anniversary-of-deadly-attack.html",
-      "ts": 1796556631000,
-      "snippet": "Two attackers, who police say were inspired by Islamic State, killed 15 on Bondi Beach in Sydney on December 14 last year prompting reforms of gun laws.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108565236-1796556032625-gettyimages-2307908565-AFP_D9ME748.jpeg?v=1796556061&w=1920&h=1080"
-    },
-    {
-      "time": "5:47 AM",
-      "title": "Bloomberg — China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-regulator-pushes-return-of-19-6-billion-yuan-in-firm-funds",
-      "ts": 1796554037000,
-      "snippet": "China’s securities regulator said it pushed major shareholders of 37 listed companies to return more than 19.6 billion yuan ($2.9 billion) in improperly used corporate funds this year, as authorities tightened…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
