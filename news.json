@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 6, 2026, 7:59 AM ET",
+  "generated_at": "Dec 6, 2026, 8:03 AM ET",
   "date_key": "2026-12-06",
-  "updated_ts": 1796561980714,
+  "updated_ts": 1796562198381,
   "articles": [
     {
       "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
@@ -42,6 +42,16 @@
       "time": "Dec 6, 5:30 AM",
       "coverage": 3,
       "ts": 1796553000000
+    },
+    {
+      "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+      "snippet": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
+      "image": "https://images.mktw.net/im-62916738",
+      "time": "Dec 6, 8:00 AM",
+      "coverage": 2,
+      "ts": 1796562000000
     },
     {
       "title": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
@@ -103,15 +113,6 @@
       "image": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg",
       "time": "Dec 6, 7:32 AM",
       "ts": 1796560369000
-    },
-    {
-      "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
-      "snippet": "Earnings are due from Adobe and Broadcom this week.",
-      "image": "https://images.mktw.net/im-744942",
-      "time": "Dec 6, 7:00 AM",
-      "ts": 1796558400000
     },
     {
       "title": "Warren Buffett buried in small ceremony attended by his children and sister",
@@ -235,12 +236,29 @@
   ],
   "ticker": [
     {
+      "time": "8:00 AM",
+      "title": "Bloomberg — Could Change Affordable Housing in America",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/could-change-affordable-housing-in-america",
+      "ts": 1796562037000,
+      "snippet": "In Denver, something unexpected is happening: market-rate apartments are renting for less than subsidized affordable housing units, leaving government-supported properties with rising vacancies. A post-Covid building…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "7:34 AM",
       "title": "CNBC — Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
       "url": "https://www.cnbc.com/2026/12/06/chuck-schumer-will-not-seek-reelection-2028.html",
       "ts": 1796560445000,
       "snippet": "New York Senator Chuck Schumer, after fending off a bid to oust him as the Senate Democratic leader, plans to announce that he will not seek reelection in 2028.",
       "image": "https://image.cnbcfm.com/api/v1/image/108520466-1793823468930-gettyimages-2303041900-schumer_dscc_154_110426.jpeg?v=1793823517&w=1920&h=1080"
+    },
+    {
+      "time": "7:00 AM",
+      "title": "MarketWatch — Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+      "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+      "ts": 1796558400000,
+      "snippet": "Earnings are due from Adobe and Broadcom this week.",
+      "image": "https://images.mktw.net/im-744942"
     },
     {
       "time": "6:54 AM",
@@ -312,23 +330,6 @@
       "ts": 1796536801000,
       "snippet": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
       "image": "https://image.cnbcfm.com/api/v1/image/106576205-1591994034788tempuslab_2018.jpg?v=1776442423&w=1920&h=1080"
-    },
-    {
-      "time": "12:07 AM",
-      "title": "Bloomberg — Australia House Auctions Struggle as Property Downturn Deepens",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
-      "ts": 1796533625000,
-      "snippet": "Australia’s housing market continued to struggle, with fewer than half of homes put up for auction finding buyers for a fourth straight week, underscoring the deepening property downturn.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "Dec 5",
-      "title": "Globe and Mail — Canada’s cybersecurity agency presses for stronger encryption as AI capabilities advance",
-      "url": "https://www.theglobeandmail.com/business/technology/article-canada-cybersecurity-agency-presses-stronger-encryption-ai/",
-      "ts": 1796526892000,
-      "snippet": "New guidance follows a similar warning from U.S. authorities",
-      "image": "https://www.theglobeandmail.com/resizer/v2/KLVERNMO6NDEJFMNKKNFNVLVII.jpg?auth=507375fea8243c06fcdd754df4610652df976906200dbec4267cf9deb7ee45d5&smart=true&width=4928&height=3280"
     }
   ]
 }
