@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 6, 2026, 3:31 AM ET",
+  "generated_at": "Dec 6, 2026, 4:05 AM ET",
   "date_key": "2026-12-06",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake",
+      "url": "https://www.cbc.ca/news/canada/montreal/quebec-byelection-saint-hyacinthe-bagot-acton-rosemont-laurier-sainte-marie-ndp-plc-bq-cpc-9.7447663?cmp=rss",
+      "image": "https://i.cbc.ca/ais/e118986c-388c-491e-bfa1-7a924125671f,1796443077691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3751%2C2109%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 6",
+      "date": "2026-12-06T09:00:00.000Z",
+      "group": "sector"
+    },
     {
       "title": "‘Significant reservations’: Bill C-39 now before the Senate raises concerns among some groups",
       "url": "https://www.cp24.com/news/canada/2026/12/06/significant-reservations-bill-c-39-now-before-the-senate-raises-concerns-among-some-groups/",
@@ -61,18 +73,6 @@
       "sector": "Autos",
       "time": "Dec 4",
       "date": "2026-12-04T19:30:06.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "India's Modi to visit Canada Dec. 11-12 as countries look to ink free trade deal",
-      "url": "https://www.cbc.ca/news/politics/india-s-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-free-trade-deal-9.7448191?cmp=rss",
-      "image": "https://i.cbc.ca/ais/d9e95dab-a16e-45a9-a3a5-5c972e8f5532,1796400507491/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C5675%2C3192%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 4",
-      "date": "2026-12-04T16:33:28.000Z",
       "group": "sector"
     },
     {
@@ -249,19 +249,24 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
+      "source": "CBC News",
+      "fetched": 40,
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
+      "source": "Finance Canada",
+      "fetched": 20,
       "kept": 3
     },
     {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
     },
     {
       "source": "Canada Media Fund",
@@ -277,11 +282,6 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
     }
   ]
 }
