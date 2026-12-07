@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 4:40 AM ET",
+  "generated_at": "Dec 7, 2026, 4:44 AM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796636436774,
+  "updated_ts": 1796636650972,
   "articles": [
     {
       "title": "Nvidia falls after DOJ investigates Alice Huang over alleged foreign agent ties",
@@ -44,16 +44,6 @@
       "ts": 1796553000000
     },
     {
-      "title": "Bitcoin Rises as AI Companies Seek to Ease Encryption Fears",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55?mod=rss_markets_main",
-      "snippet": "Bitcoin recovered after OpenAI and Anthropic sought to ease concerns over newly discovered weaknesses in cryptography that have rattled digital-asset markets.",
-      "image": "https://images.wsj.net/im-24817291",
-      "time": "Dec 7, 3:09 AM",
-      "coverage": 2,
-      "ts": 1796630940000
-    },
-    {
       "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
@@ -62,6 +52,27 @@
       "time": "Dec 6, 5:46 PM",
       "coverage": 4,
       "ts": 1796597160000
+    },
+    {
+      "title": "Asian Stocks Mixed as Wall Street Launches 23-Hour Trading",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-wall-street-launches-23-hour-trading-07bf433c?mod=rss_markets_main",
+      "snippet": "Investors also braced for a round of central bank decisions this week, including from the Federal Reserve",
+      "image": "https://images.wsj.net/im-77626194",
+      "time": "Dec 6, 10:53 PM",
+      "coverage": 3,
+      "ts": 1796615580000
+    },
+    {
+      "title": "Samsung’s $15 Billion Deal Sprinkles Year-End Magic on Korea M&A",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/samsung-s-15-billion-deal-sprinkles-year-end-magic-on-korea-m-a",
+      "snippet": "South Korea’s biggest company is poised to cut its biggest-ever deal, sprinkling some stardust on dealmakers as 2026 draws to a close.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 7, 4:25 AM",
+      "coverage": 2,
+      "ts": 1796635559000
     },
     {
       "title": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
@@ -83,17 +94,6 @@
       "time": "Dec 7, 4:10 AM",
       "coverage": 2,
       "ts": 1796634622000
-    },
-    {
-      "title": "Garg: 23-Hour Trading Will Mean Faster Market Reaction",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-07/garg-23-hour-trading-will-mean-faster-market-reaction-video",
-      "snippet": "Wall Street’s new 23-hour trading day is underway, giving Asian investors the chance to trade US stocks during their regular business hours. Rashmi Garg, Senior Portfolio Manager at Al Dhabi Capital spoke to…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 7, 4:09 AM",
-      "coverage": 2,
-      "ts": 1796634576000
     },
     {
       "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
@@ -226,6 +226,14 @@
   ],
   "ticker": [
     {
+      "time": "4:43 AM",
+      "title": "CNBC — CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+      "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+      "ts": 1796636614000,
+      "snippet": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter and that U.S. intelligence points to little change on the frontline by spring.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108565419-1796631660736-gettyimages-2307887725-REAGAN_DEFENSE_FORUM.jpeg?v=1796631719&w=1920&h=1080"
+    },
+    {
       "time": "4:36 AM",
       "title": "CNBC — Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
       "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
@@ -279,6 +287,15 @@
       "image": "https://content-media.investing.com/news/moved_LYNXMPEM8S0QB_L.jpg"
     },
     {
+      "time": "4:09 AM",
+      "title": "Bloomberg — Garg: 23-Hour Trading Will Mean Faster Market Reaction",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/garg-23-hour-trading-will-mean-faster-market-reaction-video",
+      "ts": 1796634576000,
+      "snippet": "Wall Street’s new 23-hour trading day is underway, giving Asian investors the chance to trade US stocks during their regular business hours. Rashmi Garg, Senior Portfolio Manager at Al Dhabi Capital spoke to…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "4:08 AM",
       "title": "Bloomberg — Chahwan: Client Assets to Hit $10 Billion in Three Years",
       "url": "https://www.bloomberg.com/news/videos/2026-12-07/chahwan-client-assets-to-hit-10-billion-in-three-years-video",
@@ -304,20 +321,6 @@
       "snippet": "There is a lot of handwringing over the future of cryptography and cybersecurity. For months now, AI companies have been finding bugs and vulnerabilities that threaten lots of systems we use to protect sensitive…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "3:57 AM",
-      "title": "Investing.com — Roper’s 18.6x P/E Looks Cheap Until You Check the Second Quarter",
-      "url": "https://www.investing.com/news/stock-market-news/ropers-186x-pe-looks-cheap-until-you-check-the-second-quarter-5069907",
-      "ts": 1796633829000,
-      "image": "https://content-media.investing.com/news/LYNXMPEBBR0PM_M.jpg"
-    },
-    {
-      "time": "3:56 AM",
-      "title": "Investing.com — AI Database Hype Met Reality This Week as MongoDB Dropped 19%",
-      "url": "https://www.investing.com/news/stock-market-news/ai-database-hype-met-reality-this-week-as-mongodb-dropped-19-5069905",
-      "ts": 1796633818000,
-      "image": "https://content-media.investing.com/news/LYNXNPEC180BO_M.jpg"
     }
   ]
 }
