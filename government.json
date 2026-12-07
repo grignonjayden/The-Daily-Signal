@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 7, 2026, 4:02 PM ET",
+  "generated_at": "Dec 7, 2026, 4:36 PM ET",
   "date_key": "2026-12-07",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -136,6 +136,18 @@
       "group": "policy"
     },
     {
+      "title": "Bank of Canada widely expected to hike key rate for 2nd time in a row this week",
+      "url": "https://www.cp24.com/news/money/2026/12/07/bank-of-canada-widely-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week/",
+      "image": "https://www.cp24.com/resizer/v2/BU3U2WWRPYUZEDPGPPPJJLGXPU.jpg?auth=37b1c57a433751bde72f5065fbccacfa3899ec88cbee45297e7a47c11ff7f2ac&smart=true&width=1400&height=877",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 7",
+      "date": "2026-12-08T01:30:14.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Canada Revenue Agency moves to reduce common tax irritants for small businesses",
       "url": "https://www.cbc.ca/news/politics/cra-tax-measures-plan-9.7451416?cmp=rss",
       "image": "https://i.cbc.ca/ais/12102564-2d35-40c6-a020-6c921a961039,1796673287421/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C154%2C2864%2C1611%29%3B",
@@ -169,18 +181,6 @@
       "sector": "Monetary",
       "time": "Dec 7",
       "date": "2026-12-07T09:00:00.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Parliamentary Secretary Noormohamed highlights Government of Canada investments from Budget 2026: Masters of our destiny to support a healthy and secure future",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/parliamentary-secretary-noormohamed-highlights-government-of-canada-investments-from-budget-2026-masters-of-our-destiny-to-support-a-healthy-and-se.html",
-      "image": "",
-      "source": "ISED",
-      "badge": "ISED",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Dec 4",
-      "date": "2026-12-04T18:15:17.000Z",
       "group": "policy"
     }
   ],
@@ -225,9 +225,9 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
     },
     {
       "source": "CDEV",
@@ -235,14 +235,9 @@
       "kept": 0
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
-    },
-    {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
     },
     {
       "source": "Canada Media Fund",
@@ -258,6 +253,11 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
     }
   ]
 }
