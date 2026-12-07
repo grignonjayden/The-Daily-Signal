@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 6, 2026, 7:15 PM ET",
+  "generated_at": "Dec 6, 2026, 7:18 PM ET",
   "date_key": "2026-12-06",
-  "updated_ts": 1796602501017,
+  "updated_ts": 1796602699715,
   "articles": [
+    {
+      "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/LYNXMPEM381B2_1200_L.jpg",
+      "time": "Dec 6, 7:00 PM",
+      "coverage": 4,
+      "ts": 1796601606000
+    },
     {
       "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
       "source": "CNBC",
@@ -75,6 +85,17 @@
       "ts": 1796601600000
     },
     {
+      "title": "Asian Shares Rise With US Futures, Bitcoin Steady: Markets Wrap",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+      "snippet": "Asian shares and US equity-index futures edged higher as stocks sought to stabilize following Friday’s selloff fueled by renewed concerns about the artificial intelligence trade.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 6, 5:12 PM",
+      "coverage": 2,
+      "ts": 1796595163000
+    },
+    {
       "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
@@ -85,34 +106,13 @@
       "ts": 1796599800000
     },
     {
-      "title": "Round-the-clock trading looms, bringing headaches and opportunities",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/roundtheclock-trading-looms-bringing-headaches-and-opportunities-5069738",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB30C5_L.jpg",
-      "time": "Dec 6, 3:18 PM",
-      "coverage": 3,
-      "ts": 1796588300000
-    },
-    {
-      "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-06/bloomberg-this-weekend-12-6-2026-video",
-      "snippet": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Acting US Navy…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 6, 11:43 AM",
-      "coverage": 2,
-      "ts": 1796575425000
-    },
-    {
       "title": "Bank of Canada looks set for second consecutive rate hike",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-bank-of-canada-set-for-second-consecutive-interest-rate-hike/",
       "snippet": "Another quarter-point rate hike would take the benchmark interest rate to 2.75 per cent, the middle of the bank’s ‘neutral range’",
       "image": "https://www.theglobeandmail.com/resizer/v2/ROHPIRD6RVCPNE6O7M7Q54X4TE.jpg?auth=645ceb85e57805a398c397b2eb2dfec6f9e3ed36dd7a3082c5417449135ece24&smart=true&width=6847&height=4292",
       "time": "Dec 6, 5:13 PM",
-      "coverage": 2,
+      "coverage": 3,
       "ts": 1796595206000
     },
     {
@@ -226,6 +226,27 @@
   ],
   "ticker": [
     {
+      "time": "7:04 PM",
+      "title": "Investing.com — DOJ investigates Alice Huang over alleged foreign agent ties, CBS reports",
+      "url": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808",
+      "ts": 1796601868000,
+      "image": "https://content-media.investing.com/news/moved_LYNXNPEMA90ZP_L.jpg"
+    },
+    {
+      "time": "6:54 PM",
+      "title": "Investing.com — US stocks step toward era of endless trade",
+      "url": "https://www.investing.com/news/stock-market-news/us-stocks-step-toward-era-of-endless-trade-5069803",
+      "ts": 1796601277000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB50N2_L.jpg"
+    },
+    {
+      "time": "6:54 PM",
+      "title": "Investing.com — Round-the-clock trading looms, bringing headaches and opportunities",
+      "url": "https://www.investing.com/news/stock-market-news/roundtheclock-trading-looms-bringing-headaches-and-opportunities-5069738",
+      "ts": 1796601263000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB30C5_L.jpg"
+    },
+    {
       "time": "6:41 PM",
       "title": "Bloomberg — Monex Group CEO on Opportunities in Crypto, AI",
       "url": "https://www.bloomberg.com/news/videos/2026-12-06/monex-group-ceo-on-opportunities-in-crypto-ai-video",
@@ -298,31 +319,6 @@
       "snippet": "Major US stock exchanges are switching to 23-hour trading, five days a week, opening for business on Monday morning in Asia when markets across the region are in full swing.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "6:00 PM",
-      "title": "MarketWatch — I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-      "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "ts": 1796598000000,
-      "snippet": "“I’ve read that this strategy is not always as successful as it sounds.”",
-      "image": "https://images.mktw.net/im-90868481"
-    },
-    {
-      "time": "6:00 PM",
-      "title": "Bloomberg — Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-risk",
-      "ts": 1796598000000,
-      "snippet": "Overseas traders are increasingly acting to protect themselves from a further drop in the yuan against the dollar, reflecting growing expectations of US interest-rate hikes and China’s efforts to slow its currency’s…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "5:50 PM",
-      "title": "CNBC — NSA is weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
-      "ts": 1796597416000,
-      "snippet": "Alphabet's Google, ​OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, Reuters reported.",
-      "image": "https://image.cnbcfm.com/api/v1/image/104949306-GettyImages-525591674.jpg?v=1532563699&w=1920&h=1080"
     }
   ]
 }
