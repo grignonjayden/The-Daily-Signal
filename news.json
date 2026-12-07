@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 2:36 PM ET",
+  "generated_at": "Dec 7, 2026, 2:39 PM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796672186827,
+  "updated_ts": 1796672385850,
   "articles": [
     {
       "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
@@ -9,9 +9,19 @@
       "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
       "snippet": "Traders are watching for fresh signals for the path of interest rates in 2027.",
       "image": "https://image.cnbcfm.com/api/v1/image/108565660-1796657201852-gettyimages-2308164919-AFP_D9QY3Y8.jpeg?v=1796657236&w=1920&h=1080",
-      "time": "Dec 7, 2:27 PM",
+      "time": "Dec 7, 2:36 PM",
       "coverage": 7,
-      "ts": 1796671661000
+      "ts": 1796672203000
+    },
+    {
+      "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
+      "snippet": "U.S. stocks dropped as tech stocks continued to drag after Tesla and SpaceX ended their merger talks.",
+      "image": "https://images.wsj.net/im-64169266",
+      "time": "Dec 7, 2:35 PM",
+      "coverage": 6,
+      "ts": 1796672100000
     },
     {
       "title": "SpaceX and Tesla terminate merger talks after valuation clash",
@@ -52,16 +62,6 @@
       "time": "Dec 7, 1:13 PM",
       "coverage": 6,
       "ts": 1796667180000
-    },
-    {
-      "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
-      "snippet": "U.S. stocks fell as tech stocks continued their slide after Tesla and SpaceX ended their merger talks.",
-      "image": "https://images.wsj.net/im-64169266",
-      "time": "Dec 7, 12:36 PM",
-      "coverage": 6,
-      "ts": 1796664960000
     },
     {
       "title": "Vance says Nvidia CEO Huang is not under US investigation",
@@ -238,6 +238,22 @@
   ],
   "ticker": [
     {
+      "time": "2:38 PM",
+      "title": "CNBC — Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+      "ts": 1796672311000,
+      "snippet": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Huang.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108565823-1796670170993-gettyimages-2308718353-2r1_4046_ids7jo37.jpeg?v=1796670195&w=1920&h=1080"
+    },
+    {
+      "time": "2:37 PM",
+      "title": "CNBC — Kalshi wants the Supreme Court to punt on sports prediction markets case",
+      "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+      "ts": 1796672247000,
+      "snippet": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108284347-1774643253823-Screenshot_2026-03-27_at_41954_PM.png?v=1787952611&w=1920&h=1080"
+    },
+    {
       "time": "2:34 PM",
       "title": "CNBC — Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
       "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
@@ -252,14 +268,6 @@
       "ts": 1796672091000,
       "snippet": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
       "image": "https://image.cnbcfm.com/api/v1/image/108564849-1796409237254-Trump-26338667195013-AP.jpg?v=1796409293&w=1920&h=1080"
-    },
-    {
-      "time": "2:34 PM",
-      "title": "CNBC — Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-      "ts": 1796672041000,
-      "snippet": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Huang.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108565823-1796670170993-gettyimages-2308718353-2r1_4046_ids7jo37.jpeg?v=1796670195&w=1920&h=1080"
     },
     {
       "time": "2:27 PM",
@@ -301,14 +309,6 @@
       "snippet": "Jim Kessler, the former legislative & policy director for Senator Chuck Schumer, said that Schumer should feel 'mission accomplished' as the longtime Democratic leader announced Sunday that he would not be seeking…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "2:07 PM",
-      "title": "CNBC — Kalshi wants the Supreme Court to punt on sports prediction markets case",
-      "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-      "ts": 1796670479000,
-      "snippet": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108284347-1774643253823-Screenshot_2026-03-27_at_41954_PM.png?v=1787952611&w=1920&h=1080"
     },
     {
       "time": "2:06 PM",
