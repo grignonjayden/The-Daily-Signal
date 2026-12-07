@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 12:20 PM ET",
+  "generated_at": "Dec 7, 2026, 12:23 PM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796664039237,
+  "updated_ts": 1796664239266,
   "articles": [
     {
       "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
@@ -14,6 +14,16 @@
       "ts": 1796663220000
     },
     {
+      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "snippet": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564646-1796400864576-108564646-17963963092025-03-31t013232z_861938462_rc2znda7jijk_rtrmadp_0_usa-election-wisconsin-musk.jpg?v=1796403501&w=1920&h=1080",
+      "time": "Dec 7, 12:22 PM",
+      "coverage": 4,
+      "ts": 1796664152000
+    },
+    {
       "title": "Wall Street falls as AI jitters deepen, Nasdaq leads losses ahead of Fed decision",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
@@ -22,16 +32,6 @@
       "time": "Dec 7, 12:00 PM",
       "coverage": 4,
       "ts": 1796662851000
-    },
-    {
-      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-      "snippet": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564646-1796400864576-108564646-17963963092025-03-31t013232z_861938462_rc2znda7jijk_rtrmadp_0_usa-election-wisconsin-musk.jpg?v=1796403501&w=1920&h=1080",
-      "time": "Dec 7, 11:31 AM",
-      "coverage": 4,
-      "ts": 1796661108000
     },
     {
       "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
@@ -237,12 +237,28 @@
   ],
   "ticker": [
     {
-      "time": "12:18 PM",
+      "time": "12:21 PM",
       "title": "CNBC — Uncle Nearest whiskey founders charged in $250M fraud",
       "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-      "ts": 1796663936000,
+      "ts": 1796664074000,
       "snippet": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said.",
       "image": "https://image.cnbcfm.com/api/v1/image/108068487-1732651312253-gettyimages-2171444965-dsc_4112_sl2usa1t.jpeg?v=1739306486&w=1920&h=1080"
+    },
+    {
+      "time": "12:21 PM",
+      "title": "CNBC — Stocks making the biggest moves midday: Sandisk, CrowdStrike, CoreWeave, Shopify & more",
+      "url": "https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796664062000,
+      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108551966-1794838275971-gettyimages-2305307391-vcg111682496862.jpeg?v=1794838318&w=1920&h=1080"
+    },
+    {
+      "time": "12:20 PM",
+      "title": "CNBC — What's working and not working in this market, and what we're doing about it",
+      "url": "https://www.cnbc.com/investingclub/2026/12/07/whats-working-and-not-working-in-this-market-and-what-were-doing-about-it.html",
+      "ts": 1796664037000,
+      "snippet": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108201438-1758308098561-gettyimages-2209621810-TFSPI_13042025-6443.jpeg?v=1776856244&w=1920&h=1080"
     },
     {
       "time": "12:15 PM",
@@ -260,14 +276,6 @@
       "snippet": "Braskem SA and its creditors are meeting in New York this week to sort out a deal for an out-of-court restructuring of its debt, according to people familiar with the matter.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "12:11 PM",
-      "title": "CNBC — Stocks making the biggest moves midday: Sandisk, CrowdStrike, CoreWeave, Shopify & more",
-      "url": "https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html",
-      "ts": 1796663497000,
-      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108551966-1794838275971-gettyimages-2305307391-vcg111682496862.jpeg?v=1794838318&w=1920&h=1080"
     },
     {
       "time": "12:08 PM",
@@ -323,13 +331,6 @@
       "ts": 1796662800000,
       "snippet": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
       "image": "https://images.mktw.net/im-35031093"
-    },
-    {
-      "time": "11:56 AM",
-      "title": "Investing.com — Audi board unanimously backs $4 billion Georgia plant to offset U.S. tariffs",
-      "url": "https://www.investing.com/news/stock-market-news/audi-board-unanimously-backs-4-billion-georgia-plant-to-offset-us-tariffs-5071453",
-      "ts": 1796662605000,
-      "image": "https://content-media.investing.com/news/LYNXMPECA60Q1_M.jpg"
     }
   ]
 }
