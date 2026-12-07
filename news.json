@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 9:51 AM ET",
+  "generated_at": "Dec 7, 2026, 9:54 AM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796655081922,
+  "updated_ts": 1796655296287,
   "articles": [
     {
       "title": "Wall Street falls as renewed AI fears hit tech stocks, Nvidia probe in focus",
@@ -22,6 +22,16 @@
       "time": "Dec 7, 7:31 AM",
       "coverage": 5,
       "ts": 1796646660000
+    },
+    {
+      "title": "Stocks Mixed, Tesla Shares Slide After SpaceX Merger Talks End",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
+      "snippet": "U.S. stocks were mostly lower as tech stocks continued their slide after Tesla and SpaceX ended their merger talks.",
+      "image": "https://images.wsj.net/im-64169266",
+      "time": "Dec 7, 9:50 AM",
+      "coverage": 6,
+      "ts": 1796655000000
     },
     {
       "title": "SpaceX and Tesla terminate merger talks after valuation clash",
@@ -82,16 +92,6 @@
       "time": "Dec 7, 5:08 AM",
       "coverage": 6,
       "ts": 1796638112000
-    },
-    {
-      "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/nvidia-shares-extend-losses-as-accounts-huang-future-in-focus-902697d6?mod=rss_markets_main",
-      "snippet": "Nvidia stock fell sharply as investors scrutinized the chip company’s accounts and the congressional appearances of its leader, Jensen Huang.",
-      "image": "https://images.wsj.net/im-21620467",
-      "time": "Dec 7, 8:20 AM",
-      "coverage": 4,
-      "ts": 1796649600000
     },
     {
       "title": "Here are Monday's biggest analyst calls: Nvidia, Apple, Micron, Roblox, Amazon & more",
@@ -237,6 +237,23 @@
   ],
   "ticker": [
     {
+      "time": "9:51 AM",
+      "title": "CNBC — Stock trading is moving toward 24/7. Here are the risks for retail investors",
+      "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+      "ts": 1796655113000,
+      "snippet": "Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108558840-1795556250856-gettyimages-2306211633-US_STOCKS.jpeg?v=1795556330&w=1920&h=1080"
+    },
+    {
+      "time": "9:48 AM",
+      "title": "Bloomberg — Treasuries Hold Jobs-Report Gains Amid Pressure on Tech Shares",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/treasuries-hold-jobs-report-gains-amid-pressure-on-tech-shares",
+      "ts": 1796654891000,
+      "snippet": "Treasuries held on to most of Friday’s gains as a selloff in technology stocks drove demand for haven assets.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "9:43 AM",
       "title": "Investing.com — Why is Roblox stock surging today?",
       "url": "https://www.investing.com/news/stock-market-news/why-is-roblox-stock-surging-today-93CH-5071286",
@@ -308,21 +325,6 @@
       "ts": 1796654058000,
       "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
       "image": "https://image.cnbcfm.com/api/v1/image/108551966-1794838275971-gettyimages-2305307391-vcg111682496862.jpeg?v=1794838318&w=1920&h=1080"
-    },
-    {
-      "time": "9:33 AM",
-      "title": "Investing.com — Shopify rises 5% as Meta’s Muse expansion fuels AI commerce optimism",
-      "url": "https://www.investing.com/news/stock-market-news/shopify-rises-5-as-metas-muse-expansion-fuels-ai-commerce-optimism-5071239",
-      "ts": 1796654014000,
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEL4K0QN_L.jpg"
-    },
-    {
-      "time": "9:30 AM",
-      "title": "MarketWatch — Plus-size clothing sales are falling as GLP-1 use grows: ‘This is a real turning point.’",
-      "url": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories",
-      "ts": 1796653800000,
-      "snippet": "“It’s very difficult for plus-size retailers to capture that demand when people are changing sizes so rapidly,” one analyst says.",
-      "image": "https://images.mktw.net/im-27138001"
     }
   ]
 }
