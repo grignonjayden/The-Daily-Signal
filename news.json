@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 7:23 AM ET",
+  "generated_at": "Dec 7, 2026, 7:27 AM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796646232863,
+  "updated_ts": 1796646434267,
   "articles": [
     {
       "title": "Tesla, SpaceX end talks to combine companies over core disagreement",
@@ -114,15 +114,15 @@
       "ts": 1796643796000
     },
     {
-      "title": "Albania Urges Review of Allegations Over Ukraine’s Libya Attack",
+      "title": "Wall Street Enters a New Sleepless Era",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/albania-urges-review-of-allegations-over-ukraine-s-libya-attack",
-      "snippet": "Albania called for an independent international review of claims that link its territory to a Nov. 22 Ukrainian attack on Russian vessels at the eastern Libyan port of Behghazi.",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/wall-street-enters-a-new-sleepless-era",
+      "snippet": "The first overnight session finished without a hitch.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 7, 6:38 AM",
+      "time": "Dec 7, 6:27 AM",
       "coverage": 2,
-      "ts": 1796643498000
+      "ts": 1796642833000
     },
     {
       "title": "AI market selloff ‘healthy development,’ Bank for International Settlements says",
@@ -235,12 +235,20 @@
   ],
   "ticker": [
     {
-      "time": "7:20 AM",
-      "title": "CNBC — TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
+      "time": "7:24 AM",
+      "title": "CNBC — TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
       "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
-      "ts": 1796646009000,
+      "ts": 1796646293000,
       "snippet": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
       "image": "https://image.cnbcfm.com/api/v1/image/108088767-17373189882025-01-19t185837z_1888681257_rc26dca2p0uv_rtrmadp_0_usa-tiktok.jpeg?v=1737319064&w=1920&h=1080"
+    },
+    {
+      "time": "7:23 AM",
+      "title": "MarketWatch — What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
+      "url": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
+      "ts": 1796646180000,
+      "snippet": "Bitcoin pulled back from a fresh two-year low hit over the weekend and analysts are looking at what’s next, as well as its relation to the S&P 500.",
+      "image": "https://images.mktw.net/im-99656145"
     },
     {
       "time": "7:19 AM",
@@ -320,14 +328,6 @@
       "ts": 1796644260000,
       "snippet": "The miner said it now expects full-year adjusted earnings from its marketing and trading division to exceed $5.5 billion, previously expecting $5 billion.",
       "image": "https://images.wsj.net/im-888936"
-    },
-    {
-      "time": "6:48 AM",
-      "title": "CNBC — Micron downgraded by Bernstein on expected DRAM chip pricing peak",
-      "url": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html",
-      "ts": 1796644102000,
-      "snippet": "Micron Technology was cut to market-perform from outperform at Bernstein, which said some memory prices are likely soften, an analyst note said.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108368258-1790359532001-gettyimages-2295121402-AFP_C8KZ4J9.jpeg?v=1790359643&w=1920&h=1080"
     }
   ]
 }
