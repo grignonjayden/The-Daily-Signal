@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 6, 2026, 7:35 PM ET",
+  "generated_at": "Dec 6, 2026, 8:08 PM ET",
   "date_key": "2026-12-06",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "On the ground in Brantford: A tight race, high stakes and a wild card candidate",
+      "url": "https://www.cp24.com/news/canada/2026/12/07/on-the-ground-in-brantford-a-tight-race-high-stakes-and-a-wild-card-candidate/",
+      "image": "https://www.cp24.com/resizer/v2/AM5PHGK4WZDEVLPSOCKWTNCOOY.jpg?auth=30a8123f515a58167e52d485081253b2143b6c1503d1c723187c14a3eb503fcc&smart=true&width=3000&height=1500",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 6",
+      "date": "2026-12-07T04:51:27.000Z",
+      "group": "sector"
+    },
     {
       "title": "Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake",
       "url": "https://www.cbc.ca/news/canada/montreal/quebec-byelection-saint-hyacinthe-bagot-acton-rosemont-laurier-sainte-marie-ndp-plc-bq-cpc-9.7447663?cmp=rss",
@@ -25,18 +37,6 @@
       "sector": "General",
       "time": "Dec 6",
       "date": "2026-12-06T06:02:03.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "How the AI Cyberattack on the Government of Canada has left defence contractors vulnerable",
-      "url": "https://www.cp24.com/news/canada/2026/12/05/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-      "image": "https://www.cp24.com/resizer/v2/MN454NP3MNHH5MWXKCKEVUVDIY.png?auth=99d510411de01a6151292b025839a9557a1549596549156264380e14620449ec&smart=true&width=1920&height=1080",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Defence",
-      "time": "Dec 5",
-      "date": "2026-12-05T17:39:36.000Z",
       "group": "sector"
     },
     {
@@ -249,14 +249,19 @@
       "kept": 3
     },
     {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
+    },
+    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
+      "source": "CP24",
+      "fetched": 194,
+      "kept": 2
     },
     {
       "source": "CDEV",
@@ -264,19 +269,14 @@
       "kept": 0
     },
     {
-      "source": "ISED",
-      "fetched": 20,
-      "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 195,
-      "kept": 2
-    },
-    {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 1
+    },
+    {
+      "source": "ISED",
+      "fetched": 20,
+      "kept": 4
     },
     {
       "source": "C.D. Howe Institute",
