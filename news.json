@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 6, 2026, 8:39 PM ET",
+  "generated_at": "Dec 6, 2026, 8:42 PM ET",
   "date_key": "2026-12-06",
-  "updated_ts": 1796607551345,
+  "updated_ts": 1796607752402,
   "articles": [
     {
       "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
@@ -55,6 +55,17 @@
       "ts": 1796604000000
     },
     {
+      "title": "Gold Climbs as Traders Assess Fed’s Appetite for Rate Hikes",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
+      "snippet": "Gold rose for a fourth day as investors tracked the Federal Reserve’s appetite for interest-rate hikes ahead of the central bank’s final meeting of the year.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 6, 6:32 PM",
+      "coverage": 4,
+      "ts": 1796599940000
+    },
+    {
       "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
@@ -73,17 +84,6 @@
       "time": "Dec 6, 5:30 AM",
       "coverage": 4,
       "ts": 1796553000000
-    },
-    {
-      "title": "Nvidia CEO Faces Bipartisan Scrutiny Over China",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-06/nvidia-ceo-faces-bipartisan-scrutiny-over-china-video",
-      "snippet": "Republican Senator Kevin Cramer of North Dakota tells Bloomberg’s David Gura in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec that he has serious national security…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 6, 10:41 AM",
-      "coverage": 3,
-      "ts": 1796571661000
     },
     {
       "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
@@ -226,6 +226,24 @@
   ],
   "ticker": [
     {
+      "time": "8:39 PM",
+      "title": "WSJ Markets — Gold Falls as Investors Assess Outlook for U.S. Monetary Policy",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b?mod=rss_markets_main",
+      "ts": 1796607540000,
+      "snippet": "Gold prices were lower in early Asian trade. Investors are assessing the outlook for U.S. monetary policy ahead of the Fed’s decision and inflation data, said Guangfa Futures.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "8:31 PM",
+      "title": "Bloomberg — Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+      "ts": 1796607068000,
+      "snippet": "The Taiex Index tumbled Monday after Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with the US law.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "8:22 PM",
       "title": "WSJ Markets — Euro Seen as Better Way to Bet on Yen’s Recovery",
       "url": "https://www.wsj.com/finance/currencies/dollars-further-gains-face-a-higher-bar-7c412904?mod=rss_markets_main",
@@ -303,21 +321,6 @@
       "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782",
       "ts": 1796604883000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB30J5_L.jpg"
-    },
-    {
-      "time": "7:54 PM",
-      "title": "Investing.com — Israel’s Eisenkot announces new government, set to unseat Netanyahu",
-      "url": "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
-      "ts": 1796604865000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB502B_L.jpg"
-    },
-    {
-      "time": "7:52 PM",
-      "title": "CNBC — China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-      "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-      "ts": 1796604774000,
-      "snippet": "Modern China's first generation of entrepreneurs face a business transition test.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108563174-1796283613464-gettyimages-2256640969-Exchange_Rate.jpeg?v=1796283704&w=1920&h=1080"
     }
   ]
 }
