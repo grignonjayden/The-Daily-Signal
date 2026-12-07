@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 4:12 AM ET",
+  "generated_at": "Dec 7, 2026, 4:16 AM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796634779782,
+  "updated_ts": 1796634988513,
   "articles": [
     {
       "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
@@ -64,10 +64,10 @@
       "ts": 1796553000000
     },
     {
-      "title": "Steinbach: Global Real Estate Recovery Underway (Video)",
+      "title": "Steinbach: Global Real Estate Recovery Underway",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/videos/2026-12-07/steinbach-global-real-estate-recovery-underway-video",
-      "snippet": "",
+      "snippet": "Global real estate investment manager Hines, which oversees around $100 billion in assets, sees a gradual recovery in property markets as higher interest rates curb new supply. Hines Chief Investment Officer David…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 7, 4:10 AM",
@@ -75,10 +75,10 @@
       "ts": 1796634622000
     },
     {
-      "title": "Garg: 23-Hour Trading Will Mean Faster Market Reaction (Video)",
+      "title": "Garg: 23-Hour Trading Will Mean Faster Market Reaction",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/videos/2026-12-07/garg-23-hour-trading-will-mean-faster-market-reaction-video",
-      "snippet": "",
+      "snippet": "Wall Street’s new 23-hour trading day is underway, giving Asian investors the chance to trade US stocks during their regular business hours. Rashmi Garg, Senior Portfolio Manager at Al Dhabi Capital spoke to…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 7, 4:09 AM",
@@ -226,6 +226,14 @@
   ],
   "ticker": [
     {
+      "time": "4:13 AM",
+      "title": "Bloomberg — Du Toit: See Generational Opportunity Independent of AI (Video)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/du-toit-see-generational-opportunity-independent-of-ai-video",
+      "ts": 1796634803000,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "4:10 AM",
       "title": "Investing.com — Anthropic shares fall as CEO Amodei reiterates call for AI development slowdown",
       "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-china-5069910",
@@ -234,9 +242,10 @@
     },
     {
       "time": "4:08 AM",
-      "title": "Bloomberg — Chahwan: Client Assets to Hit $10 Billion in Three Years (Video)",
+      "title": "Bloomberg — Chahwan: Client Assets to Hit $10 Billion in Three Years",
       "url": "https://www.bloomberg.com/news/videos/2026-12-07/chahwan-client-assets-to-hit-10-billion-in-three-years-video",
       "ts": 1796634534000,
+      "snippet": "Middle Eastern trading platform Sarwa has raised $40 million in a funding round led by Portage, with participation from Tencent and Inovia Capital, valuing the company at more than $100 million. Sarwa Group CEO and…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     },
@@ -306,15 +315,6 @@
       "url": "https://www.investing.com/news/stock-market-news/why-is-lonza-stock-climbing-today-93CH-5070195",
       "ts": 1796633725000,
       "image": "https://content-media.investing.com/news/LYNXNPEC0L0PD_M.jpg"
-    },
-    {
-      "time": "3:48 AM",
-      "title": "WSJ Markets — Gold Above $3,800 an Ounce Ahead of Fed Meeting",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b?mod=rss_markets_main",
-      "ts": 1796633280000,
-      "snippet": "Gold prices rose, so too did silver futures, as focus remained on Wednesday’s Federal Reserve meeting and developments across AI-related equities and cryptocurrencies.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
