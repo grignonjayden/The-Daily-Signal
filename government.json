@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 7, 2026, 12:10 PM ET",
+  "generated_at": "Dec 7, 2026, 12:44 PM ET",
   "date_key": "2026-12-07",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Youth lead day of action against Bill C-39 during Assembly of First Nations gathering",
+      "url": "https://www.cp24.com/news/canada/2026/12/07/youth-lead-day-of-action-against-bill-c-39-during-assembly-of-first-nations-gathering/",
+      "image": "https://www.cp24.com/resizer/v2/GAAC6RDRATY2D7FHTMP4TWTI64.jpg?auth=d35b6fa5bcad7a9522420584f9979b2d5b04220eef205cb94f4df438681d9a57&smart=true&width=1400&height=930",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Infrastructure",
+      "time": "Dec 7",
+      "date": "2026-12-07T21:27:27.000Z",
+      "group": "sector"
+    },
     {
       "title": "4 arrested in Ottawa-Gatineau after Mounties seize $2M worth of drugs",
       "url": "https://www.cp24.com/news/canada/2026/12/07/4-arrested-in-ottawa-gatineau-after-mounties-seize-2m-worth-of-drugs/",
@@ -25,18 +37,6 @@
       "sector": "Media",
       "time": "Dec 7",
       "date": "2026-12-07T09:00:00.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "How a wild card candidate could make a high-stakes byelection even tighter",
-      "url": "https://www.cp24.com/news/canada/2026/12/07/how-a-wild-card-candidate-could-make-a-high-stakes-byelection-even-tighter/",
-      "image": "https://www.cp24.com/resizer/v2/AM5PHGK4WZDEVLPSOCKWTNCOOY.jpg?auth=30a8123f515a58167e52d485081253b2143b6c1503d1c723187c14a3eb503fcc&smart=true&width=3000&height=1500",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 7",
-      "date": "2026-12-07T06:30:30.000Z",
       "group": "sector"
     },
     {
@@ -148,18 +148,6 @@
       "group": "policy"
     },
     {
-      "title": "Canada Revenue Agency moves to reduce common tax irritants for small businesses",
-      "url": "https://www.cp24.com/news/money/2026/12/07/canada-revenue-agency-moves-to-reduce-common-tax-irritants-for-small-businesses/",
-      "image": "https://www.cp24.com/resizer/v2/VQPWVUZGQD4IANWUIYV64TDYYY.jpg?auth=7db55690f6c3d2dd707727c0ede9ce524eb60afd236bfaabd7e14354b292a9c3&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Dec 7",
-      "date": "2026-12-07T20:52:19.000Z",
-      "group": "policy"
-    },
-    {
       "title": "Bank of Canada widely expected to hike key rate for 2nd time in a row this week",
       "url": "https://www.cp24.com/news/money/2026/12/07/bank-of-canada-widely-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week/",
       "image": "https://www.cp24.com/resizer/v2/BU3U2WWRPYUZEDPGPPPJJLGXPU.jpg?auth=37b1c57a433751bde72f5065fbccacfa3899ec88cbee45297e7a47c11ff7f2ac&smart=true&width=1400&height=877",
@@ -193,6 +181,18 @@
       "sector": "Monetary",
       "time": "Dec 7",
       "date": "2026-12-07T09:00:00.000Z",
+      "group": "policy"
+    },
+    {
+      "title": "Parliamentary Secretary Noormohamed highlights Government of Canada investments from Budget 2026: Masters of our destiny to support a healthy and secure future",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/parliamentary-secretary-noormohamed-highlights-government-of-canada-investments-from-budget-2026-masters-of-our-destiny-to-support-a-healthy-and-se.html",
+      "image": "",
+      "source": "ISED",
+      "badge": "ISED",
+      "analysis": false,
+      "sector": "Fiscal",
+      "time": "Dec 4",
+      "date": "2026-12-04T18:15:17.000Z",
       "group": "policy"
     }
   ],
@@ -232,8 +232,8 @@
   ],
   "feed_status": [
     {
-      "source": "CBC News",
-      "fetched": 40,
+      "source": "Bank of Canada",
+      "fetched": 20,
       "kept": 3
     },
     {
@@ -242,9 +242,9 @@
       "kept": 3
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 3
     },
     {
       "source": "CDEV",
@@ -262,14 +262,14 @@
       "kept": 4
     },
     {
-      "source": "Bank of Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
     }
   ]
 }
