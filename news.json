@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 7:47 AM ET",
+  "generated_at": "Dec 7, 2026, 7:52 AM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796647653615,
+  "updated_ts": 1796647920285,
   "articles": [
     {
       "title": "SpaceX and Tesla terminate merger talks after valuation clash",
@@ -9,9 +9,9 @@
       "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
       "snippet": "",
       "image": "https://image.cnbcfm.com/api/v1/image/108564646-1796400864576-108564646-17963963092025-03-31t013232z_861938462_rc2znda7jijk_rtrmadp_0_usa-election-wisconsin-musk.jpg?v=1796403501&w=1920&h=1080",
-      "time": "Dec 7, 7:46 AM",
+      "time": "Dec 7, 7:47 AM",
       "coverage": 6,
-      "ts": 1796647598000
+      "ts": 1796647674000
     },
     {
       "title": "Tesla, SpaceX call off merger talks over valuation deadlock",
@@ -47,7 +47,7 @@
       "title": "Tesla, SpaceX end talks to combine companies over core disagreement",
       "source": "Fox Business",
       "url": "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement",
-      "snippet": "Tesla and SpaceX have ended merger talks after special committees at both Elon Musk-led companies could not agree on valuation and key terms, according to an SEC filing.",
+      "snippet": "Tesla and SpaceX have terminated discussions regarding a potential business combination after special committees failed to reach an agreement on valuation and deal terms.",
       "image": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/03/elon-musk-event.jpg",
       "time": "Dec 7, 7:14 AM",
       "coverage": 6,
@@ -104,6 +104,17 @@
       "ts": 1796589392000
     },
     {
+      "title": "Iranian Attacks on Ship-Transfer Hub Fujairah Are a New Hurdle for Oil Flows",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/iranian-attacks-on-ship-transfer-hub-fujairah-are-a-new-hurdle-for-oil-flows",
+      "snippet": "Assaults at the weekend may unnerve vessel owners, but the industry has proven resourceful in finding wartime workarounds.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 7, 7:46 AM",
+      "coverage": 3,
+      "ts": 1796647617000
+    },
+    {
       "title": "Almost round-the-clock: U.S. stocks start 23-hour trading",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/world/video-almost-round-the-clock-us-stocks-start-23-hour-trading/",
@@ -112,17 +123,6 @@
       "time": "Dec 7, 7:35 AM",
       "coverage": 3,
       "ts": 1796646923000
-    },
-    {
-      "title": "Wall Street Enters a New Sleepless Era",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/wall-street-enters-a-new-sleepless-era",
-      "snippet": "The first overnight session finished without a hitch.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 7, 6:27 AM",
-      "coverage": 3,
-      "ts": 1796642833000
     },
     {
       "title": "Freedom Holding CEO Sees ‘Good Chance’ of Settling With SEC",
@@ -237,20 +237,20 @@
   ],
   "ticker": [
     {
+      "time": "7:47 AM",
+      "title": "CNBC — Stocks making the biggest moves premarket: Tesla, Brighthouse Financial, Modexus, Vestas & more",
+      "url": "https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796647668000,
+      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108551966-1794838275971-gettyimages-2305307391-vcg111682496862.jpeg?v=1794838318&w=1920&h=1080"
+    },
+    {
       "time": "7:42 AM",
       "title": "MarketWatch — Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
       "url": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
       "ts": 1796647320000,
       "snippet": "Goldman Sachs thinks $1 trillion dollar buyback years will become the new norm for the S&P 500 and investors will increasingly focus on those corporates with the robust cash flow to conduct them",
       "image": "https://images.mktw.net/im-48053992"
-    },
-    {
-      "time": "7:38 AM",
-      "title": "CNBC — Stocks making the biggest moves premarket: Tesla, Brighthouse Financial, Modexus, Vestas & more",
-      "url": "https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html",
-      "ts": 1796647123000,
-      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108551966-1794838275971-gettyimages-2305307391-vcg111682496862.jpeg?v=1794838318&w=1920&h=1080"
     },
     {
       "time": "7:36 AM",
@@ -313,17 +313,19 @@
     },
     {
       "time": "7:31 AM",
+      "title": "Bloomberg — Brazil’s First Critical Minerals Fund Eyes One Billion Reais",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/brazil-s-first-critical-minerals-fund-eyes-one-billion-reais",
+      "ts": 1796646712000,
+      "snippet": "BB Asset, Régia Capital and Ore Investments raised 400 million reais ($70.1 million) in the first closing of a Brazilian critical minerals fund that’s targeting one billion reais.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "7:31 AM",
       "title": "Investing.com — Why is Arxis stock surging today?",
       "url": "https://www.investing.com/news/stock-market-news/why-is-arxis-stock-surging-today-93CH-5070761",
       "ts": 1796646706000,
       "image": "https://content-media.investing.com/news/LYNXMPEBBR0PM_M.jpg"
-    },
-    {
-      "time": "7:30 AM",
-      "title": "Investing.com — Wall Street’s 23-hour trading era ramps up pressure on rivals",
-      "url": "https://www.investing.com/news/stock-market-news/us-stocks-step-toward-era-of-endless-trade-5069803",
-      "ts": 1796646651000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB50N2_L.jpg"
     }
   ]
 }
