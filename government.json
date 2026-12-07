@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 7, 2026, 11:02 AM ET",
+  "generated_at": "Dec 7, 2026, 11:36 AM ET",
   "date_key": "2026-12-07",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "4 arrested in Ottawa-Gatineau after Mounties seize $2M worth of drugs",
+      "url": "https://www.cp24.com/news/canada/2026/12/07/4-arrested-in-ottawa-gatineau-after-mounties-seize-2m-worth-of-drugs/",
+      "image": "https://www.cp24.com/resizer/v2/E3BGK43BCUP35BNKCWFO2DOV7M.jpg?auth=32790e35d245f8e6e286959105b79c87db12698888608a220378003a285d4af9&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 7",
+      "date": "2026-12-07T19:28:40.000Z",
+      "group": "sector"
+    },
     {
       "title": "Chinese foreign interference prosecution could collapse after RCMP repeatedly bungles records",
       "url": "https://www.cbc.ca/news/canada/ottawa/chinese-foreign-interference-prosecution-could-collapse-after-rcmp-repeatedly-bungles-records-9.7442234?cmp=rss",
@@ -37,18 +49,6 @@
       "sector": "General",
       "time": "Dec 6",
       "date": "2026-12-06T09:00:00.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "‘Significant reservations’: Bill C-39 now before the Senate raises concerns among some groups",
-      "url": "https://www.cp24.com/news/canada/2026/12/06/significant-reservations-bill-c-39-now-before-the-senate-raises-concerns-among-some-groups/",
-      "image": "https://www.cp24.com/resizer/v2/SFNDNORQPEMAA5KDMSA27QJQC4.jpg?auth=cb0a931b4d54beb078bb7c8543b4299d3cac42414bd7525cfd3d72a5240d1595&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 6",
-      "date": "2026-12-06T06:02:03.000Z",
       "group": "sector"
     },
     {
@@ -237,13 +237,18 @@
       "kept": 3
     },
     {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 3
+    },
+    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
+      "source": "CP24",
+      "fetched": 200,
       "kept": 3
     },
     {
@@ -265,11 +270,6 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
     }
   ]
 }
