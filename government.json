@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 7, 2026, 3:55 AM ET",
+  "generated_at": "Dec 7, 2026, 4:23 AM ET",
   "date_key": "2026-12-07",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Chinese foreign interference prosecution could collapse after RCMP repeatedly bungles records",
+      "url": "https://www.cbc.ca/news/canada/ottawa/chinese-foreign-interference-prosecution-could-collapse-after-rcmp-repeatedly-bungles-records-9.7442234?cmp=rss",
+      "image": "https://i.cbc.ca/ais/8f41921c-1eb3-44dd-bccf-7cf4e1f4d888,1796333165007/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Media",
+      "time": "Dec 7",
+      "date": "2026-12-07T09:00:00.000Z",
+      "group": "sector"
+    },
     {
       "title": "How a wild card candidate in Brantford could make a high-stakes race even tighter",
       "url": "https://www.cp24.com/news/canada/2026/12/07/how-a-wild-card-candidate-in-brantford-could-make-a-high-stakes-race-even-tighter/",
@@ -37,18 +49,6 @@
       "sector": "General",
       "time": "Dec 6",
       "date": "2026-12-06T06:02:03.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
-      "url": "https://www.cbc.ca/news/politics/c39-major-projects-carney-parliament-senate-analysis-9.7448906?cmp=rss",
-      "image": "https://i.cbc.ca/ais/c59c4534-96c0-4f8e-aff4-92c51ed73e4b,1796421846495/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C7843%2C4411%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 5",
-      "date": "2026-12-05T09:00:00.000Z",
       "group": "sector"
     },
     {
@@ -160,6 +160,18 @@
       "group": "policy"
     },
     {
+      "title": "All signs point to Bank of Canada raising interest rates this week",
+      "url": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss",
+      "image": "https://i.cbc.ca/ais/c3aa0428-0bc7-44b0-a52d-2447768c4c0a,1796428875052/full/max/0/default.jpg?im=Crop%2Crect%3D%28764%2C579%2C7166%2C4030%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 7",
+      "date": "2026-12-07T09:00:00.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Parliamentary Secretary Noormohamed highlights Government of Canada investments from Budget 2026: Masters of our destiny to support a healthy and secure future",
       "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/parliamentary-secretary-noormohamed-highlights-government-of-canada-investments-from-budget-2026-masters-of-our-destiny-to-support-a-healthy-and-se.html",
       "image": "",
@@ -193,18 +205,6 @@
       "sector": "Fiscal",
       "time": "Dec 3",
       "date": "2026-12-03T19:00:01.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Poilievre talks carbon taxes, avoids criticizing Carney at conservative forum in D.C.",
-      "url": "https://www.cbc.ca/news/politics/poilievre-washington-dc-trip-9.7446663?cmp=rss",
-      "image": "https://i.cbc.ca/ais/3db23a49-054c-4ea8-a195-d4888d7221c9,1796319613832/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C319%2C5927%2C3333%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Dec 3",
-      "date": "2026-12-03T18:06:59.000Z",
       "group": "policy"
     }
   ],
@@ -264,11 +264,6 @@
       "kept": 1
     },
     {
-      "source": "CP24",
-      "fetched": 177,
-      "kept": 2
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
@@ -280,8 +275,13 @@
     },
     {
       "source": "C.D. Howe Institute",
-      "fetched": 0,
-      "kept": 0
+      "fetched": 24,
+      "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 177,
+      "kept": 2
     }
   ]
 }
