@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 10:22 AM ET",
+  "generated_at": "Dec 7, 2026, 10:25 AM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796656933455,
+  "updated_ts": 1796657134628,
   "articles": [
     {
       "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
@@ -44,10 +44,10 @@
       "ts": 1796654400000
     },
     {
-      "title": "Tesla stock tumbles after SpaceX merger talks called off",
+      "title": "Tesla and SpaceX end talks to pursue largest merger in history",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-tesla-spacex-call-off-merger-talks-in-blow-to-musks-ai-ambitions/",
-      "snippet": "Companies could not agree to terms of a deal that would have unified Musk’s sprawling empire",
+      "snippet": "Companies could not agree to terms of a deal that would have unified Elon Musk’s sprawling empire",
       "image": "https://www.theglobeandmail.com/resizer/v2/GND7B5FDDJDVZGTVUX4VB2GPMM.JPG?auth=53f116f65a1b080e8e2d745ff597094342df08d93395fa58394ff17cd32004e6&smart=true&width=5596&height=3731",
       "time": "Dec 7, 7:27 AM",
       "coverage": 6,
@@ -89,9 +89,9 @@
       "url": "https://www.cnbc.com/2026/12/07/big-monday-analyst-calls-like-micron-nvidia.html",
       "snippet": "Here are the biggest calls on Wall Street on Monday.",
       "image": "https://image.cnbcfm.com/api/v1/image/108228208-1763560713999-2025-11-04T144803Z_1031673352_RC2MPHA3TPV3_RTRMADP_3_GERMANY-TELEKOM-AI.JPG?v=1794957817&w=1920&h=1080",
-      "time": "Dec 7, 8:02 AM",
+      "time": "Dec 7, 10:23 AM",
       "coverage": 2,
-      "ts": 1796648574000
+      "ts": 1796657037000
     },
     {
       "title": "Almost round-the-clock: U.S. stocks start 23-hour trading",
@@ -237,12 +237,30 @@
   ],
   "ticker": [
     {
+      "time": "10:21 AM",
+      "title": "WSJ Markets — Gold Remains Above $3,800 an Ounce, With Fed Meeting in Focus",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b?mod=rss_markets_main",
+      "ts": 1796656860000,
+      "snippet": "Gold prices were little changed in afternoon trading, with futures in New York rising 0.6%, as investors await the Fed’s rate decision for more clues on the policy ​path ahead.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "10:19 AM",
       "title": "MarketWatch — Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
       "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
       "ts": 1796656740000,
       "snippet": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
       "image": "https://images.mktw.net/im-61764355"
+    },
+    {
+      "time": "10:12 AM",
+      "title": "Bloomberg — StanChart Sees Highest Stakes for Mozambique in Africa IMF Push",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/stanchart-sees-highest-stakes-for-mozambique-in-africa-imf-push",
+      "ts": 1796656340000,
+      "snippet": "Standard Chartered Plc sees the stakes as highest for Mozambique among African economies seeking new IMF programs, as acute dollar shortages and the threat of a “super” El Niño risk deepening its economic crisis.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "10:09 AM",
@@ -309,20 +327,6 @@
       "url": "https://www.investing.com/news/stock-market-news/why-is-lumentum-stock-sliding-today-93CH-5071325",
       "ts": 1796655372000,
       "image": "https://content-media.investing.com/news/fa8a2f803ea2ddf92359d55091dcde0a_M.jpg"
-    },
-    {
-      "time": "9:55 AM",
-      "title": "Investing.com — Why is Lam Research stock sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-lam-research-stock-sliding-today-93CH-5071323",
-      "ts": 1796655316000,
-      "image": "https://content-media.investing.com/news/LYNXNPEB6U08A_M.jpg"
-    },
-    {
-      "time": "9:54 AM",
-      "title": "Investing.com — Volkswagen’s Audi offers German plant lifeline in return for US factory",
-      "url": "https://www.investing.com/news/stock-market-news/volkswagens-audi-offers-german-plant-lifeline-in-return-for-us-factory-5071322",
-      "ts": 1796655295000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB619V_L.jpg"
     }
   ]
 }
