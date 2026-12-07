@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 7:30 AM ET",
+  "generated_at": "Dec 7, 2026, 7:34 AM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796646636611,
+  "updated_ts": 1796646850277,
   "articles": [
     {
       "title": "SpaceX and Tesla terminate merger talks after valuation clash",
@@ -74,6 +74,16 @@
       "ts": 1796638112000
     },
     {
+      "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories",
+      "snippet": "Plus, what Wednesday’s Fed decision could tell us about interest rates in 2027, what a 23-hour trading day means for investors, and how to process Tesla and SpaceX’s called-off M&A talks.",
+      "image": "https://images.mktw.net/im-54768770",
+      "time": "Dec 7, 7:31 AM",
+      "coverage": 3,
+      "ts": 1796646660000
+    },
+    {
       "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/stocks/nvidia-shares-extend-losses-as-accounts-huang-future-in-focus-902697d6?mod=rss_markets_main",
@@ -82,16 +92,6 @@
       "time": "Dec 7, 6:24 AM",
       "coverage": 3,
       "ts": 1796642640000
-    },
-    {
-      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-      "snippet": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-      "image": "https://images.mktw.net/im-19675710",
-      "time": "Dec 7, 5:30 AM",
-      "coverage": 4,
-      "ts": 1796639400000
     },
     {
       "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
@@ -142,7 +142,7 @@
       "snippet": "Bitcoin slid below $50,000 for the first time since August 2024 after the NSA warned operators to move encryption to post-quantum cryptography standards.",
       "image": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/bitcoin-hacker-istock-1.jpg",
       "time": "Dec 4, 2:48 PM",
-      "coverage": 3,
+      "coverage": 4,
       "ts": 1796413736000
     }
   ],
@@ -237,6 +237,23 @@
   ],
   "ticker": [
     {
+      "time": "7:30 AM",
+      "title": "Bloomberg — AI Debt Binge Is Upending a 40-Year Norm in the US Bond Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-debt-binge-is-upending-a-40-year-norm-in-the-us-bond-market",
+      "ts": 1796646600000,
+      "snippet": "For decades, mortgage debt eclipsed corporate bonds in the US fixed-income world. The historic flood of borrowing to finance the artificial intelligence boom has turned that relationship on its head.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "7:29 AM",
+      "title": "CNBC — Stocks making the biggest moves premarket: Tesla, Brighthouse Financial, Modexus, Vestas & more",
+      "url": "https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796646547000,
+      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108551966-1794838275971-gettyimages-2305307391-vcg111682496862.jpeg?v=1794838318&w=1920&h=1080"
+    },
+    {
       "time": "7:28 AM",
       "title": "CNBC — Stock trading is moving toward 24/7. Here are the risks for retail investors",
       "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
@@ -311,20 +328,6 @@
       "snippet": "Julian Emanuel, chief equity and quantitative strategist at Evercore ISI, explains why the firm advises buying into “fear” with tech valuations “now trading below the S&P 500 for only the second time since the word…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "7:10 AM",
-      "title": "Investing.com — Why is Biogen stock climbing today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-biogen-stock-climbing-today-93CH-5070650",
-      "ts": 1796645412000,
-      "image": "https://content-media.investing.com/news/Biogen_800x533_L_1623307759.jpg"
-    },
-    {
-      "time": "7:09 AM",
-      "title": "Investing.com — Why is Vera Therapeutics stock sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-vera-therapeutics-stock-sliding-today-93CH-5070648",
-      "ts": 1796645372000,
-      "image": "https://content-media.investing.com/news/LYNXMPEC0409P_M.jpg"
     }
   ]
 }
