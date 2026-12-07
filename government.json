@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 7, 2026, 11:36 AM ET",
+  "generated_at": "Dec 7, 2026, 12:10 PM ET",
   "date_key": "2026-12-07",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -148,6 +148,18 @@
       "group": "policy"
     },
     {
+      "title": "Canada Revenue Agency moves to reduce common tax irritants for small businesses",
+      "url": "https://www.cp24.com/news/money/2026/12/07/canada-revenue-agency-moves-to-reduce-common-tax-irritants-for-small-businesses/",
+      "image": "https://www.cp24.com/resizer/v2/VQPWVUZGQD4IANWUIYV64TDYYY.jpg?auth=7db55690f6c3d2dd707727c0ede9ce524eb60afd236bfaabd7e14354b292a9c3&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Fiscal",
+      "time": "Dec 7",
+      "date": "2026-12-07T20:52:19.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Bank of Canada widely expected to hike key rate for 2nd time in a row this week",
       "url": "https://www.cp24.com/news/money/2026/12/07/bank-of-canada-widely-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week/",
       "image": "https://www.cp24.com/resizer/v2/BU3U2WWRPYUZEDPGPPPJJLGXPU.jpg?auth=37b1c57a433751bde72f5065fbccacfa3899ec88cbee45297e7a47c11ff7f2ac&smart=true&width=1400&height=877",
@@ -162,7 +174,7 @@
     {
       "title": "Energy Drove Inflation Higher in 2026, but Demand Pressure Persists",
       "url": "https://cdhowe.org/publication/energy-drove-inflation-higher-in-2026-but-demand-pressure-persists/",
-      "image": "https://cdhowe.org/wp-content/uploads/2026/12/GI_figure_1207-150x150.png",
+      "image": "https://cdhowe.org/wp-content/uploads/2026/12/GI_figure_1207-1-150x150.jpeg",
       "source": "C.D. Howe Institute",
       "badge": "CDH",
       "analysis": true,
@@ -181,18 +193,6 @@
       "sector": "Monetary",
       "time": "Dec 7",
       "date": "2026-12-07T09:00:00.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Parliamentary Secretary Noormohamed highlights Government of Canada investments from Budget 2026: Masters of our destiny to support a healthy and secure future",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/parliamentary-secretary-noormohamed-highlights-government-of-canada-investments-from-budget-2026-masters-of-our-destiny-to-support-a-healthy-and-se.html",
-      "image": "",
-      "source": "ISED",
-      "badge": "ISED",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Dec 4",
-      "date": "2026-12-04T18:15:17.000Z",
       "group": "policy"
     }
   ],
@@ -232,11 +232,6 @@
   ],
   "feed_status": [
     {
-      "source": "Bank of Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 3
@@ -249,7 +244,12 @@
     {
       "source": "CP24",
       "fetched": 200,
-      "kept": 3
+      "kept": 4
+    },
+    {
+      "source": "CDEV",
+      "fetched": 20,
+      "kept": 0
     },
     {
       "source": "Canada Media Fund",
@@ -262,9 +262,9 @@
       "kept": 4
     },
     {
-      "source": "CDEV",
+      "source": "Bank of Canada",
       "fetched": 20,
-      "kept": 0
+      "kept": 3
     },
     {
       "source": "C.D. Howe Institute",
