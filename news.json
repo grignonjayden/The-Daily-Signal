@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 3:10 PM ET",
+  "generated_at": "Dec 7, 2026, 3:13 PM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796674217990,
+  "updated_ts": 1796674418066,
   "articles": [
     {
       "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
@@ -104,6 +104,17 @@
       "ts": 1796671500000
     },
     {
+      "title": "TPG Said to Near $6.5 Billion Deal for ParetoHealth",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/tpg-said-to-near-6-5-billion-deal-for-paretohealth",
+      "snippet": "TPG Inc. is in advanced talks to buy healthcare benefits company ParetoHealth for $6.5 billion, according to people familiar with the matter.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 7, 1:47 PM",
+      "coverage": 3,
+      "ts": 1796669231000
+    },
+    {
       "title": "Accenture fires top exec over undisclosed relationship with employee",
       "source": "Fox Business",
       "url": "https://www.foxbusiness.com/markets/accenture-fires-top-exec-over-undisclosed-relationship-employee",
@@ -133,17 +144,6 @@
       "time": "Dec 7, 12:50 PM",
       "coverage": 2,
       "ts": 1796665818000
-    },
-    {
-      "title": "Lilly Sets $30 Billion Buyback as Obesity Drug Sales Soar",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/eli-lilly-to-buy-back-30-billion-in-stock-after-glp-1-windfall",
-      "snippet": "Eli Lilly & Co. will buy back up to $30 billion in common stock as the company returns some of its windfall from obesity drug sales to investors.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 7, 12:49 PM",
-      "coverage": 2,
-      "ts": 1796665779000
     }
   ],
   "outlets": [
@@ -238,6 +238,22 @@
   ],
   "ticker": [
     {
+      "time": "3:11 PM",
+      "title": "CNBC — Wells Fargo says the S&P 500 should climb for another year, even in a 'show-me' market",
+      "url": "https://www.cnbc.com/2026/12/07/wells-fargo-says-the-sp-500-should-climb-for-another-year-even-in-a-show-me-market-.html",
+      "ts": 1796674268000,
+      "snippet": "The S&P 500 can climb to 8,200 to 8,400 by the end of 2027, according to the bank's Darrell Cronk.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108552535-17948667172026-11-16t220108z_1686567930_rc28poa523xq_rtrmadp_0_usa-banks-outage.jpeg?v=1794866766&w=1920&h=1080"
+    },
+    {
+      "time": "3:08 PM",
+      "title": "MarketWatch — Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+      "ts": 1796674080000,
+      "snippet": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing.",
+      "image": "https://images.mktw.net/im-31454712"
+    },
+    {
       "time": "3:07 PM",
       "title": "CNBC — New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
       "url": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
@@ -315,21 +331,6 @@
       "ts": 1796672695000,
       "snippet": "Bitcoin is showing signs of bottoming based on previous drawdowns",
       "image": "https://image.cnbcfm.com/api/v1/image/108373743-1791342277720-gettyimages-2296543585-img_3420.jpeg?v=1793320464&w=1920&h=1080"
-    },
-    {
-      "time": "2:42 PM",
-      "title": "Investing.com — Brazil’s Gol set for slower growth in 2026, flat capacity in early 2027, sources say",
-      "url": "https://www.investing.com/news/stock-market-news/brazils-gol-set-for-slower-growth-in-2026-flat-capacity-in-early-2027-sources-say-5071663",
-      "ts": 1796672565000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB61Q5_L.jpg"
-    },
-    {
-      "time": "2:41 PM",
-      "title": "CNBC — Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-      "ts": 1796672493000,
-      "snippet": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Huang.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108565823-1796670170993-gettyimages-2308718353-2r1_4046_ids7jo37.jpeg?v=1796670195&w=1920&h=1080"
     }
   ]
 }
