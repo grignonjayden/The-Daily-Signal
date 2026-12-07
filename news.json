@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 3:21 AM ET",
+  "generated_at": "Dec 7, 2026, 3:24 AM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796631684373,
+  "updated_ts": 1796631897811,
   "articles": [
     {
       "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
@@ -105,16 +105,6 @@
       "ts": 1796599800000
     },
     {
-      "title": "Barrick halts operations at mine in Pakistan after eight employees killed in attack",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/article-barrick-mine-pakistan-reko-diq/",
-      "snippet": "All seven attackers from the Baluchistan Liberation Front were also killed, as was a Pakistani soldier",
-      "image": "https://www.theglobeandmail.com/resizer/v2/EVY6RZZENVAN3FE76WAIXOVJU4.JPG?auth=d0bf6067a440f62dfffc9c68c5767280e19992d17e3bdb3c1ed13f59677d1588&smart=true&width=4029&height=2687",
-      "time": "Dec 6, 2:30 PM",
-      "coverage": 2,
-      "ts": 1796585417000
-    },
-    {
       "title": "Bank of Canada looks set for second consecutive rate hike",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-bank-of-canada-set-for-second-consecutive-interest-rate-hike/",
@@ -122,6 +112,15 @@
       "image": "https://www.theglobeandmail.com/resizer/v2/ROHPIRD6RVCPNE6O7M7Q54X4TE.jpg?auth=645ceb85e57805a398c397b2eb2dfec6f9e3ed36dd7a3082c5417449135ece24&smart=true&width=6847&height=4292",
       "time": "Dec 6, 5:13 PM",
       "ts": 1796595206000
+    },
+    {
+      "title": "Scammers plant fake airline customer support numbers on Canadian websites",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-scammers-plant-fake-airline-customer-support-numbers-on-canadian/",
+      "snippet": "Air Canada and Air Transat were among the airlines impersonated",
+      "image": "https://www.theglobeandmail.com/resizer/v2/EXPUVNT2EFDMHNJ3UIR6EMJBUI.jpg?auth=04f268fdbc5b51d88ea8e85ffe501e9f0bb10873bb4d6050a768525db75f3310&smart=true&width=6500&height=3845",
+      "time": "Dec 6, 3:16 PM",
+      "ts": 1796588196000
     },
     {
       "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
@@ -225,10 +224,20 @@
   ],
   "ticker": [
     {
+      "time": "3:16 AM",
+      "title": "Bloomberg — Tech Turmoil to Roll Into This Week: Market Analysis",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/tech-turmoil-to-roll-into-this-week-3-minutes-mliv-video",
+      "ts": 1796631401000,
+      "snippet": "Anna Edwards, Guy Johnson, Tom Mackenzie and Adam Linton break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "3:14 AM",
-      "title": "Bloomberg — Can Britain Save Its Stock Market? (Video)",
+      "title": "Bloomberg — Can Britain Save Its Stock Market?",
       "url": "https://www.bloomberg.com/news/videos/2026-12-07/can-britain-save-its-stock-market-video",
       "ts": 1796631276000,
+      "snippet": "Britain’s stock market has performed better than many people think — but the number of listed companies keeps shrinking, takeovers are removing businesses from the market and UK savers still hold huge amounts of…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     },
@@ -305,14 +314,6 @@
       "snippet": "The threat from artificial intelligence to the security of financial markets is increasingly immediate, according to India’s market regulator as it calls for global collaboration on the issue.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "2:26 AM",
-      "title": "CNBC — Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-      "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-      "ts": 1796628367000,
-      "snippet": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556431-1795182074431-gettyimages-2224450056-HONG_KONG_CRYPTO.jpeg?v=1795182089&w=1920&h=1080"
     }
   ]
 }
