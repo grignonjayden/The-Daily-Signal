@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 6:43 AM ET",
+  "generated_at": "Dec 7, 2026, 6:46 AM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796643785799,
+  "updated_ts": 1796643999481,
   "articles": [
     {
       "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
@@ -63,6 +63,17 @@
       "ts": 1796641688000
     },
     {
+      "title": "Polymarket-Betting Soldier Faces Gamble at Insider Trading Trial",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/polymarket-betting-soldier-faces-gamble-at-insider-trading-trial",
+      "snippet": "The first criminal prosecution of alleged insider trading using prediction markets is heading to the courtroom, and the outcome could determine if there will more cases like it in the future.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 7, 6:30 AM",
+      "coverage": 2,
+      "ts": 1796643000000
+    },
+    {
       "title": "Wall Street Enters a New Sleepless Era",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/wall-street-enters-a-new-sleepless-era",
@@ -84,14 +95,14 @@
       "ts": 1796642605000
     },
     {
-      "title": "Wall St futures slide on Anthropic slowdown call; Fed decision looms",
+      "title": "US soldier faces trial on charges of gambling on Maduro ouster",
       "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
+      "url": "https://www.investing.com/news/stock-market-news/us-soldier-faces-trial-on-charges-of-gambling-on-maduro-ouster-5070427",
       "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEM381B2_1200_L.jpg",
-      "time": "Dec 7, 6:09 AM",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB60VN_L.jpg",
+      "time": "Dec 7, 6:12 AM",
       "coverage": 2,
-      "ts": 1796641750000
+      "ts": 1796641945000
     },
     {
       "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. Were we cheated?",
@@ -102,17 +113,6 @@
       "time": "Dec 7, 5:15 AM",
       "coverage": 2,
       "ts": 1796638500000
-    },
-    {
-      "title": "Abu Dhabi’s XRG Eyes US Natural Gas Deals from Fields to Trading",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/abu-dhabi-s-xrg-eyes-us-natural-gas-deals-from-fields-to-trading",
-      "snippet": "XRG, the energy investment unit of the United Arab Emirates’ biggest oil producer, is looking for natural gas deals around the world in all parts of the industry, from production to transport and trading.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 7, 5:07 AM",
-      "coverage": 2,
-      "ts": 1796638067000
     },
     {
       "title": "Business Brief: Five files to follow this week",
@@ -225,6 +225,14 @@
   ],
   "ticker": [
     {
+      "time": "6:45 AM",
+      "title": "CNBC — TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
+      "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+      "ts": 1796643934000,
+      "snippet": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108088767-17373189882025-01-19t185837z_1888681257_rc26dca2p0uv_rtrmadp_0_usa-tiktok.jpeg?v=1737319064&w=1920&h=1080"
+    },
+    {
       "time": "6:30 AM",
       "title": "CNBC — Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
       "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
@@ -298,11 +306,11 @@
       "image": "https://images.wsj.net/im-49803959"
     },
     {
-      "time": "6:12 AM",
-      "title": "Investing.com — US soldier faces trial on charges of gambling on Maduro ouster",
-      "url": "https://www.investing.com/news/stock-market-news/us-soldier-faces-trial-on-charges-of-gambling-on-maduro-ouster-5070427",
-      "ts": 1796641945000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB60VN_L.jpg"
+      "time": "6:09 AM",
+      "title": "Investing.com — Wall St futures slide on Anthropic slowdown call; Fed decision looms",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
+      "ts": 1796641750000,
+      "image": "https://content-media.investing.com/news/LYNXMPEM381B2_1200_L.jpg"
     },
     {
       "time": "6:08 AM",
@@ -311,13 +319,6 @@
       "ts": 1796641711000,
       "snippet": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
       "image": "https://image.cnbcfm.com/api/v1/image/106884021-16212695372021-05-17t162335z_1141132385_rc2shn90m4ou_rtrmadp_0_israel-palestinians.jpeg?v=1621269623&w=1920&h=1080"
-    },
-    {
-      "time": "6:08 AM",
-      "title": "Investing.com — Goldman cuts Deutsche Telekom on Starlink threat to T-Mobile cash flow",
-      "url": "https://www.investing.com/news/stock-market-news/goldman-cuts-deutsche-telekom-on-starlink-threat-to-tmobile-cash-flow-5070401",
-      "ts": 1796641692000,
-      "image": "https://content-media.investing.com/news/LYNXNPEF0O0N8_M.jpg"
     }
   ]
 }
