@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 8, 2026, 5:36 AM ET",
+  "generated_at": "Dec 8, 2026, 6:00 AM ET",
   "date_key": "2026-12-08",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Chiefs set to gather in Ottawa as youth lead protest against major projects bill",
+      "url": "https://www.cp24.com/news/canada/2026/12/08/chiefs-set-to-gather-in-ottawa-as-youth-lead-protest-against-major-projects-bill/",
+      "image": "https://www.cp24.com/resizer/v2/BENC3NBZGC2WO2P6WGA4IWW4AU.jpg?auth=6e512297577b2b0bcc898aba3dea903b3fd7ee9d3ef25ce375e46e816dab0cbb&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Infrastructure",
+      "time": "Dec 8",
+      "date": "2026-12-08T14:37:35.000Z",
+      "group": "sector"
+    },
     {
       "title": "Senators grill ministers on environmental, labour concerns in major projects bill",
       "url": "https://www.cp24.com/news/canada/2026/12/07/senators-grill-ministers-on-environmental-labour-concerns-in-major-projects-bill/",
@@ -25,18 +37,6 @@
       "sector": "Defence",
       "time": "Dec 7",
       "date": "2026-12-08T01:02:35.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Canada interested in a trade deal either with Brazil or Mercosur, says Carney",
-      "url": "https://www.cp24.com/politics/2026/12/07/canada-interested-in-a-trade-deal-either-with-brazil-or-mercosur-says-carney/",
-      "image": "https://www.cp24.com/resizer/v2/VWMG2EMVLRG2VHPXDZAFITIWUE.JPG?auth=589c4c0cf027de33d572af4b1e2588676d589a63b671cbd81c4fb4d4a1fe7b12&smart=true&width=3633&height=2422",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 7",
-      "date": "2026-12-08T00:50:24.000Z",
       "group": "sector"
     },
     {
@@ -136,6 +136,18 @@
       "group": "policy"
     },
     {
+      "title": "Filling in the Blanks of the Bank of Canada’s Renewed Mandate",
+      "url": "https://cdhowe.org/publication/filling-in-the-blanks-of-the-bank-of-canadas-renewed-mandate/",
+      "image": "https://cdhowe.org/wp-content/uploads/2026/09/iStock-1524301985.jpg",
+      "source": "C.D. Howe Institute",
+      "badge": "CDH",
+      "analysis": true,
+      "sector": "Monetary",
+      "time": "Dec 8",
+      "date": "2026-12-08T11:00:30.000Z",
+      "group": "policy"
+    },
+    {
       "title": "As possible Bank of Canada hikes loom, mortgage brokers warn against chasing the lowest rate",
       "url": "https://www.cbc.ca/news/business/bank-of-canada-mortgage-december-2027-9.7451885?cmp=rss",
       "image": "https://i.cbc.ca/ais/14212272-2e28-4008-96b2-53ce5ad49838,1796688305650/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B",
@@ -169,18 +181,6 @@
       "sector": "Fiscal",
       "time": "Dec 7",
       "date": "2026-12-07T20:19:11.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Energy Drove Inflation Higher in 2026, but Demand Pressure Persists",
-      "url": "https://cdhowe.org/publication/energy-drove-inflation-higher-in-2026-but-demand-pressure-persists/",
-      "image": "https://cdhowe.org/wp-content/uploads/2026/12/GI_figure_1207-1-150x150.jpeg",
-      "source": "C.D. Howe Institute",
-      "badge": "CDH",
-      "analysis": true,
-      "sector": "Monetary",
-      "time": "Dec 7",
-      "date": "2026-12-07T11:00:57.000Z",
       "group": "policy"
     }
   ],
@@ -235,11 +235,6 @@
       "kept": 3
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
@@ -258,6 +253,11 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
     }
   ]
 }
