@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 8, 2026, 6:25 PM ET",
+  "generated_at": "Dec 8, 2026, 6:28 PM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796772310756,
+  "updated_ts": 1796772508441,
   "articles": [
     {
       "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
@@ -12,16 +12,6 @@
       "time": "Dec 8, 6:15 PM",
       "coverage": 4,
       "ts": 1796771700000
-    },
-    {
-      "title": "Lululemon to cut footwear line, jobs as it reduces financial forecast for third time this year",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-lululemon-cut-footwear-line-jobs-third-quarter-results/",
-      "snippet": "Apparel maker will ‘reset’ next year and doesn’t expect to return to growth until 2028, new CEO Heidi O’Neill says",
-      "image": "https://www.theglobeandmail.com/resizer/v2/R5AYMZHQDJG7XBGMKEEN6UEXKQ.jpg?auth=2ffd76293fc42eb9ef5cf484399421581559bfaafd0faaae1e17f3a91c7d723d&smart=true&width=6000&height=4000",
-      "time": "Dec 8, 6:20 PM",
-      "coverage": 4,
-      "ts": 1796772014000
     },
     {
       "title": "Lululemon says it will exit footwear category, reports declining sales",
@@ -103,6 +93,16 @@
       "time": "Dec 8, 4:16 PM",
       "coverage": 4,
       "ts": 1796764571000
+    },
+    {
+      "title": "U.S. prosecutors accuse Chinese executive of working with Megaspeed to divert Nvidia chips to China",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-chinese-executive-indicted-conspiring-divert-nvidia-ai-chips-to-china/",
+      "snippet": "New indictment names Shuwei ‘Sam’ Shao as defendant in first case tied to Nvidia chip smuggling",
+      "image": "https://www.theglobeandmail.com/resizer/v2/AI3YPT6I5VDLZEWNMKYAKJYQ6E.jpg?auth=fd9c748b5198ace56736f3a0371be18b351ecc550c62d71bd400cc4130169aac&smart=true&width=5214&height=3476",
+      "time": "Dec 8, 12:08 PM",
+      "coverage": 4,
+      "ts": 1796749689000
     },
     {
       "title": "Anthropic’s Quick Entry Into Major Indexes Faces State Pushback",
@@ -207,6 +207,22 @@
   ],
   "ticker": [
     {
+      "time": "6:24 PM",
+      "title": "CNBC — Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "ts": 1796772293000,
+      "snippet": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108470863-1793136143433-gettyimages-2205145612-cros-mobilewo250305_npOel.jpeg?v=1793136156&w=1920&h=1080"
+    },
+    {
+      "time": "6:20 PM",
+      "title": "Globe and Mail — Lululemon to cut footwear line, jobs as it reduces financial forecast again",
+      "url": "https://www.theglobeandmail.com/business/article-lululemon-cut-footwear-line-jobs-third-quarter-results/",
+      "ts": 1796772014000,
+      "snippet": "Apparel maker will ‘reset’ next year and doesn’t expect to return to growth until 2028, new CEO Heidi O’Neill says",
+      "image": "https://www.theglobeandmail.com/resizer/v2/R5AYMZHQDJG7XBGMKEEN6UEXKQ.jpg?auth=2ffd76293fc42eb9ef5cf484399421581559bfaafd0faaae1e17f3a91c7d723d&smart=true&width=6000&height=4000"
+    },
+    {
       "time": "6:16 PM",
       "title": "CNBC — Congress scrambles to avoid government shutdown looming days away",
       "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
@@ -283,22 +299,6 @@
       "url": "https://www.investing.com/news/stock-market-news/west-virginia-city-county-get-38-million-in-opioid-settlement-5074970",
       "ts": 1796770461000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB71XI_L.jpg"
-    },
-    {
-      "time": "5:51 PM",
-      "title": "Investing.com — Hertz convertible holders tap Piper Sandler, Akin Gump - Bloomberg",
-      "url": "https://www.investing.com/news/stock-market-news/hertz-convertible-holders-tap-piper-sandler-akin-gump--bloomberg-93CH-5074969",
-      "ts": 1796770272000,
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEG4M075-OCATP_L.jpg"
-    },
-    {
-      "time": "5:49 PM",
-      "title": "Bloomberg — Schroders’ Boyden on Investor Demand for Alts in 401(K)S",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-08/schroders-boyden-on-investor-demand-for-alts-in-401-k-s-video",
-      "ts": 1796770188000,
-      "snippet": "Deb Boyden, Schroders’ Head of US Defined Contribution, called the Labor Department rule a significant shift that could allow workplace retirement plans to offer private-market investments, including private credit…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
