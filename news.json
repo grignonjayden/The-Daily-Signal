@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 8, 2026, 1:32 PM ET",
+  "generated_at": "Dec 8, 2026, 1:35 PM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796754727457,
+  "updated_ts": 1796754947732,
   "articles": [
     {
       "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
@@ -85,6 +85,17 @@
       "ts": 1796723323000
     },
     {
+      "title": "Wall Street Joins Race to Save Crypto From Existential AI Threat",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-joins-race-to-save-crypto-from-existential-ai-threat",
+      "snippet": "The crypto industry is mobilizing to defend against advances in artificial intelligence that threaten to undermine its technological safeguards, an undertaking made all the more difficult by one of Bitcoin’s founding…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 8, 1:24 PM",
+      "coverage": 3,
+      "ts": 1796754260000
+    },
+    {
       "title": "Nvidia investor sues board for damage caused by rehiring Jensen Huang",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-nvidia-investor-sues-board-jensen-huang-testimony/",
@@ -103,17 +114,6 @@
       "time": "Dec 8, 12:56 PM",
       "coverage": 2,
       "ts": 1796752560000
-    },
-    {
-      "title": "Wall Street Sees Record Muni Sales Above $600 Billion in 2027",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-sees-record-muni-sales-above-600-billion-in-2027",
-      "snippet": "Wall Street banks mostly anticipate US municipal-bond sales will total more than $600 billion in 2027, potentially setting a record for a fourth straight year as local governments tackle deferred maintenance and…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 8, 1:12 PM",
-      "coverage": 3,
-      "ts": 1796753562000
     },
     {
       "title": "Without Tesla, SpaceX Is on Its Own Dime",
@@ -227,6 +227,13 @@
   ],
   "ticker": [
     {
+      "time": "1:32 PM",
+      "title": "CNBC — Anthropic restricts Claude AI models from being used to break cryptography",
+      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "ts": 1796754738000,
+      "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1795129353&w=1920&h=1080"
+    },
+    {
       "time": "1:30 PM",
       "title": "MarketWatch — The right — and wrong — reasons to buy value stocks in 2027",
       "url": "https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories",
@@ -251,13 +258,6 @@
       "image": "https://images.mktw.net/im-05473425"
     },
     {
-      "time": "1:27 PM",
-      "title": "CNBC — Anthropic restricts Claude AI models from being used to break cryptography",
-      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-      "ts": 1796754442000,
-      "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1795129353&w=1920&h=1080"
-    },
-    {
       "time": "1:17 PM",
       "title": "CNBC — Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
       "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
@@ -271,6 +271,15 @@
       "url": "https://www.investing.com/news/stock-market-news/goldman-sachs-upbeat-on-2027-amid-robust-deal-pipeline-cfo-coleman-says-5074382",
       "ts": 1796753582000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB71EQ_L.jpg"
+    },
+    {
+      "time": "1:12 PM",
+      "title": "Bloomberg — Wall Street Sees Record Muni Sales Above $600 Billion in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-sees-record-muni-sales-above-600-billion-in-2027",
+      "ts": 1796753562000,
+      "snippet": "Wall Street banks mostly anticipate US municipal-bond sales will total more than $600 billion in 2027, potentially setting a record for a fourth straight year as local governments tackle deferred maintenance and…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "1:12 PM",
@@ -308,13 +317,6 @@
       "url": "https://www.investing.com/news/stock-market-news/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-5074372",
       "ts": 1796753246000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB71LR_L.jpg"
-    },
-    {
-      "time": "1:06 PM",
-      "title": "Investing.com — Australia’s Canva unveils ’anti-slop’ AI model, eyes return to growth and IPO",
-      "url": "https://www.investing.com/news/stock-market-news/australias-canva-unveils-antislop-ai-model-eyes-return-to-growth-and-ipo-5074371",
-      "ts": 1796753214000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB71N8_L.jpg"
     }
   ]
 }
