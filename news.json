@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 9:14 PM ET",
+  "generated_at": "Dec 7, 2026, 9:17 PM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796696041242,
+  "updated_ts": 1796696267328,
   "articles": [
     {
       "title": "SpaceX and Tesla terminate merger talks after valuation clash",
@@ -238,6 +238,23 @@
   ],
   "ticker": [
     {
+      "time": "9:14 PM",
+      "title": "CNBC — Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+      "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+      "ts": 1796696098000,
+      "snippet": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564775-1796404692384-gettyimages-2307590031-cfoto-bitcoin261204_npTn3.jpeg?v=1796404732&w=1920&h=1080"
+    },
+    {
+      "time": "9:08 PM",
+      "title": "Bloomberg — Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates",
+      "ts": 1796695731000,
+      "snippet": "Copper advanced after a two-day decline ahead of the Federal Reserve’s interest-rate decision on Wednesday, as metals continued to be whipsawed by broader market volatility.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "8:56 PM",
       "title": "WSJ Markets — Asian Currencies Mixed; Softer Dollar Likely Supportive",
       "url": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
@@ -314,21 +331,6 @@
       "snippet": "China’s ruling Communist Party Politburo has pledged fresh support for the stock market, the struggling real estate sector and employment ahead of 2027. Bloomberg's Stephen Engle has more. (Source: Bloomberg)",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "7:42 PM",
-      "title": "Investing.com — US lawmakers agree to require anti-collision tech on planes after Washington crash",
-      "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-reach-deal-on-landmark-aviation-safety-legislation-5071427",
-      "ts": 1796690543000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB61IY_L.jpg"
-    },
-    {
-      "time": "7:42 PM",
-      "title": "Globe and Mail — Deadly attack in Pakistan could force Barrick to sell Reko Diq project, analysts say",
-      "url": "https://www.theglobeandmail.com/business/article-barrick-mining-pakistan-attack-reko-diq-project-december-7/",
-      "ts": 1796690532000,
-      "snippet": "Toronto-based mining company owns half of the copper and gold project in an area threatened by insurgents for years",
-      "image": "https://www.theglobeandmail.com/resizer/v2/LXMQ57ZD7BFRFEOZE42WY3XRXI.JPG?auth=5fa563e8e420c6f0fe419f9137346a6d81b345e48e643f71c0ee8781c09cad3c&smart=true&width=3356&height=2238"
     }
   ]
 }
