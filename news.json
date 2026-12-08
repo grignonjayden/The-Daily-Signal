@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 8, 2026, 8:42 AM ET",
+  "generated_at": "Dec 8, 2026, 8:46 AM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796737365134,
+  "updated_ts": 1796737565262,
   "articles": [
     {
       "title": "Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return",
@@ -12,6 +12,16 @@
       "time": "Dec 8, 8:19 AM",
       "coverage": 6,
       "ts": 1796735940000
+    },
+    {
+      "title": "Here are Tuesday's biggest analyst calls: Nvidia, SpaceX, Tesla, Apple, Amazon, Ulta & more",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/big-tuesday-analyst-calls-on-wall-street.html",
+      "snippet": "Here are Tuesday's biggest calls on Wall Street.",
+      "image": "https://image.cnbcfm.com/api/v1/image/102582549-RTR4X5X5.jpg?v=1529451586&w=1920&h=1080",
+      "time": "Dec 8, 8:25 AM",
+      "coverage": 5,
+      "ts": 1796736313000
     },
     {
       "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
@@ -43,16 +53,6 @@
       "time": "Dec 8, 7:26 AM",
       "coverage": 4,
       "ts": 1796732809000
-    },
-    {
-      "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-      "snippet": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108562447-1796220352983-108562447-1796220292436-gettyimages-2307294696-NVIDIA_CONGRESS.jpg?v=1796242088&w=1920&h=1080",
-      "time": "Dec 7, 7:00 PM",
-      "coverage": 5,
-      "ts": 1796688031000
     },
     {
       "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout",
@@ -228,12 +228,28 @@
   ],
   "ticker": [
     {
+      "time": "8:44 AM",
+      "title": "CNBC — Peterson: Why this could be the last boring Fed meeting",
+      "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+      "ts": 1796737445000,
+      "snippet": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108363276-1789501070290-gettyimages-2291885891-FED_SYMPOSIUM.jpeg?v=1789501252&w=1920&h=1080"
+    },
+    {
       "time": "8:39 AM",
       "title": "WSJ Markets — Nasdaq Futures Rise as AI Trade Steadies",
       "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?mod=rss_markets_main",
       "ts": 1796737140000,
       "snippet": "U.S. stock futures rose as investors cautiously returned to the artificial-intelligence trade during a lull in catalysts ahead of market-moving events later this week.",
       "image": "https://images.wsj.net/im-76772734"
+    },
+    {
+      "time": "8:35 AM",
+      "title": "CNBC — Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+      "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html",
+      "ts": 1796736952000,
+      "snippet": "The S&P 500's annualized total return this year is 7.1% vs. the average this century of 8%.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108565663-1796657536076-108565663-1796657363310-gettyimages-2308164835-AFP_D9QY3XM.jpg?v=1796657557&w=1920&h=1080"
     },
     {
       "time": "8:34 AM",
@@ -307,22 +323,6 @@
       "snippet": "Gasoline fell below the cost of crude in Europe, a sharp downward move that pressurizes refiners’ production and could ultimately threaten oil demand.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "8:15 AM",
-      "title": "MarketWatch — ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-      "ts": 1796735700000,
-      "snippet": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-      "image": "https://images.mktw.net/im-67672307"
-    },
-    {
-      "time": "8:13 AM",
-      "title": "Globe and Mail — RBC joins BMO in removing some trading fees",
-      "url": "https://www.theglobeandmail.com/business/article-rbc-joins-bmo-in-removing-some-trading-fees/",
-      "ts": 1796735638000,
-      "snippet": "Scrapping charges for Canadian and U.S. stocks and exchange-traded funds on self-directed investing platform GoSmart",
-      "image": "https://www.theglobeandmail.com/resizer/v2/AJXSI7YBQZCGHLBHPKQ6Q645QU.jpg?auth=7f05943ae086934c43b4d473d68f706b4d4a91bf9b4b3d116a4fb77b2efe73cc&smart=true&width=3491&height=2334"
     }
   ]
 }
