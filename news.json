@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 8, 2026, 11:25 AM ET",
+  "generated_at": "Dec 8, 2026, 11:28 AM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796747118322,
+  "updated_ts": 1796747317239,
   "articles": [
     {
       "title": "Wall Street mixed as tech shares hold gains, investors brace for Fed rate decision",
@@ -75,6 +75,17 @@
       "ts": 1796741658000
     },
     {
+      "title": "US Stocks Pare Gains as Nvidia, JPMorgan Shares Push Lower",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout",
+      "snippet": "US stocks trimmed gains on Tuesday as Nvidia Corp. shares fell after advancing earlier in the cash trading session.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 8, 7:57 AM",
+      "coverage": 2,
+      "ts": 1796734649000
+    },
+    {
       "title": "Without Tesla, SpaceX Is on Its Own Dime",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=rss_markets_main",
@@ -93,16 +104,6 @@
       "time": "Dec 8, 10:00 AM",
       "coverage": 3,
       "ts": 1796742000000
-    },
-    {
-      "title": "Polygon’s UK Units Enter Insolvency After Split From Core Group",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/polygon-s-uk-units-enter-insolvency-after-split-from-core-group",
-      "snippet": "Polygon AB’s UK business has filed for insolvency after being separated from the wider group as it came under growing financial pressure.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 8, 11:09 AM",
-      "ts": 1796746141000
     },
     {
       "title": "Tesla and SpaceX end talks to pursue largest merger in history",
@@ -226,12 +227,29 @@
   ],
   "ticker": [
     {
+      "time": "11:26 AM",
+      "title": "CNBC — Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+      "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+      "ts": 1796747172000,
+      "snippet": "Bessent warned that Iran will face a \"devastating response\" if it chooses to lash out at U.S. forces as its economic pressure rises amid the ongoing war.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566421-17967413102026-12-08t144334z_1669743115_rc2q3payw8z6_rtrmadp_0_iran-crisis-usa-sanctions.jpeg?v=1796741330&w=1920&h=1080"
+    },
+    {
       "time": "11:21 AM",
       "title": "CNBC — Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
       "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
       "ts": 1796746862000,
       "snippet": "Follow along as CNBC covers the biggest stock moves of the day.",
       "image": "https://image.cnbcfm.com/api/v1/image/108481736-1793295481069-gettyimages-2288234385-UBER_EARNS.jpeg?v=1793295507&w=1920&h=1080"
+    },
+    {
+      "time": "11:20 AM",
+      "title": "Bloomberg — AI Agents Nearing Super-Forecaster Accuracy, Says Mauboussin",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/ai-agents-near-superforecaster-accuracy-says-mauboussin-video",
+      "ts": 1796746848000,
+      "snippet": "Michael Mauboussin, Head of Consilient Research for Morgan Stanley, gives his market outlook and discusses prediction market behavior, AI agents, and other concepts from his book, \"The Investing Mind: A Guide to the…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "11:18 AM",
@@ -259,11 +277,12 @@
     },
     {
       "time": "11:09 AM",
-      "title": "CNBC — Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-      "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
-      "ts": 1796746185000,
-      "snippet": "Bessent warned that Iran will face a \"devastating response\" if it chooses to lash out at U.S. forces as its economic pressure rises amid the ongoing war.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108566421-17967413102026-12-08t144334z_1669743115_rc2q3payw8z6_rtrmadp_0_iran-crisis-usa-sanctions.jpeg?v=1796741330&w=1920&h=1080"
+      "title": "Bloomberg — Polygon’s UK Units Enter Insolvency After Split From Core Group",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/polygon-s-uk-units-enter-insolvency-after-split-from-core-group",
+      "ts": 1796746141000,
+      "snippet": "Polygon AB’s UK business has filed for insolvency after being separated from the wider group as it came under growing financial pressure.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "11:08 AM",
@@ -305,21 +324,6 @@
       "snippet": "The Securities and Exchange Commission proposed changes on Tuesday that would allow broker-dealers to more easily hold customers’ tokenized securities, stablecoins and digital assets like Bitcoin and Ether.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "11:03 AM",
-      "title": "MarketWatch — Why AT&T’s stock is falling in the wake of new financial projections",
-      "url": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39?mod=mw_rss_topstories",
-      "ts": 1796745780000,
-      "snippet": "While AT&T boosted its profit forecast for the full year, investors are processing the potential for far weaker-than-expected fiber performance.",
-      "image": "https://images.mktw.net/im-817127"
-    },
-    {
-      "time": "11:02 AM",
-      "title": "Investing.com — Jefferies cuts CSX, Canadian Pacific Kansas City to Hold, upgrades Landstar",
-      "url": "https://www.investing.com/news/stock-market-news/jefferies-cuts-csx-canadian-pacific-kansas-city-to-hold-upgrades-landstar-5074226",
-      "ts": 1796745745000,
-      "image": "https://content-media.investing.com/news/LYNXNPEE2036X_M.jpg"
     }
   ]
 }
