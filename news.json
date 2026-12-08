@@ -1,19 +1,8 @@
 {
-  "generated_at": "Dec 8, 2026, 5:08 PM ET",
+  "generated_at": "Dec 8, 2026, 5:12 PM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796767713926,
+  "updated_ts": 1796767921571,
   "articles": [
-    {
-      "title": "Bond Traders Bet on Fed Hikes While Hedging Against a Pivot",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-08/traders-bet-on-fed-hikes-while-hedging-against-a-pivot-video",
-      "snippet": "Bond traders who are locked into a Federal Reserve interest-rate increase on Wednesday are also buying protection in case policymakers are eventually forced to backtrack. Swaps currently indicate near certainty that…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 8, 5:02 PM",
-      "coverage": 4,
-      "ts": 1796767325000
-    },
     {
       "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
       "source": "CNBC",
@@ -43,16 +32,6 @@
       "time": "Dec 8, 2:56 PM",
       "coverage": 4,
       "ts": 1796759760000
-    },
-    {
-      "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
-      "snippet": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
-      "image": "https://images.mktw.net/im-08560586",
-      "time": "Dec 8, 1:44 PM",
-      "coverage": 4,
-      "ts": 1796755440000
     },
     {
       "title": "U.S. prosecutors accuse Chinese executive of working with Megaspeed to divert Nvidia chips to China",
@@ -94,6 +73,27 @@
       "time": "Dec 8, 8:41 AM",
       "coverage": 4,
       "ts": 1796737297000
+    },
+    {
+      "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+      "snippet": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
+      "image": "https://images.mktw.net/im-71105215",
+      "time": "Dec 8, 5:06 PM",
+      "coverage": 3,
+      "ts": 1796767560000
+    },
+    {
+      "title": "Bond Traders Bet on Fed Hikes While Hedging Against a Pivot",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/traders-bet-on-fed-hikes-while-hedging-against-a-pivot-video",
+      "snippet": "Bond traders who are locked into a Federal Reserve interest-rate increase on Wednesday are also buying protection in case policymakers are eventually forced to backtrack. Swaps currently indicate near certainty that…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 8, 5:02 PM",
+      "coverage": 3,
+      "ts": 1796767325000
     },
     {
       "title": "Stock Market Today: Tesla Extends Slide After Failed SpaceX Talks",
@@ -207,6 +207,15 @@
   ],
   "ticker": [
     {
+      "time": "5:04 PM",
+      "title": "Bloomberg — Rio Tinto Plans $2.9 Billion Expansion of Giant Utah Copper Mine",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/rio-tinto-plans-2-9-billion-expansion-of-giant-utah-copper-mine",
+      "ts": 1796767441000,
+      "snippet": "Rio Tinto Group plans to spend $2.9 billion expanding its Kennecott copper mine in Utah, a major investment in US production as demand for the industrial metal grows and the Trump administration pushes to secure…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "5:01 PM",
       "title": "CNBC — Lululemon says it will exit footwear category, reports declining sales",
       "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
@@ -292,14 +301,6 @@
       "ts": 1796765910000,
       "snippet": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
       "image": "https://image.cnbcfm.com/api/v1/image/108554781-1795044654498-gettyimages-2305776015-1r1_2616_todzvtko.jpeg?v=1796760352&w=1920&h=1080"
-    },
-    {
-      "time": "4:37 PM",
-      "title": "WSJ Markets — Markets Waver As Fed Decision Looms",
-      "url": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913?mod=rss_markets_main",
-      "ts": 1796765820000,
-      "snippet": "Plus, SpaceX rebounds and AutoZone hits a speed bump",
-      "image": "https://images.wsj.net/im-97634454"
     }
   ]
 }
