@@ -1,18 +1,8 @@
 {
-  "generated_at": "Dec 8, 2026, 9:16 AM ET",
+  "generated_at": "Dec 8, 2026, 9:19 AM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796739385215,
+  "updated_ts": 1796739592171,
   "articles": [
-    {
-      "title": "Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories",
-      "snippet": "Analysts say Nvidia’s business fundamentals look sound. But regulatory and accounting matters are weighing heavily on the shares.",
-      "image": "https://images.mktw.net/im-22331859",
-      "time": "Dec 8, 8:19 AM",
-      "coverage": 6,
-      "ts": 1796735940000
-    },
     {
       "title": "Here are Tuesday's biggest analyst calls: Nvidia, SpaceX, Tesla, Apple, Amazon, Ulta & more",
       "source": "CNBC",
@@ -22,6 +12,16 @@
       "time": "Dec 8, 8:25 AM",
       "coverage": 5,
       "ts": 1796736313000
+    },
+    {
+      "title": "Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories",
+      "snippet": "Analysts say Nvidia’s business fundamentals look sound. But regulatory and accounting matters are weighing heavily on the shares.",
+      "image": "https://images.mktw.net/im-22331859",
+      "time": "Dec 8, 8:19 AM",
+      "coverage": 5,
+      "ts": 1796735940000
     },
     {
       "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
@@ -96,6 +96,16 @@
       "ts": 1796667180000
     },
     {
+      "title": "European shares flat ahead of high-stakes Fed meeting",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/european-shares-rise-on-falling-oil-ahead-of-highstakes-fed-meeting-5072713",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM6L1PR_1200_L.jpg",
+      "time": "Dec 8, 9:07 AM",
+      "coverage": 3,
+      "ts": 1796738878000
+    },
+    {
       "title": "Tesla and SpaceX end talks to pursue largest merger in history",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-tesla-spacex-call-off-merger-talks-in-blow-to-musks-ai-ambitions/",
@@ -116,24 +126,14 @@
       "ts": 1796645648000
     },
     {
-      "title": "Microsoft president urges mandatory safety testing for advanced AI",
+      "title": "SEC charges 26 people and 8 entities in cross-border fraud case",
       "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse-5073348",
+      "url": "https://www.investing.com/news/stock-market-news/sec-charges-26-people-and-8-entities-in-crossborder-fraud-case-93CH-5073882",
       "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB70ZJ_L.jpg",
-      "time": "Dec 8, 8:48 AM",
+      "image": "https://content-media.investing.com/news/LYNXNPEC3B0CQ_M.jpg",
+      "time": "Dec 8, 9:07 AM",
       "coverage": 2,
-      "ts": 1796737732000
-    },
-    {
-      "title": "FTSE 100 today: Stocks give up gains as retailers and housebuilders weigh",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-near-record-high-as-miners-industrials-defy-tech-selloff-5072779",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXNPEB8K0E7_M.jpg",
-      "time": "Dec 8, 8:26 AM",
-      "coverage": 2,
-      "ts": 1796736369000
+      "ts": 1796738848000
     },
     {
       "title": "Accenture fires top exec over undisclosed relationship with employee",
@@ -237,12 +237,26 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108239055-1786622268565-108239055-1765291336487-gettyimages-2250242669-ah807476.jpg?v=1786622289&w=1920&h=1080"
     },
     {
+      "time": "9:12 AM",
+      "title": "Investing.com — Exclusive-Volkswagen board split over using Chinese software in Europe, sources say",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivevolkswagen-board-split-over-using-chinese-software-in-europe-sources-say-5073554",
+      "ts": 1796739178000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB713O_L.jpg"
+    },
+    {
       "time": "9:08 AM",
       "title": "CNBC — Jim Cramer's Top 10 things to watch in the stock market Tuesday",
       "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
       "ts": 1796738922000,
       "snippet": "Stock futures are bouncing back, and Johnson & Johnson holds an investor day.",
       "image": "https://image.cnbcfm.com/api/v1/image/108210811-1760124319181-gettyimages-2239744092-JJ_PROTAGONIST_THERAPEUTICS.jpeg?v=1760124445&w=1920&h=1080"
+    },
+    {
+      "time": "9:06 AM",
+      "title": "Investing.com — Goldman Sees Easing AI fears, Self-Help Lifting European Media Stocks in 2027",
+      "url": "https://www.investing.com/news/stock-market-news/goldman-sees-easing-ai-fears-selfhelp-lifting-european-media-stocks-in-2027-5073879",
+      "ts": 1796738793000,
+      "image": "https://content-media.investing.com/news/LYNXMPEM4R1OV_1200_L.jpg"
     },
     {
       "time": "9:05 AM",
@@ -261,6 +275,34 @@
       "image": "https://images.wsj.net/im-29892957"
     },
     {
+      "time": "9:03 AM",
+      "title": "Investing.com — Why is BKV stock surging today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-bkv-stock-surging-today-93CH-5073852",
+      "ts": 1796738583000,
+      "image": "https://content-media.investing.com/news/fa8a2f803ea2ddf92359d55091dcde0a_M.jpg"
+    },
+    {
+      "time": "9:02 AM",
+      "title": "Investing.com — BMO flags this Canada stock as top insurance pick, sees buying opportunity",
+      "url": "https://www.investing.com/news/stock-market-news/bmo-flags-this-canada-stock-as-top-insurance-pick-sees-buying-opportunity-5073844",
+      "ts": 1796738529000,
+      "image": "https://content-media.investing.com/news/RealEstate_800x533_L_1598546471.jpg"
+    },
+    {
+      "time": "9:01 AM",
+      "title": "Investing.com — Monday’s top insider buys and sells: Arista, Galaxy Digital, Paycom",
+      "url": "https://www.investing.com/news/stock-market-news/mondays-top-insider-buys-and-sells-arista-galaxy-digital-paycom-93CH-5073837",
+      "ts": 1796738486000,
+      "image": "https://content-media.investing.com/news/LYNXMPED0C0KP_M.jpg"
+    },
+    {
+      "time": "9:00 AM",
+      "title": "Investing.com — Microsoft president urges mandatory safety testing for advanced AI",
+      "url": "https://www.investing.com/news/stock-market-news/microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse-5073348",
+      "ts": 1796738433000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB70ZJ_L.jpg"
+    },
+    {
       "time": "9:00 AM",
       "title": "CNBC — Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
       "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
@@ -275,56 +317,6 @@
       "ts": 1796738401000,
       "snippet": "Eric Mogelof, head of global client solutions at KKR, on why the long-term growth of alternative investments is likely to continue.",
       "image": "https://image.cnbcfm.com/api/v1/image/108566348-1796736741406-KKRtwoshot.jpeg?v=1796736832&w=1920&h=1080"
-    },
-    {
-      "time": "9:00 AM",
-      "title": "Bloomberg — AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-kbra-says",
-      "ts": 1796738400000,
-      "snippet": "Global borrowing to fund the artificial intelligence boom is expected to total $1.9 trillion over the next three years, according to Kroll Bond Rating Agency.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "9:00 AM",
-      "title": "Globe and Mail — My schedule includes long breaks and I’m only paid for the hours worked. Is that legal?",
-      "url": "https://www.theglobeandmail.com/business/careers/career-advice/article-my-schedule-includes-long-breaks-and-im-only-paid-for-the-hours-worked/",
-      "ts": 1796738400000,
-      "snippet": "Legal experts detail how the three-hour rule works in different provinces, showing how the worker may make more than they are",
-      "image": "https://www.theglobeandmail.com/resizer/v2/7SWITSOBRJF7VNY2VVYEAHRLXY.jpg?auth=cb76408c1698f03f041c027bf8f61b40ab395557e605a8f5c51d50784e3b8a97&smart=true&width=2120&height=1414"
-    },
-    {
-      "time": "8:58 AM",
-      "title": "CNBC — Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
-      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-      "ts": 1796738306000,
-      "snippet": "U.S. stock futures rose Tuesday as the S&P 500 tried to recover following back-to-back losses.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108565658-1796657201311-gettyimages-2308164610-AFP_D9QY3Y9.jpeg?v=1796657236&w=1920&h=1080"
-    },
-    {
-      "time": "8:57 AM",
-      "title": "Bloomberg — Brazilian Assets Slump as Lula’s Fiscal Plan Disappoints",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/brazilian-assets-slump-as-lula-s-fiscal-plan-disappoints",
-      "ts": 1796738250000,
-      "snippet": "Brazilian assets slumped on Tuesday as a fiscal package unveiled by President Luiz Inácio Lula da Silva’s government was seen as insufficient to address the country’s mounting fiscal problems.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "8:55 AM",
-      "title": "MarketWatch — IBM’s stock is sitting in the sweet spot of Washington’s cybersecurity overhaul, analysts say",
-      "url": "https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8?mod=mw_rss_topstories",
-      "ts": 1796738100000,
-      "snippet": "As businesses look to enhance their security standards and brace for more powerful quantum computers, “the first call enterprises will make is to IBM,” according to one analyst.",
-      "image": "https://images.mktw.net/im-02738835"
-    },
-    {
-      "time": "8:51 AM",
-      "title": "CNBC — Congress eyes first farm bill passage since 2018",
-      "url": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html",
-      "ts": 1796737908000,
-      "snippet": "The farm bill would allow rotisserie chickens to be bought with SNAP, which has long had restrictions on hot foods.",
-      "image": "https://image.cnbcfm.com/api/v1/image/107169697-1671643222404-gettyimages-1322560903-grose48407.jpeg?v=1759498233&w=1920&h=1080"
     }
   ]
 }
