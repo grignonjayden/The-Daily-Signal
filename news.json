@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 8, 2026, 2:41 PM ET",
+  "generated_at": "Dec 8, 2026, 2:45 PM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796758905723,
+  "updated_ts": 1796759124723,
   "articles": [
     {
       "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
@@ -30,9 +30,9 @@
       "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
       "snippet": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
       "image": "https://image.cnbcfm.com/api/v1/image/108069758-1733118336505-2024-12-02T050134Z_2373890_RC2VCZ9ITXAP_RTRMADP_3_USA-CHINA-CHIPS.JPG?v=1733118398&w=1920&h=1080",
-      "time": "Dec 8, 1:44 PM",
+      "time": "Dec 8, 2:42 PM",
       "coverage": 4,
-      "ts": 1796755482000
+      "ts": 1796758948000
     },
     {
       "title": "U.S. prosecutors accuse Chinese executive of working with Megaspeed to divert Nvidia chips to China",
@@ -226,6 +226,23 @@
   ],
   "ticker": [
     {
+      "time": "2:44 PM",
+      "title": "CNBC — 401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+      "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+      "ts": 1796759053000,
+      "snippet": "The Labor Department issued a final rule aiming to boost uptake of alts like private equity and venture capital in 401(k) plans.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108546673-1794248988521-gettyimages-2276583261-AA_19052026_2787264.jpeg?v=1795462366&w=1920&h=1080"
+    },
+    {
+      "time": "2:42 PM",
+      "title": "Bloomberg — Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/rosenberg-sees-10-year-at-4-by-end-of-2027-as-fed-forced-to-cut",
+      "ts": 1796758929000,
+      "snippet": "David Rosenberg predicts the yield on the 10-year US Treasury will fall to 4% by the end of next year as the economy weakens “precipitously” and the Federal Reserve is forced to cut rates.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "2:33 PM",
       "title": "CNBC — Amazon testing four-legged delivery robots in Austin",
       "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
@@ -284,14 +301,6 @@
       "image": "https://content-media.investing.com/news/LYNXMPEDB410F_M.jpg"
     },
     {
-      "time": "2:20 PM",
-      "title": "CNBC — 401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-      "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
-      "ts": 1796757604000,
-      "snippet": "The Labor Department issued a final rule aiming to boost uptake of alts like private equity and venture capital in 401(k) plans.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108546673-1794248988521-gettyimages-2276583261-AA_19052026_2787264.jpeg?v=1795462366&w=1920&h=1080"
-    },
-    {
       "time": "2:19 PM",
       "title": "Bloomberg — Mamdani’s NYC Tax Plan Pushes Muni Yields to 11% for City’s Rich",
       "url": "https://www.bloomberg.com/news/articles/2026-12-08/mamdani-s-nyc-tax-plan-pushes-muni-yields-to-11-for-city-s-rich",
@@ -306,13 +315,6 @@
       "url": "https://www.investing.com/news/stock-market-news/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules-5072750",
       "ts": 1796757548000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB70K6_L.jpg"
-    },
-    {
-      "time": "2:16 PM",
-      "title": "Investing.com — Ananym urges Sotera Health to boost share buybacks",
-      "url": "https://www.investing.com/news/stock-market-news/ananym-urges-sotera-health-to-boost-share-buybacks-93CH-5074459",
-      "ts": 1796757409000,
-      "image": "https://content-media.investing.com/news/LYNXMPEBBR0PM_M.jpg"
     }
   ]
 }
