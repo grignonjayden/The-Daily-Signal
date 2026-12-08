@@ -1,17 +1,27 @@
 {
-  "generated_at": "Dec 8, 2026, 4:54 PM ET",
+  "generated_at": "Dec 8, 2026, 4:57 PM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796766867384,
+  "updated_ts": 1796767065191,
   "articles": [
     {
-      "title": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.63%",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-063-5074750",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEM3S10Z_1200_L.jpg",
-      "time": "Dec 8, 4:30 PM",
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "snippet": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108069758-1733118336505-2024-12-02T050134Z_2373890_RC2VCZ9ITXAP_RTRMADP_3_USA-CHINA-CHIPS.JPG?v=1733118398&w=1920&h=1080",
+      "time": "Dec 8, 4:54 PM",
       "coverage": 4,
-      "ts": 1796765458000
+      "ts": 1796766890000
+    },
+    {
+      "title": "U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_markets_main",
+      "snippet": "Treasury yields turned higher as investors were pondering the Federal Reserve’s monetary policy outlook beyond a widely anticipated 25-basis-point interest-rate increase this week.",
+      "image": "https://images.wsj.net/im-94424669",
+      "time": "Dec 8, 4:53 PM",
+      "coverage": 4,
+      "ts": 1796766780000
     },
     {
       "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
@@ -22,16 +32,6 @@
       "time": "Dec 8, 2:56 PM",
       "coverage": 4,
       "ts": 1796759760000
-    },
-    {
-      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-      "snippet": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108069758-1733118336505-2024-12-02T050134Z_2373890_RC2VCZ9ITXAP_RTRMADP_3_USA-CHINA-CHIPS.JPG?v=1733118398&w=1920&h=1080",
-      "time": "Dec 8, 2:42 PM",
-      "coverage": 4,
-      "ts": 1796758948000
     },
     {
       "title": "U.S. prosecutors accuse Chinese executive of working with Megaspeed to divert Nvidia chips to China",
@@ -85,24 +85,24 @@
       "ts": 1796723323000
     },
     {
-      "title": "U.S. Stocks Up Ahead of Fed Decision",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-up-ahead-of-fed-decision-d6270cb5?mod=rss_markets_main",
-      "snippet": "U.S. stocks rose ahead of Wednesday’s Federal Reserve decision, as traders awaited signals from the central bank and artificial-intelligence bellwether Nvidia.",
-      "image": "https://images.wsj.net/im-06467199",
-      "time": "Dec 8, 4:46 PM",
-      "coverage": 3,
-      "ts": 1796766360000
-    },
-    {
-      "title": "Lululemon cuts annual revenue forecast, to exit footwear business",
+      "title": "Lululemon cuts annual revenue forecast, plans to exit footwear business",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/lululemon-cuts-annual-revenue-forecast-to-exit-footwear-business-5074693",
       "snippet": "",
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB71TX_L.jpg",
-      "time": "Dec 8, 4:24 PM",
+      "time": "Dec 8, 4:36 PM",
       "coverage": 3,
-      "ts": 1796765072000
+      "ts": 1796765783000
+    },
+    {
+      "title": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.63%",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-063-5074750",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/LYNXMPEM3S10Z_1200_L.jpg",
+      "time": "Dec 8, 4:30 PM",
+      "coverage": 3,
+      "ts": 1796765458000
     },
     {
       "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
@@ -215,12 +215,34 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108321297-1781285743938-gettyimages-1489659654-dsc05995.jpeg?v=1785178570&w=1920&h=1080"
     },
     {
+      "time": "4:48 PM",
+      "title": "Investing.com — Jana builds stake in Regal Rexnord, sees room for shares to rise",
+      "url": "https://www.investing.com/news/stock-market-news/jana-builds-stake-in-regal-rexnord-sees-room-for-shares-to-rise-5074811",
+      "ts": 1796766514000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB71V5_L.jpg"
+    },
+    {
       "time": "4:47 PM",
       "title": "CNBC — Stocks making the biggest moves after hours: AeroVironment, Lululemon, Synopsys & more",
       "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
       "ts": 1796766456000,
       "snippet": "Follow along as CNBC covers the biggest stock moves of the day.",
       "image": "https://image.cnbcfm.com/api/v1/image/108418808-1792143417316-gettyimages-2299307716-CITI_EARNS.jpeg?v=1792165332&w=1920&h=1080"
+    },
+    {
+      "time": "4:46 PM",
+      "title": "WSJ Markets — U.S. Stocks Up Ahead of Fed Decision",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-up-ahead-of-fed-decision-d6270cb5?mod=rss_markets_main",
+      "ts": 1796766360000,
+      "snippet": "U.S. stocks rose ahead of Wednesday’s Federal Reserve decision, as traders awaited signals from the central bank and artificial-intelligence bellwether Nvidia.",
+      "image": "https://images.wsj.net/im-06467199"
+    },
+    {
+      "time": "4:42 PM",
+      "title": "Investing.com — Democratic lawmakers seek aviation reforms after increasing travel delays",
+      "url": "https://www.investing.com/news/stock-market-news/senator-says-congress-must-get-answers-from-airline-ceos-on-nightmare-state-of-us-air-travel-5074389",
+      "ts": 1796766143000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB71NP_L.jpg"
     },
     {
       "time": "4:38 PM",
@@ -275,28 +297,6 @@
       "url": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-011-5074740",
       "ts": 1796765430000,
       "image": "https://content-media.investing.com/news/Mexican_Stock_Exchange_M_1440056300.jpg"
-    },
-    {
-      "time": "4:30 PM",
-      "title": "Investing.com — Canada stocks higher at close of trade; S&P/TSX Composite up 0.36%",
-      "url": "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-036-5074729",
-      "ts": 1796765404000,
-      "image": "https://content-media.investing.com/news/LYNXMPEM3S13F_1200_L.jpg"
-    },
-    {
-      "time": "4:30 PM",
-      "title": "MarketWatch — I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "ts": 1796765400000,
-      "snippet": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-      "image": "https://images.mktw.net/im-75736016"
-    },
-    {
-      "time": "4:29 PM",
-      "title": "Investing.com — After-Hours Movers: SNPS, SMCI, AVAV, NAVN, NRIX, LULU",
-      "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-snps-smci-avav-navn-nrix-lulu-432SI-5074726",
-      "ts": 1796765341000,
-      "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
     }
   ]
 }
