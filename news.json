@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 8, 2026, 10:00 AM ET",
+  "generated_at": "Dec 8, 2026, 10:03 AM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796742038521,
+  "updated_ts": 1796742238584,
   "articles": [
     {
       "title": "Here are Tuesday's biggest analyst calls: Nvidia, SpaceX, Tesla, Apple, Amazon, Ulta & more",
@@ -30,18 +30,8 @@
       "snippet": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
       "image": "https://image.cnbcfm.com/api/v1/image/108550584-1794519112118-gettyimages-2297269641-TRUMP_TECH_AI.jpeg?v=1796408799&w=1920&h=1080",
       "time": "Dec 8, 8:37 AM",
-      "coverage": 4,
+      "coverage": 3,
       "ts": 1796737041000
-    },
-    {
-      "title": "Nvidia’s Jensen Huang will be back in the hot seat on Thursday — this time, in a classified setting",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-will-be-back-in-the-hot-seat-on-thursday-this-time-in-a-classified-setting-edc853bd?mod=mw_rss_topstories",
-      "snippet": "The chip company’s CEO is slated for a round of questioning on Thursday from the House Intelligence Committee.",
-      "image": "https://images.mktw.net/im-42741583",
-      "time": "Dec 8, 8:00 AM",
-      "coverage": 4,
-      "ts": 1796734800000
     },
     {
       "title": "US Stocks Rise as Nvidia Gains After Four Days of Declines",
@@ -94,6 +84,16 @@
       "time": "Dec 7, 1:13 PM",
       "coverage": 4,
       "ts": 1796667180000
+    },
+    {
+      "title": "A growing share of retirees say they saved far too little — and rising costs are hitting hard",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
+      "snippet": "35% of retirees reported saving much less than was needed for retirement, new research shows",
+      "image": "https://images.mktw.net/im-35285042",
+      "time": "Dec 8, 10:00 AM",
+      "coverage": 3,
+      "ts": 1796742000000
     },
     {
       "title": "Tesla and SpaceX end talks to pursue largest merger in history",
@@ -227,12 +227,28 @@
   ],
   "ticker": [
     {
-      "time": "9:57 AM",
+      "time": "10:03 AM",
       "title": "CNBC — Stocks rise as Dow tries to snap three-day losing streak: Live updates",
       "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-      "ts": 1796741837000,
+      "ts": 1796742192000,
       "snippet": "U.S. stocks rose on Tuesday as the major averages tried to recover some of their recent losses.",
       "image": "https://image.cnbcfm.com/api/v1/image/108565658-1796657201311-gettyimages-2308164610-AFP_D9QY3Y9.jpeg?v=1796657236&w=1920&h=1080"
+    },
+    {
+      "time": "10:00 AM",
+      "title": "MarketWatch — I’m 70, on Social Security and working some, but it isn’t enough. What now?",
+      "url": "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074?mod=mw_rss_topstories",
+      "ts": 1796742000000,
+      "snippet": "Here are your options when you’re already in retirement and money is tight",
+      "image": "https://images.mktw.net/im-67547078"
+    },
+    {
+      "time": "9:59 AM",
+      "title": "MarketWatch — Why AT&T’s stock is falling in the wake of new financial projections",
+      "url": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39?mod=mw_rss_topstories",
+      "ts": 1796741940000,
+      "snippet": "While AT&T boosted its profit forecast for the full year, investors are processing the potential for far weaker-than-expected fiber performance.",
+      "image": "https://images.mktw.net/im-817127"
     },
     {
       "time": "9:57 AM",
@@ -299,21 +315,6 @@
       "ts": 1796741209000,
       "snippet": "Rogers was ordered by the Competition Tribunal to pay a $15-million penalty and issue a corrective notice in an October ruling",
       "image": "https://www.theglobeandmail.com/resizer/v2/P3AQC3BQFNBYJOOHYADM6DRQMQ.jpg?auth=4682dfde1fc087637595cad4dff3910b4780196004ac49745439f3e309088b37&smart=true&width=3000&height=2038"
-    },
-    {
-      "time": "9:45 AM",
-      "title": "Investing.com — Why is DoorDash stock sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-doordash-stock-sliding-today-93CH-5074035",
-      "ts": 1796741144000,
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEH8E0XX_L.jpg"
-    },
-    {
-      "time": "9:45 AM",
-      "title": "MarketWatch — My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "ts": 1796741100000,
-      "snippet": "“He was with a man in a black suit, asking her to sign a document.”",
-      "image": "https://images.mktw.net/im-10602864"
     }
   ]
 }
