@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 8, 2026, 4:00 PM ET",
+  "generated_at": "Dec 8, 2026, 4:03 PM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796763609937,
+  "updated_ts": 1796763808433,
   "articles": [
     {
       "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
@@ -193,29 +193,17 @@
       "fallback_image": true,
       "time": "Dec 8, 7:10 AM",
       "ts": 1796731805000
-    },
-    {
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "snippet": "Federal Reserve Board announces approval of application by First Bancorp",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 4, 4:30 PM",
-      "ts": 1796419800000
-    },
-    {
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "snippet": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 1, 4:00 PM",
-      "ts": 1796158800000
     }
   ],
   "ticker": [
+    {
+      "time": "4:02 PM",
+      "title": "CNBC — Dow gains 300 points to end three-day slide, aided by tech sector: Live updates",
+      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+      "ts": 1796763752000,
+      "snippet": "U.S. stocks rose on Tuesday as the major averages tried to recover some of their recent losses.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566618-1796755443162-108566618-1796755386392-gettyimages-2308330154-NUBANK_NYSE.jpg?v=1796755453&w=1920&h=1080"
+    },
     {
       "time": "3:58 PM",
       "title": "WSJ Markets — Buyer of Bankrupt Hospitals Lands in Bankruptcy Itself",
@@ -303,15 +291,6 @@
       "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-074-5074544",
       "ts": 1796761804000,
       "image": "https://content-media.investing.com/news/moved_LYNXMPEJ6K0IE_L.jpg"
-    },
-    {
-      "time": "3:30 PM",
-      "title": "Bloomberg — Australia Private Credit Flows Sink 65% as Sector Loses Luster",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/australia-private-credit-flows-sink-65-as-sector-loses-luster",
-      "ts": 1796761801000,
-      "snippet": "Australia’s private credit industry is on track for the smallest annual inflow since 2020, a sign the once-hot sector is losing its luster after a series of mishaps.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
