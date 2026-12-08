@@ -1,22 +1,10 @@
 {
-  "generated_at": "Dec 8, 2026, 11:32 AM ET",
+  "generated_at": "Dec 8, 2026, 12:06 PM ET",
   "date_key": "2026-12-08",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
     {
-      "title": "New York Times sues Musk’s SpaceXSI for copyright infringement over AI training",
-      "url": "https://www.cp24.com/news/world/2026/12/08/new-york-times-sues-musks-spacexsi-for-copyright-infringement-over-ai-training/",
-      "image": "https://www.cp24.com/resizer/v2/U4GB4DBRL5DPJPKTN3KXGEMJJQ.jpg?auth=a05f821b204e3e9419f31c6a99d1400b225a2a2c167c83be2b3bdaeb8f2ac3e4&smart=true&width=1400&height=788",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "AI & tech",
-      "time": "Dec 8",
-      "date": "2026-12-08T17:11:25.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Chiefs set to gather in Ottawa as youth lead protest against major projects bill",
+      "title": "First Nations chiefs gather in Ottawa as Indigenous youth protest major projects bill",
       "url": "https://www.cp24.com/news/canada/2026/12/08/chiefs-set-to-gather-in-ottawa-as-youth-lead-protest-against-major-projects-bill/",
       "image": "https://www.cp24.com/resizer/v2/BENC3NBZGC2WO2P6WGA4IWW4AU.jpg?auth=6e512297577b2b0bcc898aba3dea903b3fd7ee9d3ef25ce375e46e816dab0cbb&smart=true&width=1400&height=933",
       "source": "CP24",
@@ -24,7 +12,19 @@
       "analysis": false,
       "sector": "Infrastructure",
       "time": "Dec 8",
-      "date": "2026-12-08T14:37:35.000Z",
+      "date": "2026-12-08T21:03:03.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Environment minister walking back planned Parks Canada cuts, offers new $40M funding",
+      "url": "https://www.cp24.com/politics/2026/12/08/environment-minister-walking-back-planned-parks-canada-cuts-offers-new-40m-funding/",
+      "image": "https://www.cp24.com/resizer/v2/DV6XBVK4ID7STYCRCJXOB7OIAI.jpg?auth=a3bb41867e8c08e128ec3ce8afcffd693ff99af7d0faeb74b8981d9c49967ced&smart=true&width=1400&height=899",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 8",
+      "date": "2026-12-08T20:43:48.000Z",
       "group": "sector"
     },
     {
@@ -225,14 +225,14 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
+    },
+    {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
     },
     {
       "source": "CDEV",
@@ -240,24 +240,24 @@
       "kept": 0
     },
     {
-      "source": "ISED",
-      "fetched": 20,
-      "kept": 4
-    },
-    {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 1
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
+      "source": "ISED",
+      "fetched": 20,
+      "kept": 4
     },
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
     }
   ]
 }
