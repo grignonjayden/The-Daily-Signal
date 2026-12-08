@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 8, 2026, 7:41 AM ET",
+  "generated_at": "Dec 8, 2026, 8:15 AM ET",
   "date_key": "2026-12-08",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "New York Times sues Musk’s SpaceXSI for copyright infringement over AI training",
+      "url": "https://www.cp24.com/news/world/2026/12/08/new-york-times-sues-musks-spacexsi-for-copyright-infringement-over-ai-training/",
+      "image": "https://www.cp24.com/resizer/v2/U4GB4DBRL5DPJPKTN3KXGEMJJQ.jpg?auth=a05f821b204e3e9419f31c6a99d1400b225a2a2c167c83be2b3bdaeb8f2ac3e4&smart=true&width=1400&height=788",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "AI & tech",
+      "time": "Dec 8",
+      "date": "2026-12-08T17:11:25.000Z",
+      "group": "sector"
+    },
     {
       "title": "Chiefs set to gather in Ottawa as youth lead protest against major projects bill",
       "url": "https://www.cp24.com/news/canada/2026/12/08/chiefs-set-to-gather-in-ottawa-as-youth-lead-protest-against-major-projects-bill/",
@@ -13,18 +25,6 @@
       "sector": "Infrastructure",
       "time": "Dec 8",
       "date": "2026-12-08T14:37:35.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Senators grill ministers on environmental, labour concerns in major projects bill",
-      "url": "https://www.cp24.com/news/canada/2026/12/07/senators-grill-ministers-on-environmental-labour-concerns-in-major-projects-bill/",
-      "image": "https://www.cp24.com/resizer/v2/NXR653IFTTWLMP3KCBPMPFA2AY.jpg?auth=755593982eb1ee9932d6978d1aa63d4cff477c87eba45b9abb4f9817ef0b1465&smart=true&width=1400&height=977",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Defence",
-      "time": "Dec 7",
-      "date": "2026-12-08T03:11:41.000Z",
       "group": "sector"
     },
     {
@@ -220,7 +220,7 @@
   ],
   "feed_status": [
     {
-      "source": "Finance Canada",
+      "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
     },
@@ -230,14 +230,14 @@
       "kept": 4
     },
     {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
+    },
+    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
-    },
-    {
-      "source": "ISED",
-      "fetched": 20,
-      "kept": 4
     },
     {
       "source": "Canada Media Fund",
@@ -245,19 +245,19 @@
       "kept": 1
     },
     {
-      "source": "Bank of Canada",
+      "source": "ISED",
       "fetched": 20,
-      "kept": 3
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
+      "kept": 4
     },
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
     }
   ]
 }
