@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 8, 2026, 6:00 AM ET",
+  "generated_at": "Dec 8, 2026, 6:04 AM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796727624512,
+  "updated_ts": 1796727841149,
   "articles": [
     {
       "title": "Takeaways from Nvidia lawyer’s testimony on China chip sales",
@@ -34,16 +34,6 @@
       "ts": 1796686575000
     },
     {
-      "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
-      "snippet": "U.S. stocks dropped as tech stocks continued to drag after Tesla and SpaceX ended their merger talks.",
-      "image": "https://images.wsj.net/im-64169266",
-      "time": "Dec 7, 2:35 PM",
-      "coverage": 4,
-      "ts": 1796672100000
-    },
-    {
       "title": "Without Tesla, SpaceX Is on Its Own Dime",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=rss_markets_main",
@@ -62,6 +52,16 @@
       "time": "Dec 8, 5:30 AM",
       "coverage": 2,
       "ts": 1796725841000
+    },
+    {
+      "title": "Buffett’s Investments Traced the Rise and Fall of American Brands",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/investing/buffetts-investments-traced-the-rise-and-fall-of-american-brands-7298713d?mod=rss_markets_main",
+      "snippet": "The investor loved brands, but today’s American consumer loves them less.",
+      "image": "https://images.wsj.net/im-956155",
+      "time": "Dec 8, 5:30 AM",
+      "coverage": 2,
+      "ts": 1796725800000
     },
     {
       "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
@@ -229,6 +229,39 @@
   ],
   "ticker": [
     {
+      "time": "6:02 AM",
+      "title": "CNBC — Stock futures rise after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
+      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+      "ts": 1796727761000,
+      "snippet": "The major averages fell on Monday as Nvidia and Tesla sold off sharply.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108565658-1796657201311-gettyimages-2308164610-AFP_D9QY3Y9.jpeg?v=1796657236&w=1920&h=1080"
+    },
+    {
+      "time": "6:01 AM",
+      "title": "Bloomberg — A Venezuelan Outcast Is Chasing Redemption as Trump’s Oil Man",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/a-venezuelan-outcast-is-chasing-redemption-as-trump-s-oil-man-mxel9eex",
+      "ts": 1796727663000,
+      "snippet": "With political change looming in Caracas and Washington, Alejandro Betancourt, Venezuela’s new oil titan, is spending billions to make his US-backed Nabep too big to fail. Patricia Garip reports. (Source: Bloomberg)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "6:01 AM",
+      "title": "WSJ Markets — Why Musk’s Tesla-SpaceX Tie-Up Unraveled—and Why It Could Still Happen",
+      "url": "https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594?mod=rss_markets_main",
+      "ts": 1796727660000,
+      "snippet": "Plus, Pete Hegseth drafts a shutdown order to halt Ukraine aid and pull troops from Europe, and see what’s driving wild market swings.",
+      "image": "https://images.wsj.net/im-69620255"
+    },
+    {
+      "time": "6:00 AM",
+      "title": "Globe and Mail — How Montreal-based Transit is using AI to make commuting more seamless",
+      "url": "https://www.theglobeandmail.com/business/article-how-montreal-based-transit-is-using-ai-to-make-commuting-more-seamless/",
+      "ts": 1796727600000,
+      "snippet": "Transit’s app runs on anonymized, proprietary data crowdsourced from riders, such as vehicle locations, motion data and feedback",
+      "image": "https://www.theglobeandmail.com/resizer/v2/XLCG3R2JYZBOXHZQ347THKUUO4.jpg?auth=c4dedfadbd9e695f87927fd4ec73388c6c109c238fd21f1f0b92f31fe0fa20c0&smart=true&width=4074&height=2716"
+    },
+    {
       "time": "5:52 AM",
       "title": "WSJ Markets — Will Warsh Backstop the Market?",
       "url": "https://www.wsj.com/finance/investing/will-warsh-backstop-the-market-5befacec?mod=rss_markets_main",
@@ -286,36 +319,6 @@
       "url": "https://www.investing.com/news/stock-market-news/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules-5072750",
       "ts": 1796725825000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB70K6_L.jpg"
-    },
-    {
-      "time": "5:30 AM",
-      "title": "Investing.com — India stocks mixed at close of trade; Nifty 50 up 0.03%",
-      "url": "https://www.investing.com/news/stock-market-news/india-stocks-mixed-at-close-of-trade-nifty-50-up-003-5072968",
-      "ts": 1796725807000,
-      "image": "https://content-media.investing.com/news/moved_LYNXNPEF030DK_L.jpg"
-    },
-    {
-      "time": "5:30 AM",
-      "title": "WSJ Markets — Buffett’s Investments Traced the Rise and Fall of American Brands",
-      "url": "https://www.wsj.com/finance/investing/buffetts-investments-traced-the-rise-and-fall-of-american-brands-7298713d?mod=rss_markets_main",
-      "ts": 1796725800000,
-      "snippet": "The investor loved brands, but today’s American consumer loves them less.",
-      "image": "https://images.wsj.net/im-956155"
-    },
-    {
-      "time": "5:29 AM",
-      "title": "Investing.com — Philips shares fall as UBS flags China, inflation risks to earnings",
-      "url": "https://www.investing.com/news/stock-market-news/philips-shares-fall-as-ubs-flags-china-inflation-risks-to-earnings-5072967",
-      "ts": 1796725745000,
-      "image": "https://content-media.investing.com/news/fa8a2f803ea2ddf92359d55091dcde0a_M.jpg"
-    },
-    {
-      "time": "5:26 AM",
-      "title": "Globe and Mail — Premiers meet to discuss dismantling interprovincial trade barriers",
-      "url": "https://www.theglobeandmail.com/canada/toronto/article-premiers-meet-to-discuss-dismantling-interprovincial-trade-barriers/",
-      "ts": 1796725595000,
-      "snippet": "Other hot button issues expected to be discussed include immigration, economic development, affordability and public safety",
-      "image": "https://www.theglobeandmail.com/resizer/v2/2ZRISUP5ORGJTJVPQEFM3WU6NM.jpg?auth=75549d7b3cb264bae52d31a7d8e27b4f291699ee45cf959337617fec81cb17e5&smart=true&width=7725&height=5150"
     }
   ]
 }
