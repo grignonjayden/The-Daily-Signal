@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 8, 2026, 10:51 AM ET",
+  "generated_at": "Dec 8, 2026, 10:54 AM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796745091263,
+  "updated_ts": 1796745290756,
   "articles": [
     {
       "title": "Stock Market Today: Tesla Extends Slide After Failed SpaceX Talks",
@@ -32,6 +32,17 @@
       "time": "Dec 8, 10:16 AM",
       "coverage": 3,
       "ts": 1796742972000
+    },
+    {
+      "title": "US Stocks Rise as Nvidia Gains After Four Days of Declines",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout",
+      "snippet": "US stocks gained on Tuesday as Nvidia Corp. shares moved higher after four days of losses, with all eyes on the Federal Reserve meeting on Wednesday.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 8, 7:57 AM",
+      "coverage": 3,
+      "ts": 1796734649000
     },
     {
       "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
@@ -73,17 +84,6 @@
       "time": "Dec 8, 8:39 AM",
       "coverage": 2,
       "ts": 1796737140000
-    },
-    {
-      "title": "US Stocks Rise as Nvidia Gains After Four Days of Declines",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout",
-      "snippet": "US stocks gained on Tuesday as Nvidia Corp. shares moved higher after four days of losses, with all eyes on the Federal Reserve meeting on Wednesday.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 8, 7:57 AM",
-      "coverage": 2,
-      "ts": 1796734649000
     },
     {
       "title": "A growing share of retirees say they saved far too little — and rising costs are hitting hard",
@@ -226,6 +226,14 @@
   ],
   "ticker": [
     {
+      "time": "10:52 AM",
+      "title": "CNBC — Dow gives up earlier gains, falls for fourth straight day as Nvidia wavers: Live updates",
+      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+      "ts": 1796745127000,
+      "snippet": "U.S. stocks rose on Tuesday as the major averages tried to recover some of their recent losses.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108565658-1796657201311-gettyimages-2308164610-AFP_D9QY3Y9.jpeg?v=1796657236&w=1920&h=1080"
+    },
+    {
       "time": "10:48 AM",
       "title": "CNBC — Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
       "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
@@ -309,14 +317,6 @@
       "url": "https://www.investing.com/news/stock-market-news/exclusive-yahoo-cuts-nearly-10-of-workforce-5074149",
       "ts": 1796743733000,
       "image": "https://content-media.investing.com/news/LYNXMPEA8B04B_M.jpg"
-    },
-    {
-      "time": "10:27 AM",
-      "title": "CNBC — Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
-      "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
-      "ts": 1796743652000,
-      "snippet": "The Swiss commodities trader declared $8.05 billion in dividends, with most of the payout expected to go to top traders and senior executives.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560543-1796022840625-gettyimages-2301068668-cfoto-oilstora261022_npI2v.jpeg?v=1796024071&w=1920&h=1080"
     }
   ]
 }
