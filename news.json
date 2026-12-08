@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 8, 2026, 5:02 AM ET",
+  "generated_at": "Dec 8, 2026, 5:05 AM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796724121854,
+  "updated_ts": 1796724341126,
   "articles": [
     {
       "title": "Nvidia investor sues board for damage caused by rehiring Huang",
@@ -116,7 +116,7 @@
       "title": "Stocks Rise as Nvidia Rebound Lifts AI Sentiment: Markets Wrap",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
-      "snippet": "Stocks rose as a rebound in Nvidia Corp. brought relief to the artificial intelligence trade. Caution remained evident, with most asset classes posting only modest moves.",
+      "snippet": "Stocks rose as a rebound in Nvidia Corp. offered a reprieve for the artificial intelligence trade while eroding the appeal of havens, sending Treasuries lower.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 7, 5:06 PM",
@@ -228,12 +228,20 @@
   ],
   "ticker": [
     {
-      "time": "4:58 AM",
+      "time": "5:02 AM",
       "title": "CNBC — Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
       "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
-      "ts": 1796723920000,
+      "ts": 1796724136000,
       "snippet": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
       "image": "https://image.cnbcfm.com/api/v1/image/108566148-1796717024483-gettyimages-2307616792-AFP_D9JG4PW.jpeg?v=1796720291&w=1920&h=1080"
+    },
+    {
+      "time": "5:00 AM",
+      "title": "Globe and Mail — Clutch raises $115-million in deal backed by Shania Twain, Michael J. Fox, Andre De Grasse",
+      "url": "https://www.theglobeandmail.com/business/technology/article-clutch-raises-115-million-twain-fox-de-grasse/",
+      "ts": 1796724000000,
+      "snippet": "Canada-focused online car seller doubles valuation to $1.24-billion and plans full re-entry into West",
+      "image": "https://www.theglobeandmail.com/resizer/v2/TVSFA35N4NFKFD7LZWGMMO5SBQ.JPG?auth=d6f030b8c438c7b3d3608251a4b1d0e4d1370f4df4720e347fe454ad3194bd1a&smart=true&width=7853&height=5366"
     },
     {
       "time": "4:57 AM",
@@ -314,13 +322,6 @@
       "snippet": "Oil prices edged higher in early European trading, though Brent crude traded below $90 a barrel.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "4:30 AM",
-      "title": "Investing.com — Factbox-Major European regulatory probes into Big Tech",
-      "url": "https://www.investing.com/news/stock-market-news/factboxmajor-european-regulatory-probes-into-big-tech-5072895",
-      "ts": 1796722225000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB70P2_L.jpg"
     }
   ]
 }
