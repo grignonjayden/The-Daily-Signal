@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 7:45 PM ET",
+  "generated_at": "Dec 7, 2026, 7:48 PM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796690727999,
+  "updated_ts": 1796690928770,
   "articles": [
     {
       "title": "SpaceX and Tesla terminate merger talks after valuation clash",
@@ -84,16 +84,6 @@
       "ts": 1796645648000
     },
     {
-      "title": "US senator blasts Nvidia donation for Trump ballroom as ’pay-to-play scheme’",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-senator-blasts-nvidia-donation-for-trump-ballroom-as-paytoplay-scheme-5072091",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB6206_L.jpg",
-      "time": "Dec 7, 5:54 PM",
-      "coverage": 3,
-      "ts": 1796684094000
-    },
-    {
       "title": "Nvidia investor sues board for damage caused by rehiring Jensen Huang",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-nvidia-investor-sues-board-jensen-huang-testimony/",
@@ -112,6 +102,16 @@
       "time": "Dec 7, 6:36 PM",
       "coverage": 2,
       "ts": 1796686608000
+    },
+    {
+      "title": "Nvidia lawyer says Megaspeed raised no ’red flags’ during customer review",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-5071965",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB61WR_L.jpg",
+      "time": "Dec 7, 6:36 PM",
+      "coverage": 2,
+      "ts": 1796686583000
     },
     {
       "title": "Lula’s Spending Curbs, Bank and Tech Taxes Disappoint Investors",
@@ -238,12 +238,50 @@
   ],
   "ticker": [
     {
+      "time": "7:42 PM",
+      "title": "Bloomberg — China Repeats Vow to Support Stocks, Real Estate",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/china-repeats-vow-to-support-stocks-real-estate-video",
+      "ts": 1796690547000,
+      "snippet": "China’s ruling Communist Party Politburo has pledged fresh support for the stock market, the struggling real estate sector and employment ahead of 2027. Bloomberg's Stephen Engle has more. (Source: Bloomberg)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "7:42 PM",
+      "title": "Investing.com — US lawmakers agree to require anti-collision tech on planes after Washington crash",
+      "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-reach-deal-on-landmark-aviation-safety-legislation-5071427",
+      "ts": 1796690543000,
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB61IY_L.jpg"
+    },
+    {
+      "time": "7:42 PM",
+      "title": "Globe and Mail — Deadly attack in Pakistan could force Barrick to sell Reko Diq project, analysts say",
+      "url": "https://www.theglobeandmail.com/business/article-barrick-mining-pakistan-attack-reko-diq-project-december-7/",
+      "ts": 1796690532000,
+      "snippet": "Toronto-based mining company owns half of the copper and gold project in an area threatened by insurgents for years",
+      "image": "https://www.theglobeandmail.com/resizer/v2/LXMQ57ZD7BFRFEOZE42WY3XRXI.JPG?auth=5fa563e8e420c6f0fe419f9137346a6d81b345e48e643f71c0ee8781c09cad3c&smart=true&width=3356&height=2238"
+    },
+    {
       "time": "7:38 PM",
       "title": "MarketWatch — How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
       "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
       "ts": 1796690280000,
       "snippet": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
       "image": "https://images.mktw.net/im-56866579"
+    },
+    {
+      "time": "7:36 PM",
+      "title": "Investing.com — U.S. stock futures edge lower as AI uncertainty, Fed jitters persist",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-lower-as-ai-uncertainty-fed-jitters-persist-5072229",
+      "ts": 1796690166000,
+      "image": "https://content-media.investing.com/news/LYNXMPEM5H10K_1200_L.jpg"
+    },
+    {
+      "time": "7:28 PM",
+      "title": "Investing.com — WiseTech shares hit one-week low as founder Richard White strikes financing deal",
+      "url": "https://www.investing.com/news/stock-market-news/wisetech-shares-hit-oneweek-low-as-founder-richard-white-strikes-financing-deal-5072213",
+      "ts": 1796689689000,
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM5S0TG_1200_L.jpg"
     },
     {
       "time": "7:23 PM",
@@ -293,45 +331,6 @@
       "snippet": "Assets in Taiwan’s leveraged exchange-traded funds have more than quadrupled this year on strong retail demand, raising the risk of heightened stock-market volatility.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "6:56 PM",
-      "title": "Bloomberg — Japan’s Economic Contraction Confirmed on Weak Net Exports",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/japan-s-economic-contraction-confirmed-on-weak-net-exports",
-      "ts": 1796687810000,
-      "snippet": "Japan’s economy contracted at a faster pace in the third quarter than initially estimated, as net exports weighed on growth.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "6:48 PM",
-      "title": "Investing.com — Australia’s Northern Star rebuffs revised $25.9 billion Gold Fields takeover bid",
-      "url": "https://www.investing.com/news/stock-market-news/australias-northern-star-rejects-revised-259-billion-gold-fields-takeover-bid-5071945",
-      "ts": 1796687323000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB61XF_L.jpg"
-    },
-    {
-      "time": "6:43 PM",
-      "title": "CNBC — Uncle Nearest whiskey founders charged in $250 million fraud",
-      "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-      "ts": 1796687012000,
-      "snippet": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108068487-1732651312253-gettyimages-2171444965-dsc_4112_sl2usa1t.jpeg?v=1796674416&w=1920&h=1080"
-    },
-    {
-      "time": "6:37 PM",
-      "title": "Globe and Mail — SkyTrain service suspended in Vancouver over undisclosed incident, police say",
-      "url": "https://www.theglobeandmail.com/canada/article-skytrain-stations-evacuated-vancouver/",
-      "ts": 1796686645000,
-      "snippet": "Officers and police dogs are clearing the system ‘until it’s safe to reopen’ after multiple stations were evacuated",
-      "image": "https://www.theglobeandmail.com/resizer/v2/NEAPOG5ECNAJDDKKZLJI7PZRC4.jpg?auth=1e184902f27837130d637e5fc7283e2e8aa5ff6f4c4dcb605f979a0550218d38&smart=true&width=6500&height=4260"
-    },
-    {
-      "time": "6:36 PM",
-      "title": "Investing.com — Nvidia lawyer says Megaspeed raised no ’red flags’ during customer review",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-5071965",
-      "ts": 1796686583000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB61WR_L.jpg"
     }
   ]
 }
