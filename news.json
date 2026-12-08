@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 6:57 PM ET",
+  "generated_at": "Dec 7, 2026, 7:01 PM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796687839268,
+  "updated_ts": 1796688063487,
   "articles": [
     {
       "title": "Nvidia sinks 6% after DOJ investigates Alice Huang over alleged foreign agent ties",
@@ -238,6 +238,23 @@
   ],
   "ticker": [
     {
+      "time": "7:00 PM",
+      "title": "CNBC — Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+      "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+      "ts": 1796688024000,
+      "snippet": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108565686-1796658660624-gettyimages-1216299238-recessie2.jpeg?v=1796658679&w=1920&h=1080"
+    },
+    {
+      "time": "6:56 PM",
+      "title": "Bloomberg — Japan’s Economic Contraction Confirmed on Weak Net Exports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/japan-s-economic-contraction-confirmed-on-weak-net-exports",
+      "ts": 1796687810000,
+      "snippet": "Japan’s economy contracted at a faster pace in the third quarter than initially estimated, as net exports weighed on growth.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "6:49 PM",
       "title": "CNBC — Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
       "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
@@ -316,23 +333,6 @@
       "snippet": "The WSJ Dollar Index declined, snapping a seven-trading-day winning streak.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "6:20 PM",
-      "title": "WSJ Markets — Comex Gold Settles 0.05% Higher at $3758.40",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b?mod=rss_markets_main",
-      "ts": 1796685600000,
-      "snippet": "Gold settled higher for a fourth consecutive session, while silver declined.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "6:15 PM",
-      "title": "MarketWatch — My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-      "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "ts": 1796685300000,
-      "snippet": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-      "image": "https://images.mktw.net/im-80217461"
     }
   ]
 }
