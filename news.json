@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 8, 2026, 11:39 AM ET",
+  "generated_at": "Dec 8, 2026, 11:42 AM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796747979029,
+  "updated_ts": 1796748178232,
   "articles": [
     {
       "title": "Wall Street mixed as tech shares hold gains, investors brace for Fed rate decision",
@@ -34,6 +34,16 @@
       "ts": 1796723323000
     },
     {
+      "title": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "snippet": "",
+      "image": "https://image.cnbcfm.com/api/v1/image/108069758-1733118336505-2024-12-02T050134Z_2373890_RC2VCZ9ITXAP_RTRMADP_3_USA-CHINA-CHIPS.JPG?v=1733118398&w=1920&h=1080",
+      "time": "Dec 8, 11:41 AM",
+      "coverage": 3,
+      "ts": 1796748066000
+    },
+    {
       "title": "DOJ accuses Megaspeed associate of diverting Nvidia AI chips to China - AP",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/doj-accuses-megaspeed-associate-of-diverting-nvidia-ai-chips-to-china--ap-5074256",
@@ -42,16 +52,6 @@
       "time": "Dec 8, 11:20 AM",
       "coverage": 3,
       "ts": 1796746827000
-    },
-    {
-      "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
-      "snippet": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108550584-1794519112118-gettyimages-2297269641-TRUMP_TECH_AI.jpeg?v=1796408799&w=1920&h=1080",
-      "time": "Dec 8, 10:16 AM",
-      "coverage": 3,
-      "ts": 1796742972000
     },
     {
       "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
@@ -226,6 +226,14 @@
   ],
   "ticker": [
     {
+      "time": "11:40 AM",
+      "title": "CNBC — Amazon testing four-legged delivery robots in Austin",
+      "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+      "ts": 1796748056000,
+      "snippet": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566415-1796740725739-Amazon_RIVR_robot.jpg?v=1796740754&w=1920&h=1080"
+    },
+    {
       "time": "11:30 AM",
       "title": "Investing.com — Wall Street regulator charges 26 people and 8 entities in cross-border anti-fraud effort",
       "url": "https://www.investing.com/news/stock-market-news/sec-charges-26-people-and-8-entities-in-crossborder-antifraud-effort-5074001",
@@ -308,13 +316,6 @@
       "url": "https://www.investing.com/news/stock-market-news/canada-says-us-defense-ties-intact-after-report-that-hegseth-wants-curbs-5074244",
       "ts": 1796746359000,
       "image": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg"
-    },
-    {
-      "time": "11:12 AM",
-      "title": "Investing.com — US SEC proposes changes to broker-dealer rules for crypto assets",
-      "url": "https://www.investing.com/news/stock-market-news/us-sec-proposes-changes-to-brokerdealer-rules-for-crypto-assets-5074233",
-      "ts": 1796746341000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB71G4_L.jpg"
     }
   ]
 }
