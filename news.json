@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 8, 2026, 10:48 AM ET",
+  "generated_at": "Dec 8, 2026, 10:51 AM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796744883562,
+  "updated_ts": 1796745091263,
   "articles": [
     {
       "title": "Stock Market Today: Tesla Extends Slide After Failed SpaceX Talks",
@@ -226,12 +226,20 @@
   ],
   "ticker": [
     {
-      "time": "10:45 AM",
+      "time": "10:48 AM",
       "title": "CNBC — Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
       "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
-      "ts": 1796744757000,
+      "ts": 1796744928000,
       "snippet": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
       "image": "https://image.cnbcfm.com/api/v1/image/108565685-1796658627093-gettyimages-2272321354-jj1_8490_1suqxwz0.jpeg?v=1796680618&w=1920&h=1080"
+    },
+    {
+      "time": "10:45 AM",
+      "title": "CNBC — Amazon testing four-legged delivery robots in Austin",
+      "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+      "ts": 1796744706000,
+      "snippet": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566415-1796740725739-Amazon_RIVR_robot.jpg?v=1796740754&w=1920&h=1080"
     },
     {
       "time": "10:41 AM",
@@ -309,15 +317,6 @@
       "ts": 1796743652000,
       "snippet": "The Swiss commodities trader declared $8.05 billion in dividends, with most of the payout expected to go to top traders and senior executives.",
       "image": "https://image.cnbcfm.com/api/v1/image/108560543-1796022840625-gettyimages-2301068668-cfoto-oilstora261022_npI2v.jpeg?v=1796024071&w=1920&h=1080"
-    },
-    {
-      "time": "10:27 AM",
-      "title": "WSJ Markets — Natural Gas Bounces on Short Covering",
-      "url": "https://www.wsj.com/finance/commodities-futures/natural-gas-bounces-on-short-covering-6e38c77d?mod=rss_markets_main",
-      "ts": 1796743620000,
-      "snippet": "Natural gas futures have bounced back after falling roughly 3% the prior day on short covering amid steady demand, said Ritterbusch & Associates.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
