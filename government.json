@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 8, 2026, 3:54 AM ET",
+  "generated_at": "Dec 8, 2026, 4:28 AM ET",
   "date_key": "2026-12-08",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -136,6 +136,18 @@
       "group": "policy"
     },
     {
+      "title": "As possible Bank of Canada hikes loom, mortgage brokers warn against chasing the lowest rate",
+      "url": "https://www.cbc.ca/news/business/bank-of-canada-mortgage-december-2027-9.7451885?cmp=rss",
+      "image": "https://i.cbc.ca/ais/14212272-2e28-4008-96b2-53ce5ad49838,1796688305650/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 8",
+      "date": "2026-12-08T09:00:00.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Bank of Canada widely expected to hike key rate for 2nd time in a row this week",
       "url": "https://www.cp24.com/news/money/2026/12/07/bank-of-canada-widely-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week/",
       "image": "https://www.cp24.com/resizer/v2/BU3U2WWRPYUZEDPGPPPJJLGXPU.jpg?auth=37b1c57a433751bde72f5065fbccacfa3899ec88cbee45297e7a47c11ff7f2ac&smart=true&width=1400&height=877",
@@ -169,18 +181,6 @@
       "sector": "Monetary",
       "time": "Dec 7",
       "date": "2026-12-07T11:00:57.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "All signs point to Bank of Canada raising interest rates this week",
-      "url": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss",
-      "image": "https://i.cbc.ca/ais/c3aa0428-0bc7-44b0-a52d-2447768c4c0a,1796428875052/full/max/0/default.jpg?im=Crop%2Crect%3D%28764%2C579%2C7166%2C4030%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 7",
-      "date": "2026-12-07T09:00:00.000Z",
       "group": "policy"
     }
   ],
@@ -225,19 +225,14 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
     },
     {
-      "source": "CDEV",
+      "source": "Finance Canada",
       "fetched": 20,
-      "kept": 0
+      "kept": 3
     },
     {
       "source": "Canada Media Fund",
@@ -250,14 +245,19 @@
       "kept": 4
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
+      "source": "CDEV",
+      "fetched": 20,
+      "kept": 0
     },
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
     }
   ]
 }
