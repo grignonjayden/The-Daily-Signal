@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 8, 2026, 12:13 PM ET",
+  "generated_at": "Dec 8, 2026, 12:17 PM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796750027176,
+  "updated_ts": 1796750228415,
   "articles": [
+    {
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "snippet": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108069758-1733118336505-2024-12-02T050134Z_2373890_RC2VCZ9ITXAP_RTRMADP_3_USA-CHINA-CHIPS.JPG?v=1733118398&w=1920&h=1080",
+      "time": "Dec 8, 12:16 PM",
+      "coverage": 4,
+      "ts": 1796750166000
+    },
     {
       "title": "U.S. prosecutors indict Chinese executive with conspiring to divert Nvidia AI chips to China",
       "source": "Globe and Mail",
@@ -12,16 +22,6 @@
       "time": "Dec 8, 12:08 PM",
       "coverage": 4,
       "ts": 1796749689000
-    },
-    {
-      "title": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-      "snippet": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108069758-1733118336505-2024-12-02T050134Z_2373890_RC2VCZ9ITXAP_RTRMADP_3_USA-CHINA-CHIPS.JPG?v=1733118398&w=1920&h=1080",
-      "time": "Dec 8, 11:59 AM",
-      "coverage": 4,
-      "ts": 1796749164000
     },
     {
       "title": "US charges person working on behalf of Megaspeed with diverting Nvidia technology to China",
@@ -226,6 +226,22 @@
   ],
   "ticker": [
     {
+      "time": "12:13 PM",
+      "title": "CNBC — Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "ts": 1796750006000,
+      "snippet": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566379-1796738524716-gettyimages-2308306938-AFP_D9UV939.jpeg?v=1796738546&w=1920&h=1080"
+    },
+    {
+      "time": "12:11 PM",
+      "title": "MarketWatch — I want to rage quit my job and live off my 401(k). Is this a bad idea?",
+      "url": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+      "ts": 1796749860000,
+      "snippet": "“I’ve been applying for jobs for the last year, but nothing has worked out.”",
+      "image": "https://images.mktw.net/im-42846074"
+    },
+    {
       "time": "12:01 PM",
       "title": "CNBC — Battered in the AI sell-off: The data center buildout is only half the story for this stock",
       "url": "https://www.cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html",
@@ -302,24 +318,6 @@
       "url": "https://www.investing.com/news/stock-market-news/bitcoin-steadies-above-near3year-low-but-worries-over-ai-risks-persist-5074289",
       "ts": 1796748536000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB6042_L.jpg"
-    },
-    {
-      "time": "11:48 AM",
-      "title": "Bloomberg — Consumer Demand Drives Strong Cargo Volumes into the Holidays",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-08/consumer-demand-drives-cargo-volumes-into-holidays-video",
-      "ts": 1796748533000,
-      "snippet": "Gene Seroka, Executive Director at the Port of Los Angeles, discusses the historic second half of 2026 for the Port of LA, his view on the resilient consumer, and tariff costs. (Source: Bloomberg)",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "11:46 AM",
-      "title": "Bloomberg — Forecast Errors Throw European Power Markets Into Turmoil",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/forecast-errors-throw-european-power-markets-into-turmoil",
-      "ts": 1796748367000,
-      "snippet": "European electricity prices surged to as much as €15,000 a megawatt-hour on Monday as forecasting errors left traders scrambling to secure power in a market already strained by freezing temperatures and a prolonged…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
