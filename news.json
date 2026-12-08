@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 8, 2026, 5:38 PM ET",
+  "generated_at": "Dec 8, 2026, 5:42 PM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796769510237,
+  "updated_ts": 1796769720656,
   "articles": [
+    {
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "snippet": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108069758-1733118336505-2024-12-02T050134Z_2373890_RC2VCZ9ITXAP_RTRMADP_3_USA-CHINA-CHIPS.JPG?v=1733118398&w=1920&h=1080",
+      "time": "Dec 8, 5:38 PM",
+      "coverage": 5,
+      "ts": 1796769525000
+    },
     {
       "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
       "source": "MarketWatch",
@@ -22,16 +32,6 @@
       "time": "Dec 8, 5:12 PM",
       "coverage": 5,
       "ts": 1796767971000
-    },
-    {
-      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-      "snippet": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108069758-1733118336505-2024-12-02T050134Z_2373890_RC2VCZ9ITXAP_RTRMADP_3_USA-CHINA-CHIPS.JPG?v=1733118398&w=1920&h=1080",
-      "time": "Dec 8, 4:54 PM",
-      "coverage": 5,
-      "ts": 1796766890000
     },
     {
       "title": "U.S. prosecutors accuse Chinese executive of working with Megaspeed to divert Nvidia chips to China",
@@ -207,6 +207,14 @@
   ],
   "ticker": [
     {
+      "time": "5:40 PM",
+      "title": "CNBC — Lululemon says it will exit footwear category, reports declining sales",
+      "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+      "ts": 1796769647000,
+      "snippet": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566360-1796737791599-gettyimages-2250750247-251210_fashionval_159.jpeg?v=1796737811&w=1920&h=1080"
+    },
+    {
       "time": "5:30 PM",
       "title": "Investing.com — Brookdale Senior Living stock falls after November occupancy disappoints",
       "url": "https://www.investing.com/news/stock-market-news/brookdale-senior-living-stock-falls-after-november-occupancy-disappoints-5074928",
@@ -290,13 +298,6 @@
       "ts": 1796767770000,
       "snippet": "Airline charts aggressive growth strategy after enduring losses from higher fuel prices, reduced travel to U.S.",
       "image": "https://www.theglobeandmail.com/resizer/v2/IVBUHEAFDBDR3IKA7HEI7J6N3I.JPG?auth=d98308312d5cba66edf889a9b51af0aa59a1dea4e760e316ba1ce8934d7c6641&smart=true&width=6980&height=4656"
-    },
-    {
-      "time": "5:06 PM",
-      "title": "Investing.com — US soldier bet on Maduro’s ouster while on ship bound for Venezuela, prosecutor says",
-      "url": "https://www.investing.com/news/stock-market-news/us-soldier-bet-on-maduros-ouster-while-on-ship-bound-for-venezuela-prosecutor-says-5074869",
-      "ts": 1796767583000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB71W4_L.jpg"
     }
   ]
 }
