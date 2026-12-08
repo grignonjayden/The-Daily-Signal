@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 11:03 PM ET",
+  "generated_at": "Dec 7, 2026, 11:06 PM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796702610615,
+  "updated_ts": 1796702811837,
   "articles": [
     {
       "title": "SpaceX and Tesla terminate merger talks after valuation clash",
@@ -114,6 +114,17 @@
       "ts": 1796689620000
     },
     {
+      "title": "Lula’s Spending Curbs, Bank and Tech Taxes Disappoint Investors",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/lula-plans-tighter-spending-caps-as-brazil-debt-rises",
+      "snippet": "President Luiz Inácio Lula da Silva’s government proposed tighter limits on spending growth and higher taxes on banks and big tech companies in a fiscal package that left investors skeptical about its ability to rein…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 7, 10:22 AM",
+      "coverage": 4,
+      "ts": 1796656959000
+    },
+    {
       "title": "China Copper Imports Jumped in November as Arbitrage Window Open",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-copper-imports-jumped-in-november-as-arbitrage-window-open",
@@ -123,17 +134,6 @@
       "time": "Dec 7, 10:38 PM",
       "coverage": 2,
       "ts": 1796701095000
-    },
-    {
-      "title": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-rebuilds-oil-stocks-as-imports-jump-above-pre-war-levels",
-      "snippet": "Chinese crude oil imports topped 50 million tons in November, climbing above pre-war levels as refiners resumed stockpiling and more cargoes arrived from outside the Middle East.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 7, 9:52 PM",
-      "coverage": 2,
-      "ts": 1796698328000
     },
     {
       "title": "Accenture fires top exec over undisclosed relationship with employee",
@@ -238,6 +238,14 @@
   ],
   "ticker": [
     {
+      "time": "11:04 PM",
+      "title": "CNBC — Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
+      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+      "ts": 1796702647000,
+      "snippet": "The major averages fell on Monday as Nvidia and Tesla sold off sharply.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108565658-1796657201311-gettyimages-2308164610-AFP_D9QY3Y9.jpeg?v=1796657236&w=1920&h=1080"
+    },
+    {
       "time": "11:02 PM",
       "title": "CNBC — Australia charges man who allegedly hired private investigator to spy for China",
       "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
@@ -270,14 +278,6 @@
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB61XF_L.jpg"
     },
     {
-      "time": "10:36 PM",
-      "title": "CNBC — Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
-      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-      "ts": 1796700976000,
-      "snippet": "The major averages fell on Monday as Nvidia and Tesla sold off sharply.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108565658-1796657201311-gettyimages-2308164610-AFP_D9QY3Y9.jpeg?v=1796657236&w=1920&h=1080"
-    },
-    {
       "time": "10:33 PM",
       "title": "CNBC — China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
       "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
@@ -307,11 +307,11 @@
       "image": "https://content-media.investing.com/news/moved_LYNXMPEM8O0Y3_L.jpg"
     },
     {
-      "time": "9:42 PM",
-      "title": "Bloomberg — Albemarle Takes $2.6 Billion Hit After Australia Plant Shutdown",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/albemarle-takes-2-6-billion-hit-after-australia-plant-shutdown",
-      "ts": 1796697754000,
-      "snippet": "Albemarle Corp. will take a charge of up to $2.6 billion after opting not to restart its idled lithium processing plant at Kemerton in Western Australia due to weakness in global prices.",
+      "time": "9:52 PM",
+      "title": "Bloomberg — China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-rebuilds-oil-stocks-as-imports-jump-above-pre-war-levels",
+      "ts": 1796698328000,
+      "snippet": "Chinese crude oil imports topped 50 million tons in November, climbing above pre-war levels as refiners resumed stockpiling and more cargoes arrived from outside the Middle East.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     },
