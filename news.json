@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 8, 2026, 4:17 PM ET",
+  "generated_at": "Dec 8, 2026, 4:20 PM ET",
   "date_key": "2026-12-08",
-  "updated_ts": 1796764645241,
+  "updated_ts": 1796764843698,
   "articles": [
     {
       "title": "Wall Street closes higher as tech stocks rebound ahead of key Fed rate decision",
@@ -209,12 +209,44 @@
   ],
   "ticker": [
     {
+      "time": "4:19 PM",
+      "title": "CNBC — Citigroup drops on report regulators to keep consent order in place for longer",
+      "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796764794000,
+      "snippet": "Follow along as CNBC covers the biggest stock moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108418808-1792143417316-gettyimages-2299307716-CITI_EARNS.jpeg?v=1792165332&w=1920&h=1080"
+    },
+    {
+      "time": "4:17 PM",
+      "title": "CNBC — Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+      "ts": 1796764630000,
+      "snippet": "S&P is reviewing Nvidia’s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108565063-1796422733490-gettyimages-2307622710-nvidia_banking_TW_028_120326.jpeg?v=1796422803&w=1920&h=1080"
+    },
+    {
       "time": "4:16 PM",
       "title": "CNBC — Dow gains 300 points to end three-day slide, aided by tech sector: Live updates",
       "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
       "ts": 1796764599000,
       "snippet": "U.S. stocks rose on Tuesday as the major averages tried to recover some of their recent losses.",
       "image": "https://image.cnbcfm.com/api/v1/image/108566618-1796755443162-108566618-1796755386392-gettyimages-2308330154-NUBANK_NYSE.jpg?v=1796755453&w=1920&h=1080"
+    },
+    {
+      "time": "4:16 PM",
+      "title": "Globe and Mail — Lululemon cuts annual revenue forecast, plans to exit footwear business",
+      "url": "https://www.theglobeandmail.com/business/article-lululemon-cuts-annual-revenue-forecast-to-exit-footwear-business/",
+      "ts": 1796764571000,
+      "snippet": "Decision highlights long road ahead for new CEO Heidi O’Neill as she works to revive U.S. sales",
+      "image": "https://www.theglobeandmail.com/resizer/v2/KJXAWOMVLBGYHF7LAFZTKX4BAM.JPG?auth=be638c97b41f92f3ce5e561fc67b4b2c5504bcc20ac72cb2cdce06d83e489c31&smart=true&width=4000&height=2661"
+    },
+    {
+      "time": "4:15 PM",
+      "title": "MarketWatch — My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+      "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "ts": 1796764500000,
+      "snippet": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+      "image": "https://images.mktw.net/im-80217461"
     },
     {
       "time": "4:12 PM",
@@ -271,41 +303,6 @@
       "url": "https://www.investing.com/news/stock-market-news/clickhouse-in-talks-for-25b-valuation-in-goldmanled-round--bloomberg-93CH-5074571",
       "ts": 1796763424000,
       "image": "https://content-media.investing.com/news/LYNXNPEC0D0AP_M.jpg"
-    },
-    {
-      "time": "3:54 PM",
-      "title": "CNBC — Battered in the AI sell-off: The data center buildout is only half the story for this stock",
-      "url": "https://www.cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html",
-      "ts": 1796763296000,
-      "snippet": "The company is benefiting from AI data center and defense demand, while debt, acquisitions and customer delays weigh on the stock.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108559533-1795630866279-gettyimages-2203991551-TFSPI_11032025-5432.jpeg?v=1795630891&w=1920&h=1080"
-    },
-    {
-      "time": "3:54 PM",
-      "title": "Bloomberg — Tina Brown on Selling Her Substack Newsletter",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-08/tina-brown-on-selling-her-substack-newsletter-video-mxf6gi8d",
-      "ts": 1796763266000,
-      "snippet": "Tina Brown speaks to Bloomberg’s Mishal Husain at a special Women, Money & Power opening night cocktail reception at Tate Modern. (Source: Bloomberg)",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "3:53 PM",
-      "title": "WSJ Markets — Crude Oil Snaps 3-Day Losing Streak",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc?mod=rss_markets_main",
-      "ts": 1796763180000,
-      "snippet": "Crude oil futures settled higher, breaking a three-day losing streak.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "3:52 PM",
-      "title": "WSJ Markets — Trend Colder Lifts Natural Gas",
-      "url": "https://www.wsj.com/finance/commodities-futures/natural-gas-bounces-on-short-covering-6e38c77d?mod=rss_markets_main",
-      "ts": 1796763120000,
-      "snippet": "A change in the weather forecast towards a colder outlook provided a lift to natural gas futures throughout the day, with the contract finishing up 3.7% to $3.607 per mmBtu.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
