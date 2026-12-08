@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 11:06 PM ET",
+  "generated_at": "Dec 7, 2026, 11:10 PM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796702811837,
+  "updated_ts": 1796703012214,
   "articles": [
     {
       "title": "SpaceX and Tesla terminate merger talks after valuation clash",
@@ -238,6 +238,14 @@
   ],
   "ticker": [
     {
+      "time": "11:08 PM",
+      "title": "CNBC — Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+      "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+      "ts": 1796702915000,
+      "snippet": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561980-1796167903855-gettyimages-2305957853-AUSTRALIA_ECONOMY.jpeg?v=1796168081&w=1920&h=1080"
+    },
+    {
       "time": "11:04 PM",
       "title": "CNBC — Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
       "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
@@ -255,20 +263,12 @@
     },
     {
       "time": "10:41 PM",
-      "title": "Bloomberg — Japan 30-Year Bond Sale Sees Firmer Demand Than 12-Month Average",
+      "title": "Bloomberg — Japan 30-Year Bond Sale Draws Firm Demand as Markets Stabilize",
       "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-30-year-bond-sale-sees-firmer-demand-than-12-month-average-mxe5josa",
       "ts": 1796701269000,
-      "snippet": "Japan’s 30-year government bond auction drew stronger demand than its 12-month average as elevated yields attracted investors.",
+      "snippet": "Japan’s 30-year government bond auction drew solid demand on Tuesday as investors shrugged off concerns about potential increases in government debt.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "10:39 PM",
-      "title": "CNBC — Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-      "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
-      "ts": 1796701150000,
-      "snippet": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561980-1796167903855-gettyimages-2305957853-AUSTRALIA_ECONOMY.jpeg?v=1796168081&w=1920&h=1080"
     },
     {
       "time": "10:36 PM",
