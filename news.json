@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 7, 2026, 10:39 PM ET",
+  "generated_at": "Dec 7, 2026, 10:43 PM ET",
   "date_key": "2026-12-07",
-  "updated_ts": 1796701170360,
+  "updated_ts": 1796701388948,
   "articles": [
     {
       "title": "SpaceX and Tesla terminate merger talks after valuation clash",
@@ -104,17 +104,6 @@
       "ts": 1796689620000
     },
     {
-      "title": "Lula’s Spending Curbs, Bank and Tech Taxes Disappoint Investors",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/lula-plans-tighter-spending-caps-as-brazil-debt-rises",
-      "snippet": "President Luiz Inácio Lula da Silva’s government proposed tighter limits on spending growth and higher taxes on banks and big tech companies in a fiscal package that left investors skeptical about its ability to rein…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 7, 10:22 AM",
-      "coverage": 4,
-      "ts": 1796656959000
-    },
-    {
       "title": "Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/some-nvidia-directors-want-more-time-to-submit-delayed-10q-semafor-reports-5072374",
@@ -122,6 +111,17 @@
       "image": "https://content-media.investing.com/news/moved_LYNXMPEM4Q092_L.jpg",
       "time": "Dec 7, 9:57 PM",
       "ts": 1796698665000
+    },
+    {
+      "title": "China Copper Imports Jumped in November as Arbitrage Window Open",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-copper-imports-jumped-in-november-as-arbitrage-window-open",
+      "snippet": "Chinese copper imports rose to the highest in almost two years last month as a domestic supply squeeze led to a surge in local prices, opening a window for traders to bring in metal for profits.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 7, 10:38 PM",
+      "coverage": 2,
+      "ts": 1796701095000
     },
     {
       "title": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
@@ -237,6 +237,14 @@
   ],
   "ticker": [
     {
+      "time": "10:39 PM",
+      "title": "CNBC — Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+      "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+      "ts": 1796701150000,
+      "snippet": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561980-1796167903855-gettyimages-2305957853-AUSTRALIA_ECONOMY.jpeg?v=1796168081&w=1920&h=1080"
+    },
+    {
       "time": "10:36 PM",
       "title": "CNBC — Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
       "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
@@ -323,15 +331,6 @@
       "ts": 1796697060000,
       "snippet": "Outstanding margin trading loans hit a record 1.59 trillion rupees ($17.1 billion) last week.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "9:25 PM",
-      "title": "WSJ Markets — Gold Falls as Investors Await Fed Policy Signals",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-await-fed-policy-signals-9c6d9877?mod=rss_markets_main",
-      "ts": 1796696700000,
-      "snippet": "Gold has found support from weaker-than-expected U.S. nonfarm payrolls data, which has eased expectations for interest-rate hikes next year and weighed on the dollar, said Everbright Futures.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     }
   ]
