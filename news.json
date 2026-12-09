@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 9, 2026, 4:29 PM ET",
+  "generated_at": "Dec 9, 2026, 4:32 PM ET",
   "date_key": "2026-12-09",
-  "updated_ts": 1796851768013,
+  "updated_ts": 1796851968635,
   "articles": [
+    {
+      "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+      "snippet": "Traders awaited the Federal Reserve's final interest rate decision of the year later in the session.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108316787-1780584405108-gettyimages-2279812242-mms18712_aqiscxbg.jpeg?v=1780584477&w=1920&h=1080",
+      "time": "Dec 9, 4:31 PM",
+      "coverage": 6,
+      "ts": 1796851890000
+    },
     {
       "title": "U.S. Stocks Little Changed After Fed Hikes Rates, Hints at More Increases",
       "source": "WSJ Markets",
@@ -32,16 +42,6 @@
       "time": "Dec 9, 4:20 PM",
       "coverage": 6,
       "ts": 1796851200000
-    },
-    {
-      "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-      "snippet": "Traders awaited the Federal Reserve's final interest rate decision of the year later in the session.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108316787-1780584405108-gettyimages-2279812242-mms18712_aqiscxbg.jpeg?v=1780584477&w=1920&h=1080",
-      "time": "Dec 9, 4:19 PM",
-      "coverage": 6,
-      "ts": 1796851197000
     },
     {
       "title": "U.S. stocks end flat after choppy trading as Fed projects two rate hikes next year",
@@ -237,10 +237,10 @@
   ],
   "ticker": [
     {
-      "time": "4:28 PM",
+      "time": "4:31 PM",
       "title": "CNBC — Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
       "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "ts": 1796851734000,
+      "ts": 1796851865000,
       "snippet": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
       "image": "https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&w=1920&h=1080"
     },
@@ -319,11 +319,12 @@
     },
     {
       "time": "4:06 PM",
-      "title": "MarketWatch — Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-      "url": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
-      "ts": 1796850360000,
-      "snippet": "Petco’s stock is sinking after the company acknowledged that animal owners “skipped nonessential tests” and “stretched the time between visits” to the vet.",
-      "image": "https://images.mktw.net/im-29058987"
+      "title": "Bloomberg — Barrick’s (B) Mining Empire Faces Reckoning After Hostage Crisis",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/barrick-s-b-mining-empire-faces-reckoning-after-hostage-crisis",
+      "ts": 1796850366000,
+      "snippet": "A deadly hostage crisis at Pakistan’s marquee copper-and-gold project threatens to put an end to decades of bold bets from Barrick Mining Corp. in some of the world’s riskiest jurisdictions.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     }
   ]
 }
