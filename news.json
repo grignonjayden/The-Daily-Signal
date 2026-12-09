@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 9, 2026, 12:27 PM ET",
+  "generated_at": "Dec 9, 2026, 12:30 PM ET",
   "date_key": "2026-12-09",
-  "updated_ts": 1796837222655,
+  "updated_ts": 1796837421917,
   "articles": [
     {
       "title": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
@@ -85,15 +85,15 @@
       "ts": 1796787798000
     },
     {
-      "title": "Stocks Drift Before Fed Decision as Nvidia Climbs: Markets Wrap",
+      "title": "Fed Expected to Raise Rates, Signal 2027 Hikes",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
-      "snippet": "Wall Street traders gearing up for the Federal Reserve interest-rate decision sent stocks down, with the market also awaiting Nvidia Corp.’s financial statement.",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-expected-to-raise-rates-signal-2027-hikes-video",
+      "snippet": "The Federal Reserve is expected to raise interest rates for the second time this year on Wednesday as pressure builds on the central bank to signal how high rates may need to go to tame persistent inflation. Chairman…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 8, 5:08 PM",
-      "coverage": 5,
-      "ts": 1796767726000
+      "time": "Dec 9, 12:20 PM",
+      "coverage": 3,
+      "ts": 1796836809000
     },
     {
       "title": "Bank of Canada raises benchmark interest rate to 2.75% in second consecutive hike",
@@ -115,13 +115,14 @@
       "ts": 1796836150000
     },
     {
-      "title": "Oracle’s stock sentiment is ‘near max negative.’ But that could be a good thing for the bulls, analysts say.",
+      "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/oracles-stock-sentiment-is-near-max-negative-but-that-could-be-a-good-thing-for-the-bulls-analysts-say-678659eb?mod=mw_rss_topstories",
-      "snippet": "One analyst argues that Oracle’s stock has been “overly punished” and that investors overlook its business units beyond data centers.",
-      "image": "https://images.mktw.net/im-48727439",
-      "time": "Dec 9, 12:23 PM",
-      "ts": 1796836980000
+      "url": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
+      "snippet": "The consumer-price index could decline due to cheaper oil, but the problems go deeper than that.",
+      "image": "https://images.mktw.net/im-90160076",
+      "time": "Dec 9, 11:58 AM",
+      "coverage": 2,
+      "ts": 1796835480000
     },
     {
       "title": "Inside the $10B funding round for Jeff Bezos’ Blue Origin – and the big names backing it",
@@ -225,12 +226,44 @@
   ],
   "ticker": [
     {
+      "time": "12:25 PM",
+      "title": "WSJ Markets — Financial Services Roundup: Market Talk",
+      "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-3e6a4ae0?mod=rss_markets_main",
+      "ts": 1796837100000,
+      "snippet": "Find insight on Apollo’s leadership reshuffle, Bitcoin ETFs and more in the latest Market Talks covering Financial Services.",
+      "image": "https://images.wsj.net/im-49803959"
+    },
+    {
+      "time": "12:25 PM",
+      "title": "WSJ Markets — Tech, Media & Telecom Roundup: Market Talk",
+      "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-168191db?mod=rss_markets_main",
+      "ts": 1796837100000,
+      "snippet": "Find insight on Dutch chip-equipment makers, NAND, Nvidia and more in the latest Market Talks covering Technology, Media and Telecom.",
+      "image": "https://images.wsj.net/im-84254232"
+    },
+    {
+      "time": "12:25 PM",
+      "title": "WSJ Markets — Energy & Utilities Roundup: Market Talk",
+      "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-c640c8db?mod=rss_markets_main",
+      "ts": 1796837100000,
+      "snippet": "Find insight on National Grid, Drax, Santos and more in the latest Market Talks covering Energy and Utilities.",
+      "image": "https://images.wsj.net/im-11194813"
+    },
+    {
       "time": "12:24 PM",
       "title": "CNBC — Some students still can’t apply for college financial aid after a cybersecurity incident",
       "url": "https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html",
       "ts": 1796837055000,
       "snippet": "The College Board's CSS Profile is still down after a cyberattack, leaving some students who need college grants and scholarships unsure what college will cost.",
       "image": "https://image.cnbcfm.com/api/v1/image/108232119-1764112994142-gettyimages-2209860667-AFP_42FT68T.jpeg?v=1796827746&w=1920&h=1080"
+    },
+    {
+      "time": "12:23 PM",
+      "title": "MarketWatch — Oracle’s stock sentiment is ‘near max negative.’ But that could be a good thing for the bulls, analysts say.",
+      "url": "https://www.marketwatch.com/story/oracles-stock-sentiment-is-near-max-negative-but-that-could-be-a-good-thing-for-the-bulls-analysts-say-678659eb?mod=mw_rss_topstories",
+      "ts": 1796836980000,
+      "snippet": "One analyst argues that Oracle’s stock has been “overly punished” and that investors overlook its business units beyond data centers.",
+      "image": "https://images.mktw.net/im-48727439"
     },
     {
       "time": "12:22 PM",
@@ -284,34 +317,6 @@
       "url": "https://www.investing.com/news/stock-market-news/why-is-nurix-therapeutics-stock-surging-today-93CH-5077036",
       "ts": 1796836152000,
       "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
-    },
-    {
-      "time": "12:08 PM",
-      "title": "Investing.com — Spain stocks higher at close of trade; IBEX 35 up 0.55%",
-      "url": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-055-5077034",
-      "ts": 1796836125000,
-      "image": "https://content-media.investing.com/news/LYNXNPEB650DJ_M.jpg"
-    },
-    {
-      "time": "12:08 PM",
-      "title": "Investing.com — Portugal stocks higher at close of trade; PSI up 0.09%",
-      "url": "https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-009-5077033",
-      "ts": 1796836100000,
-      "image": "https://content-media.investing.com/news/Portugal_800x533_L_1629200884.jpg"
-    },
-    {
-      "time": "12:07 PM",
-      "title": "Investing.com — Netherlands stocks lower at close of trade; AEX down 0.08%",
-      "url": "https://www.investing.com/news/stock-market-news/netherlands-stocks-lower-at-close-of-trade-aex-down-008-5077032",
-      "ts": 1796836070000,
-      "image": "https://content-media.investing.com/news/LYNXMPEM3G1AZ_1200_L.jpg"
-    },
-    {
-      "time": "12:07 PM",
-      "title": "Investing.com — Italy stocks higher at close of trade; Investing.com Italy 40 up 1.31%",
-      "url": "https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-131-5077031",
-      "ts": 1796836044000,
-      "image": "https://content-media.investing.com/news/LYNXNPEB880ZD_M.jpg"
     }
   ]
 }
