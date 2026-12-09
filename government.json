@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 9, 2026, 3:36 AM ET",
+  "generated_at": "Dec 9, 2026, 4:07 AM ET",
   "date_key": "2026-12-09",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -136,18 +136,6 @@
       "group": "policy"
     },
     {
-      "title": "Canada Revenue Agency moves to reduce common tax irritants for small businesses",
-      "url": "https://www.cbc.ca/news/politics/cra-tax-measures-plan-9.7451416?cmp=rss",
-      "image": "https://i.cbc.ca/ais/12102564-2d35-40c6-a020-6c921a961039,1796673287421/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C154%2C2864%2C1611%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Dec 7",
-      "date": "2026-12-07T20:19:11.000Z",
-      "group": "policy"
-    },
-    {
       "title": "Energy Drove Inflation Higher in 2026, but Demand Pressure Persists",
       "url": "https://cdhowe.org/publication/energy-drove-inflation-higher-in-2026-but-demand-pressure-persists/",
       "image": "https://cdhowe.org/wp-content/uploads/2026/12/GI_figure_1207-1-150x150.jpeg",
@@ -157,6 +145,18 @@
       "sector": "Monetary",
       "time": "Dec 7",
       "date": "2026-12-07T11:00:57.000Z",
+      "group": "policy"
+    },
+    {
+      "title": "All signs point to Bank of Canada raising interest rates this week",
+      "url": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss",
+      "image": "https://i.cbc.ca/ais/c3aa0428-0bc7-44b0-a52d-2447768c4c0a,1796428875052/full/max/0/default.jpg?im=Crop%2Crect%3D%28764%2C579%2C7166%2C4030%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 7",
+      "date": "2026-12-07T09:00:00.000Z",
       "group": "policy"
     }
   ],
@@ -196,6 +196,11 @@
   ],
   "feed_status": [
     {
+      "source": "Bank of Canada",
+      "fetched": 20,
+      "kept": 3
+    },
+    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
@@ -206,19 +211,14 @@
       "kept": 3
     },
     {
-      "source": "Bank of Canada",
-      "fetched": 20,
-      "kept": 3
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
     },
     {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
     },
     {
       "source": "Canada Media Fund",
