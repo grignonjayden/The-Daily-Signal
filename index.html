@@ -205,6 +205,25 @@
   @keyframes ping { 0% { transform: scale(0.6); opacity: 0.7; } 100% { transform: scale(2); opacity: 0; } }
   .why-top { font-family: 'Manrope', sans-serif; font-size: 13px; font-weight: 700; background: var(--surface); color: var(--ink-soft); border: 1px solid var(--line); padding: 7px 13px; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: var(--shadow-sm); transition: all .16s var(--ease); -webkit-tap-highlight-color: transparent; }
   .why-top svg { width: 14px; height: 14px; }
+  /* Profile button + page (Dec 9, desktop): round initials button beside Why TDS; details saved in this browser only */
+  .profile-top { all: unset; box-sizing: border-box; width: 38px; height: 38px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-family: 'Manrope', sans-serif; font-size: 14px; font-weight: 800; letter-spacing: .02em; color: #fff; background: var(--mint); cursor: pointer; box-shadow: var(--shadow-sm); -webkit-tap-highlight-color: transparent; }
+  .profile-top svg { width: 18px; height: 18px; }
+  .profile-top.active { box-shadow: 0 0 0 3px var(--surface), 0 0 0 5px var(--pink); }
+  .profile-top:focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
+  @media (max-width: 700px) { .profile-top { display: none; } }
+  .pr-head { display: flex; align-items: center; gap: 16px; }
+  .pr-av { width: 64px; height: 64px; border-radius: 50%; flex: none; display: flex; align-items: center; justify-content: center; font-family: 'Manrope', sans-serif; font-size: 24px; font-weight: 800; color: #fff; background: var(--mint); }
+  .pr-av svg { width: 30px; height: 30px; }
+  .pr-name { font-family: 'Manrope', sans-serif; font-size: 22px; font-weight: 800; color: var(--ink); margin: 0; letter-spacing: -.01em; }
+  .pr-sub { font-size: 13px; color: var(--ink-soft); margin: 2px 0 0; }
+  .pr-sec { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); }
+  .pr-sec h3 { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-faint); margin: 0 0 12px; }
+  .pr-colors { display: flex; gap: 8px; }
+  .pr-col { all: unset; width: 26px; height: 26px; border-radius: 50%; cursor: pointer; box-shadow: inset 0 0 0 2px rgba(255,255,255,.35); }
+  .pr-col.on { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--ink); }
+  .pr-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+  .pr-bad input { border-color: var(--pink) !important; }
+
   .why-top:hover:not(.active) { border-color: var(--ink-faint); color: var(--ink); }
   .why-top.active { background: var(--ink); border-color: var(--ink); color: #fff; }
   :root[data-theme="dark"] .why-top.active { color: #14161D; }
@@ -1325,6 +1344,7 @@
         <p class="dateline" id="dateline">Loading today's briefing…</p>
       </div>
       <div class="hero-actions">
+        <button class="profile-top" id="profileTop" type="button" aria-label="Your profile" title="Your profile"></button>
         <button class="why-top" id="whyTop" type="button">Why TDS</button>
         <button class="theme-switch" id="themeSwitch" role="switch" aria-checked="false" aria-label="Night mode" title="Switch day / night mode">
           <span class="ts-track"><span class="ts-stars"><i></i><i></i><i></i><i></i></span><span class="ts-cloud"></span><span class="ts-knob"></span></span>
@@ -5376,6 +5396,141 @@ function renderWhy() {
   build.appendChild(link);
 }
 
+// ---------- Profile (Dec 9, 2026, Jayden: desktop profile button with initials) ----------
+// Personal details live only in this browser (localStorage 'tds-profile'); nothing is sent anywhere.
+const PR_KEY = 'tds-profile';
+const PR_COLORS = ['#1C2E52', '#D9722C', '#4B2E6B', '#0F8B8D', '#5A5D68'];
+function prLoad() { try { return JSON.parse(localStorage.getItem(PR_KEY)) || {}; } catch (e) { return {}; } }
+function prSave(p) { try { localStorage.setItem(PR_KEY, JSON.stringify(p)); return true; } catch (e) { return false; } }
+function prInitials(p) {
+  const f = (p.first || p.preferred || '').trim(), l = (p.last || '').trim();
+  return ((f[0] || '') + (l[0] || '')).toUpperCase();
+}
+const PR_PERSON = 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-4.4 0-8 2.2-8 5v1h16v-1c0-2.8-3.6-5-8-5z';
+function prFillAvatar(node, p) {
+  node.innerHTML = ''; node.style.background = p.color || PR_COLORS[0];
+  const ini = prInitials(p);
+  if (ini) node.textContent = ini; else node.appendChild(svgIcon(PR_PERSON));
+}
+function prRenderButton() {
+  const b = document.getElementById('profileTop'); if (!b) return;
+  const p = prLoad(); prFillAvatar(b, p);
+  const nm = [p.first, p.last].filter(Boolean).join(' ');
+  b.title = nm ? 'Your profile · ' + nm : 'Your profile';
+  b.classList.toggle('active', activeTab === 'profile');
+  b.onclick = () => switchTab(activeTab === 'profile' ? 'markets' : 'profile');
+}
+const PR_PROV = ['', 'Alberta', 'British Columbia', 'Manitoba', 'New Brunswick', 'Newfoundland and Labrador', 'Northwest Territories', 'Nova Scotia', 'Nunavut', 'Ontario', 'Prince Edward Island', 'Quebec', 'Saskatchewan', 'Yukon'];
+const PR_SECTIONS = [
+  ['Personal details', [
+    ['first', 'First name'], ['last', 'Last name'], ['preferred', 'Preferred name', { hint: 'optional' }],
+    ['pronouns', 'Pronouns', { hint: 'optional' }], ['dob', 'Date of birth', { type: 'date' }],
+  ]],
+  ['Contact', [
+    ['email', 'Email', { type: 'email', auto: 'email' }], ['phone', 'Phone', { type: 'tel', auto: 'tel', ph: '(416) 555-0123' }],
+  ]],
+  ['Address', [
+    ['street', 'Street address', { auto: 'address-line1', wide: true }], ['unit', 'Apt / unit', { hint: 'optional', auto: 'address-line2' }],
+    ['city', 'City', { auto: 'address-level2' }], ['province', 'Province / territory', { options: PR_PROV }],
+    ['postal', 'Postal code', { auto: 'postal-code', ph: 'A1A 1A1' }], ['country', 'Country', { auto: 'country-name', def: 'Canada' }],
+  ]],
+  ['Work', [
+    ['employment', 'Employment status', { options: ['', 'Employed full-time', 'Employed part-time', 'Self-employed', 'Student', 'Looking for work', 'Retired', 'Other'] }],
+    ['occupation', 'Occupation / job title'], ['employer', 'Employer', { hint: 'optional' }],
+  ]],
+  ['Investing profile', [
+    ['experience', 'Investing experience', { options: ['', 'New to investing', 'Some experience', 'Experienced'] }],
+    ['risk', 'Comfort with risk', { options: ['', 'Low: protect what I have', 'Medium: some ups and downs', 'High: big swings are OK'] }],
+    ['goal', 'Main goal', { options: ['', 'Retirement', 'Buy a home', 'Emergency fund', 'Education', 'Grow my wealth', 'Steady income'] }],
+    ['horizon', 'Time horizon', { options: ['', 'Under 3 years', '3–10 years', '10+ years'] }],
+    ['accounts', 'Accounts you have', { pills: ['TFSA', 'RRSP', 'FHSA', 'RESP', 'RRIF', 'LIRA', 'Non-registered'] }],
+  ]],
+];
+function renderProfile() {
+  dateline.textContent = 'Your profile · saved on this device only';
+  mainPanel.innerHTML = '';
+  const p = prLoad();
+  const card = widgetShell('w-span-12', 'people', 'var(--mint-soft)', 'var(--mint-deep)', 'Your profile');
+  card.classList.add('pf-add');
+  const head = el('div', { className: 'pr-head' });
+  const av = el('div', { className: 'pr-av' }); prFillAvatar(av, p); head.appendChild(av);
+  const hl = el('div');
+  const nameEl = el('p', { className: 'pr-name', text: [p.preferred || p.first, p.last].filter(Boolean).join(' ') || 'Add your details' });
+  hl.appendChild(nameEl);
+  hl.appendChild(el('p', { className: 'pr-sub', text: p.email || 'Your initials show on the profile button at the top.' }));
+  head.appendChild(hl); card.appendChild(head);
+
+  // Avatar colour
+  const colSec = el('div', { className: 'pr-sec' }); colSec.appendChild(el('h3', { text: 'Avatar colour' }));
+  const cols = el('div', { className: 'pr-colors' });
+  PR_COLORS.forEach(c => { const b = el('button', { className: 'pr-col' + ((p.color || PR_COLORS[0]) === c ? ' on' : '') }); b.type = 'button'; b.style.background = c; b.setAttribute('aria-label', 'Colour ' + c);
+    b.onclick = () => { p.color = c; [...cols.children].forEach(x => x.classList.toggle('on', x === b)); prFillAvatar(av, collect()); }; cols.appendChild(b); });
+  colSec.appendChild(cols); card.appendChild(colSec);
+
+  const inputs = {}, pillSel = new Set(p.accounts || []);
+  PR_SECTIONS.forEach(([title, fields]) => {
+    const sec = el('div', { className: 'pr-sec' }); sec.appendChild(el('h3', { text: title }));
+    const form = el('div', { className: 'pf-form' });
+    fields.forEach(([k, label, o = {}]) => {
+      const f = el('label', { className: 'pf-field' + (o.wide || o.pills ? ' pf-field-wide' : '') });
+      const lab = el('span', { text: label }); if (o.hint) lab.appendChild(el('small', { text: ' · ' + o.hint })); f.appendChild(lab);
+      if (o.pills) {
+        const wrap = el('div', { className: 'pf-acct-pills' });
+        o.pills.forEach(t => { const c = el('span', { className: 'chip' + (pillSel.has(t) ? ' active' : ''), text: t }); c.setAttribute('role', 'button'); c.tabIndex = 0;
+          const tog = () => { pillSel.has(t) ? pillSel.delete(t) : pillSel.add(t); c.classList.toggle('active', pillSel.has(t)); };
+          c.onclick = tog; c.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tog(); } }; wrap.appendChild(c); });
+        f.appendChild(wrap);
+      } else if (o.options) {
+        const sel = el('select'); o.options.forEach(v => { const op = el('option', { text: v || 'Choose…' }); op.value = v; sel.appendChild(op); });
+        sel.value = p[k] || ''; inputs[k] = sel; f.appendChild(sel);
+      } else {
+        const inp = el('input'); inp.type = o.type || 'text'; if (o.auto) inp.autocomplete = o.auto; if (o.ph) inp.placeholder = o.ph;
+        inp.value = p[k] != null ? p[k] : (o.def || ''); inputs[k] = inp; f.appendChild(inp);
+        if (k === 'first' || k === 'last' || k === 'preferred') inp.oninput = () => prFillAvatar(av, collect());
+      }
+      form.appendChild(f);
+    });
+    sec.appendChild(form); card.appendChild(sec);
+  });
+
+  function collect() {
+    const out = { color: p.color || PR_COLORS[0] };
+    Object.keys(inputs).forEach(k => { out[k] = inputs[k].value.trim(); });
+    out.accounts = [...pillSel];
+    return out;
+  }
+  const msg = el('p', { className: 'pf-msg' });
+  const actions = el('div', { className: 'pr-actions' });
+  const save = el('button', { className: 'gen-btn', text: 'Save changes' }); save.type = 'button';
+  save.onclick = () => {
+    const d = collect(), bad = [];
+    if (d.postal) { const pc = d.postal.toUpperCase().replace(/\s+/g, ''); if ((d.country || 'Canada').toLowerCase() === 'canada' && !/^[A-CEGHJ-NPR-TVXY]\d[A-CEGHJ-NPR-TV-Z]\d[A-CEGHJ-NPR-TV-Z]\d$/.test(pc)) bad.push('postal'); else if (/^[A-Z]\d[A-Z]\d[A-Z]\d$/.test(pc)) d.postal = pc.slice(0, 3) + ' ' + pc.slice(3); }
+    if (d.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) bad.push('email');
+    if (d.phone && d.phone.replace(/\D/g, '').length < 10) bad.push('phone');
+    Object.values(inputs).forEach(i => i.parentNode.classList.remove('pr-bad'));
+    if (bad.length) { bad.forEach(k => inputs[k].parentNode.classList.add('pr-bad')); msg.textContent = 'Please check: ' + bad.map(k => ({ postal: 'postal code (like A1A 1A1)', email: 'email', phone: 'phone number (10 digits)' })[k]).join(', ') + '.'; return; }
+    { const dg = d.phone.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, ''); if (dg.length === 10) d.phone = '(' + dg.slice(0, 3) + ') ' + dg.slice(3, 6) + '-' + dg.slice(6); }
+    d.updated = Date.now();
+    if (!prSave(d)) { msg.textContent = 'Couldn’t save. Your browser may be blocking storage for this site.'; return; }
+    inputs.postal.value = d.postal || ''; inputs.phone.value = d.phone || '';
+    Object.assign(p, d); prRenderButton();
+    nameEl.textContent = [d.preferred || d.first, d.last].filter(Boolean).join(' ') || 'Add your details';
+    hl.lastChild.textContent = d.email || 'Your initials show on the profile button at the top.';
+    msg.textContent = 'Saved on this device · ' + new Date().toLocaleTimeString('en-CA', { hour: 'numeric', minute: '2-digit' });
+  };
+  let armed = false;
+  const clr = el('button', { className: 'info-btn', text: 'Clear my profile' }); clr.type = 'button';
+  clr.onclick = () => {
+    if (!armed) { armed = true; clr.textContent = 'Tap again to clear'; setTimeout(() => { armed = false; clr.textContent = 'Clear my profile'; }, 4000); return; }
+    try { localStorage.removeItem(PR_KEY); } catch (e) { /* ignore */ }
+    prRenderButton(); renderProfile();
+  };
+  actions.appendChild(save); actions.appendChild(clr); card.appendChild(actions); card.appendChild(msg);
+  if (p.updated) msg.textContent = 'Last saved ' + new Date(p.updated).toLocaleString('en-CA', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  mainPanel.appendChild(card);
+  setPageNotes(el('p', { text: 'Your profile is saved only in this browser on this device. It is never sent to TDS or anyone else, and clearing your browser data erases it. TDS will never ask for your SIN or bank, card or account numbers.' }));
+}
+
 const TAB_CONFIG = {
   markets: { label: 'Markets', icon: 'pulse', color: '#1E9E5A', data: TODAYS_BRIEFING, render: renderBriefing },
   crypto: { label: 'Crypto', icon: 'bitcoin', color: '#F2930F', data: TODAYS_CRYPTO, render: renderCrypto },
@@ -5390,7 +5545,8 @@ const TAB_CONFIG = {
   analysis: { label: 'Analysis', icon: 'shield', color: '#7B4FB8', data: {}, render: renderAnalysis, isStatic: true },
   insights: { hidden: true, label: 'Insights', icon: 'shield', color: '#7B4FB8', data: {}, render: renderInsights, isStatic: true },
   mynews: { hidden: true, label: 'My News', icon: 'newspaper', color: '#2F63D6', data: {}, render: renderMyNews, isStatic: true },
-  why: { label: 'Why TDS', icon: 'lightbulb', color: '#0F8B8D', data: {}, render: renderWhy, isStatic: true, inHeader: true } // button beside the title, not in the tab row
+  why: { label: 'Why TDS', icon: 'lightbulb', color: '#0F8B8D', data: {}, render: renderWhy, isStatic: true, inHeader: true }, // button beside the title, not in the tab row
+  profile: { label: 'Profile', icon: 'people', color: '#1C2E52', data: {}, render: renderProfile, isStatic: true, inHeader: true } // initials button beside Why TDS (Dec 9)
 };
 let activeTab = 'markets';
 let generatedToday = false;
@@ -5404,6 +5560,7 @@ function renderTabBar() {
     if (!wt.firstChild || wt.firstChild.nodeType === 3) { const ic = svgIcon(ICONS.lightbulb); ic.style.color = TAB_CONFIG.why.color; wt.prepend(ic); }
     wt.onclick = () => switchTab(activeTab === 'why' ? 'markets' : 'why');
   }
+  prRenderButton();
   Object.keys(TAB_CONFIG).forEach(key => {
     const cfg = TAB_CONFIG[key];
     if (cfg.hidden || cfg.inHeader || (PF_PAGES.includes(key) && key !== 'portfolio')) return;
