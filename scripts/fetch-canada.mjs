@@ -335,7 +335,10 @@ async function readFeed(url) {
   return blocks.map(b => {
     let link = xdecode(xtag(b, ['link']));
     if (!/^https?:/.test(link)) { const m = b.match(/<link[^>]*href="([^"]+)"/i); link = m ? m[1].replace(/&amp;/g, '&') : ''; }
-    const date = new Date(xdecode(xtag(b, ['pubDate', 'published', 'updated', 'dc:date'])));
+    const raw = xdecode(xtag(b, ['pubDate', 'published', 'updated', 'dc:date']));
+    let date = new Date(raw);
+    // Arc feeds (CP24) print UTC clock times labelled "-0400", which puts stories hours in the future: read those as UTC (Dec 9, 2026).
+    if (date - Date.now() > 6e5) { const utc = new Date(raw.replace(/\s*[+-]\d{2}:?\d{2}\s*$/, ' +0000')); date = !isNaN(utc) && utc - Date.now() <= 6e5 ? utc : new Date(); }
     return { title: xdecode(xtag(b, ['title'])), url: link, image: feedImage(b), summary: xdecode(xtag(b, ['description', 'summary', 'content'])).slice(0, 400), date: isNaN(date) ? null : date };
   }).filter(i => i.title && /^https?:/.test(i.url));
 }
