@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 9, 2026, 12:20 PM ET",
+  "generated_at": "Dec 9, 2026, 12:23 PM ET",
   "date_key": "2026-12-09",
-  "updated_ts": 1796836822916,
+  "updated_ts": 1796837023225,
   "articles": [
     {
       "title": "U.S. stocks seesaw as investors await Nvidia filing, Fed rate decision",
@@ -225,6 +225,14 @@
   ],
   "ticker": [
     {
+      "time": "12:22 PM",
+      "title": "CNBC — Southwest Airlines to build largest airport lounge in the U.S. in Denver",
+      "url": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
+      "ts": 1796836965000,
+      "snippet": "Southwest is planning a 70,000-square-foot airport lounge in Denver, which would be the biggest in the Americas.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108222786-1762472070235-gettyimages-2245403072-tdp-l-dia-rjs-7306.jpeg?v=1788365679&w=1920&h=1080"
+    },
+    {
       "time": "12:19 PM",
       "title": "CNBC — Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
       "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
@@ -305,13 +313,6 @@
       "snippet": "Qube Research & Technologies has stopped actively trading under a program that pays contributors for their stock picking ideas and will instead use simulations to monitor ideas after the strategy delivered weaker…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "12:06 PM",
-      "title": "Investing.com — Germany stocks higher at close of trade; DAX up 0.94%",
-      "url": "https://www.investing.com/news/stock-market-news/germany-stocks-higher-at-close-of-trade-dax-up-094-5077029",
-      "ts": 1796835987000,
-      "image": "https://content-media.investing.com/news/moved_LYNXNPEI48092_L.jpg"
     }
   ]
 }
