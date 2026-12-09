@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 9, 2026, 1:04 PM ET",
+  "generated_at": "Dec 9, 2026, 1:38 PM ET",
   "date_key": "2026-12-09",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -16,18 +16,6 @@
       "group": "sector"
     },
     {
-      "title": "Environment minister walking back planned Parks Canada cuts, offers new $40M funding",
-      "url": "https://www.cp24.com/politics/2026/12/08/environment-minister-walking-back-planned-parks-canada-cuts-offers-new-40m-funding/",
-      "image": "https://www.cp24.com/resizer/v2/DV6XBVK4ID7STYCRCJXOB7OIAI.jpg?auth=a3bb41867e8c08e128ec3ce8afcffd693ff99af7d0faeb74b8981d9c49967ced&smart=true&width=1400&height=899",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 8",
-      "date": "2026-12-08T20:43:48.000Z",
-      "group": "sector"
-    },
-    {
       "title": "Hundreds protest Bill C-39 as Assembly of First Nations chiefs gather in Ottawa",
       "url": "https://www.cbc.ca/news/indigenous/bill-c39-first-nations-youth-9.7451287?cmp=rss",
       "image": "https://i.cbc.ca/ais/1ee5684e-72b2-4d02-a449-181d725513ee,1796762009209/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B",
@@ -37,18 +25,6 @@
       "sector": "General",
       "time": "Dec 8",
       "date": "2026-12-08T09:00:00.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Senators grill ministers on environmental, labour concerns in major projects bill",
-      "url": "https://www.cbc.ca/news/politics/billc-39-senate-committee-9.7451911?cmp=rss",
-      "image": "https://i.cbc.ca/ais/9eb07d20-9da5-4b12-9d36-28d6a1e77b8a,1796690077535/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C116%2C3608%2C2029%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Defence",
-      "time": "Dec 7",
-      "date": "2026-12-08T01:02:35.000Z",
       "group": "sector"
     },
     {
@@ -201,6 +177,16 @@
       "kept": 3
     },
     {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 3
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
+    },
+    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
@@ -211,24 +197,14 @@
       "kept": 0
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
+      "source": "ISED",
+      "fetched": 20,
       "kept": 4
     },
     {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 1
-    },
-    {
-      "source": "ISED",
-      "fetched": 20,
-      "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
     },
     {
       "source": "C.D. Howe Institute",
