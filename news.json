@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 9, 2026, 4:24 AM ET",
+  "generated_at": "Dec 9, 2026, 4:27 AM ET",
   "date_key": "2026-12-09",
-  "updated_ts": 1796808249051,
+  "updated_ts": 1796808460726,
   "articles": [
     {
       "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
@@ -45,17 +45,6 @@
       "ts": 1796786534000
     },
     {
-      "title": "Houthi Strike Hits Kingdom Tower in Riyadh, Eisenkot Faces Knesset Vote",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-09/horizons-middle-east-africa-12-9-2026-video",
-      "snippet": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 9, 2:32 AM",
-      "coverage": 2,
-      "ts": 1796801562000
-    },
-    {
       "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6?mod=rss_markets_main",
@@ -64,6 +53,17 @@
       "time": "Dec 8, 8:00 PM",
       "coverage": 4,
       "ts": 1796778000000
+    },
+    {
+      "title": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/yen-weakens-as-fed-decision-looms-raising-intervention-risk",
+      "snippet": "The yen weakened against the dollar ahead of the Federal Reserve’s policy decision, nearing levels that have put traders on alert for possible intervention by Japanese authorities.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 9, 3:07 AM",
+      "coverage": 3,
+      "ts": 1796803622000
     },
     {
       "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
@@ -205,12 +205,37 @@
   ],
   "ticker": [
     {
+      "time": "4:24 AM",
+      "title": "Bloomberg — Thakoor: Inflation Leaves Limited Scope for Rates Cuts (Video)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/thakoor-inflation-leaves-limited-scope-for-rates-cuts-video",
+      "ts": 1796808277000,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "4:23 AM",
+      "title": "Bloomberg — Sprake: Markets Should Expect Fed to Stay Tight Longer (Video)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/sprake-markets-should-expect-fed-to-stay-tight-longer-video",
+      "ts": 1796808182000,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "4:19 AM",
       "title": "MarketWatch — Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
       "url": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
       "ts": 1796807940000,
       "snippet": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views.",
       "image": "https://images.mktw.net/im-79975926"
+    },
+    {
+      "time": "4:17 AM",
+      "title": "Bloomberg — NBIM's Norberg Concerned About Weaker Shareholder Rights",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/nbim-s-norberg-concerned-about-weaker-shareholder-rights-video",
+      "ts": 1796807862000,
+      "snippet": "Malin Norberg, CIO of Market Strategies at Norges Bank Investment Management, says weakening shareholder rights is a global phenomenon. Norberg speaks to Anna Edwards and Tom Mackenzie on \"The Opening Trade\" in the…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "4:12 AM",
@@ -269,31 +294,6 @@
       "url": "https://www.investing.com/news/stock-market-news/volkswagen-gains-after-carmaker-books-35-billion-euros-in-job-cut-costs-5075664",
       "ts": 1796807003000,
       "image": "https://content-media.investing.com/news/LYNXMPEE7024E_M.jpg"
-    },
-    {
-      "time": "4:00 AM",
-      "title": "Investing.com — Why is Thyssenkrupp stock climbing today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-thyssenkrupp-stock-climbing-today-93CH-5075633",
-      "ts": 1796806827000,
-      "image": "https://content-media.investing.com/news/LYNXNPEB6U08A_M.jpg"
-    },
-    {
-      "time": "4:00 AM",
-      "title": "Bloomberg — What to Expect From the Next Congress on Nvidia, Iran, Tariffs and More",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/what-to-expect-from-the-next-congress-on-nvidia-iran-tariffs-and-more",
-      "ts": 1796806807000,
-      "snippet": "Jake Sherman on how to think about DC for the next two years.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "3:57 AM",
-      "title": "Bloomberg — Efron: Eisenkot’s Coalition Makeup Unchartered Territory",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-09/efron-eisenkot-s-coalition-makeup-unchartered-territory-video",
-      "ts": 1796806637000,
-      "snippet": "Israel’s opposition leader Gadi Eisenkot is pushing to replace Benjamin Netanyahu as prime minister with a coalition that needs to be approved via a vote in parliament. The new government would aim to change the…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
