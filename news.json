@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 9, 2026, 9:23 AM ET",
+  "generated_at": "Dec 9, 2026, 9:26 AM ET",
   "date_key": "2026-12-09",
-  "updated_ts": 1796826206697,
+  "updated_ts": 1796826404873,
   "articles": [
     {
       "title": "Trump Reportedly Demands Rate Cut Ahead of Fed Decision",
@@ -13,17 +13,6 @@
       "time": "Dec 9, 7:36 AM",
       "coverage": 6,
       "ts": 1796819784000
-    },
-    {
-      "title": "Stocks Fall Ahead of Fed Decision as Trump Demands Rate Cut",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-brief-12-09-2026-video",
-      "snippet": "US equity futures fall ahead of the Federal Reserve's final rate decision of 2026, with policymakers widely expected to raise rates. President Trump has reportedly written directly to Fed governors, urging them to…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 9, 7:19 AM",
-      "coverage": 6,
-      "ts": 1796818752000
     },
     {
       "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
@@ -86,6 +75,27 @@
       "ts": 1796795760000
     },
     {
+      "title": "What to Expect From the Fed’s Rate Decision",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/what-to-expect-from-the-fed-s-rate-decision-video",
+      "snippet": "The Federal Reserve is expected to raise interest rates for the second time this year on Wednesday afternoon, as President Donald Trump has reportedly emailed the Board of Governors demanding that they lower interest…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 9, 9:01 AM",
+      "coverage": 4,
+      "ts": 1796824917000
+    },
+    {
+      "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
+      "snippet": "Petco’s stock is sinking after the company acknowledged that animal owners “skipped nonessential tests” and “stretched the time between visits” to the vet.",
+      "image": "https://images.mktw.net/im-29058987",
+      "time": "Dec 9, 9:23 AM",
+      "coverage": 3,
+      "ts": 1796826180000
+    },
+    {
       "title": "Why is Petco Health and Wellness stock tumbling today?",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/why-is-petco-health-and-wellness-stock-tumbling-today-93CH-5076719",
@@ -94,16 +104,6 @@
       "time": "Dec 9, 9:15 AM",
       "coverage": 3,
       "ts": 1796825715000
-    },
-    {
-      "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
-      "snippet": "Petco’s stock is sinking after the company acknowledged that animal owners “skipped nonessential tests” and “stretched the time between visits” to the vet.",
-      "image": "https://images.mktw.net/im-29058987",
-      "time": "Dec 9, 8:44 AM",
-      "coverage": 3,
-      "ts": 1796823840000
     },
     {
       "title": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting",
@@ -122,7 +122,7 @@
       "snippet": "Most analysts expect a hike, but the bigger question is whether Macklem will offer hints about the direction of monetary policy in 2027",
       "image": "https://www.theglobeandmail.com/resizer/v2/OKH4UC2MYVAYDPLKLEFYV4DND4.JPG?auth=cd138489dd6edcb6c9353866556a58776f483d7c02d83b5ab653f4d6886994fa&smart=true&width=6847&height=4292",
       "time": "Dec 9, 6:34 AM",
-      "coverage": 3,
+      "coverage": 2,
       "ts": 1796816042000
     },
     {
@@ -217,10 +217,18 @@
   ],
   "ticker": [
     {
-      "time": "9:22 AM",
+      "time": "9:25 AM",
+      "title": "CNBC — Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+      "url": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
+      "ts": 1796826353000,
+      "snippet": "AI is accelerating cyberattacks and wealthy households are not prepared for it.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108325187-1782177558504-gettyimages-2233776792-just_super2025-9-56v.jpeg?v=1796237033&w=1920&h=1080"
+    },
+    {
+      "time": "9:24 AM",
       "title": "CNBC — CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
       "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-      "ts": 1796826161000,
+      "ts": 1796826242000,
       "snippet": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
       "image": "https://image.cnbcfm.com/api/v1/image/108566615-1796756851711-IMG_2718.jpg?v=1796756861&w=1920&h=1080"
     },
@@ -288,26 +296,20 @@
       "fallback_image": true
     },
     {
+      "time": "9:07 AM",
+      "title": "Bloomberg — BGN Snaps Up Senior Oil and Metals Traders in Fresh Hiring Spree",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/bgn-snaps-up-senior-oil-and-metals-traders-in-fresh-hiring-spree",
+      "ts": 1796825264000,
+      "snippet": "Commodities merchant BGN has hired more senior oil and metals traders as it continues to expand its global operations.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "9:06 AM",
       "title": "Investing.com — Exclusive-Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says",
       "url": "https://www.investing.com/news/stock-market-news/exclusivetrump-media-targets-news-outlets-retail-brokerages-ai-agents-in-growth-push-ceo-says-5075967",
       "ts": 1796825180000,
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB80XM_L.jpg"
-    },
-    {
-      "time": "9:06 AM",
-      "title": "CNBC — Iran orders nationwide shutdown amid flu surge and fuel shortages",
-      "url": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html",
-      "ts": 1796825177000,
-      "snippet": "Iran ordered a nationwide shutdown to contain a flu surge and conserve fuel as war damage strained gas supplies ahead of peak winter demand.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108567210-1796823252481-gettyimages-2308421664-AFP_D9XV38X.jpeg?v=1796823273&w=1920&h=1080"
-    },
-    {
-      "time": "9:02 AM",
-      "title": "Investing.com — Tuesday’s top insider buys and sells: Biohaven, Roblox, Kroger",
-      "url": "https://www.investing.com/news/stock-market-news/tuesdays-top-insider-buys-and-sells-biohaven-roblox-kroger-93CH-5076656",
-      "ts": 1796824944000,
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEHAE0NK_L.jpg"
     }
   ]
 }
