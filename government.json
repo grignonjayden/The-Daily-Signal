@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 9, 2026, 10:48 AM ET",
+  "generated_at": "Dec 9, 2026, 11:22 AM ET",
   "date_key": "2026-12-09",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -102,7 +102,7 @@
     {
       "title": "Bank of Canada raises key interest rate for second time in a row",
       "url": "https://www.cp24.com/news/canada/2026/12/09/bank-of-canada-raises-key-interest-rate-for-second-time-in-a-row/",
-      "image": "https://www.cp24.com/resizer/v2/NAONKADKVRFDBEDLAD7HHUFHQE.jpg?auth=c481bc704fa65ec1bb4fd9cdd4bd507e78bcdf4ae7dc012b4f9dd82c473d4242&smart=true&width=1920&height=1080",
+      "image": "https://www.cp24.com/resizer/v2/4ETFP6CGHFHSVEOYNICBYHUFHE.jpg?auth=e1c72d75d5868f86719e9b763797674274ae6464cdaf112776679421b6f7d697&smart=true&width=1920&height=1080",
       "source": "CP24",
       "badge": "CP24",
       "analysis": false,
@@ -196,14 +196,14 @@
   ],
   "feed_status": [
     {
-      "source": "Bank of Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
+    },
+    {
+      "source": "Bank of Canada",
+      "fetched": 20,
+      "kept": 3
     },
     {
       "source": "CDEV",
@@ -214,6 +214,11 @@
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
     },
     {
       "source": "Canada Media Fund",
@@ -228,11 +233,6 @@
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
-      "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
       "kept": 4
     }
   ]
