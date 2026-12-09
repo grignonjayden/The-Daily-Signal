@@ -1,8 +1,18 @@
 {
-  "generated_at": "Dec 9, 2026, 1:04 PM ET",
+  "generated_at": "Dec 9, 2026, 1:08 PM ET",
   "date_key": "2026-12-09",
-  "updated_ts": 1796839467612,
+  "updated_ts": 1796839691925,
   "articles": [
+    {
+      "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+      "snippet": "Follow live updates on the Federal Reserve's December interest rate decision, economic projections and what they mean for markets and consumers.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108364335-1789647767748-US_Federal_Reserve_Chair_Kevin_Warsh_Holds_Press_C-2295666677-Getty.jpg?v=1796761281&w=1920&h=1080",
+      "time": "Dec 9, 1:05 PM",
+      "coverage": 6,
+      "ts": 1796839546000
+    },
     {
       "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
       "source": "CNBC",
@@ -104,16 +114,6 @@
       "time": "Dec 9, 3:07 AM",
       "coverage": 5,
       "ts": 1796803622000
-    },
-    {
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "snippet": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108567147-1796821784944-gettyimages-2308329148-aw1a1813_ifddic3n.jpeg?v=1796821815&w=1920&h=1080",
-      "time": "Dec 9, 10:29 AM",
-      "coverage": 4,
-      "ts": 1796830167000
     },
     {
       "title": "Bank of Canada raises key interest rate to 2.75%, offers few hints of path ahead",
@@ -227,6 +227,23 @@
   ],
   "ticker": [
     {
+      "time": "1:05 PM",
+      "title": "CNBC — Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "ts": 1796839558000,
+      "snippet": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+      "image": "https://image.cnbcfm.com/api/v1/image/108567465-17968393522026-12-09t175332z_1724354072_rc2x3paq2950_rtrmadp_0_rivian-autonomy.jpeg?v=1796839387&w=1920&h=1080"
+    },
+    {
+      "time": "1:03 PM",
+      "title": "Bloomberg — We’re Still Processing the Jensen Hearings",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-09/we-re-still-processing-the-jensen-hearings",
+      "ts": 1796839424000,
+      "snippet": "It seemed more like an opening chapter than the end of the story.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "12:59 PM",
       "title": "CNBC — PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
       "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
@@ -266,6 +283,14 @@
     },
     {
       "time": "12:47 PM",
+      "title": "CNBC — Stocks seesaw ahead of Fed decision, chip stocks bounce: Live updates",
+      "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+      "ts": 1796838471000,
+      "snippet": "Traders awaited the Federal Reserve's final interest rate decision of the year later in the session.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108316787-1780584405108-gettyimages-2279812242-mms18712_aqiscxbg.jpeg?v=1780584477&w=1920&h=1080"
+    },
+    {
+      "time": "12:47 PM",
       "title": "MarketWatch — Over 65? You have 2 years left to convert to a Roth with this tax break.",
       "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
       "ts": 1796838420000,
@@ -294,29 +319,6 @@
       "url": "https://www.bloomberg.com/news/videos/2026-12-09/the-state-of-women-money-power-video",
       "ts": 1796838237000,
       "snippet": "Alessandra Galloni, Editor-in-Chief, Reuters; Sigrid Kaag, Former Deputy Prime Minister & Minister of Finance, The Netherlands; Former Under-Secretary-General, United Nations, and Shriti Vadera, Chair, Royal…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "12:42 PM",
-      "title": "Investing.com — US giants eat further into Europe’s investment market",
-      "url": "https://www.investing.com/news/stock-market-news/us-giants-eat-further-into-europes-investment-market-5076832",
-      "ts": 1796838159000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB81DS_L.jpg"
-    },
-    {
-      "time": "12:42 PM",
-      "title": "Investing.com — Polymarket’s $1 billion fundraising held up as new CFO settles in",
-      "url": "https://www.investing.com/news/stock-market-news/polymarkets-1-billionfundraise-faces-roadblock-ft-reports-5075478",
-      "ts": 1796838143000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB80GY_L.jpg"
-    },
-    {
-      "time": "12:30 PM",
-      "title": "Bloomberg — Canada Touts $11 Billion in G-7-Backed Critical Minerals Deals",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/canada-touts-11-billion-in-g-7-backed-critical-minerals-deals",
-      "ts": 1796837400000,
-      "snippet": "Canada highlighted a series of critical minerals deals worth C$15.7 billion ($11 billion) involving G-7 financing partners and aimed at advancing 16 domestic projects, as the country seeks to expand mining and…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     }
