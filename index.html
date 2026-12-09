@@ -987,6 +987,17 @@
   .kt-dates-title { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-faint); margin: 0 0 6px; }
   .kt-date { display: flex; gap: 12px; font-size: 13px; color: var(--ink); text-decoration: none; padding: 5px 2px; }
   .kt-date-day { font-weight: 700; min-width: 104px; color: var(--ink-soft); }
+  /* Canada vs U.S. tags + switch on News (Dec 9) */
+  .news-region { font-size: 10.5px; font-weight: 700; color: var(--ink-soft); background: var(--surface-alt); border-radius: 99px; padding: 1px 8px; }
+  .news-region.ca { color: var(--mint); background: var(--mint-soft); }
+  .news-why { font-size: 12px; color: var(--ink-soft); margin: 4px 0 0; }
+  .news-why b { color: var(--ink); font-weight: 700; }
+  .news-region-switch { margin: 2px 0 10px; }
+  .ticker-region { font-size: 10px; font-weight: 700; color: var(--ink-faint); margin-right: 6px; text-transform: uppercase; letter-spacing: .04em; }
+  .ticker-region.ca { color: var(--mint); }
+  .news-region, .news-coverage { white-space: nowrap; }
+  @media (max-width: 700px) { .news-card-top:has(.news-region) { flex-wrap: wrap; justify-content: flex-start; row-gap: 3px; } .news-card-top:has(.news-region) .news-time { margin-left: auto; } }
+  @media (max-width: 700px) { .news-why { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; } }
   .news-coverage { font-size: 10.5px; font-weight: 700; color: var(--pink-deep); background: var(--pink-soft); border-radius: 99px; padding: 1px 8px; }
   @media (max-width: 600px) { .kt-row { grid-template-columns: 1fr; gap: 2px; } }
 
@@ -1788,7 +1799,14 @@ function addInfoButton(widget, title, text) {
 }
 
 // Collapsed by default: a Show/Hide button in the header opens the list.
-const NEWS_UI = { offAll: false, tickerOpen: false, open: {} };
+const NEWS_UI = { offAll: false, tickerOpen: false, open: {}, region: 'all' };
+// Canada vs U.S. label for a story (tags come from scripts/fetch-news.mjs). Dec 9, 2026.
+function regionLabel(a) {
+  if (!a || !a.region) return '';
+  if (a.region === 'ca') return a.canus ? 'Canada–U.S.' : 'Canada';
+  const base = a.region === 'us' ? 'U.S.' : 'World';
+  return a.affects ? base + ' · affects Canada' : base;
+}
 function makeCollapsible(widget, body) {
   body.hidden = true;
   const btn = el('button', { className: 'info-btn', text: 'Show' });
@@ -2273,7 +2291,7 @@ function newsThumb(a, official) {
 const NEWS_DAYS = { headlines: 4, official: 7, sector: 7, policy: 14 };
 function freshOnly(list, when, days) { return (list || []).filter(a => { const t = when(a); return !t || Date.now() - t < (days || NEWS_DAYS.headlines) * 864e5; }); }
 function renderNews(data, dateKey) {
-  data = { ...data, articles: freshOnly(data.articles, a => a.ts), official: freshOnly(data.official, a => a.ts, NEWS_DAYS.official), ticker: freshOnly(data.ticker, a => a.ts) };
+  data = { ...data, articles: freshOnly(data.articles, a => a.ts), articles_ca: data.articles_ca && freshOnly(data.articles_ca, a => a.ts), articles_us: data.articles_us && freshOnly(data.articles_us, a => a.ts), official: freshOnly(data.official, a => a.ts, NEWS_DAYS.official), ticker: freshOnly(data.ticker, a => a.ts) };
   if (data.date_key) dateKey = data.date_key;
   dateline.textContent = 'News dispatch for ' + fmtDateHuman(dateKey) + ' · generated ' + (data.generated_at || '');
   mainPanel.innerHTML = '';
@@ -2285,10 +2303,21 @@ function renderNews(data, dateKey) {
     return;
   }
 
-  const widget = widgetShell('w-span-12', 'newspaper', 'var(--mint-soft)', 'var(--mint-deep)', 'Latest headlines', data.articles.length);
-  widget.appendChild(el('p', { className: 'item-summary gov-sub', text: 'The biggest business and market stories right now from major news outlets, ranked by how widely they’re being covered.' }));
+  const REG = NEWS_UI.region;
+  const headList = REG === 'ca' && Array.isArray(data.articles_ca) && data.articles_ca.length ? data.articles_ca : REG === 'us' && Array.isArray(data.articles_us) && data.articles_us.length ? data.articles_us : data.articles;
+  const widget = widgetShell('w-span-12', 'newspaper', 'var(--mint-soft)', 'var(--mint-deep)', 'Latest headlines', headList.length);
+  widget.appendChild(el('p', { className: 'item-summary gov-sub', text: 'The biggest Canadian, business and market stories right now from major news outlets, ranked by how widely they’re being covered.' }));
+  if (Array.isArray(data.articles_ca)) {
+    const sw = el('div', { className: 'pf-seg2 news-region-switch' });
+    [['all', 'All'], ['ca', 'Canada'], ['us', 'U.S. & world']].forEach(([k, t]) => {
+      const b = el('button', { className: k === REG ? 'active' : '', text: t }); b.type = 'button';
+      b.onclick = () => { const y = window.scrollY; NEWS_UI.region = k; renderNews(data, dateKey); window.scrollTo(0, y); };
+      sw.appendChild(b);
+    });
+    widget.appendChild(sw);
+  }
   const list = el('div', { className: 'news-list' });
-  data.articles.forEach((a, i) => {
+  headList.forEach((a, i) => {
     const hasVideo = !!(a.video && a.video.url);
     const card = el('a', { className: 'news-card' + (hasVideo ? ' has-video' : ' has-thumb'), href: (hasVideo ? a.video.url : a.url) || '#' });
     card.style.animationDelay = (i * 0.05) + 's';
@@ -2313,17 +2342,19 @@ function renderNews(data, dateKey) {
     const body = el('div', { className: 'news-card-body' });
     const top = el('div', { className: 'news-card-top' });
     top.appendChild(el('span', { className: 'news-source', text: a.source || 'Yahoo Finance' }));
+    if (a.region) top.appendChild(el('span', { className: 'news-region' + (a.region === 'ca' ? ' ca' : ''), text: regionLabel(a) }));
     if (a.coverage > 1) top.appendChild(el('span', { className: 'news-coverage', text: 'Covered by ' + a.coverage + ' outlets' }));
     if (a.time) top.appendChild(el('span', { className: 'news-time', text: a.time }));
     body.appendChild(top);
     body.appendChild(el('p', { className: 'news-title', text: a.title || '' }));
     body.appendChild(el('p', { className: 'news-snippet', text: a.snippet || '' }));
+    if (a.affects && a.region !== 'ca') { const w = el('p', { className: 'news-why' }); w.appendChild(el('b', { text: 'Why it matters here: ' })); w.appendChild(document.createTextNode(a.affects)); body.appendChild(w); }
     card.appendChild(body);
 
     list.appendChild(card);
   });
   widget.appendChild(list);
-  widget.appendChild(el('p', { className: 'live-updated', text: freshness(data.updated_ts, 'Updated ' + (data.generated_at || '')) + ' · Ranked by how many outlets are covering a story and how recent it is, with at most 2 stories per outlet and opinion columns left out' + (Array.isArray(data.outlets) && data.outlets.length ? ' · Outlets: ' + data.outlets.join(', ') : '') }));
+  widget.appendChild(el('p', { className: 'live-updated', text: freshness(data.updated_ts, 'Updated ' + (data.generated_at || '')) + ' · Ranked by how many outlets are covering a story (including Google News Canada’s top stories) and how recent it is, with Canadian stories first, at most 2 stories per outlet and opinion columns left out. Canada / U.S. tags come from what each story is about' + (Array.isArray(data.outlets) && data.outlets.length ? ' · Outlets: ' + data.outlets.join(', ') : '') }));
   mainPanel.appendChild(widget);
 
   // Industry Moves from Ottawa + Canada's Economic Policy (formerly the Government Decisions tab)
@@ -2364,15 +2395,19 @@ function renderNews(data, dateKey) {
   if (Array.isArray(data.ticker) && data.ticker.length) {
     const tickerWidget = widgetShell('w-span-12', 'pulse', 'var(--pink-soft)', 'var(--pink-deep)', 'Throughout the Day', data.ticker.length);
     const tickerList = el('div', { className: 'ticker-list' });
-    data.ticker.forEach((t, i) => {
+    const tickRows = REG === 'all' ? data.ticker : data.ticker.filter(t => !t.region || (REG === 'ca' ? t.region === 'ca' : t.region !== 'ca'));
+    tickRows.forEach((t, i) => {
       const row = el('a', { className: 'ticker-row', href: t.url || '#' });
       row.style.animationDelay = (i * 0.04) + 's';
       const timeCol = el('div', { className: 'ticker-time-col' });
       timeCol.appendChild(el('div', { className: 'ticker-time', text: t.time || '' }));
       timeCol.appendChild(el('div', { className: 'ticker-dot' }));
-      if (i < data.ticker.length - 1) timeCol.appendChild(el('div', { className: 'ticker-rail' }));
+      if (i < tickRows.length - 1) timeCol.appendChild(el('div', { className: 'ticker-rail' }));
       row.appendChild(timeCol);
-      row.appendChild(el('div', { className: 'ticker-headline', text: t.title || '' }));
+      const th = el('div', { className: 'ticker-headline' });
+      if (t.region) th.appendChild(el('span', { className: 'ticker-region' + (t.region === 'ca' ? ' ca' : ''), text: t.region === 'ca' ? 'Canada' : t.region === 'us' ? 'U.S.' : 'World' }));
+      th.appendChild(document.createTextNode(t.title || ''));
+      row.appendChild(th);
       tickerList.appendChild(row);
     });
     const tickerBody = el('div');
@@ -2383,7 +2418,7 @@ function renderNews(data, dateKey) {
     const tb = el('button', { className: 'info-btn', text: NEWS_UI.tickerOpen ? 'Hide' : 'Show' }); tb.type = 'button'; tb.setAttribute('aria-expanded', String(NEWS_UI.tickerOpen));
     tb.onclick = () => { NEWS_UI.tickerOpen = !NEWS_UI.tickerOpen; tickerBody.hidden = !NEWS_UI.tickerOpen; tickerWidget.classList.toggle('is-collapsed', !NEWS_UI.tickerOpen); tb.textContent = NEWS_UI.tickerOpen ? 'Hide' : 'Show'; tb.setAttribute('aria-expanded', String(NEWS_UI.tickerOpen)); };
     tickerWidget.querySelector('.widget-head').appendChild(tb);
-    tickerBody.appendChild(el('div', { className: 'ticker-caption', text: "Updates automatically every few minutes from the Federal Reserve, Bank of Canada, Finance Canada, Statistics Canada and the SEC, plus a mix of U.S. and Canadian business outlets. Tap any headline to read the original source." }));
+    tickerBody.appendChild(el('div', { className: 'ticker-caption', text: "Updates automatically every few minutes from the Federal Reserve, Bank of Canada, Finance Canada, Statistics Canada and the SEC, plus Canadian outlets (CBC, CTV, Global, the Globe, National Post, Toronto Star, CP24, CityNews, BNN Bloomberg) and U.S. and world outlets. Tap any headline to read the original source." }));
     mainPanel.appendChild(tickerWidget);
   }
   if (storyList(data).length) mainPanel.prepend(storyEntryWidget()); // Story mode button at the top of News
