@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 9, 2026, 9:33 AM ET",
+  "generated_at": "Dec 9, 2026, 9:36 AM ET",
   "date_key": "2026-12-09",
-  "updated_ts": 1796826816570,
+  "updated_ts": 1796827015704,
   "articles": [
     {
       "title": "Trump Reportedly Demands Rate Cut Ahead of Fed Decision",
@@ -55,16 +55,6 @@
       "ts": 1796819220000
     },
     {
-      "title": "Stocks slip as traders brace for a likely Fed hike: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-      "snippet": "Traders looked ahead to the Federal Reserve's rate policy decision, due on Wednesday afternoon.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108316787-1780584405108-gettyimages-2279812242-mms18712_aqiscxbg.jpeg?v=1780584477&w=1920&h=1080",
-      "time": "Dec 9, 9:30 AM",
-      "coverage": 3,
-      "ts": 1796826652000
-    },
-    {
       "title": "Asian Stocks Fall as Markets Await Fed Rate Decision",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-markets-await-fed-rate-decision-96a9f138?mod=rss_markets_main",
@@ -84,6 +74,16 @@
       "time": "Dec 9, 9:01 AM",
       "coverage": 4,
       "ts": 1796824917000
+    },
+    {
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "snippet": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108567147-1796821784944-gettyimages-2308329148-aw1a1813_ifddic3n.jpeg?v=1796821815&w=1920&h=1080",
+      "time": "Dec 9, 8:10 AM",
+      "coverage": 4,
+      "ts": 1796821834000
     },
     {
       "title": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting",
@@ -217,6 +217,22 @@
   ],
   "ticker": [
     {
+      "time": "9:35 AM",
+      "title": "CNBC — Baseball super-agent Scott Boras: the biggest teams deserve the best players",
+      "url": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+      "ts": 1796826951000,
+      "snippet": "Baseball agent Scott Boras told CNBC Sport the economic realities of MLB should lead to a league where the best players gravitate to the big-market teams.",
+      "image": "https://image.cnbcfm.com/api/v1/image/106295796-1576263470110gettyimages-1164556868r.jpg?v=1594319300&w=1920&h=1080"
+    },
+    {
+      "time": "9:35 AM",
+      "title": "CNBC — Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "ts": 1796826928000,
+      "snippet": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108334926-1784066470289-Solomon_Dimon2.jpg?v=1784066486&w=1920&h=1080"
+    },
+    {
       "time": "9:31 AM",
       "title": "CNBC — Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
       "url": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
@@ -295,22 +311,6 @@
       "url": "https://www.investing.com/news/stock-market-news/why-is-circle-internet-stock-rallying-today-93CH-5076712",
       "ts": 1796825560000,
       "image": "https://content-media.investing.com/news/LYNXNPEC0E0NG_M.jpg"
-    },
-    {
-      "time": "9:12 AM",
-      "title": "Investing.com — ASML warns on US bill that could curb its China sales",
-      "url": "https://www.investing.com/news/stock-market-news/asml-warns-on-us-bill-that-could-curb-its-china-sales-5076495",
-      "ts": 1796825538000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB817L_L.jpg"
-    },
-    {
-      "time": "9:11 AM",
-      "title": "Bloomberg — Clima extremo leva agricultura gaúcha ao limite",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-09/clima-extremo-leva-agricultura-gaucha-ao-limite-video",
-      "ts": 1796825489000,
-      "snippet": "Dayanne Sousa conta como anos de extremos climáticos levam a agricultura gaúcha ao limite. Edição de Catarina Bacci. (Source: Bloomberg)",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
