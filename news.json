@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 9, 2026, 1:45 PM ET",
+  "generated_at": "Dec 9, 2026, 1:48 PM ET",
   "date_key": "2026-12-09",
-  "updated_ts": 1796841926828,
+  "updated_ts": 1796842126170,
   "articles": [
     {
       "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
@@ -96,6 +96,16 @@
       "ts": 1796803622000
     },
     {
+      "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of market hasn’t caught onto yet",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+      "snippet": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn’t caught up to.",
+      "image": "https://images.mktw.net/im-47556612",
+      "time": "Dec 9, 1:46 PM",
+      "coverage": 2,
+      "ts": 1796841960000
+    },
+    {
       "title": "CIBC forecasts higher return on equity, expects savings as it bets on advice-led business",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/cibc-forecasts-higher-return-on-equity-expects-savings-as-it-bets-on-adviceled-business-5077099",
@@ -104,16 +114,6 @@
       "time": "Dec 9, 1:06 PM",
       "coverage": 2,
       "ts": 1796839601000
-    },
-    {
-      "title": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
-      "snippet": "SpaceX has made selling access to artificial-intelligence infrastructure core to its business, and demand doesn’t appear to be cooling, according to a key executive.",
-      "image": "https://images.mktw.net/im-41499797",
-      "time": "Dec 9, 12:59 PM",
-      "coverage": 2,
-      "ts": 1796839140000
     },
     {
       "title": "Nscale drops $1.65 billion Anyscale deal, plans joint service launch",
@@ -227,6 +227,22 @@
   ],
   "ticker": [
     {
+      "time": "1:46 PM",
+      "title": "CNBC — House advances government shutdown patch, as Senate mulls dueling proposal",
+      "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+      "ts": 1796842016000,
+      "snippet": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108221250-17622779972025-10-03t153344z_424829923_rc2f4hao0mgx_rtrmadp_0_usa-shutdown.jpeg?v=1796838833&w=1920&h=1080"
+    },
+    {
+      "time": "1:46 PM",
+      "title": "CNBC — Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+      "url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
+      "ts": 1796842004000,
+      "snippet": "Palo Alto Networks CEO Nikesh Arora said companies face a major post-quantum cryptography migration as AI sharpens cyber risks.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108137406-17458547422025-03-25t214442z_1404614266_rc2jkda1kvqf_rtrmadp_0_paloalto-stocks.jpeg?v=1753825094&w=1920&h=1080"
+    },
+    {
       "time": "1:43 PM",
       "title": "CNBC — PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
       "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
@@ -235,28 +251,12 @@
       "image": "https://image.cnbcfm.com/api/v1/image/106868319-16184226782021-04-14t174723z_2070014298_rc2tvm9x67kp_rtrmadp_0_pepsico-results-preview.jpeg?v=1691075601&w=1920&h=1080"
     },
     {
-      "time": "1:39 PM",
-      "title": "CNBC — House advances government shutdown patch, as Senate mulls dueling proposal",
-      "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-      "ts": 1796841543000,
-      "snippet": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108221250-17622779972025-10-03t153344z_424829923_rc2f4hao0mgx_rtrmadp_0_usa-shutdown.jpeg?v=1796838833&w=1920&h=1080"
-    },
-    {
       "time": "1:34 PM",
       "title": "CNBC — Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
       "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
       "ts": 1796841252000,
       "snippet": "Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing.",
       "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080"
-    },
-    {
-      "time": "1:33 PM",
-      "title": "CNBC — Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
-      "url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
-      "ts": 1796841204000,
-      "snippet": "Palo Alto Networks CEO Nikesh Arora said companies face a major post-quantum cryptography migration as AI sharpens cyber risks.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108137406-17458547422025-03-25t214442z_1404614266_rc2jkda1kvqf_rtrmadp_0_paloalto-stocks.jpeg?v=1753825094&w=1920&h=1080"
     },
     {
       "time": "1:31 PM",
