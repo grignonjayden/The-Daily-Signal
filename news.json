@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 9, 2026, 4:19 PM ET",
+  "generated_at": "Dec 9, 2026, 4:22 PM ET",
   "date_key": "2026-12-09",
-  "updated_ts": 1796851150325,
+  "updated_ts": 1796851367647,
   "articles": [
     {
       "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
@@ -9,9 +9,9 @@
       "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
       "snippet": "Traders awaited the Federal Reserve's final interest rate decision of the year later in the session.",
       "image": "https://image.cnbcfm.com/api/v1/image/108316787-1780584405108-gettyimages-2279812242-mms18712_aqiscxbg.jpeg?v=1780584477&w=1920&h=1080",
-      "time": "Dec 9, 4:15 PM",
+      "time": "Dec 9, 4:19 PM",
       "coverage": 6,
-      "ts": 1796850917000
+      "ts": 1796851197000
     },
     {
       "title": "Apollo's Slok Calls Fed Rate Hike a Mistake",
@@ -132,7 +132,7 @@
       "snippet": "Blue Origin raised over $10 billion in its first external funding round, reaching a $140 billion valuation with backing from Amazon, Nvidia and OpenAI.",
       "image": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/blue-origin-new-glenn.jpg",
       "time": "Dec 8, 4:08 PM",
-      "coverage": 3,
+      "coverage": 2,
       "ts": 1796764083000
     },
     {
@@ -237,6 +237,14 @@
   ],
   "ticker": [
     {
+      "time": "4:20 PM",
+      "title": "CNBC — Broadcom beats on earnings and revenue, issues strong guidance",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "ts": 1796851211000,
+      "snippet": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&w=1920&h=1080"
+    },
+    {
       "time": "4:17 PM",
       "title": "CNBC — Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
       "url": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
@@ -245,12 +253,13 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108567441-1796837684817-gettyimages-2203082404-US_CANADA_TARIFFS.jpeg?v=1796850658&w=1920&h=1080"
     },
     {
-      "time": "4:17 PM",
-      "title": "CNBC — Broadcom's earnings are out — here are the results",
-      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "ts": 1796851025000,
-      "snippet": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&w=1920&h=1080"
+      "time": "4:16 PM",
+      "title": "Bloomberg — Colombia President Espriella Says He Was Target of Drone Attack",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/colombia-president-espriella-says-he-was-target-of-drone-attack",
+      "ts": 1796850986000,
+      "snippet": "President Abelardo de la Espriella said he was the target of a drone attack in southwestern Colombia on Wednesday as rising violence grips the Andean nation.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "4:03 PM",
@@ -324,13 +333,6 @@
       "snippet": "Jeffrey Rosenberg, systematic alternatives ETF portfolio manager at BlackRock, says Federal Reserve Chairman Kevin Warsh implied further tightening but not aggressively so during his news conference. Rosenberg says…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "3:43 PM",
-      "title": "Investing.com — Why is Smith & Wesson Brands stock rallying today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-smith--wesson-brands-stock-rallying-today-93CH-5077327",
-      "ts": 1796848997000,
-      "image": "https://content-media.investing.com/news/LYNXNPEC0E0NI_M.jpg"
     }
   ]
 }
