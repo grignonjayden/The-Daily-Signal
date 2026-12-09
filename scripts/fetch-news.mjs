@@ -100,6 +100,7 @@ function parse(xml, source) {
   }).filter(i => i.title && /^https?:\/\//.test(i.url) && !isNaN(i.date));
 }
 
+const feedStatus = []; // written to news.json so failing feeds are easy to spot
 async function loadOne(feed, url) {
   try {
     const res = await fetch(url, {
@@ -119,9 +120,11 @@ async function loadOne(feed, url) {
     if (feed.signal) items.forEach(i => { const m = i.title.match(/^(.*)\s+-\s+([^-]{2,60})$/); if (m) { i.title = m[1]; i.source = m[2].trim(); } });
     const newest = items.reduce((m, i) => (i.date > m ? i.date : m), new Date(0));
     console.log(`${feed.source}: ${items.length} items, newest ${newest.toISOString()} (${url})`);
+    feedStatus.push({ source: feed.source, url, ok: items.length > 0, items: items.length });
     return items;
   } catch (e) {
     console.warn(`${feed.source}: skipped ${url} (${e.message})`);
+    feedStatus.push({ source: feed.source, url, ok: false, error: e.message });
     return [];
   }
 }
@@ -139,6 +142,11 @@ const seen = new Set();
 const unique = all.filter(i => !seen.has(i.url) && seen.add(i.url));
 
 const capBy = (items, per, max) => { const n = {}; return items.filter(i => (n[i.source] = (n[i.source] || 0) + 1) <= per).slice(0, max); };
+// One headline per story in the ranked lists (Dec 9): when 8 outlets cover the same Fed decision, show the best-ranked
+// one and let the others fall into Throughout the Day. Two titles are the same story if they share enough key words.
+const stem = w => w.replace(/ies$/, 'y').replace(/(es|s)$/, '');
+const sameStory = (a, b) => { const A = new Set([...a._w].map(stem)), B = new Set([...b._w].map(stem)); let n = 0; for (const w of A) if (B.has(w)) n++; return n >= 3 || (n >= 2 && n * 2 >= Math.min(A.size, B.size)); };
+const pickStories = (items, per, max) => { const n = {}, out = []; for (const i of items) { if (out.length >= max) break; if ((n[i.source] || 0) >= per || out.some(o => sameStory(o, i))) continue; n[i.source] = (n[i.source] || 0) + 1; out.push(i); } return out; };
 
 // ---------- Rank by importance, not just by time ----------
 // A story ranks higher when several different outlets are covering it, when it is recent, and when it
@@ -213,10 +221,10 @@ const seenTitle = new Set();
 const news = rank(unique.filter(i => !i.official && !OPINION.test(i.url) && !OPINION_TITLE.test(i.title))).filter(i => !i.signal)
   // The same Canadian Press wire story often runs word-for-word on CP24, CTV, CityNews and BNN: keep the best-ranked copy.
   .filter((i, _, __, k = i.title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()) => !seenTitle.has(k) && seenTitle.add(k));
-const articles = capBy(news, PER_SOURCE, MAX_ARTICLES);
+const articles = pickStories(news, PER_SOURCE, MAX_ARTICLES);
 // Lists behind the News tab's Canada and U.S. & world switch (same ranking, same per-outlet cap).
-const articlesCa = capBy(news.filter(i => i.region === 'ca'), PER_SOURCE, MAX_ARTICLES);
-const articlesUs = capBy(news.filter(i => i.region !== 'ca'), PER_SOURCE, MAX_ARTICLES);
+const articlesCa = pickStories(news.filter(i => i.region === 'ca'), PER_SOURCE, MAX_ARTICLES);
+const articlesUs = pickStories(news.filter(i => i.region !== 'ca'), PER_SOURCE, MAX_ARTICLES);
 const used = new Set([...articles, ...articlesCa, ...articlesUs].map(a => a.url));
 const ticker = news.filter(i => !used.has(i.url)).sort((a, b) => b.date - a.date).slice(0, MAX_TICKER);
 const official = capBy(unique.filter(i => i.official), OFFICIAL_PER_SOURCE, MAX_OFFICIAL);
@@ -325,6 +333,7 @@ const out = {
   articles_ca: articlesCa.map(card),
   articles_us: articlesUs.map(card),
   outlets: [...new Set(results.flat().filter(i => !i.official && !i.signal).map(i => i.source))],
+  feeds_failed: feedStatus.filter(f => !f.ok).map(f => f.source + ': ' + (f.error || 'no items') + ' · ' + f.url),
   official: official.map(card),
   ticker: ticker.map(t => {
     const sameDay = t.date.toLocaleDateString('en-CA', { timeZone: TZ }) === now.toLocaleDateString('en-CA', { timeZone: TZ });
