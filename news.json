@@ -1,19 +1,8 @@
 {
-  "generated_at": "Dec 9, 2026, 2:26 PM ET",
+  "generated_at": "Dec 9, 2026, 2:29 PM ET",
   "date_key": "2026-12-09",
-  "updated_ts": 1796844384897,
+  "updated_ts": 1796844586018,
   "articles": [
-    {
-      "title": "Key Takeaways From Fed Decision to Raise Interest Rates",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/key-takeaways-from-fed-decision-to-raise-interest-rates",
-      "snippet": "Here are key takeaways from the Federal Reserve’s interest-rate decision on Wednesday:",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 9, 2:00 PM",
-      "coverage": 6,
-      "ts": 1796842801000
-    },
     {
       "title": "U.S. stocks holding on to losses ahead of Fed rate decision; Nvidia filing awaited",
       "source": "Investing.com",
@@ -58,7 +47,7 @@
       "title": "U.S. Fed lifts key interest rate, signals more hikes to come despite Trump’s pressure",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-trump-pressures-the-federal-reserve-to-lower-interest-rates-ahead-of/",
-      "snippet": "In weekend e-mail to board, President called for lower rates to boost U.S. economy while inflation remains elevated",
+      "snippet": "President complained that U.S. rates are too high and holding back the economy in weekend e-mail to board",
       "image": "https://www.theglobeandmail.com/resizer/v2/YYPHPKQW2FC53NK45B24C5TSAE.jpg?auth=440005316e7f520ade218aed2489aa5e4834b904d84c2b7cf0212f913d7476fc&smart=true&width=4642&height=3095",
       "time": "Dec 9, 7:23 AM",
       "coverage": 6,
@@ -78,7 +67,7 @@
       "title": "Short-End Treasuries Fall as Fed Hikes Rates, Signals More",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/short-end-treasuries-fall-as-fed-hikes-rates-signals-more",
-      "snippet": "Short-dated US Treasuries fell and the dollar rose after the Federal Reserve lifted interest rates and signaled that further tightening will follow in 2027 as the central bank acts against inflation.",
+      "snippet": "Short-dated US Treasuries fell and the dollar rose after the Federal Reserve lifted interest rates and signaled it will keep tightening monetary policy next year in a bid to tame inflation.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 9, 2:12 PM",
@@ -94,6 +83,17 @@
       "time": "Dec 9, 12:56 AM",
       "coverage": 6,
       "ts": 1796795760000
+    },
+    {
+      "title": "Fed Rejects Trump and Raises Interest Rates by 25 Bps",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-rejects-trump-and-raises-benchmark-rate-by-25-bps-video",
+      "snippet": "The Federal Reserve votes 12-0 to raise the benchmark federal funds rate by 25 basis points to a range of 4% to 4.25%. Policymakers expect to raise rates by an additional 50 basis points in 2027. President Donald…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 9, 2:21 PM",
+      "coverage": 4,
+      "ts": 1796844115000
     },
     {
       "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
@@ -237,12 +237,47 @@
   ],
   "ticker": [
     {
+      "time": "2:28 PM",
+      "title": "WSJ Markets — Dollar Rises on Fed Hike",
+      "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+      "ts": 1796844480000,
+      "snippet": "The dollar strengthened after the Fed raised interest rates by a quarter percentage point, as expected.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "2:27 PM",
+      "title": "CNBC — Tax-loss selling is adding to the pain for these stocks. It could be a buying opportunity",
+      "url": "https://www.cnbc.com/2026/12/09/tax-loss-selling-stocks-evercore-says-could-rebound-.html",
+      "ts": 1796844452000,
+      "snippet": "Stocks that are victims to tax-loss selling could present a buying opportunity.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108559384-1795622917249-108559384-1795622825736-gettyimages-2306838308-anotherday43813121_bpoilpto.jpg?v=1796047804&w=1920&h=1080"
+    },
+    {
       "time": "2:25 PM",
       "title": "CNBC — Dow drops 400 points after Fed forecasts two more hikes next year: Live updates",
       "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
       "ts": 1796844324000,
       "snippet": "Traders awaited the Federal Reserve's final interest rate decision of the year later in the session.",
       "image": "https://image.cnbcfm.com/api/v1/image/108316787-1780584405108-gettyimages-2279812242-mms18712_aqiscxbg.jpeg?v=1780584477&w=1920&h=1080"
+    },
+    {
+      "time": "2:24 PM",
+      "title": "Bloomberg — Samsung to Buy Modexus, SpaceX-Tesla Merger Nixed",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/samsung-to-buy-modexus-spacex-tesla-merger-nixed-video",
+      "ts": 1796844249000,
+      "snippet": "Bloomberg’s Ryan Gould joins Guy Johnson on “Bloomberg Deals.” Samsung has agreed to acquire cooling-systems maker Modexus Solutions for an equity value of about $14.5 billion. They also discuss the unravelling of…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "2:23 PM",
+      "title": "Bloomberg — Wall St Surges Toward M&A Record",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/wall-st-surges-toward-m-a-record-video",
+      "ts": 1796844182000,
+      "snippet": "Bloomberg’s Sree Vidya Bhaktavatsalam joins Guy Johnson on “Bloomberg Deals.” Wall Street nears a record year for mergers and acquisitions. (Source: Bloomberg)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "2:20 PM",
@@ -297,38 +332,6 @@
       "ts": 1796843178000,
       "snippet": "The Club name has gotten its mojo back after previous highs in May gave way to a tough slide into mid-September.",
       "image": "https://image.cnbcfm.com/api/v1/image/107227687-1681906271317-gettyimages-1251979334-PWeaver-PaxtonTowneCtr-16.jpeg?v=1684766844&w=1920&h=1080"
-    },
-    {
-      "time": "2:05 PM",
-      "title": "CNBC — PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-      "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
-      "ts": 1796843114000,
-      "snippet": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
-      "image": "https://image.cnbcfm.com/api/v1/image/106868319-16184226782021-04-14t174723z_2070014298_rc2tvm9x67kp_rtrmadp_0_pepsico-results-preview.jpeg?v=1691075601&w=1920&h=1080"
-    },
-    {
-      "time": "2:04 PM",
-      "title": "CNBC — Federal hemp ban puts THC drinks, brewers and farmers in limbo",
-      "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
-      "ts": 1796843082000,
-      "snippet": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108567466-1796839528702-108567466-1796839369895-gettyimages-1391280691-mk2_0562_d04184ce-94be-4e54-b5e1-9cadab2dd629.jpg?v=1796839539&w=1920&h=1080"
-    },
-    {
-      "time": "2:04 PM",
-      "title": "CNBC — Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
-      "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
-      "ts": 1796843073000,
-      "snippet": "For example trades in the S&P 500, Adobe, Nvidia, and other tech names, watch today's Options Action LIVE at 1:30 P.M. CT.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108567409-17968362202026-12-09t170541z_25808606_rc2d4pa8gd8b_rtrmadp_0_usa-stocks.jpeg?v=1796836295&w=1920&h=1080"
-    },
-    {
-      "time": "2:01 PM",
-      "title": "CNBC — Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
-      "url": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
-      "ts": 1796842885000,
-      "snippet": "The Fed's December rate hike will impact a range of consumer borrowing and savings costs, including mortgages, credit cards, car loans and deposit rates.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108475980-1793212256398-gettyimages-2301904925-WARSH_FOMC.jpeg?v=1793212278&w=1920&h=1080"
     }
   ]
 }
