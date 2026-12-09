@@ -1,18 +1,8 @@
 {
-  "generated_at": "Dec 9, 2026, 5:20 PM ET",
+  "generated_at": "Dec 9, 2026, 5:23 PM ET",
   "date_key": "2026-12-09",
-  "updated_ts": 1796854819901,
+  "updated_ts": 1796855020049,
   "articles": [
-    {
-      "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-      "snippet": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
-      "image": "https://images.mktw.net/im-57494051",
-      "time": "Dec 9, 5:15 PM",
-      "coverage": 5,
-      "ts": 1796854500000
-    },
     {
       "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
       "source": "CNBC",
@@ -52,6 +42,16 @@
       "time": "Dec 9, 4:51 PM",
       "coverage": 5,
       "ts": 1796853073000
+    },
+    {
+      "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+      "snippet": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+      "image": "https://images.mktw.net/im-77705899",
+      "time": "Dec 9, 4:23 PM",
+      "coverage": 5,
+      "ts": 1796851380000
     },
     {
       "title": "Fed Hikes Rates",
@@ -237,12 +237,36 @@
   ],
   "ticker": [
     {
-      "time": "5:16 PM",
+      "time": "5:22 PM",
+      "title": "CNBC — Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "ts": 1796854976000,
+      "snippet": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&w=1920&h=1080"
+    },
+    {
+      "time": "5:21 PM",
       "title": "CNBC — Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
       "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-      "ts": 1796854609000,
+      "ts": 1796854865000,
       "snippet": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
       "image": "https://image.cnbcfm.com/api/v1/image/108551696-1794795719884-gettyimages-2304259055-nokings-sf1017.jpeg?v=1794840889&w=1920&h=1080"
+    },
+    {
+      "time": "5:18 PM",
+      "title": "WSJ Markets — Nvidia Cuts Jensen Huang’s Pay to $1, Pays Retention Bonuses to Other Executives",
+      "url": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=rss_markets_main",
+      "ts": 1796854680000,
+      "snippet": "The company released details of extensive probes that are ongoing at the artificial-intelligence chip maker.",
+      "image": "https://images.wsj.net/im-86141590"
+    },
+    {
+      "time": "5:15 PM",
+      "title": "MarketWatch — Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+      "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+      "ts": 1796854500000,
+      "snippet": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+      "image": "https://images.mktw.net/im-57494051"
     },
     {
       "time": "5:06 PM",
@@ -250,6 +274,14 @@
       "url": "https://www.investing.com/news/stock-market-news/ethos-stock-rises-on-russell-3000-index-inclusion-news-5077641",
       "ts": 1796854002000,
       "image": "https://content-media.investing.com/news/LYNXMPEM3Q0HO_1200_L.jpg"
+    },
+    {
+      "time": "5:04 PM",
+      "title": "CNBC — Congressional stock trading bans with GOP support up for House votes",
+      "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+      "ts": 1796853889000,
+      "snippet": "Congressional Republicans are racing to pass legislation to curb members of Congress and other government officials from profiting off the stock market.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566846-1796771955128-gettyimages-2292516158-US_CONGRESS.jpeg?v=1796853373&w=1920&h=1080"
     },
     {
       "time": "5:04 PM",
@@ -296,37 +328,6 @@
       "url": "https://www.investing.com/news/stock-market-news/prokidney-stock-falls-after-dual-share-offering-announcement-5077623",
       "ts": 1796853671000,
       "image": "https://content-media.investing.com/news/LYNXMPEM502AK_1200_L.jpg"
-    },
-    {
-      "time": "5:01 PM",
-      "title": "WSJ Markets — Nvidia Files Its Delayed Quarterly Financial Report",
-      "url": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=rss_markets_main",
-      "ts": 1796853660000,
-      "snippet": "The company released its earnings statement after a five-day delay over concerns about internal controls.",
-      "image": "https://images.wsj.net/im-86141590"
-    },
-    {
-      "time": "5:01 PM",
-      "title": "Investing.com — Broadcom forecasts first-quarter revenue above estimates on AI demand",
-      "url": "https://www.investing.com/news/stock-market-news/broadcom-forecasts-firstquarter-revenue-above-estimates-on-ai-demand-5077479",
-      "ts": 1796853660000,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB825B_L.jpg"
-    },
-    {
-      "time": "5:00 PM",
-      "title": "CNBC — How Lowe's plans to gain more market share in a slow housing market",
-      "url": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
-      "ts": 1796853643000,
-      "snippet": "Lowe's said at its investor day on Wednesday that it's aiming to grow regardless of the slow housing market.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108309138-1779205273706-gettyimages-2246741763-444353830.jpeg?v=1796852550&w=1920&h=1080"
-    },
-    {
-      "time": "5:00 PM",
-      "title": "WSJ Markets — Auto & Transport Roundup: Market Talk",
-      "url": "https://www.wsj.com/business/auto-transport-roundup-market-talk-e53f8d57?mod=rss_markets_main",
-      "ts": 1796853600000,
-      "snippet": "Find insight on Tesla, Volkswagen and more in the latest Market Talks covering Auto and Transport.",
-      "image": "https://images.wsj.net/im-75859134"
     }
   ]
 }
