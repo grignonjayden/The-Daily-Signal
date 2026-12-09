@@ -5574,5 +5574,127 @@ document.addEventListener('click', e => {
   const t = e.target.closest('.pfn-why, .pf-sig-note, p.dateline, p.live-updated'); if (t) t.classList.toggle('txt-open');
 });
 </script>
+<!-- Phone tab bar (Dec 9, Jayden): liquid-glass bottom bar, ≤700px only. Home · Watchlist · Profile · News · Settings -->
+<style>
+  .dock, .dock-sheet, .dock-scrim { display: none; }
+  @media (max-width: 700px) {
+    body { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+    .dock { display: block; position: fixed; left: 50%; bottom: calc(10px + env(safe-area-inset-bottom)); transform: translateX(-50%); width: min(440px, calc(100vw - 24px)); z-index: 60;
+      border-radius: 999px; padding: 6px; -webkit-tap-highlight-color: transparent; touch-action: none; user-select: none; -webkit-user-select: none;
+      background: linear-gradient(180deg, rgba(255,255,255,.74), rgba(242,242,245,.6));
+      -webkit-backdrop-filter: blur(22px) saturate(190%); backdrop-filter: blur(22px) saturate(190%);
+      border: 1px solid rgba(255,255,255,.7); box-shadow: 0 12px 34px rgba(28,46,82,.18), 0 1px 0 rgba(255,255,255,.9) inset, 0 -1px 0 rgba(28,46,82,.06) inset; }
+    :root[data-theme="dark"] .dock { background: linear-gradient(180deg, rgba(40,44,56,.74), rgba(24,27,34,.64)); border-color: rgba(255,255,255,.12);
+      box-shadow: 0 12px 34px rgba(0,0,0,.5), 0 1px 0 rgba(255,255,255,.12) inset; }
+    .dock-row { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); }
+    .dock-bubble { position: absolute; top: 0; bottom: 0; left: 0; width: 20%; border-radius: 999px; pointer-events: none;
+      background: radial-gradient(120% 140% at 50% 0%, rgba(255,255,255,.95), rgba(223,227,236,.75) 60%, rgba(251,230,211,.55));
+      box-shadow: 0 1px 0 rgba(255,255,255,1) inset, 0 -1px 2px rgba(28,46,82,.08) inset, 0 4px 14px rgba(28,46,82,.14);
+      transition: transform .55s cubic-bezier(.34,1.56,.64,1), width .55s cubic-bezier(.34,1.56,.64,1), scale .3s cubic-bezier(.34,1.56,.64,1); will-change: transform; }
+    :root[data-theme="dark"] .dock-bubble { background: radial-gradient(120% 140% at 50% 0%, rgba(255,255,255,.2), rgba(143,176,236,.12) 60%, rgba(232,132,63,.12));
+      box-shadow: 0 1px 0 rgba(255,255,255,.22) inset, 0 4px 14px rgba(0,0,0,.4); }
+    .dock.drag .dock-bubble { transition: width .35s cubic-bezier(.34,1.56,.64,1), scale .3s cubic-bezier(.34,1.56,.64,1); scale: 1.14 1.1; }
+    .dock-btn { position: relative; z-index: 1; appearance: none; border: 0; background: none; font: 600 10.5px 'Manrope', sans-serif; color: var(--ink-soft);
+      display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 0 7px; cursor: pointer; transition: color .25s; -webkit-tap-highlight-color: transparent; }
+    .dock-btn svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform .45s cubic-bezier(.34,1.56,.64,1); }
+    .dock-btn.on { color: var(--pink); }
+    :root[data-theme="dark"] .dock-btn.on { color: var(--pink); }
+    .dock-btn.on svg { transform: translateY(-1px) scale(1.06); }
+    .dock-btn:focus-visible { outline: 2px solid var(--mint); outline-offset: -2px; border-radius: 999px; }
+    /* Settings sheet */
+    .dock-scrim { display: block; position: fixed; inset: 0; z-index: 61; background: rgba(15,17,22,.28); opacity: 0; pointer-events: none; transition: opacity .3s; }
+    .dock-scrim.open { opacity: 1; pointer-events: auto; }
+    .dock-sheet { display: block; position: fixed; left: 50%; bottom: calc(10px + env(safe-area-inset-bottom)); width: min(440px, calc(100vw - 24px)); z-index: 62; border-radius: 28px; padding: 8px 16px 16px;
+      background: var(--surface); color: var(--ink); box-shadow: var(--shadow-lg); transform: translate(-50%, calc(100% + 30px)); transition: transform .5s cubic-bezier(.34,1.3,.64,1); }
+    .dock-sheet.open { transform: translate(-50%, 0); }
+    .dock-sheet .grab { width: 38px; height: 5px; border-radius: 3px; background: var(--line); margin: 4px auto 10px; }
+    .dock-sheet h3 { font: 800 17px 'Manrope', sans-serif; margin: 0 0 6px; }
+    .dock-sheet .ds-row { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 13px 2px; border: 0; border-top: 1px solid var(--line); background: none;
+      font: 600 14.5px 'Manrope', sans-serif; color: var(--ink); text-align: left; cursor: pointer; }
+    .dock-sheet .ds-row:first-of-type { border-top: 0; }
+    .dock-sheet .ds-row small { color: var(--ink-faint); font-weight: 600; font-size: 13px; }
+    .dock-sheet .ds-seg { display: inline-flex; background: var(--surface-alt); border-radius: 999px; padding: 3px; }
+    .dock-sheet .ds-seg button { border: 0; background: none; font: 700 12.5px 'Manrope', sans-serif; color: var(--ink-soft); padding: 6px 12px; border-radius: 999px; cursor: pointer; }
+    .dock-sheet .ds-seg button.on { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-sm); }
+    .dock-sheet .ds-done { margin-top: 12px; width: 100%; border: 0; border-radius: 999px; padding: 12px; background: var(--mint); color: #fff; font: 700 14px 'Manrope', sans-serif; cursor: pointer; }
+    :root[data-theme="dark"] .dock-sheet .ds-done { color: #14161D; }
+  }
+  @media (max-width: 700px) and (prefers-reduced-motion: reduce) { .dock-bubble, .dock-btn svg, .dock-sheet { transition: none; } }
+</style>
+<nav class="dock" id="dock" aria-label="Main">
+  <div class="dock-row">
+    <span class="dock-bubble" id="dockBubble"></span>
+    <button class="dock-btn" data-dock="home" type="button"><svg viewBox="0 0 24 24"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9v10.5h4.5v-6h4v6h4.5V9"/></svg>Home</button>
+    <button class="dock-btn" data-dock="watchlist" type="button"><svg viewBox="0 0 24 24"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg>Watchlist</button>
+    <button class="dock-btn" data-dock="profile" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.2-3.8 4.3-5.5 8-5.5s6.8 1.7 8 5.5"/></svg>Profile</button>
+    <button class="dock-btn" data-dock="news" type="button"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="13" height="15" rx="2"/><path d="M16.5 8.5h3a1 1 0 0 1 1 1v8a2 2 0 0 1-2 2h-2M7 8.5h6M7 12h6M7 15.5h4"/></svg>News</button>
+    <button class="dock-btn" data-dock="settings" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings</button>
+  </div>
+</nav>
+<div class="dock-scrim" id="dockScrim"></div>
+<div class="dock-sheet" id="dockSheet" role="dialog" aria-label="Settings" aria-hidden="true">
+  <div class="grab"></div>
+  <h3>Settings</h3>
+  <div class="ds-row" style="cursor:default">Appearance <span class="ds-seg" id="dsTheme"><button type="button" data-t="light">Light</button><button type="button" data-t="dark">Dark</button></span></div>
+  <button class="ds-row" type="button" id="dsWhy">Why TDS <small>›</small></button>
+  <button class="ds-row" type="button" id="dsNotes">Disclaimer &amp; notes <small>›</small></button>
+  <button class="ds-done" type="button" id="dsDone">Done</button>
+</div>
+<script>
+(function () {
+  const dock = document.getElementById('dock'), bubble = document.getElementById('dockBubble'), row = dock.querySelector('.dock-row');
+  const btns = [...dock.querySelectorAll('.dock-btn')], sheet = document.getElementById('dockSheet'), scrim = document.getElementById('dockScrim');
+  const TARGET = { home: 'markets', watchlist: 'watchlist', profile: 'portfolio', news: 'news' };
+  const dockFor = t => t === 'watchlist' ? 'watchlist' : t === 'news' ? 'news' : ['portfolio', 'networth', 'activity', 'analysis'].includes(t) ? 'profile' : 'home';
+  let current = 'home';
+  const idx = k => btns.findIndex(b => b.dataset.dock === k);
+  function place(i, stretchFrom) {
+    const w = row.clientWidth / 5;
+    if (stretchFrom != null && stretchFrom !== i) { // liquid stretch: widen toward the new spot, then settle
+      const a = Math.min(i, stretchFrom), span = Math.abs(i - stretchFrom) + 1;
+      bubble.style.width = (w * Math.min(span, 1.6)) + 'px';
+      setTimeout(() => { bubble.style.width = w + 'px'; }, 170);
+    } else bubble.style.width = w + 'px';
+    bubble.style.transform = 'translateX(' + (i * w) + 'px)';
+  }
+  function mark(k, animate) {
+    const from = idx(current); current = k;
+    btns.forEach(b => { const on = b.dataset.dock === k; b.classList.toggle('on', on); on ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'); });
+    place(idx(k), animate ? from : null);
+  }
+  function sync() { if (!sheet.classList.contains('open')) mark(dockFor(activeTab), true); }
+  const _rtb = renderTabBar; renderTabBar = function () { _rtb.apply(this, arguments); sync(); };
+  function themeSeg() { const d = document.documentElement.dataset.theme === 'dark'; document.querySelectorAll('#dsTheme button').forEach(b => b.classList.toggle('on', (b.dataset.t === 'dark') === d)); }
+  function openSheet() { themeSeg(); mark('settings', true); sheet.classList.add('open'); scrim.classList.add('open'); sheet.setAttribute('aria-hidden', 'false'); }
+  function closeSheet() { sheet.classList.remove('open'); scrim.classList.remove('open'); sheet.setAttribute('aria-hidden', 'true'); mark(dockFor(activeTab), true); }
+  function go(k) {
+    if (k === 'settings') return sheet.classList.contains('open') ? closeSheet() : openSheet();
+    if (sheet.classList.contains('open')) closeSheet();
+    if (TARGET[k] === activeTab) { window.scrollTo({ top: 0, behavior: 'smooth' }); mark(k, true); return; }
+    mark(k, true); switchTab(TARGET[k]);
+  }
+  // Drag a finger along the bar: the bubble follows and swells, lift to choose (like iOS)
+  let drag = null;
+  const iAt = x => { const r = row.getBoundingClientRect(); return Math.max(0, Math.min(4, Math.floor((x - r.left) / (r.width / 5)))); };
+  row.addEventListener('pointerdown', e => { drag = { x0: e.clientX, moved: false }; dock.classList.add('drag'); row.setPointerCapture(e.pointerId); });
+  row.addEventListener('pointermove', e => {
+    if (!drag) return; if (Math.abs(e.clientX - drag.x0) > 6) drag.moved = true; if (!drag.moved) return;
+    const r = row.getBoundingClientRect(), w = r.width / 5, x = Math.max(0, Math.min(r.width - w, e.clientX - r.left - w / 2));
+    bubble.style.transform = 'translateX(' + x + 'px)';
+    btns.forEach((b, i) => b.classList.toggle('on', i === iAt(e.clientX)));
+  });
+  const end = e => { if (!drag) return; dock.classList.remove('drag'); const k = btns[iAt(e.clientX)].dataset.dock; drag = null; go(k); };
+  row.addEventListener('pointerup', end);
+  row.addEventListener('pointercancel', () => { if (!drag) return; drag = null; dock.classList.remove('drag'); mark(current, true); });
+  btns.forEach(b => b.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(b.dataset.dock); } }));
+  scrim.onclick = closeSheet; document.getElementById('dsDone').onclick = closeSheet;
+  document.querySelectorAll('#dsTheme button').forEach(b => b.onclick = () => { setTheme(b.dataset.t, true); themeSeg(); });
+  document.getElementById('dsWhy').onclick = () => { closeSheet(); switchTab('why'); };
+  document.getElementById('dsNotes').onclick = () => { closeSheet(); const f = document.getElementById('pageFoot'); f.open = true; setTimeout(() => f.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); };
+  addEventListener('resize', () => place(idx(current)));
+  mark(dockFor(activeTab), false);
+})();
+</script>
+
 </body>
 </html>
