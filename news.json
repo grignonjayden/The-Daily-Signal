@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 9, 2026, 11:32 AM ET",
+  "generated_at": "Dec 9, 2026, 11:35 AM ET",
   "date_key": "2026-12-09",
-  "updated_ts": 1796833948908,
+  "updated_ts": 1796834148177,
   "articles": [
     {
       "title": "Apollo Global Names John Zito Asset Management CEO, Overhauls Executive Pay",
@@ -12,16 +12,6 @@
       "time": "Dec 9, 9:17 AM",
       "coverage": 3,
       "ts": 1796825820000
-    },
-    {
-      "title": "US House to consider bill with new China tech curbs amid Nvidia scandal",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB8086_L.jpg",
-      "time": "Dec 9, 11:06 AM",
-      "coverage": 4,
-      "ts": 1796832386000
     },
     {
       "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
@@ -62,6 +52,16 @@
       "time": "Dec 9, 7:00 AM",
       "coverage": 4,
       "ts": 1796817602000
+    },
+    {
+      "title": "US House to consider bill with new China tech curbs amid Nvidia scandal",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB8086_L.jpg",
+      "time": "Dec 9, 11:06 AM",
+      "coverage": 3,
+      "ts": 1796832386000
     },
     {
       "title": "Bank of Canada raises benchmark interest rate to 2.75% in second consecutive hike",
@@ -116,14 +116,13 @@
       "ts": 1796827800000
     },
     {
-      "title": "The surprise loser of the Nvidia scandal could be Europe’s most valuable company",
+      "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories",
-      "snippet": "The Dutch government has pushed against Washington for its MATCH Act, which is designed to pressure allies into aligning their export controls with the U.S.",
-      "image": "https://images.mktw.net/im-98471302",
-      "time": "Dec 9, 9:41 AM",
-      "coverage": 2,
-      "ts": 1796827260000
+      "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+      "snippet": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
+      "image": "https://images.mktw.net/im-31998422",
+      "time": "Dec 9, 11:30 AM",
+      "ts": 1796833800000
     },
     {
       "title": "Inside the $10B funding round for Jeff Bezos’ Blue Origin – and the big names backing it",
@@ -227,6 +226,39 @@
   ],
   "ticker": [
     {
+      "time": "11:34 AM",
+      "title": "CNBC — House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+      "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+      "ts": 1796834063000,
+      "snippet": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566065-1796734873368-108566065-1796699303907-gettyimages-2307194812-NVIDIA_CONGRESS.jpeg?v=1796734880&w=1920&h=1080"
+    },
+    {
+      "time": "11:33 AM",
+      "title": "CNBC — Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "ts": 1796834003000,
+      "snippet": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+      "image": "https://image.cnbcfm.com/api/v1/image/108318200-1780933801384-IMG_3873.jpeg?v=1780933999&w=1920&h=1080"
+    },
+    {
+      "time": "11:30 AM",
+      "title": "MarketWatch — AI agents are now communicating with each other in a language humans don’t understand, Microsoft executive warns",
+      "url": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
+      "ts": 1796833800000,
+      "snippet": "Microsoft president Brad Smith is calling on Washington to act decisively on AI regulation and not to leave decisions in the hands of top AI model developers.",
+      "image": "https://images.mktw.net/im-275229"
+    },
+    {
+      "time": "11:29 AM",
+      "title": "Bloomberg — Fed Dissent Risk More About January Than December: Berro",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-dissent-risk-more-about-january-than-december-berro-video",
+      "ts": 1796833757000,
+      "snippet": "Kelsey Berro, fixed income portfolio manager at JPMorgan Asset Management, says the risk of dissent at the Fed hinges on whether policymakers signal another rate hike in January. She expects most officials to favor a…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "11:28 AM",
       "title": "Bloomberg — Copper Could Rebound After AI Selloff: Gower",
       "url": "https://www.bloomberg.com/news/videos/2026-12-09/copper-could-rebound-after-ai-selloff-gower-video",
@@ -252,14 +284,6 @@
       "snippet": "Six Republicans in the US Senate, including the chamber’s second-highest ranking member, said they could not support a farm bill that does not address what they see as onerous biofuel mandates.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "11:15 AM",
-      "title": "CNBC — House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-      "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
-      "ts": 1796832904000,
-      "snippet": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108566065-1796734873368-108566065-1796699303907-gettyimages-2307194812-NVIDIA_CONGRESS.jpeg?v=1796734880&w=1920&h=1080"
     },
     {
       "time": "11:13 AM",
@@ -301,31 +325,6 @@
       "ts": 1796832153000,
       "snippet": "Lattice Semiconductor is likely to gain ground as advancements in quantum computing spark calls for more sophisticated security solutions, per Deutsche Bank.",
       "image": "https://image.cnbcfm.com/api/v1/image/108214040-1760962317394-gettyimages-2237193977-BIZ-CPT-QUANTUM-COMPUTER-OHARE-TB.jpeg?v=1776184347&w=1920&h=1080"
-    },
-    {
-      "time": "11:01 AM",
-      "title": "CNBC — Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
-      "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
-      "ts": 1796832061000,
-      "snippet": "Follow along as CNBC covers the biggest stock market moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108356939-1788264108092-Shoppers_Walk_Past_a_Lululemon_Store_in_Hong_Kong-2282715103-Getty.jpg?v=1788264143&w=1920&h=1080"
-    },
-    {
-      "time": "11:00 AM",
-      "title": "Bloomberg — Global Watchdogs Make Fresh Bid to Scrutinize AI Insurance Risks",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/global-watchdogs-make-fresh-bid-to-scrutinize-ai-insurance-risks",
-      "ts": 1796832000000,
-      "snippet": "Global insurance watchdogs are planning a comprehensive review of the risks from artificial intelligence to insurance companies.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "10:59 AM",
-      "title": "MarketWatch — The affordability crisis is barreling down on retirees. Here’s what might help.",
-      "url": "https://www.marketwatch.com/story/the-affordability-crisis-is-barreling-down-on-retirees-heres-what-might-help-2e0c0dc7?mod=mw_rss_topstories",
-      "ts": 1796831940000,
-      "snippet": "As costs rise, the old rules of saving for retirement no longer apply. Lawmakers should pay attention.",
-      "image": "https://images.mktw.net/im-07721361"
     }
   ]
 }
