@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 9, 2026, 5:34 PM ET",
+  "generated_at": "Dec 9, 2026, 5:37 PM ET",
   "date_key": "2026-12-09",
-  "updated_ts": 1796855647679,
+  "updated_ts": 1796855848066,
   "articles": [
     {
       "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
@@ -12,6 +12,17 @@
       "time": "Dec 9, 5:31 PM",
       "coverage": 5,
       "ts": 1796855466000
+    },
+    {
+      "title": "Fed Raises Interest Rates, Signals More Hikes on the Way",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-raises-interest-rates-signals-more-hikes-on-the-way-video",
+      "snippet": "Federal Reserve officials voted unanimously to raise interest rates by a quarter percentage point and signaled more hikes are likely next year to combat persistent inflation, ignoring calls from President Donald…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 9, 5:30 PM",
+      "coverage": 5,
+      "ts": 1796855422000
     },
     {
       "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
@@ -73,17 +84,6 @@
       "time": "Dec 9, 4:04 PM",
       "coverage": 5,
       "ts": 1796850255000
-    },
-    {
-      "title": "Dollar Whipsawed as Fed Hikes, Signals More Tightening Is Ahead",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/dollar-gains-as-fed-hikes-traders-bet-on-further-tightening",
-      "snippet": "The dollar edged lower on Wednesday after touching the highest level in more than a year, as the Federal Reserve hiked interest rates and signaled further policy tightening is likely ahead to tame inflation.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 9, 2:43 PM",
-      "coverage": 5,
-      "ts": 1796845409000
     },
     {
       "title": "Nvidia files delayed quarterly report as scrutiny mounts over China ties",
@@ -237,12 +237,36 @@
   ],
   "ticker": [
     {
+      "time": "5:35 PM",
+      "title": "CNBC — Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "ts": 1796855723000,
+      "snippet": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+      "image": "https://image.cnbcfm.com/api/v1/image/108567465-17968393522026-12-09t175332z_1724354072_rc2x3paq2950_rtrmadp_0_rivian-autonomy.jpeg?v=1796839387&w=1920&h=1080"
+    },
+    {
       "time": "5:33 PM",
       "title": "CNBC — Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
       "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
       "ts": 1796855587000,
       "snippet": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
       "image": "https://image.cnbcfm.com/api/v1/image/108551696-1794795719884-gettyimages-2304259055-nokings-sf1017.jpeg?v=1794840889&w=1920&h=1080"
+    },
+    {
+      "time": "5:33 PM",
+      "title": "WSJ Markets — Fed’s Hawkish Message Sends Stocks on Roller-Coaster Ride",
+      "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b?mod=rss_markets_main",
+      "ts": 1796855580000,
+      "snippet": "Major indexes claw back initial declines after Fed signals more rate hikes.",
+      "image": "https://images.wsj.net/im-28313408"
+    },
+    {
+      "time": "5:33 PM",
+      "title": "MarketWatch — More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
+      "url": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+      "ts": 1796855580000,
+      "snippet": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
+      "image": "https://images.mktw.net/im-10581942"
     },
     {
       "time": "5:31 PM",
@@ -306,30 +330,6 @@
       "ts": 1796853990000,
       "snippet": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
       "image": "https://image.cnbcfm.com/api/v1/image/108567572-1796844333921-gettyimages-2211868757-TFSPI_28042025-6882.jpeg?v=1796844561&w=1920&h=1080"
-    },
-    {
-      "time": "5:04 PM",
-      "title": "CNBC — Congressional stock trading bans with GOP support up for House votes",
-      "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
-      "ts": 1796853889000,
-      "snippet": "Congressional Republicans are racing to pass legislation to curb members of Congress and other government officials from profiting off the stock market.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108566846-1796771955128-gettyimages-2292516158-US_CONGRESS.jpeg?v=1796853373&w=1920&h=1080"
-    },
-    {
-      "time": "5:04 PM",
-      "title": "WSJ Markets — Financial Services Roundup: Market Talk",
-      "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-3e6a4ae0?mod=rss_markets_main",
-      "ts": 1796853840000,
-      "snippet": "Find insight on Apollo’s leadership reshuffle, Bitcoin ETFs and more in the latest Market Talks covering Financial Services.",
-      "image": "https://images.wsj.net/im-49803959"
-    },
-    {
-      "time": "5:04 PM",
-      "title": "WSJ Markets — Tech, Media & Telecom Roundup: Market Talk",
-      "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-168191db?mod=rss_markets_main",
-      "ts": 1796853840000,
-      "snippet": "Find insight on Verizon, SpaceX, AI agents and more in the latest Market Talks covering Technology, Media and Telecom.",
-      "image": "https://images.wsj.net/im-84254232"
     }
   ]
 }
