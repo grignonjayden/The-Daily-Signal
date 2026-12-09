@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 9, 2026, 10:14 AM ET",
+  "generated_at": "Dec 9, 2026, 10:48 AM ET",
   "date_key": "2026-12-09",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -88,6 +88,18 @@
       "group": "sector"
     },
     {
+      "title": "Text of the Bank of Canada's latest policy interest rate decision",
+      "url": "https://www.cp24.com/news/money/2026/12/09/text-of-the-bank-of-canadas-latest-policy-interest-rate-decision/",
+      "image": "https://www.cp24.com/resizer/v2/MA6G3O33ZJH5PGH35P2MBBI6KY.JPG?auth=234c2fb847221f2629450f6858ad9d6191aa6e1ca09e8cdaecf70904c3e7ddcb&smart=true&width=7527&height=4788",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 9",
+      "date": "2026-12-09T19:16:33.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Bank of Canada raises key interest rate for second time in a row",
       "url": "https://www.cp24.com/news/canada/2026/12/09/bank-of-canada-raises-key-interest-rate-for-second-time-in-a-row/",
       "image": "https://www.cp24.com/resizer/v2/NAONKADKVRFDBEDLAD7HHUFHQE.jpg?auth=c481bc704fa65ec1bb4fd9cdd4bd507e78bcdf4ae7dc012b4f9dd82c473d4242&smart=true&width=1920&height=1080",
@@ -100,19 +112,7 @@
       "group": "policy"
     },
     {
-      "title": "Bank of Canada hikes rates, says it is well placed to manage risks",
-      "url": "https://www.cp24.com/news/canada/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks/",
-      "image": "https://www.cp24.com/resizer/v2/NAONKADKVRFDBEDLAD7HHUFHQE.jpg?auth=c481bc704fa65ec1bb4fd9cdd4bd507e78bcdf4ae7dc012b4f9dd82c473d4242&smart=true&width=1920&height=1080",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 9",
-      "date": "2026-12-09T18:46:09.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Bank of Canada raises key interest rate to 2.75%",
+      "title": "Bank of Canada raises key interest rate to 2.75% amid inflation concerns",
       "url": "https://www.cbc.ca/news/business/livestory/interest-rates-announcement-benchmark-bank-tiff-macklem-9.7453822?cmp=rss",
       "image": "https://i.cbc.ca/ais/77f9d716-23ea-4bdb-bdf8-2a4aa9355f39,1796662762906/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C273%2C4582%2C2577%29%3B",
       "source": "CBC News",
@@ -201,24 +201,19 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
-      "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
       "kept": 4
     },
     {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
+    },
+    {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
     },
     {
       "source": "Canada Media Fund",
@@ -233,6 +228,11 @@
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
+      "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
       "kept": 4
     }
   ]
