@@ -104,29 +104,59 @@ async function bond5() {
   };
 }
 
-async function policyRate(todayIso) {
+// Latest rate decision straight from the Bank of Canada's press releases (Dec 9, 2026). The Valet series only shows a new
+// rate once it takes effect (the day after the announcement), so without this the site lags a day behind every decision.
+const FRAC = { '¼': .25, '½': .5, '¾': .75 };
+async function latestDecision() {
+  const items = [];
+  for (const u of ['https://www.bankofcanada.ca/content_type/press-releases/feed/', 'https://www.bankofcanada.ca/content_type/press/feed/']) {
+    try { items.push(...await readFeed(u)); } catch (e) { console.error('! BoC feed', e.message); }
+  }
+  const hits = items.map(i => {
+    const m = i.title.match(/\b(raises|increases|lowers|cuts|reduces|maintains|holds)\b[^%]*?\b(?:policy|overnight)[^%]*?(\d+(?:\.\d+)?)?\s*([¼½¾])?\s*(?:%|per cent)/i);
+    if (!m || !i.date || (!m[2] && !m[3])) return null;
+    const v = (m[2] ? parseFloat(m[2]) : 0) + (m[3] ? FRAC[m[3]] : 0);
+    return { v, verb: m[1].toLowerCase(), d: i.date.toLocaleDateString('en-CA', { timeZone: TZ }), url: i.url, title: i.title };
+  }).filter(Boolean).sort((a, b) => a.d < b.d ? 1 : -1);
+  if (hits[0]) console.log('BoC latest decision:', hits[0]);
+  return hits[0] || null;
+}
+
+async function policyRate(todayIso, dec) {
   const o = await valet('V39079', 400);
   const last = o[o.length - 1];
   let since = o[0].d, changedBy = null;
   for (let i = o.length - 1; i > 0; i--) {
     if (o[i].v !== o[i - 1].v) { since = o[i].d; changedBy = o[i].v - o[i - 1].v; break; }
   }
-  const next = BOC_DATES.find(d => d >= todayIso);
-  const sinceTxt = changedBy == null ? 'Unchanged for over a year' :
+  const announced = dec && dec.d === todayIso; // today's decision is out, so point to the one after
+  const next = BOC_DATES.find(d => announced ? d > todayIso : d >= todayIso);
+  let value = last.v, asOf = 'Bank of Canada · ' + fmtDay(last.d), url = URLS.policy;
+  let sinceTxt = changedBy == null ? 'Unchanged for over a year' :
     (changedBy > 0 ? 'Raised' : 'Cut') + ' ' + Math.abs(changedBy).toFixed(2) + ' pts, in effect since ' + fmtDay(since);
+  // A decision announced after Valet's latest day wins: show the new rate right away.
+  if (dec && dec.d >= last.d && Math.abs(dec.v - last.v) > 0.001) {
+    const ch = dec.v - last.v;
+    value = dec.v; url = dec.url || url; asOf = 'Bank of Canada announcement · ' + fmtDay(dec.d);
+    sinceTxt = (ch > 0 ? 'Raised' : 'Cut') + ' ' + Math.abs(ch).toFixed(2) + ' pts on ' + fmtDay(dec.d) + ' (takes effect the next day)';
+  } else if (dec && dec.d >= last.d && /maintains|holds/.test(dec.verb)) {
+    asOf = 'Bank of Canada announcement · ' + fmtDay(dec.d); url = dec.url || url;
+    sinceTxt = 'Held on ' + fmtDay(dec.d) + '. ' + sinceTxt;
+  }
   return {
     name: 'Bank of Canada rate',
-    value: last.v.toFixed(2) + '%',
+    value: value.toFixed(2) + '%',
     delta: next ? { value: fmtDay(next).replace(/, \d{4}$/, ''), label: 'next decision', dir: 'event' } : null,
     note: sinceTxt + '. Sets the base for prime, variable mortgages and savings rates.',
-    as_of: 'Bank of Canada · ' + fmtDay(last.d),
-    url: URLS.policy,
+    as_of: asOf,
+    url,
   };
 }
 
-async function postedRate(series, name, note) {
+async function postedRate(series, name, note, dec) {
   const o = await valet(series, 2);
   const last = o[o.length - 1], before = o[o.length - 2];
+  if (dec && dec.d > last.d && !/maintains|holds/.test(dec.verb)) note = 'Weekly figure from ' + fmtDay(last.d) + ', before the Bank of Canada ' + (/raises|increases/.test(dec.verb) ? 'raised' : 'cut') + ' its rate on ' + fmtDay(dec.d) + '. Banks usually move prime by the same amount within a day. ' + note;
   const d = before ? +(last.v - before.v).toFixed(2) : null;
   return {
     name,
@@ -371,12 +401,13 @@ async function safe(fn, fallbackNames) {
   catch (e) { console.error('!', e.message); return fallbackNames.map(prevItem).filter(Boolean); }
 }
 
+const dec = await latestDecision().catch(e => { console.error('!', e.message); return null; });
 const [g, fx, b5, pol, prime, mort, gic, col] = await Promise.all([
   safe(gas, ['Gas (regular, national avg.)']),
   safe(loonie, ['Canadian dollar']),
   safe(bond5, ['5-year Canada bond yield']),
-  safe(() => policyRate(todayIso), ['Bank of Canada rate']),
-  safe(() => postedRate('V80691311', 'Prime rate', 'What banks charge their best customers; variable loans and lines of credit move with it.'), ['Prime rate']),
+  safe(() => policyRate(todayIso, dec), ['Bank of Canada rate']),
+  safe(() => postedRate('V80691311', 'Prime rate', 'What banks charge their best customers; variable loans and lines of credit move with it.', dec), ['Prime rate']),
   safe(() => postedRate('V80691335', '5-yr fixed mortgage (posted)', 'Big banks’ advertised rate. Most borrowers get a lower, discounted rate.'), ['5-yr fixed mortgage (posted)']),
   safe(() => postedRate('V80691339', '1-year GIC', 'Typical rate banks pay on a 1-year guaranteed investment certificate.'), ['1-year GIC']),
   safe(costOfLiving, ['Inflation (CPI)', 'Food prices', 'Unemployment rate']),
