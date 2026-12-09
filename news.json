@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 9, 2026, 8:15 AM ET",
+  "generated_at": "Dec 9, 2026, 8:19 AM ET",
   "date_key": "2026-12-09",
-  "updated_ts": 1796822158355,
+  "updated_ts": 1796822356490,
   "articles": [
     {
       "title": "Trump Reportedly Demands Rate Cut Ahead of Fed Decision",
@@ -46,14 +46,14 @@
       "ts": 1796795760000
     },
     {
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+      "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "snippet": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108566148-1796717024483-gettyimages-2307616792-AFP_D9JG4PW.jpeg?v=1796782495&w=1920&h=1080",
-      "time": "Dec 9, 8:10 AM",
+      "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+      "snippet": "Traders looked ahead to the Federal Reserve's rate policy decision, due on Wednesday afternoon.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108316787-1780584405108-gettyimages-2279812242-mms18712_aqiscxbg.jpeg?v=1780584477&w=1920&h=1080",
+      "time": "Dec 9, 8:16 AM",
       "coverage": 4,
-      "ts": 1796821834000
+      "ts": 1796822193000
     },
     {
       "title": "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
@@ -206,6 +206,14 @@
   ],
   "ticker": [
     {
+      "time": "8:17 AM",
+      "title": "CNBC — 'Machine speed’ defense: FBI warns hackers can strike in under three hours as AI",
+      "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+      "ts": 1796822248000,
+      "snippet": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108204746-1758924266593-gettyimages-2237218326-Justice_Department_Reportedly_Seeking_Indictment_On_Former_FBI_Director_James_Comey.jpeg?v=1758924323&w=1920&h=1080"
+    },
+    {
       "time": "8:11 AM",
       "title": "Bloomberg — This Is a Market That Is Tough to Trade, Says BofA’s Subramanian",
       "url": "https://www.bloomberg.com/news/videos/2026-12-09/this-is-a-market-that-is-tough-to-trade-subramanian-video",
@@ -224,19 +232,19 @@
     },
     {
       "time": "8:10 AM",
+      "title": "CNBC — Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "ts": 1796821834000,
+      "snippet": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566148-1796717024483-gettyimages-2307616792-AFP_D9JG4PW.jpeg?v=1796782495&w=1920&h=1080"
+    },
+    {
+      "time": "8:10 AM",
       "title": "Globe and Mail — CIBC raises profitability target as part of new growth strategy",
       "url": "https://www.theglobeandmail.com/business/article-cibc-raises-profitability-target-as-part-of-new-growth-strategy/",
       "ts": 1796821800000,
       "snippet": "Bank wants to bolster its profitability while investing in long-term initiatives, CEO Culham says",
       "image": "https://www.theglobeandmail.com/pf/resources/assets/meta/facebook-1200x630.png?d=1005"
-    },
-    {
-      "time": "8:09 AM",
-      "title": "CNBC — Stock futures slip as traders await Fed interest rate decision: Live updates",
-      "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-      "ts": 1796821787000,
-      "snippet": "Traders looked ahead to the Federal Reserve's rate policy decision, due on Wednesday afternoon.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108316787-1780584405108-gettyimages-2279812242-mms18712_aqiscxbg.jpeg?v=1780584477&w=1920&h=1080"
     },
     {
       "time": "8:09 AM",
@@ -253,6 +261,15 @@
       "ts": 1796821534000,
       "snippet": "Company cut its annual sales forecast in Heidi O’Neill’s first earnings report",
       "image": "https://www.theglobeandmail.com/resizer/v2/BXNNDCNORFFABFSXZJZRCG6XWQ.JPG?auth=429e12edb8c3d996badc5fe74a08bacbb87ce8a71db182e756890f1703d5f2ba&smart=true&width=5114&height=3600"
+    },
+    {
+      "time": "8:02 AM",
+      "title": "Bloomberg — Angha, Özdemir on Middle East Conflict and Capital",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/angha-ozdemir-on-middle-east-conflict-and-capital-video",
+      "ts": 1796821362000,
+      "snippet": "Negah Angha, Geopolitical & National Security Expert; Former White House National Security Council & US Diplomat and Ebru Özdemir, Chairperson, Limak Holding, discuss Middle East investment and regional risks with…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "8:00 AM",
@@ -286,22 +303,6 @@
       "ts": 1796820960000,
       "snippet": "The Dutch government has pushed against Washington for its MATCH Act, which pushes allies to align their export controls with the U.S.",
       "image": "https://images.mktw.net/im-98471302"
-    },
-    {
-      "time": "7:52 AM",
-      "title": "CNBC — Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-      "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
-      "ts": 1796820766000,
-      "snippet": "Moody’s recently lowered its outlook on Stellantis’ bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108566997-1796799014285-gettyimages-2281300758-bb2_2822_b4ihyokx.jpeg?v=1796802763&w=1920&h=1080"
-    },
-    {
-      "time": "7:51 AM",
-      "title": "CNBC — Lululemon says it will exit footwear category, reports declining sales",
-      "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-      "ts": 1796820681000,
-      "snippet": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108567132-1796820612671-gettyimages-2208352935-jr_14240_w3v2zcd4.jpeg?v=1796820640&w=1920&h=1080"
     }
   ]
 }
