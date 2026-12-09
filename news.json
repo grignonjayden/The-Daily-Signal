@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 9, 2026, 10:28 AM ET",
+  "generated_at": "Dec 9, 2026, 10:31 AM ET",
   "date_key": "2026-12-09",
-  "updated_ts": 1796830086408,
+  "updated_ts": 1796830283896,
   "articles": [
     {
       "title": "Stocks Up Slightly as Tech Names Slip Ahead of Rate Decision",
@@ -24,6 +24,16 @@
       "ts": 1796828270000
     },
     {
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "snippet": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108567147-1796821784944-gettyimages-2308329148-aw1a1813_ifddic3n.jpeg?v=1796821815&w=1920&h=1080",
+      "time": "Dec 9, 10:29 AM",
+      "coverage": 4,
+      "ts": 1796830167000
+    },
+    {
       "title": "TSX rises as energy and tech shares offset concerns over Bank of Canada rate hike",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/tsx-futures-point-lower-ahead-of-bank-of-canada-fed-rate-decisions-5076201",
@@ -32,16 +42,6 @@
       "time": "Dec 9, 10:04 AM",
       "coverage": 4,
       "ts": 1796828649000
-    },
-    {
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "snippet": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108567147-1796821784944-gettyimages-2308329148-aw1a1813_ifddic3n.jpeg?v=1796821815&w=1920&h=1080",
-      "time": "Dec 9, 8:10 AM",
-      "coverage": 4,
-      "ts": 1796821834000
     },
     {
       "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
@@ -155,6 +155,24 @@
   ],
   "official": [
     {
+      "title": "Canadian System of Environmental–Economic Accounts: Energy use and greenhouse gas emissions, 2024",
+      "source": "Statistics Canada",
+      "url": "https://www.statcan.gc.ca/daily-quotidien/261209/dq261209a-eng.htm",
+      "snippet": "In 2024, Canada's overall energy use increased by 1.0%, compared with one year earlier, and greenhouse gas emissions grew 0.1%. Canada's economy continued to grow in 2024, with real gross domestic product by industry…",
+      "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261209/cg261209a001-eng.png",
+      "time": "Dec 9, 8:30 AM",
+      "ts": 1796823000000
+    },
+    {
+      "title": "Activities of multinational enterprises in Canada and abroad, 2024 (actual) and 2025 (preliminary)",
+      "source": "Statistics Canada",
+      "url": "https://www.statcan.gc.ca/daily-quotidien/261209/dq261209b-eng.htm",
+      "snippet": "The number of jobs at multinational enterprises in Canada declined slightly to 5.30 million in 2025. Merchandise exports by multinational enterprises also decreased, while capital investment rose. Outside of Canada,…",
+      "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261209/cg261209b001-eng.png",
+      "time": "Dec 9, 8:30 AM",
+      "ts": 1796823000000
+    },
+    {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "source": "Bank of Canada",
       "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
@@ -173,24 +191,6 @@
       "fallback_image": true,
       "time": "Dec 8, 9:06 AM",
       "ts": 1796738793000
-    },
-    {
-      "title": "Canadian international merchandise trade, October 2026",
-      "source": "Statistics Canada",
-      "url": "https://www.statcan.gc.ca/daily-quotidien/261208/dq261208a-eng.htm",
-      "snippet": "In October, Canada's merchandise exports decreased 1.6%, while imports edged down 0.2%. As a result, Canada's merchandise trade surplus with the world narrowed from $5.7 billion in September to $4.5 billion in October.",
-      "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261208/cg261208a001-eng.png",
-      "time": "Dec 8, 8:30 AM",
-      "ts": 1796736600000
-    },
-    {
-      "title": "Canadian international trade in services, October 2026",
-      "source": "Statistics Canada",
-      "url": "https://www.statcan.gc.ca/daily-quotidien/261208/dq261208b-eng.htm",
-      "snippet": "In October, Canada's exports of services fell 1.7% to $20.5 billion, and its imports declined 1.4% to $21.1 billion. As a result, Canada's monthly international trade in services deficit widened from $0.5 billion in…",
-      "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261208/cg261208b001-eng.png",
-      "time": "Dec 8, 8:30 AM",
-      "ts": 1796736600000
     },
     {
       "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
@@ -214,6 +214,14 @@
     }
   ],
   "ticker": [
+    {
+      "time": "10:30 AM",
+      "title": "CNBC — Options traders see historic earnings move for this Nvidia-linked giant",
+      "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
+      "ts": 1796830256000,
+      "snippet": "Oracle options are implying an historically large move when it reports next week",
+      "image": "https://image.cnbcfm.com/api/v1/image/108468745-1793103926982-gettyimages-2234722679-_73a3321_cmlbiuj4.jpeg?v=1793642583&w=1920&h=1080"
+    },
     {
       "time": "10:18 AM",
       "title": "WSJ Markets — Natural Gas Higher Even With Weaker Fundamentals",
@@ -299,13 +307,6 @@
       "url": "https://www.investing.com/news/stock-market-news/campbells-shares-dip-as-snack-slump-and-margin-squeeze-overshadow-earnings-beat-5076882",
       "ts": 1796828874000,
       "image": "https://content-media.investing.com/news/CampbellSoup_800x533_L_1599204036.jpg"
-    },
-    {
-      "time": "10:07 AM",
-      "title": "Investing.com — Why is Dell Technologies stock climbing today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-dell-technologies-stock-climbing-today-93CH-5076879",
-      "ts": 1796828823000,
-      "image": "https://content-media.investing.com/news/LYNXMPED0C0KP_M.jpg"
     }
   ]
 }
