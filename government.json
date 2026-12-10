@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 10, 2026, 7:49 AM ET",
+  "generated_at": "Dec 10, 2026, 8:23 AM ET",
   "date_key": "2026-12-10",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "West Fraser Timber expects lower 2027 capital expenditures",
+      "url": "https://www.cp24.com/news/money/2026/12/10/west-fraser-timber-expects-lower-2027-capital-expenditures/",
+      "image": "https://www.cp24.com/resizer/v2/TFT5YGWHSZJGPHSXDBL3CIS4UE.jpg?auth=2b506422d5d8d2862b859fb9fd026aac354e37529466f033db184be4f2d832fe&smart=true&width=1400&height=871",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Infrastructure",
+      "time": "Dec 10",
+      "date": "2026-12-10T12:54:23.000Z",
+      "group": "sector"
+    },
     {
       "title": "Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says",
       "url": "https://www.cp24.com/news/entertainment/2026/12/10/unsecure-landing-gear-on-motley-crue-singers-jet-went-undetected-before-fatal-crash-report-says/",
@@ -13,18 +25,6 @@
       "sector": "General",
       "time": "Dec 10",
       "date": "2026-12-10T12:35:21.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Pro sports embrace lucrative betting deals as athletes break laws",
-      "url": "https://www.cp24.com/news/sports/2026/12/10/pro-sports-embrace-lucrative-betting-deals-as-athletes-break-laws/",
-      "image": "https://www.cp24.com/resizer/v2/GI3GMUL2N4U7L7HMGGVVVKXTLY.jpg?auth=5536ee397d2a912b344fb50d3716f0df6625475052f83c970d2a39a7e39119d4&smart=true&width=1400&height=935",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 10",
-      "date": "2026-12-10T11:58:32.000Z",
       "group": "sector"
     },
     {
@@ -192,6 +192,11 @@
       "kept": 1
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
+    },
+    {
       "source": "ISED",
       "fetched": 20,
       "kept": 4
@@ -205,11 +210,6 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 3
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
     }
   ]
 }
