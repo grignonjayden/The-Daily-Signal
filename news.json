@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 10, 2026, 1:02 AM ET",
+  "generated_at": "Dec 10, 2026, 1:06 AM ET",
   "date_key": "2026-12-10",
-  "updated_ts": 1796882576568,
+  "updated_ts": 1796882775408,
   "articles": [
     {
       "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
@@ -394,6 +394,17 @@
       "ts": 1796844550000
     },
     {
+      "title": "Megaspeed denies Chinese CEO accused in Nvidia scheme was its employee",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-megaspeed-denies-chinese-ceo-accused-in-nvidia-scheme-was-its-employee/",
+      "snippet": "U.S. Justice Department unsealed charges this week accusing Shuwei ‘Sam’ Shao of conspiring to divert Nvidia chips to China",
+      "image": "https://www.theglobeandmail.com/resizer/v2/3I3BHH6XAZGOZCHF5ML3ZBOBTY.jpg?auth=05f545344d86dcab8ab8e99c0b9d52e6982a1219f886f5ad32c1299b6fa8dfe9&smart=true&width=5214&height=3476",
+      "time": "Dec 9, 1:52 PM",
+      "coverage": 5,
+      "region": "us",
+      "ts": 1796842341000
+    },
+    {
       "title": "China faces record oil demand drop as Iran war accelerates energy shift: Bloomberg",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/china-faces-record-oil-demand-drop-as-iran-war-accelerates-energy-shift-bloomberg-93CH-5078180",
@@ -441,17 +452,6 @@
       "ts": 1796877526000
     },
     {
-      "title": "Megaspeed denies Chinese CEO accused in Nvidia scheme was its employee",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-megaspeed-denies-chinese-ceo-accused-in-nvidia-scheme-was-its-employee/",
-      "snippet": "U.S. Justice Department unsealed charges this week accusing Shuwei ‘Sam’ Shao of conspiring to divert Nvidia chips to China",
-      "image": "https://www.theglobeandmail.com/resizer/v2/3I3BHH6XAZGOZCHF5ML3ZBOBTY.jpg?auth=05f545344d86dcab8ab8e99c0b9d52e6982a1219f886f5ad32c1299b6fa8dfe9&smart=true&width=5214&height=3476",
-      "time": "Dec 9, 1:52 PM",
-      "coverage": 4,
-      "region": "us",
-      "ts": 1796842341000
-    },
-    {
       "title": "Major U.S. Stock Indexes Fall; Fed’s Warsh Defends Rate Increase",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
@@ -492,36 +492,17 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Federal Reserve: HTTP 404 · https://www.federalreserve.gov/feeds/press_all.xml",
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics"
   ],
   "official": [
-    {
-      "title": "Federal Reserve issues FOMC statement",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "snippet": "Federal Reserve issues FOMC statement",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 9, 2:00 PM",
-      "ts": 1796842800000
-    },
-    {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "snippet": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 9, 2:00 PM",
-      "ts": 1796842800000
-    },
     {
       "title": "Minister Champagne to host provincial and territorial Finance Ministers in Ottawa, promote shared growth agenda",
       "source": "Finance Canada",
