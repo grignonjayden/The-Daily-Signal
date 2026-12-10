@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 10, 2026, 3:55 PM ET",
+  "generated_at": "Dec 10, 2026, 3:58 PM ET",
   "date_key": "2026-12-10",
-  "updated_ts": 1796936121408,
+  "updated_ts": 1796936339012,
   "articles": [
     {
       "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
@@ -28,6 +28,18 @@
       "ts": 1796932195000
     },
     {
+      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+      "snippet": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108027302-1724954436051-108027302-1724954167573-gettyimages-995761246-775159596.jpeg?v=1765828369&w=1920&h=1080",
+      "time": "Dec 10, 1:22 PM",
+      "coverage": 7,
+      "region": "us",
+      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
+      "ts": 1796926959000
+    },
+    {
       "title": "Canada is creating a full-fledged foreign spy service",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/politics/article/canada-is-creating-a-full-fledged-foreign-spy-service/",
@@ -48,18 +60,6 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1796929888000
-    },
-    {
-      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
-      "snippet": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108027302-1724954436051-108027302-1724954167573-gettyimages-995761246-775159596.jpeg?v=1765828369&w=1920&h=1080",
-      "time": "Dec 10, 1:22 PM",
-      "coverage": 6,
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1796926959000
     },
     {
       "title": "Bank of Canada’s new forecasting model contributes to more aggressive rate hikes",
@@ -356,7 +356,7 @@
       "snippet": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
       "image": "https://image.cnbcfm.com/api/v1/image/108027302-1724954436051-108027302-1724954167573-gettyimages-995761246-775159596.jpeg?v=1765828369&w=1920&h=1080",
       "time": "Dec 10, 1:22 PM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "us",
       "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
       "ts": 1796926959000
@@ -408,15 +408,15 @@
       "ts": 1796910028000
     },
     {
-      "title": "Luigi Mangione must face state murder trial, New York court rules",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o?at_medium=RSS&at_campaign=rss",
-      "snippet": "Mangione has admitted in federal court to killing a health insurance executive, but his lawyers argue he should not face a second trial for the same murder.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0829/live/12758010-f4be-11f1-adce-d13ac0b54061.jpg",
-      "time": "Dec 10, 12:31 PM",
-      "coverage": 4,
-      "region": "us",
-      "ts": 1796923899000
+      "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/",
+      "snippet": "Gadi Eisenkot's victory on Thursday, while narrow, sends Benjamin Netanyahu into the opposition and disbands the most nationalist and religious government in Israeli history.",
+      "image": "https://www.cp24.com/resizer/v2/GGDHYR4ZMFHORB3SF22MTSZAHY.jpg?auth=f552e754192701a435dacf9b19be5cbbf3aed29b17514698946d6fe8b8dc881c&smart=true&width=3000&height=1688",
+      "time": "Dec 10, 3:53 PM",
+      "coverage": 3,
+      "region": "world",
+      "ts": 1796936024000
     },
     {
       "title": "Hack of FBI jobs portal compromised personal information on more than 100,000 people, lawmaker says",
@@ -428,29 +428,6 @@
       "coverage": 2,
       "region": "us",
       "ts": 1796923018000
-    },
-    {
-      "title": "Trump administration urges NYC to accept federal agents to secure subway as city beefs up security after fatal beating",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/10/trump-administration-urges-nyc-to-accept-federal-agents-to-secure-subway-as-city-beefs-up-security-after-fatal-beating/",
-      "snippet": "The Trump administration on Wednesday urged New York City Mayor Zohran Mamdani to allow federal agents to patrol the city’s subway system, calling local efforts to bolster security with more police officers and…",
-      "image": "https://www.cp24.com/resizer/v2/OIQKPY2KDVFFJJ5M4BPM6HZZUM.JPG?auth=ed23b1e3a2cdbd2385208b7191fbe05bfb284967342316711414ba16b445536c&smart=true&width=3000&height=2250",
-      "time": "Dec 10, 3:06 PM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1796933209000
-    },
-    {
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-      "snippet": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
-      "time": "Dec 9, 4:02 PM",
-      "coverage": 5,
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1796850157000
     },
     {
       "title": "Nvidia's Huang Returns to Capitol Hill for Closed Hearing",
@@ -477,6 +454,17 @@
       "ts": 1796908739000
     },
     {
+      "title": "Luigi Mangione must face state murder trial, New York court rules",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o?at_medium=RSS&at_campaign=rss",
+      "snippet": "Mangione has admitted in federal court to killing a health insurance executive, but his lawyers argue he should not face a second trial for the same murder.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0829/live/12758010-f4be-11f1-adce-d13ac0b54061.jpg",
+      "time": "Dec 10, 12:31 PM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1796923899000
+    },
+    {
       "title": "U.S. to extend trade truce with China as Trump prepares to meet Xi",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/world/us-politics/article-us-to-extend-trade-truce-with-china-as-trump-prepares-to-meet-xi/",
@@ -486,6 +474,18 @@
       "coverage": 3,
       "region": "us",
       "ts": 1796917871000
+    },
+    {
+      "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
+      "snippet": "Three Democratic-appointed governors questioned the rule, which will allow America’s banks to hold billions of dollars less in capital to protect against economic downturns.",
+      "image": "https://images.wsj.net/im-82957166",
+      "time": "Dec 10, 12:38 PM",
+      "coverage": 2,
+      "region": "us",
+      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
+      "ts": 1796924280000
     }
   ],
   "outlets": [
@@ -507,8 +507,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -597,6 +597,33 @@
   ],
   "ticker": [
     {
+      "time": "4:06 PM",
+      "title": "CP24 — Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
+      "url": "https://www.cp24.com/news/world/2026/12/10/zelenskyy-says-russia-is-preparing-more-disruption-in-europe-and-boosting-its-kaliningrad-forces/",
+      "ts": 1796936789000,
+      "region": "world",
+      "snippet": "Russia is preparing more destabilization operations in Europe and is building up its military presence in the Kaliningrad exclave between Poland and Lithuania, Ukrainian President Volodymyr Zelenskyy said Thursday,…",
+      "image": "https://www.cp24.com/resizer/v2/M2HYSKA3YANIWJJTFPZ66F7MCI.jpg?auth=4d45fa209315e421b56681edc0d4f760dfbe1af5b87e33289c0a14810c5b4b63&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "4:05 PM",
+      "title": "CP24 — An unknown John le Carré story featuring George Smiley has been found after six decades",
+      "url": "https://www.cp24.com/news/entertainment/2026/12/10/an-unknown-john-le-carre-story-featuring-george-smiley-has-been-found-after-six-decades/",
+      "ts": 1796936723000,
+      "region": "ca",
+      "snippet": "A previously unknown novella by John le Carré has been discovered “in a musty box” among the late author’s papers and will be published next year, the le Carré estate said Thursday.",
+      "image": "https://www.cp24.com/resizer/v2/AXNCBMRZ7DIKWCPFPGJJ56NFQA.jpg?auth=785fae5a5201af933bc2508311e4b159c508931392c6c341ccdec7dbf3cb0669&smart=true&width=1400&height=962"
+    },
+    {
+      "time": "3:56 PM",
+      "title": "CP24 — Did the U.S. push Canada to grow it’s spy service?",
+      "url": "https://www.cp24.com/news/canada/2026/12/10/did-the-us-push-canada-to-grow-its-spy-service/",
+      "ts": 1796936178000,
+      "region": "ca",
+      "snippet": "Canadian officials insist the expansion of Canada’s spy craft abroad is a self-imposed response to its own limitations, not a reaction to strained relations with the United States.",
+      "image": "https://www.cp24.com/resizer/v2/L3O5WY6RGFCKPJZMBFFIX476BE.png?auth=03d0ba79478d650b8bfe79bb36ba5c5b4945d45aa83ba8926c260ceb775c08e5&smart=true&width=1920&height=1080"
+    },
+    {
       "time": "3:56 PM",
       "title": "CP24 — Canadian grocery shopping conglomerate drops 2027 outlook",
       "url": "https://www.cp24.com/news/money/2026/12/10/empire-co-reports-156m-q2-profit-down-from-159m-a-year-ago-sales-edged-higher/",
@@ -604,6 +631,14 @@
       "region": "ca",
       "snippet": "Empire Co. Ltd. dropped its forecast for fiscal 2027 as consumers cut back on their grocery budgets amid economic uncertainty and persistent affordability issues.",
       "image": "https://www.cp24.com/resizer/v2/TGYVY3EWH3C3OHWRSBIZONE4SA.jpg?auth=5adb61fb9b5545b60de95e0768599615d02349eec2aac96f615fe5d7fc782ef8&smart=true&width=1400&height=787"
+    },
+    {
+      "time": "3:55 PM",
+      "title": "Investing.com — Exclusive-Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivemegaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings-5080275",
+      "ts": 1796936115000,
+      "region": "world",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB92CB_L.jpg"
     },
     {
       "time": "3:54 PM",
@@ -615,13 +650,13 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108551224-17945919192026-11-13t174126z_479892124_rc21noakhww5_rtrmadp_0_usa-stocks.jpeg?v=1794591950&w=1920&h=1080"
     },
     {
-      "time": "3:49 PM",
-      "title": "CNBC — Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
-      "url": "https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html",
-      "ts": 1796935756000,
-      "region": "world",
-      "snippet": "Gadi Eisenkot, a retired general, will be the next Israeli prime minister after winning a confidence vote in parliament to form a new government.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108568580-1796934795448-Israel_Holds_Legislative_Elections-2302304476-Getty.jpg?v=1796934870&w=1920&h=1080"
+      "time": "3:48 PM",
+      "title": "CNBC — Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+      "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
+      "ts": 1796935702000,
+      "region": "us",
+      "snippet": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
+      "image": "https://image.cnbcfm.com/api/v1/image/108038632-1727211979102-108038632-1727211834777-gettyimages-2128594775-AFP_34NG7HZ.jpeg?v=1771520756&w=1920&h=1080"
     },
     {
       "time": "3:47 PM",
@@ -661,48 +696,11 @@
     },
     {
       "time": "3:37 PM",
-      "title": "CNBC — IBM sees $30 billion in annual quantum revenue potential within a decade",
-      "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-      "ts": 1796935022000,
+      "title": "Investing.com — Microsoft issues emergency fix for critical flaw under active attack",
+      "url": "https://www.investing.com/news/stock-market-news/microsoft-issues-emergency-fix-for-critical-flaw-under-active-attack-5080278",
+      "ts": 1796935052000,
       "region": "us",
-      "snippet": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108183656-1754669527774-gettyimages-2218892091-AFP_49Q43G8.jpeg?v=1790597370&w=1920&h=1080"
-    },
-    {
-      "time": "3:37 PM",
-      "title": "WSJ Markets — Focus on January Weather Lifts Natural Gas",
-      "url": "https://www.wsj.com/finance/commodities-futures/european-ttf-gas-rises-but-lng-supply-concerns-ease-ded71900?mod=rss_markets_main",
-      "ts": 1796935020000,
-      "region": "us",
-      "snippet": "Natural gas futures posted a gain of 8.9%, closing higher for three straight days with traders choosing to pin their hopes to a cold snap in January.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "3:34 PM",
-      "title": "BBC — Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "ts": 1796934894000,
-      "region": "us",
-      "snippet": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg"
-    },
-    {
-      "time": "3:34 PM",
-      "title": "CP24 — Hit-and-run driver who killed Vaughan teen has prison sentence doubled after pleading guilty to gun, drug charges",
-      "url": "https://www.cp24.com/local/york/2026/12/10/hit-and-run-driver-who-killed-vaughan-teen-has-jail-sentence-doubled-after-pleading-guilty-to-gun-drug-charges/",
-      "ts": 1796934847000,
-      "region": "ca",
-      "snippet": "A man who was given five years in prison in connection with the May 2024 fatal hit-and-run of teenage boy in Vaughan has had his sentence more than doubled, police say.",
-      "image": "https://www.cp24.com/resizer/v2/MXP32CN3XJEOLNGZGKWNZW6ZTU.png?auth=c64897ddfe2c2b2c634e320c52e04112a1d85e0291e51ed9f57d3f62154434af&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "3:30 PM",
-      "title": "Investing.com — UN to delay poll on next leader as Britain holds firm against UAE candidate, sources say",
-      "url": "https://www.investing.com/news/stock-market-news/un-to-delay-poll-on-next-leader-as-britain-holds-firm-against-uae-candidate-sources-say-5080098",
-      "ts": 1796934659000,
-      "region": "world",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB924B_L.jpg"
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB92BZ_L.jpg"
     }
   ]
 }
