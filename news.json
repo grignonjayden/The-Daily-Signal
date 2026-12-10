@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 10, 2026, 5:43 AM ET",
+  "generated_at": "Dec 10, 2026, 5:47 AM ET",
   "date_key": "2026-12-10",
-  "updated_ts": 1796899432906,
+  "updated_ts": 1796899633825,
   "articles": [
     {
       "title": "U.S. Fed lifts key interest rate, signals more hikes to come despite Trump’s pressure",
@@ -10,7 +10,7 @@
       "snippet": "President complained that U.S. rates are too high and holding back the economy in weekend e-mail to board",
       "image": "https://www.theglobeandmail.com/resizer/v2/S4EBOHIZG5EOZKVMVPAF75YULY.jpg?auth=3fc0d4b1916af3defcb64ee2e9199c478fcc2d53ffc7bd42c3bd40bed7a8338d&smart=true&width=5273&height=3515",
       "time": "Dec 9, 7:23 AM",
-      "coverage": 11,
+      "coverage": 12,
       "region": "us",
       "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
       "ts": 1796819017000
@@ -289,15 +289,15 @@
       "ts": 1796844049000
     },
     {
-      "title": "Carney government releases new foreign policy document focused on economy",
+      "title": "Halifax-based company recalls squeeze toys after asbestos found inside some products",
       "source": "Global News",
-      "url": "https://globalnews.ca/news/12185775/carney-government-new-foreign-policy/",
-      "snippet": "The document reiterates Prime Minister Mark Carney's approach to international relations by stressing the need for new partnerships.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Carney-government-new-foreign-policy.jpg?quality=65&#038;strip=all",
-      "time": "Dec 9, 11:43 AM",
-      "coverage": 3,
+      "url": "https://globalnews.ca/news/12186317/orb-factory-squeeze-toys-asbestos-recall/",
+      "snippet": "A Halifax-based company has recalled several types of squeeze toys after Environment Canada enforcement officers discovered they contained small amounts of asbestos.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/recall_16845_2472391A_package_all_lg.jpg?quality=65&#038;strip=all",
+      "time": "Dec 9, 4:03 PM",
+      "coverage": 2,
       "region": "ca",
-      "ts": 1796834610000
+      "ts": 1796850232000
     },
     {
       "title": "Bell, Telus service being restored after cellular outage in Ontario and Manitoba",
@@ -330,7 +330,7 @@
       "snippet": "President complained that U.S. rates are too high and holding back the economy in weekend e-mail to board",
       "image": "https://www.theglobeandmail.com/resizer/v2/S4EBOHIZG5EOZKVMVPAF75YULY.jpg?auth=3fc0d4b1916af3defcb64ee2e9199c478fcc2d53ffc7bd42c3bd40bed7a8338d&smart=true&width=5273&height=3515",
       "time": "Dec 9, 7:23 AM",
-      "coverage": 11,
+      "coverage": 12,
       "region": "us",
       "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
       "ts": 1796819017000
@@ -509,8 +509,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -598,6 +598,33 @@
   ],
   "ticker": [
     {
+      "time": "5:45 AM",
+      "title": "CNBC — Assassin’s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
+      "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
+      "ts": 1796899521000,
+      "region": "world",
+      "snippet": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
+      "image": "https://image.cnbcfm.com/api/v1/image/102170268-AssassinsCreedUnity.jpg?v=1415641184&w=1920&h=1080"
+    },
+    {
+      "time": "5:44 AM",
+      "title": "CityNews — Police to share update on murder of local musician killed in midtown Toronto home invasion",
+      "url": "https://toronto.citynews.ca/2026/12/10/toronto-michael-eckert-home-invasion-update-police/",
+      "ts": 1796899471000,
+      "region": "ca",
+      "snippet": "Police are expected to provide new details Thursday in the homicide investigation into the death of local musician Michael Eckert, who was killed during a violent home invasion in midtown Toronto last month. Chief…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/10/collage-13-scaled.png"
+    },
+    {
+      "time": "5:41 AM",
+      "title": "CP24 — B.C. appointee calls Planned Parenthood a group of ‘sex perverts,’ likens top doctor’s actions to Nazi’s",
+      "url": "https://www.cp24.com/news/canada/2026/12/10/bc-appointee-calls-planned-parenthood-a-group-of-sex-perverts-likens-top-doctors-actions-to-nazis/",
+      "ts": 1796899318000,
+      "region": "ca",
+      "snippet": "The British Columbia government’s newly appointed director of writing and content strategy once likened the actions of the province’s top public health official to those of infamous Nazi physician Josef Mengele.",
+      "image": "https://www.cp24.com/resizer/v2/SK7UTW2USBEVLFOJOXDZ2LOTXE.jpg?auth=69aca255c4f045d1ebf5e497b309a44153ce7235e9dc0e0b1a5f1ab6b16849c5&smart=true&width=1920&height=1080"
+    },
+    {
       "time": "5:31 AM",
       "title": "Investing.com — Birkenstock sees slower fiscal 2027 revenue growth",
       "url": "https://www.investing.com/news/stock-market-news/birkenstock-forecasts-sales-profit-below-estimates-5078662",
@@ -630,15 +657,6 @@
       "region": "us",
       "snippet": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg"
-    },
-    {
-      "time": "5:25 AM",
-      "title": "CNBC — Assassin’s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
-      "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
-      "ts": 1796898330000,
-      "region": "world",
-      "snippet": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
-      "image": "https://image.cnbcfm.com/api/v1/image/102170268-AssassinsCreedUnity.jpg?v=1415641184&w=1920&h=1080"
     },
     {
       "time": "5:24 AM",
@@ -681,22 +699,6 @@
       "snippet": "China pledged to use monetary policy tools including interest-rate cuts and maintain what it called “appropriate” fiscal spending, largely reaffirming guidance from a year ago at a key meeting to sketch out economic…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "5:19 AM",
-      "title": "Investing.com — Why is Ocado stock surging today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-ocado-stock-surging-today-93CH-5078690",
-      "ts": 1796897960000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg"
-    },
-    {
-      "time": "5:18 AM",
-      "title": "Investing.com — Why is Five Below stock sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-five-below-stock-sliding-today-93CH-5078688",
-      "ts": 1796897932000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXNPEC0Q0MJ_M.jpg"
     }
   ]
 }
