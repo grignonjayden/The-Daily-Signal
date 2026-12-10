@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 10, 2026, 3:58 AM ET",
+  "generated_at": "Dec 10, 2026, 4:32 AM ET",
   "date_key": "2026-12-10",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Modi's visit a stunning reversal of Canada-India diplomatic ties",
+      "url": "https://www.cbc.ca/news/world/india-modi-visit-canada-diplomatic-renewal-9.7453139?cmp=rss",
+      "image": "https://i.cbc.ca/ais/dc7bca10-5973-4161-afa4-eddf146246f7,1796857911219/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C256%2C8359%2C4701%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Trade",
+      "time": "Dec 10",
+      "date": "2026-12-10T09:00:00.000Z",
+      "group": "sector"
+    },
     {
       "title": "The U.S. House passes a short-term government funding bill to avoid a looming shutdown",
       "url": "https://www.cp24.com/news/world/2026/12/09/the-us-house-passes-a-short-term-government-funding-bill-to-avoid-a-looming-shutdown/",
@@ -64,6 +76,18 @@
       "group": "sector"
     },
     {
+      "title": "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
+      "url": "https://www.cbc.ca/news/business/bank-of-canada-rates-2027-9.7455121?cmp=rss",
+      "image": "https://i.cbc.ca/ais/4c6c75e7-70d8-4806-9122-eb8c3e1db91a,1796858194766/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5333%2C2999%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 10",
+      "date": "2026-12-10T09:00:00.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Doug Ford calls Bank of Canada rate hike ‘completely unacceptable’",
       "url": "https://www.cp24.com/politics/queens-park/2026/12/09/doug-ford-calls-bank-of-canada-rate-hike-completely-unacceptable/",
       "image": "https://www.cp24.com/resizer/v2/W2ZNH3JWF5E7THCTF73FPEIELM.jpg?auth=90d54d1c8b2d9a1a9b7685301e0b7626b169b8509ab940118864ad1397f59c26&smart=true&width=1920&height=1080",
@@ -122,18 +146,6 @@
       "time": "Dec 9",
       "date": "2026-12-09T09:47:11.000Z",
       "group": "policy"
-    },
-    {
-      "title": "Monetary Policy Decision Press Conference Opening Statement",
-      "url": "https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/",
-      "image": "https://www.bankofcanada.ca/wp-content/uploads/2018/05/4.jpg",
-      "source": "Bank of Canada",
-      "badge": "BoC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 9",
-      "date": "2026-12-09T09:45:34.000Z",
-      "group": "policy"
     }
   ],
   "sources": [
@@ -177,14 +189,14 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
+      "source": "CBC News",
+      "fetched": 40,
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 2
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
     },
     {
       "source": "CDEV",
