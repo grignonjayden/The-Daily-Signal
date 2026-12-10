@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 10, 2026, 2:08 PM ET",
+  "generated_at": "Dec 10, 2026, 2:12 PM ET",
   "date_key": "2026-12-10",
-  "updated_ts": 1796929728234,
+  "updated_ts": 1796929935895,
   "articles": [
     {
       "title": "Carney reveals plan for foreign spy service",
@@ -151,16 +151,16 @@
       "ts": 1796921035000
     },
     {
-      "title": "U.S. Federal Reserve ignores Trump’s demands, raises key interest rates",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/us-federal-reserve-lifts-key-interest-rate-by-a-quarter-point-and-signals-more-hikes-to-come-despite-trumps-pressure/",
-      "snippet": "The U.S. Federal Reserve brushed off U.S. President Donald Trump’s complaints that interest rates are too high and hiked its benchmark rate Wednesday while suggesting more rate hikes are likely next year.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/JANGRW3CVZPDP6XDVLWDLEGZRM.jpg?auth=42be8571a15aef6e3afdc09db520f58144d0191f2659c4e6dbf194736fb98514&smart=true&width=1400&height=933",
-      "time": "Dec 9, 7:36 PM",
-      "coverage": 6,
+      "title": "Nvidia Set to Erase $952 Billion Jump From Huang’s Return as CEO",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-set-to-erase-952-billion-jump-from-huang-s-return-as-ceo",
+      "snippet": "Nvidia Corp. shares are on pace to wipe out the $952 billion rally that followed the chipmaker’s shocking decision to reinstate Jensen Huang as chief executive officer in the span of just a dozen trading days.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 10, 1:47 PM",
+      "coverage": 4,
       "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1796863008000
+      "ts": 1796928463000
     }
   ],
   "articles_ca": [
@@ -370,18 +370,6 @@
       "ts": 1796928880000
     },
     {
-      "title": "U.S. Federal Reserve ignores Trump’s demands, raises key interest rates",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/us-federal-reserve-lifts-key-interest-rate-by-a-quarter-point-and-signals-more-hikes-to-come-despite-trumps-pressure/",
-      "snippet": "The U.S. Federal Reserve brushed off U.S. President Donald Trump’s complaints that interest rates are too high and hiked its benchmark rate Wednesday while suggesting more rate hikes are likely next year.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/JANGRW3CVZPDP6XDVLWDLEGZRM.jpg?auth=42be8571a15aef6e3afdc09db520f58144d0191f2659c4e6dbf194736fb98514&smart=true&width=1400&height=933",
-      "time": "Dec 9, 7:36 PM",
-      "coverage": 6,
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1796863008000
-    },
-    {
       "title": "U.S. inflation stayed high last month even as gas prices fell, presenting a challenge for Fed",
       "source": "CP24",
       "url": "https://www.cp24.com/news/money/2026/12/10/us-inflation-stayed-high-last-month-even-as-gas-prices-fell-presenting-a-challenge-for-fed/",
@@ -421,12 +409,24 @@
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
       "snippet": "Stocks tumbled on Thursday, as a combination of fears around the artificial intelligence buildout and sticky inflation rattled Wall Street.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108559384-1795622917249-108559384-1795622825736-gettyimages-2306838308-anotherday43813121_bpoilpto.jpg?v=1796047804&w=1920&h=1080",
+      "image": "https://image.cnbcfm.com/api/v1/image/108551224-17945919192026-11-13t174126z_479892124_rc21noakhww5_rtrmadp_0_usa-stocks.jpeg?v=1794591950&w=1920&h=1080",
       "time": "Dec 10, 1:57 PM",
       "coverage": 3,
       "region": "us",
       "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
       "ts": 1796929039000
+    },
+    {
+      "title": "U.S. Federal Reserve ignores Trump’s demands, raises key interest rates",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/us-federal-reserve-lifts-key-interest-rate-by-a-quarter-point-and-signals-more-hikes-to-come-despite-trumps-pressure/",
+      "snippet": "The U.S. Federal Reserve brushed off U.S. President Donald Trump’s complaints that interest rates are too high and hiked its benchmark rate Wednesday while suggesting more rate hikes are likely next year.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/JANGRW3CVZPDP6XDVLWDLEGZRM.jpg?auth=42be8571a15aef6e3afdc09db520f58144d0191f2659c4e6dbf194736fb98514&smart=true&width=1400&height=933",
+      "time": "Dec 9, 7:36 PM",
+      "coverage": 5,
+      "region": "us",
+      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
+      "ts": 1796863008000
     },
     {
       "title": "Hack of FBI jobs portal compromised personal information on more than 100,000 people, lawmaker says",
@@ -503,8 +503,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -593,6 +593,42 @@
   ],
   "ticker": [
     {
+      "time": "2:20 PM",
+      "title": "CP24 — China flexes military muscle at Zhuhai air show as U.S. rivalry intensifies",
+      "url": "https://www.cp24.com/news/world/2026/12/10/china-flexes-military-muscle-at-zhuhai-air-show-as-us-rivalry-intensifies/",
+      "ts": 1796930441000,
+      "region": "us",
+      "snippet": "China unveiled a sweeping array of new military capabilities at its biggest air show this week, from robotic soldiers to sophisticated weapons, that could challenge the U.S. and its allies.",
+      "image": "https://www.cp24.com/resizer/v2/RKXWBYWBXBGORDKLMB54LR3PK4.jpg?auth=1053dc8227d62c0c1b5cb1b93cc49965e81bea3ed647bdb63f55b4cddd3a21c7&smart=true&width=8411&height=5607"
+    },
+    {
+      "time": "2:20 PM",
+      "title": "CP24 — How to minimize tax when you take money out from your RRSP, RRIF or other savings accounts",
+      "url": "https://www.cp24.com/news/money/2026/12/10/rrsp-rrif-withdrawals-require-careful-planning-to-minimize-tax-and-maximize-benefits/",
+      "ts": 1796930414000,
+      "region": "ca",
+      "snippet": "While you received a break on your taxes when you made the contributions to your RRSP during your working years, you’ll have to face the taxman eventually.",
+      "image": "https://www.cp24.com/resizer/v2/RNEQBXZVMIQEUKW5YYJR3EZNXI.jpg?auth=c776873cc6267242b578561fce3e5c32a3c347a3a1fbcc369c096151d904f595&smart=true&width=1400&height=1003"
+    },
+    {
+      "time": "2:10 PM",
+      "title": "Globe and Mail — B.C. schools must review library books for appropriate content, Education Minister says",
+      "url": "https://www.theglobeandmail.com/canada/article-bc-school-books-gender-sexual-orientation/",
+      "ts": 1796929819000,
+      "region": "ca",
+      "snippet": "Premier has mandated removal of all Sexual Orientation and Gender Identity material from government websites and public schools",
+      "image": "https://www.theglobeandmail.com/resizer/v2/UTDABWUPBZB5RH5HN5LTSN7N6E.jpg?auth=93350dbb710efb7d903d88fd6deafa782322b1a015d61b30b4bd19e45043b3dd&smart=true&width=3000&height=2000"
+    },
+    {
+      "time": "2:06 PM",
+      "title": "CP24 — Ecuador recovers crocodiles used to disappear gang’s victims",
+      "url": "https://www.cp24.com/news/world/2026/12/10/ecuador-recovers-crocodiles-used-to-disappear-gangs-victims/",
+      "ts": 1796929581000,
+      "region": "ca",
+      "snippet": "Ecuador’s defence ministry announced Wednesday that it had found about a dozen crocodiles believed to be used by a criminal gang to “disappear” their victims.",
+      "image": "https://www.cp24.com/resizer/v2/GDWLJ25WRH6YZPZPKTAMXNTQ5A.jpg?auth=7186b0d11f23b95818553e68f7ebe2be07d285c964adc182c3369f0d46dafd08&smart=true&width=620&height=409"
+    },
+    {
       "time": "2:05 PM",
       "title": "CNBC — Here's the inflation breakdown for November 2026 — in one chart",
       "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
@@ -610,6 +646,15 @@
       "snippet": "Rockefeller Capital CEO Greg Fleming joined Bloomberg Open Interest saying the AI investment cycle is still intact, even as some projects face delays and financing pressures. He also weighs in on market volatility,…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
+    },
+    {
+      "time": "2:03 PM",
+      "title": "CP24 — Collectors lanes closed along Hwy. 401 in Scarborough following dump-truck crash",
+      "url": "https://www.cp24.com/local/toronto/2026/12/10/collectors-lanes-closed-along-hwy-401-in-scarborough-following-dump-truck-crash/",
+      "ts": 1796929418000,
+      "region": "ca",
+      "snippet": "The collectors lanes along a stretch of Highway 401 in Scarborough are closed following a single-vehicle collision involving a dump truck Thursday afternoon.",
+      "image": "https://www.cp24.com/resizer/v2/2327P3Q7QBFEHMRMCHA72L3TTY.jpg?auth=c7633f1ffa6d4445a2b8b98799c65ca30a51e22b9a1002c3d37e34dcab85aa07&smart=true&width=1920&height=1080"
     },
     {
       "time": "2:01 PM",
@@ -655,53 +700,6 @@
       "region": "world",
       "snippet": "For cinephiles, Kirk Douglas’s sword from the London premiere of the classic “Spartacus” or a “Raging Bull” screenplay signed by its director and cast would represent the stuff of movie legend.",
       "image": "https://www.cp24.com/resizer/v2/CI46ECUHVH7NXJ2GUJFRSCBDTA.jpg?auth=72c5e7cda03014bbfc12658a23d51b6727cb259631db99f2dbef707620506dde&smart=true&width=1400&height=1119"
-    },
-    {
-      "time": "1:57 PM",
-      "title": "Bloomberg — Wall Street WhatsApp Retention Rules to Get SEC Overhaul",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/wall-street-whatsapp-retention-rules-to-get-sec-overhaul",
-      "ts": 1796929068000,
-      "region": "us",
-      "snippet": "The Securities and Exchange Commission is significantly moving to reduce the need for financial institutions to track and retain many messages sent by brokers and advisers on WhatsApp and other platforms.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "1:56 PM",
-      "title": "Global News — Search continues for North Vancouver 15-year-old missing since Monday",
-      "url": "https://globalnews.ca/news/12187607/search-north-vancouver-missing-teen/",
-      "ts": 1796928972000,
-      "region": "ca",
-      "snippet": "Rose Stevens was last seen at midnight on Monday, Dec. 7, at her home in the 1300 block of Oakwood Crescent in North Vancouver.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Rose-Stevens.jpeg?quality=65&#038;strip=all"
-    },
-    {
-      "time": "1:55 PM",
-      "title": "CP24 — Israel will have a new prime minister if parliament backs Eisenkot’s government",
-      "url": "https://www.cp24.com/news/world/2026/12/10/israel-will-have-a-new-prime-minister-if-parliament-backs-eisenkots-government/",
-      "ts": 1796928927000,
-      "region": "ca",
-      "snippet": "Prime Minister Benjamin Netanyahu lashed out at chief rival Gadi Eisenkot’s proposed government in the final minutes before a parliament vote Thursday that could unseat Israel’s longest-serving premier and end its…",
-      "image": "https://www.cp24.com/resizer/v2/KLNVHI6RZJD7JHDJVWC4H5LLYI.jpg?auth=3e16b3fcce0934dc66639e9912dc198b86aaf80cd8b8ad51e458c7ff6240ab9c&smart=true&width=4928&height=3286"
-    },
-    {
-      "time": "1:53 PM",
-      "title": "Bloomberg — Energy Infrastructure’s $100 Trillion Opportunity",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-10/energy-infrastructure-s-100-trillion-opportunity-video",
-      "ts": 1796928783000,
-      "region": "us",
-      "snippet": "As higher rates and inflation reshape investment strategies, Jed Laskowitz, JPMorgan Asset Management Global Head of Private Markets, joins Bloomberg Open Interest to explain why investors are watching energy…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "1:51 PM",
-      "title": "CP24 — Decision delayed for Newfoundland man facing 72 charges related to abusing boys",
-      "url": "https://www.cp24.com/news/canada/2026/12/10/decision-delayed-for-newfoundland-man-facing-72-charges-related-to-abusing-boys/",
-      "ts": 1796928713000,
-      "region": "ca",
-      "snippet": "A Newfoundland and Labrador judge has asked for more time to complete his decision in the case of Tony Humby, a man accused of sexually abusing and exploiting young boys for years in St. John’s.",
-      "image": "https://www.cp24.com/resizer/v2/IPWUMPVKPZCI3GFI5OZFQBU3IY.jpg?auth=bca54d2b30db4fceaf626e91bf9e67adf6b6367f33bc5033bae9e2925eed123f&smart=true&width=1355&height=762"
     }
   ]
 }
