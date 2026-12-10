@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 10, 2026, 4:02 PM ET",
+  "generated_at": "Dec 10, 2026, 4:05 PM ET",
   "date_key": "2026-12-10",
-  "updated_ts": 1796936538776,
+  "updated_ts": 1796936740081,
   "articles": [
     {
       "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
@@ -28,18 +28,6 @@
       "ts": 1796932195000
     },
     {
-      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
-      "snippet": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108027302-1724954436051-108027302-1724954167573-gettyimages-995761246-775159596.jpeg?v=1765828369&w=1920&h=1080",
-      "time": "Dec 10, 1:22 PM",
-      "coverage": 7,
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1796926959000
-    },
-    {
       "title": "Canada is creating a full-fledged foreign spy service",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/politics/article/canada-is-creating-a-full-fledged-foreign-spy-service/",
@@ -60,6 +48,18 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1796929888000
+    },
+    {
+      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+      "snippet": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108027302-1724954436051-108027302-1724954167573-gettyimages-995761246-775159596.jpeg?v=1765828369&w=1920&h=1080",
+      "time": "Dec 10, 1:22 PM",
+      "coverage": 6,
+      "region": "us",
+      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
+      "ts": 1796926959000
     },
     {
       "title": "Carney says AI poses existential risk that must be managed",
@@ -355,7 +355,7 @@
       "snippet": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
       "image": "https://image.cnbcfm.com/api/v1/image/108027302-1724954436051-108027302-1724954167573-gettyimages-995761246-775159596.jpeg?v=1765828369&w=1920&h=1080",
       "time": "Dec 10, 1:22 PM",
-      "coverage": 7,
+      "coverage": 6,
       "region": "us",
       "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
       "ts": 1796926959000
@@ -632,6 +632,51 @@
       "image": "https://www.cp24.com/resizer/v2/AXNCBMRZ7DIKWCPFPGJJ56NFQA.jpg?auth=785fae5a5201af933bc2508311e4b159c508931392c6c341ccdec7dbf3cb0669&smart=true&width=1400&height=962"
     },
     {
+      "time": "4:03 PM",
+      "title": "CNBC — Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low: Live updates",
+      "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+      "ts": 1796936587000,
+      "region": "us",
+      "snippet": "Stocks tumbled on Thursday, as a combination of fears around the artificial intelligence buildout and sticky inflation rattled Wall Street.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108551224-17945919192026-11-13t174126z_479892124_rc21noakhww5_rtrmadp_0_usa-stocks.jpeg?v=1794591950&w=1920&h=1080"
+    },
+    {
+      "time": "4:00 PM",
+      "title": "Globe and Mail — Libel lawyer Julian Porter renowned defender of free expression",
+      "url": "https://www.theglobeandmail.com/canada/article-libel-lawyer-julian-porter-renowned-defender-of-free-expression/",
+      "ts": 1796936401000,
+      "region": "ca",
+      "snippet": "He was a great supporter of civic and cultural institutions, serving as chair of the TTC, president of the CNE and a director of the Stratford Festival",
+      "image": "https://www.theglobeandmail.com/resizer/v2/L74Z7X5LX5ELHNF3IW6PPIIYDI.JPG?auth=304e360f14f5b8a30c2fdd3460dfe05373dadded637068ab3be9e01a9d1e992f&smart=true&width=3344&height=2244"
+    },
+    {
+      "time": "4:00 PM",
+      "title": "WSJ Markets — Wall Street Fears Markets’ Rally Will Be Collateral Damage in Fed Inflation Fight",
+      "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31?mod=rss_markets_main",
+      "ts": 1796936400000,
+      "region": "us",
+      "snippet": "U.S. stocks fell Thursday after investors turned to safe-haven assets.",
+      "image": "https://images.wsj.net/im-38695761"
+    },
+    {
+      "time": "4:00 PM",
+      "title": "MarketWatch — Trump Media’s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
+      "url": "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
+      "ts": 1796936400000,
+      "region": "us",
+      "snippet": "Truth Social’s parent company on Monday will hold a shareholder vote on a merger with a nuclear-fusion company.",
+      "image": "https://images.mktw.net/im-92942948"
+    },
+    {
+      "time": "3:59 PM",
+      "title": "CP24 — Canada says it wants Airbus to make stretched version of A220 jet",
+      "url": "https://www.cp24.com/news/canada/2026/12/10/canada-says-it-wants-airbus-to-make-stretched-version-of-a220-jet/",
+      "ts": 1796936386000,
+      "region": "ca",
+      "snippet": "Canada has spoken repeatedly with planemaker Airbus to advocate for a stretched version of its A220 jet, Industry Minister Melanie Joly said on Thursday, even as a key customer for the plane is facing financial…",
+      "image": "https://www.cp24.com/resizer/v2/DJW3S4ZWSGIA2LDKR7MAVAVMVE.jpg?auth=653a202c9fd9281b31e3e527729d91b8919f6f56ba715256eb3233cd8d8b2fe5&smart=true&width=1400&height=915"
+    },
+    {
       "time": "3:59 PM",
       "title": "CNBC — Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
       "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
@@ -641,6 +686,15 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108225740-1763069045187-gettyimages-2245970751-CBOE_MARKETS.jpeg?v=1763069102&w=1920&h=1080"
     },
     {
+      "time": "3:57 PM",
+      "title": "CP24 — ‘We will attack you’: PM Carney says Canada will hit back at cyberattacks",
+      "url": "https://www.cp24.com/news/canada/2026/12/10/we-will-attack-you-pm-carney-says-canada-will-hit-back-at-cyberattacks/",
+      "ts": 1796936244000,
+      "region": "ca",
+      "snippet": "Mark Carney says Canada is letting state actors know that 'if you attack us and we know it’s you, we will attack you.'",
+      "image": "https://www.cp24.com/resizer/v2/5L5KFHDOUEZE2NXFPSJYGSGSB4.jpg?auth=f6865963db37c48970a1fdbd06ba955b16d8350ed7624d49a360dc4eeef37732&smart=true&width=1400&height=933"
+    },
+    {
       "time": "3:56 PM",
       "title": "CTV News — Did the U.S. push Canada to grow its spy service?",
       "url": "https://www.ctvnews.ca/politics/article/did-the-us-push-canada-to-grow-its-spy-service/",
@@ -648,59 +702,6 @@
       "region": "ca",
       "snippet": "Canadian officials insist the expansion of Canada’s spy craft abroad is a self-imposed response to its own limitations, not a reaction to strained relations with the United States.",
       "image": "https://www.ctvnews.ca/resizer/v2/L3O5WY6RGFCKPJZMBFFIX476BE.png?auth=03d0ba79478d650b8bfe79bb36ba5c5b4945d45aa83ba8926c260ceb775c08e5&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "3:56 PM",
-      "title": "CP24 — Did the U.S. push Canada to grow it’s spy service?",
-      "url": "https://www.cp24.com/news/canada/2026/12/10/did-the-us-push-canada-to-grow-its-spy-service/",
-      "ts": 1796936178000,
-      "region": "ca",
-      "snippet": "Canadian officials insist the expansion of Canada’s spy craft abroad is a self-imposed response to its own limitations, not a reaction to strained relations with the United States.",
-      "image": "https://www.cp24.com/resizer/v2/L3O5WY6RGFCKPJZMBFFIX476BE.png?auth=03d0ba79478d650b8bfe79bb36ba5c5b4945d45aa83ba8926c260ceb775c08e5&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "3:56 PM",
-      "title": "CP24 — Canadian grocery shopping conglomerate drops 2027 outlook",
-      "url": "https://www.cp24.com/news/money/2026/12/10/empire-co-reports-156m-q2-profit-down-from-159m-a-year-ago-sales-edged-higher/",
-      "ts": 1796936169000,
-      "region": "ca",
-      "snippet": "Empire Co. Ltd. dropped its forecast for fiscal 2027 as consumers cut back on their grocery budgets amid economic uncertainty and persistent affordability issues.",
-      "image": "https://www.cp24.com/resizer/v2/TGYVY3EWH3C3OHWRSBIZONE4SA.jpg?auth=5adb61fb9b5545b60de95e0768599615d02349eec2aac96f615fe5d7fc782ef8&smart=true&width=1400&height=787"
-    },
-    {
-      "time": "3:55 PM",
-      "title": "Investing.com — Exclusive-Megaspeed disavowed indicted Chinese exec, but records show business dealings",
-      "url": "https://www.investing.com/news/stock-market-news/exclusivemegaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings-5080275",
-      "ts": 1796936115000,
-      "region": "world",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB92CB_L.jpg"
-    },
-    {
-      "time": "3:54 PM",
-      "title": "CNBC — Dow tumbles 1,500 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
-      "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
-      "ts": 1796936060000,
-      "region": "us",
-      "snippet": "Stocks tumbled on Thursday, as a combination of fears around the artificial intelligence buildout and sticky inflation rattled Wall Street.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108551224-17945919192026-11-13t174126z_479892124_rc21noakhww5_rtrmadp_0_usa-stocks.jpeg?v=1794591950&w=1920&h=1080"
-    },
-    {
-      "time": "3:48 PM",
-      "title": "CNBC — Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
-      "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
-      "ts": 1796935702000,
-      "region": "us",
-      "snippet": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
-      "image": "https://image.cnbcfm.com/api/v1/image/108038632-1727211979102-108038632-1727211834777-gettyimages-2128594775-AFP_34NG7HZ.jpeg?v=1771520756&w=1920&h=1080"
-    },
-    {
-      "time": "3:47 PM",
-      "title": "CP24 — S&P/TSX composite down nearly 600 points, U.S. stock markets also sink",
-      "url": "https://www.cp24.com/news/money/2026/12/10/sptsx-composite-down-nearly-600-points-us-stock-markets-also-sink/",
-      "ts": 1796935638000,
-      "region": "ca",
-      "snippet": "Canada’s main stock index was down nearly 600 points amid broad-based losses, while U.S. stocks also sank in late-morning trading.",
-      "image": "https://www.cp24.com/resizer/v2/NB62MBPJMJBS7FK2U5DKPEKDRU.jpg?auth=49f4c54140af0d7cd2768b9e8ae24faa5259fb959917db4b526c75241f32ff22&smart=true&width=2500&height=1664"
     }
   ]
 }
