@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 10, 2026, 3:37 PM ET",
+  "generated_at": "Dec 10, 2026, 3:41 PM ET",
   "date_key": "2026-12-10",
-  "updated_ts": 1796935070024,
+  "updated_ts": 1796935299764,
   "articles": [
     {
       "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
@@ -48,6 +48,18 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1796931075000
+    },
+    {
+      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+      "snippet": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108027302-1724954436051-108027302-1724954167573-gettyimages-995761246-775159596.jpeg?v=1765828369&w=1920&h=1080",
+      "time": "Dec 10, 1:22 PM",
+      "coverage": 6,
+      "region": "us",
+      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
+      "ts": 1796926959000
     },
     {
       "title": "Carney says AI poses existential risk that must be managed",
@@ -106,18 +118,6 @@
       "ts": 1796920432000
     },
     {
-      "title": "U.S. Federal Reserve ignores Trump’s demands, raises key interest rates",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/us-federal-reserve-lifts-key-interest-rate-by-a-quarter-point-and-signals-more-hikes-to-come-despite-trumps-pressure/",
-      "snippet": "The U.S. Federal Reserve brushed off U.S. President Donald Trump’s complaints that interest rates are too high and hiked its benchmark rate Wednesday while suggesting more rate hikes are likely next year.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/JANGRW3CVZPDP6XDVLWDLEGZRM.jpg?auth=42be8571a15aef6e3afdc09db520f58144d0191f2659c4e6dbf194736fb98514&smart=true&width=1400&height=933",
-      "time": "Dec 9, 7:36 PM",
-      "coverage": 7,
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1796863008000
-    },
-    {
       "title": "Ottawa expands EI benefits for parents choosing adoption or surrogacy",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/canada/article-ei-benefits-parents-adoption-surrogacy/",
@@ -151,16 +151,15 @@
       "ts": 1796926698000
     },
     {
-      "title": "Carney says U.S. trade deal can't happen ‘until everything's agreed'",
+      "title": "Five people hurt after vehicle crashes into hospital lobby in London, Ont.",
       "source": "Global News",
-      "url": "https://globalnews.ca/news/12187306/mark-carney-trade-negotiations-trump/",
-      "snippet": "Prime Minister Mark Carney was asked Thursday by Global News how the trade talks with Trump were going and whether he expects a deal soon.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177421073-e1796920198643.jpg?quality=65&#038;strip=all",
-      "time": "Dec 10, 11:43 AM",
-      "coverage": 4,
-      "region": "ca",
-      "canus": true,
-      "ts": 1796921035000
+      "url": "https://globalnews.ca/news/12187441/univeristy-hospital-london-crash/",
+      "snippet": "A vehicle that crashed into the lobby of a London, Ont., hospital has resulted in multiple people injured. The extent of the injuries is unknown.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/London-hospital-crash2.jpg?quality=65&#038;strip=all",
+      "time": "Dec 10, 12:39 PM",
+      "coverage": 5,
+      "region": "world",
+      "ts": 1796924341000
     }
   ],
   "articles_ca": [
@@ -349,16 +348,27 @@
       "ts": 1796932195000
     },
     {
-      "title": "U.S. Federal Reserve ignores Trump’s demands, raises key interest rates",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/us-federal-reserve-lifts-key-interest-rate-by-a-quarter-point-and-signals-more-hikes-to-come-despite-trumps-pressure/",
-      "snippet": "The U.S. Federal Reserve brushed off U.S. President Donald Trump’s complaints that interest rates are too high and hiked its benchmark rate Wednesday while suggesting more rate hikes are likely next year.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/JANGRW3CVZPDP6XDVLWDLEGZRM.jpg?auth=42be8571a15aef6e3afdc09db520f58144d0191f2659c4e6dbf194736fb98514&smart=true&width=1400&height=933",
-      "time": "Dec 9, 7:36 PM",
-      "coverage": 7,
+      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+      "snippet": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108027302-1724954436051-108027302-1724954167573-gettyimages-995761246-775159596.jpeg?v=1765828369&w=1920&h=1080",
+      "time": "Dec 10, 1:22 PM",
+      "coverage": 6,
       "region": "us",
       "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1796863008000
+      "ts": 1796926959000
+    },
+    {
+      "title": "5 peole suffered minor injuries after vehicle crashes into London hospital lobby",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/10/multiple-people-injured-london-hospital-lobby-crash/",
+      "snippet": "Five people have minor injuries after a vehicle crashed into the lobby of London's University Hospital, police say. Emergency services were called to the scene after a vehicle crashed into a large lobby in the 300…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/10/ScanUH-scaled-1.jpg",
+      "time": "Dec 10, 12:45 PM",
+      "coverage": 5,
+      "region": "world",
+      "ts": 1796924747000
     },
     {
       "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
@@ -373,15 +383,15 @@
       "ts": 1796929380000
     },
     {
-      "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-      "snippet": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108550657-1794523910753-108550657-1794523778580-gettyimages-2235057510-yeh_8158_95i9s3ni_kxuzy9en_yn8fiozr.jpeg?v=1795019793&w=1920&h=1080",
-      "time": "Dec 10, 3:22 PM",
+      "title": "Time magazine’s person of the year Dario Amodei is now the face of AI",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
+      "snippet": "Time chose Amodei “for pioneering a new form of intelligence” and “giving voice to the promise and the risks of this new age,” the magazine’s editor-in-chief, Sam Jacobs. wrote in a letter to readers.",
+      "image": "https://images.mktw.net/im-17828643",
+      "time": "Dec 10, 2:25 PM",
       "coverage": 4,
       "region": "us",
-      "ts": 1796934149000
+      "ts": 1796930700000
     },
     {
       "title": "Inflation stays high at 3.7% in November even as gas prices fall",
@@ -394,17 +404,6 @@
       "region": "us",
       "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
       "ts": 1796910028000
-    },
-    {
-      "title": "5 peole suffered minor injuries after vehicle crashes into London hospital lobby",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/10/multiple-people-injured-london-hospital-lobby-crash/",
-      "snippet": "Five people have minor injuries after a vehicle crashed into the lobby of London's University Hospital, police say. Emergency services were called to the scene after a vehicle crashed into a large lobby in the 300…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/10/ScanUH-scaled-1.jpg",
-      "time": "Dec 10, 12:45 PM",
-      "coverage": 4,
-      "region": "world",
-      "ts": 1796924747000
     },
     {
       "title": "Luigi Mangione must face state murder trial, New York court rules",
@@ -506,8 +505,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -614,10 +613,10 @@
       "image": "https://www.cp24.com/resizer/v2/PL37N7FMLZB6PEZS7E6X5G463Y.JPG?auth=907ee39246ab09d664f60f5f9367fc2a3991db2432d8fee7d0a3ce78e0b1572d&smart=true&width=2500&height=1668"
     },
     {
-      "time": "3:37 PM",
+      "time": "3:39 PM",
       "title": "CNBC — Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
       "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
-      "ts": 1796935034000,
+      "ts": 1796935181000,
       "region": "us",
       "snippet": "Stocks tumbled on Thursday, as a combination of fears around the artificial intelligence buildout and sticky inflation rattled Wall Street.",
       "image": "https://image.cnbcfm.com/api/v1/image/108551224-17945919192026-11-13t174126z_479892124_rc21noakhww5_rtrmadp_0_usa-stocks.jpeg?v=1794591950&w=1920&h=1080"
@@ -630,6 +629,34 @@
       "region": "us",
       "snippet": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
       "image": "https://image.cnbcfm.com/api/v1/image/108183656-1754669527774-gettyimages-2218892091-AFP_49Q43G8.jpeg?v=1790597370&w=1920&h=1080"
+    },
+    {
+      "time": "3:37 PM",
+      "title": "WSJ Markets — Focus on January Weather Lifts Natural Gas",
+      "url": "https://www.wsj.com/finance/commodities-futures/european-ttf-gas-rises-but-lng-supply-concerns-ease-ded71900?mod=rss_markets_main",
+      "ts": 1796935020000,
+      "region": "us",
+      "snippet": "Natural gas futures posted a gain of 8.9%, closing higher for straight days with traders choosing to pin their hopes to a cold snap in January.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "3:35 PM",
+      "title": "CP24 — Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+      "url": "https://www.cp24.com/news/world/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/",
+      "ts": 1796934957000,
+      "region": "world",
+      "snippet": "Gadi Eisenkot, a retired general, will be the next Israeli prime minister after winning a confidence vote in parliament to form a new government.",
+      "image": "https://www.cp24.com/resizer/v2/JBWFMMSYV7G6THBIZ56ZH2TY3I.jpg?auth=a7536d0b464e556743e1b9f7a45a5cbe82580393035a7bb40adcdf34984cf90c&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "3:34 PM",
+      "title": "CP24 — Hit-and-run driver who killed Vaughan teen has jail sentence doubled after pleading guilty to gun, drug charges",
+      "url": "https://www.cp24.com/local/york/2026/12/10/hit-and-run-driver-who-killed-vaughan-teen-has-jail-sentence-doubled-after-pleading-guilty-to-gun-drug-charges/",
+      "ts": 1796934847000,
+      "region": "ca",
+      "snippet": "A man who was given five years in jail in connection with the May 2024 fatal hit-and-run of teenage boy in Vaughan has had his prison sentence more than doubled, police say.",
+      "image": "https://www.cp24.com/resizer/v2/MXP32CN3XJEOLNGZGKWNZW6ZTU.png?auth=c64897ddfe2c2b2c634e320c52e04112a1d85e0291e51ed9f57d3f62154434af&smart=true&width=1920&height=1080"
     },
     {
       "time": "3:30 PM",
@@ -646,15 +673,6 @@
       "ts": 1796934603000,
       "region": "world",
       "image": "https://content-media.investing.com/news/moved_LYNXNPEF081L1_L.jpg"
-    },
-    {
-      "time": "3:29 PM",
-      "title": "CP24 — Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
-      "url": "https://www.cp24.com/news/world/2026/12/10/israel-will-have-a-new-prime-minister-if-parliament-backs-eisenkots-government/",
-      "ts": 1796934574000,
-      "region": "world",
-      "snippet": "Gadi Eisenkot, a retired general, will be the next Israeli prime minister after winning a confidence vote in parliament to form a new government.",
-      "image": "https://www.cp24.com/resizer/v2/JBWFMMSYV7G6THBIZ56ZH2TY3I.jpg?auth=a7536d0b464e556743e1b9f7a45a5cbe82580393035a7bb40adcdf34984cf90c&smart=true&width=1400&height=933"
     },
     {
       "time": "3:29 PM",
@@ -681,23 +699,6 @@
       "ts": 1796934350000,
       "region": "us",
       "image": "https://content-media.investing.com/news/LYNXNPEB6U08A_M.jpg"
-    },
-    {
-      "time": "3:25 PM",
-      "title": "Global News — Tariffed Calgary Transit train manufacturer makes request to federal government",
-      "url": "https://globalnews.ca/news/12185742/manufacturer-calgary-transit-trains-federal-government/",
-      "ts": 1796934335000,
-      "region": "ca",
-      "snippet": "Calgary Transit is delaying the shipment of 28 new light rail vehicles from the United States due to $49 million in Canadian counter-tariff costs",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/trains00000001.png"
-    },
-    {
-      "time": "3:25 PM",
-      "title": "Investing.com — Salesforce vs ServiceNow valuation: which stock offers better value now",
-      "url": "https://www.investing.com/news/stock-market-news/salesforce-vs-servicenow-valuation-which-stock-offers-better-value-now-93CH-5080262",
-      "ts": 1796934327000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXNPEC1O0N5_M.jpg"
     }
   ]
 }
