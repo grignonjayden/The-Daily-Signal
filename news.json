@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 10, 2026, 12:08 AM ET",
+  "generated_at": "Dec 10, 2026, 12:12 AM ET",
   "date_key": "2026-12-10",
-  "updated_ts": 1796879310406,
+  "updated_ts": 1796879525985,
   "articles": [
     {
       "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
@@ -505,8 +505,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -593,6 +593,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "12:20 AM",
+      "title": "CP24 — OpenAI reveals extent of ChatGPT’s water, electricity consumption",
+      "url": "https://www.cp24.com/news/world/2026/12/10/openai-reveals-extent-of-chatgpts-water-electricity-consumption/",
+      "ts": 1796880015000,
+      "region": "us",
+      "snippet": "OpenAI on Wednesday unveiled its first detailed study on ChatGPT’s energy and water consumption, revealing that an average query consumes as much electricity as slightly more than two minutes of television viewing.",
+      "image": "https://www.cp24.com/resizer/v2/KY3W7S66JOFLNYWDDPDZEK4GF4.jpg?auth=1ad72e00eea80d9ee914cc3880b7e40fb589ef5527aa4d8afda58a9804b1290f&smart=true&width=1400&height=933"
+    },
     {
       "time": "12:02 AM",
       "title": "CNBC — Unemployment insurance websites down in several US states after suspected cyberattack",
@@ -690,15 +699,6 @@
       "region": "ca",
       "snippet": "A recall has been issued for walnuts sold in Alberta, British Columbia, Manitoba and Saskatchewan due to shell fragment concerns.",
       "image": "https://www.cp24.com/resizer/v2/5B6QVKVONBA63HXZNNGKGJ3OPA.jpeg?auth=400a87e450d968d40e698fa77012f444827b1191cd0a0433d55e6d1f59ded261&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "Dec 9",
-      "title": "CP24 — Man wanted for allegedly exposing himself on TTC subway multiple times",
-      "url": "https://www.cp24.com/local/toronto/2026/12/10/man-wanted-for-allegedly-exposing-himself-on-ttc-multiple-times/",
-      "ts": 1796876654000,
-      "region": "ca",
-      "snippet": "A man is wanted by police after he allegedly exposed him multiple times while aboard a TTC subway train on Tuesday.",
-      "image": "https://www.cp24.com/resizer/v2/SQ6SLQ3OAZBJZBJ4LYYMG7NOCU.png?auth=6f5994dace347625d7962a2621a2656d14b3e5d2ea1e6ae1d705bea5490cad95&smart=true&width=1920&height=1080"
     }
   ]
 }
