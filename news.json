@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 10, 2026, 1:46 AM ET",
+  "generated_at": "Dec 10, 2026, 1:49 AM ET",
   "date_key": "2026-12-10",
-  "updated_ts": 1796885197198,
+  "updated_ts": 1796885395456,
   "articles": [
     {
       "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
@@ -503,7 +503,7 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "Financial Post: HTTP 403 · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
@@ -592,6 +592,15 @@
   ],
   "ticker": [
     {
+      "time": "1:56 AM",
+      "title": "CP24 — Cyberattacks hit at least 17 states’ unemployment systems, prompting 7 to take portals offline, AP source says",
+      "url": "https://www.cp24.com/news/world/2026/12/10/cyberattacks-hit-at-least-17-states-unemployment-systems-prompting-7-to-take-portals-offline-ap-source-says/",
+      "ts": 1796885780000,
+      "region": "ca",
+      "snippet": "At least 7 states took down their unemployment insurance web portals amid artificial intelligence attacks over the last six days, a government official told The Associated Press on Wednesday.",
+      "image": "https://www.cp24.com/resizer/v2/3BS5ZLYLQTSMDOXWHFP2W4XXEM.jpg?auth=485f4f88e6526528dd0cda5ab93f9479f882874fa12b992ada112be3eaef68b6&smart=true&width=1020&height=573"
+    },
+    {
       "time": "1:45 AM",
       "title": "CP24 — Gabby Petito's parents bring wrongful death lawsuit to Utah Supreme Court",
       "url": "https://www.cp24.com/news/world/2026/12/09/gabby-petitos-parents-bring-wrongful-death-lawsuit-to-utah-supreme-court/",
@@ -608,6 +617,16 @@
       "region": "ca",
       "snippet": "A pedestrian has been hospitalized after being struck by a vehicle in the city’s Corso Italia on Wednesday night.",
       "image": "https://www.cp24.com/resizer/v2/42BQWS42HBBSFLBMV44SZWL5T4.png?auth=7492777a2210ce4d10647a1f533a2a784bd00ec42e5ab4b6aa0758f9c651817c&smart=true&width=1920&height=1080"
+    },
+    {
+      "time": "1:35 AM",
+      "title": "Bloomberg — India’s Top Adviser Urges More R&D to Capture Supply Chain Gains",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/india-s-top-adviser-urges-more-r-d-to-capture-supply-chain-gains",
+      "ts": 1796884535000,
+      "region": "world",
+      "snippet": "Indian businesses need to boost investment in research and development and improve product quality to take advantage of a shift in global supply chains, Chief Economic Adviser V. Anantha Nageswaran said.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "1:34 AM",
@@ -679,22 +698,6 @@
       "region": "us",
       "snippet": "Asian equities markets were mostly higher, as investors took the Federal Reserve’s interest-rate hike in their stride and artificial-intelligence-related stocks gained.",
       "image": "https://images.wsj.net/im-68309451"
-    },
-    {
-      "time": "1:01 AM",
-      "title": "Investing.com — Rivian starts limited rollout of Point to Point assisted-driving tech",
-      "url": "https://www.investing.com/news/stock-market-news/rivian-starts-limited-rollout-of-point-to-point-assisted-driving-tech-5077169",
-      "ts": 1796882487000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB81UP_L.jpg"
-    },
-    {
-      "time": "1:01 AM",
-      "title": "Investing.com — Honda’s new boss wants to restore ’youthfulness’ at struggling automaker",
-      "url": "https://www.investing.com/news/stock-market-news/hondas-new-boss-wants-to-restore-youthfulness-at-struggling-automaker-5078127",
-      "ts": 1796882469000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB90C5_L.jpg"
     }
   ]
 }
