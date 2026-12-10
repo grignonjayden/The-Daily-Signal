@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 10, 2026, 7:11 AM ET",
+  "generated_at": "Dec 10, 2026, 7:15 AM ET",
   "date_key": "2026-12-10",
-  "updated_ts": 1796904715688,
+  "updated_ts": 1796904917144,
   "articles": [
     {
       "title": "U.S. Fed lifts key interest rate, signals more hikes to come despite Trump’s pressure",
@@ -130,18 +130,6 @@
       "ts": 1796893211000
     },
     {
-      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-      "snippet": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108373886-1791368699021-gettyimages-2244760464-CHINA_BYD.jpeg?v=1796857178&w=1920&h=1080",
-      "time": "Dec 9, 6:24 PM",
-      "coverage": 5,
-      "region": "us",
-      "affects": "Canada’s auto plants are built into U.S. supply chains.",
-      "ts": 1796858649000
-    },
-    {
       "title": "Kangaroo rescued from Quebec gets new life at Texas sanctuary",
       "source": "Global News",
       "url": "https://globalnews.ca/news/12186798/kangaroo-canada-que-texas-rescue/",
@@ -163,6 +151,18 @@
       "coverage": 4,
       "region": "us",
       "ts": 1796897425000
+    },
+    {
+      "title": "The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/how-a-fed-rate-hike-could-affect-your-credit-card-debt/",
+      "snippet": "The Fed raised interest rates at its December meeting. Here’s how the change could affect credit card interest rates and what you can do.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108348799-1786569690311-gettyimages-1492556793-20230522-toni-23.jpeg?v=1796395464&w=1920&h=1080",
+      "time": "Dec 9, 2:19 PM",
+      "coverage": 5,
+      "region": "us",
+      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
+      "ts": 1796843941000
     }
   ],
   "articles_ca": [
@@ -378,7 +378,7 @@
       "snippet": "The House passed legislation Wednesday to continue funding the vast majority of the federal government into late March, a first step in taking a potential shutdown off the table as lawmakers work to wrap up their…",
       "image": "https://www.cp24.com/resizer/v2/GEYEXFIL76GAHRPSXWQ47DLROE.jpg?auth=03be46db4411733fb37c0f2fa013e88999d4b4de3fe1eac643acddf584481ba9&smart=true&width=1400&height=933",
       "time": "Dec 10, 1:41 AM",
-      "coverage": 5,
+      "coverage": 4,
       "region": "us",
       "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
       "ts": 1796884887000
@@ -596,6 +596,24 @@
   ],
   "ticker": [
     {
+      "time": "7:12 AM",
+      "title": "CNBC — 'Assassin’s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+      "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
+      "ts": 1796904764000,
+      "region": "world",
+      "snippet": "\"Assassin's Creed\" maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
+      "image": "https://image.cnbcfm.com/api/v1/image/102170268-AssassinsCreedUnity.jpg?v=1415641184&w=1920&h=1080"
+    },
+    {
+      "time": "7:11 AM",
+      "title": "WSJ Markets — Tech, Media & Telecom Roundup: Market Talk",
+      "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-25a7b474?mod=rss_markets_main",
+      "ts": 1796904660000,
+      "region": "us",
+      "snippet": "Find insight on Spotify, Adobe, Broadcom and more in the latest Market Talks covering Technology, Media and Telecom.",
+      "image": "https://images.wsj.net/im-84254232"
+    },
+    {
       "time": "7:02 AM",
       "title": "CNBC — Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
       "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
@@ -684,22 +702,6 @@
       "region": "us",
       "snippet": "Find insight on BP, National Grid, Drax and more in the latest Market Talks covering Energy and Utilities.",
       "image": "https://images.wsj.net/im-11194813"
-    },
-    {
-      "time": "6:55 AM",
-      "title": "Investing.com — Factbox-Airlines strained by Iran-war fuel price shock",
-      "url": "https://www.investing.com/news/stock-market-news/factboxairlines-strained-by-iranwar-fuel-price-shock-5078995",
-      "ts": 1796903700000,
-      "region": "world",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB60QS_L.jpg"
-    },
-    {
-      "time": "6:54 AM",
-      "title": "Investing.com — Explainer-What are ’Basel’ capital rules and what do they mean for banks?",
-      "url": "https://www.investing.com/news/stock-market-news/explainerwhat-are-basel-capital-rules-and-what-do-they-mean-for-banks-5078786",
-      "ts": 1796903682000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB913U_L.jpg"
     }
   ]
 }
