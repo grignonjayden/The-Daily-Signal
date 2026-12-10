@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 10, 2026, 2:50 PM ET",
+  "generated_at": "Dec 10, 2026, 2:53 PM ET",
   "date_key": "2026-12-10",
-  "updated_ts": 1796932215709,
+  "updated_ts": 1796932417212,
   "articles": [
     {
       "title": "Tumbler Ridge shooter used banned weapon in school killings, RCMP reveals",
@@ -35,18 +35,6 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1796929888000
-    },
-    {
-      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
-      "snippet": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108027302-1724954436051-108027302-1724954167573-gettyimages-995761246-775159596.jpeg?v=1765828369&w=1920&h=1080",
-      "time": "Dec 10, 1:22 PM",
-      "coverage": 6,
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1796926959000
     },
     {
       "title": "Bank of Canada’s new forecasting model contributes to more aggressive rate hikes",
@@ -92,6 +80,18 @@
       "region": "ca",
       "canus": true,
       "ts": 1796916651000
+    },
+    {
+      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+      "snippet": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108027302-1724954436051-108027302-1724954167573-gettyimages-995761246-775159596.jpeg?v=1765828369&w=1920&h=1080",
+      "time": "Dec 10, 1:22 PM",
+      "coverage": 5,
+      "region": "us",
+      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
+      "ts": 1796926959000
     },
     {
       "title": "Ottawa expands EI benefits for parents choosing adoption or surrogacy",
@@ -323,18 +323,6 @@
   ],
   "articles_us": [
     {
-      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
-      "snippet": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108027302-1724954436051-108027302-1724954167573-gettyimages-995761246-775159596.jpeg?v=1765828369&w=1920&h=1080",
-      "time": "Dec 10, 1:22 PM",
-      "coverage": 6,
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1796926959000
-    },
-    {
       "title": "Nvidia CEO Jensen Huang arrives on Capitol Hill as probes into AI chip sales deepen",
       "source": "CP24",
       "url": "https://www.cp24.com/news/world/2026/12/10/nvidia-ceo-jensen-huang-is-returning-to-capitol-hill-as-probes-into-ai-chip-sales-deepen/",
@@ -344,6 +332,18 @@
       "coverage": 6,
       "region": "us",
       "ts": 1796928384000
+    },
+    {
+      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+      "snippet": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108027302-1724954436051-108027302-1724954167573-gettyimages-995761246-775159596.jpeg?v=1765828369&w=1920&h=1080",
+      "time": "Dec 10, 1:22 PM",
+      "coverage": 5,
+      "region": "us",
+      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
+      "ts": 1796926959000
     },
     {
       "title": "Time’s ‘Person of the Year’ Dario Amodei is now the face of AI",
@@ -612,6 +612,24 @@
       "image": "https://www.cp24.com/resizer/v2/PUJA2MH67ZA2DJFYCBJSOLUSWM.png?auth=6fc719f3ae24852aa31bcf49f1134ed15d8bd1ccf019c61213b4018155d725d6&smart=true&width=1192&height=630"
     },
     {
+      "time": "2:51 PM",
+      "title": "CNBC — U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+      "ts": 1796932311000,
+      "region": "us",
+      "snippet": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108147199-1747634311844-gettyimages-2211973571-20250424-194848.jpeg?v=1760637045&w=1920&h=1080"
+    },
+    {
+      "time": "2:45 PM",
+      "title": "CTV News — Some senators say they’ll vote against PM Carney’s Bill C-39 if left unamended",
+      "url": "https://www.ctvnews.ca/politics/article/some-senators-say-theyll-vote-against-pm-carneys-bill-c-39-if-left-unamended/",
+      "ts": 1796931957000,
+      "region": "ca",
+      "snippet": "Members of the Senate’s Indigenous Peoples committee say they’ll vote against Prime Minister Mark Carney’s major projects legislation C-39 if amendments aren’t made to respect the rights of Indigenous Peoples.",
+      "image": "https://www.ctvnews.ca/resizer/v2/X6O74XSZIKLWSYLEVRRU73JF3U.jpg?auth=105919c88601aa2f5a7d413b4edfe2f457dde93feccd308ba9fa7cd94e879526&smart=true&width=1400&height=928"
+    },
+    {
       "time": "2:45 PM",
       "title": "CNBC — Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
       "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
@@ -619,15 +637,6 @@
       "region": "us",
       "snippet": "Amazon has looked to diversify its rocket partners as it races to spin up its Starlink competitor amid an industry-wide launch capacity crunch.",
       "image": "https://image.cnbcfm.com/api/v1/image/107223649-1681259827876-TERRAN_R_LAUNCH.png?v=1681308002&w=1920&h=1080"
-    },
-    {
-      "time": "2:42 PM",
-      "title": "CTV News — Some senators say they’ll vote against PM Carney’s Bill C-39 if left unamended",
-      "url": "https://www.ctvnews.ca/politics/article/some-senators-say-theyll-vote-against-pm-carneys-bill-c-39-if-left-unamended/",
-      "ts": 1796931729000,
-      "region": "ca",
-      "snippet": "Members of the Senate’s Indigenous Peoples committee say they’ll vote against Prime Minister Mark Carney’s major projects legislation C-39 if amendments aren’t made to respect the rights of Indigenous Peoples.",
-      "image": "https://www.ctvnews.ca/resizer/v2/X6O74XSZIKLWSYLEVRRU73JF3U.jpg?auth=105919c88601aa2f5a7d413b4edfe2f457dde93feccd308ba9fa7cd94e879526&smart=true&width=1400&height=928"
     },
     {
       "time": "2:40 PM",
@@ -692,14 +701,6 @@
       "region": "us",
       "snippet": "Cyberattacks have disrupted state unemployment sites. Here’s how to file a claim, protect your benefits and keep your data safe during the outage, experts say.",
       "image": "https://image.cnbcfm.com/api/v1/image/108342099-1785361602098-gettyimages-2287545386-TEXAS_JOB_FAIR.jpeg?v=1785416380&w=1920&h=1080"
-    },
-    {
-      "time": "2:33 PM",
-      "title": "Investing.com — Mamdani, council strike deal to reshape Amazon’s New York deliveries",
-      "url": "https://www.investing.com/news/stock-market-news/mamdani-council-strike-deal-to-reshape-amazons-new-york-deliveries-5080197",
-      "ts": 1796931218000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEL5O15L_L.jpg"
     }
   ]
 }
