@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 10, 2026, 4:12 PM ET",
+  "generated_at": "Dec 10, 2026, 4:46 PM ET",
   "date_key": "2026-12-10",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -13,6 +13,18 @@
       "sector": "Defence",
       "time": "Dec 10",
       "date": "2026-12-10T19:45:57.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Indigenous senators vow to vote against major projects bill if amendments refused",
+      "url": "https://www.cbc.ca/news/indigenous/senators-afn-bill-c39-9.7455930?cmp=rss",
+      "image": "https://i.cbc.ca/ais/0192e652-94ef-4150-8107-f8cd19ebcc77,1796920824051/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Defence",
+      "time": "Dec 10",
+      "date": "2026-12-10T17:40:06.000Z",
       "group": "sector"
     },
     {
@@ -96,7 +108,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 10",
-      "date": "2026-12-10T21:12:47.676Z",
+      "date": "2026-12-10T21:46:53.619Z",
       "group": "policy"
     },
     {
@@ -196,13 +208,13 @@
   ],
   "feed_status": [
     {
-      "source": "Bank of Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
+      "kept": 4
+    },
+    {
+      "source": "Bank of Canada",
+      "fetched": 20,
       "kept": 3
     },
     {
@@ -216,14 +228,14 @@
       "kept": 0
     },
     {
-      "source": "ISED",
-      "fetched": 20,
-      "kept": 4
-    },
-    {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 2
+    },
+    {
+      "source": "ISED",
+      "fetched": 20,
+      "kept": 4
     },
     {
       "source": "C.D. Howe Institute",
