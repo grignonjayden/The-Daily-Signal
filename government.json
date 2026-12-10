@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 9, 2026, 9:19 PM ET",
+  "generated_at": "Dec 9, 2026, 9:52 PM ET",
   "date_key": "2026-12-09",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "The U.S. House passes a short-term government funding bill to avoid a looming shutdown",
+      "url": "https://www.cp24.com/news/world/2026/12/09/the-us-house-passes-a-short-term-government-funding-bill-to-avoid-a-looming-shutdown/",
+      "image": "https://www.cp24.com/resizer/v2/GEYEXFIL76GAHRPSXWQ47DLROE.jpg?auth=03be46db4411733fb37c0f2fa013e88999d4b4de3fe1eac643acddf584481ba9&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 9",
+      "date": "2026-12-10T02:41:27.000Z",
+      "group": "sector"
+    },
     {
       "title": "PM Carney to skip Modi’s Toronto rally, but will host Indian PM in Ottawa for talks",
       "url": "https://www.cp24.com/news/canada/2026/12/10/carney-to-skip-modis-toronto-rally-but-will-host-indian-pm-in-ottawa-for-talks/",
@@ -13,18 +25,6 @@
       "sector": "Trade",
       "time": "Dec 9",
       "date": "2026-12-10T01:25:19.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "The U.S. House passes a short-term government funding bill to avoid a looming shutdown",
-      "url": "https://www.cp24.com/news/world/2026/12/09/the-us-house-passes-a-short-term-government-funding-bill-to-avoid-a-looming-shutdown/",
-      "image": "https://www.cp24.com/resizer/v2/GEYEXFIL76GAHRPSXWQ47DLROE.jpg?auth=03be46db4411733fb37c0f2fa013e88999d4b4de3fe1eac643acddf584481ba9&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 9",
-      "date": "2026-12-10T00:27:05.000Z",
       "group": "sector"
     },
     {
@@ -177,11 +177,6 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 2
@@ -190,6 +185,16 @@
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
+    },
+    {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
     },
     {
       "source": "Canada Media Fund",
@@ -204,11 +209,6 @@
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
-      "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
       "kept": 4
     }
   ]
