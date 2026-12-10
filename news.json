@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 10, 2026, 9:21 AM ET",
+  "generated_at": "Dec 10, 2026, 9:25 AM ET",
   "date_key": "2026-12-10",
-  "updated_ts": 1796912510051,
+  "updated_ts": 1796912711968,
   "articles": [
     {
       "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
@@ -10,7 +10,7 @@
       "snippet": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
       "image": "https://images.mktw.net/im-14647584",
       "time": "Dec 10, 9:17 AM",
-      "coverage": 8,
+      "coverage": 10,
       "region": "us",
       "ts": 1796912220000
     },
@@ -331,7 +331,7 @@
       "snippet": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
       "image": "https://images.mktw.net/im-14647584",
       "time": "Dec 10, 9:17 AM",
-      "coverage": 8,
+      "coverage": 10,
       "region": "us",
       "ts": 1796912220000
     },
@@ -396,6 +396,17 @@
       "ts": 1796908739000
     },
     {
+      "title": "Nvidia cuts CEO Huang’s salary to US$1 as it files delayed quarterly report",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-nvidia-china-megaspeed-jensen-huang/",
+      "snippet": "Company’s disclosures underscore how allegations of chip diversions to China have escalated into a broader crisis",
+      "image": "https://www.theglobeandmail.com/resizer/v2/E3ISGN5FXNCKRNQQMYGPAPMPMY.JPG?auth=b744b930f857f36934ff07d8e4502dd9279a690062f772be27fd31d1097112f2&smart=true&width=6500&height=4335",
+      "time": "Dec 9, 5:21 PM",
+      "coverage": 6,
+      "region": "us",
+      "ts": 1796854864000
+    },
+    {
       "title": "Here are Thursday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Target, Five Below, Pfizer & more",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/10/big-thursday-analyst-calls-like-anthropic-nvidia.html",
@@ -406,17 +417,6 @@
       "region": "us",
       "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "ts": 1796908182000
-    },
-    {
-      "title": "Nvidia cuts CEO Huang’s salary to US$1 as it files delayed quarterly report",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/article-nvidia-china-megaspeed-jensen-huang/",
-      "snippet": "Company’s disclosures underscore how allegations of chip diversions to China have escalated into a broader crisis",
-      "image": "https://www.theglobeandmail.com/resizer/v2/E3ISGN5FXNCKRNQQMYGPAPMPMY.JPG?auth=b744b930f857f36934ff07d8e4502dd9279a690062f772be27fd31d1097112f2&smart=true&width=6500&height=4335",
-      "time": "Dec 9, 5:21 PM",
-      "coverage": 5,
-      "region": "us",
-      "ts": 1796854864000
     },
     {
       "title": "Nvidia CEO to be grilled by U.S. lawmakers in classified intelligence briefing",
@@ -508,8 +508,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -606,6 +606,24 @@
       "image": "https://www.ctvnews.ca/resizer/v2/ETKEA6N5MGECN7PLVDXS3X7YIA.jpg?auth=5dcaf0ff1ee488760847b43cd1bbee1ad1adb148172dd7380912bf881ff60334&smart=true&width=1400&height=959"
     },
     {
+      "time": "9:23 AM",
+      "title": "BBC — US inflation steady at 3.7% - here's what is happening with prices",
+      "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+      "ts": 1796912588000,
+      "region": "world",
+      "snippet": "US inflation eased slightly in November due to lower petrol prices.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd50/live/e1cf6860-c7cf-11f1-9e10-4dcbd31d4273.jpg"
+    },
+    {
+      "time": "9:21 AM",
+      "title": "BBC — Mamdani apologised for response to subway attack, community leaders say",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+      "ts": 1796912483000,
+      "region": "us",
+      "snippet": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg"
+    },
+    {
       "time": "9:19 AM",
       "title": "Bloomberg — Con el crudo por las nubes, Pemex se las arregla para perder",
       "url": "https://www.bloomberg.com/news/videos/2026-12-10/con-el-crudo-por-las-nubes-pemex-se-las-arregla-para-perder-mxhn8qn9",
@@ -644,10 +662,10 @@
       "fallback_image": true
     },
     {
-      "time": "9:15 AM",
+      "time": "9:16 AM",
       "title": "CP24 — Napoleon’s sword outlived his empire. Now it could fetch millions - but must stay in France",
       "url": "https://www.cp24.com/news/world/2026/12/10/napoleons-sword-outlived-his-empire-now-it-could-fetch-millions-but-must-stay-in-france/",
-      "ts": 1796912131000,
+      "ts": 1796912175000,
       "region": "world",
       "snippet": "Before Napoleon had a crown, he had this sword — and on Thursday it goes up for auction in Paris.",
       "image": "https://www.cp24.com/resizer/v2/T5B4PNWP2DLHEZ77UZN4WL3NWI.jpg?auth=68461cc2f31fea4e870892342ed25fe08a72ba54502082ca3d735bf1c9042235&smart=true&width=1400&height=933"
@@ -686,23 +704,6 @@
       "region": "us",
       "snippet": "A New York judge is set to decide if Luigi Mangione can still be tried on state murder charges in the killing of UnitedHealthcare CEO Brian Thompson now that he has pleaded guilty in a parallel federal case.",
       "image": "https://www.cp24.com/resizer/v2/PQUQN7GBJALKF4BXEMWESFUIYA.jpg?auth=ad445d2d6c7bc157129a676c6d59c69d77b88115e5b4756fb4d34c4d2d1bf16a&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "9:12 AM",
-      "title": "Investing.com — China’s SpaceSail set to miss year-end Brazil launch against Starlink - Bloomberg",
-      "url": "https://www.investing.com/news/stock-market-news/chinas-spacesail-set-to-miss-yearend-brazil-launch-against-starlink--bloomberg-5079637",
-      "ts": 1796911942000,
-      "region": "world",
-      "image": "https://content-media.investing.com/news/satellite_M_1440051110.jpg"
-    },
-    {
-      "time": "9:10 AM",
-      "title": "CP24 — U.S. markets subdued after Fed signals more aggressive stance on rates",
-      "url": "https://www.cp24.com/news/money/2026/12/10/us-markets-subdued-after-fed-signals-more-aggressive-stance-on-rates/",
-      "ts": 1796911842000,
-      "region": "us",
-      "snippet": "The tech sector is leading U.S. markets lower before Thursday’s opening bell after the U.S. Federal Reserve raised its benchmark rate and Nscale, a data centre builder, announced it would pause work on a massive…",
-      "image": "https://www.cp24.com/resizer/v2/6YE2NZDZVW54XOJ2LWYJRNVU5E.jpg?auth=b652c736f2027b132bfca22f26abeec3156c76157b305cffb2b87b269edd8829&smart=true&width=1400&height=933"
     }
   ]
 }
