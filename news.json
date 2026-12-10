@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 10, 2026, 4:15 AM ET",
+  "generated_at": "Dec 10, 2026, 4:19 AM ET",
   "date_key": "2026-12-10",
-  "updated_ts": 1796894139753,
+  "updated_ts": 1796894350766,
   "articles": [
     {
       "title": "U.S. Federal Reserve ignores Trump’s demands, raises key interest rates",
@@ -266,17 +266,6 @@
       "ts": 1796855490000
     },
     {
-      "title": "Ontario Northlander service to begin Thursday",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/09/ontario-northlander-service-to-begin-thursday/",
-      "snippet": "The Ontario Northlander will offically return Thursday after more than 14 years out of service. The Northlander will travel 740 kilometres between Timmins and Toronto, stopping at 16 cities and towns along the way.…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/04/09/Screenshot-2026-04-09-121346.png",
-      "time": "Dec 9, 5:04 PM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1796853841000
-    },
-    {
       "title": "3 in police custody after shooting, stabbing in Mississauga: police",
       "source": "Global News",
       "url": "https://globalnews.ca/news/12186106/mississauga-cawthra-burnhamthorpe-incident/",
@@ -297,6 +286,17 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1796844049000
+    },
+    {
+      "title": "York police resumes partnership with Crime Stoppers after data breach",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/09/york-police-resumes-partnership-with-crime-stoppers-after-data-breach/",
+      "snippet": "Those wanting to submit anonymous tips to York Regional Police can do so once again after the service resumed its partnership with Crime Stoppers of York Region. The partnership was paused back in October after a…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/09/19/York-region-police-cruiser-CITY.jpg",
+      "time": "Dec 9, 10:12 PM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1796872369000
     },
     {
       "title": "Carney government releases new foreign policy document focused on economy",
@@ -357,17 +357,6 @@
       "ts": 1796851200000
     },
     {
-      "title": "ChatGPT told Tumbler Ridge mass shooter 'I'm not turning you in', alleges lawsuit",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c623j25ed7zpo?at_medium=RSS&at_campaign=rss",
-      "snippet": "The chatbot coached Van Rootselaar on how to carry out the attack while promising no \"snitch-fest\", says the lawsuit.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/878d/live/06c89250-f3ee-11f1-b8ff-c92a45682c89.jpg",
-      "time": "Dec 9, 1:20 PM",
-      "coverage": 7,
-      "region": "world",
-      "ts": 1796840439000
-    },
-    {
       "title": "The U.S. House passes a short-term government funding bill to avoid a looming shutdown",
       "source": "CP24",
       "url": "https://www.cp24.com/news/world/2026/12/09/the-us-house-passes-a-short-term-government-funding-bill-to-avoid-a-looming-shutdown/",
@@ -389,6 +378,17 @@
       "coverage": 5,
       "region": "us",
       "ts": 1796877534000
+    },
+    {
+      "title": "ChatGPT told Tumbler Ridge mass shooter 'I'm not turning you in', alleges lawsuit",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c623j25ed7zpo?at_medium=RSS&at_campaign=rss",
+      "snippet": "The chatbot coached Van Rootselaar on how to carry out the attack while promising no \"snitch-fest\", says the lawsuit.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/878d/live/06c89250-f3ee-11f1-b8ff-c92a45682c89.jpg",
+      "time": "Dec 9, 1:20 PM",
+      "coverage": 6,
+      "region": "world",
+      "ts": 1796840439000
     },
     {
       "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
@@ -594,6 +594,22 @@
   ],
   "ticker": [
     {
+      "time": "4:13 AM",
+      "title": "Investing.com — +119%, +76%: Earnings beats have these new AI-picked small-caps climbing already",
+      "url": "https://www.investing.com/news/stock-market-news/119-76-earnings-beats-have-these-new-aipicked-smallcaps-climbing-already-5078487",
+      "ts": 1796894005000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXMPEM3718V_1200_L.jpg"
+    },
+    {
+      "time": "4:12 AM",
+      "title": "Investing.com — Exclusive-DeepSeek weighs $250 billion IPO valuation, filing by early February, people say",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482",
+      "ts": 1796893937000,
+      "region": "us",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB90TY_L.jpg"
+    },
+    {
       "time": "4:07 AM",
       "title": "CNBC — Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates",
       "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
@@ -601,6 +617,22 @@
       "region": "us",
       "snippet": "The Fed hiked its overnight benchmark rate by a quarter-percentage point, as was expected.",
       "image": "https://image.cnbcfm.com/api/v1/image/108565659-1796657199004-gettyimages-2308164792-AFP_D9QY3XZ.jpeg?v=1796657236&w=1920&h=1080"
+    },
+    {
+      "time": "4:06 AM",
+      "title": "Investing.com — Meta loses fight in EU data dispute, court confirms EU regulatory power",
+      "url": "https://www.investing.com/news/stock-market-news/meta-loses-court-fight-in-data-spat-with-eu-antitrust-regulators-5078445",
+      "ts": 1796893580000,
+      "region": "us",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB90R7_L.jpg"
+    },
+    {
+      "time": "4:05 AM",
+      "title": "Investing.com — Experian slips as Deutsche Bank downgrades stock to ’hold’ after 20% rally",
+      "url": "https://www.investing.com/news/stock-market-news/experian-slips-as-deutsche-bank-downgrades-stock-to-hold-after-20-rally-5078477",
+      "ts": 1796893552000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEI6D05Y_L.jpg"
     },
     {
       "time": "4:05 AM",
@@ -611,6 +643,22 @@
       "snippet": "Several hours before their flight departs from Riyadh in Saudi Arabia, passengers are required to bypass terminal buildings and common check-in procedures, heading instead to a basement car park flanking the main…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
+    },
+    {
+      "time": "4:03 AM",
+      "title": "Investing.com — Broadcom climbs as AI chip growth drives stronger-than-expected outlook",
+      "url": "https://www.investing.com/news/stock-market-news/broadcom-surges-as-ai-chip-growth-drives-strongerthanexpected-outlook-5077469",
+      "ts": 1796893431000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM670VP_1200_L.jpg"
+    },
+    {
+      "time": "4:01 AM",
+      "title": "Investing.com — Why is Experian stock sliding today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-experian-stock-sliding-today-93CH-5078466",
+      "ts": 1796893273000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg"
     },
     {
       "time": "4:00 AM",
@@ -633,69 +681,20 @@
       "fallback_image": true
     },
     {
+      "time": "3:53 AM",
+      "title": "Investing.com — Why is AT & S Austria Technologie & Systemtechnik stock rallying today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-at--s-austria-technologie--systemtechnik-stock-rallying-today-93CH-5078451",
+      "ts": 1796892838000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXNPEC0Q0MJ_M.jpg"
+    },
+    {
       "time": "3:50 AM",
       "title": "Investing.com — Ubisoft stock leaps 18% as Tencent invests €448 million to boost finances",
       "url": "https://www.investing.com/news/stock-market-news/tencent-invests-448m-in-ubisoft-to-boost-financial-position-5076994",
       "ts": 1796892625000,
       "region": "us",
       "image": "https://content-media.investing.com/news/moved_LYNXNPEL2Q129_L.jpg"
-    },
-    {
-      "time": "3:49 AM",
-      "title": "Investing.com — UBS upgrades bioMerieux to ’buy’ as it sees 2027 earnings rebound",
-      "url": "https://www.investing.com/news/stock-market-news/ubs-upgrades-biomerieux-to-buy-as-it-sees-2027-earnings-rebound-5078448",
-      "ts": 1796892592000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/news_arrow_up_2_M_1440047950.jpg"
-    },
-    {
-      "time": "3:48 AM",
-      "title": "Investing.com — Meta loses court fight in data spat with EU antitrust regulators",
-      "url": "https://www.investing.com/news/stock-market-news/meta-loses-court-fight-in-data-spat-with-eu-antitrust-regulators-5078445",
-      "ts": 1796892517000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB90R7_L.jpg"
-    },
-    {
-      "time": "3:45 AM",
-      "title": "Investing.com — Why is Ubisoft stock surging 17% today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-ubisoft-stock-surging-17-today-93CH-5078442",
-      "ts": 1796892344000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXNPEC0K08U_M.jpg"
-    },
-    {
-      "time": "3:45 AM",
-      "title": "Investing.com — Why is Biomerieux stock climbing today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-biomerieux-stock-climbing-today-93CH-5078441",
-      "ts": 1796892315000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXMPED0C0KP_M.jpg"
-    },
-    {
-      "time": "3:43 AM",
-      "title": "WSJ Markets — U.A.E. Combines Dubai, Abu Dhabi Stock Indices in New Benchmark",
-      "url": "https://www.wsj.com/finance/stocks/u-a-e-combines-dubai-abu-dhabi-stock-indices-in-new-benchmark-47de48ba?mod=rss_markets_main",
-      "ts": 1796892180000,
-      "region": "us",
-      "snippet": "The United Arab Emirates launched a national stock benchmark, combining companies from Dubai and Abu Dhab.",
-      "image": "https://images.wsj.net/im-45829764"
-    },
-    {
-      "time": "3:40 AM",
-      "title": "Investing.com — AT&S stock jumps 4.1% on $400M U.S. hyperscaler deal",
-      "url": "https://www.investing.com/news/stock-market-news/ats-stock-jumps-41-on-400m-us-hyperscaler-deal-93CH-5078429",
-      "ts": 1796892012000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXNPEC3B0CQ_M.jpg"
-    },
-    {
-      "time": "3:39 AM",
-      "title": "Investing.com — Why is SCHOTT Pharma stock climbing today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-schott-pharma-stock-climbing-today-93CH-5078428",
-      "ts": 1796891953000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXNPEB7Q0U9_M.jpg"
     }
   ]
 }
