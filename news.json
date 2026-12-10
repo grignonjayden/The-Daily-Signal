@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 10, 2026, 12:18 AM ET",
+  "generated_at": "Dec 10, 2026, 12:22 AM ET",
   "date_key": "2026-12-10",
-  "updated_ts": 1796879928694,
+  "updated_ts": 1796880127520,
   "articles": [
     {
       "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
@@ -243,15 +243,15 @@
       "ts": 1796856935000
     },
     {
-      "title": "Doug Ford says Queen’s Park could put minister in charge of Toronto amid financial woes",
+      "title": "2 people hospitalized among 3 in custody after shooting, stabbing in Mississauga",
       "source": "CP24",
-      "url": "https://www.cp24.com/local/toronto/2026/12/09/ford-says-government-could-put-minister-in-charge-of-toronto-to-straighten-out-their-house/",
-      "snippet": "Ontario Premier Doug Ford says that his government could put a minister in charge of Toronto to help straighten out the city’s finances.",
-      "image": "https://www.cp24.com/resizer/v2/XXLTROZ2QBAYBGESTAIILUHL6U.jpg?auth=e6b29d365676de56505dca2df9ba9b8f3804176bd4c9056121f9c1786e4303e5&smart=true&width=3000&height=1688",
-      "time": "Dec 9, 9:55 PM",
+      "url": "https://www.cp24.com/local/peel/2026/12/09/three-in-custody-after-mississauga-shooting-stabbing-two-among-them-hospitalized/",
+      "snippet": "Two males are in the hospital with life-threatening injuries after a fight resulted in a shooting and a stabbing in Mississauga Wednesday afternoon, police say.",
+      "image": "https://www.cp24.com/resizer/v2/AALRCRFKLFBKTERWQFEAVQM6AY.jpg?auth=28823d530bb927e510bebf58cb1690cbf4974c7a89ebeb67cb44c4a04b36b842&smart=true&width=1920&height=1080",
+      "time": "Dec 9, 8:55 PM",
       "coverage": 3,
       "region": "ca",
-      "ts": 1796871340000
+      "ts": 1796867723000
     },
     {
       "title": "House of Commons rises for winter break after busy fall sitting",
@@ -263,17 +263,6 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1796855490000
-    },
-    {
-      "title": "3 in police custody after shooting, stabbing in Mississauga: police",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12186106/mississauga-cawthra-burnhamthorpe-incident/",
-      "snippet": "Police say three people who know each other are in custody following an altercation that left one person shot and another stabbed in Mississauga.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Screenshot-2026-12-09-170621.png",
-      "time": "Dec 9, 2:38 PM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1796845082000
     },
     {
       "title": "Bell, Telus to shut down 3G networks in 2027, some customers may need to upgrade",
@@ -296,6 +285,17 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1796834610000
+    },
+    {
+      "title": "Halifax-based company recalls squeeze toys after asbestos found inside some products",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12186317/orb-factory-squeeze-toys-asbestos-recall/",
+      "snippet": "A Halifax-based company has recalled several types of squeeze toys after Environment Canada enforcement officers discovered they contained small amounts of asbestos.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/recall_16845_2472391A_package_all_lg.jpg?quality=65&#038;strip=all",
+      "time": "Dec 9, 4:03 PM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1796850232000
     },
     {
       "title": "Missouri Sues Mosaic (MOS), Nutrien (NTR), CF (CF) Over Fertilizer Price-Fixing",
@@ -595,12 +595,31 @@
   "ticker": [
     {
       "time": "12:20 AM",
+      "title": "CNBC — Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates",
+      "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+      "ts": 1796880035000,
+      "region": "us",
+      "snippet": "The Fed hiked its overnight benchmark rate by a quarter-percentage point, as was expected.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108565659-1796657199004-gettyimages-2308164792-AFP_D9QY3XZ.jpeg?v=1796657236&w=1920&h=1080"
+    },
+    {
+      "time": "12:20 AM",
       "title": "CP24 — OpenAI reveals extent of ChatGPT’s water, electricity consumption",
       "url": "https://www.cp24.com/news/world/2026/12/10/openai-reveals-extent-of-chatgpts-water-electricity-consumption/",
       "ts": 1796880015000,
       "region": "us",
       "snippet": "OpenAI on Wednesday unveiled its first detailed study on ChatGPT’s energy and water consumption, revealing that an average query consumes as much electricity as slightly more than two minutes of television viewing.",
       "image": "https://www.cp24.com/resizer/v2/KY3W7S66JOFLNYWDDPDZEK4GF4.jpg?auth=1ad72e00eea80d9ee914cc3880b7e40fb589ef5527aa4d8afda58a9804b1290f&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "12:11 AM",
+      "title": "Bloomberg — India Stock Fund Inflows Sink to Multi-Year Low in November",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/india-stock-fund-inflows-sink-to-multi-year-low-in-november",
+      "ts": 1796879475000,
+      "region": "world",
+      "snippet": "Indian investors sharply curtailed investments in equity mutual funds in November, driving net inflows to their lowest since July 2023 as a stock-market rally spurred profit-taking.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "12:02 AM",
@@ -681,23 +700,6 @@
       "region": "us",
       "snippet": "Nvidia faces a Wednesday deadline to file a quarterly report with securities regulators after seeking an extension last week, citing a need to review disclosures in light of an extramarital affair of CEO Jensen Huang…",
       "image": "https://www.cp24.com/resizer/v2/OGMY2LZMSMR2YVCILSGWV5SCSU.jpg?auth=224679eb81e76f6d6212874b64d9e909999d83fce0d8fe50bbd3668782380cb7&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "Dec 9",
-      "title": "CP24 — U.S. trade deal with Canada not likely before 2027, Rubio says",
-      "url": "https://www.cp24.com/news/canada/2026/12/09/rubio-doesnt-expect-us-trade-deal-with-canada-until-next-year/",
-      "ts": 1796877408000,
-      "region": "ca",
-      "snippet": "While major progress in trade talks could be made in the coming days, Rubio doesn’t expect to see an agreement materialize so soon.",
-      "image": "https://www.cp24.com/resizer/v2/W6BBBRQHHPR4HHNXC7JGKLTMAY.jpg?auth=9c23ed3fcabe79140f92897d68baff6c8f575a9aaafe7234496aceff4dce17f1&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "Dec 9",
-      "title": "Investing.com — SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
-      "url": "https://www.investing.com/news/stock-market-news/sk-hynix-samsung-shares-jump-tracking-micron-rally-broadcom-earnings-5078128",
-      "ts": 1796877354000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/moved_LYNXNPEMA21PI_L.jpg"
     }
   ]
 }
