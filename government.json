@@ -1,20 +1,8 @@
 {
-  "generated_at": "Dec 10, 2026, 1:20 PM ET",
+  "generated_at": "Dec 10, 2026, 1:55 PM ET",
   "date_key": "2026-12-10",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
-    {
-      "title": "PM Carney says it ‘made sense’ to skip Modi rally during visit due to meeting schedule",
-      "url": "https://www.cp24.com/news/canada/2026/12/10/pm-carney-says-it-made-sense-to-skip-modi-rally-during-visit-due-to-meeting-schedule/",
-      "image": "https://www.cp24.com/resizer/v2/IBENXVOP7BHVYTWDQYUF4BKJ3Y.jpg?auth=7c2fb0d9cffdfa94a5239b666fa84f5e4014fdcdc0117220d35d5ca3c0748bc2&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 10",
-      "date": "2026-12-10T17:00:17.000Z",
-      "group": "sector"
-    },
     {
       "title": "West Fraser Timber expects lower 2027 capital expenditures",
       "url": "https://www.cp24.com/news/money/2026/12/10/west-fraser-timber-expects-lower-2027-capital-expenditures/",
@@ -25,6 +13,18 @@
       "sector": "Infrastructure",
       "time": "Dec 10",
       "date": "2026-12-10T16:54:23.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says",
+      "url": "https://www.cp24.com/news/entertainment/2026/12/10/unsecure-landing-gear-on-motley-crue-singers-jet-went-undetected-before-fatal-crash-report-says/",
+      "image": "https://www.cp24.com/resizer/v2/AZNHT5MWFIIKAECBXVWAMPLCOE.jpg?auth=4638c281e2740e75e8fcbc4b7ab0806c54f9828585578498b99529cb8d5246ab&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 10",
+      "date": "2026-12-10T16:35:21.000Z",
       "group": "sector"
     },
     {
@@ -96,7 +96,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 10",
-      "date": "2026-12-10T18:20:38.081Z",
+      "date": "2026-12-10T18:55:19.966Z",
       "group": "policy"
     },
     {
@@ -148,15 +148,15 @@
       "group": "policy"
     },
     {
-      "title": "Bank of Canada raises key interest rate for second time in a row",
-      "url": "https://www.cp24.com/news/canada/2026/12/09/bank-of-canada-raises-key-interest-rate-for-second-time-in-a-row/",
-      "image": "https://www.cp24.com/resizer/v2/4ETFP6CGHFHSVEOYNICBYHUFHE.jpg?auth=e1c72d75d5868f86719e9b763797674274ae6464cdaf112776679421b6f7d697&smart=true&width=1920&height=1080",
-      "source": "CP24",
-      "badge": "CP24",
+      "title": "Bank of Canada raises key interest rate to 2.75% amid inflation concerns",
+      "url": "https://www.cbc.ca/news/business/livestory/interest-rates-announcement-benchmark-bank-tiff-macklem-9.7453822?cmp=rss",
+      "image": "https://i.cbc.ca/ais/77f9d716-23ea-4bdb-bdf8-2a4aa9355f39,1796662762906/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C273%2C4582%2C2577%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 9",
-      "date": "2026-12-09T19:13:45.000Z",
+      "date": "2026-12-09T13:46:41.000Z",
       "group": "policy"
     }
   ],
@@ -206,6 +206,16 @@
       "kept": 3
     },
     {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
+    },
+    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
@@ -216,24 +226,14 @@
       "kept": 2
     },
     {
-      "source": "Finance Canada",
+      "source": "ISED",
       "fetched": 20,
-      "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
+      "kept": 4
     },
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
-    },
-    {
-      "source": "ISED",
-      "fetched": 20,
-      "kept": 4
     }
   ]
 }
