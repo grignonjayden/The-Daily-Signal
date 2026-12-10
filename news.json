@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 10, 2026, 8:10 AM ET",
+  "generated_at": "Dec 10, 2026, 8:13 AM ET",
   "date_key": "2026-12-10",
-  "updated_ts": 1796908200732,
+  "updated_ts": 1796908401973,
   "articles": [
     {
       "title": "U.S. Fed lifts key interest rate, signals more hikes to come despite Trump’s pressure",
@@ -507,8 +507,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -596,6 +596,25 @@
   ],
   "ticker": [
     {
+      "time": "8:11 AM",
+      "title": "CNBC — Stocks making the biggest moves premarket: Broadcom, Adobe, Target & more",
+      "url": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796908291000,
+      "region": "us",
+      "snippet": "Follow along as CNBC highlights the biggest moves in the stock market.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108567263-1796826460812-gettyimages-2308376792-BROADCOM_EARNS.jpeg?v=1796826483&w=1920&h=1080"
+    },
+    {
+      "time": "8:09 AM",
+      "title": "Bloomberg — Europe’s Energy Market Has Little Room for Weather Surprises",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/europe-s-energy-market-has-little-room-for-weather-surprises",
+      "ts": 1796908150000,
+      "region": "world",
+      "snippet": "Unexpected fog in France and frozen wind turbines in Germany show how weather upsets can trigger big price spikes when gas supplies are tight.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "8:08 AM",
       "title": "CNBC — Principal outage: What to know as millions of customers can’t access 401(k)s",
       "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
@@ -603,6 +622,15 @@
       "region": "us",
       "snippet": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
       "image": "https://image.cnbcfm.com/api/v1/image/108567572-1796844333921-gettyimages-2211868757-TFSPI_28042025-6882.jpeg?v=1796844561&w=1920&h=1080"
+    },
+    {
+      "time": "8:07 AM",
+      "title": "MarketWatch — Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
+      "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+      "ts": 1796908020000,
+      "region": "us",
+      "snippet": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI-chip revenue for the latest quarter.",
+      "image": "https://images.mktw.net/im-93154663"
     },
     {
       "time": "8:02 AM",
@@ -675,34 +703,6 @@
       "region": "us",
       "snippet": "The rules will change how banks calculate the funds they must put aside to absorb losses",
       "image": "https://www.theglobeandmail.com/resizer/v2/KVKNPSNPINGFBA2IX6JZZFBCFA.JPG?auth=8918104b65c6a9d99868faa20fe52357bd423b173b57ab82693e2ca6772c05e7&smart=true&width=4896&height=3264"
-    },
-    {
-      "time": "7:52 AM",
-      "title": "Bloomberg — Jewelry Sales Boost Britain's Top Rolex Seller",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-10/jewelry-sales-boost-britain-s-top-rolex-seller-video",
-      "ts": 1796907135000,
-      "region": "world",
-      "snippet": "Watches of Switzerland CEO Brian Duffy tells Bloomberg's Anna Edwards and Guy Johnson that luxury jewelry outpaced growth in traditional watch sales in the first half of its fiscal year. He joins Bloomberg's \"The…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "7:51 AM",
-      "title": "CP24 — Putin boasts about Russia's gains in Ukraine and its nuclear arsenal in his year-end news conference",
-      "url": "https://www.cp24.com/news/world/2026/12/10/putin-boasts-about-russias-gains-in-ukraine-and-its-nuclear-arsenal-in-his-year-end-news-conference/",
-      "ts": 1796907076000,
-      "region": "world",
-      "snippet": "President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the…",
-      "image": "https://www.cp24.com/resizer/v2/ZB3K23SCKEC3SHI2FGUQTQOQSQ.jpg?auth=a2f2f1e2bad963da5478277d85b86a5d8ce715dc3a4dc4374f552e16087e7c8e&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "7:50 AM",
-      "title": "CNBC — Harley-Davidson's electric motorcycle business LiveWire files for bankruptcy",
-      "url": "https://www.cnbc.com/2026/12/10/harley-davidsons-electric-motorcycle-business-livewire-files-for-bankruptcy-.html",
-      "ts": 1796907031000,
-      "region": "us",
-      "snippet": "LiveWire ⁠and ‌its subsidiaries, including ⁠its STACYC electric balance bike business, intend to sell substantially all of their assets, ‌the company said.",
-      "image": "https://image.cnbcfm.com/api/v1/image/107125147-1664296096434-live.jpg?v=1664296257&w=1920&h=1080"
     }
   ]
 }
