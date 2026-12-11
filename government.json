@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 11, 2026, 2:19 PM ET",
+  "generated_at": "Dec 11, 2026, 2:53 PM ET",
   "date_key": "2026-12-11",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "From arms deals to interference: 7 things to watch for during Modi's visit to Canada",
+      "url": "https://www.cp24.com/news/canada/2026/12/11/from-arms-deals-to-interference-7-things-to-watch-for-during-modis-visit-to-canada/",
+      "image": "https://www.cp24.com/resizer/v2/JJOM63UHIRCLBINY7PDSKMRIFA.JPG?auth=552e2a39461c85e6a3ca0cfd489d45539589e1a9ebffdc6a67700802928d3313&smart=true&width=3071&height=1727",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Trade",
+      "time": "Dec 11",
+      "date": "2026-12-11T19:46:12.000Z",
+      "group": "sector"
+    },
     {
       "title": "Minister Joly to announce investments under the National Food Security Strategy",
       "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-to-announce-investments-under-the-national-food-security-strategy.html",
@@ -25,18 +37,6 @@
       "sector": "Autos",
       "time": "Dec 11",
       "date": "2026-12-11T17:57:27.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "From arms deals to interference: 7 things to watch for during Modi's visit to Canada",
-      "url": "https://www.cp24.com/news/canada/2026/12/11/from-arms-deals-to-interference-7-things-to-watch-for-during-modis-visit-to-canada/",
-      "image": "https://www.cp24.com/resizer/v2/JJOM63UHIRCLBINY7PDSKMRIFA.JPG?auth=552e2a39461c85e6a3ca0cfd489d45539589e1a9ebffdc6a67700802928d3313&smart=true&width=3071&height=1727",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 11",
-      "date": "2026-12-11T16:57:20.000Z",
       "group": "sector"
     },
     {
@@ -120,7 +120,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 11",
-      "date": "2026-12-11T19:19:37.453Z",
+      "date": "2026-12-11T19:53:34.648Z",
       "group": "policy"
     },
     {
@@ -225,9 +225,9 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
+      "source": "CDEV",
       "fetched": 20,
-      "kept": 2
+      "kept": 0
     },
     {
       "source": "CBC News",
@@ -235,9 +235,9 @@
       "kept": 4
     },
     {
-      "source": "CDEV",
+      "source": "Finance Canada",
       "fetched": 20,
-      "kept": 0
+      "kept": 2
     },
     {
       "source": "Canada Media Fund",
@@ -250,13 +250,13 @@
       "kept": 4
     },
     {
-      "source": "C.D. Howe Institute",
-      "fetched": 24,
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     },
     {
-      "source": "CP24",
-      "fetched": 200,
+      "source": "C.D. Howe Institute",
+      "fetched": 24,
       "kept": 2
     }
   ]
