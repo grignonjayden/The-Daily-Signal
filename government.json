@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 11, 2026, 11:28 AM ET",
+  "generated_at": "Dec 11, 2026, 12:03 PM ET",
   "date_key": "2026-12-11",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "From arms deals to interference: 7 things to watch for during Modi's visit to Canada",
+      "url": "https://www.cp24.com/news/canada/2026/12/11/from-arms-deals-to-interference-7-things-to-watch-for-during-modis-visit-to-canada/",
+      "image": "https://www.cp24.com/resizer/v2/JJOM63UHIRCLBINY7PDSKMRIFA.JPG?auth=552e2a39461c85e6a3ca0cfd489d45539589e1a9ebffdc6a67700802928d3313&smart=true&width=3071&height=1727",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Trade",
+      "time": "Dec 11",
+      "date": "2026-12-11T16:57:20.000Z",
+      "group": "sector"
+    },
     {
       "title": "Minister of Finance brings provincial and territorial counterparts together to advance Canada's ambitious growth and innovation agenda",
       "url": "https://www.canada.ca/en/department-finance/news/2026/12/minister-of-finance-brings-provincial-and-territorial-counterparts-together-to-advance-canadas-ambitious-growth-and-innovation-agenda.html",
@@ -13,18 +25,6 @@
       "sector": "General",
       "time": "Dec 11",
       "date": "2026-12-11T15:00:46.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "From arms deals to interference: 7 things to watch for during Modi's visit to Canada",
-      "url": "https://www.cp24.com/news/canada/2026/12/11/from-arms-deals-to-interference-7-things-to-watch-for-during-modis-visit-to-canada/",
-      "image": "https://www.cp24.com/resizer/v2/JJOM63UHIRCLBINY7PDSKMRIFA.JPG?auth=552e2a39461c85e6a3ca0cfd489d45539589e1a9ebffdc6a67700802928d3313&smart=true&width=3071&height=1727",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 11",
-      "date": "2026-12-11T12:57:20.000Z",
       "group": "sector"
     },
     {
@@ -120,19 +120,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 11",
-      "date": "2026-12-11T16:28:50.426Z",
-      "group": "policy"
-    },
-    {
-      "title": "Bank of Canada’s new forecasting model contributes to more aggressive rate hikes",
-      "url": "https://www.cp24.com/news/money/2026/12/10/bank-of-canadas-new-forecasting-model-contributes-to-more-aggressive-rate-hikes/",
-      "image": "https://www.cp24.com/resizer/v2/DAXXEDX6U4SOF7MBVJFYXW7J4M.jpg?auth=9fe02c39822e1c74826887b1a8758e290881a1181fc56dd161309c2e3a060b7e&smart=true&width=1400&height=926",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 10",
-      "date": "2026-12-10T23:24:15.000Z",
+      "date": "2026-12-11T17:03:07.388Z",
       "group": "policy"
     },
     {
@@ -182,6 +170,18 @@
       "time": "Dec 10",
       "date": "2026-12-10T10:00:37.000Z",
       "group": "policy"
+    },
+    {
+      "title": "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
+      "url": "https://www.cbc.ca/news/business/bank-of-canada-rates-2027-9.7455121?cmp=rss",
+      "image": "https://i.cbc.ca/ais/4c6c75e7-70d8-4806-9122-eb8c3e1db91a,1796858194766/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5333%2C2999%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 10",
+      "date": "2026-12-10T09:00:00.000Z",
+      "group": "policy"
     }
   ],
   "sources": [
@@ -220,19 +220,14 @@
   ],
   "feed_status": [
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
       "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 2
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
     },
     {
       "source": "CDEV",
@@ -240,14 +235,19 @@
       "kept": 0
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 24,
+      "source": "Finance Canada",
+      "fetched": 20,
       "kept": 2
     },
     {
       "source": "ISED",
       "fetched": 20,
       "kept": 4
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 24,
+      "kept": 2
     },
     {
       "source": "C.D. Howe Institute",
@@ -257,7 +257,7 @@
     {
       "source": "CP24",
       "fetched": 200,
-      "kept": 3
+      "kept": 2
     }
   ]
 }
