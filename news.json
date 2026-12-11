@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 11, 2026, 8:21 AM ET",
+  "generated_at": "Dec 11, 2026, 8:24 AM ET",
   "date_key": "2026-12-11",
-  "updated_ts": 1796995290634,
+  "updated_ts": 1796995491593,
   "articles": [
     {
       "title": "Stellantis reverses sale of idled Brampton plant, governments to provide $159M per year",
@@ -254,6 +254,17 @@
       "ts": 1796979609000
     },
     {
+      "title": "Toronto council approves one-year moratorium on 'hyperscale' data centres",
+      "source": "CP24",
+      "url": "https://www.cp24.com/politics/toronto-city-hall/2026/12/10/toronto-council-approves-one-year-moratorium-on-hyperscale-data-centres/",
+      "snippet": "Toronto is the latest Ontario city to hit the brakes on data centres as it implements a one-year moratorium on new, large-scale facilities powering the artificial intelligence boom.",
+      "image": "https://www.cp24.com/resizer/v2/SLKTJ3ZKDNBNDFVHPWPTWUA2AU.jpg?auth=c0e8e4bb4c08868de5dbf4ec10d39aab8c14974a59f485c7f69aa3834d452f7e&smart=true&width=1936&height=1089",
+      "time": "Dec 10, 10:31 PM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1796959896000
+    },
+    {
       "title": "Some senators say they'll vote against major projects Bill C-39 if it's not amended",
       "source": "Toronto Star",
       "url": "https://www.thestar.com/news/canada/some-senators-say-they-ll-vote-against-major-projects-bill-c-39-if-it-s-not-amended/article_7a0c5cd7-ebfc-5b88-8a97-c7af8a251b98.html",
@@ -264,17 +275,6 @@
       "region": "ca",
       "canus": true,
       "ts": 1796916651000
-    },
-    {
-      "title": "How one teen’s death led Quebec to ban energy drink sales to children",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/canada/2026/12/11/how-the-death-of-a-teen-led-to-quebecs-ban-on-sales-of-energy-drinks-to-children/",
-      "snippet": "Energy drinks were once within easy reach on convenience store shelves and in vending machines, but a ban on sales to those under the age of 16 is coming into effect in Quebec. The law was adopted in the wake of…",
-      "image": "https://www.cp24.com/resizer/v2/D7TBOGZ2IFDR3KUEIB4QI3PPTU.png?auth=03feff34e909feebbff573107f91473dd5277d403d6f63dd10543832473cf859&smart=true&width=1920&height=1080",
-      "time": "Dec 11, 12:23 AM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1796966604000
     },
     {
       "title": "Ebola outbreak in Congo tops 13,000 confirmed cases",
@@ -425,18 +425,6 @@
       "ts": 1796994307000
     },
     {
-      "title": "World shares sink after inflation report sends U.S. stocks tumbling, while Brent crude falls 5%",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
-      "snippet": "Shares tumbled Friday in Europe and Asia after the latest update on inflation pulled U.S. stocks sharply lower, while oil prices fell 5 per cent.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/PXP6ZFEQZAE5TKP6FFG6ZR2GBQ.jpg?auth=5a08901672481f672daaf375be493b3e7a98d0156424004df5e2531029f0eda7&smart=true&width=1400&height=933",
-      "time": "Dec 11, 8:18 AM",
-      "coverage": 2,
-      "region": "us",
-      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
-      "ts": 1796995116000
-    },
-    {
       "title": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets",
       "source": "BNN Bloomberg",
       "url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
@@ -483,6 +471,18 @@
       "time": "Dec 11, 6:41 AM",
       "region": "us",
       "ts": 1796989306000
+    },
+    {
+      "title": "With a potential shutdown looming, Senate will vote on government funding bill",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+      "snippet": "The government will run out of funding at the end of the day on Friday if the Senate fails to pass a funding measure approved by the House earlier this week.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7830x5223+0+0/resize/7830x5223!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faf%2Fe3%2Fc69a19784e68b5a042bd6d3a6c55%2Fgettyimages-2308889973.jpg",
+      "time": "Dec 11, 5:00 AM",
+      "coverage": 2,
+      "region": "us",
+      "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
+      "ts": 1796983200000
     }
   ],
   "outlets": [
@@ -503,17 +503,25 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Federal Reserve: HTTP 404 · https://www.federalreserve.gov/feeds/press_all.xml",
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics"
   ],
   "official": [
+    {
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "snippet": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 10, 11:45 AM",
+      "ts": 1796921100000
+    },
     {
       "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
       "source": "U.S. SEC",
@@ -554,6 +562,16 @@
       "ts": 1796909400000
     },
     {
+      "title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "snippet": "Federal Reserve issues FOMC statement",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 9, 2:00 PM",
+      "ts": 1796842800000
+    },
+    {
       "title": "Minister Champagne to host provincial and territorial Finance Ministers in Ottawa, promote shared growth agenda",
       "source": "Finance Canada",
       "url": "https://www.canada.ca/en/department-finance/news/2026/12/minister-champagne-to-host-provincial-and-territorial-finance-ministers-in-ottawa-promote-shared-growth-agenda.html",
@@ -572,19 +590,28 @@
       "fallback_image": true,
       "time": "Dec 9, 4:47 AM",
       "ts": 1796809631000
-    },
-    {
-      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-      "source": "U.S. SEC",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-      "snippet": "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/330px-US_Capitol_east_side.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 8, 9:06 AM",
-      "ts": 1796738793000
     }
   ],
   "ticker": [
+    {
+      "time": "8:19 AM",
+      "title": "WSJ Markets — Dollar’s Strength Looks Stretched, Upcoming Fed Remarks Are Key",
+      "url": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main",
+      "ts": 1796995140000,
+      "region": "us",
+      "snippet": "The dollar fell. The currency’s appreciation on safe-haven demand and the prospect of further U.S. interest-rate hikes look stretched, Monex Europe said.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "8:18 AM",
+      "title": "CP24 — World shares sink after inflation report sends U.S. stocks tumbling, while Brent crude falls 5%",
+      "url": "https://www.cp24.com/news/money/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
+      "ts": 1796995116000,
+      "region": "us",
+      "snippet": "Shares tumbled Friday in Europe and Asia after the latest update on inflation pulled U.S. stocks sharply lower, while oil prices fell 5 per cent.",
+      "image": "https://www.cp24.com/resizer/v2/PXP6ZFEQZAE5TKP6FFG6ZR2GBQ.jpg?auth=5a08901672481f672daaf375be493b3e7a98d0156424004df5e2531029f0eda7&smart=true&width=1400&height=933"
+    },
     {
       "time": "8:12 AM",
       "title": "Investing.com — Anthropic headlines slimmed-down Russell indexes reshuffle",
@@ -667,23 +694,6 @@
       "region": "us",
       "snippet": "The artificial intelligence trade came under pressure again on Thursday, with Nvidia losing more than 5%.",
       "image": "https://image.cnbcfm.com/api/v1/image/108567662-1796846738699-gettyimages-2309056395-6k7a0889_tllbxhtt.jpeg?v=1796846774&w=1920&h=1080"
-    },
-    {
-      "time": "8:01 AM",
-      "title": "Investing.com — Wells Fargo cuts Uber, Lyft on Tesla, Waymo robotaxi threat to U.S. rideshare",
-      "url": "https://www.investing.com/news/stock-market-news/wells-fargo-cuts-uber-lyft-on-tesla-waymo-robotaxi-threat-to-us-rideshare-5081966",
-      "ts": 1796994078000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEHBE0AD-ORUBS_L.jpg"
-    },
-    {
-      "time": "8:00 AM",
-      "title": "MarketWatch — ‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I recover?",
-      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "ts": 1796994000000,
-      "region": "us",
-      "snippet": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-      "image": "https://images.mktw.net/im-83587290"
     }
   ]
 }
