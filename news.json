@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 11, 2026, 6:42 AM ET",
+  "generated_at": "Dec 11, 2026, 6:46 AM ET",
   "date_key": "2026-12-11",
-  "updated_ts": 1796989376409,
+  "updated_ts": 1796989575114,
   "articles": [
     {
       "title": "Nvidia CEO Jensen Huang’s apology does little to calm roiling anger on Capitol Hill",
@@ -367,6 +367,17 @@
       "ts": 1796987734000
     },
     {
+      "title": "Punch, the orphaned monkey in Japan that moved many worldwide, has died",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/11/punch-the-orphaned-monkey-in-japan-that-stole-hearts-of-many-worldwide-has-died-zoo-officials/",
+      "snippet": "TOKYO (AP) — Punch, the orphaned monkey at a Japanese zoo that clung to a stuffed orangutan toy and stole the hearts of many people worldwide, has died at 16 months, zoo officials said Friday.",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/b76df79e8227ca55b5a164998a95200b9f0a952c606f8dd369bed85ddb16c9c9.jpg",
+      "time": "Dec 11, 5:45 AM",
+      "coverage": 3,
+      "region": "world",
+      "ts": 1796985920000
+    },
+    {
       "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
@@ -391,6 +402,17 @@
       "ts": 1796986722000
     },
     {
+      "title": "Nvidia’s $952 Billion Rally Fades as Markets Turn",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/nvidia-s-952-billion-rally-fades-as-markets-turn",
+      "snippet": "Nvidia’s crisis is keeping tech stocks under water.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 11, 6:41 AM",
+      "region": "us",
+      "ts": 1796989306000
+    },
+    {
       "title": "With a potential shutdown looming, Senate will vote on government funding bill",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
@@ -413,19 +435,6 @@
       "ts": 1796985000000
     },
     {
-      "title": "IEA Cuts Estimates for Global Oil Supply on Mideast, Russia Wars",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/iea-cuts-estimates-for-global-oil-supply-on-mideast-russia-wars",
-      "snippet": "The International Energy Agency slashed its estimates for global oil supply as ongoing conflicts in the Middle East and Russia take a renewed toll on production.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 11, 4:00 AM",
-      "coverage": 2,
-      "region": "world",
-      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
-      "ts": 1796979600000
-    },
-    {
       "title": "Concerns remain after classified Nvidia CEO hearing, U.S. lawmakers say",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/video-concerns-remain-after-classified-nvidia-ceo-hearing-us-lawmakers-say/",
@@ -435,17 +444,6 @@
       "coverage": 2,
       "region": "us",
       "ts": 1796947254000
-    },
-    {
-      "title": "Punch, the orphaned monkey in Japan that moved many worldwide, has died",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/11/punch-the-orphaned-monkey-in-japan-that-stole-hearts-of-many-worldwide-has-died-zoo-officials/",
-      "snippet": "TOKYO (AP) — Punch, the orphaned monkey at a Japanese zoo that clung to a stuffed orangutan toy and stole the hearts of many people worldwide, has died at 16 months, zoo officials said Friday.",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/b76df79e8227ca55b5a164998a95200b9f0a952c606f8dd369bed85ddb16c9c9.jpg",
-      "time": "Dec 11, 5:45 AM",
-      "coverage": 2,
-      "region": "world",
-      "ts": 1796985920000
     },
     {
       "title": "Xi Is Bracing for a Bigger Fight With Trump Beyond Trade Truce",
@@ -489,8 +487,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
