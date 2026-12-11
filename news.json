@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 11, 2026, 5:10 PM ET",
+  "generated_at": "Dec 11, 2026, 5:13 PM ET",
   "date_key": "2026-12-11",
-  "updated_ts": 1797027017392,
+  "updated_ts": 1797027216174,
   "articles": [
     {
       "title": "What we know about Canada’s new foreign spy unit",
@@ -378,17 +378,6 @@
       "ts": 1797013020000
     },
     {
-      "title": "Prince Harry, Bill Gates, Angelina Jolie: Celebrities, politicians and tech leaders caught up in massive passport hack",
-      "source": "CTV News",
-      "url": "https://www.ctvnews.ca/sci-tech/article/prince-harry-bill-gates-angelina-jolie-celebrities-politicians-and-tech-leaders-caught-up-in-massive-passport-hack/",
-      "snippet": "A cybersecurity researcher says he has published the passports of celebrities, world leaders and public figures, including OpenAI chief Sam Altman and Prince Harry and his wife Meghan, after accessing millions of…",
-      "image": "https://www.ctvnews.ca/resizer/v2/JHT7XS6Y2VTOKNBSA2IP24OXQA.jpg?auth=556fea51e0e29bd00a969cdc692f39995876a6a2b37bdd12147b2ba2b57cd100&smart=true&width=1400&height=933",
-      "time": "Dec 11, 2:27 PM",
-      "coverage": 4,
-      "region": "us",
-      "ts": 1797017274000
-    },
-    {
       "title": "U.S. Fed Governor read and ‘deleted’ e-mail on rate demands from Trump",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/",
@@ -410,6 +399,17 @@
       "coverage": 3,
       "region": "us",
       "ts": 1797025720000
+    },
+    {
+      "title": "Prince Harry, Bill Gates, Angelina Jolie: Celebrities, politicians and tech leaders caught up in massive passport hack",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/sci-tech/article/prince-harry-bill-gates-angelina-jolie-celebrities-politicians-and-tech-leaders-caught-up-in-massive-passport-hack/",
+      "snippet": "A cybersecurity researcher says he has published the passports of celebrities, world leaders and public figures, including OpenAI chief Sam Altman and Prince Harry and his wife Meghan, after accessing millions of…",
+      "image": "https://www.ctvnews.ca/resizer/v2/JHT7XS6Y2VTOKNBSA2IP24OXQA.jpg?auth=556fea51e0e29bd00a969cdc692f39995876a6a2b37bdd12147b2ba2b57cd100&smart=true&width=1400&height=933",
+      "time": "Dec 11, 2:27 PM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797017274000
     },
     {
       "title": "Wall Street’s Great Money Machine Cracks as Fed Turns the Screws",
@@ -503,8 +503,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -610,6 +610,15 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108567690-1796847870177-gettyimages-2309059853-kbd28478_hni7uphr.jpeg?v=1796847902&w=1920&h=1080"
     },
     {
+      "time": "5:08 PM",
+      "title": "MarketWatch — The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+      "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+      "ts": 1797026880000,
+      "region": "us",
+      "snippet": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
+      "image": "https://images.mktw.net/im-32629220"
+    },
+    {
       "time": "5:07 PM",
       "title": "CP24 — Court rules Pentagon can’t punish Mark Kelly for video to troops",
       "url": "https://www.cp24.com/news/world/2026/12/11/court-rules-pentagon-lacks-authority-to-punish-senator-for-video-to-troops/",
@@ -689,16 +698,6 @@
       "region": "ca",
       "snippet": "One person was killed during a shooting Friday at the Islamic Dawah Center in Milwaukee, and the suspect was also dead, according to two law enforcement officials who were briefed on the shooting.",
       "image": "https://www.cp24.com/resizer/v2/ZSPIPER46VCFPLBUMLD4NUTXPQ.jpeg?auth=dd9fae9b310e967880de34d18e819f031220d59f307d7ea2649e77bbac953c82&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "4:58 PM",
-      "title": "Bloomberg — SEC Moves to Overhaul Short Seller, Securities Lending Reporting",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting",
-      "ts": 1797026305000,
-      "region": "us",
-      "snippet": "The Securities and Exchange Commission proposed overhauling reporting rules for short sellers and related lending, taking another step to ease regulatory requirements under Chairman Paul Atkins.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
