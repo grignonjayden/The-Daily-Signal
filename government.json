@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 10, 2026, 7:59 PM ET",
+  "generated_at": "Dec 10, 2026, 8:33 PM ET",
   "date_key": "2026-12-10",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -12,19 +12,19 @@
       "analysis": false,
       "sector": "General",
       "time": "Dec 10",
-      "date": "2026-12-11T00:45:39.000Z",
+      "date": "2026-12-11T01:27:21.000Z",
       "group": "sector"
     },
     {
-      "title": "Some senators say they’ll vote against PM Carney’s Bill C-39 if left unamended",
-      "url": "https://www.cp24.com/news/canada/2026/12/10/some-senators-say-theyll-vote-against-pm-carneys-bill-c-39-if-left-unamended/",
-      "image": "https://www.cp24.com/resizer/v2/X6O74XSZIKLWSYLEVRRU73JF3U.jpg?auth=105919c88601aa2f5a7d413b4edfe2f457dde93feccd308ba9fa7cd94e879526&smart=true&width=1400&height=928",
+      "title": "Cyberattacks are affecting unemployment claims and government paycheques in multiple states",
+      "url": "https://www.cp24.com/news/world/2026/12/11/cyberattacks-are-affecting-unemployment-claims-and-government-paycheques-in-multiple-states/",
+      "image": "https://www.cp24.com/resizer/v2/DFAKRGZDQAEIFA6YXHKITMCKPY.jpg?auth=52c6bcee61cc5156e875b81f72248a43d99209fd2cbd29832ece3b9a35dd70ec&smart=true&width=1400&height=933",
       "source": "CP24",
       "badge": "CP24",
       "analysis": false,
-      "sector": "Defence",
+      "sector": "General",
       "time": "Dec 10",
-      "date": "2026-12-10T22:16:41.000Z",
+      "date": "2026-12-11T01:04:36.000Z",
       "group": "sector"
     },
     {
@@ -108,7 +108,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 10",
-      "date": "2026-12-11T00:59:52.583Z",
+      "date": "2026-12-11T01:33:44.734Z",
       "group": "policy"
     },
     {
@@ -218,24 +218,19 @@
       "kept": 0
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
-      "kept": 2
-    },
-    {
-      "source": "Canada Media Fund",
-      "fetched": 24,
       "kept": 2
     },
     {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 24,
+      "kept": 2
     },
     {
       "source": "ISED",
@@ -246,6 +241,11 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
     }
   ]
 }
