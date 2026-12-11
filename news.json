@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 11, 2026, 5:30 PM ET",
+  "generated_at": "Dec 11, 2026, 5:33 PM ET",
   "date_key": "2026-12-11",
-  "updated_ts": 1797028228502,
+  "updated_ts": 1797028428335,
   "articles": [
     {
       "title": "Rally for Indian PM Modi at Rogers Centre prompts downtown Toronto road closures",
@@ -501,8 +501,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -590,6 +590,15 @@
   ],
   "ticker": [
     {
+      "time": "5:43 PM",
+      "title": "CP24 — BTS, Bruno Mars and The Weeknd had the highest-grossing tours in 2026: See the top 10",
+      "url": "https://www.cp24.com/news/entertainment/2026/12/11/bts-bruno-mars-and-the-weeknd-had-the-highest-grossing-tours-in-2026-see-the-top-10/",
+      "ts": 1797028996000,
+      "region": "ca",
+      "snippet": "Who had the biggest tours in 2026? The results might surprise you — but they shouldn’t.",
+      "image": "https://www.cp24.com/resizer/v2/ZAGM2TY7SF5TPX4GPXPHDNHAN4.jpg?auth=c790a8c00510a091e080d4bc4d1e749ad1deabf2be66497db769bbb11d1fe4c8&smart=true&width=1400&height=932"
+    },
+    {
       "time": "5:39 PM",
       "title": "CP24 — Prince Harry and Meghan meet wounded veterans to promote Invictus Games",
       "url": "https://www.cp24.com/news/world/2026/12/11/prince-harry-and-meghan-meet-wounded-veterans-to-promote-invictus-games/",
@@ -597,6 +606,33 @@
       "region": "world",
       "snippet": "Prince Harry and his wife Meghan attended an event on Friday to promote the sporting competition he founded for wounded military veterans, making their second joint appearance in Britain since they moved back to the…",
       "image": "https://www.cp24.com/resizer/v2/6XD4PN4KDPHZTGG6SXKJZYNAIE.jpg?auth=08928cf7c1f6ba92ae7f5ca9d975bb902f87d27587a68d10243a2f029c64f9b1&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "5:30 PM",
+      "title": "Global News — What will a dry El Nino winter reap for Prairie producers?",
+      "url": "https://globalnews.ca/news/12189471/el-nino-winter-alberta-saskatchewan-manitoba-farmers/",
+      "ts": 1797028215000,
+      "region": "ca",
+      "snippet": "A strong El Nino is expected to bring drier and warmer weather conditions to much of Canada this winter. What that means for producers remains unclear.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/el-nino-prairie-farmers.jpg?quality=65&#038;strip=all"
+    },
+    {
+      "time": "5:29 PM",
+      "title": "CNBC — Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "ts": 1797028158000,
+      "region": "us",
+      "snippet": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108568469-1796927729133-US-POLITICS-CONGRESS-NVIDIA-HUANG-2308599899-Getty.jpg?v=1796927818&w=1920&h=1080"
+    },
+    {
+      "time": "5:27 PM",
+      "title": "Globe and Mail — Politics Insider: Modi lands in Canada",
+      "url": "https://www.theglobeandmail.com/politics/article-politics-insider-modi-lands-in-canada/",
+      "ts": 1797028046000,
+      "region": "ca",
+      "snippet": "The Indian Prime Minister is in Toronto for a rally, then heads to Ottawa for a Saturday visit with Mark Carney",
+      "image": "https://www.theglobeandmail.com/resizer/v2/2BYUCCSNQ5GW3NH4KPWFY7NZWE.JPG?auth=31b1968d5173d6b611343531be068b421d5991db4aa75aea88d7039cfba9b842&smart=true&width=3600&height=2400"
     },
     {
       "time": "5:27 PM",
@@ -627,6 +663,14 @@
     },
     {
       "time": "5:25 PM",
+      "title": "Investing.com — Keo Energy eyes Nasdaq IPO to fund Venezuela oil revival - Bloomberg",
+      "url": "https://www.investing.com/news/stock-market-news/keo-energy-eyes-nasdaq-ipo-to-fund-venezuela-oil-revival--bloomberg-93CH-5082841",
+      "ts": 1797027934000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXNPEC0G0AA_M.jpg"
+    },
+    {
+      "time": "5:25 PM",
       "title": "Globe and Mail — How closely were you following political stories in 2026? Test your knowledge with our year-end quiz",
       "url": "https://www.theglobeandmail.com/politics/article-2026-politics-insider-quiz-carney-trump-referendum/",
       "ts": 1797027902000,
@@ -652,51 +696,6 @@
       "snippet": "Chanel Global CEO Leena Nair discusses the luxury fashion house’s long-term vision and why the company isn’t driven by quarterly earnings cycles. She explains how Chanel has doubled its revenue over the past decade…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "5:24 PM",
-      "title": "CP24 — Suspect in shooting at Milwaukee mosque was critically injured but not dead, AP sources say",
-      "url": "https://www.cp24.com/news/world/2026/12/11/suspect-in-shooting-at-milwaukee-mosque-was-critically-injured-but-not-dead-ap-sources-say/",
-      "ts": 1797027870000,
-      "region": "ca",
-      "snippet": "The suspect in a shooting Friday at the Islamic Dawah Center in Milwaukee that killed one person was critically injured but not dead, according to law enforcement officials who were briefed on the shooting.",
-      "image": "https://www.cp24.com/resizer/v2/ZSPIPER46VCFPLBUMLD4NUTXPQ.jpeg?auth=dd9fae9b310e967880de34d18e819f031220d59f307d7ea2649e77bbac953c82&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "5:23 PM",
-      "title": "Toronto Star — Contractor in major Vancouver housing development charged with safety violations",
-      "url": "https://www.thestar.com/news/canada/contractor-in-major-vancouver-housing-development-charged-with-safety-violations/article_02def5a2-3189-5b37-b099-fe2ec8edac75.html",
-      "ts": 1797027835000,
-      "region": "ca",
-      "snippet": "VANCOUVER - A construction company contracted to build the multibillion-dollar Oakridge Park project in Vancouver has been charged under the Workers Compensation Act for two accidents at the site in 2024.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/4e/24e7bc14-8e82-5efd-b6c8-0757e5d2b463/67cca67f432b6.image.jpg?resize=300%2C187"
-    },
-    {
-      "time": "5:18 PM",
-      "title": "CP24 — Florida’s dengue outbreak is waning, but experts worry the virus will stay",
-      "url": "https://www.cp24.com/news/world/2026/12/11/floridas-dengue-outbreak-is-waning-but-experts-worry-the-virus-will-stay/",
-      "ts": 1797027521000,
-      "region": "us",
-      "snippet": "Florida’s record-setting dengue outbreak seems to be winding down, but disease investigators see worrying signs that it may be transforming from an occasional imported threat to a native virus.",
-      "image": "https://www.cp24.com/resizer/v2/6HQJERQAFFZXVKWSTY6KDMMDTU.jpg?auth=63597b2c974807abbbe796ae2638a052afd568409fc25c491c0f2ac267db3feb&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "5:15 PM",
-      "title": "CP24 — Canadian speedskater Valérie Maltais wins 1,500m bronze at World Cup event in Norway",
-      "url": "https://www.cp24.com/news/sports/2026/12/11/canadian-speedskater-valerie-maltais-wins-1500m-bronze-at-world-cup-event-in-norway/",
-      "ts": 1797027338000,
-      "region": "ca",
-      "snippet": "Canadian speedskater Valérie Maltais kept her composure on challenging ice to claim bronze in the women’s 1,500 metres at a World Cup event in Norway on Friday.",
-      "image": "https://www.cp24.com/resizer/v2/J2EIO4GBLRWPOS5LUXF7V5FCRE.jpg?auth=4ee41a67c70a78fc82567e45ca33db3792cdb901fdf664dce2e5676dce3f2347&smart=true&width=1400&height=1050"
-    },
-    {
-      "time": "5:13 PM",
-      "title": "WSJ Markets — U.S. Stocks Mixed as Major Indexes Slide for the Week",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main",
-      "ts": 1797027180000,
-      "region": "us",
-      "snippet": "U.S. stocks finished mixed Friday, failing to reverse deep losses for the week, as a plunge in oil prices offset fears that the artificial-intelligence buildout would have to be scaled back.",
-      "image": "https://images.wsj.net/im-79783477"
     }
   ]
 }
