@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 11, 2026, 12:25 AM ET",
+  "generated_at": "Dec 11, 2026, 12:59 AM ET",
   "date_key": "2026-12-11",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -13,6 +13,18 @@
       "sector": "General",
       "time": "Dec 11",
       "date": "2026-12-11T05:04:36.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Federal officials to release details about board of inquiry investigating deadly fire at CFB Wainwright",
+      "url": "https://www.cbc.ca/news/canada/edmonton/federal-officials-inquiry-board-cfb-wainwright-fire-9.7456992?cmp=rss",
+      "image": "https://i.cbc.ca/ais/6c5b3aeb-86bc-46b3-b96e-9c28f1e11a7b,1792310354877/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C430%2C8256%2C4644%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Defence",
+      "time": "Dec 10",
+      "date": "2026-12-11T04:13:37.000Z",
       "group": "sector"
     },
     {
@@ -37,18 +49,6 @@
       "sector": "Media",
       "time": "Dec 10",
       "date": "2026-12-11T01:50:20.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Indigenous senators vow to vote against major projects bill if amendments refused",
-      "url": "https://www.cbc.ca/news/indigenous/senators-afn-bill-c39-9.7455930?cmp=rss",
-      "image": "https://i.cbc.ca/ais/0192e652-94ef-4150-8107-f8cd19ebcc77,1796920824051/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Defence",
-      "time": "Dec 10",
-      "date": "2026-12-10T17:40:06.000Z",
       "group": "sector"
     },
     {
@@ -108,7 +108,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 11",
-      "date": "2026-12-11T05:25:04.272Z",
+      "date": "2026-12-11T05:59:36.039Z",
       "group": "policy"
     },
     {
@@ -238,14 +238,14 @@
       "kept": 4
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
-    },
-    {
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
     }
   ]
 }
