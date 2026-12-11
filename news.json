@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 10, 2026, 9:51 PM ET",
+  "generated_at": "Dec 10, 2026, 9:55 PM ET",
   "date_key": "2026-12-10",
-  "updated_ts": 1796957506511,
+  "updated_ts": 1796957707514,
   "articles": [
     {
       "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
@@ -292,6 +292,17 @@
       "ts": 1796920476000
     },
     {
+      "title": "Bank of Canada raises key interest rate for second time in a row",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-raises-key-interest-rate-for-second-time-in-a-row/",
+      "snippet": "The Bank of Canada raised its key interest rate by 25 basis points Wednesday morning, increasing the bank’s policy rate to 2.75 per cent with its second consecutive hike.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/4ETFP6CGHFHSVEOYNICBYHUFHE.jpg?auth=e1c72d75d5868f86719e9b763797674274ae6464cdaf112776679421b6f7d697&smart=true&width=1920&height=1080",
+      "time": "Dec 9, 2:13 PM",
+      "coverage": 6,
+      "region": "ca",
+      "ts": 1796843625000
+    },
+    {
       "title": "Toronto's BMO Field among 2027 Gold Cup venues",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/10/torontos-bmo-field-among-2027-gold-cup-venues/",
@@ -312,18 +323,6 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1796928664000
-    },
-    {
-      "title": "Google offered to pay more to lock in energy supply for proposed Quebec data centre",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/10/analyst-for-google-says-hydro-quebecs-proposed-rate-hike-is-unfair-to-data-centres/",
-      "snippet": "A representative for Google says the tech giant offered to pay more to lock in energy supply for its data centres in Quebec, but said the company wouldn’t rule out leaving Quebec if the proposed rate hike goes through.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/YRH6X4VDP3BRWO4RADRZFP5ONA.jpg?auth=2ddbb4cbf6cb0b69efc42dfc9ecb8a84959073b460e5575683aadda83d54a2c2&smart=true&width=1400&height=913",
-      "time": "Dec 10, 7:41 PM",
-      "coverage": 2,
-      "region": "ca",
-      "canus": true,
-      "ts": 1796949660000
     }
   ],
   "articles_us": [
@@ -509,8 +508,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -598,6 +597,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "9:48 PM",
+      "title": "CP24 — NBA star Dwyane Wade’s son charged with attempted murder and animal cruelty in California",
+      "url": "https://www.cp24.com/news/sports/2026/12/11/nba-star-dwyane-wades-son-charged-with-attempted-murder-and-animal-cruelty-in-california/",
+      "ts": 1796957293000,
+      "region": "us",
+      "snippet": "Zaire Wade, the 24-year-old son of former NBA star Dwyane Wade, has been charged in Los Angeles with attempted murder and animal cruelty in connection with an altercation involving his girlfriend, according to court…",
+      "image": "https://www.cp24.com/resizer/v2/X6C6CGL7B2QCLWGZC4MF5GWIO4.jpg?auth=5bcedf0c921dacc79b7a13641a2c5f1dc3eec60ba28a5a353ac415da364c44e3&smart=true&width=1400&height=933"
+    },
     {
       "time": "9:42 PM",
       "title": "BBC — Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
@@ -695,15 +703,6 @@
       "region": "us",
       "snippet": "The artificial intelligence trade came under pressure again on Thursday, with Nvidia losing more than 5%.",
       "image": "https://image.cnbcfm.com/api/v1/image/108567662-1796846738699-gettyimages-2309056395-6k7a0889_tllbxhtt.jpeg?v=1796846774&w=1920&h=1080"
-    },
-    {
-      "time": "9:20 PM",
-      "title": "CTV News — PM Carney says it ‘made sense’ to skip Modi rally during visit due to meeting schedule",
-      "url": "https://www.ctvnews.ca/politics/article/pm-carney-says-it-made-sense-to-skip-modi-rally-during-visit-due-to-meeting-schedule/",
-      "ts": 1796955650000,
-      "region": "ca",
-      "snippet": "Prime Minister Mark Carney said Thursday it “made sense” for him to skip Indian Prime Minister Narendra Modi’s rally planned for Friday in Toronto.",
-      "image": "https://www.ctvnews.ca/resizer/v2/IBENXVOP7BHVYTWDQYUF4BKJ3Y.jpg?auth=7c2fb0d9cffdfa94a5239b666fa84f5e4014fdcdc0117220d35d5ca3c0748bc2&smart=true&width=1400&height=933"
     }
   ]
 }
