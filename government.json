@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 10, 2026, 11:23 PM ET",
+  "generated_at": "Dec 10, 2026, 11:57 PM ET",
   "date_key": "2026-12-10",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Cyberattacks are affecting unemployment claims and government paycheques in multiple states",
+      "url": "https://www.cp24.com/news/world/2026/12/11/cyberattacks-are-affecting-unemployment-claims-and-government-paycheques-in-multiple-states/",
+      "image": "https://www.cp24.com/resizer/v2/DFAKRGZDQAEIFA6YXHKITMCKPY.jpg?auth=52c6bcee61cc5156e875b81f72248a43d99209fd2cbd29832ece3b9a35dd70ec&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 11",
+      "date": "2026-12-11T05:04:36.000Z",
+      "group": "sector"
+    },
     {
       "title": "Some senators say they’ll vote against PM Carney’s Bill C-39 if left unamended",
       "url": "https://www.cp24.com/news/canada/2026/12/10/some-senators-say-theyll-vote-against-pm-carneys-bill-c-39-if-left-unamended/",
@@ -13,18 +25,6 @@
       "sector": "Defence",
       "time": "Dec 10",
       "date": "2026-12-11T02:16:41.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Federal, Ontario governments poised to strike deal averting Stellantis sale",
-      "url": "https://www.cp24.com/news/canada/2026/12/11/federal-ontario-governments-poised-to-strike-deal-averting-stellantis-sale/",
-      "image": "https://www.cp24.com/resizer/v2/HZPGETL5K5B6BCT3HGYR3VDO4Y.jpg?auth=d8d9d05202aa32f584c2aa1e899712f3a5ad34d326bf9815fb354781440aa63b&smart=true&width=3000&height=1688",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Defence",
-      "time": "Dec 10",
-      "date": "2026-12-11T02:14:17.000Z",
       "group": "sector"
     },
     {
@@ -108,7 +108,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 10",
-      "date": "2026-12-11T04:23:21.571Z",
+      "date": "2026-12-11T04:57:25.742Z",
       "group": "policy"
     },
     {
@@ -208,11 +208,6 @@
   ],
   "feed_status": [
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
       "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
@@ -223,14 +218,14 @@
       "kept": 2
     },
     {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
+    },
+    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
     },
     {
       "source": "Canada Media Fund",
@@ -246,6 +241,11 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
     }
   ]
 }
