@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 12, 2026, 5:21 PM ET",
+  "generated_at": "Dec 12, 2026, 5:55 PM ET",
   "date_key": "2026-12-12",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Canada, India conclude trade talks, ink defence deal as Narendra Modi visits Ottawa",
+      "url": "https://www.cp24.com/local/toronto/2026/12/12/canada-india-conclude-trade-talks-ink-defence-deal-as-narendra-modi-visits-ottawa/",
+      "image": "https://www.cp24.com/resizer/v2/PUA65DJ4Q4HYWKLGV5XLHY4N7Y.jpg?auth=30ccb689e47986e3988f1d5d8e38ded6d5d61784d15076bac821e7c776d5eab2&smart=true&width=1400&height=967",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Defence",
+      "time": "Dec 12",
+      "date": "2026-12-12T22:54:04.000Z",
+      "group": "sector"
+    },
     {
       "title": "Canada, India negotiate trade agreement as Narendra Modi visits Ottawa",
       "url": "https://www.cp24.com/local/toronto/2026/12/12/canada-india-negotiate-trade-agreement-as-narendra-modi-visits-ottawa/",
@@ -16,20 +28,20 @@
       "group": "sector"
     },
     {
-      "title": "More military investment key to securing trade deal, says former Trump strategist, Steve Bannon",
-      "url": "https://www.cp24.com/news/canada/2026/12/12/more-military-in-investment-key-to-securing-trade-deal-says-bannon-former-trump-strategist/",
-      "image": "https://www.cp24.com/resizer/v2/3HPEU3FJLVGKHO5IH6UAIJUAXQ.jpg?auth=fcda914f63aa5dfa408123aa86242654e8896a23a3968d0c6c6869ed739ed696&smart=true&width=917&height=515",
-      "source": "CP24",
-      "badge": "CP24",
+      "title": "Carney says Canada has concluded free trade negotiations with India as PM Modi visits",
+      "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282?cmp=rss",
+      "image": "https://i.cbc.ca/ais/d626245f-c0b1-4c62-9ebf-937d9cfb86e0,1797114731944/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C453%2C8390%2C4719%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
       "analysis": false,
-      "sector": "Defence",
+      "sector": "Trade",
       "time": "Dec 12",
-      "date": "2026-12-12T21:00:52.000Z",
+      "date": "2026-12-12T20:59:18.000Z",
       "group": "sector"
     },
     {
-      "title": "Supporters, detractors greet Narendra Modi as Indian PM visits Ottawa",
-      "url": "https://www.cbc.ca/news/canada/ottawa/supporters-detractors-greet-narendra-modi-as-indian-pm-visits-ottawa-9.7458252?cmp=rss",
+      "title": "Supporters, detractors greet Modi as Indian PM visits Ottawa",
+      "url": "https://www.cbc.ca/news/canada/ottawa/supporters-detractors-greet-modi-as-indian-pm-visits-ottawa-9.7458252?cmp=rss",
       "image": "https://i.cbc.ca/ais/d50a9459-120f-4f13-a5c2-0e44f175a185,1797110777083/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B",
       "source": "CBC News",
       "badge": "CBC",
@@ -49,18 +61,6 @@
       "sector": "General",
       "time": "Dec 11",
       "date": "2026-12-11T19:00:07.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "For Canadian taxpayers, the $477M Stellantis deal may be a 'tough pill to swallow'",
-      "url": "https://www.cbc.ca/news/business/stellantis-brampton-deal-reaction-9.7457676?cmp=rss",
-      "image": "https://i.cbc.ca/ais/a29d1ebe-c20c-4228-b005-cb45ecdd5786,1797014290237/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Budget",
-      "time": "Dec 11",
-      "date": "2026-12-11T17:57:27.000Z",
       "group": "sector"
     },
     {
@@ -132,7 +132,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 12",
-      "date": "2026-12-12T22:21:33.086Z",
+      "date": "2026-12-12T22:55:30.265Z",
       "group": "policy"
     },
     {
@@ -237,17 +237,22 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 2
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
     },
     {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 2
+    },
+    {
       "source": "Canada Media Fund",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "source": "C.D. Howe Institute",
       "fetched": 0,
       "kept": 0
     },
@@ -257,19 +262,14 @@
       "kept": 0
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
-    },
-    {
-      "source": "C.D. Howe Institute",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "source": "ISED",
       "fetched": 20,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
     }
   ]
 }
