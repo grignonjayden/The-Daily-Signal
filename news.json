@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 12, 2026, 1:47 PM ET",
+  "generated_at": "Dec 12, 2026, 1:50 PM ET",
   "date_key": "2026-12-12",
-  "updated_ts": 1797101233339,
+  "updated_ts": 1797101434424,
   "articles": [
     {
       "title": "Stellantis reverses sale of Brampton plant, Bank of Canada hikes rates, Canada and India to finalize trade deal: Must-read business and investing stories",
@@ -394,6 +394,18 @@
       "ts": 1797085298000
     },
     {
+      "title": "China summons GM, other US automakers over connected-vehicle security bill",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-connectedvehicle-security-bill-5083484",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBB090_L.jpg",
+      "time": "Dec 12, 1:30 PM",
+      "coverage": 2,
+      "region": "world",
+      "affects": "Canada’s auto plants are built into U.S. supply chains.",
+      "ts": 1797100218000
+    },
+    {
       "title": "U.S. Fed Governor read and ‘deleted’ e-mail on rate demands from Trump",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/",
@@ -404,18 +416,6 @@
       "region": "us",
       "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
       "ts": 1797021175000
-    },
-    {
-      "title": "China summons GM, other U.S. automakers over connected-vehicle security bill",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
-      "snippet": "The House approved a bill Wednesday restricting Chinese connected vehicles. China urged the U.S. to stop using national security concerns to curb trade.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108287621-1775513335373-NYIAS_04022026_DeVries-101.jpg?v=1775513990&w=1920&h=1080",
-      "time": "Dec 12, 7:46 AM",
-      "coverage": 2,
-      "region": "us",
-      "affects": "Canada’s auto plants are built into U.S. supply chains.",
-      "ts": 1797079602000
     },
     {
       "title": "Hoekstra pushes back on petition to remove him: ‘I deliver the Donald Trump message’",
@@ -452,16 +452,15 @@
       "ts": 1797094264000
     },
     {
-      "title": "Nasdaq CEO Pushes for Global Effort to Fight Fraud",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-12/nasdaq-ceo-pushes-for-global-effort-to-fight-fraud-video",
-      "snippet": "Nasdaq Chair and CEO Adena Friedman tells Bloomberg This Weekend host Christina Ruffini how artificial intelligence and data sharing across 2,800 banks are helping combat financial crime, calling for a national fraud…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 12, 9:28 AM",
+      "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+      "snippet": "We trimmed a number of trim positions and selectively bought the dip in other names.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564761-17964039532026-12-04t170423z_1656476398_rc211pawx7g6_rtrmadp_0_usa-stocks.jpeg?v=1796404057&w=1920&h=1080",
+      "time": "Dec 12, 10:33 AM",
       "region": "us",
-      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1797085722000
+      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
+      "ts": 1797089594000
     }
   ],
   "outlets": [
@@ -483,8 +482,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
