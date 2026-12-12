@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 11, 2026, 8:27 PM ET",
+  "generated_at": "Dec 11, 2026, 8:30 PM ET",
   "date_key": "2026-12-11",
-  "updated_ts": 1797038827400,
+  "updated_ts": 1797039028381,
   "articles": [
     {
       "title": "Indian PM Modi kicks off Canada visit with Toronto rally; thousands expected",
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -584,6 +584,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "8:39 PM",
+      "title": "CP24 — Counter-intelligence officer sentenced to demotion, $20,000 fine over intel leak",
+      "url": "https://www.cp24.com/news/canada/2026/12/11/counter-intelligence-officer-sentenced-to-demotion-20000-fine-over-intel-leak/",
+      "ts": 1797039591000,
+      "region": "ca",
+      "snippet": "A military judge has sentenced a Canadian counter-intelligence officer to a $20,000 fine, a severe reprimand and a rank demotion for leaking sensitive information to a foreign country.",
+      "image": "https://www.cp24.com/resizer/v2/SOCQQKV45TBZVIBIZZCSRMCS7I.jpg?auth=fa7601254c1980f06ea376e209e08a2fa601744d7026df098c5714710e38d5ee&smart=true&width=1400&height=986"
+    },
     {
       "time": "8:26 PM",
       "title": "CP24 — S&P/TSX composite edges lower on falling oil prices while markets stabalize",
@@ -682,15 +691,6 @@
       "region": "ca",
       "snippet": "The Ford government is slamming a decision by Toronto City Council to impose a moratorium on new data centres, saying it demonstrates the city is ‘fundamentally unserious’ about fixing its troubled financial situation.",
       "image": "https://www.cp24.com/resizer/v2/SLKTJ3ZKDNBNDFVHPWPTWUA2AU.jpg?auth=c0e8e4bb4c08868de5dbf4ec10d39aab8c14974a59f485c7f69aa3834d452f7e&smart=true&width=1936&height=1089"
-    },
-    {
-      "time": "8:02 PM",
-      "title": "MarketWatch — Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-      "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-      "ts": 1797037320000,
-      "region": "us",
-      "snippet": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
-      "image": "https://images.mktw.net/im-30592843"
     }
   ]
 }
