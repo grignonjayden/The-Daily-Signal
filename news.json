@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 12, 2026, 4:47 PM ET",
+  "generated_at": "Dec 12, 2026, 4:51 PM ET",
   "date_key": "2026-12-12",
-  "updated_ts": 1797112056927,
+  "updated_ts": 1797112268420,
   "articles": [
     {
       "title": "Canada and India deepen security, defence ties during Modi’s visit to Ottawa",
@@ -262,17 +262,6 @@
       "ts": 1797090392000
     },
     {
-      "title": "Man, 20s, arrested after woman found dead in Aurora",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/12/police-investigate-early-morning-death-in-aurora-male-suspect-in-custody/",
-      "snippet": "A man is in custody following the death of a woman in Aurora.",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/12/aurora-murder-3-dec-12-scaled.jpg",
-      "time": "Dec 12, 7:01 AM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1797076871000
-    },
-    {
       "title": "EverWind Fuels selects Montreal's Hypertec to build Cape Breton data centre",
       "source": "Toronto Star",
       "url": "https://www.thestar.com/news/canada/nova-scotia/everwind-fuels-selects-montreal-s-hypertec-to-build-cape-breton-data-centre/article_00ae4754-5734-5601-8440-7154adff5bff.html",
@@ -292,6 +281,17 @@
       "time": "Dec 12, 4:44 PM",
       "region": "ca",
       "ts": 1797111846000
+    },
+    {
+      "title": "Man, 20s, arrested after woman found dead in Aurora",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/12/police-investigate-early-morning-death-in-aurora-male-suspect-in-custody/",
+      "snippet": "A man is in custody following the death of a woman in Aurora.",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/12/aurora-murder-3-dec-12-scaled.jpg",
+      "time": "Dec 12, 7:01 AM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1797076871000
     },
     {
       "title": "Farkas defends budget tax hike as essential to break Calgary’s ‘cycle of crisis’",
@@ -466,16 +466,15 @@
       "ts": 1797106112000
     },
     {
-      "title": "U.S. Fed Governor read and ‘deleted’ e-mail on rate demands from Trump",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/",
-      "snippet": "President has called the Fed’s rate policy ‘insane’ and blamed the central bank for sell-off in stocks",
-      "image": "https://www.theglobeandmail.com/resizer/v2/EIOELODPKJE3LKICENPGCB77YA.JPG?auth=83685c06cb8ebb1af0811607ec2d569a19a2420f1c681eca5974c1ef29ac0d28&smart=true&width=5000&height=3333",
-      "time": "Dec 11, 3:32 PM",
+      "title": "Stocks Stabilize After Big Drop",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056?mod=rss_markets_main",
+      "snippet": "Plus, Treasury yields fall further and airline stocks take off",
+      "image": "https://images.wsj.net/im-33280068",
+      "time": "Dec 11, 4:37 PM",
       "coverage": 4,
       "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1797021175000
+      "ts": 1797025020000
     }
   ],
   "outlets": [
@@ -497,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -585,6 +584,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "5:00 PM",
+      "title": "CP24 — Huge blast levels Serbian explosives factory, killing at least 11 and injuring more than 1,770",
+      "url": "https://www.cp24.com/news/world/2026/12/12/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-more-than-1770/",
+      "ts": 1797112801000,
+      "region": "ca",
+      "snippet": "Blasts at an explosives factory near the Serbian capital early Saturday killed at least seven people and injured more than 1,300 others, said Ivan Cvijovic, assistant police director in Belgrade.",
+      "image": "https://www.cp24.com/resizer/v2/RCJM75JRHE4HKV3JLW3745CGKY.jpg?auth=f94e5227685e318d273a454b87ab2ab8bab7acc3586134e020951912b3e4277d&smart=true&width=1400&height=933"
+    },
     {
       "time": "4:53 PM",
       "title": "CP24 — Former U.S. State Department official charged with stealing government data",
@@ -679,16 +687,6 @@
       "region": "us",
       "snippet": "Alice Huang, the Chinese businesswoman at the center of the sprawling Nvidia scandal, left her executive job at cloud-computing firm Megaspeed in August of 2025 – shortly after U.S. investigators interviewed her…",
       "image": "https://www.cp24.com/resizer/v2/7OHLSKXEPBHAVG4YQHHANK2OWY.jpg?auth=c7074dd36a0966a6a32daaed81e99ac7b9bc5bfddb818169e0f1c6814ec12afb&smart=true&width=1049&height=590"
-    },
-    {
-      "time": "3:45 PM",
-      "title": "Bloomberg — Peru Ends Informal Miners’ Permit With One-Year Grace Period",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
-      "ts": 1797108347000,
-      "region": "us",
-      "snippet": "Peru’s Senate voted to end a controversial permit that has allowed informal gold and copper miners to operate with loose requirements amid warnings that the lucrative practice had come to conceal organized crime.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
