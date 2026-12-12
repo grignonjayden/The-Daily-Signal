@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 12, 2026, 10:43 AM ET",
+  "generated_at": "Dec 12, 2026, 11:17 AM ET",
   "date_key": "2026-12-12",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "More military in investment key to securing trade deal says Bannon, former Trump strategist",
+      "url": "https://www.cp24.com/news/canada/2026/12/12/more-military-in-investment-key-to-securing-trade-deal-says-bannon-former-trump-strategist/",
+      "image": "https://www.cp24.com/resizer/v2/3HPEU3FJLVGKHO5IH6UAIJUAXQ.jpg?auth=fcda914f63aa5dfa408123aa86242654e8896a23a3968d0c6c6869ed739ed696&smart=true&width=917&height=515",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Defence",
+      "time": "Dec 12",
+      "date": "2026-12-12T15:41:47.000Z",
+      "group": "sector"
+    },
     {
       "title": "Stellantis to receive $207M this year in addition to new $477M funding deal",
       "url": "https://www.cp24.com/news/canada/2026/12/12/stellantis-to-receive-207m-this-year-in-addition-to-new-477m-funding-deal/",
@@ -13,18 +25,6 @@
       "sector": "General",
       "time": "Dec 12",
       "date": "2026-12-12T15:05:53.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "‘Here’s something that can be done right away’: MPs interested in tamper-evident bag tag",
-      "url": "https://www.cp24.com/news/canada/2026/12/11/heres-something-that-can-be-done-right-away-mps-interested-in-tamper-evident-bag-tag/",
-      "image": "https://www.cp24.com/resizer/v2/ME6LBZIKLZEGRIRYMIZCIME24I.jpg?auth=f9d67048febd3337cdb658dffe4ce61dbfd0cb349e9ad1a3ad582ed9b272babd&smart=true&width=1920&height=1080",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "AI & tech",
-      "time": "Dec 11",
-      "date": "2026-12-12T00:26:27.000Z",
       "group": "sector"
     },
     {
@@ -108,7 +108,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 12",
-      "date": "2026-12-12T15:43:19.572Z",
+      "date": "2026-12-12T16:17:27.630Z",
       "group": "policy"
     },
     {
@@ -213,19 +213,14 @@
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 2
+    },
+    {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
     },
     {
       "source": "CDEV",
@@ -245,6 +240,11 @@
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
+      "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     }
   ]
