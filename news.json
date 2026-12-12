@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 11, 2026, 9:51 PM ET",
+  "generated_at": "Dec 11, 2026, 9:55 PM ET",
   "date_key": "2026-12-11",
-  "updated_ts": 1797043906836,
+  "updated_ts": 1797044107556,
   "articles": [
     {
       "title": "Modi kicks off Canada trip as thousands attend Indian PM’s rally in Toronto",
@@ -497,8 +497,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -586,6 +586,15 @@
   ],
   "ticker": [
     {
+      "time": "10:01 PM",
+      "title": "CP24 — Costco Canada offers customers full refund for recalled product",
+      "url": "https://www.cp24.com/news/canada/2026/12/11/cheese-sold-at-costco-canada-recalled-due-to-potential-contamination/",
+      "ts": 1797044501000,
+      "region": "ca",
+      "snippet": "A cheese that was sold at Costco Canada is being recalled due to possible Listeria contamination.",
+      "image": "https://www.cp24.com/resizer/v2/E73ULN4S3AS6NQ76XIEHR7H4QQ.jpg?auth=102cefb569047205860a646d2ae4e80764d9745abb9c5f4e60aa54bc8e47696b&smart=true&width=1400&height=933"
+    },
+    {
       "time": "9:55 PM",
       "title": "CP24 — Beloved monkey Punch, known for hugging stuffed orangutan, dies",
       "url": "https://www.cp24.com/news/world/2026/12/11/beloved-monkey-punch-known-for-hugging-stuffed-orangutan-dies/",
@@ -593,6 +602,15 @@
       "region": "ca",
       "snippet": "Punch, the orphaned monkey at a Japanese zoo that stole the hearts of many people who saw it clinging to a stuffed orangutan toy, has died at 16 months, zoo officials said Friday.",
       "image": "https://www.cp24.com/resizer/v2/MSI3W53JZORPUMCZEYJCZIG4UA.jpg?auth=be9129b84e9c7887692042ef6f769ccf575d6c59a767acdcf94c32b91c4a3401&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "9:48 PM",
+      "title": "CP24 — Boston Marathon bomber loses bid to overturn death sentence over juror bias",
+      "url": "https://www.cp24.com/news/world/2026/12/12/boston-marathon-bomber-loses-bid-to-overturn-death-sentence-over-juror-bias/",
+      "ts": 1797043735000,
+      "region": "us",
+      "snippet": "A U.S. judge who presided over Boston Marathon bomber Dzhokhar Tsarnaev’s 2015 trial rejected on Friday his arguments that two jurors were biased and should not have been seated, which would have warranted…",
+      "image": "https://www.cp24.com/resizer/v2/I5V6VR3IGL2H2GWDDDHNG74XHU.jpg?auth=1d2142d8d5e4a0f1b899ed1912c57ad6208db5a8b8a54d7d07c62cad8a6d7ae8&smart=true&width=1020&height=574"
     },
     {
       "time": "9:36 PM",
@@ -673,24 +691,6 @@
       "region": "ca",
       "snippet": "Two Washington state residents have agreed to pay US$2.45 million (C$3.52 million) to settle a lawsuit over their role in a 2023 wildfire that forced hundreds of people to flee their homes in Washington state and…",
       "image": "https://www.ctvnews.ca/resizer/v2/4QOZ6VYIF33FUITRCEJRU7XXEA.jpg?auth=cdc875c22e6b567d652718e04c8adccb8b5e866b658a19ad472b87d62ed31455&smart=true&width=1020&height=574"
-    },
-    {
-      "time": "8:44 PM",
-      "title": "CP24 — Data breach hits European airlines including Ryanair and Wizz Air",
-      "url": "https://www.cp24.com/news/world/2026/12/12/data-breach-hits-european-airlines-including-ryanair-and-wizz-air/",
-      "ts": 1797039878000,
-      "region": "world",
-      "snippet": "The personal data of more than 575,000 passengers was stolen in cyberattacks reported on Friday at three budget airlines operating in Europe — Ryanair, Wizz Air, Jet2 — according to the companies and a media report,…",
-      "image": "https://www.cp24.com/resizer/v2/ANIUHEAT2JGQHBHJYXSMHC3L7E.jpg?auth=226118d11a0ebe7a65b114037e6022d4ffceec7d3edb2042fc38e1ab2300f8db&smart=true&width=4428&height=2955"
-    },
-    {
-      "time": "8:44 PM",
-      "title": "CP24 — Raccoon shares elevator with TTC worker at Eglinton Station",
-      "url": "https://www.cp24.com/local/toronto/2026/12/11/raccoon-spotted-riding-elevator-with-ttc-worker-at-eglinton-station/",
-      "ts": 1797039875000,
-      "region": "ca",
-      "snippet": "Commuters know the daily commute on the TTC can be a bit of a zoo, but one station took it a bit literally after an employee escorted a racoon into an elevator.",
-      "image": "https://www.cp24.com/resizer/v2/CDIE6HMSQJB5BG6AAUQCFYACBI.jpg?auth=4f131f1122b7a3c6bfa2ce5549050714849c536bc3b34b4125c8d9315d2d8d7a&smart=true&width=1920&height=1080"
     }
   ]
 }
