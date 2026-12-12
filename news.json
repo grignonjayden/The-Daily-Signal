@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 12, 2026, 2:11 PM ET",
+  "generated_at": "Dec 12, 2026, 2:14 PM ET",
   "date_key": "2026-12-12",
-  "updated_ts": 1797102677500,
+  "updated_ts": 1797102892061,
   "articles": [
     {
       "title": "Here’s where PM Modi will be in Canada today",
@@ -494,8 +494,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -582,6 +582,24 @@
     }
   ],
   "ticker": [
+    {
+      "time": "2:23 PM",
+      "title": "CP24 — Man in his 20s dead after shooting in downtown Toronto",
+      "url": "https://www.cp24.com/local/toronto/2026/12/12/man-in-his-20s-dead-after-shooting-in-downtown-toronto/",
+      "ts": 1797103432000,
+      "region": "ca",
+      "snippet": "A man in his 20s is dead after being shot in a Green P parking lot downtown Toronto early Saturday morning, police say.",
+      "image": "https://www.cp24.com/resizer/v2/ESABIRDLNZGM3IAHUTCZBIA2WE.png?auth=d822585b94e26392195f1ad899f7e5b2bb4a18948ea750375df4824a93832283&smart=true&width=716&height=395"
+    },
+    {
+      "time": "2:11 PM",
+      "title": "Global News — Paras wheat-free flour recalled over undeclared wheat",
+      "url": "https://globalnews.ca/news/12190381/paras-wheat-free-flour-recall/",
+      "ts": 1797102676000,
+      "region": "ca",
+      "snippet": "Laxmi Foods issued the recall for its Paras brand wheat-free flour following test results from the Canadian Food Inspection Agency (CFIA).",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/wheat-free-flour-e1797102085746.png"
+    },
     {
       "time": "2:05 PM",
       "title": "CP24 — Stellantis to receive $207M this year in addition to new $477M funding deal",
@@ -670,24 +688,6 @@
       "region": "ca",
       "snippet": "Federal prosecutors likened Luigi Mangione’s killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism, urging a judge in a court filing early Saturday to put him in prison for the rest of his life.",
       "image": "https://www.cp24.com/resizer/v2/WMZTWH33V5AXD3JB57NHDKI2VE.jpg?auth=0066c899686700fe13b911756086cf06c8943e0f22d0b38ec36611ff10ae00f9&smart=true&width=1400&height=943"
-    },
-    {
-      "time": "1:16 PM",
-      "title": "CP24 — Maasai warriors trade hunting lions for sports medals in new conservation efforts",
-      "url": "https://www.cp24.com/news/world/2026/12/12/maasai-warriors-trade-hunting-lions-for-sports-medals-in-new-conservation-efforts/",
-      "ts": 1797099415000,
-      "region": "ca",
-      "snippet": "Maasai warriors gathered Saturday in the foothills of Mount Kilimanjaro, not for a traditional hunting competition, but to compete in modern sporting events.",
-      "image": "https://www.cp24.com/resizer/v2/LWSHQ37HVIEMRIQN7AWJIEX3GE.jpg?auth=f8f61ec74d700f9ec99b619b48c4404ac762c8a4e8b839fd11185e817c4f374d&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "12:57 PM",
-      "title": "MarketWatch — I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
-      "url": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
-      "ts": 1797098220000,
-      "region": "us",
-      "snippet": "There are a few things to watch for when you are the beneficiary of a Roth.",
-      "image": "https://images.mktw.net/im-40723611"
     }
   ]
 }
