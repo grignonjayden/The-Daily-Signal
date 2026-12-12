@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 11, 2026, 7:29 PM ET",
+  "generated_at": "Dec 11, 2026, 7:32 PM ET",
   "date_key": "2026-12-11",
-  "updated_ts": 1797035369959,
+  "updated_ts": 1797035570611,
   "articles": [
     {
       "title": "Rally for Indian PM Modi at Rogers Centre prompts downtown Toronto road closures",
@@ -498,8 +498,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -587,6 +587,15 @@
   ],
   "ticker": [
     {
+      "time": "7:42 PM",
+      "title": "CP24 — Mamdani rejects Trump’s offer for federal help as New York beefs up subway security after fatal beating",
+      "url": "https://www.cp24.com/news/world/2026/12/11/mamdani-rejects-trumps-offer-for-federal-help-as-new-york-beefs-up-subway-security-after-fatal-beating/",
+      "ts": 1797036122000,
+      "region": "us",
+      "snippet": "New York City Mayor Zohran Mamdani said he declined the Trump administration’s offer to send federal National Guard troops into the city’s subway system as local leaders try to beef up security amid growing outrage…",
+      "image": "https://www.cp24.com/resizer/v2/FM6UE7FIEBFS3BAEV5HCMQZQ5U.JPG?auth=042c47c2a71481a53a38f1429632f3ef809cb289ac1b0fe6d4caa3f50e8712d1&smart=true&width=3000&height=2000"
+    },
+    {
       "time": "7:36 PM",
       "title": "CP24 — Motorcycle bomb wounds at least 12 people in southern Colombia as violence escalates",
       "url": "https://www.cp24.com/news/world/2026/12/11/motorcycle-bomb-wounds-at-least-12-people-in-southern-colombia-as-violence-escalates/",
@@ -650,6 +659,16 @@
       "image": "https://images.mktw.net/im-30592843"
     },
     {
+      "time": "7:12 PM",
+      "title": "Bloomberg — Thiel Associates Bought Large Mendoza Estate, Infobae Reports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/thiel-associates-bought-large-mendoza-estate-infobae-reports",
+      "ts": 1797034363000,
+      "region": "us",
+      "snippet": "Representatives in Argentina for billionaire Peter Thiel are part of a group that recently purchased a sprawling estate in the province of Mendoza, media outlet Infobae reported Friday.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "7:07 PM",
       "title": "CP24 — Ho ho- oh no! ‘Bad Santa’ gets stuck in chimney",
       "url": "https://www.cp24.com/news/world/2026/12/12/ho-ho-oh-no-bad-santa-gets-stuck-in-chimney/",
@@ -674,24 +693,6 @@
       "ts": 1797033985000,
       "region": "us",
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBA1YG_L.jpg"
-    },
-    {
-      "time": "7:06 PM",
-      "title": "CP24 — U.S. opens tariff probes into imported batteries, storage systems",
-      "url": "https://www.cp24.com/news/world/2026/12/11/us-opens-tariff-probes-into-imported-batteries-storage-systems/",
-      "ts": 1797033962000,
-      "region": "us",
-      "snippet": "The U.S. Commerce Department said on Friday it has opened a new national security investigation into the import of batteries, high-performance energy storage systems and other related components.",
-      "image": "https://www.cp24.com/resizer/v2/HMLXMCFDQ5BOJBA5QSLTRMK4FM.jpeg?auth=bccc58644644effacdb9d77983fa458b2804a3d4fdeab9b4f5119935a12e73b2&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "7:04 PM",
-      "title": "CP24 — Thousands without power overnight as outages hit communities across Vancouver Island",
-      "url": "https://www.cp24.com/news/canada/2026/12/11/thousands-without-power-as-outages-hit-communities-across-vancouver-island/",
-      "ts": 1797033870000,
-      "region": "ca",
-      "snippet": "Thousands of people across Vancouver Island are without power as B.C. Hydro reports multiple outages, with communities on the North Island bearing the brunt of the disruptions.",
-      "image": "https://www.cp24.com/resizer/v2/GTL2ISXRYNC6LKHGX46BP7P2MQ.jpg?auth=9896e7a370106ed1af13551e28b4cc6afe21689b942e193871e72d2c34c6c591&smart=true&width=1280&height=720"
     }
   ]
 }
