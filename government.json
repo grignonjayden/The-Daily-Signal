@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 11, 2026, 10:32 PM ET",
+  "generated_at": "Dec 11, 2026, 11:07 PM ET",
   "date_key": "2026-12-11",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Stellantis to receive $207M this year in addition to new $477M funding deal",
+      "url": "https://www.cp24.com/news/canada/2026/12/12/stellantis-to-receive-207m-this-year-in-addition-to-new-477m-funding-deal/",
+      "image": "https://www.cp24.com/resizer/v2/VMTIEL2RURFY5N2NFT5O6KO3UI.png?auth=ec2608555aff4d9319a6eef184292aa72220a2b1cdb2ec2235c297f48f0bba9d&smart=true&width=1920&height=1080",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 11",
+      "date": "2026-12-12T03:34:31.000Z",
+      "group": "sector"
+    },
     {
       "title": "‘Here’s something that can be done right away’: MPs interested in tamper-evident bag tag",
       "url": "https://www.cp24.com/news/canada/2026/12/11/heres-something-that-can-be-done-right-away-mps-interested-in-tamper-evident-bag-tag/",
@@ -13,18 +25,6 @@
       "sector": "AI & tech",
       "time": "Dec 11",
       "date": "2026-12-12T00:26:27.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "From arms deals to interference: 7 things to watch for during Modi's visit to Canada",
-      "url": "https://www.cp24.com/news/canada/2026/12/11/from-arms-deals-to-interference-7-things-to-watch-for-during-modis-visit-to-canada/",
-      "image": "https://www.cp24.com/resizer/v2/JJOM63UHIRCLBINY7PDSKMRIFA.JPG?auth=552e2a39461c85e6a3ca0cfd489d45539589e1a9ebffdc6a67700802928d3313&smart=true&width=3071&height=1727",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 11",
-      "date": "2026-12-11T23:46:12.000Z",
       "group": "sector"
     },
     {
@@ -108,7 +108,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 11",
-      "date": "2026-12-12T03:32:50.194Z",
+      "date": "2026-12-12T04:07:08.003Z",
       "group": "policy"
     },
     {
@@ -208,19 +208,14 @@
   ],
   "feed_status": [
     {
-      "source": "Bank of Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
+      "source": "Bank of Canada",
+      "fetched": 20,
+      "kept": 3
     },
     {
       "source": "Finance Canada",
@@ -245,6 +240,11 @@
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
+      "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     }
   ]
