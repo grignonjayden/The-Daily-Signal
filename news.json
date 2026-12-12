@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 12, 2026, 5:07 PM ET",
+  "generated_at": "Dec 12, 2026, 5:11 PM ET",
   "date_key": "2026-12-12",
-  "updated_ts": 1797113278652,
+  "updated_ts": 1797113480120,
   "articles": [
     {
       "title": "Stellantis reverses sale of Brampton plant, Bank of Canada hikes rates, Canada and India to finalize trade deal: Must-read business and investing stories",
@@ -496,9 +496,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -585,6 +585,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "5:19 PM",
+      "title": "CP24 — Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
+      "url": "https://www.cp24.com/news/world/2026/12/12/prosecutors-liken-killing-of-unitedhealthcare-ceo-brian-thompson-to-an-act-of-terrorism/",
+      "ts": 1797113999000,
+      "region": "ca",
+      "snippet": "Federal prosecutors likened Luigi Mangione’s killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism, urging a judge in a court filing early Saturday to put him in prison for the rest of his life.",
+      "image": "https://www.cp24.com/resizer/v2/WMZTWH33V5AXD3JB57NHDKI2VE.jpg?auth=0066c899686700fe13b911756086cf06c8943e0f22d0b38ec36611ff10ae00f9&smart=true&width=1400&height=943"
+    },
     {
       "time": "4:59 PM",
       "title": "CTV News — Canada, India negotiate trade agreement as Narendra Modi visits Ottawa",
@@ -680,16 +689,6 @@
       "region": "us",
       "snippet": "Alice Huang, the Chinese businesswoman at the center of the sprawling Nvidia scandal, left her executive job at cloud-computing firm Megaspeed in August of 2025 – shortly after U.S. investigators interviewed her…",
       "image": "https://www.cp24.com/resizer/v2/7OHLSKXEPBHAVG4YQHHANK2OWY.jpg?auth=c7074dd36a0966a6a32daaed81e99ac7b9bc5bfddb818169e0f1c6814ec12afb&smart=true&width=1049&height=590"
-    },
-    {
-      "time": "3:45 PM",
-      "title": "Bloomberg — Peru Ends Informal Miners’ Permit With One-Year Grace Period",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
-      "ts": 1797108347000,
-      "region": "us",
-      "snippet": "Peru’s Senate voted to end a controversial permit that has allowed informal gold and copper miners to operate with loose requirements amid warnings that the lucrative practice had come to conceal organized crime.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
