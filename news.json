@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 13, 2026, 4:26 PM ET",
+  "generated_at": "Dec 13, 2026, 4:29 PM ET",
   "date_key": "2026-12-13",
-  "updated_ts": 1797197188421,
+  "updated_ts": 1797197388832,
   "articles": [
     {
       "title": "Carney arrives in Miami today for Trump’s G20 summit to push for AI safety",
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -584,6 +584,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "4:36 PM",
+      "title": "CP24 — Aurora United Church restores treasured pieces from devastating fire",
+      "url": "https://www.cp24.com/local/york/2026/12/13/aurora-united-church-restores-treasured-pieces-from-devastating-fire/",
+      "ts": 1797197812000,
+      "region": "ca",
+      "snippet": "A few treasured pieces were left unscathed after a fire that tore through a church in York Region more than a decade ago and they’ve now been restored.",
+      "image": "https://www.cp24.com/resizer/v2/J3HJ4MUCDJBT5IJGSU3Z4W5IS4.jpg?auth=dfa227f2a2034ac96ca875953eb4f154ddcc3091bfdcc8518af258a8d0bd060e&smart=true&width=4080&height=3070"
+    },
     {
       "time": "4:13 PM",
       "title": "CNBC — U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
@@ -682,16 +691,6 @@
       "region": "ca",
       "snippet": "Flaky pastry, savoury fillings and a little friendly competition were on the menu Saturday night as four home cooks vied for the title of P.E.I.’s best traditional Acadian meat pie.",
       "image": "https://www.ctvnews.ca/resizer/v2/VHGW54RVFRD4TL27ZLOV6XAOCI.png?auth=539f020fe0c808a6f2ddd812586006fb9d488e15d8f90a0a1a8cfa8e8c670d47&smart=true&width=977&height=550"
-    },
-    {
-      "time": "3:01 PM",
-      "title": "Bloomberg — Trump Wanted a G20 Spectacle, But Hope for Big Deals Fading",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-13/trump-wanted-a-g20-spectacle-but-hope-for-big-deals-fading",
-      "ts": 1797192061000,
-      "region": "us",
-      "snippet": "The long-planned Group of 20 summit in Florida is struggling to meet President Donald Trump’s lofty ambitions for a historic gathering that showcases his real estate empire and outshines China’s Asia-Pacific economic…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
