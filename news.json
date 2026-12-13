@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 13, 2026, 8:37 AM ET",
+  "generated_at": "Dec 13, 2026, 8:41 AM ET",
   "date_key": "2026-12-13",
-  "updated_ts": 1797169068925,
+  "updated_ts": 1797169268011,
   "articles": [
     {
       "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
@@ -238,7 +238,7 @@
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/13/woman-critically-injured-man-arrested-for-suspected-impaired-driving-in-trinity-bellwoods-crash/",
       "snippet": "A woman in her 20s suffered life-threatening injuries following an early morning two-car crash in the Trinity-Bellwoods neighbourhood.",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/13/Toronto-paramedic-ambulance-3-CITY-scaled.jpg",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/13/queen-shaw-crash-dec-13.jpg",
       "time": "Dec 13, 7:45 AM",
       "coverage": 2,
       "region": "ca",
@@ -501,8 +501,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -589,6 +589,16 @@
     }
   ],
   "ticker": [
+    {
+      "time": "8:34 AM",
+      "title": "Bloomberg — Israel’s New Government Faces Netanyahu Protests",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/israel-s-new-government-faces-netanyahu-protests-video",
+      "ts": 1797168841000,
+      "region": "world",
+      "snippet": "Bloomberg News Middle East correspondent Dan Williams tells Bloomberg This Weekend hosts David Gura and Lisa Mateo how former Israeli Prime Minister Benjamin Netanyahu is mobilizing opposition to Gadi Eisenkot’s new…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
     {
       "time": "8:33 AM",
       "title": "CNBC — A surprising boost: How receivables factoring helped turn Celestica’s cash flow positive",
@@ -690,15 +700,6 @@
       "region": "ca",
       "snippet": "A woman in her 20s is in hospital fighting for her life after a two-vehicle crash in Toronto’s west end early Sunday morning, police say.",
       "image": "https://www.cp24.com/resizer/v2/FY5PRL5DE5AMLIZSRYSPWBXYFI.jpeg?auth=986ce2d8174719b2bfd2177937b31bb46ae0abdd15d7246afd6e7c9973d00a72&smart=true&width=1600&height=900"
-    },
-    {
-      "time": "7:45 AM",
-      "title": "NPR — A 116-year-old Pennsylvania woman has been named the world's oldest person",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
-      "ts": 1797165912000,
-      "region": "us",
-      "snippet": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1708x1470+0+0/resize/1708x1470!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F75%2F12d29bca4d4a8cfa66463bad0917%2Fimg-8546-1.jpg"
     }
   ]
 }
