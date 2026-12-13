@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 12, 2026, 8:17 PM ET",
+  "generated_at": "Dec 12, 2026, 8:20 PM ET",
   "date_key": "2026-12-12",
-  "updated_ts": 1797124651220,
+  "updated_ts": 1797124851843,
   "articles": [
     {
       "title": "Stellantis reverses sale of Brampton plant, Bank of Canada hikes rates, Canada and India to finalize trade deal: Must-read business and investing stories",
@@ -10,7 +10,7 @@
       "snippet": "Plus, cancelled condo projects leave pockets of wasteland around Toronto and Vancouver in their wake",
       "image": "https://www.theglobeandmail.com/resizer/v2/TE4XIVGMDRFEDE7QC2WXTE43JQ.JPG?auth=7d33d23c1d5496d4a0cfc18f432152ed152c4832da3b97a16cb327f4d0860ccc&smart=true&width=8362&height=5574",
       "time": "Dec 12, 9:00 AM",
-      "coverage": 9,
+      "coverage": 8,
       "region": "ca",
       "ts": 1797084000000
     },
@@ -171,7 +171,7 @@
       "snippet": "Plus, cancelled condo projects leave pockets of wasteland around Toronto and Vancouver in their wake",
       "image": "https://www.theglobeandmail.com/resizer/v2/TE4XIVGMDRFEDE7QC2WXTE43JQ.JPG?auth=7d33d23c1d5496d4a0cfc18f432152ed152c4832da3b97a16cb327f4d0860ccc&smart=true&width=8362&height=5574",
       "time": "Dec 12, 9:00 AM",
-      "coverage": 9,
+      "coverage": 8,
       "region": "ca",
       "ts": 1797084000000
     },
@@ -299,17 +299,6 @@
       "ts": 1797090392000
     },
     {
-      "title": "Farkas defends budget tax hike as essential to break Calgary’s ‘cycle of crisis’",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/11/farkas-defends-budget-tax-hike-as-essential-to-break-calgarys-cycle-of-crisis/",
-      "snippet": "Calgary Mayor Jeromy Farkas is defending the city’s latest property tax increase, saying the additional revenue is needed to address aging infrastructure and public safety.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/YL7BDOPIONDKVJZL3ETWYIOX7Q.jpeg?auth=5f28769dc33b8ae2460f3abd94b8701e6cef20b614b6a0f06834fb39a5a35b56&smart=true&width=1920&height=1080",
-      "time": "Dec 11, 6:05 PM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1797030317000
-    },
-    {
       "title": "GM’s Oshawa plant rolls out 2027 Silverado during turbulent time in auto industry",
       "source": "BNN Bloomberg",
       "url": "https://www.bnnbloomberg.ca/business/2026/12/12/gms-oshawa-plant-rolls-out-2027-silverado-during-turbulent-time-in-auto-industry/",
@@ -318,6 +307,17 @@
       "time": "Dec 12, 10:00 AM",
       "region": "ca",
       "ts": 1797087600000
+    },
+    {
+      "title": "Owner of idled New Brunswick pulp mill signs intent letter with Quebec firm",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/11/arbec-signs-intent-letter-as-it-mulls-new-brunswick-mill-purchase-minister/",
+      "snippet": "A New Brunswick official says the owner of an idled pulp mill has signed a letter of intent with a company considering purchasing the facility.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/K6EQH5TZARDJEJGDNDSRTIVVAI.jpg?auth=bbd380ddfe6dee7a39d6767462870afff0316af955aa1646a8074a4c1e6e2ed2&smart=true&width=1400&height=933",
+      "time": "Dec 11, 3:34 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797021263000
     }
   ],
   "articles_us": [
@@ -501,8 +501,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -589,6 +589,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "8:28 PM",
+      "title": "CP24 — Body found in storage unit in Chester, Pennsylvania, likely belongs to girl who disappeared in 2021",
+      "url": "https://www.cp24.com/news/world/2026/12/12/body-found-in-storage-unit-in-chester-pennsylvania-likely-belongs-to-girl-who-disappeared-in-2021/",
+      "ts": 1797125332000,
+      "region": "ca",
+      "snippet": "The human remains found Thursday night in a storage unit in Chester, Pennsylvania, likely belong to Emoni Raymond, a girl who has been missing for several years, officials said.",
+      "image": "https://www.cp24.com/resizer/v2/DI3UYNX5GRG55HKVD56XXIT4AE.JPG?auth=c0291857b469842647a68b22b02f70f02740cd29e6c6bfe55e7c2329d6a9222d&smart=true&width=559&height=252"
+    },
     {
       "time": "7:29 PM",
       "title": "CP24 — Ontario's consumption site buffer deemed unconstitutional, province to appeal",
@@ -687,15 +696,6 @@
       "region": "ca",
       "snippet": "The idea to open the Yukon’s first brewery since Prohibition developed where so many good northern ideas do, around a campfire next to a river.",
       "image": "https://www.cp24.com/resizer/v2/Q3UPRXJPD5RNVY2X7CGGAK4F3I.jpg?auth=5becbf1c074fc139269b65e478e0e5f410073d528cb57596122a6593ecacf897&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "6:00 PM",
-      "title": "MarketWatch — ‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "ts": 1797116400000,
-      "region": "us",
-      "snippet": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-      "image": "https://images.mktw.net/im-83587290"
     }
   ]
 }
