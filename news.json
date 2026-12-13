@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 13, 2026, 9:28 AM ET",
+  "generated_at": "Dec 13, 2026, 9:32 AM ET",
   "date_key": "2026-12-13",
-  "updated_ts": 1797172129313,
+  "updated_ts": 1797172329277,
   "articles": [
     {
       "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
@@ -15,17 +15,6 @@
       "ts": 1797148202000
     },
     {
-      "title": "Serbian rescuers find 2 more bodies after explosives factory blast, raising death toll to 13",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/13/serbian-rescuers-find-2-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/",
-      "snippet": "Serbian rescue teams recovered two more bodies after blasts destroyed an explosives factory and the surrounding town of Baric, raising the death toll to 13, an official said Sunday.",
-      "image": "https://www.cp24.com/resizer/v2/RCJM75JRHE4HKV3JLW3745CGKY.jpg?auth=f94e5227685e318d273a454b87ab2ab8bab7acc3586134e020951912b3e4277d&smart=true&width=1400&height=933",
-      "time": "Dec 13, 7:48 AM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1797166120000
-    },
-    {
       "title": "Carney heading to Miami today for Trump’s G20 summit to push for AI safety",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/canada/article/carney-heading-to-miami-today-for-trumps-g20-summit-to-push-for-ai-safety/",
@@ -36,6 +25,17 @@
       "region": "ca",
       "canus": true,
       "ts": 1797164916000
+    },
+    {
+      "title": "Serbian rescuers find 2 more bodies after explosives factory blast, raising death toll to 13",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/13/serbian-rescuers-find-2-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/",
+      "snippet": "Serbian rescue teams recovered two more bodies after blasts destroyed an explosives factory and the surrounding town of Baric, raising the death toll to 13, an official said Sunday.",
+      "image": "https://www.cp24.com/resizer/v2/RCJM75JRHE4HKV3JLW3745CGKY.jpg?auth=f94e5227685e318d273a454b87ab2ab8bab7acc3586134e020951912b3e4277d&smart=true&width=1400&height=933",
+      "time": "Dec 13, 7:48 AM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1797166120000
     },
     {
       "title": "3 men injured, 1 critically, in early morning shooting in Scarborough",
@@ -175,17 +175,6 @@
       "ts": 1797148202000
     },
     {
-      "title": "Serbian rescuers find 2 more bodies after explosives factory blast, raising death toll to 13",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/13/serbian-rescuers-find-2-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/",
-      "snippet": "Serbian rescue teams recovered two more bodies after blasts destroyed an explosives factory and the surrounding town of Baric, raising the death toll to 13, an official said Sunday.",
-      "image": "https://www.cp24.com/resizer/v2/RCJM75JRHE4HKV3JLW3745CGKY.jpg?auth=f94e5227685e318d273a454b87ab2ab8bab7acc3586134e020951912b3e4277d&smart=true&width=1400&height=933",
-      "time": "Dec 13, 7:48 AM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1797166120000
-    },
-    {
       "title": "Carney heading to Miami today for Trump’s G20 summit to push for AI safety",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/canada/article/carney-heading-to-miami-today-for-trumps-g20-summit-to-push-for-ai-safety/",
@@ -196,6 +185,17 @@
       "region": "ca",
       "canus": true,
       "ts": 1797164916000
+    },
+    {
+      "title": "Serbian rescuers find 2 more bodies after explosives factory blast, raising death toll to 13",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/13/serbian-rescuers-find-2-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/",
+      "snippet": "Serbian rescue teams recovered two more bodies after blasts destroyed an explosives factory and the surrounding town of Baric, raising the death toll to 13, an official said Sunday.",
+      "image": "https://www.cp24.com/resizer/v2/RCJM75JRHE4HKV3JLW3745CGKY.jpg?auth=f94e5227685e318d273a454b87ab2ab8bab7acc3586134e020951912b3e4277d&smart=true&width=1400&height=933",
+      "time": "Dec 13, 7:48 AM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1797166120000
     },
     {
       "title": "3 men injured, 1 critically, in early morning shooting in Scarborough",
@@ -495,8 +495,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -583,6 +583,24 @@
     }
   ],
   "ticker": [
+    {
+      "time": "9:27 AM",
+      "title": "CP24 — What’s on the line for Canada at the G20",
+      "url": "https://www.cp24.com/news/canada/2026/12/13/whats-on-the-line-for-canada-at-the-g20/",
+      "ts": 1797172059000,
+      "region": "ca",
+      "snippet": "Prime Minister Mark Carney heads to Miami Sunday for the G20 Leaders’ Summit where he’ll meet with the leaders of the world’s largest economies as the potential for a trade deal with the United States, the summit’s…",
+      "image": "https://www.cp24.com/resizer/v2/QBXAN75SSK37QZPUVQMBYLYY3Q.jpg?auth=6a6a2d8cd32b2e4db26ee1746edc9b3a938aa6a61f556f7c63700ea67ae019ef&smart=true&width=1400&height=1095"
+    },
+    {
+      "time": "9:26 AM",
+      "title": "CP24 — Three men injured in overnight Scarborough shooting",
+      "url": "https://www.cp24.com/local/toronto/2026/12/13/three-men-injured-in-overnight-scarborough-shooting/",
+      "ts": 1797171968000,
+      "region": "ca",
+      "snippet": "Three men have been taken to hospital after a shooting in the city’s east end early Sunday morning.",
+      "image": "https://www.cp24.com/resizer/v2/ZIPASAWD4NFDLK7JYTBPYQXYRI.jpeg?auth=816c53840f7af6917582f28fb18e42dc43aeb3a7f69ea0fea0b88bd6ca086509&smart=true&width=1600&height=900"
+    },
     {
       "time": "9:01 AM",
       "title": "CTV News — Would you pay to watch a movie made with AI? One is coming to Canada",
@@ -675,25 +693,6 @@
       "region": "ca",
       "snippet": "OTTAWA, Ontario (AP) — Canadian Prime Minister Mark Carney is arriving in Florida for the Group of 20 summit with a more assertive Canada behind him and a global profile that could irk President Donald Trump on his…",
       "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/2960cf7f69a6c022fb7ebcc2e4acb7b3ea1351066c20f84cdaebc2a9287e6eb6.jpg"
-    },
-    {
-      "time": "8:06 AM",
-      "title": "Bloomberg — G20 Summit Faces Low Expectations for Progress",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-13/g20-summit-faces-low-expectations-for-progress-video",
-      "ts": 1797167198000,
-      "region": "world",
-      "snippet": "Dan Tannebaum, Partner at Oliver Wyman and Senior Fellow at the Atlantic Council, joins Bloomberg This Weekend host Christina Ruffini to discuss expectations for the G20 summit and how proposed US chip export…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "8:00 AM",
-      "title": "CNBC — Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-      "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
-      "ts": 1797166801000,
-      "region": "us",
-      "snippet": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108545248-1794226594022-108545248-1794152106604-gettyimages-2302269863-AFP_D4YU993.jpg?v=1797021073&w=1920&h=1080"
     }
   ]
 }
