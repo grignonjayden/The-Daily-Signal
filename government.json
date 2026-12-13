@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 13, 2026, 4:39 PM ET",
+  "generated_at": "Dec 13, 2026, 5:14 PM ET",
   "date_key": "2026-12-13",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -108,7 +108,19 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 13",
-      "date": "2026-12-13T21:40:03.681Z",
+      "date": "2026-12-13T22:14:04.383Z",
+      "group": "policy"
+    },
+    {
+      "title": "Former PM Paul Martin, who balanced federal budget as finance minister, dead at 88",
+      "url": "https://www.cbc.ca/news/politics/paul-martin-former-prime-minister-dead-88-years-old-9.7460070?cmp=rss",
+      "image": "https://i.cbc.ca/ais/4c4df57f-01ac-4085-a96e-a90fdb0ff1b6,1797197067466/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C69%2C4214%2C2370%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Fiscal",
+      "time": "Dec 13",
+      "date": "2026-12-13T21:33:18.000Z",
       "group": "policy"
     },
     {
@@ -158,18 +170,6 @@
       "time": "Dec 10",
       "date": "2026-12-10T10:00:37.000Z",
       "group": "policy"
-    },
-    {
-      "title": "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
-      "url": "https://www.cbc.ca/news/business/bank-of-canada-rates-2027-9.7455121?cmp=rss",
-      "image": "https://i.cbc.ca/ais/4c6c75e7-70d8-4806-9122-eb8c3e1db91a,1796858194766/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5333%2C2999%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 10",
-      "date": "2026-12-10T09:00:00.000Z",
-      "group": "policy"
     }
   ],
   "sources": [
@@ -218,14 +218,14 @@
       "kept": 4
     },
     {
-      "source": "CDEV",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 2
+    },
+    {
+      "source": "CDEV",
+      "fetched": 20,
+      "kept": 0
     },
     {
       "source": "Canada Media Fund",
@@ -238,13 +238,13 @@
       "kept": 4
     },
     {
-      "source": "C.D. Howe Institute",
-      "fetched": 24,
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     },
     {
-      "source": "CP24",
-      "fetched": 200,
+      "source": "C.D. Howe Institute",
+      "fetched": 24,
       "kept": 2
     }
   ]
