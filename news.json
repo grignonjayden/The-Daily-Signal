@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 13, 2026, 5:27 PM ET",
+  "generated_at": "Dec 13, 2026, 5:30 PM ET",
   "date_key": "2026-12-13",
-  "updated_ts": 1797200846392,
+  "updated_ts": 1797201047845,
   "articles": [
     {
       "title": "Former prime minister Paul Martin dies at age 88",
@@ -350,17 +350,6 @@
       "ts": 1797195485000
     },
     {
-      "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to ‘make a deal'",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/",
-      "snippet": "KYIV, Ukraine (AP) — Ukrainian President Volodymyr Zelenskyy on Sunday warned Ukraine’s partners against welcoming Russia back onto the international stage while it pounds Ukraine’s power grid.",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/8840f7631169316e972c0a063ef3d94b510342f770529c68e1a603e7f7049e15.jpg",
-      "time": "Dec 13, 6:40 AM",
-      "coverage": 4,
-      "region": "us",
-      "ts": 1797162055000
-    },
-    {
       "title": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/13/trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida-officials-say/",
@@ -381,6 +370,17 @@
       "coverage": 3,
       "region": "us",
       "ts": 1797183779000
+    },
+    {
+      "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to ‘make a deal'",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/",
+      "snippet": "KYIV, Ukraine (AP) — Ukrainian President Volodymyr Zelenskyy on Sunday warned Ukraine’s partners against welcoming Russia back onto the international stage while it pounds Ukraine’s power grid.",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/8840f7631169316e972c0a063ef3d94b510342f770529c68e1a603e7f7049e15.jpg",
+      "time": "Dec 13, 6:40 AM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797162055000
     },
     {
       "title": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
@@ -495,8 +495,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -583,6 +583,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "5:27 PM",
+      "title": "CNBC — Ukraine hits back on battlefield while suffering under Russian strikes",
+      "url": "https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html",
+      "ts": 1797200844000,
+      "region": "us",
+      "snippet": "President Volodymyr ​Zelenskyy has urged President Donald Trump to \"change tactics\" and push Russian President Vladimir Putin into negotiations.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108569837-1797200577156-gettyimages-2308164974-AFP_D9QY3YN.jpeg?v=1797200597&w=1920&h=1080"
+    },
     {
       "time": "5:22 PM",
       "title": "CP24 — Toronto gets flood notice as forecast calls for up to 50 mm of rain",
@@ -679,15 +688,6 @@
       "region": "ca",
       "snippet": "Aerin Frankel made 25 saves and stopped four of five Toronto Sceptres in the shootout to push the Boston Fleet to a 2-1 shootout win on Saturday.",
       "image": "https://www.cp24.com/resizer/v2/64VPRBQHLZYNBFHMHQMU7UMMSI.jpg?auth=75ccbefd768bf8284f2568682bd682a491f0cdaebc549b5d93e3e472a4f7b294&smart=true&width=1119&height=1400"
-    },
-    {
-      "time": "4:03 PM",
-      "title": "CP24 — John Tavares scores in overtime, Maple Leafs top Golden Knights 4-3",
-      "url": "https://www.cp24.com/news/sports/2026/12/13/john-tavares-scores-in-overtime-maple-leafs-top-golden-knights-4-3/",
-      "ts": 1797195794000,
-      "region": "ca",
-      "snippet": "John Tavares scored at 3:51 of overtime as the Toronto Maple Leafs survived blown 2-0 and 3-2 leads to top the Vegas Golden Knights 4-3 on Saturday night.",
-      "image": "https://www.cp24.com/resizer/v2/ZZ5Z4CUS5BVIQLVMESZCAY5STY.jpg?auth=71f868a0356f82e7aed3599c0894ed317d78858b44d01db229e207c4932400d5&smart=true&width=1400&height=933"
     }
   ]
 }
