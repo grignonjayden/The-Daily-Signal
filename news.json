@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 13, 2026, 9:08 AM ET",
+  "generated_at": "Dec 13, 2026, 9:11 AM ET",
   "date_key": "2026-12-13",
-  "updated_ts": 1797170885306,
+  "updated_ts": 1797171104802,
   "articles": [
     {
       "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
@@ -421,6 +421,18 @@
       "ts": 1797161620000
     },
     {
+      "title": "Burns Warns Chip Curbs Could Trigger China Retaliation",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/burns-warns-chip-curbs-could-trigger-china-retaliation-video",
+      "snippet": "Former US Ambassador to China and NATO Nicholas Burns tells Bloomberg This Weekend host David Gura that the Nvidia controversy and proposed congressional restrictions on advanced semiconductor exports could threaten…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 13, 9:05 AM",
+      "region": "us",
+      "affects": "Canada shares North American defence with the U.S. through NORAD and NATO.",
+      "ts": 1797170723000
+    },
+    {
       "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
@@ -441,18 +453,6 @@
       "coverage": 3,
       "region": "us",
       "ts": 1797120512000
-    },
-    {
-      "title": "Mastercard’s Meyer Sees Global Growth Accelerating in 2027",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-13/mastercard-s-meyer-sees-global-growth-accelerating-video",
-      "snippet": "Michelle Meyer of the Mastercard Economics Institute tells Bloomberg This Weekend hosts David Gura and Lisa Mateo why she expects global economic growth to accelerate to 3.5% in 2027 as inflation moderates and…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 13, 8:23 AM",
-      "region": "us",
-      "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
-      "ts": 1797168205000
     },
     {
       "title": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh",
@@ -495,9 +495,10 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Federal Reserve: HTTP 404 · https://www.federalreserve.gov/feeds/press_all.xml",
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -523,16 +524,6 @@
       "fallback_image": true,
       "time": "Dec 11, 12:39 PM",
       "ts": 1797010747000
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "snippet": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 11, 11:00 AM",
-      "ts": 1797004800000
     },
     {
       "title": "Minister of Finance brings provincial and territorial counterparts together to advance Canada's ambitious growth and innovation agenda",
@@ -563,16 +554,6 @@
       "ts": 1796995800000
     },
     {
-      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "snippet": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 10, 11:45 AM",
-      "ts": 1796921100000
-    },
-    {
       "title": "Canada Growth Fund invests $125 million to expand Indigenous ownership of Northern telecommunications infrastructure and improve connectivity across the North",
       "source": "Finance Canada",
       "url": "https://www.canada.ca/en/department-finance/news/2026/12/canada-growth-fund-invests-125-million-to-expand-indigenous-ownership-of-northern-telecommunications-infrastructure-and-improve-connectivity-across.html",
@@ -581,6 +562,16 @@
       "fallback_image": true,
       "time": "Dec 10, 9:16 AM",
       "ts": 1796912190000
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "source": "Bank of Canada",
+      "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "snippet": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bank_of_Canada_Facade.jpg/330px-Bank_of_Canada_Facade.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 9, 4:47 AM",
+      "ts": 1796809631000
     }
   ],
   "ticker": [
@@ -640,6 +631,16 @@
       "image": "https://www.ctvnews.ca/resizer/v2/DQRAWFV2FFEMDHYRP2VB2NOLCU.png?auth=fd6a9129d378203a08aa036d92add89ef778d8d0ea229cac4679eee62f02bf57&smart=true&width=855&height=482"
     },
     {
+      "time": "8:23 AM",
+      "title": "Bloomberg — Mastercard’s Meyer Sees Global Growth Accelerating in 2027",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/mastercard-s-meyer-sees-global-growth-accelerating-video",
+      "ts": 1797168205000,
+      "region": "us",
+      "snippet": "Michelle Meyer of the Mastercard Economics Institute tells Bloomberg This Weekend hosts David Gura and Lisa Mateo why she expects global economic growth to accelerate to 3.5% in 2027 as inflation moderates and…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "8:22 AM",
       "title": "Bloomberg — San Francisco Rents Surge 22% Amid AI Boom",
       "url": "https://www.bloomberg.com/news/videos/2026-12-13/san-francisco-rents-surge-22-amid-ai-boom-video",
@@ -685,15 +686,6 @@
       "region": "us",
       "snippet": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
       "image": "https://image.cnbcfm.com/api/v1/image/108545248-1794226594022-108545248-1794152106604-gettyimages-2302269863-AFP_D4YU993.jpg?v=1797021073&w=1920&h=1080"
-    },
-    {
-      "time": "8:00 AM",
-      "title": "CNBC — AI is changing how shoppers find gifts this holiday season",
-      "url": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
-      "ts": 1797166801000,
-      "region": "us",
-      "snippet": "As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108280998-1774024492275-gettyimages-2218043453-rpmga1a2xrobotd25_rbcpmg041_pt035.jpeg?v=1774024540&w=1920&h=1080"
     }
   ]
 }
