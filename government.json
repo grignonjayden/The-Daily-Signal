@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 14, 2026, 2:50 PM ET",
+  "generated_at": "Dec 14, 2026, 3:24 PM ET",
   "date_key": "2026-12-14",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -144,7 +144,19 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 14",
-      "date": "2026-12-14T19:50:24.439Z",
+      "date": "2026-12-14T20:24:22.271Z",
+      "group": "policy"
+    },
+    {
+      "title": "Bank of Canada may hold key rate after inflation report",
+      "url": "https://www.cp24.com/news/money/2026/12/14/inflation-falls-sharply-to-24-in-november-thanks-to-lower-gas-prices/",
+      "image": "https://www.cp24.com/resizer/v2/RVYYPNWPG4M2VSHCXVRYNGFJZE.jpg?auth=c35cb105a7b8e0e3530f532e62584fdad4e84a46bf438314652b39540cb58393&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 14",
+      "date": "2026-12-14T20:19:38.000Z",
       "group": "policy"
     },
     {
@@ -157,18 +169,6 @@
       "sector": "Fiscal",
       "time": "Dec 14",
       "date": "2026-12-14T19:46:23.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Bank of Canada seen holding key rate after inflation tumbles in November",
-      "url": "https://www.cp24.com/news/money/2026/12/14/inflation-falls-sharply-to-24-in-november-thanks-to-lower-gas-prices/",
-      "image": "https://www.cp24.com/resizer/v2/RVYYPNWPG4M2VSHCXVRYNGFJZE.jpg?auth=c35cb105a7b8e0e3530f532e62584fdad4e84a46bf438314652b39540cb58393&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 14",
-      "date": "2026-12-14T18:32:36.000Z",
       "group": "policy"
     },
     {
@@ -249,9 +249,9 @@
       "kept": 3
     },
     {
-      "source": "CDEV",
-      "fetched": 0,
-      "kept": 0
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
     },
     {
       "source": "Finance Canada",
@@ -259,24 +259,24 @@
       "kept": 2
     },
     {
+      "source": "CDEV",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "source": "C.D. Howe Institute",
       "fetched": 0,
       "kept": 0
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
+      "source": "Canada Media Fund",
+      "fetched": 0,
+      "kept": 0
     },
     {
       "source": "ISED",
       "fetched": 20,
       "kept": 4
-    },
-    {
-      "source": "Canada Media Fund",
-      "fetched": 0,
-      "kept": 0
     },
     {
       "source": "CP24",
