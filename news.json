@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 14, 2026, 9:09 AM ET",
+  "generated_at": "Dec 14, 2026, 9:12 AM ET",
   "date_key": "2026-12-14",
-  "updated_ts": 1797257362305,
+  "updated_ts": 1797257560884,
   "articles": [
     {
       "title": "How Carney and former prime ministers are remembering Paul Martin",
@@ -426,6 +426,18 @@
       "ts": 1797256836000
     },
     {
+      "title": "Saudi Arabia cuts oil production sharply in November",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/14/saudi-arabia-cuts-oil-production-sharply-in-november/",
+      "snippet": "OPEC said on Monday, as intense attacks on tankers around the Strait of Hormuz continued for a second month.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/OXBGXYYCAN52AUHC3CDRWGNWN4.jpg?auth=78a37bb50b10a2a950a420519dc763f9e3d51dd3fed8447ad32e00275beae276&smart=true&width=1400&height=933",
+      "time": "Dec 14, 8:26 AM",
+      "coverage": 2,
+      "region": "world",
+      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
+      "ts": 1797254818000
+    },
+    {
       "title": "China summons GM, other U.S. automakers over connected-vehicle security bill",
       "source": "CP24",
       "url": "https://www.cp24.com/news/money/2026/12/14/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill/",
@@ -470,18 +482,6 @@
       "coverage": 2,
       "region": "us",
       "ts": 1797249480000
-    },
-    {
-      "title": "India Posts Record Trade Gap as Gold Surges During Festivals",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-november-trade-deficit-hits-record-high-as-imports-surge",
-      "snippet": "India’s trade deficit hit a record high in November as gold imports surged during the country’s main religious festival and wedding season, keeping the rupee under pressure.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 14, 5:03 AM",
-      "coverage": 2,
-      "region": "world",
-      "ts": 1797242585000
     }
   ],
   "outlets": [
@@ -592,6 +592,24 @@
   ],
   "ticker": [
     {
+      "time": "9:06 AM",
+      "title": "WSJ Markets — U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+      "url": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_markets_main",
+      "ts": 1797257160000,
+      "region": "us",
+      "snippet": "Treasury yields turned lower in European midday trade, while the two- to 10-year yield spread remained near the two-year low reached earlier in the session.",
+      "image": "https://images.wsj.net/im-48622761"
+    },
+    {
+      "time": "9:06 AM",
+      "title": "WSJ Markets — 11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
+      "url": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
+      "ts": 1797257160000,
+      "region": "us",
+      "snippet": "We analyzed everything from advisor credentials to fees to portfolio options at some of the larger and more well-known registered investment advisor firms, to help you select a firm that could best connect you with a…",
+      "image": "https://www.wsj.com/buyside/content-images/a8ae897f-5089-409c-97ed-81063d36da0e"
+    },
+    {
       "time": "9:03 AM",
       "title": "WSJ Markets — U.S. Natural Gas Futures Give Back Gains",
       "url": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-easing-supply-fears-64cedc44?mod=rss_markets_main",
@@ -630,21 +648,21 @@
     },
     {
       "time": "9:00 AM",
-      "title": "Globe and Mail — As defence investments grow, CAE aims to support mission readiness",
-      "url": "https://www.theglobeandmail.com/business/article-as-defence-investments-grow-cae-aims-to-support-mission-readiness/",
-      "ts": 1797256800000,
-      "region": "ca",
-      "snippet": "CAE is in the position to benefit from the government’s new priorities",
-      "image": "https://www.theglobeandmail.com/resizer/v2/EKBEOKI7ERFTJN44TV4MGHELU4.png?auth=f0457aeaa949e4264f8f884fc5f67f549ea566e6a43e590940770b0f491c7b34&smart=true&width=975&height=649"
-    },
-    {
-      "time": "9:00 AM",
       "title": "Globe and Mail — Improving your leadership might involve increasing your toughness",
       "url": "https://www.theglobeandmail.com/business/careers/management/article-improving-your-leadership-might-involve-increasing-your-toughness/",
       "ts": 1797256800000,
       "region": "ca",
       "snippet": "However, John Baird and Matt Hunter warn toughness is not ‘macho posturing, performative hardness, emotional suppression, humiliation, threatening, cruelty or personal attacks’",
       "image": "https://www.theglobeandmail.com/resizer/v2/DQ4P3VUAYNGPVAUSMS4T6TEUWE.jpg?auth=96dbb438cc506ea3b3563e0b90e0fd30222728991cd8ae605678693ec127a7a5&smart=true&width=2120&height=1414"
+    },
+    {
+      "time": "9:00 AM",
+      "title": "Globe and Mail — As defence investments grow, CAE aims to support mission readiness",
+      "url": "https://www.theglobeandmail.com/business/article-as-defence-investments-grow-cae-aims-to-support-mission-readiness/",
+      "ts": 1797256800000,
+      "region": "ca",
+      "snippet": "CAE is in the position to benefit from the government’s new priorities",
+      "image": "https://www.theglobeandmail.com/resizer/v2/EKBEOKI7ERFTJN44TV4MGHELU4.png?auth=f0457aeaa949e4264f8f884fc5f67f549ea566e6a43e590940770b0f491c7b34&smart=true&width=975&height=649"
     },
     {
       "time": "9:00 AM",
@@ -682,24 +700,6 @@
       "region": "world",
       "snippet": "A strong earthquake struck a rural area of northwestern China early Monday, toppling houses made of stone, killing at least 62 people and injuring more than 120 as authorities rescued dozens in freezing temperatures.",
       "image": "https://www.cp24.com/resizer/v2/NQ47Y2FH2BD4NIAYYOAZDPDNRA.jpg?auth=de8126f3c0c3a35f716f54cdb6d4ef699c2f98ef5c50708e2361b66f010e9521&smart=true&width=4096&height=2731"
-    },
-    {
-      "time": "8:49 AM",
-      "title": "CNBC — Apple has more room to run as resilient iPhone demand overcomes sluggish smartphone market",
-      "url": "https://www.cnbc.com/2026/12/14/apple-to-gain-as-resilient-iphone-demand-overcomes-sluggish-smartphone-sales.html",
-      "ts": 1797256189000,
-      "region": "us",
-      "snippet": "Apple will benefit even as the wider market for smartphone sales shows signs of slowing down in 2027, according to Citigroup.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108568847-1796966306998-gettyimages-599928722-AFP_FY1YF.jpeg?v=1797255913&w=1920&h=1080"
-    },
-    {
-      "time": "8:48 AM",
-      "title": "CP24 — Inflation falls sharply to 2.4% in November thanks to lower gas prices",
-      "url": "https://www.cp24.com/news/money/2026/12/14/inflation-falls-sharply-to-24-in-november-thanks-to-lower-gas-prices/",
-      "ts": 1797256109000,
-      "region": "ca",
-      "snippet": "A major break for consumers at the gas pumps brought the annual rate of inflation down sharply to 2.4 per cent in November, Statistics Canada said Monday.",
-      "image": "https://www.cp24.com/resizer/v2/HBEUGTQEYAQYX33N4CZS4KYCME.jpg?auth=db661f72ce681ecb515b5eee400fab4f8647e92a95785705e70b825178328e09&smart=true&width=1400&height=856"
     }
   ]
 }
