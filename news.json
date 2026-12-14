@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 14, 2026, 9:29 AM ET",
+  "generated_at": "Dec 14, 2026, 9:33 AM ET",
   "date_key": "2026-12-14",
-  "updated_ts": 1797258593434,
+  "updated_ts": 1797258793044,
   "articles": [
     {
       "title": "How Carney and former prime ministers are remembering Paul Martin",
@@ -403,6 +403,17 @@
       "ts": 1797256987000
     },
     {
+      "title": "British leader says Russia was behind a cyberattack on the U.K. energy sector in June",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/14/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+      "snippet": "Russia’s security service was behind a cyberattack on the U.K. energy sector in June, British Prime Minister Andy Burnham said Monday.",
+      "image": "https://www.cp24.com/resizer/v2/I2DO7CMTAH5CQPGX2E4JZYCGIY.jpg?auth=a8513a344804c1a3a056d2aeb3c04a9d7c4b0691157cdcd4d34fe2e0ee60015d&smart=true&width=1400&height=933",
+      "time": "Dec 14, 7:04 AM",
+      "coverage": 3,
+      "region": "world",
+      "ts": 1797249888000
+    },
+    {
       "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
@@ -424,18 +435,6 @@
       "region": "world",
       "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
       "ts": 1797254818000
-    },
-    {
-      "title": "China summons GM, other U.S. automakers over connected-vehicle security bill",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/money/2026/12/14/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill/",
-      "snippet": "China has summoned General Motors and other U.S. automakers over proposed legislation restricting Chinese connected vehicles, the U.S. Commerce Ministry said on Saturday, warning against actions that could undermine…",
-      "image": "https://www.cp24.com/resizer/v2/4UKBYZR5UBJ3NTBJZHC443YBFY.jpg?auth=97b1517af29118b1405979d475fbe24f90ff857f72970f8dea890505bbd625b9&smart=true&width=1400&height=933",
-      "time": "Dec 14, 7:31 AM",
-      "coverage": 2,
-      "region": "us",
-      "affects": "Canada’s auto plants are built into U.S. supply chains.",
-      "ts": 1797251478000
     },
     {
       "title": "BP agrees to sell its North Sea operations for US$3.6B",
@@ -503,9 +502,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -602,6 +600,15 @@
       "image": "https://www.ctvnews.ca/resizer/v2/YUEXKWQGTJS6EAOWL6LA6OSWHI.jpg?auth=0cafafae121ed8e4d231f377c41287f03b49388b953c312b5651af23ca7e1fc3&smart=true&width=1400&height=955"
     },
     {
+      "time": "9:31 AM",
+      "title": "CNBC — Stocks rise following a losing week for traders: Live updates",
+      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+      "ts": 1797258704000,
+      "region": "us",
+      "snippet": "The 30-stock Dow dropped 3.5% last week, clocking its second straight weekly decline. The S&P 500 also posted back-to-back weekly losses, sliding 3.2%.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556533-1795189630976-gettyimages-2306070268-mms16298_cwclsmid.jpeg?v=1795189734&w=1920&h=1080"
+    },
+    {
       "time": "9:28 AM",
       "title": "CP24 — 'Sea who's calling': B.C. students create whale sound classification tool",
       "url": "https://www.cp24.com/news/canada/2026/12/14/sea-whos-calling-bc-students-create-whale-sound-classification-tool/",
@@ -690,15 +697,6 @@
       "snippet": "Oil futures picked up moderately from last week’s losses with Houthi attacks on Saudi Arabia and shipping risks in the Strait of Hormuz keeping some risk premium in the price.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "9:19 AM",
-      "title": "BNN Bloomberg — Securian Canada Names Ian Oncea as Senior Vice President, Operations",
-      "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/14/securian-canada-names-ian-oncea-as-senior-vice-president-operations/",
-      "ts": 1797257981000,
-      "region": "ca",
-      "snippet": "Securian Canada, a leading provider of inclusive and accessible insurance solutions, announced the appointment of Ian Oncea as Senior Vice President, Operations.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/https%3A%2F%2Fstatic.themebuilder.aws.arc.pub%2Fbellmediainc%2F1717607291216.jpg?auth=ef34cf3f59642485b12f79845baaee98582b911ca4d3aeb27d8722b9c453587b&width=1200"
     }
   ]
 }
