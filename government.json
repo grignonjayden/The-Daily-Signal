@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 14, 2026, 5:31 PM ET",
+  "generated_at": "Dec 14, 2026, 6:05 PM ET",
   "date_key": "2026-12-14",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -120,19 +120,19 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 14",
-      "date": "2026-12-14T22:31:42.589Z",
+      "date": "2026-12-14T23:05:59.619Z",
       "group": "policy"
     },
     {
-      "title": "Bank of Canada may hold key rate after inflation report",
-      "url": "https://www.cp24.com/news/money/2026/12/14/inflation-falls-sharply-to-24-in-november-thanks-to-lower-gas-prices/",
-      "image": "https://www.cp24.com/resizer/v2/RVYYPNWPG4M2VSHCXVRYNGFJZE.jpg?auth=c35cb105a7b8e0e3530f532e62584fdad4e84a46bf438314652b39540cb58393&smart=true&width=1400&height=933",
+      "title": "Carney calls for ‘fiscal discipline,’ AI guardrails at G20 summit in Miami",
+      "url": "https://www.cp24.com/news/canada/2026/12/14/carney-calls-for-fiscal-discipline-ai-guardrails-at-g20-summit-in-miami/",
+      "image": "https://www.cp24.com/resizer/v2/GK4PSDUCDIPBRYV44V5LYFTKKA.jpg?auth=b5f1356aaf425c65f8fdc1d00cfd3bb657f716b655f8216fdbc3941d6d593634&smart=true&width=1400&height=888",
       "source": "CP24",
       "badge": "CP24",
       "analysis": false,
-      "sector": "Monetary",
+      "sector": "Fiscal",
       "time": "Dec 14",
-      "date": "2026-12-14T20:19:38.000Z",
+      "date": "2026-12-14T22:41:54.000Z",
       "group": "policy"
     },
     {
@@ -144,7 +144,7 @@
       "analysis": false,
       "sector": "Fiscal",
       "time": "Dec 14",
-      "date": "2026-12-14T19:46:23.000Z",
+      "date": "2026-12-14T22:34:30.000Z",
       "group": "policy"
     },
     {
@@ -230,14 +230,14 @@
       "kept": 4
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 2
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
     },
     {
       "source": "Canada Media Fund",
@@ -250,14 +250,14 @@
       "kept": 4
     },
     {
-      "source": "C.D. Howe Institute",
-      "fetched": 24,
+      "source": "Finance Canada",
+      "fetched": 20,
       "kept": 2
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
+      "source": "C.D. Howe Institute",
+      "fetched": 24,
+      "kept": 2
     }
   ]
 }
