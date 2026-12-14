@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 14, 2026, 9:26 AM ET",
+  "generated_at": "Dec 14, 2026, 9:29 AM ET",
   "date_key": "2026-12-14",
-  "updated_ts": 1797258393630,
+  "updated_ts": 1797258593434,
   "articles": [
     {
       "title": "How Carney and former prime ministers are remembering Paul Martin",
@@ -504,6 +504,7 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
@@ -592,6 +593,15 @@
   ],
   "ticker": [
     {
+      "time": "9:36 AM",
+      "title": "CTV News — Federal departments now using AI to find contraband, review disability applications",
+      "url": "https://www.ctvnews.ca/politics/article/federal-departments-now-using-ai-to-find-contraband-review-disability-applications/",
+      "ts": 1797258979000,
+      "region": "ca",
+      "snippet": "Federal departments and agencies are expanding their use of artificial intelligence to areas such as finding contraband and reviewing disability benefit applications, government documents show.",
+      "image": "https://www.ctvnews.ca/resizer/v2/YUEXKWQGTJS6EAOWL6LA6OSWHI.jpg?auth=0cafafae121ed8e4d231f377c41287f03b49388b953c312b5651af23ca7e1fc3&smart=true&width=1400&height=955"
+    },
+    {
       "time": "9:28 AM",
       "title": "CP24 — 'Sea who's calling': B.C. students create whale sound classification tool",
       "url": "https://www.cp24.com/news/canada/2026/12/14/sea-whos-calling-bc-students-create-whale-sound-classification-tool/",
@@ -599,6 +609,24 @@
       "region": "ca",
       "snippet": "A group of university students have created an app that listens to the whistles, clicks and moans of some of B.C.’s famous marine residents in order to “sea who’s calling,” in a project that has gained global attention.",
       "image": "https://www.cp24.com/resizer/v2/2U33SDCSKZ3VZPJ42C5FXCVHKI.jpg?auth=6722f1abcd7e6991c94105540ab462af553a60bb03646c2ce480c795cd427b03&smart=true&width=1400&height=840"
+    },
+    {
+      "time": "9:24 AM",
+      "title": "BNN Bloomberg — The North West Company Inc. Announces Third Party Service Provider Data Security Incident",
+      "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/14/the-north-west-company-inc-announces-third-party-service-provider-data-security-incident/",
+      "ts": 1797258250000,
+      "region": "ca",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/https%3A%2F%2Fstatic.themebuilder.aws.arc.pub%2Fbellmediainc%2F1717607291216.jpg?auth=ef34cf3f59642485b12f79845baaee98582b911ca4d3aeb27d8722b9c453587b&width=1200"
+    },
+    {
+      "time": "9:24 AM",
+      "title": "WSJ Markets — U.S. Treasury Yields Lower to Start Week of Key Inflation Data",
+      "url": "https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555?mod=rss_markets_main",
+      "ts": 1797258240000,
+      "region": "us",
+      "snippet": "Treasury yields were lower to kick off a week that includes key inflation data and a speech from New York Fed President John Williams.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "9:23 AM",
@@ -619,6 +647,15 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108556046-1795127838779-gettyimages-2305372363-AFP_D8394NE.jpeg?v=1795128005&w=1920&h=1080"
     },
     {
+      "time": "9:22 AM",
+      "title": "BNN Bloomberg — LEEF Brands Completes Processing Facility Acquisition, Positioning the Company for Expanded Cultivation and Improved Operating Economics",
+      "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/14/leef-brands-completes-processing-facility-acquisition-positioning-the-company-for-expanded-cultivation-and-improved-operating-economics/",
+      "ts": 1797258148000,
+      "region": "us",
+      "snippet": "LEEF Brands Inc. announced that it has completed the acquisition of a processing facility in Arvin, California.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/https%3A%2F%2Fstatic.themebuilder.aws.arc.pub%2Fbellmediainc%2F1717607291216.jpg?auth=ef34cf3f59642485b12f79845baaee98582b911ca4d3aeb27d8722b9c453587b&width=1200"
+    },
+    {
       "time": "9:21 AM",
       "title": "Investing.com — Lyell Immunopharma stock jumps on strong ronde-cel ASH data",
       "url": "https://www.investing.com/news/stock-market-news/lyell-immunopharma-stock-jumps-on-strong-rondecel-ash-data-5085492",
@@ -637,6 +674,15 @@
     },
     {
       "time": "9:20 AM",
+      "title": "BNN Bloomberg — Klick Health Names Seasoned Enterprise Technology Executive Jeff Taylor Chief Operating Officer",
+      "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/14/klick-health-names-seasoned-enterprise-technology-executive-jeff-taylor-chief-operating-officer/",
+      "ts": 1797258052000,
+      "region": "ca",
+      "snippet": "Klick Health today announced that Jeff Taylor has joined its senior leadership team as Chief Operating Officer.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/https%3A%2F%2Fstatic.themebuilder.aws.arc.pub%2Fbellmediainc%2F1717607291216.jpg?auth=ef34cf3f59642485b12f79845baaee98582b911ca4d3aeb27d8722b9c453587b&width=1200"
+    },
+    {
+      "time": "9:20 AM",
       "title": "WSJ Markets — Oil Futures Pick Up on Lingering Geopolitical Risk",
       "url": "https://www.wsj.com/finance/commodities-futures/oil-futures-edge-higher-on-likely-technical-recovery-a4a2f82e?mod=rss_markets_main",
       "ts": 1797258000000,
@@ -646,56 +692,13 @@
       "fallback_image": true
     },
     {
-      "time": "9:18 AM",
-      "title": "Investing.com — Vanda Pharmaceuticals stock falls after FDA rejects QUIMILZA over manufacturing",
-      "url": "https://www.investing.com/news/stock-market-news/vanda-pharmaceuticals-stock-falls-after-fda-rejects-quimilza-over-manufacturing-5085481",
-      "ts": 1797257909000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEM741K3_L.jpg"
-    },
-    {
-      "time": "9:17 AM",
-      "title": "BNN Bloomberg — Canada's Digital Economy Reaches 2.76 Million Workers as AI Reshapes Skills and Job Growth Moves Beyond Tech",
-      "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/14/canadas-digital-economy-reaches-276-million-workers-as-ai-reshapes-skills-and-job-growth-moves-beyond-tech/",
-      "ts": 1797257879000,
+      "time": "9:19 AM",
+      "title": "BNN Bloomberg — Securian Canada Names Ian Oncea as Senior Vice President, Operations",
+      "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/14/securian-canada-names-ian-oncea-as-senior-vice-president-operations/",
+      "ts": 1797257981000,
       "region": "ca",
-      "snippet": "Canada’s digital economy now employs approximately one in eight Canadian workers and generates nearly one-sixth of the country’s economic output.",
+      "snippet": "Securian Canada, a leading provider of inclusive and accessible insurance solutions, announced the appointment of Ian Oncea as Senior Vice President, Operations.",
       "image": "https://www.bnnbloomberg.ca/resizer/v2/https%3A%2F%2Fstatic.themebuilder.aws.arc.pub%2Fbellmediainc%2F1717607291216.jpg?auth=ef34cf3f59642485b12f79845baaee98582b911ca4d3aeb27d8722b9c453587b&width=1200"
-    },
-    {
-      "time": "9:15 AM",
-      "title": "CNBC — Jim Cramer's top 10 things to watch in the stock market Monday",
-      "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
-      "ts": 1797257749000,
-      "region": "us",
-      "snippet": "Futures are modestly in the green, pointing to a higher open after last week's rough ride.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108368258-1790359532001-gettyimages-2295121402-AFP_C8KZ4J9.jpeg?v=1790359643&w=1920&h=1080"
-    },
-    {
-      "time": "9:15 AM",
-      "title": "Investing.com — Rocket Lab stock rises on $591M Viasat satellite bus contract",
-      "url": "https://www.investing.com/news/stock-market-news/rocket-lab-stock-rises-on-591m-viasat-satellite-bus-contract-5085469",
-      "ts": 1797257745000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEJ0O018_L.jpg"
-    },
-    {
-      "time": "9:15 AM",
-      "title": "CNBC — AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-      "ts": 1797257701000,
-      "region": "us",
-      "snippet": "JPMorgan global M&A chief Charlie Bouckaert says AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108569365-1797009408621-Charlie_Bouckaert_Headshot_Square.png?v=1797257859&w=1920&h=1080"
-    },
-    {
-      "time": "9:14 AM",
-      "title": "CNBC — Stock futures rise following a losing week for traders: Live updates",
-      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-      "ts": 1797257675000,
-      "region": "us",
-      "snippet": "The 30-stock Dow dropped 3.5% last week, clocking its second straight weekly decline. The S&P 500 also posted back-to-back weekly losses, sliding 3.2%.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556533-1795189630976-gettyimages-2306070268-mms16298_cwclsmid.jpeg?v=1795189734&w=1920&h=1080"
     }
   ]
 }
