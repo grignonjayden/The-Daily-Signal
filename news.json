@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 14, 2026, 9:53 AM ET",
+  "generated_at": "Dec 14, 2026, 9:57 AM ET",
   "date_key": "2026-12-14",
-  "updated_ts": 1797260013225,
+  "updated_ts": 1797260236396,
   "articles": [
     {
       "title": "How Carney and former prime ministers are remembering Paul Martin",
@@ -503,8 +503,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -592,13 +592,32 @@
   ],
   "ticker": [
     {
-      "time": "9:52 AM",
+      "time": "10:05 AM",
+      "title": "CP24 — They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+      "url": "https://www.cp24.com/news/money/2026/12/14/theyre-selling-it-as-a-first-nations-led-lng-project-first-nations-disagree/",
+      "ts": 1797260705000,
+      "region": "ca",
+      "snippet": "When the chief of a First Nation in northwestern Quebec first learned a Norwegian company had plans to build a liquefied natural gas project crossing his community’s territory, he says he didn’t waste time requesting…",
+      "image": "https://www.cp24.com/resizer/v2/C3EGHBNTSDZMR2CF3H6NBPEM2M.jpg?auth=e71365de5ce11c85255bd6c363e727d5f5c90dd43d4239c5ede6902915c515a2&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "9:53 AM",
       "title": "CNBC — Stocks rise following a losing week for traders: Live updates",
       "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-      "ts": 1797259961000,
+      "ts": 1797259994000,
       "region": "us",
       "snippet": "The 30-stock Dow dropped 3.5% last week, clocking its second straight weekly decline. The S&P 500 also posted back-to-back weekly losses, sliding 3.2%.",
       "image": "https://image.cnbcfm.com/api/v1/image/108556533-1795189630976-gettyimages-2306070268-mms16298_cwclsmid.jpeg?v=1795189734&w=1920&h=1080"
+    },
+    {
+      "time": "9:53 AM",
+      "title": "WSJ Markets — Sterling to Fall Against Euro if Bank of England Dampens Rate-Rise Bets",
+      "url": "https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main",
+      "ts": 1797259980000,
+      "region": "us",
+      "snippet": "Sterling fell, driven by a stronger dollar, but is more likely to weaken gainst the euro than the dollar if the Bank of England raises interest rates on Thursday but dampens expectations for further tightening, HSBC…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "9:50 AM",
@@ -677,23 +696,6 @@
       "ts": 1797259188000,
       "region": "world",
       "image": "https://content-media.investing.com/news/LYNXNPEBAG0BO_M.jpg"
-    },
-    {
-      "time": "9:38 AM",
-      "title": "Investing.com — European shares edge off two-week lows as central bank ’super week’ looms",
-      "url": "https://www.investing.com/news/stock-market-news/european-shares-edge-off-twoweek-lows-as-central-bank-super-week-looms-5084543",
-      "ts": 1797259127000,
-      "region": "world",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEHA40IP_L.jpg"
-    },
-    {
-      "time": "9:38 AM",
-      "title": "MarketWatch — A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
-      "url": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
-      "ts": 1797259080000,
-      "region": "us",
-      "snippet": "The Nasdaq-100 has done this before — and it meant a selloff each time.",
-      "image": "https://images.mktw.net/im-75916893"
     }
   ]
 }
