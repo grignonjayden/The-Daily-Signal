@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 14, 2026, 4:12 AM ET",
+  "generated_at": "Dec 14, 2026, 4:16 AM ET",
   "date_key": "2026-12-14",
-  "updated_ts": 1797239571586,
+  "updated_ts": 1797239771590,
   "articles": [
     {
       "title": "‘A great Canadian’: Carney and former prime ministers reflect on Paul Martin’s legacy",
@@ -415,6 +415,18 @@
       "ts": 1797237300000
     },
     {
+      "title": "Yen Falls to Four-Month Low Vs. Dollar",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main",
+      "snippet": "The Japanese yen fell to a four-month low against the dollar as lofty expectations for further U.S. interest-rate increases overrode the prospect of the BOJ raising rates on Friday.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 14, 4:13 AM",
+      "region": "us",
+      "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
+      "ts": 1797239580000
+    },
+    {
       "title": "NEWSBRIEF: TRUMP G20 AT DORAL, CONGRESS' UNFINISHED BUSINESS, TRUMP'S LISA COOK 'HEARING'",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/14/nx-s1-6071913/newsbrief-trump-g20-at-doral-congress-unfinished-business-trumps-lisa-cook-hearing",
@@ -424,18 +436,6 @@
       "region": "us",
       "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
       "ts": 1797238952000
-    },
-    {
-      "title": "Dollar Likely to Remain Strong, While Commodity, EM Currencies Stay Weak",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main",
-      "snippet": "The DXY rose. The Fed’s tight monetary policy stance remained positive for the dollar and troublesome for commodity-linked and emerging market currencies, ING said, adding that it didn’t see the trend changing…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 14, 3:57 AM",
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1797238620000
     },
     {
       "title": "Why is Melrose Industries stock rallying today?",
@@ -499,8 +499,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
