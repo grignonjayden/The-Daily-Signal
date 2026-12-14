@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 14, 2026, 5:55 AM ET",
+  "generated_at": "Dec 14, 2026, 6:29 AM ET",
   "date_key": "2026-12-14",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -108,7 +108,19 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 14",
-      "date": "2026-12-14T10:55:26.881Z",
+      "date": "2026-12-14T11:29:30.776Z",
+      "group": "policy"
+    },
+    {
+      "title": "Canada's inflation rate expected to ease in November amid lower gas prices",
+      "url": "https://www.cp24.com/news/money/2026/12/14/canadas-inflation-rate-expected-to-ease-in-november-amid-lower-gas-prices/",
+      "image": "https://www.cp24.com/resizer/v2/HBEUGTQEYAQYX33N4CZS4KYCME.jpg?auth=db661f72ce681ecb515b5eee400fab4f8647e92a95785705e70b825178328e09&smart=true&width=1400&height=856",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 14",
+      "date": "2026-12-14T10:53:52.000Z",
       "group": "policy"
     },
     {
@@ -158,18 +170,6 @@
       "time": "Dec 10",
       "date": "2026-12-10T11:00:04.000Z",
       "group": "policy"
-    },
-    {
-      "title": "Bank of Canada launches the 2027 Fellowship Program",
-      "url": "https://www.bankofcanada.ca/research/engaging-with-the-research-community/fellowship-program/",
-      "image": "",
-      "source": "Bank of Canada",
-      "badge": "BoC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 10",
-      "date": "2026-12-10T10:00:37.000Z",
-      "group": "policy"
     }
   ],
   "sources": [
@@ -208,14 +208,14 @@
   ],
   "feed_status": [
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
       "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
+    },
+    {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
     },
     {
       "source": "Finance Canada",
@@ -233,11 +233,6 @@
       "kept": 2
     },
     {
-      "source": "CP24",
-      "fetched": 187,
-      "kept": 2
-    },
-    {
       "source": "ISED",
       "fetched": 20,
       "kept": 4
@@ -246,6 +241,11 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 191,
+      "kept": 3
     }
   ]
 }
