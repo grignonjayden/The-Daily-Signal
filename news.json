@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 13, 2026, 8:10 PM ET",
+  "generated_at": "Dec 13, 2026, 8:13 PM ET",
   "date_key": "2026-12-13",
-  "updated_ts": 1797210634042,
+  "updated_ts": 1797210835239,
   "articles": [
     {
       "title": "Canada's former Prime Minister Paul Martin dies aged 88",
@@ -218,15 +218,15 @@
       "ts": 1797208577000
     },
     {
-      "title": "Canadian cross-country skier Cyr wins gold, Grondin takes silver in snowboard cross",
+      "title": "‘Pretty outrageous’: Taxpayers federation reacts to government funding for Stellantis plant",
       "source": "CP24",
-      "url": "https://www.cp24.com/news/sports/2026/12/13/canadian-cross-country-skier-cyr-wins-gold-grondin-takes-silver-in-snowboard-cross/",
-      "snippet": "Canada’s Eliot Grondin earned a silver medal in snowboard cross on Sunday at the Cervinia World Cup.",
-      "image": "https://www.cp24.com/resizer/v2/4OYSAZE3EVDFDNTGWE5V55Y774.png?auth=af20d0cb33868a3e9dbd932b249f79c752d446813c46c06da666957248b961fb&smart=true&width=915&height=602",
-      "time": "Dec 13, 7:45 PM",
-      "coverage": 2,
+      "url": "https://www.cp24.com/news/canada/2026/12/13/pretty-outrageous-taxpayers-federation-reacts-to-government-funding-for-stellantis-plant/",
+      "snippet": "While Stellantis employees are relieved that the government stepped in with public funds to stop the sale of the Brampton, Ont. manufacturing plant, the Canadian Taxpayers Federation is not pleased.",
+      "image": "https://www.cp24.com/resizer/v2/J5VMXBFZKFF3VMBXUTBHPTPQTI.jpg?auth=7f9248a076d91464f43d3959c25b65f49c3d388391eb0bc1fa1f16ac117e09ff&smart=true&width=1920&height=1080",
+      "time": "Dec 13, 7:25 PM",
+      "coverage": 3,
       "region": "ca",
-      "ts": 1797209143000
+      "ts": 1797207923000
     },
     {
       "title": "Woman seriously injured after being struck by vehicle in North York",
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -585,6 +585,16 @@
   ],
   "ticker": [
     {
+      "time": "8:11 PM",
+      "title": "WSJ Markets — Yen Consolidates, But May Strengthen Amid Forex Intervention Risks",
+      "url": "https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main",
+      "ts": 1797210660000,
+      "region": "us",
+      "snippet": "The yen consolidated against other G-10 and Asian currencies in early trade.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "8:06 PM",
       "title": "CP24 — Goalie Aerin Frankel leads Fleet to 2-1 shootout win over Sceptres",
       "url": "https://www.cp24.com/news/sports/2026/12/13/goalie-aerin-frankel-leads-fleet-to-2-1-shootout-win-over-sceptres/",
@@ -648,6 +658,15 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108556533-1795189630976-gettyimages-2306070268-mms16298_cwclsmid.jpeg?v=1795189734&w=1920&h=1080"
     },
     {
+      "time": "7:45 PM",
+      "title": "CP24 — Canadian cross-country skier Cyr wins gold, Grondin takes silver in snowboard cross",
+      "url": "https://www.cp24.com/news/sports/2026/12/13/canadian-cross-country-skier-cyr-wins-gold-grondin-takes-silver-in-snowboard-cross/",
+      "ts": 1797209143000,
+      "region": "ca",
+      "snippet": "Canada’s Eliot Grondin earned a silver medal in snowboard cross on Sunday at the Cervinia World Cup.",
+      "image": "https://www.cp24.com/resizer/v2/4OYSAZE3EVDFDNTGWE5V55Y774.png?auth=af20d0cb33868a3e9dbd932b249f79c752d446813c46c06da666957248b961fb&smart=true&width=915&height=602"
+    },
+    {
       "time": "7:44 PM",
       "title": "CP24 — SIU investigating police collision in Brampton",
       "url": "https://www.cp24.com/local/peel/2026/12/13/siu-investigating-police-collision-in-brampton/",
@@ -673,23 +692,6 @@
       "region": "ca",
       "snippet": "Police on Sunday responded to reports of an active shooter at an Indiana shopping mall as alerts warned people nearby to shelter in place.",
       "image": "https://www.cp24.com/resizer/v2/XCHSAKW745CAXFQ3KM6NB3WRYI.jpg?auth=2f90b15ff0e6c45bce0fddd71549948a77f3f5d306dfc9659114827b415b987c&smart=true&width=5472&height=3648"
-    },
-    {
-      "time": "7:25 PM",
-      "title": "CP24 — ‘Pretty outrageous’: Taxpayers federation reacts to government funding for Stellantis plant",
-      "url": "https://www.cp24.com/news/canada/2026/12/13/pretty-outrageous-taxpayers-federation-reacts-to-government-funding-for-stellantis-plant/",
-      "ts": 1797207923000,
-      "region": "ca",
-      "snippet": "While Stellantis employees are relieved that the government stepped in with public funds to stop the sale of the Brampton, Ont. manufacturing plant, the Canadian Taxpayers Federation is not pleased.",
-      "image": "https://www.cp24.com/resizer/v2/J5VMXBFZKFF3VMBXUTBHPTPQTI.jpg?auth=7f9248a076d91464f43d3959c25b65f49c3d388391eb0bc1fa1f16ac117e09ff&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "7:20 PM",
-      "title": "Investing.com — Microsoft flags outage in Azure services",
-      "url": "https://www.investing.com/news/stock-market-news/microsoft-flags-outage-in-azure-services-5084153",
-      "ts": 1797207653000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEL9R107_L.jpg"
     }
   ]
 }
