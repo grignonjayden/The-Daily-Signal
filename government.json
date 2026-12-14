@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 14, 2026, 11:02 AM ET",
+  "generated_at": "Dec 14, 2026, 11:26 AM ET",
   "date_key": "2026-12-14",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -100,6 +100,30 @@
       "group": "sector"
     },
     {
+      "title": "Seeing Clearly: The Fiscal Accountability Report Card for Canada’s Senior Governments, 2026",
+      "url": "https://cdhowe.org/publication/fiscal-accountability-report-card-for-canadas-senior-governments-2026/",
+      "image": "https://cdhowe.org/wp-content/uploads/2026/12/Comm-736-t1-150x150.png",
+      "source": "C.D. Howe Institute",
+      "badge": "CDH",
+      "analysis": true,
+      "sector": "Fiscal",
+      "time": "Dec 10",
+      "date": "2026-12-10T11:00:52.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Behind the Billions: New Report Card Assesses Fiscal Transparency Across Canada",
+      "url": "https://cdhowe.org/publication/behind-the-billions-new-report-card-assesses-fiscal-transparency-across-canada/",
+      "image": "https://cdhowe.org/wp-content/uploads/2026/12/Comm-736-t1-150x150.png",
+      "source": "C.D. Howe Institute",
+      "badge": "CDH",
+      "analysis": true,
+      "sector": "Fiscal",
+      "time": "Dec 10",
+      "date": "2026-12-10T11:00:04.000Z",
+      "group": "sector"
+    },
+    {
       "title": "Speech by Tiff Macklem, Governor of the Bank of Canada",
       "url": "https://www.bankofcanada.ca/2026/12/2026-12-speech-tiff-macklem-governor-bank-canada-2026-12-15/",
       "image": "",
@@ -108,7 +132,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 14",
-      "date": "2026-12-14T16:02:09.963Z",
+      "date": "2026-12-14T16:26:26.767Z",
       "group": "policy"
     },
     {
@@ -136,30 +160,6 @@
       "group": "policy"
     },
     {
-      "title": "Seeing Clearly: The Fiscal Accountability Report Card for Canada’s Senior Governments, 2026",
-      "url": "https://cdhowe.org/publication/fiscal-accountability-report-card-for-canadas-senior-governments-2026/",
-      "image": "https://cdhowe.org/wp-content/uploads/2026/12/Comm-736-t1-150x150.png",
-      "source": "C.D. Howe Institute",
-      "badge": "CDH",
-      "analysis": true,
-      "sector": "Fiscal",
-      "time": "Dec 10",
-      "date": "2026-12-10T11:00:52.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Behind the Billions: New Report Card Assesses Fiscal Transparency Across Canada",
-      "url": "https://cdhowe.org/publication/behind-the-billions-new-report-card-assesses-fiscal-transparency-across-canada/",
-      "image": "https://cdhowe.org/wp-content/uploads/2026/12/Comm-736-t1-150x150.png",
-      "source": "C.D. Howe Institute",
-      "badge": "CDH",
-      "analysis": true,
-      "sector": "Fiscal",
-      "time": "Dec 10",
-      "date": "2026-12-10T11:00:04.000Z",
-      "group": "policy"
-    },
-    {
       "title": "Bank of Canada launches the 2027 Fellowship Program",
       "url": "https://www.bankofcanada.ca/research/engaging-with-the-research-community/fellowship-program/",
       "image": "",
@@ -169,6 +169,30 @@
       "sector": "Monetary",
       "time": "Dec 10",
       "date": "2026-12-10T10:00:37.000Z",
+      "group": "policy"
+    },
+    {
+      "title": "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
+      "url": "https://www.cbc.ca/news/business/bank-of-canada-rates-2027-9.7455121?cmp=rss",
+      "image": "https://i.cbc.ca/ais/4c6c75e7-70d8-4806-9122-eb8c3e1db91a,1796858194766/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5333%2C2999%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 10",
+      "date": "2026-12-10T09:00:00.000Z",
+      "group": "policy"
+    },
+    {
+      "title": "Parliamentary Secretary Noormohamed highlights Government of Canada investments from Budget 2026: Masters of our destiny to support a healthy and secure future",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/parliamentary-secretary-noormohamed-highlights-government-of-canada-investments-from-budget-2026-masters-of-our-destiny-to-support-a-healthy-and-se.html",
+      "image": "",
+      "source": "ISED",
+      "badge": "ISED",
+      "analysis": false,
+      "sector": "Fiscal",
+      "time": "Dec 4",
+      "date": "2026-12-04T18:15:17.000Z",
       "group": "policy"
     }
   ],
@@ -213,39 +237,39 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 2
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
     },
     {
       "source": "CDEV",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "source": "Finance Canada",
       "fetched": 20,
+      "kept": 2
+    },
+    {
+      "source": "C.D. Howe Institute",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 0,
       "kept": 0
     },
     {
       "source": "ISED",
       "fetched": 20,
       "kept": 4
-    },
-    {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 2
-    },
-    {
-      "source": "C.D. Howe Institute",
-      "fetched": 24,
-      "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
     }
   ]
 }
