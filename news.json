@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 13, 2026, 10:50 PM ET",
+  "generated_at": "Dec 13, 2026, 10:54 PM ET",
   "date_key": "2026-12-13",
-  "updated_ts": 1797220259940,
+  "updated_ts": 1797220479974,
   "articles": [
     {
       "title": "‘A great Canadian’: Carney and former prime ministers reflect on Paul Martin’s legacy",
@@ -25,18 +25,6 @@
       "region": "ca",
       "canus": true,
       "ts": 1797208462000
-    },
-    {
-      "title": "Carney, Modi Seal Trade and Defense Pacts",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-14/carney-modi-seal-trade-and-defense-pacts-video",
-      "snippet": "Canada’s Mark Carney and Indian Prime Minister Narendra Modi said their governments have finished broad negotiations on a trade deal, cementing a diplomatic reset between the countries after years of tensions.…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 13, 7:00 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797206457000
     },
     {
       "title": "Woman dies after being struck by vehicle in North York",
@@ -159,6 +147,17 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797159600000
+    },
+    {
+      "title": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html",
+      "snippet": "At the G20 Business Roundtable, Vice ⁠President JD Vance urged top executives to fund Trump Accounts for their employees’ children.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566131-1796711552171-gettyimages-2308214778-AA_08122026_3076953.jpeg?v=1796711562&w=1920&h=1080",
+      "time": "Dec 13, 12:42 PM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797183779000
     }
   ],
   "articles_ca": [
@@ -184,18 +183,6 @@
       "region": "ca",
       "canus": true,
       "ts": 1797208462000
-    },
-    {
-      "title": "Carney, Modi Seal Trade and Defense Pacts",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-14/carney-modi-seal-trade-and-defense-pacts-video",
-      "snippet": "Canada’s Mark Carney and Indian Prime Minister Narendra Modi said their governments have finished broad negotiations on a trade deal, cementing a diplomatic reset between the countries after years of tensions.…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 13, 7:00 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797206457000
     },
     {
       "title": "Woman dies after being struck by vehicle in North York",
@@ -315,6 +302,16 @@
       "time": "Dec 13, 9:03 PM",
       "region": "ca",
       "ts": 1797213819000
+    },
+    {
+      "title": "Here’s who’s appearing on BNN Bloomberg Market Call on Monday",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/faq/2025/10/24/heres-whos-appearing-on-bnn-bloomberg-market-call/",
+      "snippet": "Here's a look at BNN Bloomberg's guest schedule.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/SRWSMTWZKHKVGLH6BZHSBUW5JU.jpg?auth=9b3c218d7a354bedc747ad445581d38ee1103930b0b2c6fa1c609b2931ed756c&smart=true&width=980&height=551",
+      "time": "Dec 13, 3:59 PM",
+      "region": "ca",
+      "ts": 1797195577000
     }
   ],
   "articles_us": [
@@ -496,8 +493,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
