@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 14, 2026, 8:11 AM ET",
+  "generated_at": "Dec 14, 2026, 8:45 AM ET",
   "date_key": "2026-12-14",
   "sections": [
     {
@@ -206,29 +206,27 @@
       "items": [
         {
           "name": "Inflation (CPI)",
-          "value": "3.1%",
+          "value": "2.4%",
           "delta": {
-            "value": "No change",
+            "value": "0.7 pts",
             "label": "from 3.1% last month",
-            "dir": "flat"
+            "dir": "down"
           },
           "note": "How much prices overall rose over the past 12 months. The Bank of Canada aims for 2%.",
-          "as_of": "Statistics Canada · October 2026",
-          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
-          "stale": true
+          "as_of": "Statistics Canada · November 2026",
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401"
         },
         {
           "name": "Food prices",
-          "value": "2.4%",
+          "value": "2.0%",
           "delta": {
-            "value": "0.2 pts",
-            "label": "from 2.2% last month",
-            "dir": "up"
+            "value": "0.4 pts",
+            "label": "from 2.4% last month",
+            "dir": "down"
           },
           "note": "How much food prices rose over the past 12 months.",
-          "as_of": "Statistics Canada · October 2026",
-          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
-          "stale": true
+          "as_of": "Statistics Canada · November 2026",
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401"
         },
         {
           "name": "Unemployment rate",
@@ -240,8 +238,7 @@
           },
           "note": "Share of people looking for work who can’t find a job.",
           "as_of": "Statistics Canada · November 2026",
-          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028701",
-          "stale": true
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028701"
         }
       ]
     }

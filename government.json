@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 14, 2026, 8:11 AM ET",
+  "generated_at": "Dec 14, 2026, 8:45 AM ET",
   "date_key": "2026-12-14",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -108,19 +108,19 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 14",
-      "date": "2026-12-14T13:11:17.120Z",
+      "date": "2026-12-14T13:45:40.758Z",
       "group": "policy"
     },
     {
-      "title": "Canada's inflation rate expected to ease in November amid lower gas prices",
-      "url": "https://www.cp24.com/news/money/2026/12/14/canadas-inflation-rate-expected-to-ease-in-november-amid-lower-gas-prices/",
-      "image": "https://www.cp24.com/resizer/v2/HBEUGTQEYAQYX33N4CZS4KYCME.jpg?auth=db661f72ce681ecb515b5eee400fab4f8647e92a95785705e70b825178328e09&smart=true&width=1400&height=856",
-      "source": "CP24",
-      "badge": "CP24",
+      "title": "Canada’s inflation rose 2.4% in November: StatsCan",
+      "url": "https://www.cbc.ca/news/business/cpi-inflation-november-9.7460429?cmp=rss",
+      "image": "https://i.cbc.ca/ais/733e61bd-da6f-4fd6-9e5a-7d6d01ef145b,1784333033131/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 14",
-      "date": "2026-12-14T10:53:52.000Z",
+      "date": "2026-12-14T13:36:22.000Z",
       "group": "policy"
     },
     {
@@ -208,9 +208,9 @@
   ],
   "feed_status": [
     {
-      "source": "Bank of Canada",
+      "source": "Finance Canada",
       "fetched": 20,
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "CBC News",
@@ -223,19 +223,14 @@
       "kept": 0
     },
     {
+      "source": "Bank of Canada",
+      "fetched": 20,
+      "kept": 3
+    },
+    {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 2
-    },
-    {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
     },
     {
       "source": "ISED",
@@ -245,6 +240,11 @@
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
+      "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     }
   ]
