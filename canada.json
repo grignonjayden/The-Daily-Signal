@@ -1,6 +1,6 @@
 {
-  "generated_at": "Dec 13, 2026, 11:59 PM ET",
-  "date_key": "2026-12-13",
+  "generated_at": "Dec 14, 2026, 12:24 AM ET",
+  "date_key": "2026-12-14",
   "sections": [
     {
       "key": "invest",
@@ -113,7 +113,7 @@
             "dir": "down"
           },
           "note": "Week ago 141.7¢ · month ago 149.9¢ · year ago 124.4¢",
-          "as_of": "CAA · December 13 2026 at 4:00am",
+          "as_of": "CAA · December 14 2026 at 4:00am",
           "url": "https://www.caa.ca/gas-prices/"
         },
         {
@@ -214,7 +214,8 @@
           },
           "note": "How much prices overall rose over the past 12 months. The Bank of Canada aims for 2%.",
           "as_of": "Statistics Canada · October 2026",
-          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401"
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
+          "stale": true
         },
         {
           "name": "Food prices",
@@ -226,7 +227,8 @@
           },
           "note": "How much food prices rose over the past 12 months.",
           "as_of": "Statistics Canada · October 2026",
-          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401"
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
+          "stale": true
         },
         {
           "name": "Unemployment rate",
@@ -238,7 +240,8 @@
           },
           "note": "Share of people looking for work who can’t find a job.",
           "as_of": "Statistics Canada · November 2026",
-          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028701"
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028701",
+          "stale": true
         }
       ]
     }
