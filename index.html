@@ -5400,7 +5400,9 @@ function renderWhy() {
 // Personal details live only in this browser (localStorage 'tds-profile'); nothing is sent anywhere.
 const PR_KEY = 'tds-profile';
 const PR_COLORS = ['#1C2E52', '#D9722C', '#4B2E6B', '#0F8B8D', '#5A5D68'];
-function prLoad() { try { return JSON.parse(localStorage.getItem(PR_KEY)) || {}; } catch (e) { return {}; } }
+// Dec 14 (Jayden): profile trimmed to name, email, avatar and investing profile; older saved address/DOB/phone/work fields are dropped on load.
+const PR_DROPPED = ['dob', 'phone', 'street', 'unit', 'city', 'province', 'postal', 'country', 'employment', 'occupation', 'employer'];
+function prLoad() { try { const p = JSON.parse(localStorage.getItem(PR_KEY)) || {}; if (PR_DROPPED.some(k => k in p)) { PR_DROPPED.forEach(k => delete p[k]); prSave(p); } return p; } catch (e) { return {}; } }
 function prSave(p) { try { localStorage.setItem(PR_KEY, JSON.stringify(p)); return true; } catch (e) { return false; } }
 function prInitials(p) {
   const f = (p.first || p.preferred || '').trim(), l = (p.last || '').trim();
@@ -5420,23 +5422,10 @@ function prRenderButton() {
   b.classList.toggle('active', activeTab === 'profile');
   b.onclick = () => switchTab(activeTab === 'profile' ? 'markets' : 'profile');
 }
-const PR_PROV = ['', 'Alberta', 'British Columbia', 'Manitoba', 'New Brunswick', 'Newfoundland and Labrador', 'Northwest Territories', 'Nova Scotia', 'Nunavut', 'Ontario', 'Prince Edward Island', 'Quebec', 'Saskatchewan', 'Yukon'];
 const PR_SECTIONS = [
   ['Personal details', [
     ['first', 'First name'], ['last', 'Last name'], ['preferred', 'Preferred name', { hint: 'optional' }],
-    ['pronouns', 'Pronouns', { hint: 'optional' }], ['dob', 'Date of birth', { type: 'date' }],
-  ]],
-  ['Contact', [
-    ['email', 'Email', { type: 'email', auto: 'email' }], ['phone', 'Phone', { type: 'tel', auto: 'tel', ph: '(416) 555-0123' }],
-  ]],
-  ['Address', [
-    ['street', 'Street address', { auto: 'address-line1', wide: true }], ['unit', 'Apt / unit', { hint: 'optional', auto: 'address-line2' }],
-    ['city', 'City', { auto: 'address-level2' }], ['province', 'Province / territory', { options: PR_PROV }],
-    ['postal', 'Postal code', { auto: 'postal-code', ph: 'A1A 1A1' }], ['country', 'Country', { auto: 'country-name', def: 'Canada' }],
-  ]],
-  ['Work', [
-    ['employment', 'Employment status', { options: ['', 'Employed full-time', 'Employed part-time', 'Self-employed', 'Student', 'Looking for work', 'Retired', 'Other'] }],
-    ['occupation', 'Occupation / job title'], ['employer', 'Employer', { hint: 'optional' }],
+    ['pronouns', 'Pronouns', { hint: 'optional' }], ['email', 'Email', { type: 'email', auto: 'email', hint: 'optional' }],
   ]],
   ['Investing profile', [
     ['experience', 'Investing experience', { options: ['', 'New to investing', 'Some experience', 'Experienced'] }],
@@ -5504,15 +5493,12 @@ function renderProfile() {
   const save = el('button', { className: 'gen-btn', text: 'Save changes' }); save.type = 'button';
   save.onclick = () => {
     const d = collect(), bad = [];
-    if (d.postal) { const pc = d.postal.toUpperCase().replace(/\s+/g, ''); if ((d.country || 'Canada').toLowerCase() === 'canada' && !/^[A-CEGHJ-NPR-TVXY]\d[A-CEGHJ-NPR-TV-Z]\d[A-CEGHJ-NPR-TV-Z]\d$/.test(pc)) bad.push('postal'); else if (/^[A-Z]\d[A-Z]\d[A-Z]\d$/.test(pc)) d.postal = pc.slice(0, 3) + ' ' + pc.slice(3); }
     if (d.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) bad.push('email');
-    if (d.phone && d.phone.replace(/\D/g, '').length < 10) bad.push('phone');
     Object.values(inputs).forEach(i => i.parentNode.classList.remove('pr-bad'));
     if (bad.length) { bad.forEach(k => inputs[k].parentNode.classList.add('pr-bad')); msg.textContent = 'Please check: ' + bad.map(k => ({ postal: 'postal code (like A1A 1A1)', email: 'email', phone: 'phone number (10 digits)' })[k]).join(', ') + '.'; return; }
-    { const dg = d.phone.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, ''); if (dg.length === 10) d.phone = '(' + dg.slice(0, 3) + ') ' + dg.slice(3, 6) + '-' + dg.slice(6); }
+    if (d.phone) { const dg = d.phone.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, ''); if (dg.length === 10) d.phone = '(' + dg.slice(0, 3) + ') ' + dg.slice(3, 6) + '-' + dg.slice(6); }
     d.updated = Date.now();
     if (!prSave(d)) { msg.textContent = 'Couldn’t save. Your browser may be blocking storage for this site.'; return; }
-    inputs.postal.value = d.postal || ''; inputs.phone.value = d.phone || '';
     Object.assign(p, d); prRenderButton();
     nameEl.textContent = [d.preferred || d.first, d.last].filter(Boolean).join(' ') || 'Add your details';
     hl.lastChild.textContent = d.email || 'Your initials show on the profile button at the top.';
@@ -5566,6 +5552,7 @@ function renderTabBar() {
     if (cfg.hidden || cfg.inHeader || (PF_PAGES.includes(key) && key !== 'portfolio')) return;
     const on = key === activeTab || (key === 'portfolio' && PF_PAGES.includes(activeTab));
     const btn = el('button', { className: 'tab-btn' + (on ? ' active' : '') });
+    btn.dataset.tab = key;
     const ic = svgIcon(ICONS[cfg.icon]);
     if (cfg.color) ic.style.color = cfg.color; // coloured tab icon
     btn.appendChild(ic);
@@ -5831,6 +5818,8 @@ document.addEventListener('click', e => {
     .dock-sheet .ds-done { margin-top: 12px; width: 100%; border: 0; border-radius: 999px; padding: 12px; background: var(--mint); color: #fff; font: 700 14px 'Manrope', sans-serif; cursor: pointer; }
     :root[data-theme="dark"] .dock-sheet .ds-done { color: #14161D; }
   }
+  /* Dec 14 (Jayden): phones navigate with the dock; the top row keeps only Home's sub-tabs and shows only on Home pages */
+  @media (max-width: 700px) { #tabBar .tab-btn[data-tab="news"], #tabBar .tab-btn[data-tab="portfolio"], #tabBar.dock-away { display: none; } }
   @media (max-width: 700px) and (prefers-reduced-motion: reduce) { .dock-bubble, .dock-btn svg, .dock-sheet { transition: none; } }
 </style>
 <nav class="dock" id="dock" aria-label="Main">
@@ -5874,7 +5863,7 @@ document.addEventListener('click', e => {
     btns.forEach(b => { const on = b.dataset.dock === k; b.classList.toggle('on', on); on ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'); });
     place(idx(k), animate ? from : null);
   }
-  function sync() { if (!sheet.classList.contains('open')) mark(dockFor(activeTab), true); }
+  function sync() { document.getElementById('tabBar').classList.toggle('dock-away', dockFor(activeTab) !== 'home'); if (!sheet.classList.contains('open')) mark(dockFor(activeTab), true); }
   const _rtb = renderTabBar; renderTabBar = function () { _rtb.apply(this, arguments); sync(); };
   function themeSeg() { const d = document.documentElement.dataset.theme === 'dark'; document.querySelectorAll('#dsTheme button').forEach(b => b.classList.toggle('on', (b.dataset.t === 'dark') === d)); }
   function openSheet() { themeSeg(); mark('settings', true); sheet.classList.add('open'); scrim.classList.add('open'); sheet.setAttribute('aria-hidden', 'false'); }
