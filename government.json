@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 14, 2026, 3:24 PM ET",
+  "generated_at": "Dec 14, 2026, 3:58 PM ET",
   "date_key": "2026-12-14",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "EXCLUSIVE: W5 airport corruption investigation prompts national task force",
+      "url": "https://www.cp24.com/news/canada/2026/12/14/exclusive-w5-airport-corruption-investigation-prompts-national-task-force/",
+      "image": "https://www.cp24.com/resizer/v2/OXNDIENMQZHZPL7OCNG4YL2GYA.png?auth=cc8f48c3c03cb029b4155695424314e6cac15b68aac2ac3bb9c8aabd5eb24a35&smart=true&width=1920&height=1080",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Infrastructure",
+      "time": "Dec 14",
+      "date": "2026-12-14T20:34:51.000Z",
+      "group": "sector"
+    },
     {
       "title": "Government of Canada announces more than $142 million to grow Canada’s food processing sector",
       "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-announces-more-than-142-million-to-grow-canadas-food-processing-sector.html",
@@ -13,18 +25,6 @@
       "sector": "General",
       "time": "Dec 14",
       "date": "2026-12-14T19:37:49.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "EXCLUSIVE: W5 airport corruption investigation prompts national task force",
-      "url": "https://www.cp24.com/news/canada/2026/12/14/exclusive-w5-airport-corruption-investigation-prompts-national-task-force/",
-      "image": "https://www.cp24.com/resizer/v2/OXNDIENMQZHZPL7OCNG4YL2GYA.png?auth=cc8f48c3c03cb029b4155695424314e6cac15b68aac2ac3bb9c8aabd5eb24a35&smart=true&width=1920&height=1080",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Infrastructure",
-      "time": "Dec 14",
-      "date": "2026-12-14T16:34:51.000Z",
       "group": "sector"
     },
     {
@@ -144,7 +144,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 14",
-      "date": "2026-12-14T20:24:22.271Z",
+      "date": "2026-12-14T20:58:25.608Z",
       "group": "policy"
     },
     {
@@ -172,6 +172,18 @@
       "group": "policy"
     },
     {
+      "title": "Changes to the Receiver General morning auctions and Government of Canada securities auctions",
+      "url": "https://www.bankofcanada.ca/2026/12/changes-receiver-general-morning-auctions-government-canada-securities-auctions/",
+      "image": "",
+      "source": "Bank of Canada",
+      "badge": "BoC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 14",
+      "date": "2026-12-14T15:30:13.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say",
       "url": "https://www.cbc.ca/news/business/cpi-inflation-november-9.7460429?cmp=rss",
       "image": "https://i.cbc.ca/ais/f52f466e-c26f-43c9-9088-8b3573620b1f,1797256840911/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B",
@@ -193,18 +205,6 @@
       "sector": "Fiscal",
       "time": "Dec 13",
       "date": "2026-12-13T21:33:18.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "CIMPA seeking comments on Best Practices for Haircuts in Non-Centrally Cleared Repurchase Transactions",
-      "url": "https://www.bankofcanada.ca/2026/12/cimpa-seeking-comments-best-practices-haircuts-non-centrally-cleared-repurchase-transactions/",
-      "image": "",
-      "source": "Bank of Canada",
-      "badge": "BoC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 10",
-      "date": "2026-12-10T14:00:36.000Z",
       "group": "policy"
     }
   ],
@@ -249,11 +249,6 @@
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 2
@@ -269,14 +264,19 @@
       "kept": 0
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 0,
-      "kept": 0
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
     },
     {
       "source": "ISED",
       "fetched": 20,
       "kept": 4
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 0,
+      "kept": 0
     },
     {
       "source": "CP24",
