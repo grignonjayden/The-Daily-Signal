@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 14, 2026, 5:44 AM ET",
+  "generated_at": "Dec 14, 2026, 5:48 AM ET",
   "date_key": "2026-12-14",
-  "updated_ts": 1797245091471,
+  "updated_ts": 1797245292432,
   "articles": [
     {
       "title": "‘A great Canadian’: Carney and former prime ministers reflect on Paul Martin’s legacy",
@@ -21,7 +21,7 @@
       "snippet": "Prime Minister Mark Carney arrived in Miami on Sunday for the G20 summit hosted by U.S. President Donald Trump, with Carney pledging to push for international co-operation on security and regulation for artificial…",
       "image": "https://www.ctvnews.ca/resizer/v2/WCFEADJCOJEH3D7C7FJWO3DE4M.JPG?auth=7a62658e07b5b076887e4147348e849e9c66979e42fefe00cbf6d21e442ac15f&smart=true&width=4686&height=3081",
       "time": "Dec 13, 11:34 PM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "ca",
       "canus": true,
       "ts": 1797222862000
@@ -179,7 +179,7 @@
       "snippet": "Prime Minister Mark Carney arrived in Miami on Sunday for the G20 summit hosted by U.S. President Donald Trump, with Carney pledging to push for international co-operation on security and regulation for artificial…",
       "image": "https://www.ctvnews.ca/resizer/v2/WCFEADJCOJEH3D7C7FJWO3DE4M.JPG?auth=7a62658e07b5b076887e4147348e849e9c66979e42fefe00cbf6d21e442ac15f&smart=true&width=4686&height=3081",
       "time": "Dec 13, 11:34 PM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "ca",
       "canus": true,
       "ts": 1797222862000
@@ -319,6 +319,18 @@
   ],
   "articles_us": [
     {
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "snippet": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108554923-1795068346389-gettyimages-2305268004-AFP_D7XJ9WY.jpeg?v=1796782377&w=1920&h=1080",
+      "time": "Dec 12, 3:28 PM",
+      "coverage": 8,
+      "region": "us",
+      "affects": "Trade rules decide what Canadian exporters can sell in the U.S., our biggest customer.",
+      "ts": 1797107294000
+    },
+    {
       "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
@@ -340,18 +352,6 @@
       "region": "world",
       "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
       "ts": 1797240565000
-    },
-    {
-      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-      "snippet": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108554923-1795068346389-gettyimages-2305268004-AFP_D7XJ9WY.jpeg?v=1796782377&w=1920&h=1080",
-      "time": "Dec 12, 3:28 PM",
-      "coverage": 7,
-      "region": "us",
-      "affects": "Trade rules decide what Canadian exporters can sell in the U.S., our biggest customer.",
-      "ts": 1797107294000
     },
     {
       "title": "Strong earthquake in northwest China kills at least 37",
@@ -401,6 +401,18 @@
       "ts": 1797241701000
     },
     {
+      "title": "The Dollar Is Confounding Bears as Higher Rates Fuel Demand",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-14/the-dollar-is-confounding-bears-as-higher-rates-fuel-demand",
+      "snippet": "Greenback has racked up its longest winning streak in two years.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 14, 5:45 AM",
+      "region": "us",
+      "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
+      "ts": 1797245134000
+    },
+    {
       "title": "Stock futures rise following a losing week for traders: Live updates",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
@@ -444,18 +456,6 @@
       "region": "us",
       "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "ts": 1797242640000
-    },
-    {
-      "title": "India November Trade Deficit Hits Record High, Imports Surge",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-november-trade-deficit-hits-record-high-as-imports-surge",
-      "snippet": "India’s trade deficit hit a record high in November driven by imports of oil, precious metals and electronic goods while exports growth slowed.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 14, 5:03 AM",
-      "region": "world",
-      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
-      "ts": 1797242585000
     },
     {
       "title": "U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
