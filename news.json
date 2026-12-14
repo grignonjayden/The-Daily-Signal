@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 14, 2026, 9:12 AM ET",
+  "generated_at": "Dec 14, 2026, 9:16 AM ET",
   "date_key": "2026-12-14",
-  "updated_ts": 1797257560884,
+  "updated_ts": 1797257761333,
   "articles": [
     {
       "title": "How Carney and former prime ministers are remembering Paul Martin",
@@ -504,6 +504,7 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
@@ -591,6 +592,24 @@
     }
   ],
   "ticker": [
+    {
+      "time": "9:14 AM",
+      "title": "CNBC — Stock futures rise following a losing week for traders: Live updates",
+      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+      "ts": 1797257675000,
+      "region": "us",
+      "snippet": "The 30-stock Dow dropped 3.5% last week, clocking its second straight weekly decline. The S&P 500 also posted back-to-back weekly losses, sliding 3.2%.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556533-1795189630976-gettyimages-2306070268-mms16298_cwclsmid.jpeg?v=1795189734&w=1920&h=1080"
+    },
+    {
+      "time": "9:09 AM",
+      "title": "Globe and Mail — China vows to safeguard interests over new U.S. quantum, chip export controls",
+      "url": "https://www.theglobeandmail.com/business/article-china-us-quantum-chip-export-controls/",
+      "ts": 1797257356000,
+      "region": "us",
+      "snippet": "U.S. recently announced worldwide export licensing requirement on certain critical quantum and semiconductor commodities",
+      "image": "https://www.theglobeandmail.com/resizer/v2/CBBKM7O7F5HLBEJ3MP64B2LMDI.JPG?auth=18d747acc2aba1e23ea4e87f6682355b34b2f5f968fb29ad6257038f228b4bbd&smart=true&width=6960&height=4640"
+    },
     {
       "time": "9:06 AM",
       "title": "WSJ Markets — U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
@@ -682,24 +701,6 @@
       "region": "ca",
       "snippet": "Canada’s annual inflation rate was 2.4 per cent in November, Statistics Canada says. Here’s what happened in the provinces",
       "image": "https://www.bnnbloomberg.ca/resizer/v2/KTU4KW2LXJ4CCHUWV2HO4KSBZI.jpg?auth=26ce447bb70703c06637b2b34bb5f8e3f078c4057c0b287efa2c3a8abcc22467&smart=true&width=1400&height=719"
-    },
-    {
-      "time": "8:51 AM",
-      "title": "CNBC — Stock futures rise following a losing week for traders: Live updates",
-      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-      "ts": 1797256291000,
-      "region": "us",
-      "snippet": "The 30-stock Dow dropped 3.5% last week, clocking its second straight weekly decline. The S&P 500 also posted back-to-back weekly losses, sliding 3.2%.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556533-1795189630976-gettyimages-2306070268-mms16298_cwclsmid.jpeg?v=1795189734&w=1920&h=1080"
-    },
-    {
-      "time": "8:50 AM",
-      "title": "CP24 — Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-      "url": "https://www.cp24.com/news/world/2026/12/14/strong-earthquake-in-northwest-china-kills-at-least-62-as-rescuers-search-in-freezing-temperatures/",
-      "ts": 1797256208000,
-      "region": "world",
-      "snippet": "A strong earthquake struck a rural area of northwestern China early Monday, toppling houses made of stone, killing at least 62 people and injuring more than 120 as authorities rescued dozens in freezing temperatures.",
-      "image": "https://www.cp24.com/resizer/v2/NQ47Y2FH2BD4NIAYYOAZDPDNRA.jpg?auth=de8126f3c0c3a35f716f54cdb6d4ef699c2f98ef5c50708e2361b66f010e9521&smart=true&width=4096&height=2731"
     }
   ]
 }
