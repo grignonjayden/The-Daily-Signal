@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 14, 2026, 6:05 PM ET",
+  "generated_at": "Dec 14, 2026, 6:40 PM ET",
   "date_key": "2026-12-14",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -120,7 +120,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 14",
-      "date": "2026-12-14T23:05:59.619Z",
+      "date": "2026-12-14T23:40:17.298Z",
       "group": "policy"
     },
     {
@@ -136,15 +136,15 @@
       "group": "policy"
     },
     {
-      "title": "How Paul Martin's bruising 1995 budget changed Canada's economic fortunes",
-      "url": "https://www.cp24.com/news/canada/2026/12/14/how-paul-martins-bruising-1995-budget-changed-canadas-economic-fortunes/",
-      "image": "https://www.cp24.com/resizer/v2/P6FQU5L45J26SPZVUOPKWLG4XM.jpg?auth=75dbe96eeaf11bf360f3e9c5baf7c0ef257b073d3c19df1f229ba9aedad8731d&smart=true&width=1400&height=926",
+      "title": "AMO calls for $53M annually from 2027 provincial budget, which opens up millions in federal funds",
+      "url": "https://www.cp24.com/politics/queens-park/2026/12/14/amo-calls-for-53m-annually-from-2027-provincial-budget-which-opens-up-millions-in-federal-funds/",
+      "image": "https://www.cp24.com/resizer/v2/OJ2VZAZ5XZHCAIVYOFM7KKQIWM.jpg?auth=2f9227f51916b8342d40704025b50b0f9ce1a2ffeb98cc2ab9847fc535ecde47&smart=true&width=1400&height=806",
       "source": "CP24",
       "badge": "CP24",
       "analysis": false,
       "sector": "Fiscal",
       "time": "Dec 14",
-      "date": "2026-12-14T22:34:30.000Z",
+      "date": "2026-12-14T22:41:34.000Z",
       "group": "policy"
     },
     {
@@ -225,6 +225,11 @@
       "kept": 3
     },
     {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 2
+    },
+    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
@@ -233,11 +238,6 @@
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
     },
     {
       "source": "Canada Media Fund",
@@ -250,14 +250,14 @@
       "kept": 4
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 2
-    },
-    {
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
     }
   ]
 }
