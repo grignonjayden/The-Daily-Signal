@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 14, 2026, 2:16 PM ET",
+  "generated_at": "Dec 14, 2026, 2:50 PM ET",
   "date_key": "2026-12-14",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Government of Canada announces more than $142 million to grow Canada’s food processing sector",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-announces-more-than-142-million-to-grow-canadas-food-processing-sector.html",
+      "image": "",
+      "source": "ISED",
+      "badge": "ISED",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 14",
+      "date": "2026-12-14T19:37:49.000Z",
+      "group": "sector"
+    },
     {
       "title": "EXCLUSIVE: W5 airport corruption investigation prompts national task force",
       "url": "https://www.cp24.com/news/canada/2026/12/14/exclusive-w5-airport-corruption-investigation-prompts-national-task-force/",
@@ -132,7 +144,19 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 14",
-      "date": "2026-12-14T19:16:26.857Z",
+      "date": "2026-12-14T19:50:24.439Z",
+      "group": "policy"
+    },
+    {
+      "title": "How Paul Martin's bruising 1995 budget changed Canada's economic fortunes",
+      "url": "https://www.cp24.com/news/canada/2026/12/14/how-paul-martins-bruising-1995-budget-changed-canadas-economic-fortunes/",
+      "image": "https://www.cp24.com/resizer/v2/P6FQU5L45J26SPZVUOPKWLG4XM.jpg?auth=75dbe96eeaf11bf360f3e9c5baf7c0ef257b073d3c19df1f229ba9aedad8731d&smart=true&width=1400&height=926",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Fiscal",
+      "time": "Dec 14",
+      "date": "2026-12-14T19:46:23.000Z",
       "group": "policy"
     },
     {
@@ -182,18 +206,6 @@
       "time": "Dec 10",
       "date": "2026-12-10T14:00:36.000Z",
       "group": "policy"
-    },
-    {
-      "title": "Bank of Canada launches the 2027 Fellowship Program",
-      "url": "https://www.bankofcanada.ca/research/engaging-with-the-research-community/fellowship-program/",
-      "image": "",
-      "source": "Bank of Canada",
-      "badge": "BoC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 10",
-      "date": "2026-12-10T10:00:37.000Z",
-      "group": "policy"
     }
   ],
   "sources": [
@@ -232,19 +244,9 @@
   ],
   "feed_status": [
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
       "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
-    },
-    {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 2
     },
     {
       "source": "CDEV",
@@ -252,14 +254,19 @@
       "kept": 0
     },
     {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 2
+    },
+    {
       "source": "C.D. Howe Institute",
       "fetched": 0,
       "kept": 0
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 0,
-      "kept": 0
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
     },
     {
       "source": "ISED",
@@ -267,9 +274,14 @@
       "kept": 4
     },
     {
+      "source": "Canada Media Fund",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "source": "CP24",
       "fetched": 200,
-      "kept": 3
+      "kept": 4
     }
   ]
 }
