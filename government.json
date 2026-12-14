@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 14, 2026, 1:08 PM ET",
+  "generated_at": "Dec 14, 2026, 1:42 PM ET",
   "date_key": "2026-12-14",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -16,15 +16,15 @@
       "group": "sector"
     },
     {
-      "title": "Carney to stay at Trump’s golf club as pressure for deal intensifies. Live G20 updates.",
-      "url": "https://www.cp24.com/news/world/2026/12/14/carney-to-stay-at-trumps-golf-club-as-pressure-for-deal-intensifies-live-g20-updates/",
-      "image": "https://www.cp24.com/resizer/v2/IFHT2QJA6VFT5GOH2MP5OFYOY4.jpg?auth=df45772338b4b2314d38d8ee623c02b348b7f3b72330e88e5afc329525dadf4d&smart=true&width=1920&height=1080",
+      "title": "‘Let our voice be heard’: Ottawa vigil mourns Chinese chef killed in NYC subway attack",
+      "url": "https://www.cp24.com/news/canada/2026/12/13/let-our-voice-be-heard-ottawa-vigil-mourns-chinese-chef-killed-in-nyc-subway-attack/",
+      "image": "https://www.cp24.com/resizer/v2/FTE6OYKJGRFRFJSPSFWQU2EO24.jpg?auth=6c7021f4939a9f41b75670c404aa7f9fdacb8821cc84394026db98dfff660c5b&smart=true&width=2097&height=1206",
       "source": "CP24",
       "badge": "CP24",
       "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 14",
-      "date": "2026-12-14T15:41:01.000Z",
+      "sector": "Housing",
+      "time": "Dec 13",
+      "date": "2026-12-14T04:15:05.000Z",
       "group": "sector"
     },
     {
@@ -132,7 +132,19 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 14",
-      "date": "2026-12-14T18:08:19.721Z",
+      "date": "2026-12-14T18:42:18.224Z",
+      "group": "policy"
+    },
+    {
+      "title": "Bank of Canada seen holding key rate after inflation tumbles in November",
+      "url": "https://www.cp24.com/news/money/2026/12/14/inflation-falls-sharply-to-24-in-november-thanks-to-lower-gas-prices/",
+      "image": "https://www.cp24.com/resizer/v2/RVYYPNWPG4M2VSHCXVRYNGFJZE.jpg?auth=c35cb105a7b8e0e3530f532e62584fdad4e84a46bf438314652b39540cb58393&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 14",
+      "date": "2026-12-14T18:32:36.000Z",
       "group": "policy"
     },
     {
@@ -182,18 +194,6 @@
       "time": "Dec 10",
       "date": "2026-12-10T10:00:37.000Z",
       "group": "policy"
-    },
-    {
-      "title": "Parliamentary Secretary Noormohamed highlights Government of Canada investments from Budget 2026: Masters of our destiny to support a healthy and secure future",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/parliamentary-secretary-noormohamed-highlights-government-of-canada-investments-from-budget-2026-masters-of-our-destiny-to-support-a-healthy-and-se.html",
-      "image": "",
-      "source": "ISED",
-      "badge": "ISED",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Dec 4",
-      "date": "2026-12-04T18:15:17.000Z",
-      "group": "policy"
     }
   ],
   "sources": [
@@ -237,12 +237,22 @@
       "kept": 3
     },
     {
+      "source": "CDEV",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
     },
     {
-      "source": "CDEV",
+      "source": "C.D. Howe Institute",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "source": "Canada Media Fund",
       "fetched": 0,
       "kept": 0
     },
@@ -252,24 +262,14 @@
       "kept": 2
     },
     {
-      "source": "C.D. Howe Institute",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "source": "ISED",
       "fetched": 20,
       "kept": 4
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "source": "CP24",
       "fetched": 200,
-      "kept": 2
+      "kept": 3
     }
   ]
 }
