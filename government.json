@@ -1,11 +1,11 @@
 {
-  "generated_at": "Dec 14, 2026, 12:00 PM ET",
+  "generated_at": "Dec 14, 2026, 12:34 PM ET",
   "date_key": "2026-12-14",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
     {
-      "title": "EXCLUSIVE: W5 investigation triggers government bag-tag task force",
-      "url": "https://www.cp24.com/news/canada/2026/12/14/exclusive-w5-investigation-triggers-government-bag-tag-task-force/",
+      "title": "EXCLUSIVE: W5 airport corruption investigation prompts national task force",
+      "url": "https://www.cp24.com/news/canada/2026/12/14/exclusive-w5-airport-corruption-investigation-prompts-national-task-force/",
       "image": "https://www.cp24.com/resizer/v2/OXNDIENMQZHZPL7OCNG4YL2GYA.png?auth=cc8f48c3c03cb029b4155695424314e6cac15b68aac2ac3bb9c8aabd5eb24a35&smart=true&width=1920&height=1080",
       "source": "CP24",
       "badge": "CP24",
@@ -132,7 +132,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 14",
-      "date": "2026-12-14T17:00:32.388Z",
+      "date": "2026-12-14T17:34:25.860Z",
       "group": "policy"
     },
     {
@@ -232,19 +232,9 @@
   ],
   "feed_status": [
     {
-      "source": "CDEV",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
-    },
-    {
-      "source": "C.D. Howe Institute",
-      "fetched": 0,
-      "kept": 0
     },
     {
       "source": "CBC News",
@@ -252,12 +242,17 @@
       "kept": 4
     },
     {
+      "source": "CDEV",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 2
     },
     {
-      "source": "Canada Media Fund",
+      "source": "C.D. Howe Institute",
       "fetched": 0,
       "kept": 0
     },
@@ -270,6 +265,11 @@
       "source": "CP24",
       "fetched": 200,
       "kept": 2
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 0,
+      "kept": 0
     }
   ]
 }
