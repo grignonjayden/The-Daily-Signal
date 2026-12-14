@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 14, 2026, 11:26 AM ET",
+  "generated_at": "Dec 14, 2026, 12:00 PM ET",
   "date_key": "2026-12-14",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "EXCLUSIVE: W5 investigation triggers government bag-tag task force",
+      "url": "https://www.cp24.com/news/canada/2026/12/14/exclusive-w5-investigation-triggers-government-bag-tag-task-force/",
+      "image": "https://www.cp24.com/resizer/v2/OXNDIENMQZHZPL7OCNG4YL2GYA.png?auth=cc8f48c3c03cb029b4155695424314e6cac15b68aac2ac3bb9c8aabd5eb24a35&smart=true&width=1920&height=1080",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Infrastructure",
+      "time": "Dec 14",
+      "date": "2026-12-14T16:34:51.000Z",
+      "group": "sector"
+    },
     {
       "title": "Carney to stay at Trump’s golf club during international summit as pressure for a deal intensifies. Live G20 updates.",
       "url": "https://www.cp24.com/news/world/2026/12/14/carney-to-stay-at-trumps-golf-club-during-international-summit-as-pressure-for-a-deal-intensifies-live-g20-updates/",
@@ -13,18 +25,6 @@
       "sector": "Trade",
       "time": "Dec 14",
       "date": "2026-12-14T15:41:01.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "‘Let our voice be heard’: Ottawa vigil mourns Chinese chef killed in NYC subway attack",
-      "url": "https://www.cp24.com/news/canada/2026/12/13/let-our-voice-be-heard-ottawa-vigil-mourns-chinese-chef-killed-in-nyc-subway-attack/",
-      "image": "https://www.cp24.com/resizer/v2/FTE6OYKJGRFRFJSPSFWQU2EO24.jpg?auth=6c7021f4939a9f41b75670c404aa7f9fdacb8821cc84394026db98dfff660c5b&smart=true&width=2097&height=1206",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Housing",
-      "time": "Dec 13",
-      "date": "2026-12-14T04:15:05.000Z",
       "group": "sector"
     },
     {
@@ -132,7 +132,19 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 14",
-      "date": "2026-12-14T16:26:26.767Z",
+      "date": "2026-12-14T17:00:32.388Z",
+      "group": "policy"
+    },
+    {
+      "title": "Cooling inflation gives Bank of Canada clear signal to pause rate hikes in 2027, economists say",
+      "url": "https://www.cbc.ca/news/business/cpi-inflation-november-9.7460429?cmp=rss",
+      "image": "https://i.cbc.ca/ais/f52f466e-c26f-43c9-9088-8b3573620b1f,1797256840911/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 14",
+      "date": "2026-12-14T13:36:22.000Z",
       "group": "policy"
     },
     {
@@ -169,18 +181,6 @@
       "sector": "Monetary",
       "time": "Dec 10",
       "date": "2026-12-10T10:00:37.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
-      "url": "https://www.cbc.ca/news/business/bank-of-canada-rates-2027-9.7455121?cmp=rss",
-      "image": "https://i.cbc.ca/ais/4c6c75e7-70d8-4806-9122-eb8c3e1db91a,1796858194766/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5333%2C2999%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 10",
-      "date": "2026-12-10T09:00:00.000Z",
       "group": "policy"
     },
     {
@@ -232,24 +232,14 @@
   ],
   "feed_status": [
     {
-      "source": "Bank of Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
       "source": "CDEV",
       "fetched": 0,
       "kept": 0
     },
     {
-      "source": "Finance Canada",
+      "source": "Bank of Canada",
       "fetched": 20,
-      "kept": 2
+      "kept": 3
     },
     {
       "source": "C.D. Howe Institute",
@@ -257,8 +247,13 @@
       "kept": 0
     },
     {
-      "source": "CP24",
-      "fetched": 200,
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
+    },
+    {
+      "source": "Finance Canada",
+      "fetched": 20,
       "kept": 2
     },
     {
@@ -270,6 +265,11 @@
       "source": "ISED",
       "fetched": 20,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
     }
   ]
 }
