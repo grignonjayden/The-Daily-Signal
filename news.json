@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 13, 2026, 10:20 PM ET",
+  "generated_at": "Dec 13, 2026, 10:23 PM ET",
   "date_key": "2026-12-13",
-  "updated_ts": 1797218436362,
+  "updated_ts": 1797218637395,
   "articles": [
     {
       "title": "‘A great Canadian’: Carney and former prime ministers reflect on Paul Martin’s legacy",
@@ -49,17 +49,6 @@
       "ts": 1797208577000
     },
     {
-      "title": "Woman dies after being struck by vehicle in North York",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/13/woman-seriously-injured-after-being-struck-by-vehicle-in-north-york/",
-      "snippet": "A woman has died after being struck by a vehicle in North York. Police say the incident occurred around 5:20 p.m. Sunday in the area of Forest Manor Road and Parkway Forest Drive. The woman was taken to a hospital…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/08/28/Toronto-police-cruiser-2-CITY-Matt-Wilkins.jpg",
-      "time": "Dec 13, 6:23 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797204221000
-    },
-    {
       "title": "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87",
       "source": "CP24",
       "url": "https://www.cp24.com/news/entertainment/2026/12/13/lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87/",
@@ -93,6 +82,17 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797206457000
+    },
+    {
+      "title": "Woman dies after being struck by vehicle in North York",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/13/woman-seriously-injured-after-being-struck-by-vehicle-in-north-york/",
+      "snippet": "A woman has died after being struck by a vehicle in North York. Police say the incident occurred around 5:20 p.m. Sunday in the area of Forest Manor Road and Parkway Forest Drive. The woman was taken to a hospital…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/08/28/Toronto-police-cruiser-2-CITY-Matt-Wilkins.jpg",
+      "time": "Dec 13, 6:23 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797204221000
     },
     {
       "title": "Flood warning issued for Toronto with up to 50 mm of rain on Monday",
@@ -208,17 +208,6 @@
       "ts": 1797208577000
     },
     {
-      "title": "Woman dies after being struck by vehicle in North York",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/13/woman-seriously-injured-after-being-struck-by-vehicle-in-north-york/",
-      "snippet": "A woman has died after being struck by a vehicle in North York. Police say the incident occurred around 5:20 p.m. Sunday in the area of Forest Manor Road and Parkway Forest Drive. The woman was taken to a hospital…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/08/28/Toronto-police-cruiser-2-CITY-Matt-Wilkins.jpg",
-      "time": "Dec 13, 6:23 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797204221000
-    },
-    {
       "title": "Canadian cross-country skier Cyr wins gold, Grondin takes silver in snowboard cross",
       "source": "CP24",
       "url": "https://www.cp24.com/news/sports/2026/12/13/canadian-cross-country-skier-cyr-wins-gold-grondin-takes-silver-in-snowboard-cross/",
@@ -251,6 +240,17 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797206457000
+    },
+    {
+      "title": "Woman dies after being struck by vehicle in North York",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/13/woman-seriously-injured-after-being-struck-by-vehicle-in-north-york/",
+      "snippet": "A woman has died after being struck by a vehicle in North York. Police say the incident occurred around 5:20 p.m. Sunday in the area of Forest Manor Road and Parkway Forest Drive. The woman was taken to a hospital…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/08/28/Toronto-police-cruiser-2-CITY-Matt-Wilkins.jpg",
+      "time": "Dec 13, 6:23 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797204221000
     },
     {
       "title": "Lee Majors, star of The Six Million Dollar Man, has died at age 87",
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -584,6 +584,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "10:17 PM",
+      "title": "CNBC — India's largest airline cancels hundreds of flights amid global Microsoft outage",
+      "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+      "ts": 1797218255000,
+      "region": "us",
+      "snippet": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
+      "image": "https://image.cnbcfm.com/api/v1/image/100802479-107788047.jpg?v=1532564676&w=1920&h=1080"
+    },
     {
       "time": "10:13 PM",
       "title": "CNBC — Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
@@ -682,15 +691,6 @@
       "region": "us",
       "snippet": "The 30-stock Dow dropped 3.5% last week, clocking its second straight weekly decline. The S&P 500 also posted back-to-back weekly losses, sliding 3.2%.",
       "image": "https://image.cnbcfm.com/api/v1/image/108556533-1795189630976-gettyimages-2306070268-mms16298_cwclsmid.jpeg?v=1795189734&w=1920&h=1080"
-    },
-    {
-      "time": "9:37 PM",
-      "title": "CP24 — Burnham rules out ‘Netflix tax’ to fund BBC",
-      "url": "https://www.cp24.com/news/entertainment/2026/12/13/burnham-rules-out-netflix-tax-to-fund-bbc/",
-      "ts": 1797215854000,
-      "region": "world",
-      "snippet": "British Prime Minister Andy Burnham said Sunday he would not impose a so-called “Netflix tax” on those using streaming services to help fund the BBC.",
-      "image": "https://www.cp24.com/resizer/v2/RTY6GVNM6RTXZ4CPFCCHNWOBVU.jpg?auth=a33d3193e41b753ccc17e7de1635e3fc8ce9bc4de7a16342e98200ba8b1e4503&smart=true&width=1400&height=933"
     }
   ]
 }
