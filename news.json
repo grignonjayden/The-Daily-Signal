@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 14, 2026, 12:34 PM ET",
+  "generated_at": "Dec 14, 2026, 12:37 PM ET",
   "date_key": "2026-12-14",
-  "updated_ts": 1797269648464,
+  "updated_ts": 1797269870267,
   "articles": [
     {
       "title": "Carney to stay at Trump’s golf club during international summit as pressure for a deal intensifies. Live G20 updates.",
@@ -497,8 +497,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
@@ -596,13 +596,22 @@
       "image": "https://www.cp24.com/resizer/v2/IKKTBUY2NJFILOOAK76J5ZTXCU.jpg?auth=443321a8a1d808e32d1556d8a0f3c44ae0b4ed3b019c02c907fa80e2381d7eeb&smart=true&width=8271&height=5514"
     },
     {
-      "time": "12:33 PM",
+      "time": "12:35 PM",
       "title": "CNBC — Nasdaq wavers as Wall Street tries to recover from last week’s rout: Live updates",
       "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-      "ts": 1797269597000,
+      "ts": 1797269743000,
       "region": "us",
       "snippet": "The 30-stock Dow dropped 3.5% last week, clocking its second straight weekly decline. The S&P 500 also posted back-to-back weekly losses, sliding 3.2%.",
       "image": "https://image.cnbcfm.com/api/v1/image/108556533-1795189630976-gettyimages-2306070268-mms16298_cwclsmid.jpeg?v=1795189734&w=1920&h=1080"
+    },
+    {
+      "time": "12:35 PM",
+      "title": "CNBC — Stocks making the biggest moves midday: Stellantis, Skydance, Oracle, Chipotle & more",
+      "url": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
+      "ts": 1797269734000,
+      "region": "us",
+      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556046-1795127838779-gettyimages-2305372363-AFP_D8394NE.jpeg?v=1795128005&w=1920&h=1080"
     },
     {
       "time": "12:32 PM",
@@ -621,6 +630,15 @@
       "region": "us",
       "snippet": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
       "image": "https://image.cnbcfm.com/api/v1/image/108570204-1797262110018-gettyimages-1233378761-DET038.jpeg?v=1797267384&w=1920&h=1080"
+    },
+    {
+      "time": "12:32 PM",
+      "title": "Globe and Mail — Ontario open to using notwithstanding clause in supervised drug-use sites case",
+      "url": "https://www.theglobeandmail.com/canada/article-ontario-notwithstanding-clause-supervised-drug-use-sites/",
+      "ts": 1797269539000,
+      "region": "ca",
+      "snippet": "Health Minister says province examining all options to maintain ban on sites within 200 metres of schools and daycares after court ruling",
+      "image": "https://www.theglobeandmail.com/resizer/v2/7FRFKX32UFCMFCI7PMTKPHXAXA.JPG?auth=823721fc75ac41f98dcc53b743b415c9aec72260237a322e378c74a798fb799a&smart=true&width=6000&height=4000"
     },
     {
       "time": "12:31 PM",
@@ -650,13 +668,14 @@
       "image": "https://www.cp24.com/resizer/v2/4SXPZRQD7AU3SMFTOCRYAMLDCQ.jpg?auth=9f27dbec2bc863a059bcefbb63bd3260766f44e15969323db7bf555bf6c81d00&smart=true&width=1400&height=933"
     },
     {
-      "time": "12:26 PM",
-      "title": "CNBC — Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
-      "url": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
-      "ts": 1797269202000,
+      "time": "12:24 PM",
+      "title": "Bloomberg — Wall Street Regulator Warns Broker-Dealers of Microcap IPO",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-regulator-warns-broker-dealers-of-microcap-ipo",
+      "ts": 1797269055000,
       "region": "us",
-      "snippet": "Follow along as CNBC highlights the biggest stock moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556046-1795127838779-gettyimages-2305372363-AFP_D8394NE.jpeg?v=1795128005&w=1920&h=1080"
+      "snippet": "Broker-dealers that help small foreign companies debut on US stock exchanges need to ensure proper supervision, beef up due diligence, and tighten anti-money laundering controls, the industry’s self-regulator said in…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "12:24 PM",
@@ -675,24 +694,6 @@
       "region": "us",
       "snippet": "Find insight on gold’s selloff, Whitehaven Coal’s mine-stake acquisition and more in the latest Market Talks covering Basic Materials.",
       "image": "https://images.wsj.net/im-82129954"
-    },
-    {
-      "time": "12:23 PM",
-      "title": "WSJ Markets — Tech, Media & Telecom Roundup: Market Talk",
-      "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8b2bfeee?mod=rss_markets_main",
-      "ts": 1797268980000,
-      "region": "us",
-      "snippet": "Find insight on Enghouse Systems, Anthropic and more in the latest Market Talks covering Technology, Media and Telecom.",
-      "image": "https://images.wsj.net/im-84254232"
-    },
-    {
-      "time": "12:23 PM",
-      "title": "WSJ Markets — Energy & Utilities Roundup: Market Talk",
-      "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-a2e5f7cf?mod=rss_markets_main",
-      "ts": 1797268980000,
-      "region": "us",
-      "snippet": "Find insight on Serica Energy, BP, Bangchak Corp. and more in the latest Market Talks covering Energy and Utilities.",
-      "image": "https://images.wsj.net/im-11194813"
     }
   ]
 }
