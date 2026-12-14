@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 14, 2026, 3:04 AM ET",
+  "generated_at": "Dec 14, 2026, 3:08 AM ET",
   "date_key": "2026-12-14",
-  "updated_ts": 1797235487413,
+  "updated_ts": 1797235691799,
   "articles": [
     {
       "title": "‘A great Canadian’: Carney and former prime ministers reflect on Paul Martin’s legacy",
@@ -39,17 +39,6 @@
       "ts": 1797222862000
     },
     {
-      "title": "Toronto receives flood notice, could get up to 50 millimetres of rain",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/canada/toronto/article-toronto-gets-flood-notice-could-get-up-to-50-millimetres-of-rain/",
-      "snippet": "Conservation authority says rain is forecast to begin Monday night",
-      "image": "https://www.theglobeandmail.com/resizer/v2/OLRWZCINFNGXXCDXMZTYLPU7NI.jpg?auth=c9fd2d92476f871b0fbbb5d8ffbd9d5a40ec9cb28bf423d9f51131e170bffa80&smart=true&width=3367&height=2290",
-      "time": "Dec 13, 11:46 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797223613000
-    },
-    {
       "title": "Meta’s Instagram, Facebook and WhatsApp hit by widespread outage",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/metas-instagram-facebook-and-whatsapp-hit-by-widespread-outage-5084505",
@@ -71,6 +60,17 @@
       "coverage": 4,
       "region": "us",
       "ts": 1797234006000
+    },
+    {
+      "title": "Toronto receives flood notice, could get up to 50 millimetres of rain",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/toronto/article-toronto-gets-flood-notice-could-get-up-to-50-millimetres-of-rain/",
+      "snippet": "Conservation authority says rain is forecast to begin Monday night",
+      "image": "https://www.theglobeandmail.com/resizer/v2/OLRWZCINFNGXXCDXMZTYLPU7NI.jpg?auth=c9fd2d92476f871b0fbbb5d8ffbd9d5a40ec9cb28bf423d9f51131e170bffa80&smart=true&width=3367&height=2290",
+      "time": "Dec 13, 11:46 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797223613000
     },
     {
       "title": "Student at Montreal college to be deported before finishing her degree",
@@ -204,7 +204,7 @@
       "snippet": "Conservation authority says rain is forecast to begin Monday night",
       "image": "https://www.theglobeandmail.com/resizer/v2/OLRWZCINFNGXXCDXMZTYLPU7NI.jpg?auth=c9fd2d92476f871b0fbbb5d8ffbd9d5a40ec9cb28bf423d9f51131e170bffa80&smart=true&width=3367&height=2290",
       "time": "Dec 13, 11:46 PM",
-      "coverage": 4,
+      "coverage": 3,
       "region": "ca",
       "ts": 1797223613000
     },
@@ -495,8 +495,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
