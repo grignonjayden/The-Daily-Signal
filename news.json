@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 15, 2026, 11:38 AM ET",
+  "generated_at": "Dec 15, 2026, 11:42 AM ET",
   "date_key": "2026-12-15",
-  "updated_ts": 1797352737519,
+  "updated_ts": 1797352938730,
   "articles": [
     {
       "title": "Canada, Brazil, Mexico launch framework to expand trade, investment after G20 talks",
@@ -338,7 +338,7 @@
       "snippet": "U.S. and Vietnamese leaders have signed a trade deal that includes the purchase of Boeing planes and ending nearly all tariffs on American goods, President Donald Trump said Monday on the sidelines of the Group of 20…",
       "image": "https://www.cp24.com/resizer/v2/S2KOQHJJ55F3BEHWLFPG7YUOO4.jpg?auth=bc41b216e6f2610af1b6768425f6d5f046fe107eb957567e14891aaf15508d70&smart=true&width=6980&height=4653",
       "time": "Dec 15, 12:35 AM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "us",
       "affects": "Trade rules decide what Canadian exporters can sell in the U.S., our biggest customer.",
       "ts": 1797312955000
@@ -497,9 +497,9 @@
     "BBC"
   ],
   "feeds_failed": [
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -596,6 +596,15 @@
       "image": "https://www.cp24.com/resizer/v2/NUYVMVPO73VYAMPIORFKAGXUVQ.jpg?auth=3ad41b8235019ec54438c806c41b49514532882933c6edbdd7c5527624a7ac57&smart=true&width=2000&height=1334"
     },
     {
+      "time": "11:36 AM",
+      "title": "CP24 — S&P Global reaffirms Canada’s AAA long-term credit rating",
+      "url": "https://www.cp24.com/news/canada/2026/12/15/sp-global-reaffirms-canadas-aaa-long-term-credit-rating/",
+      "ts": 1797352573000,
+      "region": "ca",
+      "snippet": "The federal government got an endorsement of its borrowing plan this week from a major credit rating agency.",
+      "image": "https://www.cp24.com/resizer/v2/HJTHNELYKOGJ5OQ56Q224ORTAM.jpg?auth=4fc2bf5b8c4934dfdc3040683fc398a008773eb7f35c82267b62dbdccfbbb099&smart=true&width=1400&height=933"
+    },
+    {
       "time": "11:35 AM",
       "title": "CP24 — Find a great deal online? That pop-up ad may be too good to be true.",
       "url": "https://www.cp24.com/local/toronto/2026/12/15/find-a-great-deal-online-that-pop-up-ad-may-be-too-good-to-be-true/",
@@ -682,16 +691,6 @@
       "region": "ca",
       "snippet": "Utility makes closing argument to regulator in hearing on proposed new electricity rate",
       "image": "https://www.theglobeandmail.com/resizer/v2/QEX5HWVX6NCO3DOD7TCAD42L34.jpg?auth=2992d8f8856bbd2738b5cf46824c8df01df623e7036ca059d7e10203949ccdb4&smart=true&width=4012&height=2619"
-    },
-    {
-      "time": "11:18 AM",
-      "title": "Bloomberg — JPMorgan Slashes S&P 500 Target to Street-Low 7,700 for 2027",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027",
-      "ts": 1797351527000,
-      "region": "us",
-      "snippet": "JPMorgan Chase & Co. strategists slashed their forecast for US stocks through the end of 2027 to the lowest among major Wall Street firms, citing tightening financial conditions and risks to the artificial…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
