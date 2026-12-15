@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 15, 2026, 12:20 PM ET",
+  "generated_at": "Dec 15, 2026, 12:54 PM ET",
   "date_key": "2026-12-15",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Secretary of State Randeep Sarai to highlight support for Punjab Milk Foods Inc. and new funding opportunities",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/secretary-of-state-randeep-sarai-to-highlight-support-for-punjab-milk-foods-inc-and-new-funding-opportunities.html",
+      "image": "",
+      "source": "ISED",
+      "badge": "ISED",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 15",
+      "date": "2026-12-15T17:38:53.000Z",
+      "group": "sector"
+    },
     {
       "title": "Government of Canada invests $45 million to advance innovation in the mining sector",
       "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-invests-45-million-to-advance-innovation-in-the-mining-sector.html",
@@ -13,18 +25,6 @@
       "sector": "Minerals",
       "time": "Dec 15",
       "date": "2026-12-15T16:41:38.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Minister McKnight to highlight support for Windset Farms and new funding opportunities",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-mcknight-to-highlight-support-for-windset-farms-and-new-funding-opportunities.html",
-      "image": "",
-      "source": "ISED",
-      "badge": "ISED",
-      "analysis": false,
-      "sector": "Defence",
-      "time": "Dec 15",
-      "date": "2026-12-15T15:55:19.000Z",
       "group": "sector"
     },
     {
@@ -144,7 +144,7 @@
       "analysis": false,
       "sector": "Fiscal",
       "time": "Dec 15",
-      "date": "2026-12-15T15:58:58.000Z",
+      "date": "2026-12-15T17:41:13.000Z",
       "group": "policy"
     },
     {
@@ -244,16 +244,6 @@
   ],
   "feed_status": [
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
-      "source": "CDEV",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
       "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
@@ -264,6 +254,11 @@
       "kept": 2
     },
     {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
+    },
+    {
       "source": "ISED",
       "fetched": 20,
       "kept": 4
@@ -272,6 +267,11 @@
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 2
+    },
+    {
+      "source": "CDEV",
+      "fetched": 20,
+      "kept": 0
     },
     {
       "source": "C.D. Howe Institute",
