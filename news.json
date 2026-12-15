@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 15, 2026, 1:44 PM ET",
+  "generated_at": "Dec 15, 2026, 1:48 PM ET",
   "date_key": "2026-12-15",
-  "updated_ts": 1797360298632,
+  "updated_ts": 1797360520827,
   "articles": [
     {
       "title": "'Some of them I do not like': Trump on G20 leaders",
@@ -72,6 +72,17 @@
       "ts": 1797348841000
     },
     {
+      "title": "Mark Carney set to wrap up G20 summit with AI discussion",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12192998/g20-summit-mark-carney-canada/",
+      "snippet": "Prime Minister Mark Carney will see his last day at the G20 Summit in Miami include meetings with the leaders of Mexico, Brazil and South Korea.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/g20-summit-carney.jpg?quality=65&#038;strip=all",
+      "time": "Dec 15, 7:22 AM",
+      "coverage": 6,
+      "region": "ca",
+      "ts": 1797337328000
+    },
+    {
       "title": "November home sales down eight per cent, prices fall amid interest rate hikes: CREA",
       "source": "Toronto Star",
       "url": "https://www.thestar.com/news/canada/november-home-sales-down-eight-per-cent-prices-fall-amid-interest-rate-hikes-crea/article_fef48836-f726-5c88-bc3b-23128b692531.html",
@@ -103,17 +114,6 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1797349256000
-    },
-    {
-      "title": "Mark Carney set to wrap up G20 summit with AI discussion",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12192998/g20-summit-mark-carney-canada/",
-      "snippet": "Prime Minister Mark Carney will see his last day at the G20 Summit in Miami include meetings with the leaders of Mexico, Brazil and South Korea.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/g20-summit-carney.jpg?quality=65&#038;strip=all",
-      "time": "Dec 15, 7:22 AM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1797337328000
     },
     {
       "title": "Trump says U.S., Vietnam sign trade deal that includes purchase of Boeing planes and end to nearly all tariffs on U.S. goods",
@@ -182,7 +182,7 @@
       "snippet": "Prime Minister Mark Carney arrived in Miami on Sunday for the G20 summit hosted by U.S. President Donald Trump, with Carney pledging to push for international co-operation on security and regulation for artificial…",
       "image": "https://www.ctvnews.ca/resizer/v2/WCFEADJCOJEH3D7C7FJWO3DE4M.JPG?auth=7a62658e07b5b076887e4147348e849e9c66979e42fefe00cbf6d21e442ac15f&smart=true&width=4686&height=3081",
       "time": "Dec 14, 7:26 PM",
-      "coverage": 9,
+      "coverage": 10,
       "region": "ca",
       "canus": true,
       "ts": 1797294402000
@@ -300,15 +300,15 @@
       "ts": 1797346745000
     },
     {
-      "title": "Minister of Transportation reprimands Chow for threatening TTC transit cuts amid funding battle with province",
+      "title": "Ontario environment minister stepping away from Ford’s cabinet",
       "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/15/minister-of-transportation-reprimands-chow-for-threatening-ttc-transit-cuts-amid-funding-battle-with-province/",
-      "snippet": "In a scathing public letter, Ontario’s Minister of Transportation, Prabmeet Sarkaria, accused Toronto Mayor Olivia Chow of financial mismanagement while chastising her for threatening to cut transit service amid an…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/02/sarkaria.jpg",
-      "time": "Dec 15, 12:38 PM",
+      "url": "https://toronto.citynews.ca/2026/12/15/ontario-environment-minister-stepping-away-from-fords-cabinet/",
+      "snippet": "Durham MPP Todd McCarthy announced Tuesday that he is stepping away from Doug Ford’s cabinet effective immediately, but will stay on as a member of the Progressive Conservative caucus. In a statement, McCarthy said…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/11/79db351655fa5a9cdac30080b13ec6af66ba5b6f38b176994dddbd45ce1a192a.jpg",
+      "time": "Dec 15, 1:45 PM",
       "coverage": 3,
       "region": "ca",
-      "ts": 1797356326000
+      "ts": 1797360356000
     },
     {
       "title": "CMI Financial Group Secures $110 million from New York Private Equity Firm to Help Borrowers and Brokers Bridge Mortgage Funding Gaps",
@@ -342,7 +342,7 @@
       "snippet": "Mexico and the United States had raced to reach an interim trade agreement but fell short of clinching a deal, Mexico’s president said at the G20 summit.",
       "image": "https://www.bnnbloomberg.ca/resizer/v2/JMGJBNJFTZDK5IXYWT5DNYSLSY.jpg?auth=04cd5abc53c649fc27820fc2758259bc573f50957232fa93053e8dc7db3b97ce&smart=true&width=3152&height=2104",
       "time": "Dec 14, 5:44 PM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "us",
       "affects": "Trade rules decide what Canadian exporters can sell in the U.S., our biggest customer.",
       "ts": 1797288273000
@@ -597,6 +597,24 @@
       "image": "https://www.cp24.com/resizer/v2/KSMJGE66IOZW74TSRZJ4V2JNRI.jpg?auth=0ed0f048cb916389767f8c42a98b34af2ef57592e316ed778c504dd3c1a4b2f3&smart=true&width=1400&height=924"
     },
     {
+      "time": "1:46 PM",
+      "title": "CNBC — Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+      "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+      "ts": 1797360402000,
+      "region": "us",
+      "snippet": "Stocks are coming off a losing session, with the Dow Industrials falling almost 500 points on Monday.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108571094-1797356422321-gettyimages-2309277702-US_STOCKS.jpeg?v=1797356656&w=1920&h=1080"
+    },
+    {
+      "time": "1:41 PM",
+      "title": "Globe and Mail — Fed’s Williams says further tightening likely next year to tamp down inflation",
+      "url": "https://www.theglobeandmail.com/business/article-federal-reserve-john-williams-monetary-policy-2027/",
+      "ts": 1797360084000,
+      "region": "us",
+      "snippet": "Economic growth is strong, but inflation is persistent, says New York Federal Reserve President",
+      "image": "https://www.theglobeandmail.com/resizer/v2/T6M7PHRHHVA7VCDIJSZXBIDMEI.JPG?auth=a2177ecee39030c887fff2b78453ae3076934854d6ed12395d9e2ef0a2569af4&smart=true&width=4130&height=2753"
+    },
+    {
       "time": "1:37 PM",
       "title": "CP24 — Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
       "url": "https://www.cp24.com/news/world/2026/12/15/saudi-arabia-intercepts-houthi-missile-and-drones-headed-for-riyadh-and-other-mideast-news/",
@@ -678,24 +696,6 @@
       "snippet": "Shell Plc is preparing its first application to Argentina’s key investor initiative for oil acreage it operates in the country’s booming shale patch, according to people familiar with the matter.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "1:25 PM",
-      "title": "CP24 — Russia and Ukraine say they’ve exchanged 500 prisoners from each side in the first stage of a swap",
-      "url": "https://www.cp24.com/news/world/2026/12/15/russia-says-a-prisoner-swap-with-ukraine-is-underway-although-kyiv-has-not-confirmed-it/",
-      "ts": 1797359112000,
-      "region": "us",
-      "snippet": "Russia and Ukraine exchanged at least 500 prisoners of war each on Tuesday, the Defence Ministry in Moscow said. Ukrainian authorities did not immediately confirm the swap, which was agreed at U.S.-mediated talks in…",
-      "image": "https://www.cp24.com/resizer/v2/GRUB6IN7GTEYO3Y335F5JK52VE.jpg?auth=9ac7f91bab5a125a14086afccebbc779b773fcddcadea932cc774daa4e1500e6&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "1:23 PM",
-      "title": "CNBC — Shopify's stock is setting up for a big move higher. Here's what the charts say",
-      "url": "https://www.cnbc.com/2026/12/15/shopifys-stock-is-setting-up-for-a-big-move-higher-heres-what-the-charts-say.html",
-      "ts": 1797359032000,
-      "region": "ca",
-      "snippet": "Shopify shares are showing improving momentum, with a potential breakout.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108181878-1754416791701-gettyimages-2192406051-zarzycka-largeste250108_npGIi.jpeg?v=1754416850&w=1920&h=1080"
     }
   ]
 }
