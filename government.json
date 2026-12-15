@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 14, 2026, 9:31 PM ET",
+  "generated_at": "Dec 14, 2026, 10:06 PM ET",
   "date_key": "2026-12-14",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -112,6 +112,18 @@
       "group": "sector"
     },
     {
+      "title": "Speech by Tiff Macklem, Governor of the Bank of Canada",
+      "url": "https://www.bankofcanada.ca/2026/12/2026-12-speech-tiff-macklem-governor-bank-canada-2026-12-15/",
+      "image": "",
+      "source": "Bank of Canada",
+      "badge": "BoC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 14",
+      "date": "2026-12-15T03:06:18.797Z",
+      "group": "policy"
+    },
+    {
       "title": "Carney calls for ‘fiscal discipline,’ AI guardrails at G20 summit in Miami",
       "url": "https://www.cp24.com/news/canada/2026/12/14/carney-calls-for-fiscal-discipline-ai-guardrails-at-g20-summit-in-miami/",
       "image": "https://www.cp24.com/resizer/v2/GK4PSDUCDIPBRYV44V5LYFTKKA.jpg?auth=b5f1356aaf425c65f8fdc1d00cfd3bb657f716b655f8216fdbc3941d6d593634&smart=true&width=1400&height=888",
@@ -133,18 +145,6 @@
       "sector": "Fiscal",
       "time": "Dec 14",
       "date": "2026-12-15T02:41:34.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Speech by Tiff Macklem, Governor of the Bank of Canada",
-      "url": "https://www.bankofcanada.ca/2026/12/2026-12-speech-tiff-macklem-governor-bank-canada-2026-12-15/",
-      "image": "",
-      "source": "Bank of Canada",
-      "badge": "BoC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 14",
-      "date": "2026-12-15T02:31:55.479Z",
       "group": "policy"
     },
     {
@@ -225,24 +225,29 @@
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 2
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 2
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
     },
     {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 24,
+      "kept": 2
     },
     {
       "source": "ISED",
@@ -253,11 +258,6 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
     }
   ]
 }
