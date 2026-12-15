@@ -1,8 +1,32 @@
 {
-  "generated_at": "Dec 15, 2026, 10:03 AM ET",
+  "generated_at": "Dec 15, 2026, 10:37 AM ET",
   "date_key": "2026-12-15",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Government of Canada announces transformational investment in Algoma Steel to advance major domestic expansion",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-invests-in-algoma-steel-to-advance-major-domestic-expansion.html",
+      "image": "",
+      "source": "ISED",
+      "badge": "ISED",
+      "analysis": false,
+      "sector": "Defence",
+      "time": "Dec 15",
+      "date": "2026-12-15T15:31:04.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "‘We’ve got a choice:’ PM Carney defends hundreds of millions of taxpayer money to Stellantis",
+      "url": "https://www.cp24.com/news/canada/2026/12/15/weve-got-a-choice-pm-carney-defends-hundreds-of-millions-of-taxpayer-money-to-stellantis/",
+      "image": "https://www.cp24.com/resizer/v2/7WDM2EVCC5HYZF44ID4GGZB6JE.png?auth=5bf9650cd54c51350490c920ada40f505f246bd06a4eb3875ba0157070480719&smart=true&width=1920&height=1080",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Budget",
+      "time": "Dec 15",
+      "date": "2026-12-15T15:15:44.000Z",
+      "group": "sector"
+    },
     {
       "title": "There are many views but little agreement on how to abolish the Indian Act",
       "url": "https://www.cp24.com/news/canada/2026/12/15/there-are-many-views-but-little-agreement-on-how-to-abolish-the-indian-act/",
@@ -13,18 +37,6 @@
       "sector": "General",
       "time": "Dec 15",
       "date": "2026-12-15T14:45:33.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Canada, Brazil pursuing a trade deal separate from continental bloc, Carney says",
-      "url": "https://www.cp24.com/news/canada/2026/12/15/canada-brazil-pursuing-a-trade-deal-separate-from-continental-bloc-carney-says/",
-      "image": "https://www.cp24.com/resizer/v2/FK52E7ZN6B6GNPBA66QXHLCCBQ.jpg?auth=c1f0378ccf969565de207df41b845b9c34915f205fa425090b851f9e96968c2b&smart=true&width=1400&height=943",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 15",
-      "date": "2026-12-15T14:35:21.000Z",
       "group": "sector"
     },
     {
@@ -85,18 +97,6 @@
       "sector": "Trade",
       "time": "Dec 12",
       "date": "2026-12-12T20:59:18.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Minister Joly to announce investments under the National Food Security Strategy",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-to-announce-investments-under-the-national-food-security-strategy.html",
-      "image": "",
-      "source": "ISED",
-      "badge": "ISED",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 11",
-      "date": "2026-12-11T19:00:07.000Z",
       "group": "sector"
     },
     {
@@ -249,19 +249,14 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 2
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
     },
     {
-      "source": "CDEV",
+      "source": "Finance Canada",
       "fetched": 20,
-      "kept": 0
+      "kept": 2
     },
     {
       "source": "Canada Media Fund",
@@ -272,6 +267,11 @@
       "source": "ISED",
       "fetched": 20,
       "kept": 4
+    },
+    {
+      "source": "CDEV",
+      "fetched": 20,
+      "kept": 0
     },
     {
       "source": "C.D. Howe Institute",
