@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 15, 2026, 5:57 AM ET",
+  "generated_at": "Dec 15, 2026, 6:00 AM ET",
   "date_key": "2026-12-15",
-  "updated_ts": 1797332229465,
+  "updated_ts": 1797332441242,
   "articles": [
     {
       "title": "Carney in Miami for G20 summit hosted by Trump; pushes for AI safeguards",
@@ -501,8 +501,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -589,6 +589,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "5:55 AM",
+      "title": "CP24 — Can data centres get public buy-in? One Alberta farmer thinks he's found a way",
+      "url": "https://www.cp24.com/news/canada/2026/12/15/can-data-centres-get-public-buy-in-one-alberta-farmer-thinks-hes-found-a-way/",
+      "ts": 1797332112000,
+      "region": "ca",
+      "snippet": "Data centres have long existed in communities with little fanfare, housing the computing hardware that drives the technology the world runs on every day. But with the boom in artificial intelligence, their footprint…",
+      "image": "https://www.cp24.com/resizer/v2/BSTUHIH34JTAOEBIQJ6UBJZENI.jpg?auth=dce60775d95423a3247cfe42960a1a8978cf96fe431d91fc7a08c796324be36a&smart=true&width=1400&height=870"
+    },
     {
       "time": "5:53 AM",
       "title": "WSJ Markets — Global Bond Yields Fall as Investors Await Europe’s Central-Bank Meetings",
@@ -683,14 +692,6 @@
       "ts": 1797330644000,
       "region": "us",
       "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBE0WH_L.jpg"
-    },
-    {
-      "time": "5:30 AM",
-      "title": "Investing.com — India stocks mixed at close of trade; Nifty 50 up 0.05%",
-      "url": "https://www.investing.com/news/stock-market-news/india-stocks-mixed-at-close-of-trade-nifty-50-up-005-5086900",
-      "ts": 1797330605000,
-      "region": "world",
-      "image": "https://content-media.investing.com/news/LYNXMPED9O0DC_M.jpg"
     }
   ]
 }
