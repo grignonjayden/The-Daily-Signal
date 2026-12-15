@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 14, 2026, 9:07 PM ET",
+  "generated_at": "Dec 14, 2026, 9:11 PM ET",
   "date_key": "2026-12-14",
-  "updated_ts": 1797300473327,
+  "updated_ts": 1797300673387,
   "articles": [
     {
       "title": "Senators pay tribute to former prime minister Paul Martin",
@@ -503,8 +503,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -610,6 +610,25 @@
       "image": "https://www.cp24.com/resizer/v2/TPJZDYGULVGNJEHGWCZ3HNE3BU.jpg?auth=175fc683616415b53f7b439035c993a36f8d4d02beaaf2f521c4dd17563b3774&smart=true&width=481&height=640"
     },
     {
+      "time": "9:05 PM",
+      "title": "Bloomberg — Key Takeaways From the G20 So Far, According to Analyst",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/key-takeaways-from-the-g20-so-far-according-to-analyst-video",
+      "ts": 1797300327000,
+      "region": "world",
+      "snippet": "Scott Kennedy, senior adviser and trustee chair in Chinese Business and Economics at the Center for Strategic and International Studies, says that while US trade deals with India and Vietnam offer some…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "9:04 PM",
+      "title": "CP24 — Semi-automatic used in Tumbler Ridge school shooting owned by killer’s mother, RCMP say",
+      "url": "https://www.cp24.com/news/canada/2026/12/15/semi-automatic-used-in-tumbler-ridge-school-shooting-owned-by-killers-mother-rcmp-say/",
+      "ts": 1797300278000,
+      "region": "ca",
+      "snippet": "The Kriss Vector semi-automatic rifle used by Jesse Van Rootselaar in the horrific mass shooting at Tumbler Ridge Secondary School belonged to the teenager’s mother, authorities confirmed Monday.",
+      "image": "https://www.cp24.com/resizer/v2/J3CQ7YEWLR6B2OCDLKOMPETWWY.jpg?auth=fccd4f33fab76ffc7e0e28344d491590f50198b28e6ed1580af3d915593162e6&smart=true&width=1400&height=848"
+    },
+    {
       "time": "9:04 PM",
       "title": "CNBC — China's economy shows continued weakness in November as key economic indicators disappoint",
       "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
@@ -626,6 +645,16 @@
       "region": "us",
       "snippet": "Comments by Fed officials since last week’s meeting have reaffirmed prospects of further monetary-policy tightening.",
       "image": "https://images.wsj.net/im-47135657"
+    },
+    {
+      "time": "9:01 PM",
+      "title": "Bloomberg — Philippine Tycoon’s Vista Land Faces Make-or-Break Debt Deadline",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/philippine-tycoon-s-vista-land-faces-make-or-break-debt-deadline",
+      "ts": 1797300092000,
+      "region": "us",
+      "snippet": "Philippine billionaire Manuel Villar’s flagship real estate company faces a critical deadline to settle a bond due on Tuesday and avert what would be the first default by a property firm in the country since the…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "8:58 PM",
@@ -672,33 +701,6 @@
       "ts": 1797298937000,
       "region": "world",
       "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBE03Q_L.jpg"
-    },
-    {
-      "time": "8:41 PM",
-      "title": "CP24 — Venezuela's Delcy Rodríguez announces pardons for more than 1,000 people",
-      "url": "https://www.cp24.com/news/world/2026/12/15/venezuelas-delcy-rodriguez-announces-pardons-for-more-than-1000-people/",
-      "ts": 1797298862000,
-      "region": "world",
-      "snippet": "Many people who were granted pardons had taken part in opposition-led protests that security forces brutally suppressed over the past several decades.",
-      "image": "https://www.cp24.com/resizer/v2/YL7CL3TCF62XDDER46DVOXC7KE.jpg?auth=0ed1d64240bd84da928e85c91a980f454e3fed02d16e3f5453c9345d3b9eee65&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "8:38 PM",
-      "title": "Globe and Mail — Porter Airlines pilots issue 72-hour strike warning",
-      "url": "https://www.theglobeandmail.com/canada/article-porter-airlines-pilot-strike/",
-      "ts": 1797298719000,
-      "region": "ca",
-      "snippet": "Pilots could hit picket lines by Thursday, with flight cancellations starting earlier unless two sides reach deal",
-      "image": "https://www.theglobeandmail.com/resizer/v2/5GQ55ZBXZVHDFLS6DBR4RXF2RM.jpg?auth=98412f39ced7ff6cf15bb9fd45fd9309c8bc7ec779ce2ccf0ff83f6c68aaf640&smart=true&width=3500&height=2364"
-    },
-    {
-      "time": "8:37 PM",
-      "title": "CP24 — S&P 500 drops 1.2% after an early gain for U.S. stocks quickly evaporates",
-      "url": "https://www.cp24.com/news/money/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off/",
-      "ts": 1797298653000,
-      "region": "us",
-      "snippet": "U.S. stocks dropped Monday after an early rally quickly evaporated in a shaky day of trading. The S&P 500 fell 1.2 per cent.",
-      "image": "https://www.cp24.com/resizer/v2/BOGHTVMLDBTT5TBQHRCZYIW45E.jpg?auth=81074650ccd02a9bfba5757b0f6bf9503a262fc5bd7fb9e11e75c5837193b51a&smart=true&width=1400&height=933"
     }
   ]
 }
