@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 15, 2026, 5:51 PM ET",
+  "generated_at": "Dec 15, 2026, 6:25 PM ET",
   "date_key": "2026-12-15",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Municipalities ask Ontario for $53M to kick-start federal money for homelessness",
+      "url": "https://www.cp24.com/politics/queens-park/2026/12/15/municipalities-ask-ontario-for-53m-to-kick-start-federal-money-for-homelessness/",
+      "image": "https://www.cp24.com/resizer/v2/MUYNHRTOCNDTDIV2PYGZLDZSYE.jpg?auth=f0b8c69809a9a847841ea34d2f149d986906a4f7f7bb12ef74ffee3055d5bb9b&smart=true&width=1400&height=788",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Housing",
+      "time": "Dec 15",
+      "date": "2026-12-15T23:23:18.000Z",
+      "group": "sector"
+    },
     {
       "title": "Carney's inclusion council calls for co-ordinated efforts to combat hate",
       "url": "https://www.cp24.com/news/canada/2026/12/15/carneys-inclusion-council-calls-for-co-ordinated-efforts-to-combat-hate/",
@@ -12,19 +24,7 @@
       "analysis": false,
       "sector": "General",
       "time": "Dec 15",
-      "date": "2026-12-15T22:44:02.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Talks will take ‘a few more rounds,’ Carney says, as he provides update on state of trade negotations",
-      "url": "https://www.cp24.com/news/canada/2026/12/15/talks-will-take-a-few-more-rounds-carney-says-as-he-provides-update-on-state-of-trade-negotations/",
-      "image": "https://www.cp24.com/resizer/v2/5IDV4UCVKRFTBJP62R32G2R4W4.jpg?auth=a68c484210302acfe5fd514a084a5a551a234dcaf1482c836805608ed3418568&smart=true&width=8232&height=5321",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 15",
-      "date": "2026-12-15T22:10:30.000Z",
+      "date": "2026-12-15T23:19:27.000Z",
       "group": "sector"
     },
     {
@@ -148,6 +148,18 @@
       "group": "sector"
     },
     {
+      "title": "Billions in federal spending planned for last fiscal year didn't happen: budget watchdog",
+      "url": "https://www.cbc.ca/news/politics/pbo-lapsed-spending-9.7463169?cmp=rss",
+      "image": "https://i.cbc.ca/ais/81c47d4c-01d2-4c75-977e-23063bde52a4,1797375455740/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C404%2C7762%2C4366%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Fiscal",
+      "time": "Dec 15",
+      "date": "2026-12-15T23:19:18.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Bank of Canada governor warns about financial stability risks AI poses",
       "url": "https://www.cp24.com/news/canada/2026/12/15/bank-of-canadas-macklem-warns-ai-poses-cyber-financial-stability-risks/",
       "image": "https://www.cp24.com/resizer/v2/QGKFXEOE2LJSRQLT3DQ2WGMYNA.jpg?auth=d24fdfbac1829deec680588d4979aed484cac5af301bde33b75a21fffc9b1db0&smart=true&width=1400&height=1000",
@@ -206,18 +218,6 @@
       "time": "Dec 15",
       "date": "2026-12-15T14:35:15.000Z",
       "group": "policy"
-    },
-    {
-      "title": "AI brings new risks to financial stability",
-      "url": "https://www.bankofcanada.ca/2026/12/ai-brings-new-risks-to-financial-stability/",
-      "image": "",
-      "source": "Bank of Canada",
-      "badge": "BoC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 15",
-      "date": "2026-12-15T14:20:46.000Z",
-      "group": "policy"
     }
   ],
   "sources": [
@@ -261,9 +261,9 @@
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
+      "source": "CDEV",
+      "fetched": 20,
+      "kept": 1
     },
     {
       "source": "Finance Canada",
@@ -271,9 +271,14 @@
       "kept": 2
     },
     {
-      "source": "CDEV",
-      "fetched": 20,
-      "kept": 1
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
+    },
+    {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
     },
     {
       "source": "Canada Media Fund",
@@ -289,11 +294,6 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
     }
   ]
 }
