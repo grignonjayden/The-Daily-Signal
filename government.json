@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 14, 2026, 8:23 PM ET",
+  "generated_at": "Dec 14, 2026, 8:57 PM ET",
   "date_key": "2026-12-14",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -40,18 +40,6 @@
       "group": "sector"
     },
     {
-      "title": "More military investment key to securing trade deal, says former Trump strategist Steve Bannon",
-      "url": "https://www.cp24.com/news/canada/2026/12/12/more-military-in-investment-key-to-securing-trade-deal-says-bannon-former-trump-strategist/",
-      "image": "https://www.cp24.com/resizer/v2/3HPEU3FJLVGKHO5IH6UAIJUAXQ.jpg?auth=fcda914f63aa5dfa408123aa86242654e8896a23a3968d0c6c6869ed739ed696&smart=true&width=917&height=515",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Defence",
-      "time": "Dec 12",
-      "date": "2026-12-12T21:00:52.000Z",
-      "group": "sector"
-    },
-    {
       "title": "Carney says Canada has concluded free trade negotiations with India as PM Modi visits",
       "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282?cmp=rss",
       "image": "https://i.cbc.ca/ais/d626245f-c0b1-4c62-9ebf-937d9cfb86e0,1797116119463/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C719%2C8390%2C4719%29%3B",
@@ -61,6 +49,18 @@
       "sector": "Trade",
       "time": "Dec 12",
       "date": "2026-12-12T20:59:18.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Stellantis to receive $207M this year in addition to new $477M funding deal",
+      "url": "https://www.cp24.com/news/canada/2026/12/12/stellantis-to-receive-207m-this-year-in-addition-to-new-477m-funding-deal/",
+      "image": "https://www.cp24.com/resizer/v2/VMTIEL2RURFY5N2NFT5O6KO3UI.png?auth=ec2608555aff4d9319a6eef184292aa72220a2b1cdb2ec2235c297f48f0bba9d&smart=true&width=1920&height=1080",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 12",
+      "date": "2026-12-12T19:05:53.000Z",
       "group": "sector"
     },
     {
@@ -120,7 +120,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 14",
-      "date": "2026-12-15T01:23:26.271Z",
+      "date": "2026-12-15T01:57:42.792Z",
       "group": "policy"
     },
     {
@@ -225,13 +225,13 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 2
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
+      "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
       "kept": 4
     },
     {
@@ -240,24 +240,24 @@
       "kept": 0
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
-    },
-    {
       "source": "Canada Media Fund",
       "fetched": 24,
+      "kept": 2
+    },
+    {
+      "source": "C.D. Howe Institute",
+      "fetched": 24,
+      "kept": 2
+    },
+    {
+      "source": "Finance Canada",
+      "fetched": 20,
       "kept": 2
     },
     {
       "source": "ISED",
       "fetched": 20,
       "kept": 4
-    },
-    {
-      "source": "C.D. Howe Institute",
-      "fetched": 24,
-      "kept": 2
     }
   ]
 }
