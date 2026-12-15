@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 15, 2026, 3:47 AM ET",
+  "generated_at": "Dec 15, 2026, 3:50 AM ET",
   "date_key": "2026-12-15",
-  "updated_ts": 1797324451359,
+  "updated_ts": 1797324652235,
   "articles": [
     {
       "title": "Carney in Miami for G20 summit hosted by Trump; pushes for AI safeguards",
@@ -151,15 +151,15 @@
       "ts": 1797252787000
     },
     {
-      "title": "Mayor Chow accuses Ford of ‘going back on his word' over funding for shelter spaces, urges new deal",
+      "title": "Power restored for some customers on the Toronto Islands, waterfront area",
       "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/14/mayor-chow-accuses-ford-of-going-back-on-his-word-over-funding-for-shelter-spaces-urges-new-deal/",
-      "snippet": "Toronto Mayor Oliva Chow is urging the province to pay its “fair share” of the city's costly shelter spaces, saying the Ford government hasn't lived up to its financial commitments. “Toronto provides half of…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/14/shelter.jpg",
-      "time": "Dec 14, 12:52 PM",
+      "url": "https://toronto.citynews.ca/2026/12/14/power-out-for-over-300-customers-on-the-toronto-islands/",
+      "snippet": "Power has been restored for some customers on Toronto Islands and the waterfront after an hours-long outage that began Monday morning. The outage, which affects up to 5,000 customers and extends to the Bathurst Quay…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/14/Screenshot-2026-12-14-160006.png",
+      "time": "Dec 14, 12:42 PM",
       "coverage": 3,
       "region": "ca",
-      "ts": 1797270729000
+      "ts": 1797270175000
     }
   ],
   "articles_ca": [
@@ -254,15 +254,15 @@
       "ts": 1797276265000
     },
     {
-      "title": "Mayor Chow accuses Ford of ‘going back on his word' over funding for shelter spaces, urges new deal",
+      "title": "Power restored for some customers on the Toronto Islands, waterfront area",
       "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/14/mayor-chow-accuses-ford-of-going-back-on-his-word-over-funding-for-shelter-spaces-urges-new-deal/",
-      "snippet": "Toronto Mayor Oliva Chow is urging the province to pay its “fair share” of the city's costly shelter spaces, saying the Ford government hasn't lived up to its financial commitments. “Toronto provides half of…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/14/shelter.jpg",
-      "time": "Dec 14, 12:52 PM",
+      "url": "https://toronto.citynews.ca/2026/12/14/power-out-for-over-300-customers-on-the-toronto-islands/",
+      "snippet": "Power has been restored for some customers on Toronto Islands and the waterfront after an hours-long outage that began Monday morning. The outage, which affects up to 5,000 customers and extends to the Bathurst Quay…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/14/Screenshot-2026-12-14-160006.png",
+      "time": "Dec 14, 12:42 PM",
       "coverage": 3,
       "region": "ca",
-      "ts": 1797270729000
+      "ts": 1797270175000
     },
     {
       "title": "Puma dips after RBC downgrades stock as United Legwear weighs on profit, cash flow",
@@ -410,6 +410,17 @@
       "ts": 1797294306000
     },
     {
+      "title": "European shares open lower as tech, banks weigh",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/european-shares-open-lower-as-tech-banks-weigh-5086689",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBE0P8_L.jpg",
+      "time": "Dec 15, 3:30 AM",
+      "coverage": 2,
+      "region": "world",
+      "ts": 1797323424000
+    },
+    {
       "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss",
@@ -430,17 +441,6 @@
       "coverage": 2,
       "region": "us",
       "ts": 1797321978000
-    },
-    {
-      "title": "Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBE0C5_L.jpg",
-      "time": "Dec 15, 2:54 AM",
-      "coverage": 2,
-      "region": "us",
-      "ts": 1797321264000
     },
     {
       "title": "SVB Energy's Vakhshouri on Oil Supply and Price Outlook",
@@ -498,8 +498,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -587,6 +587,14 @@
   ],
   "ticker": [
     {
+      "time": "3:39 AM",
+      "title": "Investing.com — Stellantis agrees to compensate drivers over Takata airbags; shares slip",
+      "url": "https://www.investing.com/news/stock-market-news/stellantis-agrees-to-compensate-drivers-over-takata-airbags-shares-slip-5086720",
+      "ts": 1797323974000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEJ0U0MG_L.jpg"
+    },
+    {
       "time": "3:38 AM",
       "title": "WSJ Markets — European Indexes Follow U.S., Asia Lower",
       "url": "https://www.wsj.com/finance/stocks/nikkei-falls-0-6-tracking-wall-streets-losses-6ce7afad?mod=rss_markets_main",
@@ -597,6 +605,14 @@
       "fallback_image": true
     },
     {
+      "time": "3:36 AM",
+      "title": "Investing.com — Memory chip prices set to slide from 2028 as supply outpaces demand",
+      "url": "https://www.investing.com/news/stock-market-news/memory-chip-prices-set-to-slide-from-2028-as-supply-outpaces-demand-5086716",
+      "ts": 1797323779000,
+      "region": "us",
+      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBE0Q7_L.jpg"
+    },
+    {
       "time": "3:27 AM",
       "title": "CNBC — Stock futures are higher as investors await wholesale inflation report: Live updates",
       "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
@@ -604,6 +620,16 @@
       "region": "us",
       "snippet": "Stocks are coming off a losing session, with the Dow Industrials falling almost 500 points on Monday.",
       "image": "https://image.cnbcfm.com/api/v1/image/108565658-1796657201311-gettyimages-2308164610-AFP_D9QY3Y9.jpeg?v=1796657236&w=1920&h=1080"
+    },
+    {
+      "time": "3:27 AM",
+      "title": "Bloomberg — India’s Top Court Seeks Air India Crash Report in Sealed Cover",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-s-top-court-seeks-air-india-crash-report-in-sealed-cover",
+      "ts": 1797323250000,
+      "region": "world",
+      "snippet": "India’s top court asked the government to submit its investigation report into the June 2025 Air India crash in a sealed cover. The next hearing is scheduled for January.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "3:27 AM",
@@ -669,30 +695,6 @@
       "snippet": "UniCredit SpA’s creditworthiness was upgraded by S&P Global Ratings, with the ratings firm arguing the acquisition of Commerzbank AG will diversify the lender away from Italy.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "3:03 AM",
-      "title": "Investing.com — Stellantis settles French lawsuit over Takata airbag recall",
-      "url": "https://www.investing.com/news/stock-market-news/stellantis-settles-french-lawsuit-over-takata-airbag-recall-93CH-5086662",
-      "ts": 1797321827000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/fa8a2f803ea2ddf92359d55091dcde0a_M.jpg"
-    },
-    {
-      "time": "2:54 AM",
-      "title": "Investing.com — Ørsted wins 840 MW Taiwan offshore wind award for Dadu 1",
-      "url": "https://www.investing.com/news/stock-market-news/rsted-wins-840-mw-taiwan-offshore-wind-award-for-dadu-1-93CH-5086638",
-      "ts": 1797321289000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXMPEBBR0PM_M.jpg"
-    },
-    {
-      "time": "2:54 AM",
-      "title": "Investing.com — Volkswagen, workers set for tense talks as German plants compete for future",
-      "url": "https://www.investing.com/news/stock-market-news/volkswagen-workers-set-for-tense-talks-as-german-plants-compete-for-future-5086458",
-      "ts": 1797321279000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBE0EM_L.jpg"
     }
   ]
 }
