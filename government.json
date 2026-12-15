@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 14, 2026, 6:40 PM ET",
+  "generated_at": "Dec 14, 2026, 7:14 PM ET",
   "date_key": "2026-12-14",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -112,6 +112,18 @@
       "group": "sector"
     },
     {
+      "title": "Bank of Canada may hold key rate after inflation report",
+      "url": "https://www.cp24.com/news/money/2026/12/14/inflation-falls-sharply-to-24-in-november-thanks-to-lower-gas-prices/",
+      "image": "https://www.cp24.com/resizer/v2/RVYYPNWPG4M2VSHCXVRYNGFJZE.jpg?auth=c35cb105a7b8e0e3530f532e62584fdad4e84a46bf438314652b39540cb58393&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 14",
+      "date": "2026-12-15T00:19:38.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Speech by Tiff Macklem, Governor of the Bank of Canada",
       "url": "https://www.bankofcanada.ca/2026/12/2026-12-speech-tiff-macklem-governor-bank-canada-2026-12-15/",
       "image": "",
@@ -120,7 +132,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 14",
-      "date": "2026-12-14T23:40:17.298Z",
+      "date": "2026-12-15T00:14:41.819Z",
       "group": "policy"
     },
     {
@@ -133,18 +145,6 @@
       "sector": "Fiscal",
       "time": "Dec 14",
       "date": "2026-12-14T22:41:54.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "AMO calls for $53M annually from 2027 provincial budget, which opens up millions in federal funds",
-      "url": "https://www.cp24.com/politics/queens-park/2026/12/14/amo-calls-for-53m-annually-from-2027-provincial-budget-which-opens-up-millions-in-federal-funds/",
-      "image": "https://www.cp24.com/resizer/v2/OJ2VZAZ5XZHCAIVYOFM7KKQIWM.jpg?auth=2f9227f51916b8342d40704025b50b0f9ce1a2ffeb98cc2ab9847fc535ecde47&smart=true&width=1400&height=806",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Dec 14",
-      "date": "2026-12-14T22:41:34.000Z",
       "group": "policy"
     },
     {
@@ -225,19 +225,24 @@
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 2
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
     },
     {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 2
+    },
+    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
     },
     {
       "source": "Canada Media Fund",
@@ -253,11 +258,6 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
     }
   ]
 }
