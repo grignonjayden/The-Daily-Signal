@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 15, 2026, 3:35 PM ET",
+  "generated_at": "Dec 15, 2026, 4:09 PM ET",
   "date_key": "2026-12-15",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -148,6 +148,18 @@
       "group": "sector"
     },
     {
+      "title": "Falling gas prices ease inflation risks, but pressures remain: Macklem",
+      "url": "https://www.cp24.com/news/money/2026/12/15/falling-gas-prices-ease-inflation-risks-but-pressures-remain-macklem/",
+      "image": "https://www.cp24.com/resizer/v2/WJ54GMW6IQFK5ZWOOOCWY3T3IU.jpg?auth=691ea8528d476bba5ebcde726114324e408d912f0d6402ca0091374caa134afa&smart=true&width=1400&height=917",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 15",
+      "date": "2026-12-15T21:01:43.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Bank of Canada's Macklem warns AI poses risks to cyber, financial stability",
       "url": "https://www.cbc.ca/news/business/macklem-ai-risk-9.7462772?cmp=rss",
       "image": "https://i.cbc.ca/ais/5cbd3c4d-eed1-4236-9fb2-2f866ede434e,1797365731506/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C7467%2C4200%29%3B",
@@ -169,18 +181,6 @@
       "sector": "Monetary",
       "time": "Dec 15",
       "date": "2026-12-15T19:36:47.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Ottawa failed to get billions in planned spending out the door: budget watchdog",
-      "url": "https://www.cp24.com/news/canada/2026/12/15/ottawa-failed-to-get-billions-in-planned-spending-out-the-door-budget-watchdog/",
-      "image": "https://www.cp24.com/resizer/v2/ALAU36PXE72DZGARKHVY6S4U34.jpg?auth=f52af5b251f119bfc9c8c9d7db1b0c055ca4eaf4851196bd674c3593233b6090&smart=true&width=1400&height=882",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Dec 15",
-      "date": "2026-12-15T17:41:13.000Z",
       "group": "policy"
     },
     {
@@ -266,24 +266,14 @@
       "kept": 3
     },
     {
-      "source": "CDEV",
-      "fetched": 20,
-      "kept": 1
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 2
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 24,
+      "source": "CDEV",
+      "fetched": 20,
       "kept": 1
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
     },
     {
       "source": "ISED",
@@ -291,9 +281,19 @@
       "kept": 4
     },
     {
+      "source": "Canada Media Fund",
+      "fetched": 24,
+      "kept": 1
+    },
+    {
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
     }
   ]
 }
