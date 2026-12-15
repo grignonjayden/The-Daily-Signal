@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 15, 2026, 4:43 PM ET",
+  "generated_at": "Dec 15, 2026, 5:17 PM ET",
   "date_key": "2026-12-15",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Talks will take ‘a few more rounds,’ Carney says, as he provides update on state of trade negotations",
+      "url": "https://www.cp24.com/news/canada/2026/12/15/talks-will-take-a-few-more-rounds-carney-says-as-he-provides-update-on-state-of-trade-negotations/",
+      "image": "https://www.cp24.com/resizer/v2/5IDV4UCVKRFTBJP62R32G2R4W4.jpg?auth=a68c484210302acfe5fd514a084a5a551a234dcaf1482c836805608ed3418568&smart=true&width=8232&height=5321",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Trade",
+      "time": "Dec 15",
+      "date": "2026-12-15T22:10:30.000Z",
+      "group": "sector"
+    },
     {
       "title": "Feds announce $31.5M to fund design of two major projects at Algoma Steel",
       "url": "https://www.cp24.com/news/canada/2026/12/15/feds-announce-315m-to-fund-design-of-two-major-projects-at-algoma-steel/",
@@ -25,18 +37,6 @@
       "sector": "Trade",
       "time": "Dec 15",
       "date": "2026-12-15T19:35:49.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Municipalities ask Ontario for $53M to kick-start federal money for homelessness",
-      "url": "https://www.cp24.com/politics/queens-park/2026/12/15/municipalities-ask-ontario-for-53m-to-kick-start-federal-money-for-homelessness/",
-      "image": "https://www.cp24.com/resizer/v2/MUYNHRTOCNDTDIV2PYGZLDZSYE.jpg?auth=f0b8c69809a9a847841ea34d2f149d986906a4f7f7bb12ef74ffee3055d5bb9b&smart=true&width=1400&height=788",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Housing",
-      "time": "Dec 15",
-      "date": "2026-12-15T19:23:18.000Z",
       "group": "sector"
     },
     {
@@ -148,6 +148,18 @@
       "group": "sector"
     },
     {
+      "title": "Bank of Canada governor warns about financial stability risks AI poses",
+      "url": "https://www.cp24.com/news/canada/2026/12/15/bank-of-canadas-macklem-warns-ai-poses-cyber-financial-stability-risks/",
+      "image": "https://www.cp24.com/resizer/v2/QGKFXEOE2LJSRQLT3DQ2WGMYNA.jpg?auth=d24fdfbac1829deec680588d4979aed484cac5af301bde33b75a21fffc9b1db0&smart=true&width=1400&height=1000",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 15",
+      "date": "2026-12-15T21:53:45.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Ottawa failed to get billions in planned spending out the door: budget watchdog",
       "url": "https://www.cp24.com/news/canada/2026/12/15/ottawa-failed-to-get-billions-in-planned-spending-out-the-door-budget-watchdog/",
       "image": "https://www.cp24.com/resizer/v2/ALAU36PXE72DZGARKHVY6S4U34.jpg?auth=f52af5b251f119bfc9c8c9d7db1b0c055ca4eaf4851196bd674c3593233b6090&smart=true&width=1400&height=882",
@@ -157,18 +169,6 @@
       "sector": "Fiscal",
       "time": "Dec 15",
       "date": "2026-12-15T21:41:13.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Falling gas prices ease inflation risks, but pressures remain: Macklem",
-      "url": "https://www.cp24.com/news/money/2026/12/15/falling-gas-prices-ease-inflation-risks-but-pressures-remain-macklem/",
-      "image": "https://www.cp24.com/resizer/v2/WJ54GMW6IQFK5ZWOOOCWY3T3IU.jpg?auth=691ea8528d476bba5ebcde726114324e408d912f0d6402ca0091374caa134afa&smart=true&width=1400&height=917",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 15",
-      "date": "2026-12-15T21:01:43.000Z",
       "group": "policy"
     },
     {
@@ -276,6 +276,11 @@
       "kept": 1
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
+    },
+    {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 1
@@ -283,11 +288,6 @@
     {
       "source": "ISED",
       "fetched": 20,
-      "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
       "kept": 4
     },
     {
