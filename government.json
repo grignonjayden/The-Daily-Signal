@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 15, 2026, 4:09 PM ET",
+  "generated_at": "Dec 15, 2026, 4:43 PM ET",
   "date_key": "2026-12-15",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -148,6 +148,18 @@
       "group": "sector"
     },
     {
+      "title": "Ottawa failed to get billions in planned spending out the door: budget watchdog",
+      "url": "https://www.cp24.com/news/canada/2026/12/15/ottawa-failed-to-get-billions-in-planned-spending-out-the-door-budget-watchdog/",
+      "image": "https://www.cp24.com/resizer/v2/ALAU36PXE72DZGARKHVY6S4U34.jpg?auth=f52af5b251f119bfc9c8c9d7db1b0c055ca4eaf4851196bd674c3593233b6090&smart=true&width=1400&height=882",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Fiscal",
+      "time": "Dec 15",
+      "date": "2026-12-15T21:41:13.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Falling gas prices ease inflation risks, but pressures remain: Macklem",
       "url": "https://www.cp24.com/news/money/2026/12/15/falling-gas-prices-ease-inflation-risks-but-pressures-remain-macklem/",
       "image": "https://www.cp24.com/resizer/v2/WJ54GMW6IQFK5ZWOOOCWY3T3IU.jpg?auth=691ea8528d476bba5ebcde726114324e408d912f0d6402ca0091374caa134afa&smart=true&width=1400&height=917",
@@ -169,18 +181,6 @@
       "sector": "Monetary",
       "time": "Dec 15",
       "date": "2026-12-15T20:23:39.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Bank of Canada’s Macklem warns AI poses cyber, financial stability risks",
-      "url": "https://www.cp24.com/news/canada/2026/12/15/bank-of-canadas-macklem-warns-ai-poses-cyber-financial-stability-risks/",
-      "image": "https://www.cp24.com/resizer/v2/QGKFXEOE2LJSRQLT3DQ2WGMYNA.jpg?auth=d24fdfbac1829deec680588d4979aed484cac5af301bde33b75a21fffc9b1db0&smart=true&width=1400&height=1000",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 15",
-      "date": "2026-12-15T19:36:47.000Z",
       "group": "policy"
     },
     {
@@ -256,14 +256,14 @@
   ],
   "feed_status": [
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
       "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
+    },
+    {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
     },
     {
       "source": "Finance Canada",
@@ -276,24 +276,24 @@
       "kept": 1
     },
     {
-      "source": "ISED",
-      "fetched": 20,
-      "kept": 4
-    },
-    {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 1
     },
     {
-      "source": "C.D. Howe Institute",
-      "fetched": 24,
-      "kept": 2
+      "source": "ISED",
+      "fetched": 20,
+      "kept": 4
     },
     {
       "source": "CP24",
       "fetched": 200,
       "kept": 4
+    },
+    {
+      "source": "C.D. Howe Institute",
+      "fetched": 24,
+      "kept": 2
     }
   ]
 }
