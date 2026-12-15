@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 15, 2026, 7:56 AM ET",
+  "generated_at": "Dec 15, 2026, 8:30 AM ET",
   "date_key": "2026-12-15",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -37,18 +37,6 @@
       "sector": "General",
       "time": "Dec 15",
       "date": "2026-12-15T10:45:33.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "EXCLUSIVE: W5 airport corruption investigation prompts national task force",
-      "url": "https://www.cp24.com/news/canada/2026/12/14/exclusive-w5-airport-corruption-investigation-prompts-national-task-force/",
-      "image": "https://www.cp24.com/resizer/v2/OXNDIENMQZHZPL7OCNG4YL2GYA.png?auth=cc8f48c3c03cb029b4155695424314e6cac15b68aac2ac3bb9c8aabd5eb24a35&smart=true&width=1920&height=1080",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Infrastructure",
-      "time": "Dec 14",
-      "date": "2026-12-14T20:34:51.000Z",
       "group": "sector"
     },
     {
@@ -144,7 +132,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 15",
-      "date": "2026-12-15T12:56:22.826Z",
+      "date": "2026-12-15T13:30:26.895Z",
       "group": "policy"
     },
     {
@@ -244,19 +232,14 @@
   ],
   "feed_status": [
     {
-      "source": "Bank of Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
     },
     {
-      "source": "CDEV",
+      "source": "Bank of Canada",
       "fetched": 20,
-      "kept": 0
+      "kept": 3
     },
     {
       "source": "Finance Canada",
@@ -264,14 +247,14 @@
       "kept": 2
     },
     {
+      "source": "CDEV",
+      "fetched": 20,
+      "kept": 0
+    },
+    {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
     },
     {
       "source": "ISED",
@@ -282,6 +265,11 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
     }
   ]
 }
