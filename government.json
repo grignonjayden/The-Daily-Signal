@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 15, 2026, 11:11 AM ET",
+  "generated_at": "Dec 15, 2026, 11:45 AM ET",
   "date_key": "2026-12-15",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Government of Canada invests $45 million to advance innovation in the mining sector",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-invests-45-million-to-advance-innovation-in-the-mining-sector.html",
+      "image": "",
+      "source": "ISED",
+      "badge": "ISED",
+      "analysis": false,
+      "sector": "Minerals",
+      "time": "Dec 15",
+      "date": "2026-12-15T16:41:38.000Z",
+      "group": "sector"
+    },
     {
       "title": "Minister McKnight to highlight support for Windset Farms and new funding opportunities",
       "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-mcknight-to-highlight-support-for-windset-farms-and-new-funding-opportunities.html",
@@ -37,18 +49,6 @@
       "sector": "Autos",
       "time": "Dec 15",
       "date": "2026-12-15T15:38:40.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Government of Canada announces transformational investment in Algoma Steel to advance major domestic expansion",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-invests-in-algoma-steel-to-advance-major-domestic-expansion.html",
-      "image": "",
-      "source": "ISED",
-      "badge": "ISED",
-      "analysis": false,
-      "sector": "Defence",
-      "time": "Dec 15",
-      "date": "2026-12-15T15:31:04.000Z",
       "group": "sector"
     },
     {
@@ -254,24 +254,14 @@
       "kept": 4
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 2
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 0
     },
     {
-      "source": "ISED",
-      "fetched": 20,
+      "source": "CP24",
+      "fetched": 200,
       "kept": 4
-    },
-    {
-      "source": "C.D. Howe Institute",
-      "fetched": 24,
-      "kept": 2
     },
     {
       "source": "Canada Media Fund",
@@ -279,8 +269,18 @@
       "kept": 2
     },
     {
-      "source": "CP24",
-      "fetched": 200,
+      "source": "C.D. Howe Institute",
+      "fetched": 24,
+      "kept": 2
+    },
+    {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 2
+    },
+    {
+      "source": "ISED",
+      "fetched": 20,
       "kept": 4
     }
   ]
