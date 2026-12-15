@@ -1,19 +1,40 @@
 {
-  "generated_at": "Dec 15, 2026, 6:04 AM ET",
+  "generated_at": "Dec 15, 2026, 6:07 AM ET",
   "date_key": "2026-12-15",
-  "updated_ts": 1797332644124,
+  "updated_ts": 1797332845545,
   "articles": [
     {
-      "title": "Carney in Miami for G20 summit hosted by Trump; pushes for AI safeguards",
+      "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+      "snippet": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108570743-1797323524521-gettyimages-2309870416-0d6a9069_icipd6mm.jpeg?v=1797323670&w=1920&h=1080",
+      "time": "Dec 15, 5:15 AM",
+      "coverage": 10,
+      "region": "us",
+      "ts": 1797329742000
+    },
+    {
+      "title": "Carney concluding G20 summit meeting with Mexican, Brazilian and Korean counterparts",
       "source": "CTV News",
-      "url": "https://www.ctvnews.ca/canada/article/carney-in-miami-for-g20-summit-hosted-by-trump-pushes-for-ai-safeguards/",
-      "snippet": "Prime Minister Mark Carney arrived in Miami on Sunday for the G20 summit hosted by U.S. President Donald Trump, with Carney pledging to push for international co-operation on security and regulation for artificial…",
-      "image": "https://www.ctvnews.ca/resizer/v2/WCFEADJCOJEH3D7C7FJWO3DE4M.JPG?auth=7a62658e07b5b076887e4147348e849e9c66979e42fefe00cbf6d21e442ac15f&smart=true&width=4686&height=3081",
-      "time": "Dec 14, 7:26 PM",
-      "coverage": 11,
+      "url": "https://www.ctvnews.ca/politics/article/carney-concluding-g20-summit-meeting-with-mexican-brazilian-and-korean-counterparts/",
+      "snippet": "Prime Minister Mark Carney will see his last day at the G20 Summit in Miami include meetings with the leaders of Mexico, Brazil and South Korea, in keeping with his focus on middle powers.",
+      "image": "https://www.ctvnews.ca/resizer/v2/NK3ALBYIT6ZHLTHCHC44233HUM.jpg?auth=8551d634af7e95faf25ae984f89a9df5c00ab81be3c535578566d6beefde365d&smart=true&width=1400&height=932",
+      "time": "Dec 15, 5:41 AM",
+      "coverage": 8,
       "region": "ca",
-      "canus": true,
-      "ts": 1797294402000
+      "ts": 1797331283000
+    },
+    {
+      "title": "Senators pay tribute to former prime minister Paul Martin",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/politics/article/senators-pay-tribute-to-the-late-paul-martin/",
+      "snippet": "Senators in Ottawa paid tribute to former prime minister Paul Martin today.",
+      "image": "https://www.ctvnews.ca/resizer/v2/HLVGTIORCMJIS4TS7ME3QVANKE.jpg?auth=cb3c9c4bf418552fe5b7dc32fa6ec646fdbc5a8284a833ed4638269de6d30718&smart=true&width=1400&height=964",
+      "time": "Dec 15, 12:10 AM",
+      "coverage": 8,
+      "region": "ca",
+      "ts": 1797311441000
     },
     {
       "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
@@ -26,40 +47,6 @@
       "region": "us",
       "affects": "Trade rules decide what Canadian exporters can sell in the U.S., our biggest customer.",
       "ts": 1797323628000
-    },
-    {
-      "title": "Carney issues direct rebuke to Putin over Ukraine war in G20 speech",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/politics/article-mark-carney-vladimir-putin-g20-summit-russia-war-in-ukraine/",
-      "snippet": "Russian President cites UN Charter’s ‘right to self-determination’ as pretext for invasion, prompting PM to retort that it calls for peaceful settlement of disputes",
-      "image": "https://www.theglobeandmail.com/resizer/v2/625UNCLG6RE6TNLEOMGSUDJLDQ.JPG?auth=6fd24b3889ca34642ac3b326bd254207f82fd547c80f63cd7e594c000969259f&smart=true&width=8256&height=5504",
-      "time": "Dec 14, 3:31 PM",
-      "coverage": 8,
-      "region": "ca",
-      "ts": 1797280279000
-    },
-    {
-      "title": "Senators pay tribute to former prime minister Paul Martin",
-      "source": "CTV News",
-      "url": "https://www.ctvnews.ca/politics/article/senators-pay-tribute-to-the-late-paul-martin/",
-      "snippet": "Senators in Ottawa paid tribute to former prime minister Paul Martin today.",
-      "image": "https://www.ctvnews.ca/resizer/v2/HLVGTIORCMJIS4TS7ME3QVANKE.jpg?auth=cb3c9c4bf418552fe5b7dc32fa6ec646fdbc5a8284a833ed4638269de6d30718&smart=true&width=1400&height=964",
-      "time": "Dec 15, 12:10 AM",
-      "coverage": 7,
-      "region": "ca",
-      "ts": 1797311441000
-    },
-    {
-      "title": "Mexico and the U.S. fail to strike a trade deal as G20 summit kicks off, Mexican president says",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/international/2026/12/14/mexico-and-the-us-push-for-an-interim-trade-deal-ahead-of-the-g20-summit/",
-      "snippet": "Mexico and the United States had raced to reach an interim trade agreement but fell short of clinching a deal, Mexico’s president said at the G20 summit.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/JMGJBNJFTZDK5IXYWT5DNYSLSY.jpg?auth=04cd5abc53c649fc27820fc2758259bc573f50957232fa93053e8dc7db3b97ce&smart=true&width=3152&height=2104",
-      "time": "Dec 14, 5:44 PM",
-      "coverage": 8,
-      "region": "us",
-      "affects": "Trade rules decide what Canadian exporters can sell in the U.S., our biggest customer.",
-      "ts": 1797288273000
     },
     {
       "title": "National home sales fell 4.4 per cent in November after first Bank of Canada rate hike",
@@ -84,15 +71,27 @@
       "ts": 1797316861000
     },
     {
-      "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit",
+      "title": "Canadian pilot who dropped political leaflets over Cuba is arrested in U.S.",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-pilot-cuba-leaflets-steven-mylrea/",
+      "snippet": "Cuban President Miguel Díaz-Canel called the pamphlet drop an anti-government provocation",
+      "image": "https://www.theglobeandmail.com/resizer/v2/MN4IQR6MWNAXNGGEABEVHTXXJI.jpg?auth=c0b843a50f66c2074cc5232c0356514b2f79f7e5abc25fd293243104cf7a5f0e&smart=true&width=1769&height=1179",
+      "time": "Dec 14, 4:35 PM",
+      "coverage": 7,
+      "region": "ca",
+      "canus": true,
+      "ts": 1797284136000
+    },
+    {
+      "title": "Pedestrian dies after being struck by vehicle in Brampton",
       "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/14/the-need-for-ai-guardrails-brings-some-early-consensus-among-world-leaders-at-the-g20-summit/",
-      "snippet": "Presidents and prime ministers from Finland to the U.K. to Russia raised the alarm on the need to control the rapid development of artificial intelligence.",
-      "image": "https://www.cp24.com/resizer/v2/U72PLUN3NVLV6O42KJ7QBRIOTY.jpg?auth=e463fe943b3e902156c92e3531f6d1da348c9fbe1b4cb2b9b80b13f3e8a1e3e8&smart=true&width=1400&height=787",
-      "time": "Dec 14, 6:39 PM",
-      "coverage": 6,
-      "region": "world",
-      "ts": 1797291589000
+      "url": "https://www.cp24.com/local/toronto/2026/12/15/pedestrian-dies-after-being-struck-by-vehicle-in-brampton/",
+      "snippet": "One person has died after being struck by a vehicle in Brampton.",
+      "image": "https://www.cp24.com/resizer/v2/XCHSAKW745CAXFQ3KM6NB3WRYI.jpg?auth=2f90b15ff0e6c45bce0fddd71549948a77f3f5d306dfc9659114827b415b987c&smart=true&width=5472&height=3648",
+      "time": "Dec 15, 1:09 AM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1797314986000
     },
     {
       "title": "Sisson Mine in New Brunswick named a 'strategic project' by the European Union",
@@ -170,10 +169,21 @@
       "snippet": "Prime Minister Mark Carney arrived in Miami on Sunday for the G20 summit hosted by U.S. President Donald Trump, with Carney pledging to push for international co-operation on security and regulation for artificial…",
       "image": "https://www.ctvnews.ca/resizer/v2/WCFEADJCOJEH3D7C7FJWO3DE4M.JPG?auth=7a62658e07b5b076887e4147348e849e9c66979e42fefe00cbf6d21e442ac15f&smart=true&width=4686&height=3081",
       "time": "Dec 14, 7:26 PM",
-      "coverage": 11,
+      "coverage": 10,
       "region": "ca",
       "canus": true,
       "ts": 1797294402000
+    },
+    {
+      "title": "Senators pay tribute to former prime minister Paul Martin",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/politics/article/senators-pay-tribute-to-the-late-paul-martin/",
+      "snippet": "Senators in Ottawa paid tribute to former prime minister Paul Martin today.",
+      "image": "https://www.ctvnews.ca/resizer/v2/HLVGTIORCMJIS4TS7ME3QVANKE.jpg?auth=cb3c9c4bf418552fe5b7dc32fa6ec646fdbc5a8284a833ed4638269de6d30718&smart=true&width=1400&height=964",
+      "time": "Dec 15, 12:10 AM",
+      "coverage": 8,
+      "region": "ca",
+      "ts": 1797311441000
     },
     {
       "title": "Carney issues direct rebuke to Putin over Ukraine war in G20 speech",
@@ -185,17 +195,6 @@
       "coverage": 8,
       "region": "ca",
       "ts": 1797280279000
-    },
-    {
-      "title": "Senators pay tribute to former prime minister Paul Martin",
-      "source": "CTV News",
-      "url": "https://www.ctvnews.ca/politics/article/senators-pay-tribute-to-the-late-paul-martin/",
-      "snippet": "Senators in Ottawa paid tribute to former prime minister Paul Martin today.",
-      "image": "https://www.ctvnews.ca/resizer/v2/HLVGTIORCMJIS4TS7ME3QVANKE.jpg?auth=cb3c9c4bf418552fe5b7dc32fa6ec646fdbc5a8284a833ed4638269de6d30718&smart=true&width=1400&height=964",
-      "time": "Dec 15, 12:10 AM",
-      "coverage": 7,
-      "region": "ca",
-      "ts": 1797311441000
     },
     {
       "title": "National home sales fell 4.4 per cent in November after first Bank of Canada rate hike",
@@ -619,6 +618,15 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108568310-1796917939025-US-POLITICS-CONGRESS-CYBER-DAVIES-2308584787-Getty.jpg?v=1796938039&w=1920&h=1080"
     },
     {
+      "time": "6:00 AM",
+      "title": "Globe and Mail — After a career of ‘great highs and lows,’ artist Paul Wong wants to celebrate Canada’s artistic identity",
+      "url": "https://www.theglobeandmail.com/culture/article-paul-wong-parliamentary-visual-artist-laureate/",
+      "ts": 1797332400000,
+      "region": "ca",
+      "snippet": "Canada’s first-ever Parliamentary Visual Artist Laureate reflects on how he got here and what comes next",
+      "image": "https://www.theglobeandmail.com/resizer/v2/FM6F5NHN6VGVZA2QTWNBKG4S2E.JPG?auth=5986c9b18e6882c63d091854de8d7315289da4b8fdc32949aec30f3c62c6fd5e&smart=true&width=4000&height=2667"
+    },
+    {
       "time": "5:55 AM",
       "title": "CP24 — Can data centres get public buy-in? One Alberta farmer thinks he's found a way",
       "url": "https://www.cp24.com/news/canada/2026/12/15/can-data-centres-get-public-buy-in-one-alberta-farmer-thinks-hes-found-a-way/",
@@ -661,15 +669,6 @@
       "ts": 1797331343000,
       "region": "us",
       "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBE0ZN_L.jpg"
-    },
-    {
-      "time": "5:41 AM",
-      "title": "CTV News — Carney concluding G20 summit meeting with Mexican, Brazilian and Korean counterparts",
-      "url": "https://www.ctvnews.ca/politics/article/carney-concluding-g20-summit-meeting-with-mexican-brazilian-and-korean-counterparts/",
-      "ts": 1797331283000,
-      "region": "ca",
-      "snippet": "Prime Minister Mark Carney will see his last day at the G20 Summit in Miami include meetings with the leaders of Mexico, Brazil and South Korea, in keeping with his focus on middle powers.",
-      "image": "https://www.ctvnews.ca/resizer/v2/NK3ALBYIT6ZHLTHCHC44233HUM.jpg?auth=8551d634af7e95faf25ae984f89a9df5c00ab81be3c535578566d6beefde365d&smart=true&width=1400&height=932"
     },
     {
       "time": "5:38 AM",
