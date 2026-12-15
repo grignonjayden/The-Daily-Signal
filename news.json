@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 15, 2026, 6:14 AM ET",
+  "generated_at": "Dec 15, 2026, 6:17 AM ET",
   "date_key": "2026-12-15",
-  "updated_ts": 1797333247477,
+  "updated_ts": 1797333466693,
   "articles": [
     {
       "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
@@ -127,6 +127,18 @@
       "ts": 1797267045000
     },
     {
+      "title": "Ottawa residents pick Brooklyn Avenue to rename Trump Avenue",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12192112/trump-avenue-ottawa-rename/",
+      "snippet": "Days are numbered for Ottawa street signs bearing the name of U.S. President Donald Trump as local residents have chosen to rename the street to Brooklyn Avenue.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/trump-avenue.jpg?quality=65&#038;strip=all",
+      "time": "Dec 14, 2:41 PM",
+      "coverage": 4,
+      "region": "ca",
+      "canus": true,
+      "ts": 1797277279000
+    },
+    {
       "title": "A timeline of cyberattacks and data breaches that hit Canadians in 2026",
       "source": "Global News",
       "url": "https://globalnews.ca/news/12191602/canada-cyber-attacks-security-2026/",
@@ -147,17 +159,6 @@
       "coverage": 3,
       "region": "world",
       "ts": 1797332417000
-    },
-    {
-      "title": "Peel police recover over $2.5 million in stolen property",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/14/peel-police-recover-over-2-5-million-in-stolen-property/",
-      "snippet": "Peel police say they recovered over $2.5 million worth of stolen property, tractors and trailers, in Halton Hills. Authorities with the Commercial Auto Crime Bureau say they received information on a stolen tractor…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/14/stolen-tractors-scaled.jpg",
-      "time": "Dec 14, 7:25 PM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1797294301000
     }
   ],
   "articles_ca": [
@@ -229,6 +230,18 @@
       "ts": 1797314325000
     },
     {
+      "title": "Ottawa residents pick Brooklyn Avenue to rename Trump Avenue",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12192112/trump-avenue-ottawa-rename/",
+      "snippet": "Days are numbered for Ottawa street signs bearing the name of U.S. President Donald Trump as local residents have chosen to rename the street to Brooklyn Avenue.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/trump-avenue.jpg?quality=65&#038;strip=all",
+      "time": "Dec 14, 2:41 PM",
+      "coverage": 4,
+      "region": "ca",
+      "canus": true,
+      "ts": 1797277279000
+    },
+    {
       "title": "A timeline of cyberattacks and data breaches that hit Canadians in 2026",
       "source": "Global News",
       "url": "https://globalnews.ca/news/12191602/canada-cyber-attacks-security-2026/",
@@ -260,17 +273,6 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797289800000
-    },
-    {
-      "title": "Which Canadian sectors stand to benefit from the trade deal with India?",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12191565/canada-india-trade-deal-impact/",
-      "snippet": "India's prime minister, Narendra Modi, spoke along side Prime Minister Mark Carney in a joint address on Sunday and spoke about the value of Canada's pension investments.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177432243-e1797279062142.jpg?quality=65&#038;strip=all",
-      "time": "Dec 14, 4:10 PM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1797282630000
     },
     {
       "title": "Identos acquires 2Keys from Interac, terms of the deal not disclosed",
@@ -445,15 +447,16 @@
       "ts": 1797330600000
     },
     {
-      "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss",
-      "snippet": "The court turned away cases arguing laws in Louisiana and Texas violated the US Constitution.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3adf/live/bb6cc4d0-f7f2-11f1-955c-975520b26ff2.jpg",
-      "time": "Dec 14, 6:16 PM",
-      "coverage": 3,
+      "title": "AstraZeneca Finds Obesity Niche With $11.2 Billion Rhythm Deal",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion",
+      "snippet": "AstraZeneca Plc agreed to buy US biotech Rhythm Pharmaceuticals Inc in a $11.2 billion deal that carves out a niche area in treating some of the most uncommon forms of obesity.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 15, 2:08 AM",
+      "coverage": 2,
       "region": "us",
-      "ts": 1797290182000
+      "ts": 1797318485000
     }
   ],
   "outlets": [
@@ -475,8 +478,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -564,6 +567,51 @@
   ],
   "ticker": [
     {
+      "time": "6:14 AM",
+      "title": "CP24 — Russian delegation arrives in Belarus for POW exchange with Ukraine",
+      "url": "https://www.cp24.com/news/world/2026/12/15/russian-delegation-arrives-in-belarus-for-pow-exchange-with-ukraine/",
+      "ts": 1797333290000,
+      "region": "world",
+      "snippet": "A Russian delegation arrived in Belarus on Tuesday, Belarusian state news agency Belta reported, for what is expected to be the biggest exchange of prisoners of war with Ukraine since Russia’s full-scale invasion of…",
+      "image": "https://www.cp24.com/resizer/v2/GRUB6IN7GTEYO3Y335F5JK52VE.jpg?auth=9ac7f91bab5a125a14086afccebbc779b773fcddcadea932cc774daa4e1500e6&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "6:12 AM",
+      "title": "Globe and Mail — Morning Update: AI at the G20",
+      "url": "https://www.theglobeandmail.com/canada/article-morning-update-ai-at-the-g20/",
+      "ts": 1797333157000,
+      "region": "world",
+      "snippet": "Also in today’s edition: Israel’s inquiry and the latest inflation report",
+      "image": "https://www.theglobeandmail.com/resizer/v2/TZYTNYBLWRCSBDI6VN73CZ5OGI.JPG?auth=32877d8a254171e95faad2d4e2cd96fa15f731d8a44cca243199f4110c11566f&smart=true&width=3808&height=2144"
+    },
+    {
+      "time": "6:11 AM",
+      "title": "NPR — Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+      "ts": 1797333060000,
+      "region": "us",
+      "snippet": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2666+0+0/resize/4000x2666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F9a%2F08b6c0e845f78a579add1e7d46f8%2Fgettyimages-2304389203.jpg"
+    },
+    {
+      "time": "6:10 AM",
+      "title": "CP24 — Looking for a great deal online? Be carful of pop-up ads that may be too good to be true",
+      "url": "https://www.cp24.com/local/toronto/2026/12/15/looking-for-a-great-deal-online-be-carful-of-pop-up-ads-that-may-be-too-good-to-be-true/",
+      "ts": 1797333058000,
+      "region": "ca",
+      "snippet": "An Ontario couple and Toronto woman say they did not recieve what they ordered after buying items through pop ads this holiday season.",
+      "image": "https://www.cp24.com/resizer/v2/PQVA5KB465GXFD7LLSPZKLOHMY.png?auth=1ab3cd7916236eadd91fe798399946c4a166b9c7873082894b0e4d47e5485e25&smart=true&width=1920&height=1080"
+    },
+    {
+      "time": "6:10 AM",
+      "title": "CP24 — World stocks drop after Wall Street ends lower in a shaky day of trading",
+      "url": "https://www.cp24.com/news/money/2026/12/15/world-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
+      "ts": 1797333038000,
+      "region": "us",
+      "snippet": "World shares slipped Tuesday after U.S. stocks retreated on renewed selling of companies linked to artificial intelligence. U.S. futures climbed and oil prices moved lower.",
+      "image": "https://www.cp24.com/resizer/v2/UKWSLTPS3RVSY5PRHTL6RLNUW4.jpg?auth=3592de97d3eb578b506e94694bfd5436babe1d4b6128cb41760c298a8c49eb00&smart=true&width=1400&height=933"
+    },
+    {
       "time": "6:07 AM",
       "title": "CNBC — AstraZeneca to buy obesity drugmaker Rhythm in $11.2 billion deal",
       "url": "https://www.cnbc.com/2026/12/15/astrazeneca-to-buy-obesity-drugmaker-rhythm.html",
@@ -626,48 +674,6 @@
       "region": "us",
       "snippet": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
       "image": "https://image.cnbcfm.com/api/v1/image/108568310-1796917939025-US-POLITICS-CONGRESS-CYBER-DAVIES-2308584787-Getty.jpg?v=1796938039&w=1920&h=1080"
-    },
-    {
-      "time": "6:00 AM",
-      "title": "Globe and Mail — After a career of ‘great highs and lows,’ artist Paul Wong wants to celebrate Canada’s artistic identity",
-      "url": "https://www.theglobeandmail.com/culture/article-paul-wong-parliamentary-visual-artist-laureate/",
-      "ts": 1797332400000,
-      "region": "ca",
-      "snippet": "Canada’s first-ever Parliamentary Visual Artist Laureate reflects on how he got here and what comes next",
-      "image": "https://www.theglobeandmail.com/resizer/v2/FM6F5NHN6VGVZA2QTWNBKG4S2E.JPG?auth=5986c9b18e6882c63d091854de8d7315289da4b8fdc32949aec30f3c62c6fd5e&smart=true&width=4000&height=2667"
-    },
-    {
-      "time": "5:57 AM",
-      "title": "Investing.com — Why is Cabaletta Bio stock gaining today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-cabaletta-bio-stock-gaining-today-93CH-5086964",
-      "ts": 1797332262000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXNPEC0L0PD_M.jpg"
-    },
-    {
-      "time": "5:55 AM",
-      "title": "Investing.com — Why is HF Sinclair stock rallying today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-hf-sinclair-stock-rallying-today-93CH-5086961",
-      "ts": 1797332152000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXNPEC0K08U_M.jpg"
-    },
-    {
-      "time": "5:55 AM",
-      "title": "Investing.com — Why is Zimmer Biomet stock climbing today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-zimmer-biomet-stock-climbing-today-93CH-5086960",
-      "ts": 1797332113000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXMPEB59082_M.jpg"
-    },
-    {
-      "time": "5:55 AM",
-      "title": "CP24 — Can data centres get public buy-in? One Alberta farmer thinks he's found a way",
-      "url": "https://www.cp24.com/news/canada/2026/12/15/can-data-centres-get-public-buy-in-one-alberta-farmer-thinks-hes-found-a-way/",
-      "ts": 1797332112000,
-      "region": "ca",
-      "snippet": "Data centres have long existed in communities with little fanfare, housing the computing hardware that drives the technology the world runs on every day. But with the boom in artificial intelligence, their footprint…",
-      "image": "https://www.cp24.com/resizer/v2/BSTUHIH34JTAOEBIQJ6UBJZENI.jpg?auth=dce60775d95423a3247cfe42960a1a8978cf96fe431d91fc7a08c796324be36a&smart=true&width=1400&height=870"
     }
   ]
 }
