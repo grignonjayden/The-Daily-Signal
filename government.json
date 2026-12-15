@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 15, 2026, 3:01 PM ET",
+  "generated_at": "Dec 15, 2026, 3:35 PM ET",
   "date_key": "2026-12-15",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -148,6 +148,18 @@
       "group": "sector"
     },
     {
+      "title": "Bank of Canada's Macklem warns AI poses risks to cyber, financial stability",
+      "url": "https://www.cbc.ca/news/business/macklem-ai-risk-9.7462772?cmp=rss",
+      "image": "https://i.cbc.ca/ais/5cbd3c4d-eed1-4236-9fb2-2f866ede434e,1797365731506/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C7467%2C4200%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 15",
+      "date": "2026-12-15T20:23:39.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Bank of Canada’s Macklem warns AI poses cyber, financial stability risks",
       "url": "https://www.cp24.com/news/canada/2026/12/15/bank-of-canadas-macklem-warns-ai-poses-cyber-financial-stability-risks/",
       "image": "https://www.cp24.com/resizer/v2/QGKFXEOE2LJSRQLT3DQ2WGMYNA.jpg?auth=d24fdfbac1829deec680588d4979aed484cac5af301bde33b75a21fffc9b1db0&smart=true&width=1400&height=1000",
@@ -206,18 +218,6 @@
       "time": "Dec 15",
       "date": "2026-12-15T14:20:03.000Z",
       "group": "policy"
-    },
-    {
-      "title": "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say",
-      "url": "https://www.cbc.ca/news/business/cpi-inflation-november-9.7460429?cmp=rss",
-      "image": "https://i.cbc.ca/ais/f52f466e-c26f-43c9-9088-8b3573620b1f,1797256840911/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 14",
-      "date": "2026-12-14T13:36:22.000Z",
-      "group": "policy"
     }
   ],
   "sources": [
@@ -256,14 +256,14 @@
   ],
   "feed_status": [
     {
-      "source": "Bank of Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
+    },
+    {
+      "source": "Bank of Canada",
+      "fetched": 20,
+      "kept": 3
     },
     {
       "source": "CDEV",
@@ -273,11 +273,6 @@
     {
       "source": "Finance Canada",
       "fetched": 20,
-      "kept": 2
-    },
-    {
-      "source": "C.D. Howe Institute",
-      "fetched": 24,
       "kept": 2
     },
     {
@@ -294,6 +289,11 @@
       "source": "ISED",
       "fetched": 20,
       "kept": 4
+    },
+    {
+      "source": "C.D. Howe Institute",
+      "fetched": 24,
+      "kept": 2
     }
   ]
 }
