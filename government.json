@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 16, 2026, 4:31 PM ET",
+  "generated_at": "Dec 16, 2026, 5:05 PM ET",
   "date_key": "2026-12-16",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Legislation passes to ease grocery costs, support homeownership, and encourage homebuilding",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/12/legislation-passes-to-ease-grocery-costs-support-homeownership-and-encourage-homebuilding.html",
+      "image": "",
+      "source": "Finance Canada",
+      "badge": "FIN",
+      "analysis": false,
+      "sector": "Housing",
+      "time": "Dec 16",
+      "date": "2026-12-16T21:56:46.000Z",
+      "group": "sector"
+    },
     {
       "title": "Major projects legislation C-39 passes Senate, receives royal assent",
       "url": "https://www.cp24.com/news/canada/2026/12/16/major-projects-legislation-c-39-passes-senate-receives-royal-assent/",
@@ -136,18 +148,6 @@
       "group": "sector"
     },
     {
-      "title": "Canada Growth Fund invests $125 million to expand Indigenous ownership of Northern telecommunications infrastructure and improve connectivity across the North",
-      "url": "https://www.canada.ca/en/department-finance/news/2026/12/canada-growth-fund-invests-125-million-to-expand-indigenous-ownership-of-northern-telecommunications-infrastructure-and-improve-connectivity-across.html",
-      "image": "",
-      "source": "Finance Canada",
-      "badge": "FIN",
-      "analysis": false,
-      "sector": "Infrastructure",
-      "time": "Dec 10",
-      "date": "2026-12-10T14:16:30.000Z",
-      "group": "sector"
-    },
-    {
       "title": "Falling gas prices ease inflation risks, but pressures remain: Macklem",
       "url": "https://www.cp24.com/news/money/2026/12/15/falling-gas-prices-ease-inflation-risks-but-pressures-remain-macklem/",
       "image": "https://www.cp24.com/resizer/v2/WJ54GMW6IQFK5ZWOOOCWY3T3IU.jpg?auth=691ea8528d476bba5ebcde726114324e408d912f0d6402ca0091374caa134afa&smart=true&width=1400&height=917",
@@ -271,6 +271,16 @@
       "kept": 2
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
+    },
+    {
+      "source": "CDEV",
+      "fetched": 20,
+      "kept": 1
+    },
+    {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 1
@@ -281,19 +291,9 @@
       "kept": 3
     },
     {
-      "source": "CDEV",
-      "fetched": 20,
-      "kept": 1
-    },
-    {
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
     }
   ]
 }
