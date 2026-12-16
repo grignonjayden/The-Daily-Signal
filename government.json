@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 16, 2026, 6:14 PM ET",
+  "generated_at": "Dec 16, 2026, 6:38 PM ET",
   "date_key": "2026-12-16",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Carney fined $100 for delayed disclosure of friendship with Telesat CEO",
+      "url": "https://www.cbc.ca/news/politics/mark-carney-telesat-ceo-disclosure-penalty-ethics-commissioner-9.7464825?cmp=rss",
+      "image": "https://i.cbc.ca/ais/8efb97a4-a982-4853-bee6-104eaf63e5cc,1797462278319/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C7501%2C4219%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 16",
+      "date": "2026-12-16T23:16:57.000Z",
+      "group": "sector"
+    },
     {
       "title": "Legislation passes to ease grocery costs, support homeownership, and encourage homebuilding",
       "url": "https://www.canada.ca/en/department-finance/news/2026/12/legislation-passes-to-ease-grocery-costs-support-homeownership-and-encourage-homebuilding.html",
@@ -61,18 +73,6 @@
       "sector": "Infrastructure",
       "time": "Dec 16",
       "date": "2026-12-16T17:45:43.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Oil and gas mergers and acquisitions surged in Canada in 2026, boosted by high crude prices, policy shifts",
-      "url": "https://www.cbc.ca/news/canada/calgary/oil-and-gas-mergers-and-acquisitions-surged-in-canada-in-2026-boosted-by-high-crude-prices-policy-shifts-9.7463827?cmp=rss",
-      "image": "https://i.cbc.ca/ais/113cd61d-53fe-4a42-accf-484c7d297310,1797436959751/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C21%2C5798%2C3261%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Energy",
-      "time": "Dec 16",
-      "date": "2026-12-16T16:29:24.000Z",
       "group": "sector"
     },
     {
@@ -261,24 +261,19 @@
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 1
+    },
+    {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
     },
     {
       "source": "Canada Media Fund",
@@ -293,6 +288,11 @@
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
+      "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     }
   ]
