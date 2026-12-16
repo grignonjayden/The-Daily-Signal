@@ -1,8 +1,32 @@
 {
-  "generated_at": "Dec 16, 2026, 11:33 AM ET",
+  "generated_at": "Dec 16, 2026, 12:07 PM ET",
   "date_key": "2026-12-16",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
+      "url": "https://www.cp24.com/news/money/2026/12/16/canadian-oil-and-gas-ma-surges-in-2026-boosted-by-high-crude-prices-policy-shifts/",
+      "image": "https://www.cp24.com/resizer/v2/5YDDNGOFBFEIVFYG6AGSMHLVUY.jpg?auth=408af4c6bbb80a92c7339869b2c3aff1029dc7aa2db1a3100cce72185df77bc2&smart=true&width=2400&height=1629",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Energy",
+      "time": "Dec 16",
+      "date": "2026-12-16T17:14:50.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Oil and gas mergers and acquisitions surged in Canada in 2026, boosted by high crude prices, policy shifts",
+      "url": "https://www.cbc.ca/news/canada/calgary/oil-and-gas-mergers-and-acquisitions-surged-in-canada-in-2026-boosted-by-high-crude-prices-policy-shifts-9.7463827?cmp=rss",
+      "image": "https://i.cbc.ca/ais/113cd61d-53fe-4a42-accf-484c7d297310,1797436959751/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C21%2C5798%2C3261%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Energy",
+      "time": "Dec 16",
+      "date": "2026-12-16T16:29:24.000Z",
+      "group": "sector"
+    },
     {
       "title": "Government of Canada highlights more than $142 million to grow Canada’s food processing sector",
       "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-highlights-more-than-142-million-to-grow-canadas-food-processing-sector.html",
@@ -13,18 +37,6 @@
       "sector": "General",
       "time": "Dec 16",
       "date": "2026-12-16T15:45:00.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
-      "url": "https://www.cp24.com/news/money/2026/12/16/canadian-oil-and-gas-ma-surges-in-2026-boosted-by-high-crude-prices-policy-shifts/",
-      "image": "https://www.cp24.com/resizer/v2/5YDDNGOFBFEIVFYG6AGSMHLVUY.jpg?auth=408af4c6bbb80a92c7339869b2c3aff1029dc7aa2db1a3100cce72185df77bc2&smart=true&width=2400&height=1629",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Energy",
-      "time": "Dec 16",
-      "date": "2026-12-16T13:14:50.000Z",
       "group": "sector"
     },
     {
@@ -49,18 +61,6 @@
       "sector": "Trade",
       "time": "Dec 15",
       "date": "2026-12-15T19:35:49.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Ottawa funds engineering study to help Algoma Steel pivot away from U.S.",
-      "url": "https://www.cbc.ca/news/canada/sudbury/ottawa-engineering-study-algoma-9.7462638?cmp=rss",
-      "image": "https://i.cbc.ca/ais/267c70c8-14c7-4732-82ba-ff41f034b89f,1778774284430/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C150%2C3018%2C1697%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 15",
-      "date": "2026-12-15T18:57:14.000Z",
       "group": "sector"
     },
     {
@@ -256,14 +256,14 @@
   ],
   "feed_status": [
     {
-      "source": "Bank of Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 4
+    },
+    {
+      "source": "Bank of Canada",
+      "fetched": 20,
+      "kept": 3
     },
     {
       "source": "Finance Canada",
@@ -271,12 +271,7 @@
       "kept": 2
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
-    },
-    {
-      "source": "Canada Media Fund",
+      "source": "C.D. Howe Institute",
       "fetched": 0,
       "kept": 0
     },
@@ -286,7 +281,7 @@
       "kept": 0
     },
     {
-      "source": "C.D. Howe Institute",
+      "source": "Canada Media Fund",
       "fetched": 0,
       "kept": 0
     },
@@ -294,6 +289,11 @@
       "source": "ISED",
       "fetched": 20,
       "kept": 4
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
     }
   ]
 }
