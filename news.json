@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 16, 2026, 12:49 AM ET",
+  "generated_at": "Dec 16, 2026, 12:52 AM ET",
   "date_key": "2026-12-16",
-  "updated_ts": 1797400148736,
+  "updated_ts": 1797400370431,
   "articles": [
     {
       "title": "Trump says Canada ‘ripping us off,’ but predicts U.S. will make trade deal",
@@ -151,16 +151,16 @@
       "ts": 1797374237000
     },
     {
-      "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-      "snippet": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108257498-1797366697807-108257498-1769518558364-gettyimages-2257849777-AFP_94443QW.jpeg?v=1797366793&w=1920&h=1080",
-      "time": "Dec 15, 8:16 PM",
+      "title": "Toronto police believe suspect in fatal shooting of American man has fled to London, England",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/15/toronto-police-believe-suspect-in-fatal-shooting-of-american-man-has-fled-to-london-england/",
+      "snippet": "Toronto Police investigators have identified a suspect in the fatal shooting of an American man in the Alexandra Park area last weekend. Mohammad Kabir Hakimi, 26, of Toronto, is wanted for second degree murder in…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/12/allen-bethea-1024x576.jpg",
+      "time": "Dec 15, 4:27 PM",
       "coverage": 4,
-      "region": "us",
-      "affects": "U.S. border and immigration rules can change travel and migration into Canada.",
-      "ts": 1797383808000
+      "region": "ca",
+      "canus": true,
+      "ts": 1797370055000
     }
   ],
   "articles_ca": [
@@ -278,6 +278,18 @@
       "ts": 1797349405000
     },
     {
+      "title": "Toronto police believe suspect in fatal shooting of American man has fled to London, England",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/15/toronto-police-believe-suspect-in-fatal-shooting-of-american-man-has-fled-to-london-england/",
+      "snippet": "Toronto Police investigators have identified a suspect in the fatal shooting of an American man in the Alexandra Park area last weekend. Mohammad Kabir Hakimi, 26, of Toronto, is wanted for second degree murder in…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/12/allen-bethea-1024x576.jpg",
+      "time": "Dec 15, 4:27 PM",
+      "coverage": 4,
+      "region": "ca",
+      "canus": true,
+      "ts": 1797370055000
+    },
+    {
       "title": "CMHC reports annual pace of housing starts in November up 6% from October",
       "source": "BNN Bloomberg",
       "url": "https://www.bnnbloomberg.ca/business/real-estate/2026/12/15/cmhc-reports-annual-pace-of-housing-starts-in-november-up-6-from-october/",
@@ -287,17 +299,6 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1797359684000
-    },
-    {
-      "title": "2 Brampton residents arrested in employee benefits fraud investigation",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/15/2-brampton-residents-arrested-in-employee-benefits-fraud-investigation/",
-      "snippet": "Peel Regional Police have arrested two Brampton residents in an alleged employee benefits fraud scheme involving a dental clinic that operates in Brampton and Milton. Authorities said the alleged fraud was carried…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/08/29/peel-region-police-car-4.jpg",
-      "time": "Dec 15, 8:32 PM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1797384728000
     },
     {
       "title": "Group launches legal challenge of $200M subsidy for B.C. LNG project",
@@ -594,6 +595,15 @@
   ],
   "ticker": [
     {
+      "time": "1:02 AM",
+      "title": "CP24 — Maduro raid soldier accused of misusing classified info to make US$400,000 on Polymarket takes the stand in his own defence",
+      "url": "https://www.cp24.com/news/world/2026/12/15/maduro-raid-soldier-accused-of-misusing-classified-info-to-make-us400000-on-polymarket-takes-the-stand-in-his-own-defense/",
+      "ts": 1797400931000,
+      "region": "ca",
+      "snippet": "The special forces soldier on trial for using classified information to profit on prediction market bets related to the capture of Venezuelan leader Nicolás Maduro took the stand in his own defense in federal court…",
+      "image": "https://www.cp24.com/resizer/v2/XSFTQZO2LBCW7LZOYR5BCAJCYQ.JPG?auth=c0c432e0ab8b1ce58e25abd9992e009140e5265316d00a43ef3b51ea728f39f0&smart=true&width=3000&height=2000"
+    },
+    {
       "time": "12:47 AM",
       "title": "CP24 — Brampton dental clinic worker and patient accused of colluding to collect $160K in insurance payments",
       "url": "https://www.cp24.com/local/peel/2026/12/16/brampton-dental-clinic-worker-and-patient-accused-of-colluding-to-collect-160k-in-insurance-payments/",
@@ -692,14 +702,6 @@
       "snippet": "Chinese President Xi Jinping and Japanese Prime Minister Sanae Takaichi spoke for about 90 seconds on the sidelines of the G20 summit in Miami, their longest public conversation since bilateral ties deteriorated more…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "12:06 AM",
-      "title": "Investing.com — +96% since July and still holding: The AI pick most investors might have sold",
-      "url": "https://www.investing.com/news/stock-market-news/96-since-july-and-still-holding-the-ai-pick-most-investors-might-have-sold-5088907",
-      "ts": 1797397617000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEM741UY_L.jpg"
     }
   ]
 }
