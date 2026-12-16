@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 16, 2026, 9:23 AM ET",
+  "generated_at": "Dec 16, 2026, 9:26 AM ET",
   "date_key": "2026-12-16",
-  "updated_ts": 1797431011283,
+  "updated_ts": 1797431212128,
   "articles": [
     {
       "title": "Trump says Canada ‘ripping us off,’ but predicts U.S. will make trade deal",
@@ -139,6 +139,17 @@
       "ts": 1797427690000
     },
     {
+      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "snippet": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108571593-1797411602883-gettyimages-2309441111-AFP_E2M86L9.jpeg?v=1797427211&w=1920&h=1080",
+      "time": "Dec 16, 5:21 AM",
+      "coverage": 4,
+      "region": "us",
+      "ts": 1797416471000
+    },
+    {
       "title": "After Six Years of Bond Losses, 5% Yields Lure Wall Street Back",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/after-six-years-of-bond-losses-5-yields-lure-wall-street-back",
@@ -150,17 +161,6 @@
       "region": "us",
       "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "ts": 1797422400000
-    },
-    {
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "snippet": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c1e/live/69beb890-f951-11f1-b36e-f5b06db2f034.png",
-      "time": "Dec 16, 9:08 AM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1797430086000
     }
   ],
   "articles_ca": [
@@ -323,6 +323,17 @@
   ],
   "articles_us": [
     {
+      "title": "G20 leaders diverge from Trump as U.S. and China discuss trade",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/16/g20-leaders-diverge-from-trump-as-us-and-china-discuss-trade/",
+      "snippet": "World leaders plotted their own course at U.S. President Donald Trump’s G20 summit in Florida, where three major trading partners forged closer ties without Washington and Western leaders pressed Russia over its war…",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/JMXDW2Y36B3CIEGIZCF4CP2I5M.jpg?auth=db9c04defd0c906f4bb2b9549b09e674871cf5fdd231d9627fd23e9e860e060e&smart=true&width=1400&height=933",
+      "time": "Dec 16, 9:23 AM",
+      "coverage": 7,
+      "region": "us",
+      "ts": 1797430994000
+    },
+    {
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
@@ -468,17 +479,6 @@
       "coverage": 2,
       "region": "us",
       "ts": 1797426250000
-    },
-    {
-      "title": "U.S. retail sales unchanged in November as expected",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/international-business/us-business/article-us-retail-sales-unchanged-in-november-as-expected/",
-      "snippet": "Lower gasoline prices weighed on receipts ‌at service stations, offsetting strong gains elsewhere",
-      "image": "https://www.theglobeandmail.com/resizer/v2/XPK62NHSZJHYTEM2NUY2DNMN4Y.jpg?auth=0fe768488ddd15d6fb1994430d8eb11caf86dd4190ac215bf05f5a2fb2ace0e4&smart=true&width=5032&height=3355",
-      "time": "Dec 16, 8:48 AM",
-      "region": "us",
-      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
-      "ts": 1797428892000
     }
   ],
   "outlets": [
@@ -500,8 +500,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -588,6 +588,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "9:33 AM",
+      "title": "CP24 — As kids increasingly turn to tools like ChatGPT for mental health support, here’s what their parents should know",
+      "url": "https://www.cp24.com/news/canada/2026/12/16/as-kids-increasingly-turn-to-tools-like-chatgpt-for-mental-health-support-heres-what-their-parents-should-know/",
+      "ts": 1797431601000,
+      "region": "ca",
+      "snippet": "Canada’s chief public health officer is worried about youth turning to AI chatbots for mental health support.",
+      "image": "https://www.cp24.com/resizer/v2/KFRY6KVQCTA2IA7TVOZP3FA4YU.png?auth=769c99e21634d822fb9fe1534a0e22049e156714eced7a4ced82ea041f03dbe4&smart=true&width=745&height=418"
+    },
     {
       "time": "9:19 AM",
       "title": "Investing.com — US lawmakers set to vote on landmark aviation safety legislation",
@@ -680,15 +689,6 @@
       "region": "ca",
       "snippet": "Representatives from the ALPA, along with the Canadian Air Traffic Control Association and the Canadian Labour Congress argue that these exemptions endanger workers and passengers.",
       "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177120277-e1797360464439.jpg?quality=65&#038;strip=all"
-    },
-    {
-      "time": "9:09 AM",
-      "title": "Globe and Mail — Meta launching teen safety controls for Instagram, Facebook in U.S.",
-      "url": "https://www.theglobeandmail.com/business/article-meta-launching-teen-safety-controls-for-instagram-facebook-in-us/",
-      "ts": 1797430191000,
-      "region": "us",
-      "snippet": "Changes come after August agreement with several states to settle claims that platforms were designed to addict children and teens",
-      "image": "https://www.theglobeandmail.com/resizer/v2/Z7ETWNAGBJDGZIBP2YDL2GGPSQ.jpg?auth=72a38d210b84e180899044397cb24cab5d9fce9c3f62c70373fdf611340e5ba8&smart=true&width=5294&height=3529"
     }
   ]
 }
