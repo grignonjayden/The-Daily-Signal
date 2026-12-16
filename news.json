@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 16, 2026, 11:09 AM ET",
+  "generated_at": "Dec 16, 2026, 11:12 AM ET",
   "date_key": "2026-12-16",
-  "updated_ts": 1797437367650,
+  "updated_ts": 1797437572973,
   "articles": [
     {
       "title": "Singapore's prime minister expected to talk trade during visit to Canada",
@@ -15,15 +15,16 @@
       "ts": 1797434519000
     },
     {
-      "title": "G20 leaders diverge from Trump as U.S. and China discuss trade",
+      "title": "Trump says Canada ‘ripping us off,’ but predicts U.S. will make trade deal",
       "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/16/g20-leaders-diverge-from-trump-as-us-and-china-discuss-trade/",
-      "snippet": "World leaders plotted their own course at U.S. President Donald Trump’s G20 summit in Florida, where three major trading partners forged closer ties without Washington and Western leaders pressed Russia over its war…",
-      "image": "https://www.cp24.com/resizer/v2/JMXDW2Y36B3CIEGIZCF4CP2I5M.jpg?auth=db9c04defd0c906f4bb2b9549b09e674871cf5fdd231d9627fd23e9e860e060e&smart=true&width=1400&height=933",
-      "time": "Dec 16, 9:23 AM",
+      "url": "https://www.cp24.com/news/world/2026/12/16/trump-says-canada-ripping-us-off-but-predicts-us-will-make-trade-deal/",
+      "snippet": "Mark Carney said Tuesday morning there had not yet been substantial progress made with the United States. But later that afternoon, Donald Trump said the U.S. would 'probably make a deal' with Canada.",
+      "image": "https://www.cp24.com/resizer/v2/L3O5WY6RGFCKPJZMBFFIX476BE.png?auth=03d0ba79478d650b8bfe79bb36ba5c5b4945d45aa83ba8926c260ceb775c08e5&smart=true&width=1920&height=1080",
+      "time": "Dec 16, 12:54 AM",
       "coverage": 8,
-      "region": "us",
-      "ts": 1797430994000
+      "region": "ca",
+      "canus": true,
+      "ts": 1797400464000
     },
     {
       "title": "Lawyers urged First Nations to ‘act fast’ on LNG because of major project ‘risk’",
@@ -35,6 +36,18 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1797432631000
+    },
+    {
+      "title": "Trump Woos Central Asian Leaders With Deals and G20 Prestige",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/trump-woos-central-asian-leaders-with-deals-and-g20-prestige",
+      "snippet": "From prime spots in the Group of 20 family photo to a flurry of dealmaking, Central Asia and the Caucasus enjoyed unprecedented attention at the annual summit as President Donald Trump seeks to reshape US ties across…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 16, 9:26 AM",
+      "coverage": 6,
+      "region": "us",
+      "ts": 1797431173000
     },
     {
       "title": "Dunkin’ confirms first locations in Quebec and Ontario ahead of Canadian comeback",
@@ -57,17 +70,6 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1797427473000
-    },
-    {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "snippet": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
-      "time": "Dec 16, 5:02 AM",
-      "coverage": 6,
-      "region": "us",
-      "ts": 1797415356000
     },
     {
       "title": "As more young people turn to AI for mental health support, here’s what parents need to know",
@@ -103,16 +105,27 @@
       "ts": 1797411613000
     },
     {
-      "title": "No progress made on Washington deal, Carney says, but touts trade beyond U.S.",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/canada/article-us-canada-trade-deal-g20-summit-carney-trump/",
-      "snippet": "Prime Minister had discussions with Trump on a range of subjects, but no formal talks on trade",
-      "image": "https://www.theglobeandmail.com/resizer/v2/NJNCUQNXGREBNN5TUG5N6Q3EB4.JPG?auth=55001d83658981b9cff165a78f373c21925014a7e3394c20f40759115a79aee0&smart=true&width=7657&height=5105",
-      "time": "Dec 15, 9:17 AM",
+      "title": "Carney touts trade diversification at G20, reports limited progress in U.S. talks",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/carney-concluding-g20-summit-meeting-with-mexican-brazilian-and-korean-counterparts/article_9538e8c9-fc01-5d41-bbc4-61ba55dfc419.html",
+      "snippet": "The prime minister has not met one-on-one with U.S. President Donald Trump, even as the prospect of an interim trade deal is still uncertain.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/08/0081c702-e3c5-53e4-958b-3802141d00cf/6b21b8621046d.image.jpg?resize=300%2C200",
+      "time": "Dec 15, 10:00 AM",
       "coverage": 6,
       "region": "ca",
       "canus": true,
-      "ts": 1797344251000
+      "ts": 1797346800000
+    },
+    {
+      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "snippet": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108571411-1797376890698-gettyimages-2309936432-0d6a2176_putbikax.jpeg?v=1797377038&w=1920&h=1080",
+      "time": "Dec 16, 2:58 AM",
+      "coverage": 5,
+      "region": "us",
+      "ts": 1797407886000
     },
     {
       "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here’s what it means for the beaten-down metal.",
@@ -126,37 +139,26 @@
       "ts": 1797433140000
     },
     {
-      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-      "snippet": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564005-1796329524505-gettyimages-2308121644-090a2947_mh5kozwl.jpeg?v=1796329571&w=1920&h=1080",
-      "time": "Dec 16, 7:55 AM",
-      "coverage": 4,
-      "region": "us",
-      "ts": 1797425728000
-    },
-    {
-      "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-      "snippet": "President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department story.",
-      "image": "https://image.cnbcfm.com/api/v1/image/107365367-17063167932024-01-26t221651z_532126042_rc2xp5asup2x_rtrmadp_0_usa-trump-defamation-lawsuit.jpeg?v=1709918308&w=1920&h=1080",
-      "time": "Dec 16, 11:06 AM",
+      "title": "Man arrested for allegedly harassing minor girls at libraries in High Park North neighbourhood",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/16/toronto-police-criminal-harassment-investigation-libraries/",
+      "snippet": "Toronto police have arrested a man in connection with a criminal harassment investigation involving minor girls at two separate libraries in the High Park North neighbourhood. Police say the first incident took place…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/16/Jacob-Drummond-arrested-for-harassment-2.jpg",
+      "time": "Dec 16, 9:49 AM",
       "coverage": 3,
-      "region": "us",
-      "ts": 1797437196000
+      "region": "ca",
+      "ts": 1797432593000
     },
     {
-      "title": "Nova Scotia government guarantees Nova Scotia Power's $1-billion refinancing plan",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/nova-scotia/nova-scotia-government-guarantees-nova-scotia-power-s-1-billion-refinancing-plan/article_54459116-015a-5756-b5de-e3cc2cd68f57.html",
-      "snippet": "HALIFAX - The Nova Scotia government says it has agreed to financially back a complicated $1-billion Nova Scotia Power Inc. refinancing plan that's set to raise power rates in the new year.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/7a/87a0b22c-cea9-5256-91f9-961a41460dbe/6a57a8a8269d0.image.jpg?resize=300%2C225",
-      "time": "Dec 16, 9:55 AM",
-      "coverage": 2,
+      "title": "First Majestic buying Endeavour Silver for US$2.6-billion",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-first-majestic-buying-endeavour-silver-for-us26-billion/",
+      "snippet": "Combined company will produce roughly 20 million ounces of silver and 175,000 ounces of gold",
+      "image": "https://www.theglobeandmail.com/resizer/v2/E5FZOFKINREBHNH7LJ2TNUJOGU.JPG?auth=7bc705d84398a882f23ccfda9c046333baa5e771f962cb82f5e2636f025766ce&smart=true&width=6500&height=4305",
+      "time": "Dec 16, 9:16 AM",
+      "coverage": 3,
       "region": "ca",
-      "ts": 1797432900000
+      "ts": 1797430600000
     }
   ],
   "articles_ca": [
@@ -178,7 +180,7 @@
       "snippet": "Mark Carney said Tuesday morning there had not yet been substantial progress made with the United States. But later that afternoon, Donald Trump said the U.S. would 'probably make a deal' with Canada.",
       "image": "https://www.cp24.com/resizer/v2/L3O5WY6RGFCKPJZMBFFIX476BE.png?auth=03d0ba79478d650b8bfe79bb36ba5c5b4945d45aa83ba8926c260ceb775c08e5&smart=true&width=1920&height=1080",
       "time": "Dec 16, 12:54 AM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "ca",
       "canus": true,
       "ts": 1797400464000
@@ -262,6 +264,17 @@
       "ts": 1797346800000
     },
     {
+      "title": "Man arrested for allegedly harassing minor girls at libraries in High Park North neighbourhood",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/16/toronto-police-criminal-harassment-investigation-libraries/",
+      "snippet": "Toronto police have arrested a man in connection with a criminal harassment investigation involving minor girls at two separate libraries in the High Park North neighbourhood. Police say the first incident took place…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/16/Jacob-Drummond-arrested-for-harassment-2.jpg",
+      "time": "Dec 16, 9:49 AM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797432593000
+    },
+    {
       "title": "First Majestic buying Endeavour Silver for US$2.6-billion",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-first-majestic-buying-endeavour-silver-for-us26-billion/",
@@ -273,26 +286,15 @@
       "ts": 1797430600000
     },
     {
-      "title": "Nova Scotia government guarantees Nova Scotia Power's $1-billion refinancing plan",
+      "title": "Toronto police to announce results of investigation into vehicle financing fraud",
       "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/nova-scotia/nova-scotia-government-guarantees-nova-scotia-power-s-1-billion-refinancing-plan/article_54459116-015a-5756-b5de-e3cc2cd68f57.html",
-      "snippet": "HALIFAX - The Nova Scotia government says it has agreed to financially back a complicated $1-billion Nova Scotia Power Inc. refinancing plan that's set to raise power rates in the new year.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/7a/87a0b22c-cea9-5256-91f9-961a41460dbe/6a57a8a8269d0.image.jpg?resize=300%2C225",
-      "time": "Dec 16, 9:55 AM",
-      "coverage": 2,
+      "url": "https://www.thestar.com/news/canada/toronto-police-to-announce-results-of-investigation-into-vehicle-financing-fraud/article_043d7e1a-f697-4ce0-92fa-61cfd78d003e.html",
+      "snippet": "Police will hold a news conference at 10:30 a.m. Wednesday to announce the results of Project Repo.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/ac/2acc98ed-4fee-5a3b-b45d-d14da2b2df06/6b21571faf349.image.jpg?resize=300%2C200",
+      "time": "Dec 16, 7:49 AM",
+      "coverage": 3,
       "region": "ca",
-      "ts": 1797432900000
-    },
-    {
-      "title": "Man arrested for allegedly harassing minor girls at libraries in High Park North neighbourhood",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/16/toronto-police-criminal-harassment-investigation-libraries/",
-      "snippet": "Toronto police have arrested a man in connection with a criminal harassment investigation involving minor girls at two separate libraries in the High Park North neighbourhood. Police say the first incident took place…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/16/Jacob-Drummond-arrested-for-harassment-2.jpg",
-      "time": "Dec 16, 9:49 AM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1797432593000
+      "ts": 1797425340000
     },
     {
       "title": "November home sales down 8%, prices fall amid interest rate hikes: CREA",
@@ -385,6 +387,18 @@
       "ts": 1797434392000
     },
     {
+      "title": "Apple, Micron Sign $8.5 Billion Deal to Develop Memory in US",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/micon-apple-enter-8-5b-memory-product-partnership-video",
+      "snippet": "Bloomberg Intelligence senior technology analyst Anurag Rana said that a new $8.5 billion partnership is part of a commitment to investing in technological advancement in the United States. Rana said that Apple's…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 16, 10:10 AM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797433851000
+    },
+    {
       "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
@@ -408,6 +422,28 @@
       "ts": 1797426250000
     },
     {
+      "title": "Exclusive-Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivegoogle-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement-5090532",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBF1M6_L.jpg",
+      "time": "Dec 16, 11:07 AM",
+      "coverage": 2,
+      "region": "us",
+      "ts": 1797437236000
+    },
+    {
+      "title": "Adobe launches AI agent to help brands sell via personal shopping agents",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/adobe-launches-ai-agent-to-help-brands-sell-via-personal-shopping-agents-5090240",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBF1DJ_L.jpg",
+      "time": "Dec 16, 11:06 AM",
+      "coverage": 2,
+      "region": "us",
+      "ts": 1797437219000
+    },
+    {
       "title": "Google unveils new AI cybersecurity model that it says is so powerful you aren’t allowed to use it",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0?mod=mw_rss_topstories",
@@ -417,17 +453,6 @@
       "coverage": 2,
       "region": "us",
       "ts": 1797437040000
-    },
-    {
-      "title": "Saudi wealth fund PIF combines EA, Savvy to create video game giant",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/saudi-wealth-fund-pif-combines-ea-savvy-to-create-video-game-giant-5090515",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBF1KM_L.jpg",
-      "time": "Dec 16, 10:36 AM",
-      "coverage": 2,
-      "region": "us",
-      "ts": 1797435382000
     },
     {
       "title": "Harry and Meghan’s Christmas card offers glimpse of U.K. home life",
@@ -450,30 +475,6 @@
       "coverage": 2,
       "region": "us",
       "ts": 1797430086000
-    },
-    {
-      "title": "Stellantis to pause production at North American plants in early 2027",
-      "source": "Fox Business",
-      "url": "https://www.foxbusiness.com/markets/stellantis-pause-production-north-american-plants-early-2027",
-      "snippet": "Stellantis will temporarily pause assembly plants across North America in early 2027 to cut vehicle inventory buildup and support its dealer network.",
-      "image": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/jeep-grand-cherokee-assembly.jpg",
-      "time": "Dec 15, 5:34 PM",
-      "coverage": 3,
-      "region": "us",
-      "affects": "Canada’s auto plants are built into U.S. supply chains.",
-      "ts": 1797374085000
-    },
-    {
-      "title": "S&P 500 Will Fall Short of Reclaiming Its Record High in 2027: Markets Pulse",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/s-p-500-will-fall-short-of-reclaiming-its-record-high-in-2027-markets-pulse",
-      "snippet": "The S&P 500 will gain about 9% next year, although it will fail to recapture 2026’s record high, and US Treasury yields will end 2027 nearly unchanged from current levels, according to the median estimates from the…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 16, 10:40 AM",
-      "region": "us",
-      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1797435600000
     }
   ],
   "outlets": [
@@ -496,7 +497,6 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
@@ -604,6 +604,23 @@
       "image": "https://www.cp24.com/resizer/v2/UYKUJFRALCKSEYLDJRCFOPVAQQ.jpg?auth=1d798bdd36ca9b965403e67dcde5a1dffe6fa934784ce12fa6e0bba044344f20&smart=true&width=1400&height=958"
     },
     {
+      "time": "11:11 AM",
+      "title": "Global News — Canada just saw its 2nd slowest population growth for a 3rd quarter",
+      "url": "https://globalnews.ca/news/12194726/canada-population-growth-q3-2023/",
+      "ts": 1797437464000,
+      "region": "ca",
+      "snippet": "As of Oct. 1, Canada’s population was estimated at 41,859,936. This was an increase of 61,529 (0.1 per cent) compared July 1, Statistics Canada said.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Canada-Population-Growth-Q3-2023.jpg?quality=65&#038;strip=all"
+    },
+    {
+      "time": "11:07 AM",
+      "title": "Investing.com — Tesla seeks driverless vehicle testing permit in California, Bloomberg News reports",
+      "url": "https://www.investing.com/news/stock-market-news/tesla-seeks-driverless-vehicle-testing-permit-in-california-bloomberg-news-reports-5090548",
+      "ts": 1797437264000,
+      "region": "us",
+      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBF1NS_L.jpg"
+    },
+    {
       "time": "11:07 AM",
       "title": "CP24 — Far-right British activist known as Tommy Robinson avoids jail term for harassing journalists",
       "url": "https://www.cp24.com/news/world/2026/12/16/far-right-british-activist-known-as-tommy-robinson-avoids-jail-term-for-harassing-journalists/",
@@ -650,6 +667,15 @@
     },
     {
       "time": "11:03 AM",
+      "title": "CNBC — Universal is bringing a Sphere venue to its Orlando Epic Universe park",
+      "url": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
+      "ts": 1797437035000,
+      "region": "us",
+      "snippet": "The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.",
+      "image": "https://image.cnbcfm.com/api/v1/image/107309566-1696077660700-gettyimages-1697874426-AA_30092023_1360176.jpeg?v=1753733720&w=1920&h=1080"
+    },
+    {
+      "time": "11:03 AM",
       "title": "CP24 — Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
       "url": "https://www.cp24.com/news/world/2026/12/16/trump-is-in-the-midst-of-a-lengthy-holiday-stay-in-florida-the-white-house-says-its-no-vacation/",
       "ts": 1797437008000,
@@ -665,33 +691,6 @@
       "region": "ca",
       "snippet": "Peel police say four people were arrested after an investigation into an organized vehicle theft network led to the seizure of 40 stolen vehicles.",
       "image": "https://www.cp24.com/resizer/v2/EMQSCRDM7RFX3CAAIFMCOJINS4.png?auth=929c0f7f13a9f0b2a610af7a6ea6d0999faafd539bd003dd027ff1b8a28a9b42&smart=true&width=1768&height=955"
-    },
-    {
-      "time": "11:00 AM",
-      "title": "CNBC — Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-      "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-      "ts": 1797436801000,
-      "region": "us",
-      "snippet": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108369828-1790713419578-gettyimages-2297250675-AFP_C9Q83W9.jpeg?v=1793017658&w=1920&h=1080"
-    },
-    {
-      "time": "10:58 AM",
-      "title": "CTV News — Hoekstra donates ‘Prohibition Collection’ of American booze to Canadian auction",
-      "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/hoekstra-donates-prohibition-collection-of-american-booze-to-canadian-auction/",
-      "ts": 1797436737000,
-      "region": "ca",
-      "snippet": "U.S. Ambassador to Canada Pete Hoekstra says he donated a so-called 'Prohibition Collection basket' of American alcohol products to a Canadian government auction.",
-      "image": "https://www.ctvnews.ca/resizer/v2/F5YYSU5VQBHUHKYLABLDUWKDCE.png?auth=d44d1b3ed7331979e396a61c0c3b0fcd31a43287e0c628e11d33170c0e4409ac&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "10:57 AM",
-      "title": "CP24 — Scottie Scheffler joins Tiger as only players to win PGA Tour player of the year 5 straight times",
-      "url": "https://www.cp24.com/news/sports/2026/12/16/scottie-scheffler-joins-tiger-as-only-players-to-win-pga-tour-player-of-the-year-5-straight-times/",
-      "ts": 1797436636000,
-      "region": "ca",
-      "snippet": "Scottie Scheffler was voted PGA Tour player of the year for the fifth consecutive time, matching Tiger Woods for the longest streak since the Jack Nicklaus Award was established in 1990.",
-      "image": "https://www.cp24.com/resizer/v2/KCDSQVTWRPBD4SQOQZMEL7WRHQ.jpg?auth=df7b625124cf4e5fc823af0323b48492646edf866d2fd831f42a9b33ce974b7f&smart=true&width=1400&height=933"
     }
   ]
 }
