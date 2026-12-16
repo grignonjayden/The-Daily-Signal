@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 16, 2026, 5:05 PM ET",
+  "generated_at": "Dec 16, 2026, 5:40 PM ET",
   "date_key": "2026-12-16",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -52,7 +52,7 @@
       "group": "sector"
     },
     {
-      "title": "Senate passes Carney's major projects bill without amendments",
+      "title": "Major projects bill becomes law after passage in Senate without amendments",
       "url": "https://www.cbc.ca/news/politics/senate-passes-bill-c39-9.7464126?cmp=rss",
       "image": "https://i.cbc.ca/ais/adaf6cb3-ebec-4e7a-8018-19ceb0cca4f9,1797442738533/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C660%2C7709%2C4336%29%3B",
       "source": "CBC News",
@@ -148,6 +148,18 @@
       "group": "sector"
     },
     {
+      "title": "Second piece of legislation passes to implement Budget 2025: Canada Strong",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/12/second-piece-of-legislation-passes-to-implement-budget-2025-canada-strong.html",
+      "image": "",
+      "source": "Finance Canada",
+      "badge": "FIN",
+      "analysis": false,
+      "sector": "Fiscal",
+      "time": "Dec 16",
+      "date": "2026-12-16T22:23:55.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Falling gas prices ease inflation risks, but pressures remain: Macklem",
       "url": "https://www.cp24.com/news/money/2026/12/15/falling-gas-prices-ease-inflation-risks-but-pressures-remain-macklem/",
       "image": "https://www.cp24.com/resizer/v2/WJ54GMW6IQFK5ZWOOOCWY3T3IU.jpg?auth=691ea8528d476bba5ebcde726114324e408d912f0d6402ca0091374caa134afa&smart=true&width=1400&height=917",
@@ -206,18 +218,6 @@
       "time": "Dec 15",
       "date": "2026-12-15T14:35:15.000Z",
       "group": "policy"
-    },
-    {
-      "title": "AI brings new risks to financial stability",
-      "url": "https://www.bankofcanada.ca/2026/12/ai-brings-new-risks-to-financial-stability/",
-      "image": "",
-      "source": "Bank of Canada",
-      "badge": "BoC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 15",
-      "date": "2026-12-15T14:20:46.000Z",
-      "group": "policy"
     }
   ],
   "sources": [
@@ -268,11 +268,6 @@
     {
       "source": "Finance Canada",
       "fetched": 20,
-      "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
       "kept": 3
     },
     {
@@ -288,6 +283,11 @@
     {
       "source": "ISED",
       "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
       "kept": 3
     },
     {
