@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 16, 2026, 12:07 PM ET",
+  "generated_at": "Dec 16, 2026, 12:41 PM ET",
   "date_key": "2026-12-16",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Senate passes major projects Bill C-39",
+      "url": "https://www.cp24.com/news/canada/2026/12/16/senate-passes-major-projects-bill-c-39/",
+      "image": "https://www.cp24.com/resizer/v2/BXHH5F3DYWF767IFVC4CZQYG5A.jpg?auth=1566f40988549a3fc37a0809575034f883513239d0ea591d81cb7399ca8641d4&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Infrastructure",
+      "time": "Dec 16",
+      "date": "2026-12-16T17:23:37.000Z",
+      "group": "sector"
+    },
     {
       "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
       "url": "https://www.cp24.com/news/money/2026/12/16/canadian-oil-and-gas-ma-surges-in-2026-boosted-by-high-crude-prices-policy-shifts/",
@@ -37,18 +49,6 @@
       "sector": "General",
       "time": "Dec 16",
       "date": "2026-12-16T15:45:00.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "PM Carney says Canada-U.S. trade talks have made no progress since November",
-      "url": "https://www.cp24.com/news/canada/2026/12/16/pm-carney-says-canada-us-trade-talks-have-made-no-progress-since-november/",
-      "image": "https://www.cp24.com/resizer/v2/4G2FC7Z5IRBDHNCA6FKXJPBUGE.jpeg?auth=28a2a4e9f61ae45d7e1b31b3b5ebf5d866b903cafdf8af19f30445da4d430097&smart=true&width=1920&height=1080",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 16",
-      "date": "2026-12-16T07:16:25.000Z",
       "group": "sector"
     },
     {
@@ -256,14 +256,14 @@
   ],
   "feed_status": [
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
       "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
+    },
+    {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
     },
     {
       "source": "Finance Canada",
@@ -276,12 +276,12 @@
       "kept": 0
     },
     {
-      "source": "CDEV",
+      "source": "Canada Media Fund",
       "fetched": 0,
       "kept": 0
     },
     {
-      "source": "Canada Media Fund",
+      "source": "CDEV",
       "fetched": 0,
       "kept": 0
     },
