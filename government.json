@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 16, 2026, 12:41 PM ET",
+  "generated_at": "Dec 16, 2026, 1:05 PM ET",
   "date_key": "2026-12-16",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -12,7 +12,19 @@
       "analysis": false,
       "sector": "Infrastructure",
       "time": "Dec 16",
-      "date": "2026-12-16T17:23:37.000Z",
+      "date": "2026-12-16T17:46:52.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Senate passes Carney's major projects bill without amendments",
+      "url": "https://www.cbc.ca/news/politics/senate-passes-bill-c39-9.7464126?cmp=rss",
+      "image": "https://i.cbc.ca/ais/adaf6cb3-ebec-4e7a-8018-19ceb0cca4f9,1797442738533/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C660%2C7709%2C4336%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Infrastructure",
+      "time": "Dec 16",
+      "date": "2026-12-16T17:45:43.000Z",
       "group": "sector"
     },
     {
@@ -49,18 +61,6 @@
       "sector": "General",
       "time": "Dec 16",
       "date": "2026-12-16T15:45:00.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Carney joins Brazil and Mexico to take on Trump's trade aggression",
-      "url": "https://www.cbc.ca/news/politics/carney-canada-brazil-mexico-g20-9.7462546?cmp=rss",
-      "image": "https://i.cbc.ca/ais/02e8b600-8940-4f18-9144-5fd31653cc86,1797362826130/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C239%2C7963%2C4479%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 15",
-      "date": "2026-12-15T19:35:49.000Z",
       "group": "sector"
     },
     {
@@ -266,24 +266,24 @@
       "kept": 4
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
+    },
+    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 2
     },
     {
-      "source": "C.D. Howe Institute",
-      "fetched": 0,
-      "kept": 0
+      "source": "CDEV",
+      "fetched": 20,
+      "kept": 1
     },
     {
       "source": "Canada Media Fund",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "source": "CDEV",
-      "fetched": 0,
-      "kept": 0
+      "fetched": 24,
+      "kept": 1
     },
     {
       "source": "ISED",
@@ -291,9 +291,9 @@
       "kept": 4
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
+      "source": "C.D. Howe Institute",
+      "fetched": 24,
+      "kept": 2
     }
   ]
 }
