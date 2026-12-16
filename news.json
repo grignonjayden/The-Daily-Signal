@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 16, 2026, 2:57 AM ET",
+  "generated_at": "Dec 16, 2026, 3:00 AM ET",
   "date_key": "2026-12-16",
-  "updated_ts": 1797407832090,
+  "updated_ts": 1797408034206,
   "articles": [
     {
       "title": "Trump says Canada ‘ripping us off,’ but predicts U.S. will make trade deal",
@@ -382,6 +382,17 @@
       "ts": 1797374085000
     },
     {
+      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "snippet": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108571411-1797376890698-gettyimages-2309936432-0d6a2176_putbikax.jpeg?v=1797377038&w=1920&h=1080",
+      "time": "Dec 16, 2:58 AM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797407886000
+    },
+    {
       "title": "Trump will sit for deposition starting Jan. 19 in US$10B defamation lawsuit against BBC, lawyers say",
       "source": "CP24",
       "url": "https://www.cp24.com/news/world/2026/12/15/trump-will-sit-for-deposition-starting-jan-19-in-us10b-defamation-lawsuit-against-bbc-lawyers-say/",
@@ -393,17 +404,6 @@
       "ts": 1797375180000
     },
     {
-      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-      "snippet": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564005-1796329524505-gettyimages-2308121644-090a2947_mh5kozwl.jpeg?v=1796329571&w=1920&h=1080",
-      "time": "Dec 16, 2:25 AM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1797405917000
-    },
-    {
       "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
@@ -413,17 +413,6 @@
       "coverage": 3,
       "region": "world",
       "ts": 1797403698000
-    },
-    {
-      "title": "Trump rejects AI global rules, says U.S., China will decide next steps",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12193333/trump-ai-guardrails-xi-jinping-china-g20/",
-      "snippet": "Trump said the future of “super intelligence,” his term for AI, will be decided by the U.S. and China as “leaders” in this space, and perhaps “one or two other countries.”",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Trump-Xi-G20-AI.jpg?quality=65&#038;strip=all",
-      "time": "Dec 15, 12:23 PM",
-      "coverage": 4,
-      "region": "us",
-      "ts": 1797355403000
     },
     {
       "title": "'Some of them I do not like': Trump on G20 leaders",
@@ -472,6 +461,17 @@
       "ts": 1797400479000
     },
     {
+      "title": "New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main",
+      "snippet": "The state inquiry focuses on what Nvidia’s board and leaders knew about the CEO’s relationship with a former Megaspeed executive and dealings with her company.",
+      "image": "https://images.wsj.net/im-95258797",
+      "time": "Dec 15, 10:53 PM",
+      "coverage": 2,
+      "region": "us",
+      "ts": 1797393180000
+    },
+    {
       "title": "Dollar Continues to Rally on U.S. Rate-Rise Bets",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/currencies/yen-consolidates-against-dollar-but-may-strengthen-before-boj-meeting-b2d92e42?mod=rss_markets_main",
@@ -502,9 +502,10 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Federal Reserve: HTTP 404 · https://www.federalreserve.gov/feeds/press_all.xml",
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -570,27 +571,37 @@
       "ts": 1797266700000
     },
     {
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "snippet": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "source": "Bank of Canada",
+      "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "snippet": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bank_of_Canada_Facade.jpg/330px-Bank_of_Canada_Facade.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 11, 11:00 AM",
-      "ts": 1797004800000
-    },
-    {
-      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "snippet": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 10, 11:45 AM",
-      "ts": 1796921100000
+      "time": "Dec 9, 4:47 AM",
+      "ts": 1796809631000
     }
   ],
   "ticker": [
+    {
+      "time": "2:56 AM",
+      "title": "Bloomberg — Pound Falls After UK Inflation Comes in Cooler Than Forecast",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/pound-falls-after-uk-inflation-comes-in-cooler-than-forecast",
+      "ts": 1797407810000,
+      "region": "us",
+      "snippet": "Plus, Imperial Brands is reported to have rejected a takeover bid from rivals",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "2:54 AM",
+      "title": "WSJ Markets — European Pharma Stocks Might Benefit From Market Tailwinds in 2027",
+      "url": "https://www.wsj.com/finance/stocks/nikkei-falls-2-4-tracking-wall-street-losses-fa12c4b1?mod=rss_markets_main",
+      "ts": 1797407640000,
+      "region": "world",
+      "snippet": "Shares in big European pharma companies head into 2027 facing investor concerns about a growth slowdown, but a shift toward defensive stocks might still boost them, Citi said.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
     {
       "time": "2:42 AM",
       "title": "Investing.com — Woolworths online services to stay down until 2027 after cyberattack",
@@ -616,6 +627,15 @@
       "region": "us",
       "snippet": "Treasury yields were little changed in Asian trade as investors weighed persistent inflation risks and concerns over artificial-intelligence spending in the technology sector.",
       "image": "https://images.wsj.net/im-28959284"
+    },
+    {
+      "time": "2:25 AM",
+      "title": "CNBC — Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "ts": 1797405917000,
+      "region": "us",
+      "snippet": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564005-1796329524505-gettyimages-2308121644-090a2947_mh5kozwl.jpeg?v=1796329571&w=1920&h=1080"
     },
     {
       "time": "2:20 AM",
@@ -651,15 +671,6 @@
       "image": "https://content-media.investing.com/news/moved_LYNXMPEM8S0SY_L.jpg"
     },
     {
-      "time": "2:10 AM",
-      "title": "CNBC — Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-      "ts": 1797405007000,
-      "region": "us",
-      "snippet": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108571411-1797376890698-gettyimages-2309936432-0d6a2176_putbikax.jpeg?v=1797377038&w=1920&h=1080"
-    },
-    {
       "time": "2:05 AM",
       "title": "Investing.com — Citi names top U.S. Engineering & Construction and Industrials Stocks",
       "url": "https://www.investing.com/news/stock-market-news/bofa-names-top-us-engineering--construction-and-industrials-stocks-5089068",
@@ -674,24 +685,6 @@
       "ts": 1797404704000,
       "region": "world",
       "image": "https://content-media.investing.com/news/LYNXNPEE9A063_M.jpg"
-    },
-    {
-      "time": "2:01 AM",
-      "title": "Investing.com — Gerresheimer shares rise 5% on private equity takeover interest",
-      "url": "https://www.investing.com/news/stock-market-news/gerresheimer-shares-rise-5-on-private-equity-takeover-interest-93CH-5089063",
-      "ts": 1797404487000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXMPED0C0KP_M.jpg"
-    },
-    {
-      "time": "2:00 AM",
-      "title": "Bloomberg — French Stocks, Bonds Tempt Bargain Hunters Looking for a Bounce",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/french-stocks-bonds-tempt-bargain-hunters-looking-for-a-bounce",
-      "ts": 1797404400000,
-      "region": "world",
-      "snippet": "France’s beaten-down stocks and bonds are staging an end-of-year rally on speculation the country might be able to avert some of the scenarios that investors fear the most.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
