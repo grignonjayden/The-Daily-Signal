@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 16, 2026, 5:40 PM ET",
+  "generated_at": "Dec 16, 2026, 6:14 PM ET",
   "date_key": "2026-12-16",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -160,18 +160,6 @@
       "group": "policy"
     },
     {
-      "title": "Falling gas prices ease inflation risks, but pressures remain: Macklem",
-      "url": "https://www.cp24.com/news/money/2026/12/15/falling-gas-prices-ease-inflation-risks-but-pressures-remain-macklem/",
-      "image": "https://www.cp24.com/resizer/v2/WJ54GMW6IQFK5ZWOOOCWY3T3IU.jpg?auth=691ea8528d476bba5ebcde726114324e408d912f0d6402ca0091374caa134afa&smart=true&width=1400&height=917",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 16",
-      "date": "2026-12-16T16:37:56.000Z",
-      "group": "policy"
-    },
-    {
       "title": "Billions in federal spending planned for last fiscal year didn't happen: budget watchdog",
       "url": "https://www.cbc.ca/news/politics/pbo-lapsed-spending-9.7463169?cmp=rss",
       "image": "https://i.cbc.ca/ais/81c47d4c-01d2-4c75-977e-23063bde52a4,1797375455740/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C404%2C7762%2C4366%29%3B",
@@ -217,6 +205,18 @@
       "sector": "Monetary",
       "time": "Dec 15",
       "date": "2026-12-15T14:35:15.000Z",
+      "group": "policy"
+    },
+    {
+      "title": "AI brings new risks to financial stability",
+      "url": "https://www.bankofcanada.ca/2026/12/ai-brings-new-risks-to-financial-stability/",
+      "image": "",
+      "source": "Bank of Canada",
+      "badge": "BoC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 15",
+      "date": "2026-12-15T14:20:46.000Z",
       "group": "policy"
     }
   ],
@@ -271,6 +271,11 @@
       "kept": 3
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
+    },
+    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 1
@@ -283,11 +288,6 @@
     {
       "source": "ISED",
       "fetched": 20,
-      "kept": 3
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
       "kept": 3
     },
     {
