@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 16, 2026, 12:04 AM ET",
+  "generated_at": "Dec 16, 2026, 12:08 AM ET",
   "date_key": "2026-12-16",
-  "updated_ts": 1797397491021,
+  "updated_ts": 1797397690975,
   "articles": [
     {
       "title": "Trump says Canada ‘ripping us off,’ but predicts U.S. will make trade deal",
@@ -392,6 +392,17 @@
       "ts": 1797291589000
     },
     {
+      "title": "Trump says U.S. willing to export more chips to China, Xinhua reports",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/trump-says-us-willing-to-export-more-chips-to-china-xinhua-reports-5088905",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM6M1Y9_L.jpg",
+      "time": "Dec 16, 12:04 AM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797397496000
+    },
+    {
       "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
@@ -461,17 +472,6 @@
       "ts": 1797381420000
     },
     {
-      "title": "Trump rejects AI global rules, says U.S., China will decide next steps",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12193333/trump-ai-guardrails-xi-jinping-china-g20/",
-      "snippet": "Trump said the future of “super intelligence,” his term for AI, will be decided by the U.S. and China as “leaders” in this space, and perhaps “one or two other countries.”",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Trump-Xi-G20-AI.jpg?quality=65&#038;strip=all",
-      "time": "Dec 15, 12:23 PM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1797355403000
-    },
-    {
       "title": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8?mod=rss_markets_main",
@@ -503,8 +503,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -640,6 +640,14 @@
     },
     {
       "time": "Dec 15",
+      "title": "Investing.com — Japan Tobacco shares fall on report of Imperial Brands rejecting takeover bid",
+      "url": "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-fall-on-report-of-imperial-brands-rejecting-takeover-bid-5088891",
+      "ts": 1797396850000,
+      "region": "world",
+      "image": "https://content-media.investing.com/news/ImperialBrands_800x533_L_1617804989.jpg"
+    },
+    {
+      "time": "Dec 15",
       "title": "CP24 — B.C. attorney general will push FIFA to pay World Cup ticket sellers what they’re owed",
       "url": "https://www.cp24.com/news/sports/2026/12/15/bc-attorney-general-will-push-fifa-to-pay-world-cup-ticket-sellers-what-theyre-owed/",
       "ts": 1797396745000,
@@ -692,15 +700,6 @@
       "snippet": "Global stocks are set to end the year with little to show for what was once a blockbuster rally, with the unraveling of the artificial intelligence trade pushing major markets toward grim milestones.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "Dec 15",
-      "title": "CP24 — Highlands County deputy and wife face charges after pet raccoon kills 4-month-old at home day care",
-      "url": "https://www.cp24.com/news/world/2026/12/15/highlands-county-deputy-and-wife-face-charges-after-pet-raccoon-kills-4-month-old-at-home-daycare/",
-      "ts": 1797394558000,
-      "region": "ca",
-      "snippet": "Two people, one of whom is a Highlands County Sheriff’s Office deputy, are facing charges following the death of a four-month-old girl who was attacked by a pet raccoon at a home daycare.",
-      "image": "https://www.cp24.com/resizer/v2/6YRQP2NKXNEZBPALDDFVN2VVKI.JPG?auth=f4f9b94a7e6816e47a18aefff968518ffb8265d7e7a0c9b20a1ca8179cbc3a4d&smart=true&width=485&height=334"
     }
   ]
 }
