@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 16, 2026, 8:15 AM ET",
+  "generated_at": "Dec 16, 2026, 8:18 AM ET",
   "date_key": "2026-12-16",
-  "updated_ts": 1797426934394,
+  "updated_ts": 1797427134250,
   "articles": [
     {
       "title": "Trump says Canada ‘ripping us off,’ but predicts U.S. will make trade deal",
@@ -451,16 +451,16 @@
       "ts": 1797418983000
     },
     {
-      "title": "Gold Weighed Down by Interest-Rates Outlook",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main",
-      "snippet": "Gold prices extended losses as expectations of further interest-rate hikes by the Federal Reserve next year weighed on nonyielding assets.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "Landmark Legal Fight Over Oil Tanker Rates Ends With Few Winners",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/landmark-legal-fight-over-oil-tanker-rates-ends-with-few-winners",
+      "snippet": "A judge yesterday dismissed a claim against the Baltic Exchange, but the centuries-old London institution has been left bruised.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 16, 8:10 AM",
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1797426600000
+      "time": "Dec 16, 8:16 AM",
+      "region": "world",
+      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
+      "ts": 1797426981000
     }
   ],
   "outlets": [
@@ -482,8 +482,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -571,6 +571,15 @@
   ],
   "ticker": [
     {
+      "time": "8:17 AM",
+      "title": "CityNews — Mississauga man, 27, accused of discharging BB gun during road rage incident",
+      "url": "https://toronto.citynews.ca/2026/12/16/road-rage-bb-gun-investigation-mississauga-peel-police/",
+      "ts": 1797427067000,
+      "region": "ca",
+      "snippet": "A 27-year-old Mississauga man has been charged in connection with a road rage incident over the summer involving a BB gun. Ontario Provincial Police (OPP) responded to reports of a road rage incident between two…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/08/29/peel-region-police-car-4.jpg"
+    },
+    {
       "time": "8:14 AM",
       "title": "Global News — Montreal tackles makeshift structures as unhoused people prepare for winter",
       "url": "https://globalnews.ca/news/12194587/montreal-homelessness-makeshift-structures/",
@@ -589,6 +598,16 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108342480-1797424956727-108342480-1785422544814-gettyimages-2288300954-mms14806_vmngvfaq.jpg?v=1797424965&w=1920&h=1080"
     },
     {
+      "time": "8:10 AM",
+      "title": "WSJ Markets — Gold Weighed Down by Interest-Rates Outlook",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main",
+      "ts": 1797426600000,
+      "region": "us",
+      "snippet": "Gold prices extended losses as expectations of further interest-rate hikes by the Federal Reserve next year weighed on nonyielding assets.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "8:09 AM",
       "title": "CNBC — Automobile stocks are struggling. This one is a buy, HSBC says",
       "url": "https://www.cnbc.com/2026/12/16/hsbc-upgrades-general-motors-stock-buy.html",
@@ -599,7 +618,7 @@
     },
     {
       "time": "8:04 AM",
-      "title": "Globe and Mail — Five U.S. states sue American, Chinese AI giants, seek order to block new systems without oversight",
+      "title": "Globe and Mail — Four U.S. states sue American, Chinese AI giants, seek order to block new systems without oversight",
       "url": "https://www.theglobeandmail.com/business/article-five-us-states-sue-american-chinese-ai-giants-openai-anthropic-google/",
       "ts": 1797426250000,
       "region": "us",
@@ -660,23 +679,6 @@
       "snippet": "A wave of farmer defaults and bankruptcy protection filings in Brazil is spurring efforts to strengthen legal safeguards for commodity traders in South America’s agricultural powerhouse.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "7:59 AM",
-      "title": "CP24 — Richard Crouse: ‘Avengers: Doomsday’ an ambitious sequel featuring new villain played by old Avenger",
-      "url": "https://www.cp24.com/news/entertainment/2026/12/16/richard-crouse-avengers-doomsday-an-ambitious-sequel-featuring-new-villain-played-by-old-avenger/",
-      "ts": 1797425941000,
-      "region": "ca",
-      "snippet": "\"Avengers: Doomsday\" brings back a cavalcade of Marvel characters and offers up several surprises that will leave longtime fans gape-mouthed, writes film critic Richard Crouse.",
-      "image": "https://www.cp24.com/resizer/v2/DYGWHAB6NRGOJIZAZUHR376NEM.jpg?auth=0e6aadf6d74c080070c666afc73e004acfcdaf984c086db1d026a94923e5a7be&smart=true&width=1399&height=787"
-    },
-    {
-      "time": "7:54 AM",
-      "title": "Investing.com — Volkswagen clears way for Audi division’s first US plant",
-      "url": "https://www.investing.com/news/stock-market-news/volkswagen-board-clears-way-for-audi-units-first-plant-in-us-5089579",
-      "ts": 1797425688000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBF133_L.jpg"
     }
   ]
 }
