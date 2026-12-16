@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 16, 2026, 10:48 AM ET",
+  "generated_at": "Dec 16, 2026, 10:52 AM ET",
   "date_key": "2026-12-16",
-  "updated_ts": 1797436138560,
+  "updated_ts": 1797436338238,
   "articles": [
     {
       "title": "Singapore's prime minister expected to talk trade during visit to Canada",
@@ -397,18 +397,6 @@
       "ts": 1797426250000
     },
     {
-      "title": "Stellantis to pause production at North American plants in early 2027",
-      "source": "Fox Business",
-      "url": "https://www.foxbusiness.com/markets/stellantis-pause-production-north-american-plants-early-2027",
-      "snippet": "Stellantis will temporarily pause assembly plants across North America in early 2027 to cut vehicle inventory buildup and support its dealer network.",
-      "image": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/jeep-grand-cherokee-assembly.jpg",
-      "time": "Dec 15, 5:34 PM",
-      "coverage": 4,
-      "region": "us",
-      "affects": "Canada’s auto plants are built into U.S. supply chains.",
-      "ts": 1797374085000
-    },
-    {
       "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
@@ -451,6 +439,18 @@
       "coverage": 2,
       "region": "us",
       "ts": 1797430560000
+    },
+    {
+      "title": "Stellantis to pause production at North American plants in early 2027",
+      "source": "Fox Business",
+      "url": "https://www.foxbusiness.com/markets/stellantis-pause-production-north-american-plants-early-2027",
+      "snippet": "Stellantis will temporarily pause assembly plants across North America in early 2027 to cut vehicle inventory buildup and support its dealer network.",
+      "image": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/jeep-grand-cherokee-assembly.jpg",
+      "time": "Dec 15, 5:34 PM",
+      "coverage": 3,
+      "region": "us",
+      "affects": "Canada’s auto plants are built into U.S. supply chains.",
+      "ts": 1797374085000
     }
   ],
   "outlets": [
@@ -472,8 +472,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -580,10 +580,10 @@
       "image": "https://www.cp24.com/resizer/v2/SQASPBMI6NBKFPB2FC6JNIZX2M.JPG?auth=9a9160060d31ee4e0436115ffec1b70fe653357e50aa0a63c4a660f92cf25b3e&smart=true&width=2000&height=1333"
     },
     {
-      "time": "10:46 AM",
+      "time": "10:49 AM",
       "title": "CNBC — S&P 500 bounces after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
       "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
-      "ts": 1797435966000,
+      "ts": 1797436148000,
       "region": "us",
       "snippet": "The Dow Jones Industrial Average and Nasdaq Composite lost their 2026 gains in Tuesday's trading session.",
       "image": "https://image.cnbcfm.com/api/v1/image/108342480-1797424956727-108342480-1785422544814-gettyimages-2288300954-mms14806_vmngvfaq.jpg?v=1797424965&w=1920&h=1080"
