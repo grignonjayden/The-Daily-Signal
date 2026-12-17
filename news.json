@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 17, 2026, 2:21 PM ET",
+  "generated_at": "Dec 17, 2026, 2:24 PM ET",
   "date_key": "2026-12-17",
-  "updated_ts": 1797535267064,
+  "updated_ts": 1797535479187,
   "articles": [
     {
       "title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: Reuters",
@@ -207,18 +207,6 @@
       "ts": 1797531153000
     },
     {
-      "title": "U.S. Congress passes bill that could bar Chinese EVs entering country from Canada",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/politics/article-us-house-passes-chinese-ev-ban-bill/",
-      "snippet": "People found driving such vehicles could face a penalty of U.S.$1.5-million",
-      "image": "https://www.theglobeandmail.com/resizer/v2/CXSR3I75YBG2LALGLWPZBDKNAQ.JPG?auth=f17a694e525dfd7516f33383da61b951b197ef33eb6addedef0e2ff50a67f395&smart=true&width=5824&height=3883",
-      "time": "Dec 17, 1:56 PM",
-      "coverage": 4,
-      "region": "ca",
-      "canus": true,
-      "ts": 1797533785000
-    },
-    {
       "title": "Singapore’s PM says Canada is the best partner in an unstable world",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/politics/article/singapores-pm-says-canada-is-the-best-partner-in-an-unstable-world/",
@@ -239,6 +227,18 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1797518073000
+    },
+    {
+      "title": "U.S. Congress passes bill that could bar Chinese EVs entering country from Canada",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/politics/article-us-house-passes-chinese-ev-ban-bill/",
+      "snippet": "People found driving such vehicles could face a penalty of U.S.$1.5-million",
+      "image": "https://www.theglobeandmail.com/resizer/v2/CXSR3I75YBG2LALGLWPZBDKNAQ.JPG?auth=f17a694e525dfd7516f33383da61b951b197ef33eb6addedef0e2ff50a67f395&smart=true&width=5824&height=3883",
+      "time": "Dec 17, 1:56 PM",
+      "coverage": 3,
+      "region": "ca",
+      "canus": true,
+      "ts": 1797533785000
     },
     {
       "title": "Christmas travel season is off to a slow start amid high fuel costs and uncertainty",
@@ -420,14 +420,14 @@
       "ts": 1797474189000
     },
     {
-      "title": "Stocks making the biggest moves Thursday: Wolfspeed, Nvidia, Moderna, Micron, Bloom Energy & more",
+      "title": "Nvidia options did something interesting during Lutnick's testimony",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
-      "snippet": "Follow along as CNBC highlights the biggest moves of the day.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108205600-1759233263340-gettyimages-1249699251-AFP_33C88Q6.jpeg?v=1759233307&w=1920&h=1080",
-      "time": "Dec 17, 1:21 PM",
+      "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
+      "snippet": "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia",
+      "image": "https://image.cnbcfm.com/api/v1/image/108573483-1797527788418-gettyimages-2310383792-ah709262_acyxyaex.jpeg?v=1797527839&w=1920&h=1080",
+      "time": "Dec 17, 2:19 PM",
       "region": "us",
-      "ts": 1797531711000
+      "ts": 1797535158000
     },
     {
       "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
@@ -495,9 +495,9 @@
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -584,6 +584,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "2:22 PM",
+      "title": "CNBC — Oil prices surge nearly 4% as Iran escalates attacks on Middle East tankers",
+      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "ts": 1797535351000,
+      "region": "world",
+      "snippet": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108573246-1797519954286-108573246-17975198892026-12-09t043526z_994295803_rc2hzoa0then_rtrmadp_0_oil-research-goldman-sachs.jpg?v=1797519962&w=1920&h=1080"
+    },
     {
       "time": "2:15 PM",
       "title": "CNBC — Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
@@ -679,15 +688,6 @@
       "region": "ca",
       "snippet": "Alberta and the federal government say they have again agreed to a one-year extension of their early learning and child care agreement keeping fees at $15 per day.",
       "image": "https://globalnews.ca/wp-content/uploads/2025/07/9f5f6a441a17a67b355e21b967e8cca1c452242ddfec93c7e6a03bf5ec3f43e6.jpg?quality=65&#038;strip=all"
-    },
-    {
-      "time": "2:03 PM",
-      "title": "CNBC — 'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
-      "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
-      "ts": 1797534231000,
-      "region": "us",
-      "snippet": "\"Avengers: Doomsday,\" from Disney and Marvel, and \"Dune: Part Three\" from Warner Bros. both debut in theaters on Friday.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108569221-1797003796542-Untitled-1.jpg?v=1797018110&w=1920&h=1080"
     }
   ]
 }
