@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 16, 2026, 7:19 PM ET",
+  "generated_at": "Dec 16, 2026, 7:22 PM ET",
   "date_key": "2026-12-16",
-  "updated_ts": 1797466772232,
+  "updated_ts": 1797466972507,
   "articles": [
     {
       "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
@@ -411,18 +411,6 @@
       "ts": 1797445119000
     },
     {
-      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "snippet": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg",
-      "time": "Dec 16, 2:26 PM",
-      "coverage": 3,
-      "region": "world",
-      "affects": "U.S. border and immigration rules can change travel and migration into Canada.",
-      "ts": 1797449176000
-    },
-    {
       "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
@@ -456,6 +444,18 @@
       "coverage": 2,
       "region": "us",
       "ts": 1797465623000
+    },
+    {
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "snippet": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg",
+      "time": "Dec 16, 2:26 PM",
+      "coverage": 2,
+      "region": "world",
+      "affects": "U.S. border and immigration rules can change travel and migration into Canada.",
+      "ts": 1797449176000
     },
     {
       "title": "TSMC confirms new $22.6 billion factory in Texas",
@@ -499,8 +499,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -588,6 +588,16 @@
     }
   ],
   "ticker": [
+    {
+      "time": "7:19 PM",
+      "title": "WSJ Markets — Nikkei Rises 1.3%, Tracking Wall Street Gains",
+      "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-3-tracking-wall-street-gains-859fdd92?mod=rss_markets_main",
+      "ts": 1797466740000,
+      "region": "us",
+      "snippet": "The Nikkei Stock Average rose 1.3% to 58777.65, tracking Wall Street’s gains overnight.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
     {
       "time": "7:18 PM",
       "title": "BBC — Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
@@ -686,15 +696,6 @@
       "region": "world",
       "snippet": "Brazil on Wednesday launched a reduced workweek guaranteeing two days off, a reform backed by recently re-elected President Luiz Inacio Lula da Silva.",
       "image": "https://www.cp24.com/resizer/v2/2GELZTQEJFAV3FEUZF5TVASK6I.jpg?auth=e9121d0074a417e45b2457230b5edbda533d08bd70b62dbbfd384f2db215289c&smart=true&width=4642&height=3094"
-    },
-    {
-      "time": "6:55 PM",
-      "title": "CP24 — McConnell's official portrait unveiled in a final Senate farewell",
-      "url": "https://www.cp24.com/news/world/2026/12/16/mcconnells-official-portrait-unveiled-in-a-final-senate-farewell/",
-      "ts": 1797465321000,
-      "region": "us",
-      "snippet": "For an unveiling of his official portrait on Wednesday, former Majority Leader Mitch McConnell was surrounded by members of the Republican Party — his Republican Party.",
-      "image": "https://www.cp24.com/resizer/v2/K4SA5LK7KYCZ5WETS4B5IUAAWY.jpg?auth=ef2e62aefb8b112975a5ccfe3b1f4d58f0e987ebad0559c1addc7b232725d207&smart=true&width=1400&height=933"
     }
   ]
 }
