@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 17, 2026, 2:17 PM ET",
+  "generated_at": "Dec 17, 2026, 2:21 PM ET",
   "date_key": "2026-12-17",
-  "updated_ts": 1797535066162,
+  "updated_ts": 1797535267064,
   "articles": [
     {
       "title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: Reuters",
@@ -296,16 +296,14 @@
       "ts": 1797524040000
     },
     {
-      "title": "Mexico will continue pushing for trade deal with U.S. after boosting ties with Brazil and Canada",
+      "title": "Here’s who’s appearing on BNN Bloomberg Market Call on Friday",
       "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/16/mexico-will-continue-pushing-for-trade-deal-with-us-after-boosting-ties-with-brazil-and-canada/",
-      "snippet": "Mexican President Claudia Sheinbaum said that an agreement struck with Brazil and Canada wouldn’t replace its close trade relationship with the United States.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/JBAOUK5TKEM6WN44NG42YB22G4.jpg?auth=1214bc4bafea5858406de0a374797697fb736c4519dde79058d20c9b3990f129&smart=true&width=1400&height=933",
-      "time": "Dec 16, 8:44 PM",
-      "coverage": 3,
+      "url": "https://www.bnnbloomberg.ca/faq/2025/10/24/heres-whos-appearing-on-bnn-bloomberg-market-call/",
+      "snippet": "Here's a look at BNN Bloomberg's guest schedule.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/SRWSMTWZKHKVGLH6BZHSBUW5JU.jpg?auth=9b3c218d7a354bedc747ad445581d38ee1103930b0b2c6fa1c609b2931ed756c&smart=true&width=980&height=551",
+      "time": "Dec 17, 1:43 PM",
       "region": "ca",
-      "canus": true,
-      "ts": 1797471874000
+      "ts": 1797533023000
     },
     {
       "title": "Foreign Demand for Canadian Government Bonds Sets Record High",
@@ -494,11 +492,11 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
@@ -605,21 +603,30 @@
       "image": "https://images.mktw.net/im-48367552"
     },
     {
+      "time": "2:13 PM",
+      "title": "Globe and Mail — Is it the end of the holiday party ‘plus one’?",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-is-it-the-end-of-the-holiday-party-plus-one/",
+      "ts": 1797534828000,
+      "region": "ca",
+      "snippet": "Party planners are seeing fewer guests at corporate festivities. Experts cite rising food costs",
+      "image": "https://www.theglobeandmail.com/resizer/v2/MOXNSFWP2FF3TGVU6PPIDNUUXQ.jpg?auth=d589ac1f63b794cb6da02598146738158b578060435c4d3c208630a727e01a88&smart=true&width=6720&height=4480"
+    },
+    {
+      "time": "2:13 PM",
+      "title": "CP24 — Epstein transparency bill becomes law as Senate follows House in easily overriding Trump’s veto",
+      "url": "https://www.cp24.com/news/world/2026/12/17/us-senate-overrides-trump-veto-of-epstein-bill/",
+      "ts": 1797534826000,
+      "region": "us",
+      "snippet": "The veto override is the first of Trump’s second term and underscores the political forces that have been pushing the U.S. Congress toward maximum transparency.",
+      "image": "https://www.cp24.com/resizer/v2/ZWQ5YKRNNJFYHCW6LIPF5TMZW4.png?auth=cfaf25cb152e90c75fc44cb224af70381dadfb861252809cd6d5142d2b0af290&smart=true&width=1920&height=1080"
+    },
+    {
       "time": "2:12 PM",
       "title": "Investing.com — How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal",
       "url": "https://www.investing.com/news/stock-market-news/how-nvidia-ceo-jensen-huang-got-entangled-in-china-chip-and-spy-scandal-5093314",
       "ts": 1797534778000,
       "region": "us",
       "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBF147_L.jpg"
-    },
-    {
-      "time": "2:11 PM",
-      "title": "CP24 — U.S. Senate overrides Trump veto of Epstein bill",
-      "url": "https://www.cp24.com/news/world/2026/12/17/us-senate-overrides-trump-veto-of-epstein-bill/",
-      "ts": 1797534700000,
-      "region": "us",
-      "snippet": "The Republican-controlled U.S. Senate voted on Thursday to override President Donald Trump’s veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein.",
-      "image": "https://www.cp24.com/resizer/v2/G2JFOCHICZCV3JH4RJCT2DFQI4.jpg?auth=8f3fc6290c8549ad50e7fdd57036ada8056ad51098157d7dd673a22d5cc8624d&smart=true&width=1920&height=1080"
     },
     {
       "time": "2:10 PM",
@@ -681,15 +688,6 @@
       "region": "us",
       "snippet": "\"Avengers: Doomsday,\" from Disney and Marvel, and \"Dune: Part Three\" from Warner Bros. both debut in theaters on Friday.",
       "image": "https://image.cnbcfm.com/api/v1/image/108569221-1797003796542-Untitled-1.jpg?v=1797018110&w=1920&h=1080"
-    },
-    {
-      "time": "2:01 PM",
-      "title": "Globe and Mail — B.C. shuts down second private college this month",
-      "url": "https://www.theglobeandmail.com/canada/article-bc-shuts-down-private-sbc-college-financial-aid-investigation/",
-      "ts": 1797534097000,
-      "region": "ca",
-      "snippet": "Province’s Private Training Institutions Regulatory Unit says its registrar cancelled SBC College’s designation certificate, days after unit cancelled certificates of Granville College",
-      "image": "https://www.theglobeandmail.com/resizer/v2/THILWQFOWJGKNPCAXXFZJCPBYE.jpg?auth=8dd773797196c0aaf602385a9062283100bd0bf9fa4cdfe0fda0ecc45dd798a9&smart=true&width=3000&height=2000"
     }
   ]
 }
