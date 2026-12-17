@@ -1,8 +1,32 @@
 {
-  "generated_at": "Dec 16, 2026, 7:46 PM ET",
+  "generated_at": "Dec 16, 2026, 8:20 PM ET",
   "date_key": "2026-12-16",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Major projects legislation C-39 passes Senate, receives royal assent",
+      "url": "https://www.cp24.com/news/canada/2026/12/16/major-projects-legislation-c-39-passes-senate-receives-royal-assent/",
+      "image": "https://www.cp24.com/resizer/v2/BXHH5F3DYWF767IFVC4CZQYG5A.jpg?auth=1566f40988549a3fc37a0809575034f883513239d0ea591d81cb7399ca8641d4&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Infrastructure",
+      "time": "Dec 16",
+      "date": "2026-12-17T01:30:25.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Improving health care a government priority in 2027, PM Carney says",
+      "url": "https://www.cp24.com/news/canada/2026/12/16/improving-health-care-a-government-priority-in-2027-pm-carney-says/",
+      "image": "https://www.cp24.com/resizer/v2/ZZ2HHD6CXIB33LYESAOBBG2OPM.jpg?auth=f4ed02ec9675b9ab5591c844f67e915a72ceff5da8767167c4d9c5c24b2d2ff9&smart=true&width=1400&height=975",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 16",
+      "date": "2026-12-17T01:06:43.000Z",
+      "group": "sector"
+    },
     {
       "title": "Carney fined $100 for delayed disclosure of friendship with Telesat CEO",
       "url": "https://www.cbc.ca/news/politics/mark-carney-telesat-ceo-disclosure-penalty-ethics-commissioner-9.7464825?cmp=rss",
@@ -25,30 +49,6 @@
       "sector": "Housing",
       "time": "Dec 16",
       "date": "2026-12-16T21:56:46.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Major projects legislation C-39 passes Senate, receives royal assent",
-      "url": "https://www.cp24.com/news/canada/2026/12/16/major-projects-legislation-c-39-passes-senate-receives-royal-assent/",
-      "image": "https://www.cp24.com/resizer/v2/BXHH5F3DYWF767IFVC4CZQYG5A.jpg?auth=1566f40988549a3fc37a0809575034f883513239d0ea591d81cb7399ca8641d4&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Infrastructure",
-      "time": "Dec 16",
-      "date": "2026-12-16T21:30:25.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Improving health care a government priority in 2027, PM Carney says",
-      "url": "https://www.cp24.com/news/canada/2026/12/16/improving-health-care-a-government-priority-in-2027-pm-carney-says/",
-      "image": "https://www.cp24.com/resizer/v2/ZZ2HHD6CXIB33LYESAOBBG2OPM.jpg?auth=f4ed02ec9675b9ab5591c844f67e915a72ceff5da8767167c4d9c5c24b2d2ff9&smart=true&width=1400&height=975",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 16",
-      "date": "2026-12-16T21:06:43.000Z",
       "group": "sector"
     },
     {
@@ -261,6 +261,11 @@
       "kept": 3
     },
     {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
+    },
+    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 1
@@ -269,16 +274,6 @@
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
-    },
-    {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
     },
     {
       "source": "Canada Media Fund",
@@ -293,6 +288,11 @@
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
+      "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     }
   ]
