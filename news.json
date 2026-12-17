@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 17, 2026, 2:44 PM ET",
+  "generated_at": "Dec 17, 2026, 2:48 PM ET",
   "date_key": "2026-12-17",
-  "updated_ts": 1797536695959,
+  "updated_ts": 1797536896624,
   "articles": [
     {
       "title": "Trump could put off threatened Jan. 1 tariffs if trade talks see 'progress': Hoekstra",
@@ -263,6 +263,28 @@
       "ts": 1797518040000
     },
     {
+      "title": "Banking regulator OSFI maintains domestic stability buffer at 3%",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/17/banking-regulator-osfi-maintains-domestic-stability-buffer-at-3/",
+      "snippet": "The federal banking regulator says it is maintaining its domestic stability buffer at three per cent.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/UDZXLZS44NYKTTWXY5CIPDV6KI.jpg?auth=c4d5077a726a4c575c3be492e5aa39fa582c23082d8f0d4f86bde3503f5469e8&smart=true&width=1400&height=867",
+      "time": "Dec 17, 2:43 PM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1797536593000
+    },
+    {
+      "title": "N.L. negotiators push back at criticism of energy deal with Hydro-Québec",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/17/nl-negotiators-push-back-at-criticism-of-energy-deal-with-hydro-quebec/",
+      "snippet": "Negotiators for Newfoundland and Labrador are pushing back against a critique of the province’s tentative Churchill River energy agreement with Hydro-Québec.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/QJJBQMJC36RWIMLT52UR7LHTPE.jpg?auth=13f586c51bb7bd812105d910d6d6cf0b0cecf2e3599e545a4071492974f46722&smart=true&width=1400&height=880",
+      "time": "Dec 17, 2:41 PM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1797536484000
+    },
+    {
       "title": "Raptors' Kawhi Leonard undergoes knee surgery, out at least two months",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/17/raptors-kawhi-leonard-undergoes-knee-surgery-out-at-least-two-months/",
@@ -286,17 +308,6 @@
       "ts": 1797501603000
     },
     {
-      "title": "Banking regulator OSFI maintains domestic stability buffer at 3%",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/17/banking-regulator-osfi-maintains-domestic-stability-buffer-at-3/",
-      "snippet": "The federal banking regulator says it is maintaining its domestic stability buffer at three per cent.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/UDZXLZS44NYKTTWXY5CIPDV6KI.jpg?auth=c4d5077a726a4c575c3be492e5aa39fa582c23082d8f0d4f86bde3503f5469e8&smart=true&width=1400&height=867",
-      "time": "Dec 17, 1:23 PM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1797531830000
-    },
-    {
       "title": "Ottawa, Alberta reach another one-year extension to child-care fee agreement",
       "source": "Toronto Star",
       "url": "https://www.thestar.com/news/canada/alberta/ottawa-alberta-reach-another-one-year-extension-to-child-care-fee-agreement/article_d1b9bae7-6502-5476-a111-80d1d85cbead.html",
@@ -306,17 +317,6 @@
       "coverage": 2,
       "region": "ca",
       "ts": 1797529067000
-    },
-    {
-      "title": "Durham man charged in child sexual abuse material investigation",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/17/durham-man-beaverton-child-sexual-abuse-material/",
-      "snippet": "Durham Regional Police have charged a 38-year-old Durham Region man in connection with an investigation into child sexual abuse and exploitation material. Police say the investigation began on Dec. 9 after officers…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/17/CLARKE.jpg",
-      "time": "Dec 17, 12:12 PM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1797527527000
     }
   ],
   "articles_us": [
@@ -498,8 +498,8 @@
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -587,12 +587,40 @@
   ],
   "ticker": [
     {
+      "time": "2:47 PM",
+      "title": "CNBC — Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "ts": 1797536824000,
+      "region": "world",
+      "snippet": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108573246-1797519954286-108573246-17975198892026-12-09t043526z_994295803_rc2hzoa0then_rtrmadp_0_oil-research-goldman-sachs.jpg?v=1797519962&w=1920&h=1080"
+    },
+    {
+      "time": "2:45 PM",
+      "title": "BNN Bloomberg — Hot Picks: Warner Music and Netflix look undervalued as Disney shares reach fair value",
+      "url": "https://www.bnnbloomberg.ca/investing/hot-picks/2026/12/17/hot-picks-warner-music-and-netflix-look-undervalued-as-disney-shares-reach-fair-value/",
+      "ts": 1797536728000,
+      "region": "ca",
+      "snippet": "Matthew Dolgin of Morningstar discusses Warner Music Group, Netflix and Disney in a 2027 look at media and entertainment stocks.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/COQ5QNXFA4EC5TPUXLTP6U32QY.jpg?auth=00ebb2e0c0b257440f91cc64d75bb45a492c0fa1bd7ebfb2738670e871b1dd2d&smart=true&width=1024&height=683"
+    },
+    {
+      "time": "2:43 PM",
+      "title": "Bloomberg — A Classic Victim of the “Big K”",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/a-classic-victim-of-the-big-k",
+      "ts": 1797536605000,
+      "region": "us",
+      "snippet": "Who are the legacy players using AI to drive productivity gains?",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "2:42 PM",
       "title": "MarketWatch — Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
       "url": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
       "ts": 1797536520000,
       "region": "us",
-      "snippet": "The next batch of software earnings come with the ”real risk of disappointment” — but Microsoft could be a standout in the gloomy sector, according to analysts.",
+      "snippet": "The next batch of software earnings come with a “real risk of disappointment” — but Microsoft could be a standout in the gloomy sector, according to analysts.",
       "image": "https://images.mktw.net/im-67905060"
     },
     {
@@ -641,6 +669,15 @@
       "image": "https://www.cp24.com/resizer/v2/HGLMRQELFNB6HHBJJLWAGELVVQ.jpg?auth=ba4eebf99a3aab1d75801437ea205410789b145f3ddc01d9becac8a394d3122c&smart=true&width=6874&height=4583"
     },
     {
+      "time": "2:35 PM",
+      "title": "Toronto Star — New Brunswick Liberals extend review of natural gas fracking ban to March",
+      "url": "https://www.thestar.com/news/canada/new-brunswick/new-brunswick-liberals-extend-review-of-natural-gas-fracking-ban-to-march/article_65129e7c-9fcc-507e-b584-e1958464abc2.html",
+      "ts": 1797536107000,
+      "region": "ca",
+      "snippet": "FREDERICTON - The New Brunswick government is extending its review of the province's long-standing ban on fracked gas extraction.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/13/b13cdbfe-a963-5194-aa43-b5bdfe3bcf09/6aa2d8b334080.image.jpg?resize=300%2C215"
+    },
+    {
       "time": "2:32 PM",
       "title": "CP24 — Raptors forward Kawhi Leonard undergoes arthroscopic surgery on knee",
       "url": "https://www.cp24.com/news/sports/2026/12/17/raptors-forward-kawhi-leonard-undergoes-arthroscopic-surgery-on-knee/",
@@ -657,40 +694,6 @@
       "region": "us",
       "snippet": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
       "image": "https://image.cnbcfm.com/api/v1/image/108555162-1795094345284-gettyimages-2305289157-ANTHROPIC_IPO.jpeg?v=1795094366&w=1920&h=1080"
-    },
-    {
-      "time": "2:31 PM",
-      "title": "Global News — Air Transat reports $358M loss for 2026 amid jet fuel concerns",
-      "url": "https://globalnews.ca/news/12196830/air-transat-earnings-jet-fuel-costs/",
-      "ts": 1797535915000,
-      "region": "ca",
-      "snippet": "Air Transat is reporting a net loss of $357.9 million for the fiscal year 2026, citing high jet fuel costs that have impacted the global aviation sector.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/air-transat.jpg?quality=65&#038;strip=all"
-    },
-    {
-      "time": "2:31 PM",
-      "title": "Investing.com — Why is Galaxy Digital stock surging today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-galaxy-digital-stock-surging-today-93CH-5093337",
-      "ts": 1797535899000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg"
-    },
-    {
-      "time": "2:30 PM",
-      "title": "Toronto Star — N.L. negotiators push back at criticism of energy deal with Hydro-Québec",
-      "url": "https://www.thestar.com/news/canada/newfoundland-and-labrador/n-l-negotiators-push-back-at-criticism-of-energy-deal-with-hydro-qu-bec/article_f5dcd234-4045-574c-bff9-1375e2f9b2a8.html",
-      "ts": 1797535851000,
-      "region": "ca",
-      "snippet": "ST. JOHN'S - Negotiators for Newfoundland and Labrador are pushing back against a critique of the province’s tentative Churchill River energy agreement with Hydro-Québec.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/0f/b0f43920-3e89-5e9f-8c36-2acee26f5101/6b2439667b4ba.image.jpg?resize=300%2C189"
-    },
-    {
-      "time": "2:30 PM",
-      "title": "Investing.com — Iranian-born engineer avoids prison in US for scheme to export parts to Iran",
-      "url": "https://www.investing.com/news/stock-market-news/iranianborn-engineer-avoids-prison-in-us-for-scheme-to-export-parts-to-iran-5093336",
-      "ts": 1797535838000,
-      "region": "world",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG22X_L.jpg"
     }
   ]
 }
