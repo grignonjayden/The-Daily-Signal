@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 16, 2026, 10:42 PM ET",
+  "generated_at": "Dec 16, 2026, 10:45 PM ET",
   "date_key": "2026-12-16",
-  "updated_ts": 1797478959352,
+  "updated_ts": 1797479159418,
   "articles": [
     {
       "title": "PM Carney fined $100 over failure to disclose friendship with Telesat CEO",
@@ -83,17 +83,6 @@
       "ts": 1797436381000
     },
     {
-      "title": "Some personal info accessed in Alberta government cybersecurity breach",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12195530/alberta-government-cyberattack/",
-      "snippet": "Technology Minister Nate Glubish, in a statement posted online Wednesday, didn't say how many people have been affected or provide details on the information accessed.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/8779d38e777a9e95301f881b1bbb0de9e46780414a4c1a6f18804716fcce254f.jpg?quality=65&#038;strip=all",
-      "time": "Dec 16, 5:08 PM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1797458898000
-    },
-    {
       "title": "B.C. energy minister says new oil and gas royalties regime will pay off in jobs",
       "source": "Toronto Star",
       "url": "https://www.thestar.com/news/canada/british-columbia/b-c-energy-minister-says-new-oil-and-gas-royalties-regime-will-pay-off-in-jobs/article_8ba8073b-6d43-5cf9-98f4-63ab94d80305.html",
@@ -103,6 +92,17 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1797442641000
+    },
+    {
+      "title": "Some personal info accessed in Alberta government cybersecurity breach",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12195530/alberta-government-cyberattack/",
+      "snippet": "Technology Minister Nate Glubish, in a statement posted online Wednesday, didn't say how many people have been affected or provide details on the information accessed.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/8779d38e777a9e95301f881b1bbb0de9e46780414a4c1a6f18804716fcce254f.jpg?quality=65&#038;strip=all",
+      "time": "Dec 16, 5:08 PM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1797458898000
     },
     {
       "title": "Woman killed in Vancouver crash was passenger, not pedestrian, IIO says",
@@ -230,17 +230,6 @@
       "ts": 1797473882000
     },
     {
-      "title": "Some personal info accessed in Alberta government cybersecurity breach",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12195530/alberta-government-cyberattack/",
-      "snippet": "Technology Minister Nate Glubish, in a statement posted online Wednesday, didn't say how many people have been affected or provide details on the information accessed.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/8779d38e777a9e95301f881b1bbb0de9e46780414a4c1a6f18804716fcce254f.jpg?quality=65&#038;strip=all",
-      "time": "Dec 16, 5:08 PM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1797458898000
-    },
-    {
       "title": "B.C. energy minister says new oil and gas royalties regime will pay off in jobs",
       "source": "Toronto Star",
       "url": "https://www.thestar.com/news/canada/british-columbia/b-c-energy-minister-says-new-oil-and-gas-royalties-regime-will-pay-off-in-jobs/article_8ba8073b-6d43-5cf9-98f4-63ab94d80305.html",
@@ -250,6 +239,17 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1797442641000
+    },
+    {
+      "title": "Some personal info accessed in Alberta government cybersecurity breach",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12195530/alberta-government-cyberattack/",
+      "snippet": "Technology Minister Nate Glubish, in a statement posted online Wednesday, didn't say how many people have been affected or provide details on the information accessed.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/8779d38e777a9e95301f881b1bbb0de9e46780414a4c1a6f18804716fcce254f.jpg?quality=65&#038;strip=all",
+      "time": "Dec 16, 5:08 PM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1797458898000
     },
     {
       "title": "Singapore to open high commission in Ottawa as Carney works to deepen Indo-Pacific ties",
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -585,6 +585,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "10:55 PM",
+      "title": "CP24 — McConnell's official portrait unveiled in a final Senate farewell",
+      "url": "https://www.cp24.com/news/world/2026/12/16/mcconnells-official-portrait-unveiled-in-a-final-senate-farewell/",
+      "ts": 1797479721000,
+      "region": "us",
+      "snippet": "For an unveiling of his official portrait on Wednesday, former Majority Leader Mitch McConnell was surrounded by members of the Republican Party — his Republican Party.",
+      "image": "https://www.cp24.com/resizer/v2/K4SA5LK7KYCZ5WETS4B5IUAAWY.jpg?auth=ef2e62aefb8b112975a5ccfe3b1f4d58f0e987ebad0559c1addc7b232725d207&smart=true&width=1400&height=933"
+    },
     {
       "time": "10:40 PM",
       "title": "CNBC — Beyond the hype: The race to bring robots into everyday life in Asia",
@@ -682,15 +691,6 @@
       "ts": 1797476780000,
       "region": "us",
       "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBF25V_L.jpg"
-    },
-    {
-      "time": "10:06 PM",
-      "title": "Globe and Mail — Porter pilots reach tentative deal with airline, averting strike",
-      "url": "https://www.theglobeandmail.com/canada/article-porter-pilots-reach-deal-with-airline-averting-strike/",
-      "ts": 1797476767000,
-      "region": "ca",
-      "snippet": "Porter’s 920 pilots will vote on the tentative agreement – the first for Porter aviators – in the coming weeks, union says",
-      "image": "https://www.theglobeandmail.com/resizer/v2/YQQ4RSVJKFHJRH4GYWSR2ZXOEY.jpg?auth=142479217510618d1b8ac3df5169e40e628a6552202cf1ec42cc0b083a583efb&smart=true&width=6000&height=4000"
     }
   ]
 }
