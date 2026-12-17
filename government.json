@@ -1,20 +1,8 @@
 {
-  "generated_at": "Dec 17, 2026, 10:46 AM ET",
+  "generated_at": "Dec 17, 2026, 11:14 AM ET",
   "date_key": "2026-12-17",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
-    {
-      "title": "Transat AT reports $142.8M Q4 loss, says emergency federal financing fully drawn",
-      "url": "https://www.cp24.com/news/money/2026/12/17/transat-at-reports-1428m-q4-loss-says-emergency-federal-financing-fully-drawn/",
-      "image": "https://www.cp24.com/resizer/v2/E2OZZBFOUMMTUVIUJTZI72PESY.jpg?auth=d2c7cba57e3c07da57ae01981d290b3559b5c5fb1c7b33b7dfd13d97c532786e&smart=true&width=1400&height=912",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 17",
-      "date": "2026-12-17T14:42:36.000Z",
-      "group": "sector"
-    },
     {
       "title": "Royal Canadian Air Force wants to pull the plug on troubled Cyclone helicopters",
       "url": "https://www.cbc.ca/news/politics/air-force-helicopters-cyclone-military-lockheed-martin-9.7462867?cmp=rss",
@@ -37,6 +25,18 @@
       "sector": "Infrastructure",
       "time": "Dec 16",
       "date": "2026-12-17T01:30:25.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Improving health care a government priority in 2027, PM Carney says",
+      "url": "https://www.cp24.com/news/canada/2026/12/16/improving-health-care-a-government-priority-in-2027-pm-carney-says/",
+      "image": "https://www.cp24.com/resizer/v2/ZZ2HHD6CXIB33LYESAOBBG2OPM.jpg?auth=f4ed02ec9675b9ab5591c844f67e915a72ceff5da8767167c4d9c5c24b2d2ff9&smart=true&width=1400&height=975",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 16",
+      "date": "2026-12-17T01:06:43.000Z",
       "group": "sector"
     },
     {
@@ -249,19 +249,24 @@
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
+    },
+    {
       "source": "Canada Media Fund",
       "fetched": 0,
       "kept": 0
+    },
+    {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
     },
     {
       "source": "C.D. Howe Institute",
@@ -277,11 +282,6 @@
       "source": "ISED",
       "fetched": 20,
       "kept": 3
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
     }
   ]
 }
