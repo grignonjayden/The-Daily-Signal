@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 17, 2026, 4:33 PM ET",
+  "generated_at": "Dec 17, 2026, 4:36 PM ET",
   "date_key": "2026-12-17",
-  "updated_ts": 1797543200490,
+  "updated_ts": 1797543403082,
   "articles": [
     {
       "title": "Trump could delay Jan. 1 tariff deadline if trade talks progress, U.S. Ambassador says",
@@ -126,18 +126,6 @@
       "ts": 1797462566000
     },
     {
-      "title": "S&P 500 soars over 3%, Nasdaq jumps more than 4% on resurgent AI trade",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-upbeat-after-tech-rebound-boosts-wall-st-5091347",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEM3K18K_1200_L.jpg",
-      "time": "Dec 17, 4:13 PM",
-      "coverage": 4,
-      "region": "us",
-      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1797542017000
-    },
-    {
       "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
@@ -149,15 +137,27 @@
       "ts": 1797542880000
     },
     {
-      "title": "Banking regulator OSFI maintains domestic stability buffer at 3%",
+      "title": "S&P/TSX composite gains nearly 300 points, U.S. stock markets also rise",
       "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/17/banking-regulator-osfi-maintains-domestic-stability-buffer-at-3/",
-      "snippet": "The federal banking regulator says it is maintaining its domestic stability buffer at three per cent.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/UDZXLZS44NYKTTWXY5CIPDV6KI.jpg?auth=c4d5077a726a4c575c3be492e5aa39fa582c23082d8f0d4f86bde3503f5469e8&smart=true&width=1400&height=867",
-      "time": "Dec 17, 2:43 PM",
+      "url": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/17/sptsx-composite-up-nearly-300-points-us-stock-markets-also-rally/",
+      "snippet": "Canada’s main stock index rose nearly 300 points, helped by gains in the basic materials sector, while U.S. markets also rose.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/PF5R6IJJCSAJT4YOODZ6JZ64GQ.jpg?auth=ae8e8c5ce475441248401056783c3b27d137c14e9b8846961850677e626a52a2&smart=true&width=1400&height=931",
+      "time": "Dec 17, 4:31 PM",
       "coverage": 3,
       "region": "ca",
-      "ts": 1797536593000
+      "canus": true,
+      "ts": 1797543085000
+    },
+    {
+      "title": "Cybersecurity breach included Albertans’ social insurance, health-care numbers: province",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/17/alberta-to-provide-details-on-cybersecurity-breach/",
+      "snippet": "The province says the personal information of some Albertans has been released online by a criminal group after a cybersecurity breach involving 500 gigabytes of data.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/VZD5UU5XRPIMWQ7PUADZDHZDG4.jpg?auth=f693b90c1d095fe4357b9756f269616f8140a50e070ca697a18af175761da381&smart=true&width=1400&height=915",
+      "time": "Dec 17, 4:23 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797542592000
     }
   ],
   "articles_ca": [
@@ -263,6 +263,29 @@
       "ts": 1797533785000
     },
     {
+      "title": "S&P/TSX composite gains nearly 300 points, U.S. stock markets also rise",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/17/sptsx-composite-up-nearly-300-points-us-stock-markets-also-rally/",
+      "snippet": "Canada’s main stock index rose nearly 300 points, helped by gains in the basic materials sector, while U.S. markets also rose.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/PF5R6IJJCSAJT4YOODZ6JZ64GQ.jpg?auth=ae8e8c5ce475441248401056783c3b27d137c14e9b8846961850677e626a52a2&smart=true&width=1400&height=931",
+      "time": "Dec 17, 4:31 PM",
+      "coverage": 3,
+      "region": "ca",
+      "canus": true,
+      "ts": 1797543085000
+    },
+    {
+      "title": "Cybersecurity breach included Albertans’ social insurance, health-care numbers: province",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/17/alberta-to-provide-details-on-cybersecurity-breach/",
+      "snippet": "The province says the personal information of some Albertans has been released online by a criminal group after a cybersecurity breach involving 500 gigabytes of data.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/VZD5UU5XRPIMWQ7PUADZDHZDG4.jpg?auth=f693b90c1d095fe4357b9756f269616f8140a50e070ca697a18af175761da381&smart=true&width=1400&height=915",
+      "time": "Dec 17, 4:23 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797542592000
+    },
+    {
       "title": "Porter deal with pilots lets passengers breathe sigh of relief amid travel rush",
       "source": "CP24",
       "url": "https://www.cp24.com/news/canada/2026/12/17/porter-deal-with-pilots-lets-passengers-breathe-sigh-of-relief-amid-travel-rush/",
@@ -274,15 +297,15 @@
       "ts": 1797542530000
     },
     {
-      "title": "Banking regulator OSFI maintains domestic stability buffer at 3%",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/17/banking-regulator-osfi-maintains-domestic-stability-buffer-at-3/",
-      "snippet": "The federal banking regulator says it is maintaining its domestic stability buffer at three per cent.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/UDZXLZS44NYKTTWXY5CIPDV6KI.jpg?auth=c4d5077a726a4c575c3be492e5aa39fa582c23082d8f0d4f86bde3503f5469e8&smart=true&width=1400&height=867",
-      "time": "Dec 17, 2:43 PM",
+      "title": "Canada’s Bank Regulator Maintains Capital Buffer for Country’s Big Banks",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/banking/canadas-bank-regulator-maintains-capital-buffer-for-countrys-big-banks-7804ca48?mod=rss_markets_main",
+      "snippet": "Canada’s banking regulator won’t require the country’s largest banks to set aside more capital, arguing they still maintain ample capacity to absorb losses and to continue lending during times of stress.",
+      "image": "https://images.wsj.net/im-60646590",
+      "time": "Dec 17, 11:53 AM",
       "coverage": 3,
       "region": "ca",
-      "ts": 1797536593000
+      "ts": 1797526380000
     },
     {
       "title": "Nova Scotia's improving economy reduces deficit projection to $1.34 billion",
@@ -294,28 +317,6 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797525621000
-    },
-    {
-      "title": "Canada Producer Prices Drop 2.9% in November",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/economy/canada-producer-prices-drop-2-9-in-november-ed6866eb?mod=rss_markets_main",
-      "snippet": "The monthly decline in Canadian manufactured goods prices was much sharper than the 0.1% decrease economists were expecting.",
-      "image": "https://images.wsj.net/im-59883041",
-      "time": "Dec 17, 9:34 AM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1797518040000
-    },
-    {
-      "title": "Cybersecurity breach included Albertans’ social insurance, health-care numbers: province",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/17/alberta-to-provide-details-on-cybersecurity-breach/",
-      "snippet": "The province says the personal information of some Albertans has been released online by a criminal group after a cybersecurity breach involving 500 gigabytes of data.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/VZD5UU5XRPIMWQ7PUADZDHZDG4.jpg?auth=f693b90c1d095fe4357b9756f269616f8140a50e070ca697a18af175761da381&smart=true&width=1400&height=915",
-      "time": "Dec 17, 4:23 PM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1797542592000
     }
   ],
   "articles_us": [
@@ -353,18 +354,6 @@
       "ts": 1797522579000
     },
     {
-      "title": "S&P 500 soars over 3%, Nasdaq jumps more than 4% on resurgent AI trade",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-upbeat-after-tech-rebound-boosts-wall-st-5091347",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEM3K18K_1200_L.jpg",
-      "time": "Dec 17, 4:13 PM",
-      "coverage": 4,
-      "region": "us",
-      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1797542017000
-    },
-    {
       "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
@@ -374,6 +363,18 @@
       "coverage": 3,
       "region": "us",
       "ts": 1797542880000
+    },
+    {
+      "title": "Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally | Closing Bell",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/micron-slides-despite-record-earnings-closing-bell-video",
+      "snippet": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Carol Massar and Tim Stenovec. (Source: Bloomberg)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 17, 4:29 PM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797542950000
     },
     {
       "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
@@ -455,27 +456,26 @@
       "ts": 1797516228000
     },
     {
-      "title": "Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally | Closing Bell",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-17/micron-slides-despite-record-earnings-closing-bell-video",
-      "snippet": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Carol Massar and Tim Stenovec. (Source: Bloomberg)",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 17, 4:29 PM",
+      "title": "New York City approves safety bill regulating Amazon package deliveries",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/new-york-city-due-to-pass-safety-bill-regulating-amazon-package-deliveries-5093218",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG1RA_L.jpg",
+      "time": "Dec 17, 4:25 PM",
       "coverage": 2,
       "region": "us",
-      "ts": 1797542950000
+      "ts": 1797542714000
     },
     {
-      "title": "Republicans turn on Trump ally Lutnick, defy president over Epstein",
+      "title": "Nike misses quarterly revenue estimates as China weakness drags turnaround",
       "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/four-takeaways-from-commerce-secretary-lutnicks-testimony-on-nvidia-5093236",
+      "url": "https://www.investing.com/news/stock-market-news/nike-misses-quarterly-revenue-estimates-as-china-weakness-drags-turnaround-5093563",
       "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG1T7_L.jpg",
-      "time": "Dec 17, 3:48 PM",
+      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG285_L.jpg",
+      "time": "Dec 17, 4:24 PM",
       "coverage": 2,
-      "region": "us",
-      "ts": 1797540518000
+      "region": "world",
+      "ts": 1797542684000
     }
   ],
   "outlets": [
@@ -499,9 +499,9 @@
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -598,6 +598,75 @@
       "image": "https://www.cp24.com/resizer/v2/IAVT4T6FRYGJHMPF5JG3WDNZDQ.jpg?auth=f0c79992c19cf08c94e58e62ad346675b316252825260d28ce06262440ef4134&smart=true&width=1400&height=968"
     },
     {
+      "time": "4:35 PM",
+      "title": "Global News — Advocates warn Nova Scotia's new tenancy rules could put boarders at risk",
+      "url": "https://globalnews.ca/news/12197161/residential-tenancies-act-nova-scotia-boarders/",
+      "ts": 1797543315000,
+      "region": "ca",
+      "snippet": "Boarders, people who share a common kitchen and/or bathroom with the landlord, have been removed from the Residential Tenancies Act.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/tenancies-act-update-still-1.jpg?quality=65&#038;strip=all"
+    },
+    {
+      "time": "4:34 PM",
+      "title": "Global News — Social insurance, health-care numbers breached in Alberta government cyberattack",
+      "url": "https://globalnews.ca/news/12197249/alberta-government-cyberattack-information/",
+      "ts": 1797543291000,
+      "region": "ca",
+      "snippet": "The Alberta government said the breach happened Saturday and involved a government testing system that contained both real and fake personal information of Albertans.",
+      "image": "https://globalnews.ca/wp-content/uploads/2014/04/social-insurance-number-e1461629022756.jpg?quality=65&#038;strip=all"
+    },
+    {
+      "time": "4:33 PM",
+      "title": "CNBC — NYC Council passes delivery bill that targets Amazon’s package network",
+      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "ts": 1797543201000,
+      "region": "us",
+      "snippet": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+      "image": "https://image.cnbcfm.com/api/v1/image/108372781-1791226106524-gettyimages-2217045008-cha_0008-enhanced-nr.jpeg?v=1791226134&w=1920&h=1080"
+    },
+    {
+      "time": "4:33 PM",
+      "title": "WSJ Markets — ‘The Madness of Markets’ Review: The Psychology of Investors",
+      "url": "https://www.wsj.com/finance/investing/the-madness-of-markets-review-the-psychology-of-investors-5294923b?mod=rss_markets_main",
+      "ts": 1797543180000,
+      "region": "us",
+      "snippet": "If investing is irrational, then emotional drivers such as music, the lack of sleep and the amount of available sunlight may influence the market.",
+      "image": "https://opinion-images.wsj.net/im-50430252"
+    },
+    {
+      "time": "4:32 PM",
+      "title": "CityNews — WestJet reducing flights from January to April, 2027",
+      "url": "https://toronto.citynews.ca/2026/12/17/westjet-reducing-flights-from-january-to-april-2027/",
+      "ts": 1797543121000,
+      "region": "ca",
+      "snippet": "WestJet says it is making what it calls “targeted adjustments” from Jan. 11 to April 24, 2027, cutting flights by 4.5 per cent. One of the main reasons for the reduction in service is due to higher jet fuel prices…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/10/252471c74106a6133e9f51e73c937e0cc8006a93c2e2e51be4cd39ba3f7a79a9.jpg"
+    },
+    {
+      "time": "4:30 PM",
+      "title": "Investing.com — U.S. stocks higher at close of trade; Dow Jones Industrial Average up 2.21%",
+      "url": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-221-5093645",
+      "ts": 1797543059000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXMPEA5N0R4_M.jpg"
+    },
+    {
+      "time": "4:30 PM",
+      "title": "Investing.com — Mexico stocks higher at close of trade; S&P/BMV IPC up 0.99%",
+      "url": "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-099-5093634",
+      "ts": 1797543031000,
+      "region": "world",
+      "image": "https://content-media.investing.com/news/LYNXNPED7S129_M.jpg"
+    },
+    {
+      "time": "4:30 PM",
+      "title": "Investing.com — Canada stocks higher at close of trade; S&P/TSX Composite up 0.84%",
+      "url": "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-084-5093622",
+      "ts": 1797543003000,
+      "region": "ca",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM2A0NV_L.jpg"
+    },
+    {
       "time": "4:29 PM",
       "title": "CP24 — Sara Bareilles encountered grief, and didn't look away. She made a Grammy-nominated album instead",
       "url": "https://www.cp24.com/news/entertainment/2026/12/17/sara-bareilles-encountered-grief-and-didnt-look-away-she-made-a-grammy-nominated-album-instead/",
@@ -623,78 +692,6 @@
       "region": "ca",
       "snippet": "Police, fire services and an ambulance rushed to Bayern Munich’s training ground Thursday after a masked man climbed a floodlight and apparently demanded to speak to Joshua Kimmich.",
       "image": "https://www.cp24.com/resizer/v2/BUKCYXRE2VF5EIJFMCTMUOL4DI.jpg?auth=18d974054242deca3dfbbdbfa41bec4e29ca343f6963116faa01e920a3bc2144&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "4:28 PM",
-      "title": "Globe and Mail — Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
-      "url": "https://www.theglobeandmail.com/investing/article-micron-forecasts-second-quarter-revenue-above-estimates-on-steady/",
-      "ts": 1797542880000,
-      "region": "ca",
-      "snippet": "Shares dip more than 2% in extended trading",
-      "image": "https://www.theglobeandmail.com/resizer/v2/Z3WMQBIMHZADBDPM46U7ZPXJBI.JPG?auth=3a1ecb7ea7f509f0f4d4b6cbf6e3a3e55406b2657859a6730ae3d23617b3101d&smart=true&width=5483&height=3590"
-    },
-    {
-      "time": "4:26 PM",
-      "title": "WSJ Markets — U.S. Stocks Surge as AI Optimism Rekindles",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-surge-as-ai-optimism-rekindles-4ada0905?mod=rss_markets_main",
-      "ts": 1797542760000,
-      "region": "us",
-      "snippet": "U.S. stocks extended their rally, as investors are increasingly hopeful about steady demand and easing regulatory concerns within the artificial-intelligence industry.",
-      "image": "https://images.wsj.net/im-36280161"
-    },
-    {
-      "time": "4:23 PM",
-      "title": "CNBC — Nike misses earnings and revenue estimates as sales drop in all key markets",
-      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-      "ts": 1797542636000,
-      "region": "us",
-      "snippet": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108240031-1765391623150-gettyimages-2244450286-NIKE.jpeg?v=1776268376&w=1920&h=1080"
-    },
-    {
-      "time": "4:23 PM",
-      "title": "CNBC — NYC Council passes delivery bill that targets Amazon’s package network",
-      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-      "ts": 1797542608000,
-      "region": "us",
-      "snippet": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-      "image": "https://image.cnbcfm.com/api/v1/image/108372781-1791226106524-gettyimages-2217045008-cha_0008-enhanced-nr.jpeg?v=1791226134&w=1920&h=1080"
-    },
-    {
-      "time": "4:20 PM",
-      "title": "Global News — Ottawa and Nova Scotia pledge $5.4M to ease unsheltered homelessness in Halifax",
-      "url": "https://globalnews.ca/news/12197248/nova-scotia-spending-unsheltered-homelessness/",
-      "ts": 1797542415000,
-      "region": "ca",
-      "snippet": "The provincial government says the number of people living in encampments has dropped significantly in the past two years, with hundreds of people have moving into stable housing.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/21ac9aabc157530e9cab29db5392a5d88b83daba2a8c6ebf95f417dec74c3907.jpg?quality=65&#038;strip=all"
-    },
-    {
-      "time": "4:20 PM",
-      "title": "CP24 — Israel advances approval for more settler homes in the West Bank, and other Mideast news",
-      "url": "https://www.cp24.com/news/world/2026/12/17/israel-advances-approval-for-more-settler-homes-in-the-west-bank-and-other-mideast-news/",
-      "ts": 1797542414000,
-      "region": "world",
-      "snippet": "Israel’s Defence Ministry advanced approval for thousands of settler homes in the West Bank, while Saudi Arabia said it intercepted two ballistic missiles fired toward the eastern part of the kingdom by Yemen’s…",
-      "image": "https://www.cp24.com/resizer/v2/VJOLLU2D2QIRR4GLWUBQU5ZYHQ.jpg?auth=d420deb87ac15719e1abcbb257caf68da23ec3c7ed885eff20cd10f338cb2b7d&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "4:20 PM",
-      "title": "Globe and Mail — Supreme Court postpones major Indigenous rights UNDRIP case",
-      "url": "https://www.theglobeandmail.com/canada/article-supreme-court-postpones-major-indigenous-rights-undrip-case/",
-      "ts": 1797542412000,
-      "region": "ca",
-      "snippet": "New B.C. Conservative provincial government requested delay, Indigenous groups opposed it",
-      "image": "https://www.theglobeandmail.com/resizer/v2/7VJFM43ZANF7PLQRMQZTK5KKPI.jpg?auth=3f8a09307f98eb13d09c76610d97159c7ade5737746a33dab1a9c14aa5566098&smart=true&width=3000&height=2000"
-    },
-    {
-      "time": "4:16 PM",
-      "title": "Global News — Proposed Moncton motel conversion into supportive housing raises concerns",
-      "url": "https://globalnews.ca/news/12197042/proposed-moncton-motel-conversion-into-supportive-housing-raises-concerns/",
-      "ts": 1797542196000,
-      "region": "ca",
-      "snippet": "The New Brunswick Housing Corporation confirmed a housing project has been proposed for the site but stressed that it's in the preliminary stages.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/supportive-housing-concerns.jpg?quality=65&#038;strip=all"
     }
   ]
 }
