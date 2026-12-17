@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 17, 2026, 2:41 PM ET",
+  "generated_at": "Dec 17, 2026, 2:44 PM ET",
   "date_key": "2026-12-17",
-  "updated_ts": 1797536494444,
+  "updated_ts": 1797536695959,
   "articles": [
     {
       "title": "Trump could put off threatened Jan. 1 tariffs if trade talks see 'progress': Hoekstra",
@@ -47,17 +47,6 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1797518313000
-    },
-    {
-      "title": "Howard Lutnick testifies to Congress on Nvidia scandal, says Alice Huang will soon be indicted",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/17/howard-lutnick-testifies-to-congress-on-nvidia-scandal-says-alice-huang-will-soon-be-indicted/",
-      "snippet": "U.S. Commerce Secretary Howard Lutnick declared Thursday that Alice Huang, the Chinese businesswoman at the centre of the Nvidia probe, will soon be indicted by the U.S. Justice Department.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/HGLMRQELFNB6HHBJJLWAGELVVQ.jpg?auth=ba4eebf99a3aab1d75801437ea205410789b145f3ddc01d9becac8a394d3122c&smart=true&width=6874&height=4583",
-      "time": "Dec 17, 2:35 PM",
-      "coverage": 5,
-      "region": "us",
-      "ts": 1797536155000
     },
     {
       "title": "TikTok fined record $2 billion by EU over harmful addictive designs",
@@ -158,6 +147,17 @@
       "region": "us",
       "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "ts": 1797534401000
+    },
+    {
+      "title": "Canada Producer Prices Drop 2.9% in November",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/economy/canada-producer-prices-drop-2-9-in-november-ed6866eb?mod=rss_markets_main",
+      "snippet": "The monthly decline in Canadian manufactured goods prices was much sharper than the 0.1% decrease economists were expecting.",
+      "image": "https://images.wsj.net/im-59883041",
+      "time": "Dec 17, 9:34 AM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797518040000
     }
   ],
   "articles_ca": [
@@ -354,17 +354,6 @@
       "ts": 1797517208000
     },
     {
-      "title": "Howard Lutnick testifies to Congress on Nvidia scandal, says Alice Huang will soon be indicted",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/17/howard-lutnick-testifies-to-congress-on-nvidia-scandal-says-alice-huang-will-soon-be-indicted/",
-      "snippet": "U.S. Commerce Secretary Howard Lutnick declared Thursday that Alice Huang, the Chinese businesswoman at the centre of the Nvidia probe, will soon be indicted by the U.S. Justice Department.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/HGLMRQELFNB6HHBJJLWAGELVVQ.jpg?auth=ba4eebf99a3aab1d75801437ea205410789b145f3ddc01d9becac8a394d3122c&smart=true&width=6874&height=4583",
-      "time": "Dec 17, 2:35 PM",
-      "coverage": 5,
-      "region": "us",
-      "ts": 1797536155000
-    },
-    {
       "title": "TikTok fined record $2 billion by EU over harmful addictive designs",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-5092157",
@@ -420,6 +409,17 @@
       "region": "world",
       "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
       "ts": 1797516247000
+    },
+    {
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "snippet": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+      "time": "Dec 16, 9:23 PM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797474189000
     },
     {
       "title": "Nvidia options did something interesting during Lutnick's testimony",
@@ -497,9 +497,9 @@
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -587,6 +587,15 @@
   ],
   "ticker": [
     {
+      "time": "2:42 PM",
+      "title": "MarketWatch — Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
+      "url": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
+      "ts": 1797536520000,
+      "region": "us",
+      "snippet": "The next batch of software earnings come with the ”real risk of disappointment” — but Microsoft could be a standout in the gloomy sector, according to analysts.",
+      "image": "https://images.mktw.net/im-67905060"
+    },
+    {
       "time": "2:40 PM",
       "title": "CNBC — Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
       "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
@@ -621,6 +630,15 @@
       "region": "world",
       "snippet": "Israel has signed a deal worth about US$5 billion to supply Germany with missiles, the defence ministry said on Thursday, calling it one of Israel’s largest-ever defence export agreements.",
       "image": "https://www.cp24.com/resizer/v2/IF6DUPVSFH33UGPHY4WW7E6I7A.jpg?auth=41325bbc02f430621d19bac638f3880d85c3d990ebca930b5c3c58591bc8d0ad&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "2:35 PM",
+      "title": "CP24 — Howard Lutnick testifies to Congress on Nvidia scandal, says Alice Huang will soon be indicted",
+      "url": "https://www.cp24.com/news/world/2026/12/17/howard-lutnick-testifies-to-congress-on-nvidia-scandal-says-alice-huang-will-soon-be-indicted/",
+      "ts": 1797536155000,
+      "region": "us",
+      "snippet": "U.S. Commerce Secretary Howard Lutnick declared Thursday that Alice Huang, the Chinese businesswoman at the centre of the Nvidia probe, will soon be indicted by the U.S. Justice Department.",
+      "image": "https://www.cp24.com/resizer/v2/HGLMRQELFNB6HHBJJLWAGELVVQ.jpg?auth=ba4eebf99a3aab1d75801437ea205410789b145f3ddc01d9becac8a394d3122c&smart=true&width=6874&height=4583"
     },
     {
       "time": "2:32 PM",
@@ -673,23 +691,6 @@
       "ts": 1797535838000,
       "region": "world",
       "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG22X_L.jpg"
-    },
-    {
-      "time": "2:30 PM",
-      "title": "CP24 — Argentine MP rips up Union Jack in Falklands debate",
-      "url": "https://www.cp24.com/news/world/2026/12/17/argentine-mp-rips-up-union-jack-in-falklands-debate/",
-      "ts": 1797535835000,
-      "region": "world",
-      "snippet": "An Argentine lawmaker who fought in the Falklands War ripped up a U.K. flag during a parliamentary debate about British oil exploration near the disputed South Atlantic islands.",
-      "image": "https://www.cp24.com/resizer/v2/KVS22JFBRBGKLJGM7MEC6AQ72U.jpg?auth=2dbffd6b1ab83c5991cd70ce906716dfd487c5284d613c787b2b0262d25348be&smart=true&width=5616&height=3744"
-    },
-    {
-      "time": "2:30 PM",
-      "title": "Investing.com — Republicans turn on Trump ally Lutnick, defy president over Epstein",
-      "url": "https://www.investing.com/news/stock-market-news/four-takeaways-from-commerce-secretary-lutnicks-testimony-on-nvidia-5093236",
-      "ts": 1797535825000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG1T7_L.jpg"
     }
   ]
 }
