@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 16, 2026, 10:35 PM ET",
+  "generated_at": "Dec 16, 2026, 10:39 PM ET",
   "date_key": "2026-12-16",
-  "updated_ts": 1797478540512,
+  "updated_ts": 1797478759359,
   "articles": [
     {
       "title": "PM Carney fined $100 over failure to disclose friendship with Telesat CEO",
@@ -79,7 +79,7 @@
       "snippet": "Technology Minister Nate Glubish, in a statement posted online Wednesday, didn't say how many people have been affected or provide details on the information accessed.",
       "image": "https://globalnews.ca/wp-content/uploads/2026/12/8779d38e777a9e95301f881b1bbb0de9e46780414a4c1a6f18804716fcce254f.jpg?quality=65&#038;strip=all",
       "time": "Dec 16, 5:08 PM",
-      "coverage": 4,
+      "coverage": 5,
       "region": "ca",
       "ts": 1797458898000
     },
@@ -229,7 +229,7 @@
       "snippet": "Technology Minister Nate Glubish, in a statement posted online Wednesday, didn't say how many people have been affected or provide details on the information accessed.",
       "image": "https://globalnews.ca/wp-content/uploads/2026/12/8779d38e777a9e95301f881b1bbb0de9e46780414a4c1a6f18804716fcce254f.jpg?quality=65&#038;strip=all",
       "time": "Dec 16, 5:08 PM",
-      "coverage": 4,
+      "coverage": 5,
       "region": "ca",
       "ts": 1797458898000
     },
@@ -499,9 +499,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -589,6 +589,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "10:38 PM",
+      "title": "CNBC — Beyond the hype: The race to bring robots into everyday life in Asia",
+      "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+      "ts": 1797478709000,
+      "region": "world",
+      "snippet": "Singapore’s Punggol trial tests robots for everyday work as Japan and South Korea target wider rollout and China’s robotics industry faces a shakeout.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108241113-1765539884437-gettyimages-2250716809-vcg111608459171.jpeg?v=1765539957&w=1920&h=1080"
+    },
     {
       "time": "10:34 PM",
       "title": "CNBC — Singapore non-oil exports growth plunges sharply in November, missing expectations by a wide margin",
@@ -686,15 +695,6 @@
       "region": "ca",
       "snippet": "The federal government says while Canadians may not be able to prevent a digital disruption, they can prepare for one.",
       "image": "https://www.cp24.com/resizer/v2/A3AVXNAX2ZDJHFB67GOOB6HMTQ.jpg?auth=5cfc0bb9e3c8e381165235a0fca3e79861afe3aee59d63f629781d6838ffb8a5&smart=true&width=3000&height=1688"
-    },
-    {
-      "time": "10:01 PM",
-      "title": "CP24 — Woman struck, killed in East York",
-      "url": "https://www.cp24.com/local/toronto/2026/12/17/woman-struck-killed-in-east-york/",
-      "ts": 1797476517000,
-      "region": "ca",
-      "snippet": "A woman has died after being struck by the driver of a vehicle in East York Wednesday evening.",
-      "image": "https://www.cp24.com/resizer/v2/QNOW75HGCRCUHBF35ULAMMD6WE.png?auth=97f31d7ad6b965118afe439683dc31cfcffca2d815e793498e410924df8bbe6d&smart=true&width=1920&height=1080"
     }
   ]
 }
