@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 17, 2026, 4:40 PM ET",
+  "generated_at": "Dec 17, 2026, 4:43 PM ET",
   "date_key": "2026-12-17",
-  "updated_ts": 1797543612358,
+  "updated_ts": 1797543814055,
   "articles": [
     {
       "title": "Trump could delay Jan. 1 tariff deadline if trade talks progress, U.S. Ambassador says",
@@ -496,11 +496,11 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -587,6 +587,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "4:52 PM",
+      "title": "CP24 — Beamsville, Ont. man charged in Golden Horseshoe human trafficking investigation",
+      "url": "https://www.cp24.com/local/2026/12/17/beamsville-ont-man-charged-in-golden-horseshoe-human-trafficking-investigation/",
+      "ts": 1797544364000,
+      "region": "ca",
+      "snippet": "A man has been charged following a human trafficking investigation that police say involved a woman being exploited across the Golden Horseshoe and Burlington over multiple months in 2023.",
+      "image": "https://www.cp24.com/resizer/v2/7YKJNQLFTRDY3CFBZB2WOO5EYM.jpeg?auth=ec0e7bb0e7fa502547114b25cfb8589d1c28e0885bc5822aa9ee6b1fe0fe9c78&smart=true&width=1920&height=1080"
+    },
     {
       "time": "4:36 PM",
       "title": "CNBC — Nike misses earnings and revenue estimates as sales drop in all key markets",
@@ -684,14 +693,6 @@
       "ts": 1797543059000,
       "region": "us",
       "image": "https://content-media.investing.com/news/LYNXMPEA5N0R4_M.jpg"
-    },
-    {
-      "time": "4:30 PM",
-      "title": "Investing.com — Mexico stocks higher at close of trade; S&P/BMV IPC up 0.99%",
-      "url": "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-099-5093634",
-      "ts": 1797543031000,
-      "region": "world",
-      "image": "https://content-media.investing.com/news/LYNXNPED7S129_M.jpg"
     }
   ]
 }
