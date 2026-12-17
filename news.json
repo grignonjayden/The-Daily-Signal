@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 17, 2026, 3:54 AM ET",
+  "generated_at": "Dec 17, 2026, 3:57 AM ET",
   "date_key": "2026-12-17",
-  "updated_ts": 1797497650166,
+  "updated_ts": 1797497867778,
   "articles": [
     {
       "title": "PM Carney fined $100 over failure to disclose friendship with Telesat CEO",
@@ -138,17 +138,6 @@
       "ts": 1797457065000
     },
     {
-      "title": "Ford pens letter to Carney asking for ‘urgent action’ to curb home invasions",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/16/ford-pens-letter-to-carney-asking-for-urgent-action-to-curb-home-invasions/",
-      "snippet": "Ontario Premier Doug Ford is calling on the federal government to “strengthen” Canada’s criminal code to help prevent home invasions. In a letter penned to Prime Minister Mark Carney on Wednesday morning, Ford…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2025/07/db7ffaa2f22d8b3d81289ed254737a8e659dd966a7c84f0650c6412f7a9c346e-e1755508766556.jpg",
-      "time": "Dec 16, 2:46 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797450373000
-    },
-    {
       "title": "Improving health care will be a government priority in 2027, Carney says",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/16/improving-health-care-a-government-priority-in-2027-pm-carney-says/",
@@ -158,6 +147,17 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1797449372000
+    },
+    {
+      "title": "Woman, 36, dead after being struck by vehicle in East York",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/16/woman-dead-after-being-struck-by-vehicle-in-east-york/",
+      "snippet": "A 36-year-old woman has died after being struck by a vehicle in East York on Wednesday evening. Toronto police were called to the Thorncliffe Park Drive and Overlea Boulevard intersection around 5:45 p.m. for reports…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/16/IMG_9368.jpeg",
+      "time": "Dec 16, 6:28 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797463710000
     }
   ],
   "articles_ca": [
@@ -274,17 +274,6 @@
       "ts": 1797457065000
     },
     {
-      "title": "Ford pens letter to Carney asking for ‘urgent action’ to curb home invasions",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/16/ford-pens-letter-to-carney-asking-for-urgent-action-to-curb-home-invasions/",
-      "snippet": "Ontario Premier Doug Ford is calling on the federal government to “strengthen” Canada’s criminal code to help prevent home invasions. In a letter penned to Prime Minister Mark Carney on Wednesday morning, Ford…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2025/07/db7ffaa2f22d8b3d81289ed254737a8e659dd966a7c84f0650c6412f7a9c346e-e1755508766556.jpg",
-      "time": "Dec 16, 2:46 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797450373000
-    },
-    {
       "title": "Improving health care will be a government priority in 2027, Carney says",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/16/improving-health-care-a-government-priority-in-2027-pm-carney-says/",
@@ -294,6 +283,17 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1797449372000
+    },
+    {
+      "title": "Woman, 36, dead after being struck by vehicle in East York",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/16/woman-dead-after-being-struck-by-vehicle-in-east-york/",
+      "snippet": "A 36-year-old woman has died after being struck by a vehicle in East York on Wednesday evening. Toronto police were called to the Thorncliffe Park Drive and Overlea Boulevard intersection around 5:45 p.m. for reports…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/16/IMG_9368.jpeg",
+      "time": "Dec 16, 6:28 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797463710000
     },
     {
       "title": "Botched probe into CFB Edmonton fire brings call for review of military police powers",
@@ -495,8 +495,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -585,6 +585,25 @@
   ],
   "ticker": [
     {
+      "time": "3:56 AM",
+      "title": "CNBC — Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+      "ts": 1797497783000,
+      "region": "world",
+      "snippet": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108572801-1797485525572-gettyimages-2309530402-EU-India_Leaders_Meeting.jpeg?v=1797485559&w=1920&h=1080"
+    },
+    {
+      "time": "3:51 AM",
+      "title": "Bloomberg — AI Deals Give Stocks a Shot at Stability: Market Analysis",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/ai-deals-give-stocks-a-shot-at-stability-3-minutes-mliv-video",
+      "ts": 1797497479000,
+      "region": "us",
+      "snippet": "Anna Edwards, Tom Mackenzie, Valerie Tytel and Paul Dobson break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "3:46 AM",
       "title": "CP24 — Alberta woman files complaint to Health Canada over province’s new legislation",
       "url": "https://www.cp24.com/news/canada/2026/12/17/alberta-patient-files-health-canada-complaint-after-bill-39-removes-coverage-for-private-clinic-bloodwork/",
@@ -595,6 +614,16 @@
     },
     {
       "time": "3:45 AM",
+      "title": "Bloomberg — Chinese Investors Bought French Debt in Boost for Bruised Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/chinese-investors-bought-french-debt-in-boost-for-bruised-market",
+      "ts": 1797497112000,
+      "region": "world",
+      "snippet": "Chinese investors snapped up French government bonds following a sharp selloff, according to people familiar with the matter, providing a welcome source of demand at a time when sentiment toward the nation’s debt…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "3:45 AM",
       "title": "WSJ Markets — European Indexes Open Higher on Tech Rebound",
       "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-3-tracking-wall-street-gains-859fdd92?mod=rss_markets_main",
       "ts": 1797497100000,
@@ -602,15 +631,6 @@
       "snippet": "European indexes opened higher after suffering heavy losses over the week on artificial-intelligence trade fears and interest-rate-hike expectations.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "3:42 AM",
-      "title": "CNBC — From the U.S. to the EU: India's trade deals stand to supercharge its exports, boost currency",
-      "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-      "ts": 1797496963000,
-      "region": "us",
-      "snippet": "New Delhi has been aggressively working to pivot the Indian economy to focus more on exports, diversifying it from one led largely by domestic consumption.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108572801-1797485525572-gettyimages-2309530402-EU-India_Leaders_Meeting.jpeg?v=1797485559&w=1920&h=1080"
     },
     {
       "time": "3:35 AM",
@@ -671,24 +691,6 @@
       "ts": 1797495182000,
       "region": "world",
       "image": "https://content-media.investing.com/news/moved_LYNXMPEM6L1PR_1200_L.jpg"
-    },
-    {
-      "time": "3:07 AM",
-      "title": "Bloomberg — AI Deals Frenzy Fuels Stock Rally",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-17/insight-with-haslinda-amin-12-17-2026-video",
-      "ts": 1797494860000,
-      "region": "us",
-      "snippet": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "3:06 AM",
-      "title": "Investing.com — UK’s Currys sales growth moderates on shortage of gaming consoles",
-      "url": "https://www.investing.com/news/stock-market-news/uks-currys-sales-growth-moderates-on-shortage-of-gaming-consoles-5091824",
-      "ts": 1797494788000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG0NC_L.jpg"
     }
   ]
 }
