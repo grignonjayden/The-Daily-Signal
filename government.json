@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 17, 2026, 12:22 PM ET",
+  "generated_at": "Dec 17, 2026, 12:56 PM ET",
   "date_key": "2026-12-17",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -160,18 +160,6 @@
       "group": "policy"
     },
     {
-      "title": "Billions in federal spending planned for last fiscal year didn't happen: budget watchdog",
-      "url": "https://www.cbc.ca/news/politics/pbo-lapsed-spending-9.7463169?cmp=rss",
-      "image": "https://i.cbc.ca/ais/81c47d4c-01d2-4c75-977e-23063bde52a4,1797375455740/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C404%2C7762%2C4366%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Dec 15",
-      "date": "2026-12-15T23:19:18.000Z",
-      "group": "policy"
-    },
-    {
       "title": "Bank of Canada's Macklem warns AI poses risks to cyber, financial stability",
       "url": "https://www.cbc.ca/news/business/macklem-ai-risk-9.7462772?cmp=rss",
       "image": "https://i.cbc.ca/ais/5cbd3c4d-eed1-4236-9fb2-2f866ede434e,1797365731506/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C7467%2C4200%29%3B",
@@ -218,6 +206,18 @@
       "time": "Dec 15",
       "date": "2026-12-15T14:20:46.000Z",
       "group": "policy"
+    },
+    {
+      "title": "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say",
+      "url": "https://www.cbc.ca/news/business/cpi-inflation-november-9.7460429?cmp=rss",
+      "image": "https://i.cbc.ca/ais/f52f466e-c26f-43c9-9088-8b3573620b1f,1797256840911/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 14",
+      "date": "2026-12-14T13:36:22.000Z",
+      "group": "policy"
     }
   ],
   "sources": [
@@ -261,14 +261,19 @@
       "kept": 3
     },
     {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
+    },
+    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
     },
     {
       "source": "Canada Media Fund",
@@ -289,11 +294,6 @@
       "source": "ISED",
       "fetched": 20,
       "kept": 3
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
     }
   ]
 }
