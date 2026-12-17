@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 17, 2026, 11:41 AM ET",
+  "generated_at": "Dec 17, 2026, 11:44 AM ET",
   "date_key": "2026-12-17",
-  "updated_ts": 1797525695795,
+  "updated_ts": 1797525896896,
   "articles": [
     {
       "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring U.S. Congress to override",
@@ -494,11 +494,11 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
@@ -606,12 +606,39 @@
     },
     {
       "time": "11:38 AM",
+      "title": "CNBC — Josh Brown says this Best Stock is the perfect combination of secular growth and defensiveness",
+      "url": "https://www.cnbc.com/2026/12/17/josh-brown-says-this-best-stock-is-the-perfect-combination-of-secular-growth-and-defensiveness.html",
+      "ts": 1797525532000,
+      "region": "us",
+      "snippet": "Josh and Sean break down Welltower, which owns and develops senior housing communities.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108349298-1786729271619-108349298-1786642498603-IMG_0110.jpg?v=1786729285&w=1920&h=1080"
+    },
+    {
+      "time": "11:38 AM",
+      "title": "Globe and Mail — U.S. bank stocks endure worst rout in decades as AI, cybersecurity concerns mount",
+      "url": "https://www.theglobeandmail.com/business/article-us-bank-stocks-ai-cybersecurity-economic-growth/",
+      "ts": 1797525499000,
+      "region": "us",
+      "snippet": "Shares of the biggest U.S. banks, including JPMorgan Chase and Bank of America, have fallen at least 20 per cent from recent highs",
+      "image": "https://www.theglobeandmail.com/resizer/v2/6VRW3JOYJNH5RJKUD2IHKJWCVU.JPG?auth=35621556fa4b310c8f306856cf097584dfb4401874c4a378f4b0ee425642064f&smart=true&width=5764&height=3842"
+    },
+    {
+      "time": "11:38 AM",
       "title": "CP24 — Google urges Quebec’s energy regulator to reject proposed data centre rate hike",
       "url": "https://www.cp24.com/news/money/2026/12/17/google-urges-quebecs-energy-regulator-to-reject-proposed-data-centre-rate-hike/",
       "ts": 1797525486000,
       "region": "ca",
       "snippet": "A lawyer representing Google is asking Quebec’s energy regulator to reject a proposal that would increase energy costs for data centres.",
       "image": "https://www.cp24.com/resizer/v2/TFUFK7SG4GHDQJNPJPUO4RVPR4.jpg?auth=a2ec1e67e4bc57818552641756426642fdc41aed17640b9e485263aba9962a89&smart=true&width=1400&height=989"
+    },
+    {
+      "time": "11:35 AM",
+      "title": "CP24 — 2 people charged in 2024 Lombardy, Ont., homicide also charged in Smiths Falls killing",
+      "url": "https://www.cp24.com/news/canada/2026/12/17/2-people-charged-in-2024-lombardy-ont-homicide-also-charged-in-smiths-falls-killing/",
+      "ts": 1797525304000,
+      "region": "ca",
+      "snippet": "Ontario Provincial Police say two people who are facing charges in connection with a 2024 homicide in Lombardy, Ont., are also charged in connection with a separate killing of Smiths Falls man.",
+      "image": "https://www.cp24.com/resizer/v2/ID2747NFZREP5AW2WSEYEY7UCE.jpeg?auth=a0a7cf77cfdceac4fab495d9992e639119e77fd184940b8cde916afa2f85c2ee&smart=true&width=1763&height=992"
     },
     {
       "time": "11:34 AM",
@@ -666,33 +693,6 @@
       "region": "us",
       "snippet": "Broadcom has an opportunity to reverse its severe underperformance, according to an analyst.",
       "image": "https://images.mktw.net/im-15499879"
-    },
-    {
-      "time": "11:27 AM",
-      "title": "CNBC — Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "ts": 1797524851000,
-      "region": "us",
-      "snippet": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-      "image": "https://image.cnbcfm.com/api/v1/image/101553159-162837481.jpg?v=1396552445&w=1920&h=1080"
-    },
-    {
-      "time": "11:26 AM",
-      "title": "CNBC — How to protect your money and data from AI threats — and prepare for outages",
-      "url": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
-      "ts": 1797524782000,
-      "region": "us",
-      "snippet": "Cybersecurity experts say a few simple steps can help protect your money if hackers strike. Start by securing your accounts and keeping some cash on hand.",
-      "image": "https://image.cnbcfm.com/api/v1/image/102257047-dark-web.jpg?v=1563905082&w=1920&h=1080"
-    },
-    {
-      "time": "11:26 AM",
-      "title": "CNBC — Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-      "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-      "ts": 1797524761000,
-      "region": "us",
-      "snippet": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108565154-1796433009613-IMG_0893.jpg?v=1797354530&w=1920&h=1080"
     }
   ]
 }
