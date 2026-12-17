@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 17, 2026, 3:28 PM ET",
+  "generated_at": "Dec 17, 2026, 3:32 PM ET",
   "date_key": "2026-12-17",
-  "updated_ts": 1797539330560,
+  "updated_ts": 1797539539764,
   "articles": [
     {
       "title": "Howard Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
@@ -496,10 +496,10 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
@@ -508,20 +508,20 @@
   ],
   "official": [
     {
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "snippet": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 17, 3:30 PM",
+      "ts": 1797539400000
+    },
+    {
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
       "source": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
       "snippet": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 17, 11:00 AM",
-      "ts": 1797523200000
-    },
-    {
-      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-      "snippet": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 17, 11:00 AM",
@@ -588,6 +588,15 @@
   ],
   "ticker": [
     {
+      "time": "3:41 PM",
+      "title": "CP24 — We wish you a merry tax time: Year-end tips that could pay off come spring",
+      "url": "https://www.cp24.com/news/money/2026/12/17/we-wish-you-a-merry-tax-time-year-end-tips-that-could-pay-off-come-spring/",
+      "ts": 1797540085000,
+      "region": "ca",
+      "snippet": "There are some moves Canadians can make in the final days of 2026 that could make their returns more merry and bright come spring.",
+      "image": "https://www.cp24.com/resizer/v2/ARN6OA6OGJVN46W6LWRNU6E2PE.jpg?auth=cf979b489e94bcb4e2cb6a00c43c466e3a27e8eae519041f1b2b67a1b18c955d&smart=true&width=1400&height=933"
+    },
+    {
       "time": "3:35 PM",
       "title": "CTV News — 2 people charged in 2024 Lombardy, Ont., homicide also charged in Smiths Falls killing",
       "url": "https://www.ctvnews.ca/ottawa/article/2-people-charged-in-2024-lombardy-ont-homicide-also-charged-in-smiths-falls-killing/",
@@ -613,6 +622,15 @@
       "region": "ca",
       "snippet": "For more than 50 years, the grisly discovery of a man’s headless and handless body — with an “X” carved in his chest — on a snowy rural road in Andover, N.Y., remained a challenging mystery.",
       "image": "https://www.cp24.com/resizer/v2/YADXUJVSX5ERHLHC4TY2DNB5AA.JPG?auth=bfc79f375606df6d2c9e3596a95e138ba6e23c1fe8ca02e1804d276fb12af929&smart=true&width=3000&height=2249"
+    },
+    {
+      "time": "3:30 PM",
+      "title": "BBC — US population grows at lowest rate since records began, as more people leave than enter",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797539446000,
+      "region": "us",
+      "snippet": "New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4eb7/live/ddd8b700-fa49-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
       "time": "3:23 PM",
@@ -676,24 +694,6 @@
       "region": "us",
       "snippet": "Nvidia and other stocks tied to the artificial intelligence boom are rocketing higher Thursday and carrying Wall Street toward one of its best days of the year.",
       "image": "https://www.cp24.com/resizer/v2/2TU5V7HZCBC2BIU4FQ2IV3F5OA.jpg?auth=f2f2c8da0e175f69bba3ecc080abc5ba88d398af19173bdc839a80f00ff9f01d&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "3:11 PM",
-      "title": "CP24 — Richard Crouse: Timothée Chalamet a consistently compelling screen presence in ‘Dune: Part Three’",
-      "url": "https://www.cp24.com/news/entertainment/2026/12/17/richard-crouse-timothee-chalamet-a-consistently-compelling-screen-presence-in-dune-part-three/",
-      "ts": 1797538303000,
-      "region": "ca",
-      "snippet": "“Dune: Part Three” is a philosophical blockbuster that mixes epic, eye-popping action with a story that pits the power of love against a desire for power, writes film critic Richard Crouse.",
-      "image": "https://www.cp24.com/resizer/v2/5DWSWDUAABAUPGG2DAOM34LWQM.jpg?auth=0ae4ccd174552df0bbcdddc6c644ec8eb17689dad80ee133f58aed55bc2a77bf&smart=true&width=6000&height=4000"
-    },
-    {
-      "time": "3:11 PM",
-      "title": "CP24 — Fires involving lithium-ion batteries remain a concern in Toronto: fire chief",
-      "url": "https://www.cp24.com/local/toronto/2026/12/17/fires-involving-lithium-ion-batteries-remain-a-concern-in-toronto-fire-chief/",
-      "ts": 1797538267000,
-      "region": "ca",
-      "snippet": "The chief of the Toronto Fire Services says more work needs to be done to curb the concerning increase of fire involving lithium-ion batteries in the city.",
-      "image": "https://www.cp24.com/resizer/v2/SBFM2FWM3FHZZJVLXC7UDAQXZY.png?auth=d93ea925dd64e56a4f7f0b2f929f5d78057c25dc40252e8e75c163be1ea7f71b&smart=true&width=1820&height=1024"
     }
   ]
 }
