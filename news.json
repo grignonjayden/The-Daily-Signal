@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 17, 2026, 11:31 AM ET",
+  "generated_at": "Dec 17, 2026, 11:34 AM ET",
   "date_key": "2026-12-17",
-  "updated_ts": 1797525081520,
+  "updated_ts": 1797525293389,
   "articles": [
     {
       "title": "Trump could delay Jan. 1 tariff hike if trade talks progress, Hoekstra says",
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
@@ -597,6 +597,15 @@
       "image": "https://www.cp24.com/resizer/v2/TFUFK7SG4GHDQJNPJPUO4RVPR4.jpg?auth=a2ec1e67e4bc57818552641756426642fdc41aed17640b9e485263aba9962a89&smart=true&width=1400&height=989"
     },
     {
+      "time": "11:32 AM",
+      "title": "CNBC — House votes to override Trump veto of Epstein files bill",
+      "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+      "ts": 1797525164000,
+      "region": "us",
+      "snippet": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
+      "image": "https://image.cnbcfm.com/api/v1/image/106006716-1562589070765preview.jpg?v=1759956221&w=1920&h=1080"
+    },
+    {
       "time": "11:31 AM",
       "title": "CP24 — ‘Harry Potter’ premiere met by small group of protesters",
       "url": "https://www.cp24.com/news/entertainment/2026/12/17/harry-potter-premiere-met-by-small-group-of-protesters/",
@@ -684,15 +693,6 @@
       "region": "us",
       "snippet": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
       "image": "https://image.cnbcfm.com/api/v1/image/108268114-1771619625492-gettyimages-2262158242-TRUMP_TARIFFS.jpeg?v=1771619668&w=1920&h=1080"
-    },
-    {
-      "time": "11:20 AM",
-      "title": "CP24 — Trump could put off threatened Jan. 1 tariffs if trade talks see 'progress': Hoekstra",
-      "url": "https://www.cp24.com/news/canada/2026/12/17/trump-could-put-off-threatened-jan-1-tariffs-if-trade-talks-see-progress-hoekstra/",
-      "ts": 1797524402000,
-      "region": "ca",
-      "snippet": "The Trump administration could delay a Jan. 1 deadline for the introduction of steep new tariffs on Canadian products if it looks like the two sides are making “progress” in trade talks, U.S. Ambassador Pete Hoekstra…",
-      "image": "https://www.cp24.com/resizer/v2/EDIV4D46YDYQFJKBQT5WFXAEAM.jpg?auth=75102dee14b1e4eecdcadd645e427d25acc19c62bac3fb31a041df33a0aa3929&smart=true&width=1400&height=933"
     }
   ]
 }
