@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 16, 2026, 8:23 PM ET",
+  "generated_at": "Dec 16, 2026, 8:27 PM ET",
   "date_key": "2026-12-16",
-  "updated_ts": 1797470637883,
+  "updated_ts": 1797470838110,
   "articles": [
     {
       "title": "Carney fined $100 after failing to disclose friendship with Telesat CEO",
@@ -117,26 +117,15 @@
       "ts": 1797443079000
     },
     {
-      "title": "Improving health care a government priority in 2027, PM Carney says",
+      "title": "Police chase uncovers more than US$200M worth of stolen Nvidia chips",
       "source": "CP24",
-      "url": "https://www.cp24.com/news/canada/2026/12/16/improving-health-care-a-government-priority-in-2027-pm-carney-says/",
-      "snippet": "Speaking at a year-end news conference, Mark Carney says Ottawa has been in talks with the provinces about how it can help fund innovation to deliver better health care services.",
-      "image": "https://www.cp24.com/resizer/v2/ZZ2HHD6CXIB33LYESAOBBG2OPM.jpg?auth=f4ed02ec9675b9ab5591c844f67e915a72ceff5da8767167c4d9c5c24b2d2ff9&smart=true&width=1400&height=975",
-      "time": "Dec 16, 8:06 PM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1797469603000
-    },
-    {
-      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-      "snippet": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108553391-17949447362026-11-17t193939z_1286777315_rc2vpoa14paa_rtrmadp_0_nvidia-results.jpeg?v=1797312196&w=1920&h=1080",
-      "time": "Dec 16, 6:11 PM",
+      "url": "https://www.cp24.com/news/world/2026/12/16/police-chase-uncovers-more-than-us200m-worth-of-stolen-nvidia-chips/",
+      "snippet": "A freeway chase involving a tractor-trailer in Southern California netted an estimated US$200 million in stolen Nvidia computing chips, marking the latest major theft near one of the nation’s biggest cargo hubs,…",
+      "image": "https://www.cp24.com/resizer/v2/XDPEZEK6X3OEKAOCE7IJKY7HMI.jpg?auth=fbd1d2c2c59513853dc672efd4c5108f46826706baf785493ef879b08d069b59&smart=true&width=1400&height=933",
+      "time": "Dec 16, 8:22 PM",
       "coverage": 4,
       "region": "us",
-      "ts": 1797462684000
+      "ts": 1797470522000
     },
     {
       "title": "Botched probe into CFB Edmonton fire brings call for review of military police powers",
@@ -148,6 +137,17 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797459102000
+    },
+    {
+      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "snippet": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564005-1796329524505-gettyimages-2308121644-090a2947_mh5kozwl.jpeg?v=1796329571&w=1920&h=1080",
+      "time": "Dec 16, 7:55 AM",
+      "coverage": 5,
+      "region": "us",
+      "ts": 1797425728000
     },
     {
       "title": "First Majestic Silver buying Endeavour Silver in deal valued at US$2.6 billion",
@@ -360,10 +360,10 @@
       "url": "https://www.cp24.com/news/world/2026/12/16/police-chase-uncovers-more-than-us200m-worth-of-stolen-nvidia-chips/",
       "snippet": "A freeway chase involving a tractor-trailer in Southern California netted an estimated US$200 million in stolen Nvidia computing chips, marking the latest major theft near one of the nation’s biggest cargo hubs,…",
       "image": "https://www.cp24.com/resizer/v2/XDPEZEK6X3OEKAOCE7IJKY7HMI.jpg?auth=fbd1d2c2c59513853dc672efd4c5108f46826706baf785493ef879b08d069b59&smart=true&width=1400&height=933",
-      "time": "Dec 16, 6:39 PM",
+      "time": "Dec 16, 8:22 PM",
       "coverage": 4,
       "region": "us",
-      "ts": 1797464399000
+      "ts": 1797470522000
     },
     {
       "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
@@ -499,8 +499,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -589,6 +589,24 @@
   ],
   "ticker": [
     {
+      "time": "8:35 PM",
+      "title": "CP24 — S&P/TSX composite edges higher on financial stocks, while U.S. markets rise",
+      "url": "https://www.cp24.com/news/money/2026/12/16/sptsx-composite-down-more-than-150-points-us-stock-markets-mixed/",
+      "ts": 1797471326000,
+      "region": "ca",
+      "snippet": "Canada’s main stock index finished in positive territory, helped by gains in the financials sector, while U.S. markets also rose.",
+      "image": "https://www.cp24.com/resizer/v2/SOJHMTOO7DBUMUGC2DDNNJBZZM.jpg?auth=d754b6ad1f50787786b1d9f2a88daee5e31447eab849e03051d5c46f58328190&smart=true&width=1400&height=1038"
+    },
+    {
+      "time": "8:35 PM",
+      "title": "CP24 — Israeli artillery hits a UN facility in Syria, killing 4 UN personnel",
+      "url": "https://www.cp24.com/news/world/2026/12/16/israeli-artillery-hits-a-un-facility-in-syria-killing-4-un-personnel/",
+      "ts": 1797471308000,
+      "region": "world",
+      "snippet": "Israeli artillery fire hit a UN facility in southern Syria on Wednesday, killing four UN personnel including peacekeepers from Nepal, the Israeli military and the United Nations said, in a strike that Israel called…",
+      "image": "https://www.cp24.com/resizer/v2/SDYSBHMDX2NH6SKR7KSQNZIDUA.jpg?auth=89f34ce3c6ac47cf1914388183408524571db35233ea25de6d5667f7c163c2fc&smart=true&width=1400&height=933"
+    },
+    {
       "time": "8:26 PM",
       "title": "CP24 — Police release video of ‘person of interest’ in Oakville jewelry store robbery",
       "url": "https://www.cp24.com/local/halton/2026/12/16/police-release-video-of-person-of-interest-in-oakville-jewelry-store-robbery/",
@@ -596,6 +614,25 @@
       "region": "ca",
       "snippet": "Police in Halton Region have released video footage of a “person of interest” who is wanted in connection with a robbery at jewelry store in Oakville last spring.",
       "image": "https://www.cp24.com/resizer/v2/QMVYALCT3VE5TG2E4MLHBDJZ6U.png?auth=1ca022bf38bddd64337994e48ae0b080818a39fec7abd9d6617eacc803ae1324&smart=true&width=1095&height=671"
+    },
+    {
+      "time": "8:26 PM",
+      "title": "Global News — Canadians should be ‘prudent and pragmatic' in preparing for cyberattacks: Solomon",
+      "url": "https://globalnews.ca/news/12195303/canadians-cyberattack-preparations/",
+      "ts": 1797470763000,
+      "region": "ca",
+      "snippet": "Prime Minister Mark Carney said the preparations Canadians must take in light of a major cyberattack are not that much different from natural disasters.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/e3c8a8470b87d685f5f1c6ab77fe9df63b9cc1d28d2aafb9c573761025b48029_ac8bca.jpg?quality=65&#038;strip=all"
+    },
+    {
+      "time": "8:21 PM",
+      "title": "WSJ Markets — Oil Rises; Recent Selling Appears Overdone",
+      "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-recent-selling-appears-overdone-1f125846?mod=rss_markets_main",
+      "ts": 1797470460000,
+      "region": "us",
+      "snippet": "Oil gained in Asian trade. Buyers are likely returning to the crude market on technical signs that the recent selling has been overdone, ANZ said.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "8:18 PM",
@@ -661,42 +698,6 @@
       "region": "ca",
       "snippet": "As AI reshapes the world, human anxieties are evolving beyond job loss into questions about their long-term purpose, according to interviews with more than two dozen employees and mental health professionals in the…",
       "image": "https://www.cp24.com/resizer/v2/DTI4FQQIBVEEVAYDOZOTSHAWD4.jpg?auth=6c6a870ca4eb1aa3acb6ea0f9d36322122023fdaf39fc661825ab2174043ed63&smart=true&width=8337&height=5558"
-    },
-    {
-      "time": "7:53 PM",
-      "title": "CP24 — ‘Diet is only one piece of puzzle’ in skin health, dermatologist says",
-      "url": "https://www.cp24.com/news/world/2026/12/17/diet-is-only-one-piece-of-puzzle-in-skin-health-dermatologist-says/",
-      "ts": 1797468839000,
-      "region": "ca",
-      "snippet": "While the holiday season is typically when many indulge in festive sweets, meals and drinks, a dermatologist is reminding people about the potential impact of diet on skin health.",
-      "image": "https://www.cp24.com/resizer/v2/SNB5G23XGFEPNKFR5AZGV4EE2Q.jpg?auth=3aed4155ce5ee56518e06216217ffab5e061f17ee494ce647ccc44164e45c05d&smart=true&width=1968&height=1312"
-    },
-    {
-      "time": "7:52 PM",
-      "title": "CNBC — Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-      "ts": 1797468758000,
-      "region": "us",
-      "snippet": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108189500-1755857653308-gettyimages-2211696271-cfoto-bydvehic250427_npQQ6.jpeg?v=1776312379&w=1920&h=1080"
-    },
-    {
-      "time": "7:50 PM",
-      "title": "CP24 — Google says it will let schools using its search tool opt out of AI following a US$1B settlement",
-      "url": "https://www.cp24.com/news/world/2026/12/16/google-says-it-will-let-schools-using-its-search-tool-opt-out-of-ai-following-a-1b-settlement/",
-      "ts": 1797468618000,
-      "region": "us",
-      "snippet": "Google said it will let schools turn off artificial intelligence features in its search engine following a US$1B settlement with the U.S. Federal Trade Commission.",
-      "image": "https://www.cp24.com/resizer/v2/BGNABSJ5PMTSZNBZ36SNFA52NM.jpg?auth=0372fb9097fd4396632e30db71a7c553e6e3e3a2a596b9840a6f6643e09a4e71&smart=true&width=1400&height=936"
-    },
-    {
-      "time": "7:48 PM",
-      "title": "CP24 — Swedish teacher’s attempt to silence noisy classroom ends in court",
-      "url": "https://www.cp24.com/news/world/2026/12/16/swedish-teacher-fined-for-taping-childrens-mouths-shut/",
-      "ts": 1797468508000,
-      "region": "ca",
-      "snippet": "A Swedish court on Wednesday ordered a teacher to pay 91,000 kronor (US$8,500) for taping shut the mouths of some of her six-year-old pupils.",
-      "image": "https://www.cp24.com/resizer/v2/DLMZI2FWXZALLBQOOJEAZ2EGNE.jpg?auth=b6ee33c070dee8adf816cfb566b8b1d0bb7b3c8b31cd89c6437e840daa32f274&smart=true&width=4500&height=3000"
     }
   ]
 }
