@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 17, 2026, 12:35 PM ET",
+  "generated_at": "Dec 17, 2026, 12:39 PM ET",
   "date_key": "2026-12-17",
-  "updated_ts": 1797528953190,
+  "updated_ts": 1797529153725,
   "articles": [
     {
       "title": "U.S. House votes overwhelmingly to override Trump’s veto of Epstein transparency bill. Senate comes next",
@@ -411,11 +411,11 @@
       "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
       "snippet": "Traders are weighing the tech-led rebound while concerns about rate hikes and cybersecurity continue to weigh on sentiment.",
       "image": "https://image.cnbcfm.com/api/v1/image/108571093-1797356418611-gettyimages-2309277510-US_STOCKS.jpeg?v=1797356555&w=1920&h=1080",
-      "time": "Dec 17, 12:14 PM",
+      "time": "Dec 17, 12:38 PM",
       "coverage": 2,
       "region": "us",
       "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1797527693000
+      "ts": 1797529111000
     },
     {
       "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
@@ -491,12 +491,12 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -583,6 +583,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "12:36 PM",
+      "title": "CP24 — Alex Ovechkin removes himself from NHL all-star ballot",
+      "url": "https://www.cp24.com/news/sports/2026/12/17/alex-ovechkin-removes-himself-from-nhl-all-star-ballot/",
+      "ts": 1797528967000,
+      "region": "ca",
+      "snippet": "The Washington Capitals confirmed in an email to The Canadian Press that the league’s all-time leading goal-scorer requested he be removed from consideration to not take the spot of a more deserving player.",
+      "image": "https://www.cp24.com/resizer/v2/IAVT4T6FRYGJHMPF5JG3WDNZDQ.jpg?auth=f0c79992c19cf08c94e58e62ad346675b316252825260d28ce06262440ef4134&smart=true&width=1400&height=968"
+    },
     {
       "time": "12:32 PM",
       "title": "CNBC — Stocks making the biggest moves Thursday: Nvidia, Moderna, Broadcom, Lennar, MillerKnoll & more",
@@ -680,15 +689,6 @@
       "region": "us",
       "snippet": "Commerce secretary says an indictment is coming “very soon” for former Megaspeed executive Alice Huang.",
       "image": "https://images.mktw.net/im-04145161"
-    },
-    {
-      "time": "12:24 PM",
-      "title": "WSJ Markets — Financial Services Roundup: Market Talk",
-      "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-18973d90?mod=rss_markets_main",
-      "ts": 1797528240000,
-      "region": "us",
-      "snippet": "Find insight on U.S. home sale prices, the dollar index, ASR Nederland and more in the latest Market Talks covering Financial Services.",
-      "image": "https://images.wsj.net/im-49803959"
     }
   ]
 }
