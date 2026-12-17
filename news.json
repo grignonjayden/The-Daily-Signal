@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 16, 2026, 9:24 PM ET",
+  "generated_at": "Dec 16, 2026, 9:28 PM ET",
   "date_key": "2026-12-16",
-  "updated_ts": 1797474289397,
+  "updated_ts": 1797474488827,
   "articles": [
     {
       "title": "Mexico will continue pushing for trade deal with U.S. after boosting ties with Brazil and Canada",
@@ -276,15 +276,15 @@
       "ts": 1797449372000
     },
     {
-      "title": "Canadian population rose 0.1% in third quarter, Statscan says",
+      "title": "B.C. government unlikely to balance budget this term, Finance Minister says",
       "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/canada/article-canadian-population-third-quarter-statscan/",
-      "snippet": "Increase was the second-lowest population growth rate in a third quarter since comparable data became available in 1946, agency says",
-      "image": "https://www.theglobeandmail.com/resizer/v2/43ZSKLL45BD47PGDNVF554GASY.jpg?auth=785e22d3dfcd2ac71013a97a2762e358112d946e8af131e27df2b4f61cd12e61&smart=true&width=7646&height=5097",
-      "time": "Dec 16, 11:33 AM",
-      "coverage": 4,
+      "url": "https://www.theglobeandmail.com/canada/british-columbia/article-bc-fiscal-update-balanced-budget-finance-minister/",
+      "snippet": "Conservatives face years-long road to clear $14-billion deficit inherited from previous NDP government",
+      "image": "https://www.theglobeandmail.com/resizer/v2/EOP3MBSH5VD7HKFOPDZQT5NWHY.JPG?auth=0806cb4a8b92c1a1b31dab745e0b472d302356cffe466d485ee0bd8c1d143b6b&smart=true&width=8296&height=5588",
+      "time": "Dec 16, 8:55 PM",
+      "coverage": 3,
       "region": "ca",
-      "ts": 1797438835000
+      "ts": 1797472504000
     },
     {
       "title": "Botched probe into CFB Edmonton fire brings call for review of military police powers",
@@ -422,6 +422,18 @@
       "ts": 1797470372000
     },
     {
+      "title": "PBOC Fixes Yuan Stronger Than Estimates, First Time Since March",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/pboc-fixes-yuan-stronger-than-estimates-first-time-since-march",
+      "snippet": "China’s central bank stepped up its support for the yuan, setting its daily reference rate for the currency stronger than analysts and traders had estimated for the first time since March.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 16, 9:04 PM",
+      "region": "world",
+      "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
+      "ts": 1797473084000
+    },
+    {
       "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
@@ -465,18 +477,6 @@
       "coverage": 2,
       "region": "us",
       "ts": 1797470160000
-    },
-    {
-      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "snippet": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg",
-      "time": "Dec 16, 2:26 PM",
-      "coverage": 2,
-      "region": "world",
-      "affects": "U.S. border and immigration rules can change travel and migration into Canada.",
-      "ts": 1797449176000
     }
   ],
   "outlets": [
@@ -498,8 +498,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -642,6 +642,14 @@
       "image": "https://www.cp24.com/resizer/v2/ITUIRH7FURFXRMPTQIXVGBBU4Q.jpg?auth=e974103d4eae438a4dda89ff6c0e4ed8f805995a048722f2315951ef2af47c62&smart=true&width=1920&height=1080"
     },
     {
+      "time": "9:12 PM",
+      "title": "Investing.com — Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate",
+      "url": "https://www.investing.com/news/stock-market-news/cantor-fitzgerald-defends-nvidia-trades-ahead-of-lutnick-hearingin-us-senate-5091457",
+      "ts": 1797473539000,
+      "region": "us",
+      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG05G_L.jpg"
+    },
+    {
       "time": "9:09 PM",
       "title": "CNBC — Beyond the hype: The race to bring robots into everyday life in Asia",
       "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
@@ -649,6 +657,14 @@
       "region": "world",
       "snippet": "Singapore’s Punggol trial tests robots for everyday work as Japan and South Korea target wider rollout and China’s robotics industry faces a shakeout.",
       "image": "https://image.cnbcfm.com/api/v1/image/108241113-1765539884437-gettyimages-2250716809-vcg111608459171.jpeg?v=1765539957&w=1920&h=1080"
+    },
+    {
+      "time": "9:06 PM",
+      "title": "Investing.com — US Senate passes Chinese car ban through at least 2042",
+      "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-chinese-car-ban-through-at-least-2042-5091325",
+      "ts": 1797473199000,
+      "region": "us",
+      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBF2EV_L.jpg"
     },
     {
       "time": "9:00 PM",
@@ -676,24 +692,6 @@
       "ts": 1797472513000,
       "region": "us",
       "image": "https://content-media.investing.com/news/moved_LYNXMPEM7D101_L.jpg"
-    },
-    {
-      "time": "8:55 PM",
-      "title": "Globe and Mail — B.C. government unlikely to balance budget this term, Finance Minister says",
-      "url": "https://www.theglobeandmail.com/canada/british-columbia/article-bc-fiscal-update-balanced-budget-finance-minister/",
-      "ts": 1797472504000,
-      "region": "ca",
-      "snippet": "Conservatives face years-long road to clear $14-billion deficit inherited from previous NDP government",
-      "image": "https://www.theglobeandmail.com/resizer/v2/EOP3MBSH5VD7HKFOPDZQT5NWHY.JPG?auth=0806cb4a8b92c1a1b31dab745e0b472d302356cffe466d485ee0bd8c1d143b6b&smart=true&width=8296&height=5588"
-    },
-    {
-      "time": "8:53 PM",
-      "title": "CP24 — ‘Stop the monster dome’: Some residents of Whitchurch-Stouffville hamlet protest new sports facility; others say it’s much needed",
-      "url": "https://www.cp24.com/local/york/2026/12/17/stop-the-monster-dome-some-residents-of-whitchurch-stouffville-hamlet-protest-new-sports-facility-others-say-its-much-needed/",
-      "ts": 1797472430000,
-      "region": "ca",
-      "snippet": "A small group of protesters chanting “Stop the monster dome” gathered outside Whitchurch-Stouffville Town Hall on Wednesday to voice their opposition to a plan to transform a municipally owned park in the hamlet of…",
-      "image": "https://www.cp24.com/resizer/v2/UDTL6KOVIFC5TNGU6YGNNJUL6I.jpeg?auth=04bb9bb05206f2ee1e1496bf8acb71d96aad6c3b84f4f2106897414978959434&smart=true&width=1920&height=1080"
     }
   ]
 }
