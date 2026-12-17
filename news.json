@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 16, 2026, 11:30 PM ET",
+  "generated_at": "Dec 16, 2026, 11:33 PM ET",
   "date_key": "2026-12-16",
-  "updated_ts": 1797481810117,
+  "updated_ts": 1797482008206,
   "articles": [
     {
       "title": "PM Carney fined $100 over failure to disclose friendship with Telesat CEO",
@@ -497,8 +497,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -605,6 +605,16 @@
       "image": "https://www.cp24.com/resizer/v2/IWSGPU3T7NTRITLF6UPTKWAVY4.jpg?auth=96fec477701c0128c1e37ae40fd0d556531da70df7c69fcfcc455ac08ace8f4e&smart=true&width=1020&height=574"
     },
     {
+      "time": "11:25 PM",
+      "title": "Bloomberg — US Equity Futures Extend Gains as AI Deals Boost Sentiment",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-equity-futures-extend-gains-as-ai-deals-boost-sentiment",
+      "ts": 1797481518000,
+      "region": "us",
+      "snippet": "US equity futures are extending gains for a second session as a string of artificial intelligence deals reignites investor appetite for risk and fuels a rebound in tech shares.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "11:18 PM",
       "title": "Investing.com — Australia’s ANZ escapes third ’strike’ over executive pay",
       "url": "https://www.investing.com/news/stock-market-news/australias-anz-escapes-third-strike-over-executive-pay-5091581",
@@ -682,14 +692,6 @@
       "ts": 1797478782000,
       "region": "us",
       "image": "https://content-media.investing.com/news/LYNXNPEC0D0AP_M.jpg"
-    },
-    {
-      "time": "10:35 PM",
-      "title": "Investing.com — A memory giant reports today. Is this AI-picked stock a quieter way to play it?",
-      "url": "https://www.investing.com/news/stock-market-news/a-memory-giant-reports-today-is-this-aipicked-stock-a-quieter-way-to-play-it-5091540",
-      "ts": 1797478521000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEM8O0Y3_L.jpg"
     }
   ]
 }
