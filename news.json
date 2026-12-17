@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 17, 2026, 12:41 AM ET",
+  "generated_at": "Dec 17, 2026, 12:45 AM ET",
   "date_key": "2026-12-17",
-  "updated_ts": 1797486116534,
+  "updated_ts": 1797486317509,
   "articles": [
     {
       "title": "PM Carney fined $100 over failure to disclose friendship with Telesat CEO",
@@ -366,17 +366,6 @@
       "ts": 1797475808000
     },
     {
-      "title": "‘We were so exposed’: Woman speaks out after Google account was hacked",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/canada/2026/12/17/we-were-so-exposed-woman-speaks-out-after-google-account-was-hacked/",
-      "snippet": "Less than three weeks ago, Amanda Thebe was out for dinner when her Google Pixel flashed a message – 'Your phone has been lost' – and then went black. When she tried to get back in, she said it was as if it was a…",
-      "image": "https://www.cp24.com/resizer/v2/J4436FUW6FFEFDKFACYVBPPNPM.jpg?auth=73c5fbcf24168fa0923aabb38d6f62e66c8d9cdf2c5705caa61d7d80ece119f5&smart=true&width=1920&height=1080",
-      "time": "Dec 16, 9:34 PM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1797474854000
-    },
-    {
       "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
@@ -421,6 +410,18 @@
       "coverage": 4,
       "region": "us",
       "ts": 1797425728000
+    },
+    {
+      "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/money/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street/",
+      "snippet": "The U.S. stock market rallied to its biggest gain since the day after Thanksgiving, led by chip companies and others tied to the artificial intelligence industry.",
+      "image": "https://www.cp24.com/resizer/v2/MJGCX2G6S2LQXZI6Z664DIY33E.jpg?auth=287a589619fe65c40af812681fdd8eccf9d906bdbaba3fe1e15ee33479e263a0&smart=true&width=1400&height=933",
+      "time": "Dec 16, 8:27 PM",
+      "coverage": 2,
+      "region": "us",
+      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1797470840000
     },
     {
       "title": "Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate",
@@ -497,8 +498,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -587,6 +588,33 @@
   ],
   "ticker": [
     {
+      "time": "12:53 AM",
+      "title": "CP24 — ‘Stop the monster dome’: Some residents of Whitchurch-Stouffville hamlet protest new sports facility; others say it’s much needed",
+      "url": "https://www.cp24.com/local/york/2026/12/17/stop-the-monster-dome-some-residents-of-whitchurch-stouffville-hamlet-protest-new-sports-facility-others-say-its-much-needed/",
+      "ts": 1797486830000,
+      "region": "ca",
+      "snippet": "A small group of protesters chanting “Stop the monster dome” gathered outside Whitchurch-Stouffville Town Hall on Wednesday to voice their opposition to a plan to transform a municipally owned park in the hamlet of…",
+      "image": "https://www.cp24.com/resizer/v2/UDTL6KOVIFC5TNGU6YGNNJUL6I.jpeg?auth=04bb9bb05206f2ee1e1496bf8acb71d96aad6c3b84f4f2106897414978959434&smart=true&width=1920&height=1080"
+    },
+    {
+      "time": "12:53 AM",
+      "title": "CP24 — Human remains found in mortuary boxes in stolen U-Haul truck near Los Angeles",
+      "url": "https://www.cp24.com/news/world/2026/12/16/human-remains-found-in-mortuary-boxes-in-stolen-u-haul-truck-near-los-angeles/",
+      "ts": 1797486820000,
+      "region": "us",
+      "snippet": "A U-Haul truck reported stolen near Los Angeles was found idling in an alley last week with the remains of 15 people inside mortuary boxes and what are believed to be the cremated remains of another 13 people,…",
+      "image": "https://www.cp24.com/resizer/v2/NP3D2LFI7NES5MPRSOI4JWWOHA.jpeg?auth=a784d364c5e7a5b9a1288a89f05f8e337bf4da4eb1c32b798e48d0ae0ea02498&smart=true&width=1920&height=1080"
+    },
+    {
+      "time": "12:42 AM",
+      "title": "WSJ Markets — Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook",
+      "url": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c?mod=rss_markets_main",
+      "ts": 1797486120000,
+      "region": "us",
+      "snippet": "Investors weighed developments in the tech sector against the prospect of more interest-rate increases by the Federal Reserve.",
+      "image": "https://images.wsj.net/im-10174806"
+    },
+    {
       "time": "12:41 AM",
       "title": "CP24 — Dermatologist explains how your favourite foods could impact your skin",
       "url": "https://www.cp24.com/news/world/2026/12/17/diet-is-only-one-piece-of-puzzle-in-skin-health-dermatologist-says/",
@@ -664,33 +692,6 @@
       "region": "us",
       "snippet": "The Australian dollar has fallen by around 9.0% against the U.S. dollar since late August, but there’s scope to think that the retreat has extended too far, CBA said.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "12:07 AM",
-      "title": "CNBC — Small businesses are betting against their own losses. Here’s how it could pay off",
-      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-      "ts": 1797484060000,
-      "region": "us",
-      "snippet": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108358209-1788404648977-gettyimages-2289752971-5qzuxbcf5prxdxi6kqqoqusq3q.jpeg?v=1788404664&w=1920&h=1080"
-    },
-    {
-      "time": "12:02 AM",
-      "title": "Investing.com — Citi names top European gaming and internet stock picks for 2027",
-      "url": "https://www.investing.com/news/stock-market-news/citi-names-top-european-gaming-and-internet-stock-picks-for-2027-5091626",
-      "ts": 1797483735000,
-      "region": "world",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEI260KL_L.jpg"
-    },
-    {
-      "time": "12:02 AM",
-      "title": "Bloomberg — Former NATO Chief on War, Putin and Trump",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-17/former-nato-chief-on-war-putin-and-trump-video",
-      "ts": 1797483722000,
-      "region": "us",
-      "snippet": "Former NATO Secretary General Jens Stoltenberg speaks with Francine Lacqua about the war in Ukraine, Vladimir Putin, Donald Trump and what Europe must do to strengthen its defenses. (Source: Bloomberg)",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     }
   ]
