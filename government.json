@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 17, 2026, 2:38 PM ET",
+  "generated_at": "Dec 17, 2026, 3:12 PM ET",
   "date_key": "2026-12-17",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -49,18 +49,6 @@
       "sector": "Defence",
       "time": "Dec 17",
       "date": "2026-12-17T09:00:00.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Major projects legislation C-39 passes Senate, receives royal assent",
-      "url": "https://www.cp24.com/news/canada/2026/12/16/major-projects-legislation-c-39-passes-senate-receives-royal-assent/",
-      "image": "https://www.cp24.com/resizer/v2/BXHH5F3DYWF767IFVC4CZQYG5A.jpg?auth=1566f40988549a3fc37a0809575034f883513239d0ea591d81cb7399ca8641d4&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Infrastructure",
-      "time": "Dec 16",
-      "date": "2026-12-17T01:30:25.000Z",
       "group": "sector"
     },
     {
@@ -271,19 +259,14 @@
       "kept": 3
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
-    },
-    {
-      "source": "Canada Media Fund",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "source": "C.D. Howe Institute",
       "fetched": 0,
       "kept": 0
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 1
     },
     {
       "source": "CDEV",
@@ -294,6 +277,11 @@
       "source": "ISED",
       "fetched": 20,
       "kept": 3
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 0,
+      "kept": 0
     }
   ]
 }
