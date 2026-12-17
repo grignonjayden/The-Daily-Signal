@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 17, 2026, 11:17 AM ET",
+  "generated_at": "Dec 17, 2026, 11:21 AM ET",
   "date_key": "2026-12-17",
-  "updated_ts": 1797524269916,
+  "updated_ts": 1797524479551,
   "articles": [
     {
       "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring U.S. Congress to override",
@@ -492,12 +492,12 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -594,6 +594,33 @@
       "image": "https://www.cp24.com/resizer/v2/6PO5GPSOOVN4VB53RSBKJGNMKU.jpg?auth=0ea2c85c2fa2cb8ee341e675f5f49db37d51582c89c7e27465118e213f981ab2&smart=true&width=1400&height=1011"
     },
     {
+      "time": "11:20 AM",
+      "title": "CNBC — Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
+      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+      "ts": 1797524413000,
+      "region": "us",
+      "snippet": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108268114-1771619625492-gettyimages-2262158242-TRUMP_TARIFFS.jpeg?v=1771619668&w=1920&h=1080"
+    },
+    {
+      "time": "11:18 AM",
+      "title": "CNBC — Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+      "ts": 1797524307000,
+      "region": "us",
+      "snippet": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
+      "image": "https://image.cnbcfm.com/api/v1/image/107045449-1649747186186-gettyimages-1390021934-vcg111376739777.jpeg?v=1694591073&w=1920&h=1080"
+    },
+    {
+      "time": "11:17 AM",
+      "title": "CNBC — Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+      "ts": 1797524241000,
+      "region": "us",
+      "snippet": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+      "image": "https://image.cnbcfm.com/api/v1/image/107226486-1681757677012-gettyimages-1482879204-0j5a6393_hz7tjqkp.jpeg?v=1784920798&w=1920&h=1080"
+    },
+    {
       "time": "11:17 AM",
       "title": "CP24 — Ex-Venezuelan president Nicolás Maduro returns to court to press sovereign immunity claims",
       "url": "https://www.cp24.com/news/world/2026/12/17/ex-venezuelan-president-nicolas-maduro-returns-to-court-to-press-sovereign-immunity-claims/",
@@ -604,12 +631,12 @@
     },
     {
       "time": "11:16 AM",
-      "title": "CNBC — Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-      "ts": 1797524218000,
+      "title": "CP24 — Howard Lutnick testifies to Congress on Nvidia scandal, says Alice Huang will soon be indicted",
+      "url": "https://www.cp24.com/news/world/2026/12/17/howard-lutnick-testifies-to-congress-on-nvidia-scandal-says-alice-huang-will-soon-be-indicted/",
+      "ts": 1797524219000,
       "region": "us",
-      "snippet": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108268114-1771619625492-gettyimages-2262158242-TRUMP_TARIFFS.jpeg?v=1771619668&w=1920&h=1080"
+      "snippet": "U.S. Commerce Secretary Howard Lutnick declared Thursday that Alice Huang, the Chinese businesswoman at the centre of the Nvidia probe, will soon be indicted by the U.S. Justice Department.",
+      "image": "https://www.cp24.com/resizer/v2/HGLMRQELFNB6HHBJJLWAGELVVQ.jpg?auth=ba4eebf99a3aab1d75801437ea205410789b145f3ddc01d9becac8a394d3122c&smart=true&width=6874&height=4583"
     },
     {
       "time": "11:14 AM",
@@ -648,15 +675,6 @@
       "image": "https://www.cp24.com/resizer/v2/SBFM2FWM3FHZZJVLXC7UDAQXZY.png?auth=d93ea925dd64e56a4f7f0b2f929f5d78057c25dc40252e8e75c163be1ea7f71b&smart=true&width=1820&height=1024"
     },
     {
-      "time": "11:08 AM",
-      "title": "CNBC — Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-      "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-      "ts": 1797523702000,
-      "region": "us",
-      "snippet": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
-      "image": "https://image.cnbcfm.com/api/v1/image/107045449-1649747186186-gettyimages-1390021934-vcg111376739777.jpeg?v=1694591073&w=1920&h=1080"
-    },
-    {
       "time": "11:05 AM",
       "title": "CP24 — Will Toronto see a white Christmas this year?",
       "url": "https://www.cp24.com/local/toronto/2026/12/17/will-toronto-see-a-white-christmas-this-year/",
@@ -673,24 +691,6 @@
       "region": "ca",
       "snippet": "A woman in her 70s remains in life-threatening condition after being struck by a car in Mississauga late Wednesday night.",
       "image": "https://www.cp24.com/resizer/v2/6SELFLLADVBDDJAA3XUIRJMBFI.jpg?auth=b3956d0c0270cb3d467b9151f8375caf0a1f120024644e9a7a02c06104f97070&smart=true&width=4032&height=3024"
-    },
-    {
-      "time": "11:04 AM",
-      "title": "CNBC — Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-      "ts": 1797523478000,
-      "region": "world",
-      "snippet": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108573246-1797519954286-108573246-17975198892026-12-09t043526z_994295803_rc2hzoa0then_rtrmadp_0_oil-research-goldman-sachs.jpg?v=1797519962&w=1920&h=1080"
-    },
-    {
-      "time": "11:04 AM",
-      "title": "CNBC — We're adding to our position in a consumer stock that's out of favor",
-      "url": "https://www.cnbc.com/investingclub/2026/12/17/were-adding-to-our-position-in-a-consumer-stock-thats-out-of-favor-.html",
-      "ts": 1797523464000,
-      "region": "us",
-      "snippet": "The purchase will help us lower our cost basis in one of our newer stocks.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560795-1796054475551-gettyimages-2307526686-mms25058_tti4x8yz.jpeg?v=1796054501&w=1920&h=1080"
     }
   ]
 }
