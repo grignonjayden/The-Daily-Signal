@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 17, 2026, 5:21 PM ET",
+  "generated_at": "Dec 17, 2026, 5:55 PM ET",
   "date_key": "2026-12-17",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Encouraging to see provinces investigate 'predatory' career college practices: Hajdu",
+      "url": "https://www.cp24.com/news/canada/2026/12/17/encouraging-to-see-provinces-investigate-predatory-career-college-practices-hajdu/",
+      "image": "https://www.cp24.com/resizer/v2/M533C5SPVZACBB3WVXUYHHWHVE.jpg?auth=8fcd6dd7b3f7b3d0c34c6d862d5ff54ad9943e4f14ff2629b61cc6409691db33&smart=true&width=1400&height=788",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 17",
+      "date": "2026-12-17T22:51:37.000Z",
+      "group": "sector"
+    },
     {
       "title": "Porter deal with pilots lets passengers breathe sigh of relief amid travel rush",
       "url": "https://www.cp24.com/news/canada/2026/12/17/porter-deal-with-pilots-lets-passengers-breathe-sigh-of-relief-amid-travel-rush/",
@@ -25,18 +37,6 @@
       "sector": "General",
       "time": "Dec 17",
       "date": "2026-12-17T20:23:12.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Encouraging to see provinces investigate 'predatory' career college practices: Hajdu",
-      "url": "https://www.cp24.com/news/canada/2026/12/17/encouraging-to-see-provinces-investigate-predatory-career-college-practices-hajdu/",
-      "image": "https://www.cp24.com/resizer/v2/M533C5SPVZACBB3WVXUYHHWHVE.jpg?auth=8fcd6dd7b3f7b3d0c34c6d862d5ff54ad9943e4f14ff2629b61cc6409691db33&smart=true&width=1400&height=788",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 17",
-      "date": "2026-12-17T18:51:37.000Z",
       "group": "sector"
     },
     {
@@ -266,18 +266,23 @@
       "kept": 4
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 1
     },
     {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
+    },
+    {
       "source": "Canada Media Fund",
       "fetched": 24,
+      "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     },
     {
@@ -288,11 +293,6 @@
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
-      "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
       "kept": 2
     }
   ]
