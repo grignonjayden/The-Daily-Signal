@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 17, 2026, 4:19 PM ET",
+  "generated_at": "Dec 17, 2026, 4:23 PM ET",
   "date_key": "2026-12-17",
-  "updated_ts": 1797542384708,
+  "updated_ts": 1797542599294,
   "articles": [
     {
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -9,10 +9,10 @@
       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "snippet": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-      "time": "Dec 17, 2:29 PM",
+      "time": "Dec 17, 4:20 PM",
       "coverage": 6,
       "region": "us",
-      "ts": 1797535757000
+      "ts": 1797542429000
     },
     {
       "title": "Epstein files bill becomes law after U.S. Congress overrides Trump’s veto",
@@ -325,10 +325,10 @@
       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "snippet": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-      "time": "Dec 17, 2:29 PM",
+      "time": "Dec 17, 4:20 PM",
       "coverage": 6,
       "region": "us",
-      "ts": 1797535757000
+      "ts": 1797542429000
     },
     {
       "title": "Epstein files bill becomes law after U.S. Congress overrides Trump’s veto",
@@ -374,6 +374,17 @@
       "coverage": 3,
       "region": "us",
       "ts": 1797530460000
+    },
+    {
+      "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
+      "snippet": "U.S. Treasury yields jumped as equity sentiment improved, damping demand for safe havens, while European bond yields rose further after rate decisions by the Bank of England and the European Central Bank.",
+      "image": "https://images.wsj.net/im-59413584",
+      "time": "Dec 17, 4:19 PM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797542340000
     },
     {
       "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
@@ -433,17 +444,6 @@
       "ts": 1797512116000
     },
     {
-      "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
-      "snippet": "U.S. Treasury and European government bond yields rose on Thursday as improved equity sentiment damped demand for safe havens.",
-      "image": "https://images.wsj.net/im-59413584",
-      "time": "Dec 17, 9:34 AM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1797518040000
-    },
-    {
       "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
@@ -496,11 +496,11 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -588,12 +588,58 @@
   ],
   "ticker": [
     {
-      "time": "4:17 PM",
+      "time": "4:29 PM",
+      "title": "CP24 — Sara Bareilles encountered grief, and didn't look away. She made a Grammy-nominated album instead",
+      "url": "https://www.cp24.com/news/entertainment/2026/12/17/sara-bareilles-encountered-grief-and-didnt-look-away-she-made-a-grammy-nominated-album-instead/",
+      "ts": 1797542967000,
+      "region": "ca",
+      "snippet": "Of all the places songwriters have found inspiration, from green meadows to sandy beaches to purple mountains, the waiting room of a fertility clinic is generally not a top pick.",
+      "image": "https://www.cp24.com/resizer/v2/BYAAQJQUROVW3OXVDARUVCHDQA.jpg?auth=9509e48654a1cb5070353ad76e0e58f8b347348f630e3c278b177534d1cdc97a&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "4:22 PM",
+      "title": "CNBC — Micron beats on earnings as revenue more than quadruples",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "ts": 1797542557000,
+      "region": "us",
+      "snippet": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108371026-1790863073462-Sanjay2.jpg?v=1790863086&w=1920&h=1080"
+    },
+    {
+      "time": "4:22 PM",
       "title": "CNBC — Nike misses earnings and revenue estimates as sales drop in all key markets",
       "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-      "ts": 1797542223000,
+      "ts": 1797542532000,
       "region": "us",
+      "snippet": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
       "image": "https://image.cnbcfm.com/api/v1/image/108240031-1765391623150-gettyimages-2244450286-NIKE.jpeg?v=1776268376&w=1920&h=1080"
+    },
+    {
+      "time": "4:21 PM",
+      "title": "CNBC — NYC Council passes delivery bill that targets Amazon’s package network",
+      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "ts": 1797542464000,
+      "region": "us",
+      "snippet": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+      "image": "https://image.cnbcfm.com/api/v1/image/108372781-1791226106524-gettyimages-2217045008-cha_0008-enhanced-nr.jpeg?v=1791226134&w=1920&h=1080"
+    },
+    {
+      "time": "4:20 PM",
+      "title": "Global News — Ottawa and Nova Scotia pledge $5.4M to ease unsheltered homelessness in Halifax",
+      "url": "https://globalnews.ca/news/12197248/nova-scotia-spending-unsheltered-homelessness/",
+      "ts": 1797542415000,
+      "region": "ca",
+      "snippet": "The provincial government says the number of people living in encampments has dropped significantly in the past two years, with hundreds of people have moving into stable housing.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/21ac9aabc157530e9cab29db5392a5d88b83daba2a8c6ebf95f417dec74c3907.jpg?quality=65&#038;strip=all"
+    },
+    {
+      "time": "4:20 PM",
+      "title": "CP24 — Israel advances approval for more settler homes in the West Bank, and other Mideast news",
+      "url": "https://www.cp24.com/news/world/2026/12/17/israel-advances-approval-for-more-settler-homes-in-the-west-bank-and-other-mideast-news/",
+      "ts": 1797542414000,
+      "region": "world",
+      "snippet": "Israel’s Defence Ministry advanced approval for thousands of settler homes in the West Bank, while Saudi Arabia said it intercepted two ballistic missiles fired toward the eastern part of the kingdom by Yemen’s…",
+      "image": "https://www.cp24.com/resizer/v2/VJOLLU2D2QIRR4GLWUBQU5ZYHQ.jpg?auth=d420deb87ac15719e1abcbb257caf68da23ec3c7ed885eff20cd10f338cb2b7d&smart=true&width=1400&height=933"
     },
     {
       "time": "4:16 PM",
@@ -603,15 +649,6 @@
       "region": "ca",
       "snippet": "The New Brunswick Housing Corporation confirmed a housing project has been proposed for the site but stressed that it's in the preliminary stages.",
       "image": "https://globalnews.ca/wp-content/uploads/2026/12/supportive-housing-concerns.jpg?quality=65&#038;strip=all"
-    },
-    {
-      "time": "4:15 PM",
-      "title": "CNBC — Micron beats on earnings as revenue more than quadruples",
-      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "ts": 1797542137000,
-      "region": "us",
-      "snippet": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108371026-1790863073462-Sanjay2.jpg?v=1790863086&w=1920&h=1080"
     },
     {
       "time": "4:15 PM",
@@ -656,40 +693,6 @@
       "ts": 1797541970000,
       "region": "us",
       "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG24W_L.jpg"
-    },
-    {
-      "time": "4:12 PM",
-      "title": "Investing.com — Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
-      "url": "https://www.investing.com/news/stock-market-news/micron-forecasts-secondquarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496",
-      "ts": 1797541957000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG27H_L.jpg"
-    },
-    {
-      "time": "4:12 PM",
-      "title": "Investing.com — LIS Technologies raises $18.6M in Nasdaq IPO at $6 per share",
-      "url": "https://www.investing.com/news/stock-market-news/lis-technologies-raises-186m-in-nasdaq-ipo-at-6-per-share-432SI-5093466",
-      "ts": 1797541933000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXMPEBBR0PM_M.jpg"
-    },
-    {
-      "time": "4:11 PM",
-      "title": "CP24 — S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying",
-      "url": "https://www.cp24.com/news/money/2026/12/17/us-futures-poised-to-extend-rally-after-wall-street-posts-its-best-day-in-weeks/",
-      "ts": 1797541867000,
-      "region": "us",
-      "snippet": "Nvidia and other stocks tied to the artificial intelligence boom are rocketing higher Thursday and carrying Wall Street toward one of its best days of the year.",
-      "image": "https://www.cp24.com/resizer/v2/2TU5V7HZCBC2BIU4FQ2IV3F5OA.jpg?auth=f2f2c8da0e175f69bba3ecc080abc5ba88d398af19173bdc839a80f00ff9f01d&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "4:10 PM",
-      "title": "CNBC — Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-      "ts": 1797541837000,
-      "region": "us",
-      "snippet": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
-      "image": "https://image.cnbcfm.com/api/v1/image/107226486-1681757677012-gettyimages-1482879204-0j5a6393_hz7tjqkp.jpeg?v=1784920798&w=1920&h=1080"
     }
   ]
 }
