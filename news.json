@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 17, 2026, 2:31 PM ET",
+  "generated_at": "Dec 17, 2026, 2:34 PM ET",
   "date_key": "2026-12-17",
-  "updated_ts": 1797535882094,
+  "updated_ts": 1797536082041,
   "articles": [
     {
       "title": "Trump could put off threatened Jan. 1 tariffs if trade talks see 'progress': Hoekstra",
@@ -495,9 +495,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
@@ -596,6 +596,24 @@
       "image": "https://www.cp24.com/resizer/v2/IF6DUPVSFH33UGPHY4WW7E6I7A.jpg?auth=41325bbc02f430621d19bac638f3880d85c3d990ebca930b5c3c58591bc8d0ad&smart=true&width=1400&height=933"
     },
     {
+      "time": "2:32 PM",
+      "title": "CNBC — Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+      "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+      "ts": 1797535961000,
+      "region": "us",
+      "snippet": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108555162-1795094345284-gettyimages-2305289157-ANTHROPIC_IPO.jpeg?v=1795094366&w=1920&h=1080"
+    },
+    {
+      "time": "2:31 PM",
+      "title": "Global News — Air Transat reports $358M loss for 2026 amid jet fuel concerns",
+      "url": "https://globalnews.ca/news/12196830/air-transat-earnings-jet-fuel-costs/",
+      "ts": 1797535915000,
+      "region": "ca",
+      "snippet": "Air Transat is reporting a net loss of $357.9 million for the fiscal year 2026, citing high jet fuel costs that have impacted the global aviation sector.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/air-transat.jpg?quality=65&#038;strip=all"
+    },
+    {
       "time": "2:28 PM",
       "title": "CP24 — Raptors forward Kawhi Leonard undergoes arthroscopic surgery on knee",
       "url": "https://www.cp24.com/news/sports/2026/12/17/raptors-forward-kawhi-leonard-undergoes-arthroscopic-surgery-on-knee/",
@@ -675,23 +693,6 @@
       "region": "ca",
       "snippet": "Party planners are seeing fewer guests at corporate festivities. Experts cite rising food costs",
       "image": "https://www.theglobeandmail.com/resizer/v2/MOXNSFWP2FF3TGVU6PPIDNUUXQ.jpg?auth=d589ac1f63b794cb6da02598146738158b578060435c4d3c208630a727e01a88&smart=true&width=6720&height=4480"
-    },
-    {
-      "time": "2:13 PM",
-      "title": "CP24 — Epstein transparency bill becomes law as Senate follows House in easily overriding Trump’s veto",
-      "url": "https://www.cp24.com/news/world/2026/12/17/us-senate-overrides-trump-veto-of-epstein-bill/",
-      "ts": 1797534826000,
-      "region": "us",
-      "snippet": "The veto override is the first of Trump’s second term and underscores the political forces that have been pushing the U.S. Congress toward maximum transparency.",
-      "image": "https://www.cp24.com/resizer/v2/ZWQ5YKRNNJFYHCW6LIPF5TMZW4.png?auth=cfaf25cb152e90c75fc44cb224af70381dadfb861252809cd6d5142d2b0af290&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "2:12 PM",
-      "title": "Investing.com — How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal",
-      "url": "https://www.investing.com/news/stock-market-news/how-nvidia-ceo-jensen-huang-got-entangled-in-china-chip-and-spy-scandal-5093314",
-      "ts": 1797534778000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBF147_L.jpg"
     }
   ]
 }
