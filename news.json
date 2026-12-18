@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 18, 2026, 1:21 AM ET",
+  "generated_at": "Dec 18, 2026, 1:25 AM ET",
   "date_key": "2026-12-18",
-  "updated_ts": 1797574912581,
+  "updated_ts": 1797575114253,
   "articles": [
     {
       "title": "Epstein files bill becomes law after U.S. Congress overrides Trump’s veto",
@@ -499,7 +499,7 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "Financial Post: The operation was aborted due to timeout · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -586,6 +586,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "1:33 AM",
+      "title": "CTV News — Manhunt underway after American fugitive’s plane lands at Quebec airport",
+      "url": "https://www.ctvnews.ca/montreal/article/manhunt-underway-after-american-fugitives-plane-lands-at-quebec-airport/",
+      "ts": 1797575596000,
+      "region": "ca",
+      "snippet": "A manhunt is underway after an American fugitive fled New Hampshire in a plane and is now missing after the aircraft landed at an airport in Quebec.",
+      "image": "https://www.ctvnews.ca/resizer/v2/WG4HP7Q3LVEJBDAOS4JC7NTBX4.jpg?auth=19dc6ff14670ee0073731c08c1fb7a8beaa4c8944aecb476f734252d5b269165&smart=true&width=1920&height=1080"
+    },
     {
       "time": "1:19 AM",
       "title": "CP24 — 3 in hospital following 2-vehicle crash in Scarborough",
@@ -679,15 +688,6 @@
       "ts": 1797572539000,
       "region": "us",
       "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH0DD_L.jpg"
-    },
-    {
-      "time": "12:38 AM",
-      "title": "CTV News — Three Mexicans sentenced for role in group smuggling migrants into U.S. from Canada",
-      "url": "https://www.ctvnews.ca/canada/article/three-mexicans-sentenced-for-role-in-group-smuggling-migrants-into-us-from-canada/",
-      "ts": 1797572299000,
-      "region": "ca",
-      "snippet": "U.S. officials say three Mexicans have been sentenced for their roles in a human smuggling operation that brought illegal migrants into the United States from Canada.",
-      "image": "https://www.ctvnews.ca/resizer/v2/JLJOSOAMDVSBAJVDDIAZHAGMJI.jpg?auth=bd12d11a714bba13af84718dc2640d21be6722011b939b2b66e5b708cdd1f848&smart=true&width=1400&height=933"
     }
   ]
 }
