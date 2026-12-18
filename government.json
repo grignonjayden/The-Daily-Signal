@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 18, 2026, 12:46 PM ET",
+  "generated_at": "Dec 18, 2026, 1:20 PM ET",
   "date_key": "2026-12-18",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -156,7 +156,19 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 18",
-      "date": "2026-12-18T17:46:45.472Z",
+      "date": "2026-12-18T18:20:39.806Z",
+      "group": "policy"
+    },
+    {
+      "title": "Bank of Canada Media Interview – Global National News",
+      "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-global-national-news/",
+      "image": "",
+      "source": "Bank of Canada",
+      "badge": "BoC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 18",
+      "date": "2026-12-18T12:30:30.000Z",
       "group": "policy"
     },
     {
@@ -193,18 +205,6 @@
       "sector": "Monetary",
       "time": "Dec 15",
       "date": "2026-12-15T17:00:42.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Speech by Tiff Macklem, Governor of the Bank of Canada",
-      "url": "https://www.bankofcanada.ca/2026/12/2026-12-speech-tiff-macklem-governor-bank-canada-2026-12-15/",
-      "image": "",
-      "source": "Bank of Canada",
-      "badge": "BoC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 15",
-      "date": "2026-12-15T14:35:15.000Z",
       "group": "policy"
     },
     {
@@ -271,11 +271,6 @@
       "kept": 3
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 1
@@ -288,11 +283,16 @@
     {
       "source": "ISED",
       "fetched": 20,
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
+      "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     }
   ]
