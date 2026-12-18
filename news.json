@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 18, 2026, 1:10 PM ET",
+  "generated_at": "Dec 18, 2026, 1:13 PM ET",
   "date_key": "2026-12-18",
-  "updated_ts": 1797617426783,
+  "updated_ts": 1797617626851,
   "articles": [
     {
       "title": "Mandeep Lali out as TTC CEO",
@@ -10,7 +10,7 @@
       "snippet": "Mandeep Lali is no longer employed by the TTC, TTC Board Chair Paul Ainslie says.",
       "image": "https://www.cp24.com/resizer/v2/E3FT7RGWXFBYJGMWHLZI6W7Q5U.png?auth=311370de507a771c65d6f718db01f20174d38dea0c43cf1d53ba5ccb33f9b190&smart=true&width=1920&height=1080",
       "time": "Dec 18, 12:15 PM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "ca",
       "ts": 1797614154000
     },
@@ -93,17 +93,6 @@
       "ts": 1797612063000
     },
     {
-      "title": "Toronto police warn of potential ‘disruptive behaviour' at Yorkdale mall this weekend",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/18/toronto-police-yorkdale-mall-christmas/",
-      "snippet": "Toronto police say officers will be stationed at Yorkdale Shopping Centre after becoming aware of social media posts encouraging disruptive behaviour at the mall. In a statement shared on social media, police said…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/18/iStock-1327532498.jpg",
-      "time": "Dec 18, 10:48 AM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797608918000
-    },
-    {
       "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
@@ -113,6 +102,17 @@
       "coverage": 4,
       "region": "us",
       "ts": 1797612218000
+    },
+    {
+      "title": "Toronto police warn of potential ‘disruptive behaviour' at Yorkdale mall this weekend",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/18/toronto-police-yorkdale-mall-christmas/",
+      "snippet": "Toronto police say officers will be stationed at Yorkdale Shopping Centre after becoming aware of social media posts encouraging disruptive behaviour at the mall. In a statement shared on social media, police said…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/18/iStock-1327532498.jpg",
+      "time": "Dec 18, 10:48 AM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797608918000
     },
     {
       "title": "David Eby to leave office after B.C. NDP leadership election",
@@ -166,7 +166,7 @@
       "snippet": "Mandeep Lali is no longer employed by the TTC, TTC Board Chair Paul Ainslie says.",
       "image": "https://www.cp24.com/resizer/v2/E3FT7RGWXFBYJGMWHLZI6W7Q5U.png?auth=311370de507a771c65d6f718db01f20174d38dea0c43cf1d53ba5ccb33f9b190&smart=true&width=1920&height=1080",
       "time": "Dec 18, 12:15 PM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "ca",
       "ts": 1797614154000
     },
@@ -244,7 +244,7 @@
       "snippet": "Toronto police say officers will be stationed at Yorkdale Shopping Centre after becoming aware of social media posts encouraging disruptive behaviour at the mall. In a statement shared on social media, police said…",
       "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/18/iStock-1327532498.jpg",
       "time": "Dec 18, 10:48 AM",
-      "coverage": 4,
+      "coverage": 3,
       "region": "ca",
       "ts": 1797608918000
     },
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -585,6 +585,15 @@
   ],
   "ticker": [
     {
+      "time": "1:20 PM",
+      "title": "CP24 — 60-year-old Barrie Transit driver pushed and robbed by passenger, police say",
+      "url": "https://www.cp24.com/news/2026/12/18/60-year-old-barrie-transit-driver-pushed-and-robbed-by-passenger-police-say/",
+      "ts": 1797618012000,
+      "region": "ca",
+      "snippet": "A 60-year-old Barrie Transit driver was pushed and robbed by a passenger Wednesday evening, police confirm.",
+      "image": "https://www.cp24.com/resizer/v2/CHNCKZ3YCVGV5M2I6NKZPMVSXY.jpeg?auth=8fad6a55e51522e30830086b5b9a53ef052a1d989e9906905fe7024c1b54e6d7&smart=true&width=4032&height=3024"
+    },
+    {
       "time": "1:17 PM",
       "title": "CP24 — Statistics Canada reports retail sales down one per cent at $74.4 billion in October",
       "url": "https://www.cp24.com/news/money/2026/12/18/statistics-canada-reports-retail-sales-down-one-per-cent-at-744-billion-in-october/",
@@ -592,6 +601,24 @@
       "region": "ca",
       "snippet": "Statistics Canada says retail sales fell one per cent to $74.4 billion in October as sales at new car dealers pulled back for a second consecutive month.",
       "image": "https://www.cp24.com/resizer/v2/ZU4CSMOHNREJW47XI4DSIDZEP4.jpg?auth=8754a05eb4e0eeb3612fd97c8a9813e52ff67143b25e63b22ed28e5d29c85f1a&smart=true&width=1400&height=934"
+    },
+    {
+      "time": "1:12 PM",
+      "title": "CNBC — Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
+      "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+      "ts": 1797617549000,
+      "region": "us",
+      "snippet": "The major averages benefitted massively from a two-day recovery in the stock market late in the week.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108572265-17974387882026-12-16t163033z_1207300322_rc219pay2uiv_rtrmadp_0_usa-stocks.jpeg?v=1797438849&w=1920&h=1080"
+    },
+    {
+      "time": "1:12 PM",
+      "title": "CNBC — Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "ts": 1797617543000,
+      "region": "us",
+      "snippet": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+      "image": "https://image.cnbcfm.com/api/v1/image/108572692-1797463772130-Micron_ClayNY_Site2.jpg?v=1797463824&w=1920&h=1080"
     },
     {
       "time": "1:11 PM",
@@ -606,10 +633,19 @@
       "time": "1:09 PM",
       "title": "CNBC — Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
       "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-      "ts": 1797617357000,
+      "ts": 1797617390000,
       "region": "us",
       "snippet": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
       "image": "https://image.cnbcfm.com/api/v1/image/108573348-1797523817920-gettyimages-2309659105-LUTNICK_NVIDIA_SENATE.jpeg?v=1797523840&w=1920&h=1080"
+    },
+    {
+      "time": "1:09 PM",
+      "title": "CP24 — Evergreen Festival in Halifax provides a big Christmas serving of outdoor fun and entertainment",
+      "url": "https://www.cp24.com/news/canada/2026/12/18/evergreen-festival-in-halifax-provides-a-big-christmas-serving-of-outdoor-fun-and-entertainment/",
+      "ts": 1797617380000,
+      "region": "ca",
+      "snippet": "Thousands of people are taking their Christmas celebrations outside on the boardwalk and within the downtown core, at Halifax’s Evergreen Festival.",
+      "image": "https://www.cp24.com/resizer/v2/7JDAOIPTLBAVDFICKKPJZXRRGU.jpeg?auth=2661f0a6bbd4b70057e2c6b2664f274a203854e45f988f3f885ad0cd9f05bc4f&smart=true&width=4032&height=3024"
     },
     {
       "time": "1:07 PM",
@@ -655,43 +691,6 @@
       "region": "ca",
       "snippet": "Fees and commissions continue to make up a growing share of Air Canada’s revenues, putting the carrier in line with its global peers, a new report says.",
       "image": "https://www.cp24.com/resizer/v2/JTDPI2OGPTOYKTIJ7L3SDAWWB4.jpg?auth=8730deba1039f6f3dbfe67d613f03590c100f0afce1557cd1e374d9ea7656606&smart=true&width=1400&height=893"
-    },
-    {
-      "time": "12:52 PM",
-      "title": "Globe and Mail — Mandeep Lali out as TTC CEO amid contract scandal",
-      "url": "https://www.theglobeandmail.com/canada/toronto/article-ttc-fires-ceo-mandeep-lali/",
-      "ts": 1797616364000,
-      "region": "ca",
-      "snippet": "He awarded consulting contracts worth over $40-million combined to people he used as references when seeking the top job, according to reports",
-      "image": "https://www.theglobeandmail.com/resizer/v2/WUQCMHY4QBCZBIGVAPWMF2BPOQ.JPG?auth=603a20774c2e13e5094fb1cfab2d5a8d8ec97485144636e21a4d9017016ab4ac&smart=true&width=6683&height=4455"
-    },
-    {
-      "time": "12:51 PM",
-      "title": "MarketWatch — Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
-      "url": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
-      "ts": 1797616260000,
-      "region": "us",
-      "snippet": "Bonds have shined since the stock market has tumbled from its early October high",
-      "image": "https://images.mktw.net/im-60527014"
-    },
-    {
-      "time": "12:50 PM",
-      "title": "Bloomberg — Venezuela estrena su primer fondo de capital de riesgo tecnológico",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/venezuela-estrena-su-primer-fondo-de-capital-de-riesgo-tecnologico-mxtaaz97",
-      "ts": 1797616253000,
-      "region": "world",
-      "snippet": "Read story in EnglishEl primer fondo de capital de riesgo de Venezuela dedicado a la tecnología y el transporte comenzó a cotizar esta semana en la Bolsa de Valores de Caracas, en una nueva señal de la reactivación…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "12:50 PM",
-      "title": "CNBC — Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-      "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-      "ts": 1797616223000,
-      "region": "us",
-      "snippet": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108574626-1797606326254-doom_Cropped.png?v=1797606366&w=1920&h=1080"
     }
   ]
 }
