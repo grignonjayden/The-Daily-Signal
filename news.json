@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 18, 2026, 7:05 AM ET",
+  "generated_at": "Dec 18, 2026, 7:08 AM ET",
   "date_key": "2026-12-18",
-  "updated_ts": 1797595534235,
+  "updated_ts": 1797595735121,
   "articles": [
     {
       "title": "‘It was an error’: PM Carney says Telesat CEO ethics breach was his ‘mistake’",
@@ -290,6 +290,7 @@
       "source": "Toronto Star",
       "url": "https://www.thestar.com/news/canada/alberta/alberta-to-renew-gas-tax-holiday-for-three-more-months-until-end-of-march/article_94ac196f-55a3-584f-942a-a4e098c2679b.html",
       "snippet": "EDMONTON - Alberta Finance Minister Jason Nixon announced Thursday that the province will extend its gas tax holiday for the first three months of the new year.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/custom/image/f84403b8-7d76-11ee-9d02-a72a4951957f.png?resize=600%2C600",
       "time": "Dec 17, 5:09 PM",
       "coverage": 3,
       "region": "ca",
@@ -492,7 +493,6 @@
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -580,6 +580,25 @@
   ],
   "ticker": [
     {
+      "time": "7:03 AM",
+      "title": "Bloomberg — Bull Market Has Upside Into 2027, Truist CIO Lerner Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/bull-market-has-upside-into-2027-truist-cio-lerner-says-video",
+      "ts": 1797595432000,
+      "region": "us",
+      "snippet": "Keith Lerner, CIO and chief market strategist at Truist Advisory Services, says it is fair for investors to question what could go right in 2027 as markets have already priced in what can go wrong. He speaks on…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "7:00 AM",
+      "title": "CNBC — What’s next for Nvidia after Lutnick’s grilling in Congress",
+      "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+      "ts": 1797595201000,
+      "region": "us",
+      "snippet": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108573413-1797525214387-gettyimages-2310378862-ah702252_jecsmfu4.jpeg?v=1797525262&w=1920&h=1080"
+    },
+    {
       "time": "7:00 AM",
       "title": "CNBC — Micron offers year-end reassurance on AI buildout. But skepticism remains",
       "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
@@ -587,6 +606,15 @@
       "region": "us",
       "snippet": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
       "image": "https://image.cnbcfm.com/api/v1/image/108570437-1797279141530-gettyimages-2309295697-MICRON_EARNS.jpeg?v=1797279264&w=1920&h=1080"
+    },
+    {
+      "time": "7:00 AM",
+      "title": "CNBC — Airlines bet on the rich like never before to fuel profits for years to come",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "ts": 1797595201000,
+      "region": "us",
+      "snippet": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108222780-1762471362605-gettyimages-2244888103-SUT-L-Flight-Reductions-.jpeg?v=1797452859&w=1920&h=1080"
     },
     {
       "time": "7:00 AM",
@@ -657,31 +685,6 @@
       "region": "world",
       "snippet": "Ukraine launched another air attack on the massive Kerch Bridge linking Russia to the occupied Crimea peninsula, a Russia-appointed local official said Friday.",
       "image": "https://www.cp24.com/resizer/v2/3SWGJXTOX6BXFEVVXLCDSDXLQ4.jpg?auth=2726b47da1aec07f111f62d382b1250ad39fd8bfe5eb5b241f070ff49715fe6b&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "6:42 AM",
-      "title": "Investing.com — Mangione due for sentencing in health insurance CEO killing case",
-      "url": "https://www.investing.com/news/stock-market-news/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case-5094741",
-      "ts": 1797594140000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH119_L.jpg"
-    },
-    {
-      "time": "6:40 AM",
-      "title": "Investing.com — Tech stocks dip as Micron outlook underwhelms, denting AI trade enthusiasm",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
-      "ts": 1797594021000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXMPEM4J18N_1200_L.jpg"
-    },
-    {
-      "time": "6:40 AM",
-      "title": "MarketWatch — AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
-      "url": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
-      "ts": 1797594000000,
-      "region": "us",
-      "snippet": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing.",
-      "image": "https://images.mktw.net/im-61603256"
     }
   ]
 }
