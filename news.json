@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 18, 2026, 7:53 AM ET",
+  "generated_at": "Dec 18, 2026, 7:56 AM ET",
   "date_key": "2026-12-18",
-  "updated_ts": 1797598390028,
+  "updated_ts": 1797598589410,
   "articles": [
     {
       "title": "‘It was an error’: PM Carney says Telesat CEO ethics breach was his ‘mistake’",
@@ -453,6 +453,18 @@
       "ts": 1797556112000
     },
     {
+      "title": "Dollar Turns Higher as Markets Bet on Further U.S. Rate Rises",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
+      "snippet": "The dollar resumed rising as the prospect of back-to-back U.S. interest rate hikes continued to provide support.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 18, 7:53 AM",
+      "region": "us",
+      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
+      "ts": 1797598380000
+    },
+    {
       "title": "Consumers Hunt Bargains Before Christmas",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/videos/2026-12-18/consumers-hunt-bargains-before-christmas-video",
@@ -463,17 +475,6 @@
       "region": "us",
       "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
       "ts": 1797596969000
-    },
-    {
-      "title": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
-      "snippet": "Mary Ann Bartels explains why the rally hasn’t changed her mind and why she’s worried about more Fed rate hikes. Plus, why Nike is asking investors for more time — and what a historic migration shift could mean for…",
-      "image": "https://images.mktw.net/im-48625886",
-      "time": "Dec 18, 7:13 AM",
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1797595980000
     }
   ],
   "outlets": [
@@ -495,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -584,13 +585,49 @@
   ],
   "ticker": [
     {
+      "time": "7:55 AM",
+      "title": "CNBC — Darden Restaurants’ sales rise 6% as Olive Garden bounces back",
+      "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+      "ts": 1797598510000,
+      "region": "us",
+      "snippet": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
+      "image": "https://image.cnbcfm.com/api/v1/image/107213156-1679494101937-gettyimages-1245629131-DARDEN_EARNS.jpeg?v=1797536424&w=1920&h=1080"
+    },
+    {
+      "time": "7:53 AM",
+      "title": "CP24 — Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there",
+      "url": "https://www.cp24.com/news/world/2026/12/18/peak-darkness-arrives-with-the-winter-solstice-on-monday-but-it-only-gets-brighter-from-there/",
+      "ts": 1797598412000,
+      "region": "ca",
+      "snippet": "There’s still plenty of cold in store for the coming winter, but at least it will start getting brighter soon.",
+      "image": "https://www.cp24.com/resizer/v2/R2MFU6D45VIUZW7MWVQLKUIAYE.jpg?auth=b914b7f574a231c2b97f6c52287c2a084d0c2dda25c2820cdb50f1dc9ae34498&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "7:50 AM",
+      "title": "CP24 — BlackBerry reports US$19M third-quarter profit, up from US$13.7M last year",
+      "url": "https://www.cp24.com/news/money/2026/12/18/blackberry-reports-us19m-third-quarter-profit-up-from-us137m-last-year/",
+      "ts": 1797598222000,
+      "region": "ca",
+      "snippet": "BlackBerry Ltd. reported a third-quarter profit of US$19 million, up from a profit of US$13.7 million a year earlier.",
+      "image": "https://www.cp24.com/resizer/v2/637MRMIXMQS3OKJHPBZFK6MTRU.jpg?auth=b3cd7be1511bb96a76d96a72d4a494d01bf6a10878c11cea216c452e354319be&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "7:49 AM",
+      "title": "CP24 — 3 in hospital following 2-vehicle crash in Scarborough",
+      "url": "https://www.cp24.com/local/toronto/2026/12/18/3-in-hospital-following-two-vehicle-crash-in-scarborough/",
+      "ts": 1797598181000,
+      "region": "ca",
+      "snippet": "Three people are in the hospital following a collision in Scarborough on Thursday night.",
+      "image": "https://www.cp24.com/resizer/v2/N7SIDK2LFFCU5J37LIOSUCFSLY.png?auth=c15719b1dade67d3ce155b90a52c40aa3a9f4e6860d0900e77183728f614c720&smart=true&width=1361&height=674"
+    },
+    {
       "time": "7:48 AM",
-      "title": "BNN Bloomberg — Major U.S. retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
-      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/18/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice/",
+      "title": "CP24 — Major U.S. retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+      "url": "https://www.cp24.com/news/world/2026/12/18/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice/",
       "ts": 1797598114000,
       "region": "us",
       "snippet": "Some AI-powered talking toys have landed on the naughty lists of major U.S. retailers this holiday season for veering into sexually explicit topics, offering dangerous suggestions and potentially harming children’s…",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/OQWVJPFTSHLARK2G7ZPOLJFUZI.jpg?auth=33b5591154efef3a93d01a48b2ea52bd0767f5ebd0a384f4640f466a0e43257a&smart=true&width=1400&height=1065"
+      "image": "https://www.cp24.com/resizer/v2/OQWVJPFTSHLARK2G7ZPOLJFUZI.jpg?auth=33b5591154efef3a93d01a48b2ea52bd0767f5ebd0a384f4640f466a0e43257a&smart=true&width=1400&height=1065"
     },
     {
       "time": "7:46 AM",
@@ -654,42 +691,6 @@
       "region": "us",
       "snippet": "A quote about Taiwan’s president that China’s Foreign Ministry attributed to U.S. President Donald Trump during a meeting with Xi Jinping is inaccurate, the U.S. State Department said on Friday, adding that U.S.…",
       "image": "https://www.cp24.com/resizer/v2/L5ZYP2FOOVEVTJU63OXETIAOSU.jpg?auth=74e4c09897c7d6345335e6ccb80a34bbc3bda018eb693f7d9d93c4659a56576d&smart=true&width=2836&height=1891"
-    },
-    {
-      "time": "7:22 AM",
-      "title": "CP24 — Global benchmarks mostly rise after an AI stock rally sent Wall Street higher",
-      "url": "https://www.cp24.com/news/money/2026/12/18/global-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
-      "ts": 1797596541000,
-      "region": "us",
-      "snippet": "Global shares were mostly higher Friday following a sharp rally on Wall Street as prices for stock in Nvidia and other companies tied to the artificial intelligence boom surged.",
-      "image": "https://www.cp24.com/resizer/v2/HN3ZYLAANAECTQ2LB4XG4GQNME.jpg?auth=00330b3d584a1de5c5231413e21c52488844230f224a1908555f4e0f32a55c80&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "7:21 AM",
-      "title": "Investing.com — UBS cuts global equity target but sees more gains: what investors need to know",
-      "url": "https://www.investing.com/news/stock-market-news/ubs-cuts-global-equity-target-but-sees-more-gains-what-investors-need-to-know-5094915",
-      "ts": 1797596505000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/moved_LYNXNPEM9T1B5_L.jpg"
-    },
-    {
-      "time": "7:20 AM",
-      "title": "Globe and Mail — Alberta’s libraries work to comply with Jan. 1 deadline to restrict access to books deemed sexually explicit",
-      "url": "https://www.theglobeandmail.com/canada/alberta/article-alberta-libraries-new-rules-restrict-sexually-explicit-content/",
-      "ts": 1797596457000,
-      "region": "ca",
-      "snippet": "Municipal Affairs Minister Dan Williams has said the goal is to prevent children 15 and under from encountering graphic sexual depictions while browsing library shelves",
-      "image": "https://www.theglobeandmail.com/resizer/v2/5J4GCF5ZW5A3RBV37ESSNNFDVU.jpg?auth=c5a519b217076b7bff7ebf31bac4e0946d4460a39d9055e24d136c1abe80c308&smart=true&width=5000&height=3332"
-    },
-    {
-      "time": "7:18 AM",
-      "title": "Bloomberg — Big Short in US Gas Runs Risk of Winter Surprise",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/big-short-in-us-gas-runs-risk-of-winter-surprise",
-      "ts": 1797596339000,
-      "region": "us",
-      "snippet": "Bearish bets may currently look like a smart call, but traders can’t afford to be complacent.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
