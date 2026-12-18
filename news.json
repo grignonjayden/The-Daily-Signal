@@ -1,19 +1,8 @@
 {
-  "generated_at": "Dec 18, 2026, 4:22 AM ET",
+  "generated_at": "Dec 18, 2026, 4:25 AM ET",
   "date_key": "2026-12-18",
-  "updated_ts": 1797585740123,
+  "updated_ts": 1797585941914,
   "articles": [
-    {
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "snippet": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-      "time": "Dec 17, 6:22 PM",
-      "coverage": 7,
-      "region": "us",
-      "ts": 1797549753000
-    },
     {
       "title": "‘It was an error’: PM Carney says Telesat CEO ethics breach was his ‘mistake’",
       "source": "CTV News",
@@ -24,6 +13,17 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1797564969000
+    },
+    {
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "snippet": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+      "time": "Dec 17, 6:22 PM",
+      "coverage": 6,
+      "region": "us",
+      "ts": 1797549753000
     },
     {
       "title": "WestJet says it will cut 4.5% of its flights in early 2027",
@@ -326,7 +326,7 @@
       "snippet": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
       "time": "Dec 17, 6:22 PM",
-      "coverage": 7,
+      "coverage": 6,
       "region": "us",
       "ts": 1797549753000
     },
@@ -431,6 +431,18 @@
       "ts": 1797555060000
     },
     {
+      "title": "Dollar Unlikely to See Significant Correction",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
+      "snippet": "The DXY trades steady at 106.082 and ING said the dollar could correct modestly lower into the year end.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 18, 4:19 AM",
+      "region": "us",
+      "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
+      "ts": 1797585540000
+    },
+    {
       "title": "Yen Stuck as Ueda Fails to Out-Hawk Fed: Analysis",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/videos/2026-12-18/yen-stuck-as-ueda-fails-to-out-hawk-fed-3-minutes-mliv-video",
@@ -464,18 +476,6 @@
       "region": "us",
       "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
       "ts": 1797584400000
-    },
-    {
-      "title": "Eurozone Bond Yields Little Changed as Quiet Sessions Loom",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24?mod=rss_markets_main",
-      "snippet": "Eurozone government bonds yields were little changed in the wake of the European Central Bank’s quarter-point interest-rate hike Thursday.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 18, 3:41 AM",
-      "region": "world",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1797583260000
     }
   ],
   "outlets": [
@@ -496,7 +496,6 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Federal Reserve: HTTP 404 · https://www.federalreserve.gov/feeds/press_all.xml",
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
@@ -506,6 +505,26 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics"
   ],
   "official": [
+    {
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "snippet": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 17, 3:30 PM",
+      "ts": 1797539400000
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "snippet": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 17, 11:00 AM",
+      "ts": 1797523200000
+    },
     {
       "title": "Canada's international transactions in securities, October 2026",
       "source": "Statistics Canada",
@@ -566,6 +585,25 @@
     }
   ],
   "ticker": [
+    {
+      "time": "4:24 AM",
+      "title": "Bloomberg — Abu Dhabi Bets on Guggenheim to Boost Global Standing (Video)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/abu-dhabi-bets-on-guggenheim-to-boost-global-standing-video",
+      "ts": 1797585864000,
+      "region": "us",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "4:16 AM",
+      "title": "WSJ Markets — Gold on Track for Weekly Loss on Fed Rate-Hike Outlook",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
+      "ts": 1797585360000,
+      "region": "us",
+      "snippet": "Gold prices were headed for a weekly loss as growing expectations of further interest-rate hikes by the Federal Reserve weighed on the near-term outlook.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
     {
       "time": "4:14 AM",
       "title": "Investing.com — Why is Nike stock sliding today?",
@@ -652,25 +690,6 @@
       "region": "ca",
       "snippet": "EDMONTON - At the public library in Medicine Hat, Alta., Ken Feser and his team have spent many hours — not to mention thousands of dollars — to reach decisions they don’t want to make.",
       "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/89/1899f5eb-e932-5f7b-91ce-bccc24a85432/6b24f74129a8b.image.jpg?resize=300%2C200"
-    },
-    {
-      "time": "4:00 AM",
-      "title": "Toronto Star — Supreme Court of Canada set to rule on traffic stops and racial profiling",
-      "url": "https://www.thestar.com/news/canada/supreme-court-of-canada-set-to-rule-on-traffic-stops-and-racial-profiling/article_231c7bfc-e27e-57df-8c0c-b163e75b2e31.html",
-      "ts": 1797584406000,
-      "region": "ca",
-      "snippet": "MONTREAL - The Supreme Court of Canada is expected to rule this morning on a racial profiling lawsuit that could impact police powers across Canada.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/83/a83ff8a4-ce2c-5590-81a5-f4e1c7be8eb1/6b24f7401b270.image.jpg?resize=300%2C215"
-    },
-    {
-      "time": "3:51 AM",
-      "title": "Bloomberg — Strategists See European Stocks Gaining 10% in 2027",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-18/strategists-see-european-stocks-gaining-10-in-2027-video",
-      "ts": 1797583863000,
-      "region": "world",
-      "snippet": "European stocks will extend their winning streak to a record fifth year, handing investors gains of more than 10% in 2027, according to a Bloomberg survey of strategists. Bloomberg's Michael Msika explains. (Source:…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
