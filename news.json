@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 18, 2026, 8:23 AM ET",
+  "generated_at": "Dec 18, 2026, 8:27 AM ET",
   "date_key": "2026-12-18",
-  "updated_ts": 1797600208124,
+  "updated_ts": 1797600426604,
   "articles": [
     {
       "title": "Luigi Mangione faces federal sentencing in killing of UnitedHealthcare CEO",
@@ -434,17 +434,6 @@
       "ts": 1797522579000
     },
     {
-      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-      "snippet": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1828/live/998135f0-fa6c-11f1-b3c1-5b52aed17e3c.jpg",
-      "time": "Dec 17, 8:30 PM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1797557409000
-    },
-    {
       "title": "AP source: 2 LaGuardia controllers were suspended, not fired, for leaving early before crash",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/17/ap-source-2-laguardia-controllers-were-suspended-not-fired-for-leaving-early-before-crash/",
@@ -476,6 +465,17 @@
       "region": "us",
       "affects": "Canada’s auto plants are built into U.S. supply chains.",
       "ts": 1797597939000
+    },
+    {
+      "title": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
+      "snippet": "Mary Ann Bartels explains why the rally hasn’t changed her mind and why she’s worried about more Fed rate hikes. Plus, why Nike is asking investors for more time — and what a historic migration shift could mean for…",
+      "image": "https://images.mktw.net/im-48625886",
+      "time": "Dec 18, 7:13 AM",
+      "region": "us",
+      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
+      "ts": 1797595980000
     }
   ],
   "outlets": [
@@ -586,6 +586,15 @@
   ],
   "ticker": [
     {
+      "time": "8:24 AM",
+      "title": "CNBC — What’s next for Nvidia after Lutnick’s grilling in Congress",
+      "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+      "ts": 1797600272000,
+      "region": "us",
+      "snippet": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108573413-1797525214387-gettyimages-2310378862-ah702252_jecsmfu4.jpeg?v=1797525262&w=1920&h=1080"
+    },
+    {
       "time": "8:17 AM",
       "title": "CNBC — Stocks making the biggest moves premarket: Nike, Micron, Progress Software & more",
       "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
@@ -684,15 +693,6 @@
       "snippet": "Jane Foley, head of FX strategy at Rabobank, discusses the Bank of Japan raising interest rates to the highest level in nearly three decades. She also comments on the outlook for Federal Reserve policy and says the…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "8:02 AM",
-      "title": "CP24 — South Bow to acquire 50% interest in Alberta pipeline from PetroChina",
-      "url": "https://www.cp24.com/news/money/2026/12/18/south-bow-to-acquire-50-interest-in-alberta-pipeline-from-petrochina/",
-      "ts": 1797598952000,
-      "region": "ca",
-      "snippet": "South Bow Corp. has reached a deal to buy out its partner PetroChina’s 50 per cent stake in the Grand Rapids Pipeline System for $920 million.",
-      "image": "https://www.cp24.com/resizer/v2/FYR5YUUN7VTNHUKXDCZLNEZFE4.jpg?auth=0929c05acc7cbdc249c3a848d155ff4c74f643327c74a8291a4e07fbaf8d82ea&smart=true&width=1400&height=878"
     }
   ]
 }
