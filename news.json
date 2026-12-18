@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 18, 2026, 9:56 AM ET",
+  "generated_at": "Dec 18, 2026, 9:59 AM ET",
   "date_key": "2026-12-18",
-  "updated_ts": 1797605770378,
+  "updated_ts": 1797605987576,
   "articles": [
     {
       "title": "Supreme Court denounces racial profiling in landmark Quebec case on random police stops",
@@ -401,7 +401,7 @@
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
       "snippet": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "image": "https://image.cnbcfm.com/api/v1/image/107422142-17170941172024-05-30t175507z_363909660_rc2518agkssh_rtrmadp_0_usa-fed-williams.jpeg?v=1717094146&w=1920&h=1080",
+      "image": "https://image.cnbcfm.com/api/v1/image/108287977-1775572555121-gettyimages-2269656389-WILLIAMS_INTERVIEW.jpeg?v=1797373218&w=1920&h=1080",
       "time": "Dec 18, 9:48 AM",
       "coverage": 2,
       "region": "us",
@@ -482,9 +482,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
+    "National Post: HTTP 403 · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -590,6 +590,25 @@
       "image": "https://www.ctvnews.ca/resizer/v2/4VYIZOOVURDH3IIHHSKFB4QKA4.png?auth=fd2b8c3fbe5750a4657566ecfcb0e2fe15bcbfc0b246da3bb6d428b24502b51d&smart=true&width=1920&height=1080"
     },
     {
+      "time": "9:56 AM",
+      "title": "WSJ Markets — Euro’s Direction to Remain Driven by Dollar",
+      "url": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
+      "ts": 1797605760000,
+      "region": "us",
+      "snippet": "The euro fell against the dollar. The euro-dollar exchange rate looked set to remain driven by the dollar’s performance in coming weeks, Commerzbank’s Volkmar Baur wrote.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "9:55 AM",
+      "title": "CityNews — Oshawa man charged after allegedly following, harassing young females: police",
+      "url": "https://toronto.citynews.ca/2026/12/18/oshawa-man-charged-harassment-females-police/",
+      "ts": 1797605733000,
+      "region": "ca",
+      "snippet": "A 34-year-old Oshawa man is facing criminal harassment charges after allegedly following young females and asking them to get into his vehicle, police said. Durham Regional Police officers began investigating in…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/18/collage-14.png"
+    },
+    {
       "time": "9:54 AM",
       "title": "CNBC — Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
       "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
@@ -656,23 +675,6 @@
       "region": "us",
       "snippet": "The euphoria that swept Wall Street a day before has faded, and U.S. stocks are drifting in mixed trading. The S&P 500 edged up by 0.1 per cent.",
       "image": "https://www.cp24.com/resizer/v2/JML77DP7FVRO32R254VDDATLYE.jpg?auth=74234ed928f520103bbc8ff76a6ab97780a7cf493c48521760334a493a141a3d&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "9:44 AM",
-      "title": "Investing.com — Ondas stock rises after subsidiary wins $500M Army drone contract",
-      "url": "https://www.investing.com/news/stock-market-news/ondas-stock-rises-after-subsidiary-wins-500m-army-drone-contract-93CH-5095225",
-      "ts": 1797605055000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXNPEC180BO_M.jpg"
-    },
-    {
-      "time": "9:43 AM",
-      "title": "BBC — US man who faced nine execution dates told by judge he can walk free from court",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-      "ts": 1797605034000,
-      "region": "world",
-      "snippet": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d31a/live/3a0677b0-f38f-11ef-9e61-71ee71f26eb1.jpg"
     }
   ]
 }
