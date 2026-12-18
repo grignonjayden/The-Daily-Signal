@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 18, 2026, 12:19 PM ET",
+  "generated_at": "Dec 18, 2026, 12:22 PM ET",
   "date_key": "2026-12-18",
-  "updated_ts": 1797614374252,
+  "updated_ts": 1797614574816,
   "articles": [
     {
       "title": "Quebec Premier suspends AI minister amid allegations that she embellished credentials",
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -603,6 +603,25 @@
       "image": "https://www.cp24.com/resizer/v2/WM25FQPUNRDWBPHHKZO5Z2XQP4.JPG?auth=199563aea4325a6b089de94a2a30586f311344247c19f8d1122701223af080e2&smart=true&width=1024&height=576"
     },
     {
+      "time": "12:19 PM",
+      "title": "CNBC — Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
+      "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1797614370000,
+      "region": "us",
+      "snippet": "Follow along as CNBC highlights the biggest moves of the day.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108205600-1759233263340-gettyimages-1249699251-AFP_33C88Q6.jpeg?v=1759233307&w=1920&h=1080"
+    },
+    {
+      "time": "12:18 PM",
+      "title": "Bloomberg — How Burnham Should Handle Donald Trump",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/how-burnham-should-handle-donald-trump-video",
+      "ts": 1797614326000,
+      "region": "us",
+      "snippet": "Andy Burnham “got lucky” with his first big meeting with Donald Trump — but the UK leader’s diplomatic balancing act is just beginning, Alastair Campbell tells Mishal Husain. (Source: Bloomberg)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "12:16 PM",
       "title": "CP24 — Luigi Mangione to be sentenced in killing of UnitedHealthcare CEO. Live updates here.",
       "url": "https://www.cp24.com/news/world/2026/12/18/luigi-mangione-to-be-sentenced-in-killing-of-unitedhealthcare-ceo-live-updates-here/",
@@ -672,24 +691,6 @@
       "snippet": "Forget brisket and Tex-Mex. In modern Dallas, tandoor-charred chicken tikka is the dish that best captures the city’s rapid transformation. Joe Lovinger explains the rise of “Dallaspuram.” (Source: Bloomberg)",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "12:11 PM",
-      "title": "CNBC — The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "ts": 1797613862000,
-      "region": "us",
-      "snippet": "The central bank's famous \"dot plot\" faces an uncertain future.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108569109-1796996512306-gettyimages-2308613868-AA_10122026_3081426.jpeg?v=1796996541&w=1920&h=1080"
-    },
-    {
-      "time": "12:10 PM",
-      "title": "CP24 — Canada to commit $250 billion in India investments under trade deal, minister says",
-      "url": "https://www.cp24.com/news/money/2026/12/18/canada-to-commit-250-billion-in-india-investments-under-trade-deal-minister-says/",
-      "ts": 1797613828000,
-      "region": "ca",
-      "snippet": "Canada has agreed to $250 billion in foreign direct investments in India over 15 years, as part of the trade deal between the two countries, India’s trade minister Piyush Goyal said on Friday.",
-      "image": "https://www.cp24.com/resizer/v2/JAI3ELIARBFABK7N4MKTJEJ43M.JPG?auth=77ffb05a0970eb97077140556acfb9a6a54e20a0f2043686d7e575b4b1ed7ffb&smart=true&width=7648&height=5383"
     }
   ]
 }
