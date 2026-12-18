@@ -1,20 +1,8 @@
 {
-  "generated_at": "Dec 18, 2026, 3:27 PM ET",
+  "generated_at": "Dec 18, 2026, 4:01 PM ET",
   "date_key": "2026-12-18",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
-    {
-      "title": "Carney’s ‘Buy Canadian’ policy impacts less than 1% of federal contracts",
-      "url": "https://www.cp24.com/news/canada/2026/12/18/carneys-buy-canadian-policy-impacts-less-than-1-of-federal-contracts/",
-      "image": "https://www.cp24.com/resizer/v2/SXXDFCWBZFHU7BVFVDXIGG4LL4.jpg?auth=cda04370296ec5ac4f89a1cfa0477d079a3414d576e310dbbc7cf3b54a5d12b8&smart=true&width=1920&height=1080",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 18",
-      "date": "2026-12-18T19:59:52.000Z",
-      "group": "sector"
-    },
     {
       "title": "Indigenous Bar Association warns Bill C-39 could end up delaying major projects",
       "url": "https://www.cp24.com/news/canada/2026/12/18/indigenous-bar-association-warns-bill-c-39-could-end-up-delaying-major-projects/",
@@ -24,7 +12,19 @@
       "analysis": false,
       "sector": "Infrastructure",
       "time": "Dec 18",
-      "date": "2026-12-18T17:39:34.000Z",
+      "date": "2026-12-18T20:46:16.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Steel company used in ‘Buy Canadian’ photo-op feels betrayed after losing bid to Chinese importer",
+      "url": "https://www.cp24.com/news/canada/2026/12/18/carneys-buy-canadian-policy-impacts-less-than-1-of-federal-contracts/",
+      "image": "https://www.cp24.com/resizer/v2/SXXDFCWBZFHU7BVFVDXIGG4LL4.jpg?auth=cda04370296ec5ac4f89a1cfa0477d079a3414d576e310dbbc7cf3b54a5d12b8&smart=true&width=1920&height=1080",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Trade",
+      "time": "Dec 18",
+      "date": "2026-12-18T20:45:26.000Z",
       "group": "sector"
     },
     {
@@ -156,7 +156,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 18",
-      "date": "2026-12-18T20:27:24.732Z",
+      "date": "2026-12-18T21:01:23.229Z",
       "group": "policy"
     },
     {
@@ -249,13 +249,13 @@
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
+      "source": "Finance Canada",
+      "fetched": 20,
       "kept": 3
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
+      "source": "CBC News",
+      "fetched": 40,
       "kept": 3
     },
     {
@@ -274,13 +274,13 @@
       "kept": 2
     },
     {
-      "source": "C.D. Howe Institute",
-      "fetched": 24,
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     },
     {
-      "source": "CP24",
-      "fetched": 200,
+      "source": "C.D. Howe Institute",
+      "fetched": 24,
       "kept": 2
     }
   ]
