@@ -1,8 +1,32 @@
 {
-  "generated_at": "Dec 18, 2026, 5:33 AM ET",
+  "generated_at": "Dec 18, 2026, 6:07 AM ET",
   "date_key": "2026-12-18",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Banks Can Handle a Private Credit Shock. Business Lending Not so Much",
+      "url": "https://cdhowe.org/publication/banks-can-handle-a-private-credit-shock-business-lending-not-so-much/",
+      "image": "https://cdhowe.org/wp-content/uploads/2026/12/iStock-531536510.jpg",
+      "source": "C.D. Howe Institute",
+      "badge": "CDH",
+      "analysis": true,
+      "sector": "General",
+      "time": "Dec 18",
+      "date": "2026-12-18T11:00:37.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Union calls for federal funding to prevent injuries among corrections officers",
+      "url": "https://www.cp24.com/news/canada/2026/12/18/union-calls-for-federal-funding-to-prevent-injuries-among-corrections-officers/",
+      "image": "https://www.cp24.com/resizer/v2/VJPOZTMPAJSE3GWRUDBAIV3DBY.jpg?auth=0c72ccac2c251304b09eafa6e44483d4a5f59e68f5c3f18bf504fec26a344310&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Budget",
+      "time": "Dec 18",
+      "date": "2026-12-18T10:42:13.000Z",
+      "group": "sector"
+    },
     {
       "title": "‘It was an error’: PM Carney says Telesat CEO ethics breach was his ‘mistake’",
       "url": "https://www.cp24.com/news/canada/2026/12/17/pm-carney-says-telesat-ethics-breach-was-his-mistake/",
@@ -13,18 +37,6 @@
       "sector": "General",
       "time": "Dec 17",
       "date": "2026-12-18T03:36:09.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Porter deal with pilots lets passengers breathe sigh of relief amid travel rush",
-      "url": "https://www.cp24.com/news/canada/2026/12/17/porter-deal-with-pilots-lets-passengers-breathe-sigh-of-relief-amid-travel-rush/",
-      "image": "https://www.cp24.com/resizer/v2/PUHGNA3HFGZBTCYK5RUUN4TBIU.jpg?auth=4cf82bcb6e3ae2ae0e23ccfbca40cd63783cba23c59268aead3c8e175113b0c9&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 17",
-      "date": "2026-12-18T01:22:10.000Z",
       "group": "sector"
     },
     {
@@ -121,18 +133,6 @@
       "sector": "General",
       "time": "Dec 15",
       "date": "2026-12-15T17:38:53.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Le Secteur Agroalimentaire Canadien Doit Voir Plus Grand et Agir Plus Vite",
-      "url": "https://cdhowe.org/publication/le-secteur-agroalimentaire-canadien-doit-voir-plus-grand-et-agir-plus-vite/",
-      "image": "https://cdhowe.org/wp-content/uploads/2026/12/Single-Image-Template-88-1-2.png",
-      "source": "C.D. Howe Institute",
-      "badge": "CDH",
-      "analysis": true,
-      "sector": "Defence",
-      "time": "Dec 15",
-      "date": "2026-12-15T11:00:41.000Z",
       "group": "sector"
     },
     {
@@ -256,11 +256,6 @@
   ],
   "feed_status": [
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
       "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
@@ -269,6 +264,11 @@
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
+    },
+    {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 4
     },
     {
       "source": "CDEV",
@@ -286,13 +286,13 @@
       "kept": 3
     },
     {
-      "source": "CP24",
-      "fetched": 200,
+      "source": "C.D. Howe Institute",
+      "fetched": 24,
       "kept": 2
     },
     {
-      "source": "C.D. Howe Institute",
-      "fetched": 24,
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     }
   ]
