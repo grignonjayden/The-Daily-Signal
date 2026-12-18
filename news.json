@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 18, 2026, 12:47 AM ET",
+  "generated_at": "Dec 18, 2026, 12:51 AM ET",
   "date_key": "2026-12-18",
-  "updated_ts": 1797572872531,
+  "updated_ts": 1797573073132,
   "articles": [
     {
       "title": "Epstein files bill becomes law after U.S. Congress overrides Trump’s veto",
@@ -71,17 +71,6 @@
       "ts": 1797525978000
     },
     {
-      "title": "N.L. premier promises vote on final Quebec energy agreements",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/canada/2026/12/17/nl-premier-promises-vote-on-final-quebec-energy-agreements/",
-      "snippet": "The Newfoundland and Labrador government is forging ahead with its draft Churchill Falls energy deal with Quebec, despite a surprise critique earlier this month calling for changes.",
-      "image": "https://www.cp24.com/resizer/v2/QJJBQMJC36RWIMLT52UR7LHTPE.jpg?auth=13f586c51bb7bd812105d910d6d6cf0b0cecf2e3599e545a4071492974f46722&smart=true&width=1400&height=880",
-      "time": "Dec 17, 10:56 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797566196000
-    },
-    {
       "title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: Reuters",
       "source": "BNN Bloomberg",
       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/nvidia-ceo-jensen-huang-acknowledged-more-affairs-with-foreigners-reuters/",
@@ -124,6 +113,17 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1797536337000
+    },
+    {
+      "title": "N.L. premier promises vote on final Quebec energy agreements",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/canada/2026/12/17/nl-premier-promises-vote-on-final-quebec-energy-agreements/",
+      "snippet": "The Newfoundland and Labrador government is forging ahead with its draft Churchill Falls energy deal with Quebec, despite a surprise critique earlier this month calling for changes.",
+      "image": "https://www.cp24.com/resizer/v2/QJJBQMJC36RWIMLT52UR7LHTPE.jpg?auth=13f586c51bb7bd812105d910d6d6cf0b0cecf2e3599e545a4071492974f46722&smart=true&width=1400&height=880",
+      "time": "Dec 17, 10:56 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797566196000
     },
     {
       "title": "Ex-RBC employee who viewed Carney’s personal data sentenced to six months in jail",
@@ -206,17 +206,6 @@
       "ts": 1797525978000
     },
     {
-      "title": "N.L. premier promises vote on final Quebec energy agreements",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/canada/2026/12/17/nl-premier-promises-vote-on-final-quebec-energy-agreements/",
-      "snippet": "The Newfoundland and Labrador government is forging ahead with its draft Churchill Falls energy deal with Quebec, despite a surprise critique earlier this month calling for changes.",
-      "image": "https://www.cp24.com/resizer/v2/QJJBQMJC36RWIMLT52UR7LHTPE.jpg?auth=13f586c51bb7bd812105d910d6d6cf0b0cecf2e3599e545a4071492974f46722&smart=true&width=1400&height=880",
-      "time": "Dec 17, 10:56 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797566196000
-    },
-    {
       "title": "Activist to premier: Some facts on B.C.'s David Eby, who is leaving elected politics",
       "source": "Toronto Star",
       "url": "https://www.thestar.com/news/canada/british-columbia/activist-to-premier-some-facts-on-b-c-s-david-eby-who-is-leaving-elected-politics/article_003bc6c3-7980-5b52-9f53-2f5d88622158.html",
@@ -248,6 +237,17 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1797536337000
+    },
+    {
+      "title": "N.L. premier promises vote on final Quebec energy agreements",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/canada/2026/12/17/nl-premier-promises-vote-on-final-quebec-energy-agreements/",
+      "snippet": "The Newfoundland and Labrador government is forging ahead with its draft Churchill Falls energy deal with Quebec, despite a surprise critique earlier this month calling for changes.",
+      "image": "https://www.cp24.com/resizer/v2/QJJBQMJC36RWIMLT52UR7LHTPE.jpg?auth=13f586c51bb7bd812105d910d6d6cf0b0cecf2e3599e545a4071492974f46722&smart=true&width=1400&height=880",
+      "time": "Dec 17, 10:56 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797566196000
     },
     {
       "title": "Congress passes bill that could bar Chinese EVs entering U.S. from Canada",
@@ -497,8 +497,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -585,6 +586,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "12:58 AM",
+      "title": "CP24 — Cost of gas, diesel in the GTA could jump by 8 or even 9 cents a litre by Saturday, analyst says",
+      "url": "https://www.cp24.com/local/toronto/2026/12/17/cost-of-gas-diesel-in-the-gta-could-jump-by-8-or-even-9-cents-a-litre-by-saturday-analyst-says/",
+      "ts": 1797573489000,
+      "region": "ca",
+      "snippet": "A fuel prices analyst says people in the Greater Toronto Area are “not out of the woods yet” as the cost of gas and diesel in the region could see an eight-or even nine-cent jump by Saturday.",
+      "image": "https://www.cp24.com/resizer/v2/PJDYX6WCFRD4ZPK2SFDETB46FM.JPG?auth=59f45a368ee53ccc5397f9b30379c123827ac2d539a13bc3e7c394f36f2bb656&smart=true&width=4356&height=2904"
+    },
     {
       "time": "12:53 AM",
       "title": "CP24 — ‘Lake Ontario’ named 2026 Canadian word of the year",
@@ -679,16 +689,6 @@
       "region": "ca",
       "snippet": "There will be a number of service adjustments on the TTC this weekend, notably a Line 2 closure for “essential maintenance and infrastructure work.”",
       "image": "https://www.cp24.com/resizer/v2/MHHRUITGMJGVDGOS4LUOAWVLFA.JPG?auth=62940c49ad3de6de0cae10ee4bf7bbeea46dbe3e66bcb931e559e4f734874fe2&smart=true&width=4893&height=2752"
-    },
-    {
-      "time": "12:15 AM",
-      "title": "Bloomberg — Czechs Fear JPMorgan Upgrade Would Backfire and Spur Bond Losses",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/czechs-fear-jpmorgan-upgrade-would-backfire-and-spur-bond-losses",
-      "ts": 1797570900000,
-      "region": "us",
-      "snippet": "Long viewed as one the world’s safest emerging markets for bonds, the Czech Republic is bracing for potential outflows if JPMorgan Chase & Co. decides to promote the country to developed market status.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
