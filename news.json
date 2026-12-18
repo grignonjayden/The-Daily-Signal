@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 18, 2026, 8:37 AM ET",
+  "generated_at": "Dec 18, 2026, 8:40 AM ET",
   "date_key": "2026-12-18",
-  "updated_ts": 1797601039776,
+  "updated_ts": 1797601241283,
   "articles": [
     {
       "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
@@ -129,6 +129,18 @@
       "ts": 1797584406000
     },
     {
+      "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?mod=rss_markets_main",
+      "snippet": "U.S. stock futures fell on Friday after Micron’s cautious outlook sparked broader concerns that the AI driven memory boom might be reaching a peak.",
+      "image": "https://images.wsj.net/im-67220527",
+      "time": "Dec 18, 8:15 AM",
+      "coverage": 3,
+      "region": "us",
+      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1797599700000
+    },
+    {
       "title": "Chorus Aviation agrees to acquire Air Tindi and other assets from Clairvest Group",
       "source": "BNN Bloomberg",
       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/18/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/",
@@ -149,17 +161,6 @@
       "coverage": 2,
       "region": "ca",
       "ts": 1797597710000
-    },
-    {
-      "title": "Porter pilots reach deal with airline, averting strike",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/porter-pilots-reach-deal-with-airline-averting-strike/",
-      "snippet": "The union representing Porter Airlines pilots says they have struck a deal with the carrier, averting a strike less than a day before the deadline at the height of the holiday travel period.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/T2FEF2HIFJFI3CNYOTOISTW7BU.JPG?auth=a7690b07e0ae0256c40a2bf41888fe604210a22bc3c8cbc67c9a628442ec3100&smart=true&width=6000&height=4000",
-      "time": "Dec 17, 3:42 AM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1797496920000
     }
   ],
   "articles_ca": [
@@ -374,7 +375,7 @@
       "snippet": "U.S. stock futures fell on Friday after Micron’s cautious outlook sparked broader concerns that the AI driven memory boom might be reaching a peak.",
       "image": "https://images.wsj.net/im-67220527",
       "time": "Dec 18, 8:15 AM",
-      "coverage": 2,
+      "coverage": 3,
       "region": "us",
       "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "ts": 1797599700000
@@ -498,8 +499,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: The operation was aborted due to timeout · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -587,13 +588,31 @@
   ],
   "ticker": [
     {
+      "time": "8:35 AM",
+      "title": "CP24 — Fort Lauderdale high school choir turns flight delay into JetBlue performance seen by 12 million people",
+      "url": "https://www.cp24.com/news/world/2026/12/18/a-fort-lauderdale-high-school-choir-is-spreading-christmas-cheer-to-millions-of-people-after-turning-a-flight-delay-into-an-impromptu-performance-aboard-a-jetblue-airplane/",
+      "ts": 1797600944000,
+      "region": "ca",
+      "snippet": "A Fort Lauderdale high school choir is spreading Christmas cheer to millions of people after turning a flight delay into an impromptu performance aboard a JetBlue airplane.",
+      "image": "https://www.cp24.com/resizer/v2/SXXPSUBAJBG5THFS5MK242N4B4.JPG?auth=f9830fa773b0fe8ee47367cc09d691016317508c4c0d7a62d9b22fb257021c47&smart=true&width=1024&height=576"
+    },
+    {
+      "time": "8:33 AM",
+      "title": "CP24 — A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
+      "url": "https://www.cp24.com/news/world/2026/12/18/a-quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-weather-agency-says/",
+      "ts": 1797600830000,
+      "region": "world",
+      "snippet": "A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, the meteorological agency said.",
+      "image": "https://www.cp24.com/resizer/v2/D5RETDLZTNDGFHXVXBAR3IR3KQ.jpg?auth=e9fd30fbd6c0caacfff1b9812a3e3124226472db95adac822c98dd7d4ff7c761&smart=true&width=3603&height=2309"
+    },
+    {
       "time": "8:30 AM",
-      "title": "BNN Bloomberg — U.S. futures mostly lower as AI-related stocks slip",
-      "url": "https://www.bnnbloomberg.ca/markets/2026/12/18/us-futures-mostly-lower-as-ai-related-stocks-slip/",
+      "title": "CP24 — U.S. futures mostly lower as AI-related stocks slip",
+      "url": "https://www.cp24.com/news/money/2026/12/18/us-futures-mostly-lower-as-ai-related-stocks-slip/",
       "ts": 1797600644000,
       "region": "us",
       "snippet": "U.S. futures are mostly lower as a lackluster revenue outlook from Micron Technology weighs on AI-related stocks.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/JML77DP7FVRO32R254VDDATLYE.jpg?auth=74234ed928f520103bbc8ff76a6ab97780a7cf493c48521760334a493a141a3d&smart=true&width=1400&height=933"
+      "image": "https://www.cp24.com/resizer/v2/JML77DP7FVRO32R254VDDATLYE.jpg?auth=74234ed928f520103bbc8ff76a6ab97780a7cf493c48521760334a493a141a3d&smart=true&width=1400&height=933"
     },
     {
       "time": "8:30 AM",
@@ -674,22 +693,6 @@
       "region": "us",
       "snippet": "Prosecutors have recommended a life sentence, and Mangione's lawyers have asked for no more than 25 years in prison.",
       "image": "https://image.cnbcfm.com/api/v1/image/108124291-1743523094454-108124291-17435230372025-04-01t154224z_1209086563_rc22zca5958d_rtrmadp_0_unitedhealth-ceo.jpg?v=1743523101&w=1920&h=1080"
-    },
-    {
-      "time": "8:20 AM",
-      "title": "Investing.com — Why is iShares Bitcoin Trust sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-ishares-bitcoin-trust-stock-sliding-today-93CH-5095007",
-      "ts": 1797600002000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/CryptoBitcoindigital_800x533_L_1641975060.jpg"
-    },
-    {
-      "time": "8:18 AM",
-      "title": "Investing.com — Qualcomm confirms job cuts amid smartphone chip slump",
-      "url": "https://www.investing.com/news/stock-market-news/qualcomm-confirms-it-is-cutting-jobs-5094386",
-      "ts": 1797599902000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH0JZ_L.jpg"
     }
   ]
 }
