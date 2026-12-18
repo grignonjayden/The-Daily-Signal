@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 18, 2026, 2:52 PM ET",
+  "generated_at": "Dec 18, 2026, 3:27 PM ET",
   "date_key": "2026-12-18",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Carney’s ‘Buy Canadian’ policy impacts less than 1% of federal contracts",
+      "url": "https://www.cp24.com/news/canada/2026/12/18/carneys-buy-canadian-policy-impacts-less-than-1-of-federal-contracts/",
+      "image": "https://www.cp24.com/resizer/v2/SXXDFCWBZFHU7BVFVDXIGG4LL4.jpg?auth=cda04370296ec5ac4f89a1cfa0477d079a3414d576e310dbbc7cf3b54a5d12b8&smart=true&width=1920&height=1080",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Trade",
+      "time": "Dec 18",
+      "date": "2026-12-18T19:59:52.000Z",
+      "group": "sector"
+    },
     {
       "title": "Indigenous Bar Association warns Bill C-39 could end up delaying major projects",
       "url": "https://www.cp24.com/news/canada/2026/12/18/indigenous-bar-association-warns-bill-c-39-could-end-up-delaying-major-projects/",
@@ -13,18 +25,6 @@
       "sector": "Infrastructure",
       "time": "Dec 18",
       "date": "2026-12-18T17:39:34.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Canadian firm wins ‘largest in history’ contract to supply aerial drones for military",
-      "url": "https://www.cp24.com/news/canada/2026/12/18/canadian-firm-to-supply-840-drones-in-largest-drone-purchase-in-caf-history-joly-says/",
-      "image": "https://www.cp24.com/resizer/v2/YZ5WRNJE35CB3LO6FZDFCZBIIM.jpg?auth=2a686e6b7efa92fff274299f0abf4410cece67bd56785fe1a47a768b44c67939&smart=true&width=2048&height=1366",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Defence",
-      "time": "Dec 18",
-      "date": "2026-12-18T17:11:25.000Z",
       "group": "sector"
     },
     {
@@ -156,7 +156,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 18",
-      "date": "2026-12-18T19:52:58.484Z",
+      "date": "2026-12-18T20:27:24.732Z",
       "group": "policy"
     },
     {
@@ -206,18 +206,6 @@
       "time": "Dec 15",
       "date": "2026-12-15T17:00:42.000Z",
       "group": "policy"
-    },
-    {
-      "title": "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say",
-      "url": "https://www.cbc.ca/news/business/cpi-inflation-november-9.7460429?cmp=rss",
-      "image": "https://i.cbc.ca/ais/f52f466e-c26f-43c9-9088-8b3573620b1f,1797256840911/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 14",
-      "date": "2026-12-14T13:36:22.000Z",
-      "group": "policy"
     }
   ],
   "sources": [
@@ -256,13 +244,13 @@
   ],
   "feed_status": [
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 4
-    },
-    {
       "source": "Bank of Canada",
       "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "CBC News",
+      "fetched": 40,
       "kept": 3
     },
     {
@@ -271,14 +259,14 @@
       "kept": 3
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 2
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 1
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 24,
+      "kept": 2
     },
     {
       "source": "ISED",
@@ -286,13 +274,13 @@
       "kept": 2
     },
     {
-      "source": "CP24",
-      "fetched": 200,
+      "source": "C.D. Howe Institute",
+      "fetched": 24,
       "kept": 2
     },
     {
-      "source": "C.D. Howe Institute",
-      "fetched": 24,
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     }
   ]
