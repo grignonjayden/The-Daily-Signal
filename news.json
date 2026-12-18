@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 18, 2026, 10:26 AM ET",
+  "generated_at": "Dec 18, 2026, 10:30 AM ET",
   "date_key": "2026-12-18",
-  "updated_ts": 1797607618360,
+  "updated_ts": 1797607818830,
   "articles": [
     {
       "title": "Supreme Court denounces racial profiling in landmark Quebec case on random police stops",
@@ -387,15 +387,15 @@
       "ts": 1797601229000
     },
     {
-      "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
-      "snippet": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108224441-1762889943625-108224441-1762889862786-gettyimages-1248465332-230317-b7067-pp.jpg?v=1762889953&w=1920&h=1080",
-      "time": "Dec 18, 5:34 AM",
-      "coverage": 3,
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "snippet": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+      "image": "https://image.cnbcfm.com/api/v1/image/108572692-1797463772130-Micron_ClayNY_Site2.jpg?v=1797463824&w=1920&h=1080",
+      "time": "Dec 18, 8:33 AM",
       "region": "us",
-      "ts": 1797590041000
+      "affects": "Canada’s auto plants are built into U.S. supply chains.",
+      "ts": 1797600803000
     },
     {
       "title": "Wall Street’s Value Trade Faces Shakeup in Best Year Since 2000",
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -585,6 +585,15 @@
   ],
   "ticker": [
     {
+      "time": "10:39 AM",
+      "title": "CP24 — Anne Nguyen suspended until allegations she embellished her resume are resolved",
+      "url": "https://www.cp24.com/news/canada/2026/12/18/anne-nguyen-suspended-until-allegations-she-embellished-her-resume-are-resolved/",
+      "ts": 1797608355000,
+      "region": "ca",
+      "snippet": "Anne Nguyen has been suspended from her ministerial duties until allegations that she embellished her resume are resolved, confirmed Quebec Premier Paul St-Pierre Plamondon.",
+      "image": "https://www.cp24.com/resizer/v2/NHE6OQGAKUDQXHOOTLU2XZT44U.jpg?auth=1ca13f115a96a58e3d44128bca7257d90182828e8607fb20a1665c068600734a&smart=true&width=1400&height=997"
+    },
+    {
       "time": "10:31 AM",
       "title": "CP24 — Amid souring trade relations, Canada’s funding for indoor farms could shape the industry for years to come",
       "url": "https://www.cp24.com/news/canada/2026/12/18/amid-souring-trade-relations-canadas-funding-for-indoor-farms-could-shape-the-industry-for-years-to-come/",
@@ -592,6 +601,25 @@
       "region": "ca",
       "snippet": "As trade relations with the United States sour and the war in Iran threatens grocery prices, food sovereignty has found its place in Ottawa’s agenda.",
       "image": "https://www.cp24.com/resizer/v2/D6T3G2IB2ZT7XKDTSPCCYEZPTI.jpg?auth=53cb4d33a150fb91c90b2c0fdd44a701cdc36208d4a645939b8516276e35d5a5&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "10:27 AM",
+      "title": "WSJ Markets — Euro Could Stay Weak vs. Dollar in 2027",
+      "url": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
+      "ts": 1797607620000,
+      "region": "us",
+      "snippet": "The euro fell against the dollar. The euro looked likely to remain weak against the dollar next year, Danske Bank’s Antti Ilvonen said in a note.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "10:23 AM",
+      "title": "CP24 — Ukraine strikes Crimea’s Kerch Bridge again but causes no critical damage, a Russian official says",
+      "url": "https://www.cp24.com/news/world/2026/12/18/ukraine-strikes-crimeas-kerch-bridge-again-but-causes-no-critical-damage-a-russian-official-says/",
+      "ts": 1797607420000,
+      "region": "world",
+      "snippet": "Ukraine launched another air attack on the massive Kerch Bridge linking Russia to the occupied Crimea peninsula, a Russia-appointed local official said Friday.",
+      "image": "https://www.cp24.com/resizer/v2/3SWGJXTOX6BXFEVVXLCDSDXLQ4.jpg?auth=2726b47da1aec07f111f62d382b1250ad39fd8bfe5eb5b241f070ff49715fe6b&smart=true&width=1400&height=933"
     },
     {
       "time": "10:21 AM",
@@ -631,15 +659,6 @@
     },
     {
       "time": "10:18 AM",
-      "title": "CNBC — Dow rises for a third day as stocks head for winning week: Live updates",
-      "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-      "ts": 1797607135000,
-      "region": "us",
-      "snippet": "The major averages benefitted massively from a two-day recovery in the stock market late in the week.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108572265-17974387882026-12-16t163033z_1207300322_rc219pay2uiv_rtrmadp_0_usa-stocks.jpeg?v=1797438849&w=1920&h=1080"
-    },
-    {
-      "time": "10:18 AM",
       "title": "MarketWatch — ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
       "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
       "ts": 1797607080000,
@@ -673,23 +692,6 @@
       "region": "ca",
       "snippet": "City officials say Toronto is better prepared to tackle snow and cold this winter, with new equipment and improved online tools to keep residents updated in the wake of a winter storm season last year that left many…",
       "image": "https://www.cp24.com/resizer/v2/K4M4YJ7DAJDGHN4DNEA6OZ4UFE.jpg?auth=979f20eba719ff4e3f03a32141671b59b02d9e57a00b559f0d77886867547dd9&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "10:15 AM",
-      "title": "CNBC — An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-      "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-      "ts": 1797606923000,
-      "region": "us",
-      "image": "https://image.cnbcfm.com/api/v1/image/108558840-1795556250856-gettyimages-2306211633-US_STOCKS.jpeg?v=1795556330&w=1920&h=1080"
-    },
-    {
-      "time": "10:11 AM",
-      "title": "CP24 — Canadian MLS clubs face murky future due to dollar, calendar changes: experts",
-      "url": "https://www.cp24.com/news/sports/2026/12/18/canadian-mls-clubs-face-murky-future-due-to-dollar-calendar-changes-experts/",
-      "ts": 1797606686000,
-      "region": "ca",
-      "snippet": "Full stands and success on the field may not be enough to keep the Major League Soccer teams in Canadian cities.",
-      "image": "https://www.cp24.com/resizer/v2/VNJHQ2YH2WI3TM4YKZ2ICW7TF4.jpg?auth=f33c72a3b04281f1b8dd5ee305adf702ed01d2977f793a646d06f63381b26583&smart=true&width=1400&height=933"
     }
   ]
 }

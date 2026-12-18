@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 18, 2026, 9:56 AM ET",
+  "generated_at": "Dec 18, 2026, 10:30 AM ET",
   "date_key": "2026-12-18",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Amid souring trade relations, Canada’s funding for indoor farms could shape the industry for years to come",
+      "url": "https://www.cp24.com/news/canada/2026/12/18/amid-souring-trade-relations-canadas-funding-for-indoor-farms-could-shape-the-industry-for-years-to-come/",
+      "image": "https://www.cp24.com/resizer/v2/D6T3G2IB2ZT7XKDTSPCCYEZPTI.jpg?auth=53cb4d33a150fb91c90b2c0fdd44a701cdc36208d4a645939b8516276e35d5a5&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Trade",
+      "time": "Dec 18",
+      "date": "2026-12-18T15:31:47.000Z",
+      "group": "sector"
+    },
     {
       "title": "Union calls for federal funding to prevent injuries among corrections officers",
       "url": "https://www.cp24.com/news/canada/2026/12/18/union-calls-for-federal-funding-to-prevent-injuries-among-corrections-officers/",
@@ -25,18 +37,6 @@
       "sector": "Media",
       "time": "Dec 18",
       "date": "2026-12-18T14:30:00.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Amid souring trade relations, Canada’s funding for indoor farms could shape the industry for years to come",
-      "url": "https://www.cp24.com/news/canada/2026/12/18/amid-souring-trade-relations-canadas-funding-for-indoor-farms-could-shape-the-industry-for-years-to-come/",
-      "image": "https://www.cp24.com/resizer/v2/D6T3G2IB2ZT7XKDTSPCCYEZPTI.jpg?auth=53cb4d33a150fb91c90b2c0fdd44a701cdc36208d4a645939b8516276e35d5a5&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 18",
-      "date": "2026-12-18T11:31:47.000Z",
       "group": "sector"
     },
     {
@@ -148,6 +148,18 @@
       "group": "sector"
     },
     {
+      "title": "Release of the Bank of Canada’s summary of deliberations",
+      "url": "https://www.bankofcanada.ca/2026/12/release-bank-canada-summary-deliberations-2026-12-23/",
+      "image": "",
+      "source": "Bank of Canada",
+      "badge": "BoC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 18",
+      "date": "2026-12-18T15:30:34.060Z",
+      "group": "policy"
+    },
+    {
       "title": "Second piece of legislation passes to implement Budget 2025: Canada Strong",
       "url": "https://www.canada.ca/en/department-finance/news/2026/12/second-piece-of-legislation-passes-to-implement-budget-2025-canada-strong.html",
       "image": "",
@@ -193,18 +205,6 @@
       "sector": "Monetary",
       "time": "Dec 15",
       "date": "2026-12-15T14:35:15.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "AI brings new risks to financial stability",
-      "url": "https://www.bankofcanada.ca/2026/12/ai-brings-new-risks-to-financial-stability/",
-      "image": "",
-      "source": "Bank of Canada",
-      "badge": "BoC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 15",
-      "date": "2026-12-15T14:20:46.000Z",
       "group": "policy"
     },
     {
@@ -276,11 +276,6 @@
       "kept": 1
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
-    },
-    {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 2
@@ -289,6 +284,11 @@
       "source": "ISED",
       "fetched": 20,
       "kept": 3
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
     },
     {
       "source": "C.D. Howe Institute",
