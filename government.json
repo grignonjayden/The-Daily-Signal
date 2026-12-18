@@ -1,30 +1,30 @@
 {
-  "generated_at": "Dec 18, 2026, 4:01 PM ET",
+  "generated_at": "Dec 18, 2026, 4:35 PM ET",
   "date_key": "2026-12-18",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
     {
-      "title": "Indigenous Bar Association warns Bill C-39 could end up delaying major projects",
-      "url": "https://www.cp24.com/news/canada/2026/12/18/indigenous-bar-association-warns-bill-c-39-could-end-up-delaying-major-projects/",
-      "image": "https://www.cp24.com/resizer/v2/7RMPR5A425RVMJDV2IRWPD4AIE.jpg?auth=10327e9818a7b1e4065a6ee6631b9261754324113ad8b4c900ac0eda036805d6&smart=true&width=1400&height=1050",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Infrastructure",
-      "time": "Dec 18",
-      "date": "2026-12-18T20:46:16.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Steel company used in ‘Buy Canadian’ photo-op feels betrayed after losing bid to Chinese importer",
-      "url": "https://www.cp24.com/news/canada/2026/12/18/carneys-buy-canadian-policy-impacts-less-than-1-of-federal-contracts/",
+      "title": "Steel company used in federal photo-op feels betrayed after losing deal to Chinese imports",
+      "url": "https://www.cp24.com/news/canada/2026/12/18/steel-company-used-in-federal-photo-op-feels-betrayed-after-losing-deal-to-chinese-imports/",
       "image": "https://www.cp24.com/resizer/v2/SXXDFCWBZFHU7BVFVDXIGG4LL4.jpg?auth=cda04370296ec5ac4f89a1cfa0477d079a3414d576e310dbbc7cf3b54a5d12b8&smart=true&width=1920&height=1080",
       "source": "CP24",
       "badge": "CP24",
       "analysis": false,
       "sector": "Trade",
       "time": "Dec 18",
-      "date": "2026-12-18T20:45:26.000Z",
+      "date": "2026-12-18T21:20:07.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Canadian firm wins ‘largest in history’ contract to supply aerial drones for military",
+      "url": "https://www.cp24.com/news/canada/2026/12/18/canadian-firm-to-supply-840-drones-in-largest-drone-purchase-in-caf-history-joly-says/",
+      "image": "https://www.cp24.com/resizer/v2/YZ5WRNJE35CB3LO6FZDFCZBIIM.jpg?auth=2a686e6b7efa92fff274299f0abf4410cece67bd56785fe1a47a768b44c67939&smart=true&width=2048&height=1366",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Defence",
+      "time": "Dec 18",
+      "date": "2026-12-18T21:11:25.000Z",
       "group": "sector"
     },
     {
@@ -37,6 +37,18 @@
       "sector": "Media",
       "time": "Dec 18",
       "date": "2026-12-18T14:30:00.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Canada invests in the future of green steel and strengthens its leadership in critical minerals processing",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-invests-in-the-future-of-green-steel-and-strengthens-its-leadership-in-critical-minerals-processing.html",
+      "image": "",
+      "source": "ISED",
+      "badge": "ISED",
+      "analysis": false,
+      "sector": "Minerals",
+      "time": "Dec 18",
+      "date": "2026-12-18T13:40:58.000Z",
       "group": "sector"
     },
     {
@@ -136,18 +148,6 @@
       "group": "sector"
     },
     {
-      "title": "Secretary of State Randeep Sarai to highlight support for Punjab Milk Foods Inc. and new funding opportunities",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/secretary-of-state-randeep-sarai-to-highlight-support-for-punjab-milk-foods-inc-and-new-funding-opportunities.html",
-      "image": "",
-      "source": "ISED",
-      "badge": "ISED",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 15",
-      "date": "2026-12-15T17:38:53.000Z",
-      "group": "sector"
-    },
-    {
       "title": "Release of the Bank of Canada’s summary of deliberations",
       "url": "https://www.bankofcanada.ca/2026/12/release-bank-canada-summary-deliberations-2026-12-23/",
       "image": "",
@@ -156,7 +156,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 18",
-      "date": "2026-12-18T21:01:23.229Z",
+      "date": "2026-12-18T21:35:23.620Z",
       "group": "policy"
     },
     {
@@ -249,14 +249,19 @@
       "kept": 3
     },
     {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 3
+    },
+    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 3
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
     },
     {
       "source": "CDEV",
@@ -271,11 +276,6 @@
     {
       "source": "ISED",
       "fetched": 20,
-      "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
       "kept": 2
     },
     {
