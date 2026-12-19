@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 18, 2026, 10:50 PM ET",
+  "generated_at": "Dec 18, 2026, 10:53 PM ET",
   "date_key": "2026-12-18",
-  "updated_ts": 1797652209758,
+  "updated_ts": 1797652426083,
   "articles": [
     {
       "title": "Luigi Mangione gets more than 35 years in prison in CEO killing",
@@ -496,8 +496,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -585,8 +585,26 @@
   ],
   "ticker": [
     {
+      "time": "11:01 PM",
+      "title": "CP24 — Raptors all-star Scottie Barnes has hyperextended knee; update expected Saturday",
+      "url": "https://www.cp24.com/news/sports/2026/12/19/raptors-all-star-scottie-barnes-has-hyperextended-knee-update-expected-saturday/",
+      "ts": 1797652890000,
+      "region": "ca",
+      "snippet": "A precautionary MRI has revealed more damage to Scottie Barnes’s knee than originally believed.",
+      "image": "https://www.cp24.com/resizer/v2/RBPK7QUNIJHLBDRS467KQ4WTIU.jpg?auth=9df640387e15e0c212b1c5680b3e0fb26442b4065314bd41f1d94a2b52e0a731&smart=true&width=1400&height=788"
+    },
+    {
+      "time": "11:00 PM",
+      "title": "CP24 — Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO",
+      "url": "https://www.cp24.com/news/world/2026/12/18/nvidia-shares-some-details-and-faces-more-questions-on-jensen-huangs-reinstatement-as-ceo/",
+      "ts": 1797652837000,
+      "region": "us",
+      "snippet": "In the days between Jensen Huang’s resignation and reinstatement as Nvidia’s CEO, company board members and representatives spoke with Trump administration officials including Director of National Intelligence Jay…",
+      "image": "https://www.cp24.com/resizer/v2/NZMYHKHRHJP5LPFFON6RGUOTEM.jpg?auth=2abbe89d0225f878ba5b612f6a90e2698a79a1e174b71d56909ef95e7b3e3cf4&smart=true&width=1400&height=933"
+    },
+    {
       "time": "10:52 PM",
-      "title": "CP24 — Vancouver Whitecaps take on New England Revolution for the MLS Cup. LIVE updates here",
+      "title": "CP24 — Vancouver Whitecaps lead New England 1-0 in the MLS Cup. LIVE updates here",
       "url": "https://www.cp24.com/news/sports/2026/12/18/vancouver-whitecaps-take-on-new-england-revolution-for-the-mls-cup-live-updates-here/",
       "ts": 1797652328000,
       "region": "ca",
@@ -672,24 +690,6 @@
       "region": "us",
       "snippet": "Rihanna told U.S. grand jurors 'my spirit fell out of my body' when she realized her home was under fire earlier this year, according to court documents.",
       "image": "https://www.cp24.com/resizer/v2/EO2BF6KCLZCVDMPQWL7I4YR45U.jpg?auth=9ff174382263c3aad08df11dcefa6996e8f7ce95eb79ce5e8217e8e6a3f48d90&smart=true&width=5577&height=3718"
-    },
-    {
-      "time": "9:50 PM",
-      "title": "CTV News — Flu, COVID-19 activity rise as Canada enters holiday season",
-      "url": "https://www.ctvnews.ca/canada/article/flu-activity-continues-to-rise-as-canada-heads-into-holiday-season/",
-      "ts": 1797648616000,
-      "region": "ca",
-      "snippet": "Influenza activity continues to increase across Canada, with positivity reaching 14.6 per cent in the latest federal surveillance report.",
-      "image": "https://www.ctvnews.ca/resizer/v2/OWSFJJVSCNA4JAEYLXT3XJ3BHY.jpg?auth=720a0e2b90e6c1a9fa090809aab46697a4995ae28553f4146ae78d7616cb8e8e&smart=true&width=3174&height=2336"
-    },
-    {
-      "time": "9:36 PM",
-      "title": "CP24 — Man in critical condition after rear-end Scarborough collision",
-      "url": "https://www.cp24.com/local/toronto/2026/12/18/man-rushed-to-hospital-in-critical-condition-after-scarborough-collision/",
-      "ts": 1797647797000,
-      "region": "ca",
-      "snippet": "A 55-year-old man is in hospital with critical injuries following a rear-end collision in Scarborough Friday morning.",
-      "image": "https://www.cp24.com/resizer/v2/UON5AHOMHRHYTLOLPICDZJNLUI.png?auth=24fadb64c06c017b874c30e2b5aa9fa1d3de74aa46a50d63f6a5e1eb96d56212&smart=true&width=1920&height=1080"
     }
   ]
 }
