@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 19, 2026, 11:37 AM ET",
+  "generated_at": "Dec 19, 2026, 11:40 AM ET",
   "date_key": "2026-12-19",
-  "updated_ts": 1797698221561,
+  "updated_ts": 1797698424001,
   "articles": [
     {
       "title": "Luigi Mangione Sentenced to 35 Years in Prison",
@@ -11,7 +11,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 19, 8:28 AM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "us",
       "ts": 1797686933000
     },
@@ -22,7 +22,7 @@
       "snippet": "Nations argue governments breached honour of the Crown, call to develop governance framework for water",
       "image": "https://www.theglobeandmail.com/resizer/v2/Y376FRJNMBHI5MXVOYB5OOIOCM.JPG?auth=36d8e03985c3ee65966393d63e437d9f3a649e94175633abf72e4cefb2f726f4&smart=true&width=6596&height=4344",
       "time": "Dec 19, 10:41 AM",
-      "coverage": 5,
+      "coverage": 6,
       "region": "ca",
       "ts": 1797694889000
     },
@@ -38,6 +38,18 @@
       "ts": 1797694207000
     },
     {
+      "title": "Supreme Court strikes down Quebec traffic law, says it ‘severely harms’ Black Canadians",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/montreal/article/supreme-court-says-traffic-stops-unconstitutional-and-lead-to-racial-profiling/",
+      "snippet": "Civil rights groups are applauding the Supreme Court of Canada for striking down a section of a Quebec law that allows police to make arbitrary traffic stops.",
+      "image": "https://www.ctvnews.ca/resizer/v2/5FQPZ3GHCMAP62AJIAE2OKI7TQ.jpg?auth=db9820e24e66a7f611465e7e61201bdb94f212eaeea45e66eb1855cc114e346a&smart=true&width=1400&height=1002",
+      "time": "Dec 19, 12:59 AM",
+      "coverage": 5,
+      "region": "ca",
+      "canus": true,
+      "ts": 1797659950000
+    },
+    {
       "title": "Mandeep Lali out as TTC CEO",
       "source": "CP24",
       "url": "https://www.cp24.com/local/toronto/2026/12/18/mandeep-lali-out-as-ttc-ceo/",
@@ -47,17 +59,6 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1797643892000
-    },
-    {
-      "title": "As Canada works on industrial carbon pricing, it can draw lessons from other markets",
-      "source": "CTV News",
-      "url": "https://www.ctvnews.ca/politics/article/as-canada-works-on-industrial-carbon-pricing-it-can-draw-lessons-from-other-markets/",
-      "snippet": "Nearly two years after Prime Minister Mark Carney campaigned on a pledge to strengthen Canada’s industrial carbon pricing system, it’s been a slow-moving work in progress.",
-      "image": "https://www.ctvnews.ca/resizer/v2/R35XSJMNHUTCG7BSEKEQOSQFSA.jpg?auth=bea086eb504e866708df3423a348a3d191913c0128dc9cae45933bf9988dbe09&smart=true&width=1400&height=933",
-      "time": "Dec 19, 10:14 AM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1797693242000
     },
     {
       "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela",
@@ -93,15 +94,16 @@
       "ts": 1797682916000
     },
     {
-      "title": "Trump presses South Korea on trade gap, troop costs at summit",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
-      "snippet": "President Trump threatened to withdraw U.S. troops from South Korea unless Seoul pays more for their presence and eliminates its trade surplus with the U.S.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108575145-1797676623122-gettyimages-2310581572-jr_11027_tjrmfszx.jpeg?v=1797676643&w=1920&h=1080",
-      "time": "Dec 19, 5:50 AM",
+      "title": "Quebec police search for American fugitive who landed plane near Montreal",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-police-search-for-american-fugitive-who-landed-plane-near-montreal/article_3556be7b-d9c4-53db-8ab3-26ba89915f55.html",
+      "snippet": "MONTREAL - Quebec provincial police say a manhunt is ongoing after an American fugitive landed a small plane at an airport near Montreal.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/7a/67af6a16-f843-543e-a7cc-301402430340/6b258ae51a817.image.jpg?resize=300%2C190",
+      "time": "Dec 18, 2:33 PM",
       "coverage": 4,
-      "region": "us",
-      "ts": 1797677435000
+      "region": "ca",
+      "canus": true,
+      "ts": 1797622399000
     },
     {
       "title": "2 women rushed to hospital after shooting in downtown Toronto",
@@ -140,6 +142,17 @@
       "ts": 1797696162000
     },
     {
+      "title": "Trump presses South Korea on trade gap, troop costs at summit",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
+      "snippet": "President Trump threatened to withdraw U.S. troops from South Korea unless Seoul pays more for their presence and eliminates its trade surplus with the U.S.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108575145-1797676623122-gettyimages-2310581572-jr_11027_tjrmfszx.jpeg?v=1797676643&w=1920&h=1080",
+      "time": "Dec 19, 5:50 AM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797677435000
+    },
+    {
       "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
@@ -148,17 +161,6 @@
       "time": "Dec 19, 9:59 AM",
       "region": "ca",
       "ts": 1797692359000
-    },
-    {
-      "title": "Chile regulator seeks 30-day halt at Anglo American copper mine",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEK7J02V_L.jpg",
-      "time": "Dec 19, 9:33 AM",
-      "coverage": 2,
-      "region": "us",
-      "ts": 1797690815000
     }
   ],
   "articles_ca": [
@@ -169,7 +171,7 @@
       "snippet": "Luigi Mangione has been sentenced to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
       "image": "https://www.cp24.com/resizer/v2/FZIYHNX4WSB6ICRAEHFDTJIVA4.jpg?auth=9ef6cdb9b968276c57bfb5555ff68d3704f7059ae4fe0d3ed2d1301f8f37ca3b&smart=true&width=1400&height=933",
       "time": "Dec 18, 10:58 PM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "ca",
       "ts": 1797652706000
     },
@@ -180,7 +182,7 @@
       "snippet": "Nations argue governments breached honour of the Crown, call to develop governance framework for water",
       "image": "https://www.theglobeandmail.com/resizer/v2/Y376FRJNMBHI5MXVOYB5OOIOCM.JPG?auth=36d8e03985c3ee65966393d63e437d9f3a649e94175633abf72e4cefb2f726f4&smart=true&width=6596&height=4344",
       "time": "Dec 19, 10:41 AM",
-      "coverage": 5,
+      "coverage": 6,
       "region": "ca",
       "ts": 1797694889000
     },
@@ -196,6 +198,18 @@
       "ts": 1797694207000
     },
     {
+      "title": "Supreme Court strikes down Quebec traffic law, says it ‘severely harms’ Black Canadians",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/montreal/article/supreme-court-says-traffic-stops-unconstitutional-and-lead-to-racial-profiling/",
+      "snippet": "Civil rights groups are applauding the Supreme Court of Canada for striking down a section of a Quebec law that allows police to make arbitrary traffic stops.",
+      "image": "https://www.ctvnews.ca/resizer/v2/5FQPZ3GHCMAP62AJIAE2OKI7TQ.jpg?auth=db9820e24e66a7f611465e7e61201bdb94f212eaeea45e66eb1855cc114e346a&smart=true&width=1400&height=1002",
+      "time": "Dec 19, 12:59 AM",
+      "coverage": 5,
+      "region": "ca",
+      "canus": true,
+      "ts": 1797659950000
+    },
+    {
       "title": "Mandeep Lali out as TTC CEO",
       "source": "CP24",
       "url": "https://www.cp24.com/local/toronto/2026/12/18/mandeep-lali-out-as-ttc-ceo/",
@@ -205,17 +219,6 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1797643892000
-    },
-    {
-      "title": "As Canada works on industrial carbon pricing, it can draw lessons from other markets",
-      "source": "CTV News",
-      "url": "https://www.ctvnews.ca/politics/article/as-canada-works-on-industrial-carbon-pricing-it-can-draw-lessons-from-other-markets/",
-      "snippet": "Nearly two years after Prime Minister Mark Carney campaigned on a pledge to strengthen Canada’s industrial carbon pricing system, it’s been a slow-moving work in progress.",
-      "image": "https://www.ctvnews.ca/resizer/v2/R35XSJMNHUTCG7BSEKEQOSQFSA.jpg?auth=bea086eb504e866708df3423a348a3d191913c0128dc9cae45933bf9988dbe09&smart=true&width=1400&height=933",
-      "time": "Dec 19, 10:14 AM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1797693242000
     },
     {
       "title": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
@@ -229,16 +232,27 @@
       "ts": 1797686803000
     },
     {
-      "title": "Supreme Court denounces racial profiling of Black drivers in landmark Quebec case",
+      "title": "Quebec Premier suspends AI minister after allegations that she embellished credentials",
       "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/canada/article-supreme-court-random-police-stops-quebec/",
-      "snippet": "Joseph-Christopher Luamba launched a court challenge after being randomly stopped by police several times",
-      "image": "https://www.theglobeandmail.com/resizer/v2/SYAOZXKISBDUXNIUL7DWZVDNVY.JPG?auth=192a560e0575681334743a3ff147e120147597f1bc18fd0f03b5bef0dbc164a7&smart=true&width=4132&height=3281",
-      "time": "Dec 18, 9:45 AM",
+      "url": "https://www.theglobeandmail.com/canada/article-quebec-premier-suspends-minister-cv-credentials-allegations/",
+      "snippet": "Anne Nguyen misrepresented her academic achievements, according to French-language media",
+      "image": "https://www.theglobeandmail.com/resizer/v2/RV6SCX6VKJE6BCKZUW7KTPSWOM.jpg?auth=001dde24a20cc5c4060e6fd73cb726b7fa6c0b673341874f1d10ad1172766f82&smart=true&width=4500&height=3012",
+      "time": "Dec 18, 10:30 AM",
       "coverage": 5,
       "region": "ca",
+      "ts": 1797607812000
+    },
+    {
+      "title": "Quebec police search for American fugitive who landed plane near Montreal",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-police-search-for-american-fugitive-who-landed-plane-near-montreal/article_3556be7b-d9c4-53db-8ab3-26ba89915f55.html",
+      "snippet": "MONTREAL - Quebec provincial police say a manhunt is ongoing after an American fugitive landed a small plane at an airport near Montreal.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/7a/67af6a16-f843-543e-a7cc-301402430340/6b258ae51a817.image.jpg?resize=300%2C190",
+      "time": "Dec 18, 2:33 PM",
+      "coverage": 4,
+      "region": "ca",
       "canus": true,
-      "ts": 1797605106000
+      "ts": 1797622399000
     },
     {
       "title": "2 women rushed to hospital after shooting in downtown Toronto",
@@ -285,6 +299,17 @@
       "ts": 1797678057000
     },
     {
+      "title": "B.C. lifts student loan freeze for 185 post-secondary institutions",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/british-columbia/cp-newsalert-b-c-lifts-student-loan-freeze-for-185-institutions/article_2476a4d3-7827-58ca-bc6c-ba4877f40d12.html",
+      "snippet": "The B.C. government says it has lifted the suspension on loan payments for students at 185 private post-secondary institutions that have had payments cut off since last month amid misappropriation concerns.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/fe/2fe47dae-36f0-5205-a670-3680996f4527/6b1b0269b3dbf.image.jpg?resize=300%2C200",
+      "time": "Dec 18, 7:10 PM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1797639001000
+    },
+    {
       "title": "Investor Outlook: BlackBerry stock jumps after company raises 2027 forecast",
       "source": "BNN Bloomberg",
       "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/18/investor-outlook-blackberry-stock-jumps-after-company-raises-2027-forecast/",
@@ -294,27 +319,6 @@
       "coverage": 2,
       "region": "ca",
       "ts": 1797636605000
-    },
-    {
-      "title": "Fee revenues hit record levels at Air Canada, report finds",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/2026/12/18/fee-revenues-hit-record-levels-at-air-canada-report-finds/",
-      "snippet": "Fees and commissions continue to make up a growing share of Air Canada’s revenues, putting the carrier in line with its global peers, a new report says.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/JTDPI2OGPTOYKTIJ7L3SDAWWB4.jpg?auth=8730deba1039f6f3dbfe67d613f03590c100f0afce1557cd1e374d9ea7656606&smart=true&width=1400&height=893",
-      "time": "Dec 18, 5:26 PM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1797632816000
-    },
-    {
-      "title": "Kelowna RCMP leadership change raises questions about transparency",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12199119/kelowna-rcmp-leadership-change-questions-transparency/",
-      "snippet": "\"Having somebody removed for speaking out is a chilling effect that everyone should take note of,\" said Chris Voller, regional vice-president for the National Police Federation.",
-      "image": "https://globalnews.ca/wp-content/uploads/2025/10/top-cop.jpg?quality=65&#038;strip=all",
-      "time": "Dec 18, 11:27 PM",
-      "region": "ca",
-      "ts": 1797654473000
     }
   ],
   "articles_us": [
@@ -326,7 +330,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 19, 8:28 AM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "us",
       "ts": 1797686933000
     },
@@ -353,17 +357,6 @@
       "ts": 1797685396000
     },
     {
-      "title": "Trump presses South Korea on trade gap, troop costs at summit",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
-      "snippet": "President Trump threatened to withdraw U.S. troops from South Korea unless Seoul pays more for their presence and eliminates its trade surplus with the U.S.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108575145-1797676623122-gettyimages-2310581572-jr_11027_tjrmfszx.jpeg?v=1797676643&w=1920&h=1080",
-      "time": "Dec 19, 5:50 AM",
-      "coverage": 4,
-      "region": "us",
-      "ts": 1797677435000
-    },
-    {
       "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
@@ -374,6 +367,17 @@
       "region": "us",
       "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
       "ts": 1797696162000
+    },
+    {
+      "title": "Trump presses South Korea on trade gap, troop costs at summit",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
+      "snippet": "President Trump threatened to withdraw U.S. troops from South Korea unless Seoul pays more for their presence and eliminates its trade surplus with the U.S.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108575145-1797676623122-gettyimages-2310581572-jr_11027_tjrmfszx.jpeg?v=1797676643&w=1920&h=1080",
+      "time": "Dec 19, 5:50 AM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797677435000
     },
     {
       "title": "Chile regulator seeks 30-day halt at Anglo American copper mine",
@@ -486,6 +490,7 @@
     "Globe and Mail",
     "CTV News",
     "Global News",
+    "Toronto Star",
     "CP24",
     "CityNews",
     "BNN Bloomberg",
@@ -494,7 +499,6 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
@@ -656,6 +660,15 @@
       "image": "https://www.cp24.com/resizer/v2/UXRKUECZXZBTHINO2TCRI2Q4WU.jpg?auth=19bfd1fed4758f845fbae098c9b29bc85986df1f0505a3b1d6ee9eb53eae888d&smart=true&width=5712&height=3213"
     },
     {
+      "time": "10:14 AM",
+      "title": "CTV News — As Canada works on industrial carbon pricing, it can draw lessons from other markets",
+      "url": "https://www.ctvnews.ca/politics/article/as-canada-works-on-industrial-carbon-pricing-it-can-draw-lessons-from-other-markets/",
+      "ts": 1797693242000,
+      "region": "ca",
+      "snippet": "Nearly two years after Prime Minister Mark Carney campaigned on a pledge to strengthen Canada’s industrial carbon pricing system, it’s been a slow-moving work in progress.",
+      "image": "https://www.ctvnews.ca/resizer/v2/R35XSJMNHUTCG7BSEKEQOSQFSA.jpg?auth=bea086eb504e866708df3423a348a3d191913c0128dc9cae45933bf9988dbe09&smart=true&width=1400&height=933"
+    },
+    {
       "time": "10:13 AM",
       "title": "CP24 — Increased police presence at Yorkdale mall this weekend due to ‘Yorkdale Jam Day’",
       "url": "https://www.cp24.com/local/toronto/2026/12/18/police-say-they-are-aware-of-planned-disruptive-behaviour-at-yorkdale-mall-this-weekend/",
@@ -680,15 +693,6 @@
       "ts": 1797693143000,
       "region": "us",
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBI08J_L.jpg"
-    },
-    {
-      "time": "10:07 AM",
-      "title": "CP24 — Guelph man helps spread Christmas cheer with Minions street takeover: 'We have 250'",
-      "url": "https://www.cp24.com/news/2026/12/19/guelph-man-helps-spread-christmas-cheer-with-minions-street-takeover-we-have-250/",
-      "ts": 1797692862000,
-      "region": "ca",
-      "snippet": "For years, inflatable versions of the Minions have taken over Wagoners Trail, a small residential street in Guelph.",
-      "image": "https://www.cp24.com/resizer/v2/RB6SYZPGARCC4CSWP4WXREG47I.jpg?auth=b72754d4d3673e553f50f2a8ee7cda0119c25a341a89b06175b747eae603ffc9&smart=true&width=1400&height=953"
     }
   ]
 }
