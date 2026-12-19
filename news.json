@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 19, 2026, 5:08 PM ET",
+  "generated_at": "Dec 19, 2026, 5:11 PM ET",
   "date_key": "2026-12-19",
-  "updated_ts": 1797718117061,
+  "updated_ts": 1797718318403,
   "articles": [
     {
       "title": "Ottawa to cover care for civilian firefighters who responded to Wainwright fire, Defence Minister says",
@@ -437,16 +437,6 @@
       "ts": 1797690815000
     },
     {
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "snippet": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/2400x1350!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
-      "time": "Dec 19, 5:00 AM",
-      "region": "us",
-      "ts": 1797674400000
-    },
-    {
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
@@ -465,6 +455,16 @@
       "time": "Dec 19, 5:00 PM",
       "region": "us",
       "ts": 1797717600000
+    },
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "snippet": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/2400x1350!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
+      "time": "Dec 19, 5:00 AM",
+      "region": "us",
+      "ts": 1797674400000
     },
     {
       "title": "Creation of new centrist coalition has caused 'a rift,' says senator",
@@ -496,7 +496,6 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Federal Reserve: HTTP 404 · https://www.federalreserve.gov/feeds/press_all.xml",
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
@@ -563,6 +562,26 @@
       "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261218/cg261218b001-eng.png",
       "time": "Dec 18, 8:30 AM",
       "ts": 1797600600000
+    },
+    {
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "snippet": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 17, 3:30 PM",
+      "ts": 1797539400000
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "snippet": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 17, 11:00 AM",
+      "ts": 1797523200000
     }
   ],
   "ticker": [
@@ -574,6 +593,15 @@
       "region": "ca",
       "snippet": "A’ja Wilson is having a baby.",
       "image": "https://www.cp24.com/resizer/v2/G36DDEBUIF4NXRDJOKVFZLYQBE.jpg?auth=fb5a171597c75edae14d2a6f7c9e35e1730b11a00f49a5ec1e359a1470bde8d8&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "5:03 PM",
+      "title": "CP24 — Vance faces booed, heckled at Turning Point as he tries to rally crowd after midterm defeats",
+      "url": "https://www.cp24.com/news/world/2026/12/19/vance-faces-booed-heckled-at-turning-point-as-he-tries-to-rally-crowd-after-midterm-defeats/",
+      "ts": 1797717822000,
+      "region": "us",
+      "snippet": "U.S. Vice-President JD Vance fought through boos and heckles on Saturday at Turning Point USA’s annual convention as he acknowledged young conservatives’ disappointment but dismissed his critics as “a few ankle biters.”",
+      "image": "https://www.cp24.com/resizer/v2/HSK3ISQOZ3OC7VOKPNRXQTAXKY.jpg?auth=84fcfb1f23deb8a0d0c2b01abf9a45a5ef33a612317107d8004bc93bb14a1c4e&smart=true&width=1400&height=933"
     },
     {
       "time": "4:50 PM",
@@ -663,15 +691,6 @@
       "region": "ca",
       "snippet": "December and January bring a jump in deadly heart attacks and other cardiac trouble.",
       "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/19/holiday-jogger.jpg"
-    },
-    {
-      "time": "3:54 PM",
-      "title": "CP24 — A massive storm threatens travel ahead of Christmas across the eastern half of the U.S.",
-      "url": "https://www.cp24.com/news/world/2026/12/19/a-massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-us/",
-      "ts": 1797713696000,
-      "region": "us",
-      "snippet": "Severe weather is expected to ensnare most of the eastern half of the U.S. in the days leading up to Christmas — with the possibility of snow or heavy rain and gusty winds that could threaten millions of people…",
-      "image": "https://www.cp24.com/resizer/v2/4CM7CE53LOX4SCMD3W2ZYJIDTI.jpg?auth=c970a21e1fa7c3a24894399ceac90f689f97defbfea6849963e22744b889af56&smart=true&width=1400&height=1025"
     }
   ]
 }
