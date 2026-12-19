@@ -1,19 +1,8 @@
 {
-  "generated_at": "Dec 19, 2026, 6:28 AM ET",
+  "generated_at": "Dec 19, 2026, 6:32 AM ET",
   "date_key": "2026-12-19",
-  "updated_ts": 1797679728075,
+  "updated_ts": 1797679928764,
   "articles": [
-    {
-      "title": "Luigi Mangione gets more than 35 years in prison in CEO killing",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-ceo-killing/",
-      "snippet": "Luigi Mangione has been sentenced to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
-      "image": "https://www.cp24.com/resizer/v2/FZIYHNX4WSB6ICRAEHFDTJIVA4.jpg?auth=9ef6cdb9b968276c57bfb5555ff68d3704f7059ae4fe0d3ed2d1301f8f37ca3b&smart=true&width=1400&height=933",
-      "time": "Dec 18, 10:58 PM",
-      "coverage": 7,
-      "region": "ca",
-      "ts": 1797652706000
-    },
     {
       "title": "Supreme Court strikes down Quebec traffic law, says it ‘severely harms’ Black Canadians",
       "source": "CTV News",
@@ -25,6 +14,17 @@
       "region": "ca",
       "canus": true,
       "ts": 1797659950000
+    },
+    {
+      "title": "Luigi Mangione gets more than 35 years in prison in CEO killing",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-ceo-killing/",
+      "snippet": "Luigi Mangione has been sentenced to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
+      "image": "https://www.cp24.com/resizer/v2/FZIYHNX4WSB6ICRAEHFDTJIVA4.jpg?auth=9ef6cdb9b968276c57bfb5555ff68d3704f7059ae4fe0d3ed2d1301f8f37ca3b&smart=true&width=1400&height=933",
+      "time": "Dec 18, 10:58 PM",
+      "coverage": 6,
+      "region": "ca",
+      "ts": 1797652706000
     },
     {
       "title": "Mandeep Lali out as TTC CEO",
@@ -163,17 +163,6 @@
   ],
   "articles_ca": [
     {
-      "title": "Luigi Mangione gets more than 35 years in prison in CEO killing",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-ceo-killing/",
-      "snippet": "Luigi Mangione has been sentenced to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
-      "image": "https://www.cp24.com/resizer/v2/FZIYHNX4WSB6ICRAEHFDTJIVA4.jpg?auth=9ef6cdb9b968276c57bfb5555ff68d3704f7059ae4fe0d3ed2d1301f8f37ca3b&smart=true&width=1400&height=933",
-      "time": "Dec 18, 10:58 PM",
-      "coverage": 7,
-      "region": "ca",
-      "ts": 1797652706000
-    },
-    {
       "title": "Supreme Court strikes down Quebec traffic law, says it ‘severely harms’ Black Canadians",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/montreal/article/supreme-court-says-traffic-stops-unconstitutional-and-lead-to-racial-profiling/",
@@ -184,6 +173,17 @@
       "region": "ca",
       "canus": true,
       "ts": 1797659950000
+    },
+    {
+      "title": "Luigi Mangione gets more than 35 years in prison in CEO killing",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-ceo-killing/",
+      "snippet": "Luigi Mangione has been sentenced to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
+      "image": "https://www.cp24.com/resizer/v2/FZIYHNX4WSB6ICRAEHFDTJIVA4.jpg?auth=9ef6cdb9b968276c57bfb5555ff68d3704f7059ae4fe0d3ed2d1301f8f37ca3b&smart=true&width=1400&height=933",
+      "time": "Dec 18, 10:58 PM",
+      "coverage": 6,
+      "region": "ca",
+      "ts": 1797652706000
     },
     {
       "title": "Mandeep Lali out as TTC CEO",
@@ -327,7 +327,7 @@
       "snippet": "The killing of UnitedHealthcare CEO Brian Thompson rattled corporate America and tapped into the public’s anger over the U.S. health insurance industry.",
       "image": "https://www.cp24.com/resizer/v2/RTM4PHKZBFIXLMO7CVGEC4XGZ4.jpg?auth=3831813cd1e21a60834ce0f8248238e82c79290a5eb96e69df0542b0cd246a18&smart=true&width=1400&height=933",
       "time": "Dec 18, 9:37 PM",
-      "coverage": 7,
+      "coverage": 6,
       "region": "us",
       "ts": 1797647844000
     },
@@ -493,8 +493,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -663,6 +663,16 @@
       "image": "https://www.cp24.com/resizer/v2/3EEFFBRMRFB5HOH7Y3QG336AFU.JPG?auth=9da468f342c21d79e598cd6d72f8f4f43ce32e6fe0780c3daedf2466c1f72bda&smart=true&width=8290&height=4647"
     },
     {
+      "time": "5:57 AM",
+      "title": "Bloomberg — IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
+      "ts": 1797677863000,
+      "region": "us",
+      "snippet": "The International Monetary Fund increased funding available to the Democratic Republic of Congo by around $530 million, bringing its two lending programs to more than $3 billion as the nation battles an Ebola…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "5:15 AM",
       "title": "Globe and Mail — Can Build Canada Homes actually deliver 200,000 homes over the next decade?",
       "url": "https://www.theglobeandmail.com/canada/article-what-is-build-canada-homes-really-building/",
@@ -679,15 +689,6 @@
       "region": "ca",
       "snippet": "Former Calgary mayor faces challenging road as he targets victory over UCP next fall",
       "image": "https://www.theglobeandmail.com/resizer/v2/446TFRLDBVHF3GFSSQEJLJXQ3M.JPG?auth=1f7250ddbaa38a64ebedef1a62427ed772754462c8363b4bd49e3a70c1666fc4&smart=true&width=4722&height=2984"
-    },
-    {
-      "time": "5:00 AM",
-      "title": "Globe and Mail — University of Toronto to pilot new medical curriculum on menopause care",
-      "url": "https://www.theglobeandmail.com/canada/article-university-of-toronto-pilot-new-medical-curriculum-on-menopause-care/",
-      "ts": 1797674400000,
-      "region": "ca",
-      "snippet": "Physician residents at U of T’s medical school will see their curriculum revamped to include mature women’s health beginning next year",
-      "image": "https://www.theglobeandmail.com/resizer/v2/Y6W2KYQBNZHEJKEWSNCGWFUUCQ.JPG?auth=41ee21e11f9bd94d2eba86dad43bb860827372035d313a3eb39758fad8dd0f33&smart=true&width=7922&height=5284"
     }
   ]
 }
