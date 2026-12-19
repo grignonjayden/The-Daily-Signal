@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 19, 2026, 4:37 PM ET",
+  "generated_at": "Dec 19, 2026, 4:41 PM ET",
   "date_key": "2026-12-19",
-  "updated_ts": 1797716274977,
+  "updated_ts": 1797716478506,
   "articles": [
     {
       "title": "Luigi Mangione Sentenced to 35 Years in Prison",
@@ -11,7 +11,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 19, 8:28 AM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "us",
       "ts": 1797686933000
     },
@@ -169,7 +169,7 @@
       "snippet": "Luigi Mangione has been sentenced to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
       "image": "https://www.cp24.com/resizer/v2/FZIYHNX4WSB6ICRAEHFDTJIVA4.jpg?auth=9ef6cdb9b968276c57bfb5555ff68d3704f7059ae4fe0d3ed2d1301f8f37ca3b&smart=true&width=1400&height=933",
       "time": "Dec 18, 10:58 PM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "ca",
       "ts": 1797652706000
     },
@@ -329,7 +329,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 19, 8:28 AM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "us",
       "ts": 1797686933000
     },
@@ -495,8 +495,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -583,6 +583,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "4:50 PM",
+      "title": "CP24 — Ukraine charges a suspect in the Kyiv car bomb that killed a military commander",
+      "url": "https://www.cp24.com/news/world/2026/12/19/ukraine-charges-a-suspect-in-the-kyiv-car-bomb-that-killed-a-military-commander/",
+      "ts": 1797717033000,
+      "region": "world",
+      "snippet": "Ukraine’s security service has charged a man with organizing a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three other people, officials said Saturday.",
+      "image": "https://www.cp24.com/resizer/v2/QPQ7ZVLTH53BDJ45EQFSFLO3DE.jpg?auth=6dfdfff77507f4109c3a91c2f5b357fd6a4dea7fe1c2bb9f60b571c891d038b6&smart=true&width=1400&height=933"
+    },
     {
       "time": "4:37 PM",
       "title": "CP24 — As Skate Canada's new high-performance director, Denis wants to get back to basics",
@@ -680,15 +689,6 @@
       "region": "us",
       "snippet": "Global K-pop sensation BTS expressed condolences on Saturday in an apparent reference to a Chinese chef who was fatally beaten in New York, which sparked a nationwide outcry over anti-Asian violence.",
       "image": "https://www.cp24.com/resizer/v2/ZAGM2TY7SF5TPX4GPXPHDNHAN4.jpg?auth=c790a8c00510a091e080d4bc4d1e749ad1deabf2be66497db769bbb11d1fe4c8&smart=true&width=1400&height=932"
-    },
-    {
-      "time": "3:15 PM",
-      "title": "MarketWatch — I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "ts": 1797711300000,
-      "region": "us",
-      "snippet": "“I cannot get my head around spending.”",
-      "image": "https://images.mktw.net/im-38260927"
     }
   ]
 }
