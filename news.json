@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 18, 2026, 7:29 PM ET",
+  "generated_at": "Dec 18, 2026, 7:32 PM ET",
   "date_key": "2026-12-18",
-  "updated_ts": 1797640160115,
+  "updated_ts": 1797640372062,
   "articles": [
     {
       "title": "Luigi Mangione gets more than 35 years in prison in CEO killing",
@@ -500,8 +500,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: The operation was aborted due to timeout · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -625,6 +625,24 @@
       "image": "https://www.cp24.com/resizer/v2/T7WDLM2XIFA2PPBNEGIAHQYO44.jpg?auth=50b51151a1d78bc8e6dabc14e6a070cb7ea91e2b9e625cd4a62c306f54c0c436&smart=true&width=5568&height=3712"
     },
     {
+      "time": "7:30 PM",
+      "title": "CP24 — Families impacted by Humboldt Broncos tragedy draw ‘gut-wrenching’ parallels to new Netflix series",
+      "url": "https://www.cp24.com/news/canada/2026/12/19/families-impacted-by-humboldt-broncos-tragedy-draw-gut-wrenching-parallels-to-new-netflix-series/",
+      "ts": 1797640242000,
+      "region": "ca",
+      "snippet": "Families impacted by the Humboldt Broncos bus crash say an upcoming Netflix series exploits their tragedy.",
+      "image": "https://www.cp24.com/resizer/v2/D67YHBSNWNKSI6UPF7MTRUH7B4.jpg?auth=933733c1cd23a48bee7abc4632c9f4a0673a7acffcdf73934f8768aa3b2e73d0&smart=true&width=1400&height=899"
+    },
+    {
+      "time": "7:29 PM",
+      "title": "CP24 — UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon",
+      "url": "https://www.cp24.com/news/world/2026/12/18/un-approves-conditions-for-the-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon/",
+      "ts": 1797640181000,
+      "region": "world",
+      "snippet": "The United Nations Security Council on Friday approved a resolution that would allow the UN peacekeeping force in Lebanon to continue some of its work along the volatile Lebanese-Israeli border while it wraps up a…",
+      "image": "https://www.cp24.com/resizer/v2/4V6GTDNECUC34MNRNRQ4Z4BQW4.jpg?auth=6d9481c123db9c1ef550038ed3f047d73b17803e4dbd48d7427ae57b4a3b835b&smart=true&width=1400&height=933"
+    },
+    {
       "time": "7:25 PM",
       "title": "BBC — 'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
       "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
@@ -677,24 +695,6 @@
       "region": "ca",
       "snippet": "The season’s latest victims of female genital mutilation (FGM) -- an agonizing, dangerous practice now outlawed in Kenya but feared to be re-emerging.",
       "image": "https://www.cp24.com/resizer/v2/PX3BJ7ZTPJAYDH7I3HHE56EYLM.jpg?auth=819e2394924260e4c210922d8f65602ba7f3556f6b82890ba504f0b37f5225e9&smart=true&width=2395&height=1480"
-    },
-    {
-      "time": "7:13 PM",
-      "title": "CP24 — Calgary man wins second lottery in 2026, claiming $20M prize in Lotto 6-49 draw",
-      "url": "https://www.cp24.com/news/canada/2026/12/18/calgary-man-wins-second-lottery-in-2026-claiming-20m-prize-in-lotto-6-49-draw/",
-      "ts": 1797639202000,
-      "region": "ca",
-      "snippet": "A Calgary man couldn’t believe his luck when he discovered he’d won the lottery for the second time in 2026.",
-      "image": "https://www.cp24.com/resizer/v2/3VPXWQST6JCD7DWSBAY43S3CII.jpg?auth=76775eb4150f0b9a304b857479d1464a91bbb17f038452d17f3dc09084f246fe&smart=true&width=3225&height=2055"
-    },
-    {
-      "time": "7:10 PM",
-      "title": "Toronto Star — B.C. lifts student loan freeze for 185 post-secondary institutions",
-      "url": "https://www.thestar.com/news/canada/british-columbia/cp-newsalert-b-c-lifts-student-loan-freeze-for-185-institutions/article_2476a4d3-7827-58ca-bc6c-ba4877f40d12.html",
-      "ts": 1797639001000,
-      "region": "ca",
-      "snippet": "The B.C. government says it has lifted the suspension on loan payments for students at 185 private post-secondary institutions.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/fe/2fe47dae-36f0-5205-a670-3680996f4527/6b1b0269b3dbf.image.jpg?resize=300%2C200"
     }
   ]
 }
