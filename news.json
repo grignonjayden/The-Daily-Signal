@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 19, 2026, 12:59 AM ET",
+  "generated_at": "Dec 19, 2026, 1:03 AM ET",
   "date_key": "2026-12-19",
-  "updated_ts": 1797659985178,
+  "updated_ts": 1797660185681,
   "articles": [
     {
       "title": "Luigi Mangione gets more than 35 years in prison in CEO killing",
@@ -502,8 +502,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -590,6 +590,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "1:11 AM",
+      "title": "CP24 — U.S. judge will not sanction prosecutors after DOJ did not inform court of its latest failed Comey indictment",
+      "url": "https://www.cp24.com/news/world/2026/12/19/us-judge-will-not-sanction-prosecutors-after-doj-did-not-inform-court-of-its-latest-failed-comey-indictment/",
+      "ts": 1797660702000,
+      "region": "us",
+      "snippet": "A U.S. federal judge in Washington, D.C., told the U.S. Justice Department on Friday it was “shameful” to shift responsibility over its choice not to inform the court immediately when a grand jury refused to indict…",
+      "image": "https://www.cp24.com/resizer/v2/BNIUNQZI3RCQVHOXFJVU7ZOD2M.JPG?auth=31be3d7449f3625e2a268579aa2db1281861d7b89590223619fc45c178738605&smart=true&width=2400&height=1600"
+    },
     {
       "time": "1:06 AM",
       "title": "CP24 — ‘She didn’t abandon me’: 52 years after she vanished, son learns mother was Florida Jane Doe",
@@ -688,15 +697,6 @@
       "region": "ca",
       "snippet": "\"Having somebody removed for speaking out is a chilling effect that everyone should take note of,\" said Chris Voller, regional vice-president for the National Police Federation.",
       "image": "https://globalnews.ca/wp-content/uploads/2025/10/top-cop.jpg?quality=65&#038;strip=all"
-    },
-    {
-      "time": "Dec 18",
-      "title": "CP24 — Trump says he’ll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-      "url": "https://www.cp24.com/news/world/2026/12/19/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops-from-south-korea/",
-      "ts": 1797654333000,
-      "region": "us",
-      "snippet": "U.S. President Donald Trump said Friday he plans to meet next year with North Korea’s leader while also warning South Korea that he could pull U.S. troops from that country unless Seoul reaches a deal with his…",
-      "image": "https://www.cp24.com/resizer/v2/CMSUGLQF3BYV7B7SEAUTPEVCOQ.jpg?auth=45ee42edcbceec4b9de1d872a48b4f9ed3f18c196063b7b3baa57be8b8c8769d&smart=true&width=1400&height=933"
     }
   ]
 }
