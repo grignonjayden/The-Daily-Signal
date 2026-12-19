@@ -1,20 +1,8 @@
 {
-  "generated_at": "Dec 19, 2026, 12:49 PM ET",
+  "generated_at": "Dec 19, 2026, 12:52 PM ET",
   "date_key": "2026-12-19",
-  "updated_ts": 1797702545251,
+  "updated_ts": 1797702746899,
   "articles": [
-    {
-      "title": "Luigi Mangione Sentenced to 35 Years in Prison",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
-      "snippet": "Bloomberg News Senior Reporter Miles Miller joins Bloomberg This Weekend to discuss Luigi Mangione’s federal prison sentence of more than 35 years, emotional testimony from UnitedHealthcare CEO Brian Thompson’s…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 19, 8:28 AM",
-      "coverage": 8,
-      "region": "us",
-      "ts": 1797686933000
-    },
     {
       "title": "First Nations file Natural Resources Transfer Acts lawsuit against Canada, Alberta",
       "source": "Globe and Mail",
@@ -25,6 +13,18 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1797694889000
+    },
+    {
+      "title": "Luigi Mangione Sentenced to 35 Years in Prison",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
+      "snippet": "Bloomberg News Senior Reporter Miles Miller joins Bloomberg This Weekend to discuss Luigi Mangione’s federal prison sentence of more than 35 years, emotional testimony from UnitedHealthcare CEO Brian Thompson’s…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 19, 8:28 AM",
+      "coverage": 7,
+      "region": "us",
+      "ts": 1797686933000
     },
     {
       "title": "Second Google engineer resigns publicly amid AI concerns",
@@ -166,17 +166,6 @@
   ],
   "articles_ca": [
     {
-      "title": "Luigi Mangione gets more than 35 years in prison in CEO killing",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-ceo-killing/",
-      "snippet": "Luigi Mangione has been sentenced to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
-      "image": "https://www.cp24.com/resizer/v2/FZIYHNX4WSB6ICRAEHFDTJIVA4.jpg?auth=9ef6cdb9b968276c57bfb5555ff68d3704f7059ae4fe0d3ed2d1301f8f37ca3b&smart=true&width=1400&height=933",
-      "time": "Dec 18, 10:58 PM",
-      "coverage": 8,
-      "region": "ca",
-      "ts": 1797652706000
-    },
-    {
       "title": "First Nations file Natural Resources Transfer Acts lawsuit against Canada, Alberta",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/canada/article-first-nations-natural-resources-transfer-acts-lawsuit/",
@@ -186,6 +175,17 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1797694889000
+    },
+    {
+      "title": "Luigi Mangione gets more than 35 years in prison in CEO killing",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-ceo-killing/",
+      "snippet": "Luigi Mangione has been sentenced to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
+      "image": "https://www.cp24.com/resizer/v2/FZIYHNX4WSB6ICRAEHFDTJIVA4.jpg?auth=9ef6cdb9b968276c57bfb5555ff68d3704f7059ae4fe0d3ed2d1301f8f37ca3b&smart=true&width=1400&height=933",
+      "time": "Dec 18, 10:58 PM",
+      "coverage": 7,
+      "region": "ca",
+      "ts": 1797652706000
     },
     {
       "title": "Dutch villages to light candles on Christmas Eve for thousands of Canada's war dead",
@@ -332,7 +332,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 19, 8:28 AM",
-      "coverage": 8,
+      "coverage": 7,
       "region": "us",
       "ts": 1797686933000
     },
@@ -499,8 +499,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
