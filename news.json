@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 19, 2026, 4:44 PM ET",
+  "generated_at": "Dec 19, 2026, 4:48 PM ET",
   "date_key": "2026-12-19",
-  "updated_ts": 1797716680822,
+  "updated_ts": 1797716881181,
   "articles": [
     {
       "title": "Luigi Mangione Sentenced to 35 Years in Prison",
@@ -11,7 +11,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 19, 8:28 AM",
-      "coverage": 8,
+      "coverage": 7,
       "region": "us",
       "ts": 1797686933000
     },
@@ -94,17 +94,6 @@
       "ts": 1797711713000
     },
     {
-      "title": "Mandeep Lali out as TTC CEO",
-      "source": "CP24",
-      "url": "https://www.cp24.com/local/toronto/2026/12/18/mandeep-lali-out-as-ttc-ceo/",
-      "snippet": "Mandeep Lali is out of his job as head of the TTC following reports that millions of dollars in sole-source contracts were awarded outside of proper protocols.",
-      "image": "https://www.cp24.com/resizer/v2/GUYKKYTQFEQLXZUXOC26ECKCSY.jpg?auth=9443f9e34db45634254d1ef7d5102de014d5dc07ddf4f9b5645ea145bfcc2c26&smart=true&width=1400&height=933",
-      "time": "Dec 18, 8:31 PM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1797643892000
-    },
-    {
       "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
@@ -125,6 +114,17 @@
       "coverage": 2,
       "region": "ca",
       "ts": 1797712305000
+    },
+    {
+      "title": "Alberta data breach may affect personal info for 350,000 people",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/canada/2026/12/19/alberta-data-breach-may-affect-personal-info-for-350000-people/",
+      "snippet": "The Alberta government says about 350,000 people could be affected by a recent data breach that took health care and social insurance numbers.",
+      "image": "https://www.cp24.com/resizer/v2/T44IKSXKH5ORHBLV3ODUPZS3TA.jpg?auth=1e8a308b89b59f15f9a8431d8374a5ad9271cf90b8479e88c658d41a2cd2c8e0&smart=true&width=1400&height=974",
+      "time": "Dec 19, 3:31 PM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1797712263000
     },
     {
       "title": "Quebec police search for American fugitive who landed plane near Montreal",
@@ -171,7 +171,7 @@
       "snippet": "Luigi Mangione has been sentenced to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
       "image": "https://www.cp24.com/resizer/v2/FZIYHNX4WSB6ICRAEHFDTJIVA4.jpg?auth=9ef6cdb9b968276c57bfb5555ff68d3704f7059ae4fe0d3ed2d1301f8f37ca3b&smart=true&width=1400&height=933",
       "time": "Dec 18, 10:58 PM",
-      "coverage": 8,
+      "coverage": 7,
       "region": "ca",
       "ts": 1797652706000
     },
@@ -330,7 +330,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 19, 8:28 AM",
-      "coverage": 8,
+      "coverage": 7,
       "region": "us",
       "ts": 1797686933000
     },
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -603,6 +603,15 @@
       "image": "https://www.cp24.com/resizer/v2/NHEUGIGRKJHV5GA7AM4M2POFZ4.jpg?auth=244343125ce2fa674a580e5cd41f7a8ff175ad30ddb2d8723a64a296e627c5da&smart=true&width=1397&height=786"
     },
     {
+      "time": "4:37 PM",
+      "title": "CP24 — Melania Trump demands apology from lawmaker over Epstein comments",
+      "url": "https://www.cp24.com/news/world/2026/12/19/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
+      "ts": 1797716265000,
+      "region": "us",
+      "snippet": "U.S. first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they contained…",
+      "image": "https://www.cp24.com/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&smart=true&width=5616&height=3744"
+    },
+    {
       "time": "4:32 PM",
       "title": "CTV News — Canadian doctors warn the country’s hospitals aren’t ready for war",
       "url": "https://www.ctvnews.ca/world/article/canadian-doctors-warn-the-countrys-hospitals-arent-ready-for-war/",
@@ -639,7 +648,7 @@
     },
     {
       "time": "3:54 PM",
-      "title": "CP24 — A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+      "title": "CP24 — A massive storm threatens travel ahead of Christmas across the eastern half of the U.S.",
       "url": "https://www.cp24.com/news/world/2026/12/19/a-massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-us/",
       "ts": 1797713696000,
       "region": "us",
@@ -672,15 +681,6 @@
       "region": "ca",
       "snippet": "Cybersecurity attack exposed information including health cards and social insurance numbers",
       "image": "https://www.theglobeandmail.com/resizer/v2/GZ7JG2G2P5E4TCWE7U3MKYWQOA.jpg?auth=f5325307ea7ea6337c6717ea260728b782c8ba8d8713f83ff19d0804204f490c&smart=true&width=6960&height=4640"
-    },
-    {
-      "time": "3:31 PM",
-      "title": "CP24 — Alberta data breach may affect personal info for 350,000 people",
-      "url": "https://www.cp24.com/news/canada/2026/12/19/alberta-data-breach-may-affect-personal-info-for-350000-people/",
-      "ts": 1797712263000,
-      "region": "ca",
-      "snippet": "The Alberta government says about 350,000 people could be affected by a recent data breach that took health care and social insurance numbers.",
-      "image": "https://www.cp24.com/resizer/v2/T44IKSXKH5ORHBLV3ODUPZS3TA.jpg?auth=1e8a308b89b59f15f9a8431d8374a5ad9271cf90b8479e88c658d41a2cd2c8e0&smart=true&width=1400&height=974"
     },
     {
       "time": "3:21 PM",
