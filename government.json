@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 18, 2026, 7:25 PM ET",
+  "generated_at": "Dec 18, 2026, 8:00 PM ET",
   "date_key": "2026-12-18",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Indigenous Bar Association warns Bill C-39 could end up delaying major projects",
+      "url": "https://www.cp24.com/news/canada/2026/12/18/indigenous-bar-association-warns-bill-c-39-could-end-up-delaying-major-projects/",
+      "image": "https://www.cp24.com/resizer/v2/7RMPR5A425RVMJDV2IRWPD4AIE.jpg?auth=10327e9818a7b1e4065a6ee6631b9261754324113ad8b4c900ac0eda036805d6&smart=true&width=1400&height=1050",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Infrastructure",
+      "time": "Dec 18",
+      "date": "2026-12-19T00:46:16.000Z",
+      "group": "sector"
+    },
     {
       "title": "Carney says he will be working on U.S. trade deal over the holidays",
       "url": "https://www.cbc.ca/news/politics/carney-trump-trade-negotiations-interview-9.7467811?cmp=rss",
@@ -25,18 +37,6 @@
       "sector": "Trade",
       "time": "Dec 18",
       "date": "2026-12-18T21:20:07.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Canadian firm wins ‘largest in history’ contract to supply aerial drones for military",
-      "url": "https://www.cp24.com/news/canada/2026/12/18/canadian-firm-to-supply-840-drones-in-largest-drone-purchase-in-caf-history-joly-says/",
-      "image": "https://www.cp24.com/resizer/v2/YZ5WRNJE35CB3LO6FZDFCZBIIM.jpg?auth=2a686e6b7efa92fff274299f0abf4410cece67bd56785fe1a47a768b44c67939&smart=true&width=2048&height=1366",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Defence",
-      "time": "Dec 18",
-      "date": "2026-12-18T21:11:25.000Z",
       "group": "sector"
     },
     {
@@ -156,7 +156,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 18",
-      "date": "2026-12-19T00:25:52.950Z",
+      "date": "2026-12-19T01:00:11.361Z",
       "group": "policy"
     },
     {
@@ -254,6 +254,11 @@
       "kept": 3
     },
     {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
+    },
+    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 1
@@ -277,11 +282,6 @@
       "source": "CP24",
       "fetched": 200,
       "kept": 2
-    },
-    {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
     }
   ]
 }
