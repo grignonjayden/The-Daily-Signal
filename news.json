@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 19, 2026, 9:12 AM ET",
+  "generated_at": "Dec 19, 2026, 9:16 AM ET",
   "date_key": "2026-12-19",
-  "updated_ts": 1797689575564,
+  "updated_ts": 1797689775342,
   "articles": [
     {
       "title": "Luigi Mangione Sentenced to 35 Years in Prison",
@@ -446,6 +446,18 @@
       "ts": 1797688800000
     },
     {
+      "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+      "snippet": "Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 19, 9:00 AM",
+      "region": "us",
+      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1797688800000
+    },
+    {
       "title": "In this Ukrainian city, drones fire on anything that moves",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/canada/video-in-this-ukrainian-city-drones-fire-on-anything-that-moves/",
@@ -454,17 +466,6 @@
       "time": "Dec 19, 8:51 AM",
       "region": "world",
       "ts": 1797688317000
-    },
-    {
-      "title": "Burnham Faces Questions Over Sweeping UK Reforms",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-19/burnham-faces-questions-over-sweeping-uk-reforms-video",
-      "snippet": "Bloomberg Daybreak Europe Anchor Caroline Hepker joins Bloomberg This Weekend to discuss UK Prime Minister Andy Burnham’s sweeping reform agenda, including plans to abolish the House of Lords, expand social housing…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 19, 8:50 AM",
-      "region": "world",
-      "ts": 1797688236000
     },
     {
       "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
@@ -496,8 +497,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -603,6 +604,16 @@
       "image": "https://www.cp24.com/resizer/v2/ZZJ3C7TO35DQVL4DJWLCU3PB4I.png?auth=024d2f4208939f2c4f1da113d7f30082f965bda9323deda27049eb6b26a9e504&smart=true&width=1128&height=602"
     },
     {
+      "time": "8:50 AM",
+      "title": "Bloomberg — Burnham Faces Questions Over Sweeping UK Reforms",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/burnham-faces-questions-over-sweeping-uk-reforms-video",
+      "ts": 1797688236000,
+      "region": "world",
+      "snippet": "Bloomberg Daybreak Europe Anchor Caroline Hepker joins Bloomberg This Weekend to discuss UK Prime Minister Andy Burnham’s sweeping reform agenda, including plans to abolish the House of Lords, expand social housing…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "8:45 AM",
       "title": "MarketWatch — ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
@@ -682,15 +693,6 @@
       "region": "us",
       "snippet": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
       "image": "https://image.cnbcfm.com/api/v1/image/108574947-1797626616711-2612018_mi_04_mm_richardson_waldorf_fine_v100_00_12_15Still002.jpg?v=1797626720&w=1920&h=1080"
-    },
-    {
-      "time": "8:00 AM",
-      "title": "MarketWatch — Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-      "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-      "ts": 1797685200000,
-      "region": "us",
-      "snippet": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-      "image": "https://images.mktw.net/im-29492890"
     }
   ]
 }
