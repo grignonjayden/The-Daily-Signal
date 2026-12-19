@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 18, 2026, 7:12 PM ET",
+  "generated_at": "Dec 18, 2026, 7:15 PM ET",
   "date_key": "2026-12-18",
-  "updated_ts": 1797639130828,
+  "updated_ts": 1797639333198,
   "articles": [
     {
       "title": "Luigi Mangione gets more than 35 years in prison in CEO killing",
@@ -498,8 +498,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -586,6 +586,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "7:23 PM",
+      "title": "CP24 — Vaughan break-and-enter suspects used electric scooters to flee: police",
+      "url": "https://www.cp24.com/local/york/2026/12/18/vaughan-break-and-enter-suspects-used-electric-scooters-to-flee-police/",
+      "ts": 1797639797000,
+      "region": "ca",
+      "snippet": "Two suspects in a Vaughan residential break-and-enter left the scene on electric scooters, investigators said.",
+      "image": "https://www.cp24.com/resizer/v2/FKWSIFDV7VDH7DY46PGWRSIG6I.jpeg?auth=9676e796870f90e3f2f7da89b09dcc0baf88c6ef04ed35d57cd04b3d3ae1a6ef&smart=true&width=1920&height=1080"
+    },
     {
       "time": "7:14 PM",
       "title": "CP24 — Female genital cutting shows signs of resurgence in Kenya",
@@ -684,15 +693,6 @@
       "region": "ca",
       "snippet": "The Vancouver Whitecaps take to the pitch at B.C. Place on Friday night in pursuit of their first Major League Soccer title and first league championship in nearly 50 years.",
       "image": "https://www.cp24.com/resizer/v2/Q2T2MMZTLFFMVMCBA7S2TJKNSE.png?auth=7ca219abd311c9130021fc1998d69d7f06ae1cc1146c6ecf318ec319ead15a86&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "6:49 PM",
-      "title": "CP24 — Man gets life for 1994 murder of his neighbour after DNA breakthrough, prosecutors say",
-      "url": "https://www.cp24.com/news/world/2026/12/18/man-gets-life-for-1994-murder-of-his-neighbour-after-dna-breakthrough-prosecutors-say/",
-      "ts": 1797637765000,
-      "region": "us",
-      "snippet": "A North Texas man has been sentenced to life in prison for the 1994 murder of his next-door neighbor in Irving, bringing an end to what had become a decades-old cold case, prosecutors said.",
-      "image": "https://www.cp24.com/resizer/v2/KCYM47N2HZGLDFI3G6X2AE74QU.JPG?auth=b7d27905abd8b1e4b45a4729aaf868f988500aae8a413144579d7b34b7331708&smart=true&width=1024&height=576"
     }
   ]
 }
