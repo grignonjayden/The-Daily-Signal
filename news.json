@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 18, 2026, 10:39 PM ET",
+  "generated_at": "Dec 18, 2026, 10:43 PM ET",
   "date_key": "2026-12-18",
-  "updated_ts": 1797651588623,
+  "updated_ts": 1797651788017,
   "articles": [
     {
       "title": "Luigi Mangione gets more than 35 years in prison in CEO killing",
@@ -500,8 +500,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -588,6 +588,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "10:52 PM",
+      "title": "CP24 — Vancouver Whitecaps take on New England Revolution for the MLS Cup. LIVE updates here",
+      "url": "https://www.cp24.com/news/sports/2026/12/18/vancouver-whitecaps-take-on-new-england-revolution-for-the-mls-cup-live-updates-here/",
+      "ts": 1797652328000,
+      "region": "ca",
+      "snippet": "The Vancouver Whitecaps take to the pitch at B.C. Place on Friday night in pursuit of their first Major League Soccer title and first league championship in nearly 50 years.",
+      "image": "https://www.cp24.com/resizer/v2/FY4DE3IDYVAINPVO3RBCSBCKBQ.png?auth=b098126da86a1bb2110be4008503e4e2669fcbfd5d31df0cb0689b126db8776a&smart=true&width=1920&height=1080"
+    },
     {
       "time": "10:31 PM",
       "title": "CP24 — What’s really in India’s whiskey? Drinks giants fight disclosure rules",
@@ -686,15 +695,6 @@
       "region": "ca",
       "snippet": "The Security Council stressed that its top priorities must be to protect civilians caught in fighting in the volatile east and to carry out targeted offensive operations to neutralize armed groups.",
       "image": "https://www.cp24.com/resizer/v2/OGG3POJLKDPCYAYRYCXPLXVGVM.jpg?auth=be7b096697d8669095f143a84fe1044b3f3bfa073352179ca109a787de70ac56&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "9:35 PM",
-      "title": "CityNews — MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
-      "url": "https://toronto.citynews.ca/2026/12/18/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed/",
-      "ts": 1797647709000,
-      "region": "us",
-      "snippet": "SAN FRANCISCO (AP) — Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023.",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/06/3bc927664d65d47cc3c31282d8a09db9a133ff857b00b7c65f91bd354ae834ad.jpg"
     }
   ]
 }
