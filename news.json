@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 19, 2026, 6:09 PM ET",
+  "generated_at": "Dec 19, 2026, 6:13 PM ET",
   "date_key": "2026-12-19",
-  "updated_ts": 1797721785634,
+  "updated_ts": 1797721986582,
   "articles": [
     {
       "title": "Ottawa to cover therapy costs for civilian firefighters who responded to deadly Wainwright blaze",
@@ -10,7 +10,7 @@
       "snippet": "Civilian first responders who battled a deadly military base fire in Alberta earlier this fall will have their mental health care paid for by the federal government. National Defence Minister David McGuinty announced…",
       "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/8b700b879b4b141b5c344e30ef35dcd8f37afabc656523b61fee78e8d939a1b4.jpg",
       "time": "Dec 19, 4:53 PM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "ca",
       "ts": 1797717182000
     },
@@ -38,6 +38,17 @@
       "ts": 1797694889000
     },
     {
+      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+      "snippet": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108575172-17977214022026-12-19t212046z_1039935233_rc24bpamrfr7_rtrmadp_0_france-protest.jpeg?v=1797721446&w=1920&h=1080",
+      "time": "Dec 19, 6:05 PM",
+      "coverage": 5,
+      "region": "world",
+      "ts": 1797721522000
+    },
+    {
       "title": "Woman standing through sunroof in high-speed Toronto crash dies days later: police",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/toronto/article/woman-standing-through-sunroof-in-high-speed-toronto-crash-dies-days-later-police/",
@@ -47,17 +58,6 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1797720448000
-    },
-    {
-      "title": "Alberta data breach could affect 350,000 people, provincial government says",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/canada/article-alberta-data-breach-personal-info-people-affected/",
-      "snippet": "Cybersecurity attack exposed information including health cards and social insurance numbers",
-      "image": "https://www.theglobeandmail.com/resizer/v2/GZ7JG2G2P5E4TCWE7U3MKYWQOA.jpg?auth=f5325307ea7ea6337c6717ea260728b782c8ba8d8713f83ff19d0804204f490c&smart=true&width=6960&height=4640",
-      "time": "Dec 19, 3:32 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797712355000
     },
     {
       "title": "Dutch villages to light candles on Christmas Eve for thousands of Canada's war dead",
@@ -82,15 +82,15 @@
       "ts": 1797694107000
     },
     {
-      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
-      "snippet": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108575172-17977214022026-12-19t212046z_1039935233_rc24bpamrfr7_rtrmadp_0_france-protest.jpeg?v=1797721446&w=1920&h=1080",
-      "time": "Dec 19, 6:05 PM",
-      "coverage": 4,
-      "region": "world",
-      "ts": 1797721522000
+      "title": "Approximately 350K people impacted by cyberattack on Alberta government",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12199783/alberta-government-cyberattack-impacts-350k/",
+      "snippet": "Premier Danielle Smith told Global News Saturday that the testing system that was breached contained both real and fictitious information that the government is sorting through.",
+      "image": "https://globalnews.ca/wp-content/uploads/2021/06/20210602140656-1f4c46e2669a6d9797d5067cf67a65a92ae888ad57e77c0804c132c9c1bd1178.jpg?quality=65&#038;strip=all",
+      "time": "Dec 19, 5:45 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797720302000
     },
     {
       "title": "87-year-old woman struck by car in Etobicoke dies in hospital",
@@ -115,6 +115,18 @@
       "ts": 1797711713000
     },
     {
+      "title": "Supreme Court denounces racial profiling of Black drivers in landmark Quebec case",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-supreme-court-random-police-stops-quebec/",
+      "snippet": "Joseph-Christopher Luamba launched a court challenge after being randomly stopped by police several times",
+      "image": "https://www.theglobeandmail.com/resizer/v2/SYAOZXKISBDUXNIUL7DWZVDNVY.JPG?auth=192a560e0575681334743a3ff147e120147597f1bc18fd0f03b5bef0dbc164a7&smart=true&width=4132&height=3281",
+      "time": "Dec 18, 9:45 AM",
+      "coverage": 6,
+      "region": "ca",
+      "canus": true,
+      "ts": 1797605106000
+    },
+    {
       "title": "‘We have 250': Guelph man helps spread Christmas cheer with Minions street takeover",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/19/we-have-250-guelph-man-helps-spread-christmas-cheer-with-minions-street-takeover/",
@@ -137,26 +149,16 @@
       "ts": 1797643892000
     },
     {
-      "title": "Supreme Court says traffic stops unconstitutional and lead to racial profiling",
+      "title": "Quebec police search for American fugitive who landed plane near Montreal",
       "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/supreme-court-of-canada-set-to-rule-on-traffic-stops-and-racial-profiling/article_231c7bfc-e27e-57df-8c0c-b163e75b2e31.html",
-      "snippet": "MONTREAL - Civil rights groups are applauding the Supreme Court of Canada for striking down a section of a Quebec law that allows police to make arbitrary traffic stops.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/83/a83ff8a4-ce2c-5590-81a5-f4e1c7be8eb1/6b24f7401b270.image.jpg?resize=300%2C215",
-      "time": "Dec 18, 9:45 AM",
-      "coverage": 5,
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-police-search-for-american-fugitive-who-landed-plane-near-montreal/article_3556be7b-d9c4-53db-8ab3-26ba89915f55.html",
+      "snippet": "MONTREAL - Quebec provincial police say a manhunt is ongoing after an American fugitive landed a small plane at an airport near Montreal.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/7a/67af6a16-f843-543e-a7cc-301402430340/6b258ae51a817.image.jpg?resize=300%2C190",
+      "time": "Dec 18, 2:33 PM",
+      "coverage": 4,
       "region": "ca",
       "canus": true,
-      "ts": 1797605102000
-    },
-    {
-      "title": "McMahon Stadium replacement could follow Foothills Fieldhouse project: Committee",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12199082/foothills-multisport-fieldhouse-committee/",
-      "snippet": "A city committee said Friday shovels could go in the ground on Calgary's long-awaited Foothills Multisport Fieldhouse project sometime in 2028.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/FIELDHOUSE-COMMITTEE-THUMBNAIL.jpg?quality=65&#038;strip=all",
-      "time": "Dec 19, 6:04 PM",
-      "region": "ca",
-      "ts": 1797721480000
+      "ts": 1797622399000
     }
   ],
   "articles_ca": [
@@ -167,7 +169,7 @@
       "snippet": "Civilian first responders who battled a deadly military base fire in Alberta earlier this fall will have their mental health care paid for by the federal government. National Defence Minister David McGuinty announced…",
       "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/8b700b879b4b141b5c344e30ef35dcd8f37afabc656523b61fee78e8d939a1b4.jpg",
       "time": "Dec 19, 4:53 PM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "ca",
       "ts": 1797717182000
     },
@@ -205,17 +207,6 @@
       "ts": 1797720448000
     },
     {
-      "title": "Alberta data breach could affect 350,000 people, provincial government says",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/canada/article-alberta-data-breach-personal-info-people-affected/",
-      "snippet": "Cybersecurity attack exposed information including health cards and social insurance numbers",
-      "image": "https://www.theglobeandmail.com/resizer/v2/GZ7JG2G2P5E4TCWE7U3MKYWQOA.jpg?auth=f5325307ea7ea6337c6717ea260728b782c8ba8d8713f83ff19d0804204f490c&smart=true&width=6960&height=4640",
-      "time": "Dec 19, 3:32 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797712355000
-    },
-    {
       "title": "Dutch villages to light candles on Christmas Eve for thousands of Canada's war dead",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/canada/article/dutch-villages-to-light-candles-on-christmas-eve-for-thousands-of-canadas-war-dead/",
@@ -236,6 +227,17 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1797694107000
+    },
+    {
+      "title": "Approximately 350K people impacted by cyberattack on Alberta government",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12199783/alberta-government-cyberattack-impacts-350k/",
+      "snippet": "Premier Danielle Smith told Global News Saturday that the testing system that was breached contained both real and fictitious information that the government is sorting through.",
+      "image": "https://globalnews.ca/wp-content/uploads/2021/06/20210602140656-1f4c46e2669a6d9797d5067cf67a65a92ae888ad57e77c0804c132c9c1bd1178.jpg?quality=65&#038;strip=all",
+      "time": "Dec 19, 5:45 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797720302000
     },
     {
       "title": "87-year-old woman struck by car in Etobicoke dies in hospital",
@@ -260,6 +262,18 @@
       "ts": 1797708032000
     },
     {
+      "title": "Supreme Court denounces racial profiling of Black drivers in landmark Quebec case",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-supreme-court-random-police-stops-quebec/",
+      "snippet": "Joseph-Christopher Luamba launched a court challenge after being randomly stopped by police several times",
+      "image": "https://www.theglobeandmail.com/resizer/v2/SYAOZXKISBDUXNIUL7DWZVDNVY.JPG?auth=192a560e0575681334743a3ff147e120147597f1bc18fd0f03b5bef0dbc164a7&smart=true&width=4132&height=3281",
+      "time": "Dec 18, 9:45 AM",
+      "coverage": 6,
+      "region": "ca",
+      "canus": true,
+      "ts": 1797605106000
+    },
+    {
       "title": "‘We have 250': Guelph man helps spread Christmas cheer with Minions street takeover",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/19/we-have-250-guelph-man-helps-spread-christmas-cheer-with-minions-street-takeover/",
@@ -282,26 +296,16 @@
       "ts": 1797643892000
     },
     {
-      "title": "Supreme Court says traffic stops unconstitutional and lead to racial profiling",
+      "title": "Quebec police search for American fugitive who landed plane near Montreal",
       "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/supreme-court-of-canada-set-to-rule-on-traffic-stops-and-racial-profiling/article_231c7bfc-e27e-57df-8c0c-b163e75b2e31.html",
-      "snippet": "MONTREAL - Civil rights groups are applauding the Supreme Court of Canada for striking down a section of a Quebec law that allows police to make arbitrary traffic stops.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/83/a83ff8a4-ce2c-5590-81a5-f4e1c7be8eb1/6b24f7401b270.image.jpg?resize=300%2C215",
-      "time": "Dec 18, 9:45 AM",
-      "coverage": 5,
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-police-search-for-american-fugitive-who-landed-plane-near-montreal/article_3556be7b-d9c4-53db-8ab3-26ba89915f55.html",
+      "snippet": "MONTREAL - Quebec provincial police say a manhunt is ongoing after an American fugitive landed a small plane at an airport near Montreal.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/7a/67af6a16-f843-543e-a7cc-301402430340/6b258ae51a817.image.jpg?resize=300%2C190",
+      "time": "Dec 18, 2:33 PM",
+      "coverage": 4,
       "region": "ca",
       "canus": true,
-      "ts": 1797605102000
-    },
-    {
-      "title": "McMahon Stadium replacement could follow Foothills Fieldhouse project: Committee",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12199082/foothills-multisport-fieldhouse-committee/",
-      "snippet": "A city committee said Friday shovels could go in the ground on Calgary's long-awaited Foothills Multisport Fieldhouse project sometime in 2028.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/FIELDHOUSE-COMMITTEE-THUMBNAIL.jpg?quality=65&#038;strip=all",
-      "time": "Dec 19, 6:04 PM",
-      "region": "ca",
-      "ts": 1797721480000
+      "ts": 1797622399000
     },
     {
       "title": "Can Trump Sustain His Embrace of Xi?",
@@ -337,7 +341,7 @@
       "snippet": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
       "image": "https://image.cnbcfm.com/api/v1/image/108575172-17977214022026-12-19t212046z_1039935233_rc24bpamrfr7_rtrmadp_0_france-protest.jpeg?v=1797721446&w=1920&h=1080",
       "time": "Dec 19, 6:05 PM",
-      "coverage": 4,
+      "coverage": 5,
       "region": "world",
       "ts": 1797721522000
     },
@@ -599,6 +603,15 @@
       "image": "https://www.cp24.com/resizer/v2/7LKKT6AOIZDJTBC2LVP4KD7474.JPG?auth=b9bf5dd05119ff2517ea9dd6d62af400548025fbcb1e92207f57f7631684c008&smart=true&width=844&height=466"
     },
     {
+      "time": "6:04 PM",
+      "title": "Global News — McMahon Stadium replacement could follow Foothills Fieldhouse project: Committee",
+      "url": "https://globalnews.ca/news/12199082/foothills-multisport-fieldhouse-committee/",
+      "ts": 1797721480000,
+      "region": "ca",
+      "snippet": "A city committee said Friday shovels could go in the ground on Calgary's long-awaited Foothills Multisport Fieldhouse project sometime in 2028.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/FIELDHOUSE-COMMITTEE-THUMBNAIL.jpg?quality=65&#038;strip=all"
+    },
+    {
       "time": "6:03 PM",
       "title": "CP24 — 2 women injured, including 1 critically, following shooting in downtown Toronto",
       "url": "https://www.cp24.com/local/toronto/2026/12/19/2-women-seriously-injured-after-shooting-in-downtown-toronto-paramedics/",
@@ -624,15 +637,6 @@
       "region": "ca",
       "snippet": "The University of Toronto is instructing professors and academic leaders to prepare to work offline sometime during the next 60 days.",
       "image": "https://www.cp24.com/resizer/v2/E2XZSVI3HU5TRC4DHWOZGMPYTY.jpg?auth=c2eed0752a37ded3c9e8136fe3fb3069292b04711afd7de3c99b8073803987e2&smart=true&width=1400&height=985"
-    },
-    {
-      "time": "5:45 PM",
-      "title": "Global News — Approximately 350K people impacted by cyberattack on Alberta government",
-      "url": "https://globalnews.ca/news/12199783/alberta-government-cyberattack-impacts-350k/",
-      "ts": 1797720302000,
-      "region": "ca",
-      "snippet": "Premier Danielle Smith told Global News Saturday that the testing system that was breached contained both real and fictitious information that the government is sorting through.",
-      "image": "https://globalnews.ca/wp-content/uploads/2021/06/20210602140656-1f4c46e2669a6d9797d5067cf67a65a92ae888ad57e77c0804c132c9c1bd1178.jpg?quality=65&#038;strip=all"
     },
     {
       "time": "5:42 PM",
