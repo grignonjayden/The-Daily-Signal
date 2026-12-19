@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 18, 2026, 7:53 PM ET",
+  "generated_at": "Dec 18, 2026, 7:56 PM ET",
   "date_key": "2026-12-18",
-  "updated_ts": 1797641593301,
+  "updated_ts": 1797641794917,
   "articles": [
     {
       "title": "Luigi Mangione gets more than 35 years in prison in CEO killing",
@@ -343,6 +343,17 @@
       "ts": 1797640221000
     },
     {
+      "title": "Trump says he’ll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/19/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops-from-south-korea/",
+      "snippet": "U.S. President Donald Trump said Friday he plans to meet next year with North Korea’s leader while also warning South Korea that he could pull U.S. troops from that country unless Seoul reaches a deal with his…",
+      "image": "https://www.cp24.com/resizer/v2/CMSUGLQF3BYV7B7SEAUTPEVCOQ.jpg?auth=45ee42edcbceec4b9de1d872a48b4f9ed3f18c196063b7b3baa57be8b8c8769d&smart=true&width=1400&height=933",
+      "time": "Dec 18, 7:25 PM",
+      "coverage": 4,
+      "region": "us",
+      "ts": 1797639933000
+    },
+    {
       "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
@@ -387,17 +398,6 @@
       "coverage": 3,
       "region": "us",
       "ts": 1797640824000
-    },
-    {
-      "title": "Trump says he’ll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/19/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops-from-south-korea/",
-      "snippet": "U.S. President Donald Trump said Friday he plans to meet next year with North Korea’s leader while also warning South Korea that he could pull U.S. troops from that country unless Seoul reaches a deal with his…",
-      "image": "https://www.cp24.com/resizer/v2/CMSUGLQF3BYV7B7SEAUTPEVCOQ.jpg?auth=45ee42edcbceec4b9de1d872a48b4f9ed3f18c196063b7b3baa57be8b8c8769d&smart=true&width=1400&height=933",
-      "time": "Dec 18, 7:25 PM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1797639933000
     },
     {
       "title": "Creation of new centrist coalition has caused 'a rift,' says senator",
@@ -496,8 +496,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
