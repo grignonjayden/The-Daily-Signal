@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 19, 2026, 12:52 PM ET",
+  "generated_at": "Dec 19, 2026, 12:55 PM ET",
   "date_key": "2026-12-19",
-  "updated_ts": 1797702746899,
+  "updated_ts": 1797702947747,
   "articles": [
     {
       "title": "First Nations file Natural Resources Transfer Acts lawsuit against Canada, Alberta",
@@ -499,8 +499,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -587,6 +587,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "12:50 PM",
+      "title": "CP24 — Ukraine charges a suspect in the Kyiv car bomb that killed a military commander",
+      "url": "https://www.cp24.com/news/world/2026/12/19/ukraine-charges-a-suspect-in-the-kyiv-car-bomb-that-killed-a-military-commander/",
+      "ts": 1797702633000,
+      "region": "world",
+      "snippet": "Ukraine’s security service has charged a man with organizing a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three other people, officials said Saturday.",
+      "image": "https://www.cp24.com/resizer/v2/QPQ7ZVLTH53BDJ45EQFSFLO3DE.jpg?auth=6dfdfff77507f4109c3a91c2f5b357fd6a4dea7fe1c2bb9f60b571c891d038b6&smart=true&width=1400&height=933"
+    },
     {
       "time": "12:41 PM",
       "title": "Bloomberg — Sofar Sounds Looks to Expand Global Concert Footprint",
@@ -687,15 +696,6 @@
       "region": "us",
       "snippet": "U.S. Federal Aviation Administration officials are pushing for artificial intelligence to take over some duties performed by human air traffic controllers, the New York Times reported, in a story that the FAA refuted…",
       "image": "https://www.cp24.com/resizer/v2/SNLHM57JNPBAA2VAY4DOMRIJIM.jpg?auth=fc2bfe73c4bc67970481d6a6fc1988eda9a2a109136e0d6a59aae68b135b496b&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "10:30 AM",
-      "title": "CNBC — You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
-      "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
-      "ts": 1797694201000,
-      "region": "us",
-      "snippet": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108574638-1797607308310-gettyimages-2203575344-rjtls033d.jpeg?v=1797607410&w=1920&h=1080"
     }
   ]
 }
