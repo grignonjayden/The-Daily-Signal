@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 19, 2026, 3:58 AM ET",
+  "generated_at": "Dec 19, 2026, 4:01 AM ET",
   "date_key": "2026-12-19",
-  "updated_ts": 1797670709612,
+  "updated_ts": 1797670911145,
   "articles": [
     {
       "title": "Luigi Mangione gets more than 35 years in prison in CEO killing",
@@ -95,17 +95,6 @@
       "ts": 1797622399000
     },
     {
-      "title": "Stocks close higher for third day but Micron weighs on chip rally",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH1X2_L.jpg",
-      "time": "Dec 18, 7:30 PM",
-      "coverage": 4,
-      "region": "us",
-      "ts": 1797640221000
-    },
-    {
       "title": "B.C. lifts student loan freeze for 185 post-secondary institutions",
       "source": "Toronto Star",
       "url": "https://www.thestar.com/news/canada/british-columbia/cp-newsalert-b-c-lifts-student-loan-freeze-for-185-institutions/article_2476a4d3-7827-58ca-bc6c-ba4877f40d12.html",
@@ -160,6 +149,17 @@
       "coverage": 4,
       "region": "us",
       "ts": 1797612218000
+    },
+    {
+      "title": "Stocks close higher for third day but Micron weighs on chip rally",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH1X2_L.jpg",
+      "time": "Dec 18, 7:30 PM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797640221000
     }
   ],
   "articles_ca": [
@@ -345,29 +345,6 @@
       "ts": 1797655224000
     },
     {
-      "title": "Stocks close higher for third day but Micron weighs on chip rally",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH1X2_L.jpg",
-      "time": "Dec 18, 7:30 PM",
-      "coverage": 4,
-      "region": "us",
-      "ts": 1797640221000
-    },
-    {
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "snippet": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg",
-      "time": "Dec 18, 2:48 AM",
-      "coverage": 5,
-      "region": "world",
-      "affects": "Canada shares North American defence with the U.S. through NORAD and NATO.",
-      "ts": 1797580101000
-    },
-    {
       "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
@@ -413,6 +390,17 @@
       "ts": 1797610274000
     },
     {
+      "title": "Stocks close higher for third day but Micron weighs on chip rally",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH1X2_L.jpg",
+      "time": "Dec 18, 7:30 PM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797640221000
+    },
+    {
       "title": "Anthropic expands Claude safeguards on AI research",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
@@ -432,6 +420,18 @@
       "coverage": 2,
       "region": "us",
       "ts": 1797665345000
+    },
+    {
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "snippet": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg",
+      "time": "Dec 18, 2:48 AM",
+      "coverage": 4,
+      "region": "world",
+      "affects": "Canada shares North American defence with the U.S. through NORAD and NATO.",
+      "ts": 1797580101000
     },
     {
       "title": "Burnham denies rift with King Charles III over U.K. leader’s plan to replace House of Lords",
@@ -501,6 +501,7 @@
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
