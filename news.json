@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 6:21 PM ET",
+  "generated_at": "Dec 20, 2026, 6:25 PM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797808919610,
+  "updated_ts": 1797809118955,
   "articles": [
     {
       "title": "Another 16-year-old charged with murder after deadly home invasion in affluent Toronto neighbourhood",
@@ -142,11 +142,11 @@
       "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
       "snippet": "The moves come ahead of a holiday-shortened trading week after the three major averages posted weekly gains.",
       "image": "https://image.cnbcfm.com/api/v1/image/108574709-17976126472026-12-18t164822z_1832125959_rc2eapa5dfj4_rtrmadp_0_usa-stocks.jpeg?v=1797612733&w=1920&h=1080",
-      "time": "Dec 20, 6:19 PM",
+      "time": "Dec 20, 6:21 PM",
       "coverage": 2,
       "region": "us",
       "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1797808777000
+      "ts": 1797808895000
     },
     {
       "title": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
@@ -346,11 +346,11 @@
       "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
       "snippet": "The moves come ahead of a holiday-shortened trading week after the three major averages posted weekly gains.",
       "image": "https://image.cnbcfm.com/api/v1/image/108574709-17976126472026-12-18t164822z_1832125959_rc2eapa5dfj4_rtrmadp_0_usa-stocks.jpeg?v=1797612733&w=1920&h=1080",
-      "time": "Dec 20, 6:19 PM",
+      "time": "Dec 20, 6:21 PM",
       "coverage": 2,
       "region": "us",
       "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1797808777000
+      "ts": 1797808895000
     },
     {
       "title": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
@@ -495,8 +495,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -583,6 +583,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "6:31 PM",
+      "title": "CP24 — Flying south this winter? Canada has travel advisories for these popular destinations",
+      "url": "https://www.cp24.com/news/canada/2026/12/18/flying-south-this-winter-canada-has-travel-advisories-for-these-popular-destinations/",
+      "ts": 1797809505000,
+      "region": "ca",
+      "snippet": "Experts say it’s important for all Canadians preparing to travel this holiday season to research their destinations beforehand, consult a travel expert, secure insurance and find out whether the government has issued…",
+      "image": "https://www.cp24.com/resizer/v2/YWNRQ2VZQBFJLGGIGSUMGLSW3I.jpg?auth=47a357634c51bd2a75d32d884898116f6772b03122cfbb0e654f389a45da4441&smart=true&width=3000&height=1688"
+    },
     {
       "time": "6:28 PM",
       "title": "CP24 — Historic U.S. schooner heading home after months stuck in N.S. harbour",
@@ -681,15 +690,6 @@
       "region": "ca",
       "snippet": "The July 2021 flight landed safely in Copenhagen but a report found a software error led to both engines automatically being shut down when it landed.",
       "image": "https://globalnews.ca/wp-content/uploads/2026/12/airplane-tsb.jpg?quality=65&#038;strip=all"
-    },
-    {
-      "time": "5:30 PM",
-      "title": "CP24 — 14-year-old from Alberta dies in B.C. avalanche",
-      "url": "https://www.cp24.com/news/canada/2026/12/20/14-year-old-from-alberta-dies-in-bc-avalanche/",
-      "ts": 1797805829000,
-      "region": "ca",
-      "snippet": "A teenager snowmobiling with his father died after being buried by an avalanche in southeastern B.C. Saturday, according to authorities.",
-      "image": "https://www.cp24.com/resizer/v2/RMWBAG233OVUAF743LNZZ5GT2I.jpg?auth=aed156e4c249be3aedd086ca35b09f112845c5ecbc87c8c80e11f88ebaa427ba&smart=true&width=800&height=449"
     }
   ]
 }
