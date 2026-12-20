@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 11:13 AM ET",
+  "generated_at": "Dec 20, 2026, 11:17 AM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797783228092,
+  "updated_ts": 1797783438141,
   "articles": [
     {
       "title": "Canada's non-U.S. exports rise as work continues to diversify global trade",
@@ -494,8 +494,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -582,6 +582,23 @@
     }
   ],
   "ticker": [
+    {
+      "time": "11:23 AM",
+      "title": "CP24 — Pedestrian sent to hospital with life-threatening injuries in Don Mills hit-and-run: police",
+      "url": "https://www.cp24.com/local/toronto/2026/12/20/pedestrian-sent-to-hospital-with-life-threatening-injuries-in-don-mills-hit-and-run-police/",
+      "ts": 1797783814000,
+      "region": "ca",
+      "snippet": "A pedestrian has been taken to the hospital with life-threatening injuries following a hit-and-run in Don Mills, Toronto police say.",
+      "image": "https://www.cp24.com/resizer/v2/BX3GZC4RNZDLHPXIDMKNWSETOQ.png?auth=5527293c419a17ab15869f114f6db59f4c523717b02e6b6ac7b593cdb3446c0f&smart=true&width=1167&height=625"
+    },
+    {
+      "time": "11:06 AM",
+      "title": "Investing.com — US Senate rejects Trump’s FTC pick as departing Republicans join Democrats",
+      "url": "https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
+      "ts": 1797782780000,
+      "region": "us",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ048_L.jpg"
+    },
     {
       "time": "11:05 AM",
       "title": "Bloomberg — South East Water Mulls Funding Options Including New Investors",
@@ -673,25 +690,6 @@
       "region": "ca",
       "snippet": "John Tavares stood up for head coach Jim Hiller after another tough loss and fans calling for him to be fired.",
       "image": "https://www.cp24.com/resizer/v2/7A6EQP7FLJBUZKTFVWPKFIKLQI.jpg?auth=fc311460bdde23db959eca107ea43b6cdb8ea8b10783dc54530ab451a39d3d33&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "10:07 AM",
-      "title": "CP24 — Pedestrian sent to hospital after hit-and-run in Mississauga",
-      "url": "https://www.cp24.com/local/peel/2026/12/20/pedestrian-sent-to-hospital-after-hit-and-run-in-mississauga/",
-      "ts": 1797779249000,
-      "region": "ca",
-      "snippet": "A pedestrian has been rushed to the hospital following a hit-and-run in Mississauga early Sunday morning.",
-      "image": "https://www.cp24.com/resizer/v2/LV3FBNOZYE24H7UNISY3S42KTQ.jpg?auth=ca4c2de194a44df892c8ff0ac810f3d74ce689cc604bbb5854292d5fe7ca38cd&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "10:04 AM",
-      "title": "Bloomberg — What We Learned About AI in 2026",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-20/what-we-learned-about-ai-in-2026-video",
-      "ts": 1797779051000,
-      "region": "us",
-      "snippet": "From unprecedented spending to market volatility and growing fears of a bubble, 2026 was a topsy-turvy year in AI. Harvard Economics Professor Jason Furman explains why he’s getting nervous about the US jobs market…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
