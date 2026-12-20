@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 6:13 AM ET",
+  "generated_at": "Dec 20, 2026, 6:17 AM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797765226609,
+  "updated_ts": 1797765441661,
   "articles": [
     {
       "title": "Canada to cover costs of CFB Wainwright firefighters’ trauma care",
@@ -36,17 +36,6 @@
       "region": "ca",
       "canus": true,
       "ts": 1797764400000
-    },
-    {
-      "title": "First Nations file Natural Resources Transfer Acts lawsuit against Canada, Alberta",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/canada/article-first-nations-natural-resources-transfer-acts-lawsuit/",
-      "snippet": "Nations argue governments breached honour of the Crown, call to develop governance framework for water",
-      "image": "https://www.theglobeandmail.com/resizer/v2/Y376FRJNMBHI5MXVOYB5OOIOCM.JPG?auth=36d8e03985c3ee65966393d63e437d9f3a649e94175633abf72e4cefb2f726f4&smart=true&width=6596&height=4344",
-      "time": "Dec 19, 10:41 AM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1797694889000
     },
     {
       "title": "Luigi Mangione Sentenced to 35 Years in Prison",
@@ -103,6 +92,17 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1797707391000
+    },
+    {
+      "title": "First Nations file Natural Resources Transfer Acts lawsuit against Canada, Alberta",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-first-nations-natural-resources-transfer-acts-lawsuit/",
+      "snippet": "Nations argue governments breached honour of the Crown, call to develop governance framework for water",
+      "image": "https://www.theglobeandmail.com/resizer/v2/Y376FRJNMBHI5MXVOYB5OOIOCM.JPG?auth=36d8e03985c3ee65966393d63e437d9f3a649e94175633abf72e4cefb2f726f4&smart=true&width=6596&height=4344",
+      "time": "Dec 19, 10:41 AM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1797694889000
     },
     {
       "title": "Woman, 87, dies after being struck by vehicle in Etobicoke",
@@ -194,17 +194,6 @@
       "ts": 1797764400000
     },
     {
-      "title": "First Nations file Natural Resources Transfer Acts lawsuit against Canada, Alberta",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/canada/article-first-nations-natural-resources-transfer-acts-lawsuit/",
-      "snippet": "Nations argue governments breached honour of the Crown, call to develop governance framework for water",
-      "image": "https://www.theglobeandmail.com/resizer/v2/Y376FRJNMBHI5MXVOYB5OOIOCM.JPG?auth=36d8e03985c3ee65966393d63e437d9f3a649e94175633abf72e4cefb2f726f4&smart=true&width=6596&height=4344",
-      "time": "Dec 19, 10:41 AM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1797694889000
-    },
-    {
       "title": "Kucherov, Hedman lead Lightning to 5-1 win, hand Maple Leafs fourth straight loss",
       "source": "CP24",
       "url": "https://www.cp24.com/news/sports/2026/12/20/kucherov-hedman-lead-lightning-to-5-1-win-hand-maple-leafs-fourth-straight-loss/",
@@ -236,6 +225,17 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1797707391000
+    },
+    {
+      "title": "First Nations file Natural Resources Transfer Acts lawsuit against Canada, Alberta",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-first-nations-natural-resources-transfer-acts-lawsuit/",
+      "snippet": "Nations argue governments breached honour of the Crown, call to develop governance framework for water",
+      "image": "https://www.theglobeandmail.com/resizer/v2/Y376FRJNMBHI5MXVOYB5OOIOCM.JPG?auth=36d8e03985c3ee65966393d63e437d9f3a649e94175633abf72e4cefb2f726f4&smart=true&width=6596&height=4344",
+      "time": "Dec 19, 10:41 AM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1797694889000
     },
     {
       "title": "Woman, 87, dies after being struck by vehicle in Etobicoke",
@@ -489,9 +489,9 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -579,6 +579,24 @@
   ],
   "ticker": [
     {
+      "time": "6:12 AM",
+      "title": "CP24 — Maple Leafs in search of answers after another loss, fans calling for Hiller's firing",
+      "url": "https://www.cp24.com/news/sports/2026/12/20/maple-leafs-in-search-of-answers-after-another-loss-fans-calling-for-hillers-firing/",
+      "ts": 1797765132000,
+      "region": "ca",
+      "snippet": "John Tavares stood up for head coach Jim Hiller after another tough loss and fans calling for him to be fired.",
+      "image": "https://www.cp24.com/resizer/v2/7A6EQP7FLJBUZKTFVWPKFIKLQI.jpg?auth=fc311460bdde23db959eca107ea43b6cdb8ea8b10783dc54530ab451a39d3d33&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "6:07 AM",
+      "title": "CP24 — Pedestrian sent to hospital after hit-and-run in Mississauga",
+      "url": "https://www.cp24.com/local/peel/2026/12/20/pedestrian-sent-to-hospital-after-hit-and-run-in-mississauga/",
+      "ts": 1797764849000,
+      "region": "ca",
+      "snippet": "A pedestrian has been rushed to the hospital following a hit-and-run in Mississauga early Sunday morning.",
+      "image": "https://www.cp24.com/resizer/v2/LV3FBNOZYE24H7UNISY3S42KTQ.jpg?auth=ca4c2de194a44df892c8ff0ac810f3d74ce689cc604bbb5854292d5fe7ca38cd&smart=true&width=1400&height=933"
+    },
+    {
       "time": "6:00 AM",
       "title": "CP24 — ‘We have to get them out’: Two B.C. orcas face hungry holidays trapped in basin",
       "url": "https://www.cp24.com/news/canada/2026/12/20/we-have-to-get-them-out-two-bc-orcas-face-hungry-holidays-trapped-in-basin/",
@@ -589,21 +607,21 @@
     },
     {
       "time": "6:00 AM",
-      "title": "CP24 — Does Winnipeg live up to its title as Canada’s Christmas Capital?",
-      "url": "https://www.cp24.com/news/canada/2026/12/20/weve-embraced-christmas-does-winnipeg-live-up-to-its-title-as-canadas-christmas-capital/",
-      "ts": 1797764400000,
-      "region": "ca",
-      "snippet": "It’s beginning to look a lot like Christmas in a Canadian city that holds the title of the country's 'Christmas Capital.'",
-      "image": "https://www.cp24.com/resizer/v2/RF4I6FZANJEMBPZXDRCCMLVYMI.jpg?auth=cbb66ef08cfd5f7c5de4d7d989b13f5edfb6bec2b7c784d19f2c6edd3ba71170&smart=true&width=1977&height=1106"
-    },
-    {
-      "time": "6:00 AM",
       "title": "CP24 — Neurological diseases the cause of around 1 in 6 deaths in Canada: research",
       "url": "https://www.cp24.com/news/canada/2026/12/20/neurological-diseases-the-cause-of-around-1-in-6-deaths-in-canada-research/",
       "ts": 1797764400000,
       "region": "ca",
       "snippet": "New research has found that neurological diseases account for around one-in-six deaths in Canada.",
       "image": "https://www.cp24.com/resizer/v2/VWVUNZFQ7ZDPJEF2CAWVMXAOME.jpg?auth=929b804e97467d39a15d4ff6ddf8bf9130bb7e901e0bbbe0d7e83e8f990152f5&smart=true&width=6240&height=4160"
+    },
+    {
+      "time": "6:00 AM",
+      "title": "CP24 — Does Winnipeg live up to its title as Canada’s Christmas Capital?",
+      "url": "https://www.cp24.com/news/canada/2026/12/20/weve-embraced-christmas-does-winnipeg-live-up-to-its-title-as-canadas-christmas-capital/",
+      "ts": 1797764400000,
+      "region": "ca",
+      "snippet": "It’s beginning to look a lot like Christmas in a Canadian city that holds the title of the country's 'Christmas Capital.'",
+      "image": "https://www.cp24.com/resizer/v2/RF4I6FZANJEMBPZXDRCCMLVYMI.jpg?auth=cbb66ef08cfd5f7c5de4d7d989b13f5edfb6bec2b7c784d19f2c6edd3ba71170&smart=true&width=1977&height=1106"
     },
     {
       "time": "5:00 AM",
@@ -665,23 +683,6 @@
       "region": "us",
       "snippet": "Israeli police said protesters hurled stones, lit fireworks, and started a fire on the road, injuring six police officers.",
       "image": "https://image.cnbcfm.com/api/v1/image/108575186-1797752280165-gettyimages-2310015920-AFP_E32F983.jpeg?v=1797752296&w=1920&h=1080"
-    },
-    {
-      "time": "2:24 AM",
-      "title": "Investing.com — US Senate defeats Mufarrige to serve on Federal Trade Commission",
-      "url": "https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
-      "ts": 1797751463000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ048_L.jpg"
-    },
-    {
-      "time": "1:58 AM",
-      "title": "CP24 — Bucks fined US$15M, lose 2 first-round picks and GM is suspended for salary cap circumvention: NBA",
-      "url": "https://www.cp24.com/news/sports/2026/12/20/bucks-fined-us15m-lose-2-first-round-picks-and-gm-is-suspended-for-salary-cap-circumvention-nba/",
-      "ts": 1797749934000,
-      "region": "ca",
-      "snippet": "The Milwaukee Bucks were fined US$15 million and will forfeit two first-round draft picks for violating salary cap circumvention rules related to this past summer’s signing of Gary Trent Jr., the NBA announced…",
-      "image": "https://www.cp24.com/resizer/v2/PIWN4IZKSXCVBOC556WNHYXOG4.jpg?auth=ac708966d90c2f20638d0817fd2bbc125be9e6b985e70c3e927b6fb5217fd2b7&smart=true&width=1400&height=933"
     }
   ]
 }
