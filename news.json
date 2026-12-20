@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 4:12 PM ET",
+  "generated_at": "Dec 20, 2026, 4:15 PM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797801148997,
+  "updated_ts": 1797801349501,
   "articles": [
     {
       "title": "Another 16-year-old charged with second-degree murder after Toronto musician killed in home invasion",
@@ -104,6 +104,17 @@
       "ts": 1797776348000
     },
     {
+      "title": "Vehicle of interest identified after man seriously injured in Don Mills hit-and-run",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/20/man-seriously-injured-in-don-mills-hit-and-run/",
+      "snippet": "Toronto police are searching for a vehicle of interest after a man was seriously injured in a suspected hit-and-run in the Don Mills area overnight.",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/20/don-mills-ped-struck-dec-20.jpg",
+      "time": "Dec 20, 8:28 AM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797773283000
+    },
+    {
       "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
@@ -113,17 +124,6 @@
       "coverage": 3,
       "region": "us",
       "ts": 1797800621000
-    },
-    {
-      "title": "Driver and 2 pedestrians injured in serious Richmond Hill car crash",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/20/2-people-injured-in-serious-richmond-hill-car-crash/",
-      "snippet": "A driver and two pedestrians were injured during a serious collision in Richmond Hill on Sunday, according to York Regional Police. Emergency crews were called to the area of Yonge Street and 16th Avenue just after…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/06/york-region-paramedics-2.jpg",
-      "time": "Dec 20, 1:47 PM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1797792455000
     },
     {
       "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
@@ -262,15 +262,15 @@
       "ts": 1797776348000
     },
     {
-      "title": "Driver and 2 pedestrians injured in serious Richmond Hill car crash",
+      "title": "Vehicle of interest identified after man seriously injured in Don Mills hit-and-run",
       "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/20/2-people-injured-in-serious-richmond-hill-car-crash/",
-      "snippet": "A driver and two pedestrians were injured during a serious collision in Richmond Hill on Sunday, according to York Regional Police. Emergency crews were called to the area of Yonge Street and 16th Avenue just after…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/06/york-region-paramedics-2.jpg",
-      "time": "Dec 20, 1:47 PM",
-      "coverage": 2,
+      "url": "https://toronto.citynews.ca/2026/12/20/man-seriously-injured-in-don-mills-hit-and-run/",
+      "snippet": "Toronto police are searching for a vehicle of interest after a man was seriously injured in a suspected hit-and-run in the Don Mills area overnight.",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/20/don-mills-ped-struck-dec-20.jpg",
+      "time": "Dec 20, 8:28 AM",
+      "coverage": 3,
       "region": "ca",
-      "ts": 1797792455000
+      "ts": 1797773283000
     },
     {
       "title": "US Employers Rethink Spousal Health Benefits",
@@ -492,8 +492,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -580,6 +580,24 @@
     }
   ],
   "ticker": [
+    {
+      "time": "4:10 PM",
+      "title": "CP24 — NYPD Commissioner targets recidivists in effort to reduce subway crime: ‘It’s maddening’",
+      "url": "https://www.cp24.com/news/world/2026/12/20/nypd-commissioner-targets-recidivists-in-effort-to-reduce-subway-crime-its-maddening/",
+      "ts": 1797801057000,
+      "region": "ca",
+      "snippet": "The brutal murder of Jacky Liang had a dramatic effect on a legal system that has often been lax when it comes to prosecuting subway crime.",
+      "image": "https://www.cp24.com/resizer/v2/IZ5Y4O6JNZFYFLRWPCK4S6FQYY.JPG?auth=8ab537fec195ca539ab916d89c760ac4b6bd1d1b091203090f576df3e51a6c71&smart=true&width=514&height=228"
+    },
+    {
+      "time": "4:10 PM",
+      "title": "Globe and Mail — Made in Canada: A new aluminum alloy jumps from the ski slopes to the space program",
+      "url": "https://www.theglobeandmail.com/business/rob-magazine/article-made-in-canada-ferreol-skis-slopes-defence-space/",
+      "ts": 1797801028000,
+      "region": "ca",
+      "snippet": "Ferreol Skis, created by a trio of ski engineers, has invented a lighter, stronger alloy that’s caught the eye of NATO militaries and the Canadian Space Agency (not to mention the powder-hound set)",
+      "image": "https://www.theglobeandmail.com/resizer/v2/6VIQALGH7FEJJKA7KETOPSIFSY.JPG?auth=13053312a4d6842030c76c67472ac947f47a3214f9e7c3b015c25ff858c67cd4&smart=true&width=7728&height=5152"
+    },
     {
       "time": "3:51 PM",
       "title": "CTV News — A world champion at 71, and he’s not done yet",
@@ -670,24 +688,6 @@
       "region": "ca",
       "snippet": "The Transportation Safety Board of Canada says an air ambulance carrying six people reported an electrical problem moments before losing communication and disappearing earlier this year.",
       "image": "https://www.cp24.com/resizer/v2/EUINPE27RM2HBNP7IWTXZTHUVU.jpg?auth=e94783bcb034a92687f89b7fb86c2357af2ba6a94646ff515c46a54b4c08246d&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "2:54 PM",
-      "title": "CP24 — Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
-      "url": "https://www.cp24.com/news/world/2026/12/20/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks/",
-      "ts": 1797796452000,
-      "region": "ca",
-      "snippet": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstration in weeks in Beirut as a power struggle between the two sides intensifies. Hours later, as…",
-      "image": "https://www.cp24.com/resizer/v2/PO6GAGFPSX4VNYOV6Q2EUFEWDE.jpg?auth=66d64113607e780b3bc60deaa66db71e812d9e1c0836d8a678aa6f0601e7a1b0&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "2:54 PM",
-      "title": "CityNews — Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-      "url": "https://toronto.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-      "ts": 1797796447000,
-      "region": "us",
-      "snippet": "WASHINGTON (AP) — Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously approving export control legislation…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/904c912287dc1ef3bd55f6dc23270df9f8ba0fdcd643907de140c164b2bf6ecc-1.jpg"
     }
   ]
 }
