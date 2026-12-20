@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 9:10 AM ET",
+  "generated_at": "Dec 20, 2026, 9:13 AM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797775827060,
+  "updated_ts": 1797776026286,
   "articles": [
     {
       "title": "Canada to cover costs of CFB Wainwright firefighters’ trauma care",
@@ -427,16 +427,16 @@
       "ts": 1797727121000
     },
     {
-      "title": "De Pimco a BlackRock: las mejores apuestas en los mercados emergentes para 2027",
+      "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
-      "snippet": "El entusiasmo por los mercados emergentes dio paso a la cautela. Con el dólar fuerte y la Fed elevando las tasas, seis grandes gestores revelan sus apuestas y los riesgos que ven para 2027.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/chastened-stock-watchers-sees-rocky-path-to-eventual-gains-in-2027",
+      "snippet": "In mid-September, as the S&P 500 Index was marching toward a high above 7,800, Jefferies LLC’s Jane Gibbons predicted the gauge would surge to 9,000 by the end of 2027 on the back of strong earnings.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 20, 8:30 AM",
+      "time": "Dec 20, 9:00 AM",
       "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1797773412000
+      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1797775201000
     },
     {
       "title": "Prince William takes his Earthshot Prize to Australia in 2027",
@@ -491,8 +491,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -627,6 +627,16 @@
     },
     {
       "time": "8:30 AM",
+      "title": "Bloomberg — De Pimco a BlackRock: las mejores apuestas en los mercados emergentes para 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
+      "ts": 1797773412000,
+      "region": "us",
+      "snippet": "El entusiasmo por los mercados emergentes dio paso a la cautela. Con el dólar fuerte y la Fed elevando las tasas, seis grandes gestores revelan sus apuestas y los riesgos que ven para 2027.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "8:30 AM",
       "title": "Bloomberg — From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
       "url": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
       "ts": 1797773400000,
@@ -680,15 +690,6 @@
       "region": "ca",
       "snippet": "Military robots drive beneath a canopy of drone netting on the road heading in. In the city centre, the windows of the mostly abandoned buildings have been blown out, and the streets are empty except for a few people…",
       "image": "https://www.cp24.com/resizer/v2/JAIXZ7G35IXDNU43NPK7UMFUCI.jpg?auth=8a7819e252ed7c17136e16b2e5161984ff4d9300dd3832feae4256889d5007ce&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "8:04 AM",
-      "title": "CNBC — I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
-      "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
-      "ts": 1797771842000,
-      "region": "us",
-      "snippet": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psychologist Mark Travers.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108574644-1797608485529-gettyimages-1832174411-xmas_newyear-71.jpeg?v=1797608561&w=1920&h=1080"
     }
   ]
 }
