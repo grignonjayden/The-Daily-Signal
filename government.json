@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 20, 2026, 4:41 AM ET",
+  "generated_at": "Dec 20, 2026, 5:15 AM ET",
   "date_key": "2026-12-20",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Analysis: What will this trade war cost Canadians?",
+      "url": "https://www.cp24.com/news/canada/2026/12/20/analysis-what-will-this-trade-war-cost-canadians/",
+      "image": "https://www.cp24.com/resizer/v2/NK3ALBYIT6ZHLTHCHC44233HUM.jpg?auth=8551d634af7e95faf25ae984f89a9df5c00ab81be3c535578566d6beefde365d&smart=true&width=1400&height=932",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Trade",
+      "time": "Dec 20",
+      "date": "2026-12-20T10:00:00.000Z",
+      "group": "sector"
+    },
     {
       "title": "Steel company used in federal photo-op feels betrayed after losing deal to Chinese imports",
       "url": "https://www.cp24.com/news/canada/2026/12/18/steel-company-used-in-federal-photo-op-feels-betrayed-after-losing-deal-to-chinese-imports/",
@@ -13,18 +25,6 @@
       "sector": "Trade",
       "time": "Dec 19",
       "date": "2026-12-19T23:43:59.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Flush with cash, Canada's military spent 2026 in 'construction mode': defence chief",
-      "url": "https://www.cp24.com/news/canada/2026/12/19/flush-with-cash-canadas-military-spent-2026-in-construction-mode-defence-chief/",
-      "image": "https://www.cp24.com/resizer/v2/F5YIR7FVFVKXVBDGZBSVB7ESWY.jpg?auth=5b0af31295b07a859972dee3370aa441462a9e8d0109925c1e7ca8a2acbc90af&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Defence",
-      "time": "Dec 19",
-      "date": "2026-12-19T15:30:07.000Z",
       "group": "sector"
     },
     {
@@ -156,7 +156,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 20",
-      "date": "2026-12-20T09:41:06.011Z",
+      "date": "2026-12-20T10:15:39.074Z",
       "group": "policy"
     },
     {
@@ -254,6 +254,11 @@
       "kept": 3
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
+    },
+    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 3
@@ -271,11 +276,6 @@
     {
       "source": "ISED",
       "fetched": 20,
-      "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
       "kept": 2
     },
     {
