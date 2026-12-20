@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 2:34 AM ET",
+  "generated_at": "Dec 20, 2026, 2:37 AM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797752059785,
+  "updated_ts": 1797752260725,
   "articles": [
     {
       "title": "Canada to cover costs of CFB Wainwright firefighters’ trauma care",
@@ -71,17 +71,6 @@
       "ts": 1797694889000
     },
     {
-      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
-      "snippet": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108575172-17977214022026-12-19t212046z_1039935233_rc24bpamrfr7_rtrmadp_0_france-protest.jpeg?v=1797721446&w=1920&h=1080",
-      "time": "Dec 19, 6:05 PM",
-      "coverage": 4,
-      "region": "world",
-      "ts": 1797721522000
-    },
-    {
       "title": "Woman, 87, dies after being struck by vehicle in Etobicoke",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/19/woman-87-dies-after-being-struck-by-vehicle-in-etobicoke/",
@@ -146,6 +135,17 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797694107000
+    },
+    {
+      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+      "snippet": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108575172-17977214022026-12-19t212046z_1039935233_rc24bpamrfr7_rtrmadp_0_france-protest.jpeg?v=1797721446&w=1920&h=1080",
+      "time": "Dec 19, 6:05 PM",
+      "coverage": 3,
+      "region": "world",
+      "ts": 1797721522000
     },
     {
       "title": "Hong Kong’s IPO boom stalls as more than 600 companies await listings",
@@ -329,17 +329,6 @@
       "ts": 1797686933000
     },
     {
-      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
-      "snippet": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108575172-17977214022026-12-19t212046z_1039935233_rc24bpamrfr7_rtrmadp_0_france-protest.jpeg?v=1797721446&w=1920&h=1080",
-      "time": "Dec 19, 6:05 PM",
-      "coverage": 4,
-      "region": "world",
-      "ts": 1797721522000
-    },
-    {
       "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
@@ -385,6 +374,17 @@
       "ts": 1797737786000
     },
     {
+      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+      "snippet": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108575172-17977214022026-12-19t212046z_1039935233_rc24bpamrfr7_rtrmadp_0_france-protest.jpeg?v=1797721446&w=1920&h=1080",
+      "time": "Dec 19, 6:05 PM",
+      "coverage": 3,
+      "region": "world",
+      "ts": 1797721522000
+    },
+    {
       "title": "SpaceX aims again for double catch on Starship rocket launch",
       "source": "CP24",
       "url": "https://www.cp24.com/news/world/2026/12/20/spacex-aims-again-for-double-catch-on-starship-rocket-launch/",
@@ -407,14 +407,14 @@
       "ts": 1797733952000
     },
     {
-      "title": "Senate confirms Trump’s CFPB choice Johnson and other nominees",
+      "title": "US Senate defeats Mufarrige to serve on Federal Trade Commission",
       "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
+      "url": "https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
       "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ03J_L.jpg",
-      "time": "Dec 20, 1:36 AM",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ048_L.jpg",
+      "time": "Dec 20, 2:24 AM",
       "region": "us",
-      "ts": 1797748580000
+      "ts": 1797751463000
     },
     {
       "title": "Essar Ports Wins Bid for $867-Million India Logistics Hub",
@@ -488,8 +488,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -595,6 +595,14 @@
       "image": "https://www.cp24.com/resizer/v2/WB3E4LWLD3ARCYXE7YVD5TMXFU.jpg?auth=d91d267ed02273be564a7c9bcb27ea5d6541839c25913775f9aa5943632b2c58&smart=true&width=1400&height=1043"
     },
     {
+      "time": "1:36 AM",
+      "title": "Investing.com — Senate confirms Trump’s CFPB choice Johnson and other nominees",
+      "url": "https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
+      "ts": 1797748580000,
+      "region": "us",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ03J_L.jpg"
+    },
+    {
       "time": "12:32 AM",
       "title": "CP24 — JD Vance booed, heckled while trying to rally crowd after midterm defeats",
       "url": "https://www.cp24.com/news/world/2026/12/19/jd-vance-booed-heckled-while-trying-to-rally-crowd-after-midterm-defeats/",
@@ -673,15 +681,6 @@
       "region": "ca",
       "snippet": "The Milwaukee Bucks were fined $15 million and will forfeit two first-round draft picks for violating salary cap circumvention rules related to this past summer’s signing of Gary Trent Jr.",
       "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/19/gary-trent-jr.jpg"
-    },
-    {
-      "time": "Dec 19",
-      "title": "CP24 — Simu Liu’s co-star claimed they bonded over their shared hatred of another actor. Here’s what he says actually happened",
-      "url": "https://www.cp24.com/news/entertainment/2026/12/19/simu-lius-co-star-claimed-they-bonded-over-their-shared-hatred-of-another-actor-heres-what-he-says-actually-happened/",
-      "ts": 1797734326000,
-      "region": "ca",
-      "snippet": "When Anthony Mackie said he and his co-star Simu Liu bonded over their shared hatred of another actor on the set of “Avengers: Doomsday,” Liu immediately recognized it would be a problem.",
-      "image": "https://www.cp24.com/resizer/v2/JM7EKQYSD26XBU3LP4GXAT43GU.jpg?auth=f6eaaa7d22023fe369c04ff45b38242fae5659754aa04d1ce08478dee7b9445c&smart=true&width=1400&height=933"
     }
   ]
 }
