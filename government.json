@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 20, 2026, 2:34 PM ET",
+  "generated_at": "Dec 20, 2026, 3:07 PM ET",
   "date_key": "2026-12-20",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -156,7 +156,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 20",
-      "date": "2026-12-20T19:34:03.208Z",
+      "date": "2026-12-20T20:08:00.678Z",
       "group": "policy"
     },
     {
@@ -244,13 +244,13 @@
   ],
   "feed_status": [
     {
-      "source": "CBC News",
-      "fetched": 40,
+      "source": "Bank of Canada",
+      "fetched": 20,
       "kept": 3
     },
     {
-      "source": "Bank of Canada",
-      "fetched": 20,
+      "source": "CBC News",
+      "fetched": 40,
       "kept": 3
     },
     {
@@ -274,13 +274,13 @@
       "kept": 0
     },
     {
-      "source": "ISED",
-      "fetched": 20,
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     },
     {
-      "source": "CP24",
-      "fetched": 200,
+      "source": "ISED",
+      "fetched": 20,
       "kept": 2
     }
   ]
