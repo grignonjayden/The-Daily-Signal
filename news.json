@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 4:09 PM ET",
+  "generated_at": "Dec 20, 2026, 4:12 PM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797800947538,
+  "updated_ts": 1797801148997,
   "articles": [
     {
       "title": "Another 16-year-old charged with second-degree murder after Toronto musician killed in home invasion",
@@ -24,17 +24,6 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1797800790000
-    },
-    {
-      "title": "Vancouver celebrates Whitecaps’ MLS Cup win with parade",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/sports/soccer/article-vancouver-celebrates-whitecaps-mls-cup-win-with-parade/",
-      "snippet": "Keeping the team in Vancouver a recurring theme from fans, speakers at Saturday’s procession",
-      "image": "https://www.theglobeandmail.com/resizer/v2/I4OCCYGWMJGZDP3BPSUGHWAF5I.jpg?auth=a697f233fea60e887d646bc2ba0abf1bb85de1b8034e3c99766acc8502b093cf&smart=true&width=6500&height=4333",
-      "time": "Dec 20, 3:51 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797799906000
     },
     {
       "title": "Canadians ambivalent as Ottawa warns of cyber threats to daily life",
@@ -79,6 +68,17 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1797741234000
+    },
+    {
+      "title": "Vancouver celebrates Whitecaps’ MLS Cup win with parade",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/sports/soccer/article-vancouver-celebrates-whitecaps-mls-cup-win-with-parade/",
+      "snippet": "Keeping the team in Vancouver a recurring theme from fans, speakers at Saturday’s procession",
+      "image": "https://www.theglobeandmail.com/resizer/v2/I4OCCYGWMJGZDP3BPSUGHWAF5I.jpg?auth=a697f233fea60e887d646bc2ba0abf1bb85de1b8034e3c99766acc8502b093cf&smart=true&width=6500&height=4333",
+      "time": "Dec 20, 3:51 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797799906000
     },
     {
       "title": "Ontario-based luggage brand Heys says it quit Costco over return policy",
@@ -184,17 +184,6 @@
       "ts": 1797800790000
     },
     {
-      "title": "Vancouver celebrates Whitecaps’ MLS Cup win with parade",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/sports/soccer/article-vancouver-celebrates-whitecaps-mls-cup-win-with-parade/",
-      "snippet": "Keeping the team in Vancouver a recurring theme from fans, speakers at Saturday’s procession",
-      "image": "https://www.theglobeandmail.com/resizer/v2/I4OCCYGWMJGZDP3BPSUGHWAF5I.jpg?auth=a697f233fea60e887d646bc2ba0abf1bb85de1b8034e3c99766acc8502b093cf&smart=true&width=6500&height=4333",
-      "time": "Dec 20, 3:51 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797799906000
-    },
-    {
       "title": "Canadians ambivalent as Ottawa warns of cyber threats to daily life",
       "source": "CP24",
       "url": "https://www.cp24.com/news/canada/2026/12/20/canadians-ambivalent-as-ottawa-warns-of-cyber-threats-to-daily-life/",
@@ -237,6 +226,17 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1797741234000
+    },
+    {
+      "title": "Vancouver celebrates Whitecaps’ MLS Cup win with parade",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/sports/soccer/article-vancouver-celebrates-whitecaps-mls-cup-win-with-parade/",
+      "snippet": "Keeping the team in Vancouver a recurring theme from fans, speakers at Saturday’s procession",
+      "image": "https://www.theglobeandmail.com/resizer/v2/I4OCCYGWMJGZDP3BPSUGHWAF5I.jpg?auth=a697f233fea60e887d646bc2ba0abf1bb85de1b8034e3c99766acc8502b093cf&smart=true&width=6500&height=4333",
+      "time": "Dec 20, 3:51 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797799906000
     },
     {
       "title": "Ontario-based luggage brand Heys says it quit Costco over return policy",
@@ -492,8 +492,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
