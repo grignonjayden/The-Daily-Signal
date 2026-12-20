@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 8:36 AM ET",
+  "generated_at": "Dec 20, 2026, 8:39 AM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797773787882,
+  "updated_ts": 1797773989090,
   "articles": [
     {
       "title": "Canada to cover costs of CFB Wainwright firefighters’ trauma care",
@@ -69,6 +69,17 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797750350000
+    },
+    {
+      "title": "U.S. military says four killed in strike on alleged drug boat in Caribbean",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/video-us-military-says-four-killed-in-strike-on-alleged-drug-boat-in/",
+      "snippet": "The U.S. military says it killed four people in a lethal strike Saturday on a small boat in the Caribbean Sea, while a separate attack a day earlier on a vessel in the eastern Pacific Ocean left three survivors. Both…",
+      "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-20-2026%2Ft_df6627d4c3b24c2993014ca734e36907_name_3b7d07790d3345cc81510dd1003530f8_thumbnail.jpg?auth=b08d86af80e02dc0225cc13c5203d5e4567fda1d1b8c015fa1f6e20c07deb1a4&smart=true&width=1920&height=1080",
+      "time": "Dec 20, 8:38 AM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797773914000
     },
     {
       "title": "Trump’s Asia Policy, Luigi Mangione Sentenced, ‘Dunes-Day’ Arrives",
@@ -146,16 +157,6 @@
       "time": "Dec 20, 4:00 AM",
       "region": "us",
       "ts": 1797757210000
-    },
-    {
-      "title": "Led by Alberta, Canada's data centre boom is set to be the dirtiest in the world: report",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/led-by-alberta-canada-s-data-centre-boom-is-set-to-be-the-dirtiest-in-the-world-report/article_427a7e05-34d5-45b1-99e9-1184b4f05cb0.html",
-      "snippet": "“‘Speed above all else’ is the problem,” said David Pickup, one of the report’s authors.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/16/d1658a3f-2a36-52f2-8d29-d36bdec9c59b/6b25c0922d2dc.image.jpg?resize=300%2C200",
-      "time": "Dec 20, 7:00 AM",
-      "region": "ca",
-      "ts": 1797768000000
     }
   ],
   "articles_ca": [
@@ -327,6 +328,17 @@
       "ts": 1797768706000
     },
     {
+      "title": "U.S. military says four killed in strike on alleged drug boat in Caribbean",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/video-us-military-says-four-killed-in-strike-on-alleged-drug-boat-in/",
+      "snippet": "The U.S. military says it killed four people in a lethal strike Saturday on a small boat in the Caribbean Sea, while a separate attack a day earlier on a vessel in the eastern Pacific Ocean left three survivors. Both…",
+      "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-20-2026%2Ft_df6627d4c3b24c2993014ca734e36907_name_3b7d07790d3345cc81510dd1003530f8_thumbnail.jpg?auth=b08d86af80e02dc0225cc13c5203d5e4567fda1d1b8c015fa1f6e20c07deb1a4&smart=true&width=1920&height=1080",
+      "time": "Dec 20, 8:38 AM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797773914000
+    },
+    {
       "title": "Trump’s Asia Policy, Luigi Mangione Sentenced, ‘Dunes-Day’ Arrives",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/videos/2026-12-19/bloomberg-this-weekend-12-19-2026-video",
@@ -459,16 +471,6 @@
       "coverage": 2,
       "region": "us",
       "ts": 1797747638000
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "snippet": "“I’m referring to banks and other institutions being cyber attacked.”",
-      "image": "https://images.mktw.net/im-45418197",
-      "time": "Dec 20, 8:30 AM",
-      "region": "us",
-      "ts": 1797773400000
     }
   ],
   "outlets": [
@@ -490,8 +492,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -578,6 +580,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "8:30 AM",
+      "title": "MarketWatch — ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "ts": 1797773400000,
+      "region": "us",
+      "snippet": "“I’m referring to banks and other institutions being cyber attacked.”",
+      "image": "https://images.mktw.net/im-45418197"
+    },
     {
       "time": "8:26 AM",
       "title": "CNBC — Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
@@ -679,15 +690,6 @@
       "snippet": "Donald Trump is heading into next year with his political standing weakened at home and abroad, confronting for the first time as president a Congress fully controlled by Democrats and foreign leaders increasingly…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "7:50 AM",
-      "title": "CityNews — Pedestrian injured in Mississauga hit-and-run",
-      "url": "https://toronto.citynews.ca/2026/12/20/pedestrian-injured-in-mississauga-hit-and-run/",
-      "ts": 1797771024000,
-      "region": "ca",
-      "snippet": "Peel Regional Police are investigating a suspected hit-and-run that injured one pedestrian at approximately 3 a.m on Sunday. Emergency crews were called to the Dixie area in Mississauga, near Dundas Street and…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/20/IMG_8353.jpeg"
     }
   ]
 }
