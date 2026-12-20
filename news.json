@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 2:41 AM ET",
+  "generated_at": "Dec 20, 2026, 2:44 AM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797752464189,
+  "updated_ts": 1797752683079,
   "articles": [
     {
       "title": "Canada to cover costs of CFB Wainwright firefighters’ trauma care",
@@ -104,17 +104,6 @@
       "ts": 1797748031000
     },
     {
-      "title": "‘We have 250': Guelph man helps spread Christmas cheer with Minions street takeover",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/19/we-have-250-guelph-man-helps-spread-christmas-cheer-with-minions-street-takeover/",
-      "snippet": "Over 13 years, David Robertson's collection has grown to include Minions celebrating four holidays — Easter, Thanksgiving, Halloween and Christmas.",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/19/minions-2-1024x576.jpg",
-      "time": "Dec 19, 3:31 PM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1797712305000
-    },
-    {
       "title": "Supreme Court denounces racial profiling of Black drivers in landmark Quebec case",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/canada/article-supreme-court-random-police-stops-quebec/",
@@ -125,6 +114,17 @@
       "region": "ca",
       "canus": true,
       "ts": 1797605106000
+    },
+    {
+      "title": "Bucks fined $15M, lose 2 first-round picks for salary cap circumvention involving former Raptor Gary Trent Jr.",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/19/bucks-fined-15m-lose-2-first-round-picks-for-salary-cap-circumvention-involving-former-raptor-gary-trent-jr/",
+      "snippet": "The Milwaukee Bucks were fined $15 million and will forfeit two first-round draft picks for violating salary cap circumvention rules related to this past summer’s signing of Gary Trent Jr.",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/19/gary-trent-jr.jpg",
+      "time": "Dec 19, 9:43 PM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1797734597000
     },
     {
       "title": "CBC to stop airing ads for private online gambling sites",
@@ -239,17 +239,6 @@
       "ts": 1797720302000
     },
     {
-      "title": "‘We have 250': Guelph man helps spread Christmas cheer with Minions street takeover",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/19/we-have-250-guelph-man-helps-spread-christmas-cheer-with-minions-street-takeover/",
-      "snippet": "Over 13 years, David Robertson's collection has grown to include Minions celebrating four holidays — Easter, Thanksgiving, Halloween and Christmas.",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/19/minions-2-1024x576.jpg",
-      "time": "Dec 19, 3:31 PM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1797712305000
-    },
-    {
       "title": "Supreme Court denounces racial profiling of Black drivers in landmark Quebec case",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/canada/article-supreme-court-random-police-stops-quebec/",
@@ -260,6 +249,17 @@
       "region": "ca",
       "canus": true,
       "ts": 1797605106000
+    },
+    {
+      "title": "Bucks fined $15M, lose 2 first-round picks for salary cap circumvention involving former Raptor Gary Trent Jr.",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/19/bucks-fined-15m-lose-2-first-round-picks-for-salary-cap-circumvention-involving-former-raptor-gary-trent-jr/",
+      "snippet": "The Milwaukee Bucks were fined $15 million and will forfeit two first-round draft picks for violating salary cap circumvention rules related to this past summer’s signing of Gary Trent Jr.",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/19/gary-trent-jr.jpg",
+      "time": "Dec 19, 9:43 PM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1797734597000
     },
     {
       "title": "CBC to stop airing ads for private online gambling sites",
@@ -492,8 +492,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
