@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 20, 2026, 5:39 AM ET",
+  "generated_at": "Dec 20, 2026, 6:13 AM ET",
   "date_key": "2026-12-20",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "PM Carney insists Canadians support C-39, points to byelection victories",
+      "url": "https://www.cp24.com/news/canada/2026/12/20/pm-carney-insists-canadians-support-c-39-points-to-byelection-victories/",
+      "image": "https://www.cp24.com/resizer/v2/FQV64PZZDNDFZIRVUEXXTEYJBA.jpeg?auth=4b78b895fedd7dd088d89aaf5d8a8f9e3eb29aca6b33da1757a35a9fa4b5ed3a&smart=true&width=1920&height=1080",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Infrastructure",
+      "time": "Dec 20",
+      "date": "2026-12-20T11:00:00.000Z",
+      "group": "sector"
+    },
     {
       "title": "Analysis: What will this trade war cost Canadians?",
       "url": "https://www.cp24.com/news/canada/2026/12/20/analysis-what-will-this-trade-war-cost-canadians/",
@@ -13,18 +25,6 @@
       "sector": "Trade",
       "time": "Dec 20",
       "date": "2026-12-20T10:00:00.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Steel company used in federal photo-op feels betrayed after losing deal to Chinese imports",
-      "url": "https://www.cp24.com/news/canada/2026/12/18/steel-company-used-in-federal-photo-op-feels-betrayed-after-losing-deal-to-chinese-imports/",
-      "image": "https://www.cp24.com/resizer/v2/SXXDFCWBZFHU7BVFVDXIGG4LL4.jpg?auth=cda04370296ec5ac4f89a1cfa0477d079a3414d576e310dbbc7cf3b54a5d12b8&smart=true&width=1920&height=1080",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 19",
-      "date": "2026-12-19T23:43:59.000Z",
       "group": "sector"
     },
     {
@@ -156,7 +156,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 20",
-      "date": "2026-12-20T10:39:57.179Z",
+      "date": "2026-12-20T11:13:58.684Z",
       "group": "policy"
     },
     {
@@ -244,7 +244,7 @@
   ],
   "feed_status": [
     {
-      "source": "Finance Canada",
+      "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
     },
@@ -254,19 +254,14 @@
       "kept": 3
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
     },
     {
       "source": "CDEV",
       "fetched": 0,
       "kept": 0
-    },
-    {
-      "source": "Bank of Canada",
-      "fetched": 20,
-      "kept": 3
     },
     {
       "source": "Canada Media Fund",
@@ -277,6 +272,11 @@
       "source": "C.D. Howe Institute",
       "fetched": 0,
       "kept": 0
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
     },
     {
       "source": "ISED",
