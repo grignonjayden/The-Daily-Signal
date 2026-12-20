@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 9:41 AM ET",
+  "generated_at": "Dec 20, 2026, 9:44 AM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797777664366,
+  "updated_ts": 1797777865497,
   "articles": [
     {
       "title": "Canada to cover costs of CFB Wainwright firefighters’ trauma care",
@@ -230,15 +230,15 @@
       "ts": 1797749199000
     },
     {
-      "title": "Woman, 87, dies after being struck by vehicle in Etobicoke",
+      "title": "Quebec man wanted for allegedly making online death threats arrested in Toronto",
       "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/19/woman-87-dies-after-being-struck-by-vehicle-in-etobicoke/",
-      "snippet": "An 87-year-old woman has died after being struck by a vehicle in Etobicoke on Friday.",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/19/kipling-jutland-ped-struck-scaled.jpg",
-      "time": "Dec 19, 5:54 PM",
+      "url": "https://toronto.citynews.ca/2026/12/19/quebec-man-wanted-for-allegedly-making-online-death-threats-arrested-in-toronto/",
+      "snippet": "A Quebec man wanted by multiple police forces across Canada has been arrested in Toronto as part of a criminal harassment complaint.",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/19/Francisco-Kutu.jpg",
+      "time": "Dec 19, 6:28 PM",
       "coverage": 3,
       "region": "ca",
-      "ts": 1797720841000
+      "ts": 1797722912000
     },
     {
       "title": "Approximately 350K people impacted by cyberattack on Alberta government",
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -584,6 +584,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "9:38 AM",
+      "title": "CP24 — Paris airport imposes passenger tax to help pay for express train",
+      "url": "https://www.cp24.com/news/world/2026/12/20/paris-airport-imposes-passenger-tax-to-help-pay-for-express-train/",
+      "ts": 1797777516000,
+      "region": "ca",
+      "snippet": "French authorities will impose a 1.07 euro (US$1.12) tax on every departing and arriving passenger at Paris’ main international airport to help pay for an express train linking it to the capital, the government…",
+      "image": "https://www.cp24.com/resizer/v2/XSVPNWWDFQY6JLZ6O7WILWNLO4.jpg?auth=2173c75ba4948fb37d97a1b2ffddd822fd9d2d5c1924f848f4d86b98c44b96b2&smart=true&width=1400&height=933"
+    },
     {
       "time": "9:33 AM",
       "title": "CP24 — In newly unsealed testimony, Rihanna says she’s been ‘robbed’ of her peace after shooting",
@@ -682,16 +691,6 @@
       "ts": 1797773412000,
       "region": "us",
       "snippet": "El entusiasmo por los mercados emergentes dio paso a la cautela. Con el dólar fuerte y la Fed elevando las tasas, seis grandes gestores revelan sus apuestas y los riesgos que ven para 2027.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "8:30 AM",
-      "title": "Bloomberg — From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
-      "ts": 1797773400000,
-      "region": "us",
-      "snippet": "All across emerging markets, bonds and currencies were rallying as the Federal Reserve’s interest-rate cuts and the dollar’s slide sent investors hunting for bigger payouts around the globe. By the time 2025 drew to…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     }
