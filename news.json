@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 11:27 PM ET",
+  "generated_at": "Dec 20, 2026, 11:30 PM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797827237284,
+  "updated_ts": 1797827438395,
   "articles": [
     {
       "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings",
@@ -495,8 +495,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -583,6 +583,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "11:37 PM",
+      "title": "CP24 — Driver in custody for impaired driving following Scarborough collision: Toronto police",
+      "url": "https://www.cp24.com/local/toronto/2026/12/21/driver-in-custody-for-impaired-driving-following-scarborough-collision-toronto-police/",
+      "ts": 1797827865000,
+      "region": "ca",
+      "snippet": "Toronto police say they’ve taken a driver into custody for impaired driving following a collision in Scarborough on Sunday evening.",
+      "image": "https://www.cp24.com/resizer/v2/VHC2ZZTQVAWTFK3YU32SACVKZA.jpg?auth=f753b47942561f1104c153f68044f7748c224c62815a61888194d32fd8a6510b&smart=true&width=724&height=483"
+    },
     {
       "time": "11:11 PM",
       "title": "Bloomberg — IMAX on \"Dunesday\" Opening in APAC",
@@ -685,15 +694,6 @@
       "snippet": "Japanese chip-related stocks were likely oversold, Rakuten Securities said.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "10:24 PM",
-      "title": "CP24 — 2 seniors in hospital following North York crash",
-      "url": "https://www.cp24.com/local/toronto/2026/12/20/2-seniors-in-hospital-following-north-york-crash/",
-      "ts": 1797823486000,
-      "region": "ca",
-      "snippet": "Two people in their 70s, a man and a woman, are in hospital, paramedics say, following a collision in North York.",
-      "image": "https://www.cp24.com/resizer/v2/XM2YAKXIMVEZJDPGHE6PKSPWFY.png?auth=4432a946f6dfe5f6aea3cfd22dcc16a8aa2b9864864e0e3bbc0d3215d9276767&smart=true&width=1920&height=1080"
     }
   ]
 }
