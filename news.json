@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 21, 2026, 7:02 AM ET",
+  "generated_at": "Dec 21, 2026, 7:05 AM ET",
   "date_key": "2026-12-21",
-  "updated_ts": 1797854555422,
+  "updated_ts": 1797854754237,
   "articles": [
     {
       "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
@@ -15,13 +15,26 @@
       "ts": 1797848462000
     },
     {
+      "title": "Anthropic to Join Nasdaq 100, OpenAI Halts Experimental AI Model",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-opening-trade-12-21-2026-video",
+      "snippet": "Anthropic and four other companies are set to join the Nasdaq 100 during the index’s annual reconstitution. Anthropic’s inclusion, roughly a month after it went public, shows how quickly AI companies are becoming…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 21, 6:19 AM",
+      "coverage": 4,
+      "region": "us",
+      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1797851955000
+    },
+    {
       "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings",
       "source": "CP24",
       "url": "https://www.cp24.com/news/canada/2026/12/20/some-canadians-stocking-up-on-cash-others-shrug-at-cyberattack-warnings/",
       "snippet": "Recent cybersecurity threats and advice from the federal government to take precautions, such as keeping a small amount of cash on hand or printing out emergency contact information, have left some Canadians feeling…",
       "image": "https://www.cp24.com/resizer/v2/4PSEHXYNMYTT43SDU75RF44BNU.jpg?auth=6855ef28a2bcfc822183dbf192e9e3d348a32cf6548b4be1e5b38b77bf0fa7e9&smart=true&width=1400&height=933",
       "time": "Dec 21, 12:02 AM",
-      "coverage": 5,
+      "coverage": 4,
       "region": "ca",
       "ts": 1797829356000
     },
@@ -35,28 +48,6 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1797812011000
-    },
-    {
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "snippet": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
-      "time": "Dec 21, 3:28 AM",
-      "coverage": 4,
-      "region": "us",
-      "ts": 1797841692000
-    },
-    {
-      "title": "RCMP say a 14-year-old Calgary boy is dead following an avalanche in Golden, B.C.",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/british-columbia/rcmp-say-a-14-year-old-calgary-boy-is-dead-following-an-avalanche-in-golden-b-c/article_b51d96b6-fa7f-5c27-9888-d813e814aeb5.html",
-      "snippet": "Mounties say that the 14-year-old was snowmobiling in the backcountry with his father when an avalanche was triggered Saturday evening.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/46/046e8e73-4ff2-58de-bca4-63229e29c690/6b28536520996.image.jpg?resize=300%2C154",
-      "time": "Dec 20, 5:13 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797804780000
     },
     {
       "title": "Gold Falls Ahead of U.S. Inflation Data",
@@ -116,15 +107,26 @@
       "ts": 1797850535000
     },
     {
-      "title": "BC Ferries disables app features after identifying 'security vulnerability'",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/british-columbia/bc-ferries-disables-app-features-after-identifying-security-vulnerability/article_f202f5f7-fc1e-5e4b-a1e3-01498bc36a88.html",
-      "snippet": "VANCOUVER - BC Ferries says it has temporarily disabled booking features on its mobile app after identifying what it calls a \"security vulnerability.\"",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/02/2027f3f5-ae6e-59bb-8752-58e665c6b73a/6849d9474c3f6.image.jpg?resize=300%2C200",
-      "time": "Dec 20, 6:37 PM",
+      "title": "SpaceX aborts Starship test flight due to fuel leak",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "snippet": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108551595-17946921552026-11-14t212643z_1486324575_rc2xnoaitehx_rtrmadp_0_space-spacex-starship.jpeg?v=1794692167&w=1920&h=1080",
+      "time": "Dec 20, 5:39 PM",
+      "coverage": 4,
+      "region": "us",
+      "ts": 1797806370000
+    },
+    {
+      "title": "Alberta boy dies after avalanche during B.C. snowmobiling trip",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12200484/bc-avalanche-alberta-boy-dead/",
+      "snippet": "RCMP said people should keep necessary avalanche safety equipment including a transceiver, probe and shovel, and ensure they have the appropriate training to use that equipment.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/11/908ad9e4e5d56181aa5208019dc6f0f52c2c2e96d682e92b42859686e35809f7.jpg?quality=65&#038;strip=all",
+      "time": "Dec 20, 4:54 PM",
       "coverage": 3,
       "region": "ca",
-      "ts": 1797809820000
+      "ts": 1797803690000
     },
     {
       "title": "Missing Ontario air ambulance reported electrical problem before disappearance: TSB",
@@ -178,7 +180,7 @@
       "snippet": "Recent cybersecurity threats and advice from the federal government to take precautions, such as keeping a small amount of cash on hand or printing out emergency contact information, have left some Canadians feeling…",
       "image": "https://www.cp24.com/resizer/v2/4PSEHXYNMYTT43SDU75RF44BNU.jpg?auth=6855ef28a2bcfc822183dbf192e9e3d348a32cf6548b4be1e5b38b77bf0fa7e9&smart=true&width=1400&height=933",
       "time": "Dec 21, 12:02 AM",
-      "coverage": 5,
+      "coverage": 4,
       "region": "ca",
       "ts": 1797829356000
     },
@@ -192,17 +194,6 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1797812011000
-    },
-    {
-      "title": "RCMP say a 14-year-old Calgary boy is dead following an avalanche in Golden, B.C.",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/british-columbia/rcmp-say-a-14-year-old-calgary-boy-is-dead-following-an-avalanche-in-golden-b-c/article_b51d96b6-fa7f-5c27-9888-d813e814aeb5.html",
-      "snippet": "Mounties say that the 14-year-old was snowmobiling in the backcountry with his father when an avalanche was triggered Saturday evening.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/46/046e8e73-4ff2-58de-bca4-63229e29c690/6b28536520996.image.jpg?resize=300%2C154",
-      "time": "Dec 20, 5:13 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797804780000
     },
     {
       "title": "AI making phone scams more convincing, but technology also being used to fight evolving fraud",
@@ -227,26 +218,15 @@
       "ts": 1797853337000
     },
     {
-      "title": "Teenage boy charged with second-degree murder in fatal Toronto home invasion",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/canada/toronto/article-toronto-home-invasion-musician-eckert/",
-      "snippet": "A 16-year-old girl was previously charged in the November shooting that killed local musician Michael Eckert",
-      "image": "https://www.theglobeandmail.com/resizer/v2/UJVHS3O6XBGY7LPLOAZJG3SMDA.JPG?auth=512f470664e15b917663a3431d7f553ab4cfbdf9c930bc6d87d5d5f7c7982342&smart=true&width=5361&height=3574",
-      "time": "Dec 20, 12:42 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797788533000
-    },
-    {
-      "title": "BC Ferries disables app features after identifying 'security vulnerability'",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/british-columbia/bc-ferries-disables-app-features-after-identifying-security-vulnerability/article_f202f5f7-fc1e-5e4b-a1e3-01498bc36a88.html",
-      "snippet": "VANCOUVER - BC Ferries says it has temporarily disabled booking features on its mobile app after identifying what it calls a \"security vulnerability.\"",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/02/2027f3f5-ae6e-59bb-8752-58e665c6b73a/6849d9474c3f6.image.jpg?resize=300%2C200",
-      "time": "Dec 20, 6:37 PM",
+      "title": "Alberta boy dies after avalanche during B.C. snowmobiling trip",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12200484/bc-avalanche-alberta-boy-dead/",
+      "snippet": "RCMP said people should keep necessary avalanche safety equipment including a transceiver, probe and shovel, and ensure they have the appropriate training to use that equipment.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/11/908ad9e4e5d56181aa5208019dc6f0f52c2c2e96d682e92b42859686e35809f7.jpg?quality=65&#038;strip=all",
+      "time": "Dec 20, 4:54 PM",
       "coverage": 3,
       "region": "ca",
-      "ts": 1797809820000
+      "ts": 1797803690000
     },
     {
       "title": "Missing Ontario air ambulance reported electrical problem before disappearance: TSB",
@@ -258,6 +238,16 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797790692000
+    },
+    {
+      "title": "Injecting carbon into concrete, while encouraging change in a conservative industry",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-injecting-carbon-into-concrete-while-encouraging-change-in-a/",
+      "snippet": "",
+      "image": "https://www.theglobeandmail.com/resizer/v2/G4GY73ENVZGZXBBEQYWKIIA5IU.jpeg?auth=696a59da3bd72844241686f40229ae64647639d93fdf9e451ba63d5ebf908a2a&smart=true&width=8256&height=5504",
+      "time": "Dec 21, 7:00 AM",
+      "region": "ca",
+      "ts": 1797854400000
     },
     {
       "title": "Peel police say missing vulnerable 9-year-old girl found safe and sound",
@@ -281,16 +271,6 @@
       "ts": 1797853315000
     },
     {
-      "title": "Tired of changing clocks? 3 in 5 Canadians agree in Ipsos poll",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12198285/daylight-saving-time-changes-ipsos-poll/",
-      "snippet": "In a new Ipsos poll exclusive to Global News that was released Monday, 59 per cent of Canadians said Canada should eliminate seasonal clock changes altogether.",
-      "image": "https://globalnews.ca/wp-content/uploads/2025/10/daylight-saving-ends-2025.jpg?quality=65&#038;strip=all",
-      "time": "Dec 21, 6:00 AM",
-      "region": "ca",
-      "ts": 1797850823000
-    },
-    {
       "title": "'Dunesday' helps smash US box office record with $465m weekend",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
@@ -311,9 +291,43 @@
       "region": "ca",
       "canus": true,
       "ts": 1797778800000
+    },
+    {
+      "title": "‘A bit more jingle in their pockets’: Gas prices plunge below $1 across Calgary",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/19/a-bit-more-jingle-in-their-pockets-gas-prices-plunge-below-1-across-calgary/",
+      "snippet": "At a time of year when it seems as if affordability is on everyone’s mind, there were signs of good economic new around town Friday, particularly for people planning to hit the road for the holidays.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/3CVAG4TELRELZPHRNBE7TN3LN4.jpeg?auth=6ede7641700c03ef148f097d377961b27933608264ba0a97d8063798ecfef1aa&smart=true&width=1920&height=1080",
+      "time": "Dec 19, 2:00 PM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1797706845000
+    },
+    {
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "snippet": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556547-1795190092364-gettyimages-2305402107-GTA_VI_RELEASE.jpeg?v=1795190131&w=1920&h=1080",
+      "time": "Dec 19, 9:59 AM",
+      "region": "ca",
+      "ts": 1797692359000
     }
   ],
   "articles_us": [
+    {
+      "title": "Anthropic to Join Nasdaq 100, OpenAI Halts Experimental AI Model",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-opening-trade-12-21-2026-video",
+      "snippet": "Anthropic and four other companies are set to join the Nasdaq 100 during the index’s annual reconstitution. Anthropic’s inclusion, roughly a month after it went public, shows how quickly AI companies are becoming…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 21, 6:19 AM",
+      "coverage": 4,
+      "region": "us",
+      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1797851955000
+    },
     {
       "title": "Four Seasons frontman Frankie Valli dies aged 92",
       "source": "BBC",
@@ -324,17 +338,6 @@
       "coverage": 5,
       "region": "us",
       "ts": 1797831300000
-    },
-    {
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "snippet": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
-      "time": "Dec 21, 3:28 AM",
-      "coverage": 4,
-      "region": "us",
-      "ts": 1797841692000
     },
     {
       "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
@@ -405,6 +408,17 @@
       "ts": 1797851284000
     },
     {
+      "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+      "snippet": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+      "image": "https://images.mktw.net/im-57862345",
+      "time": "Dec 21, 3:26 AM",
+      "coverage": 2,
+      "region": "us",
+      "ts": 1797841560000
+    },
+    {
       "title": "The Mighty Dollar Will Dent Corporate Profits",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9?mod=rss_markets_main",
@@ -427,27 +441,15 @@
       "ts": 1797852060000
     },
     {
-      "title": "Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low",
-      "snippet": "Russia’s crude oil output has dropped to the lowest in almost a quarter century, as it struggles to export or store barrels that it can’t process because of Ukraine’s attacks on its refineries.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 21, 6:11 AM",
-      "region": "world",
-      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
-      "ts": 1797851517000
-    },
-    {
-      "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
-      "snippet": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley says.",
-      "image": "https://images.mktw.net/im-67832722",
-      "time": "Dec 21, 5:21 AM",
+      "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+      "snippet": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108369147-1790647542264-gettyimages-2157278032-dscf6129.jpeg?v=1790647584&w=1920&h=1080",
+      "time": "Dec 21, 5:29 AM",
       "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1797848460000
+      "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
+      "ts": 1797848981000
     },
     {
       "title": "How Trump administration visa policy has led to a new wave of family separations",
@@ -482,7 +484,6 @@
     "Globe and Mail",
     "CTV News",
     "Global News",
-    "Toronto Star",
     "CP24",
     "CityNews",
     "BNN Bloomberg",
@@ -491,6 +492,7 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
@@ -580,6 +582,15 @@
   ],
   "ticker": [
     {
+      "time": "7:01 AM",
+      "title": "WSJ Markets — DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
+      "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272?mod=rss_markets_main",
+      "ts": 1797854460000,
+      "region": "us",
+      "snippet": "DuPont agreed to acquire healthcare packaging company Nelipak from investment firm Kohlberg for about $1.63 billion in an all-cash deal.",
+      "image": "https://images.wsj.net/im-22811748"
+    },
+    {
       "time": "7:00 AM",
       "title": "NPR — Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
       "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
@@ -596,6 +607,24 @@
       "region": "us",
       "snippet": "Starting an investment account for your child at a young age, and making monthly contributions, can help ease the transition into adult financial responsibilities.",
       "image": "https://images.mktw.net/im-50120444"
+    },
+    {
+      "time": "6:59 AM",
+      "title": "CP24 — Greenland leader says he feared U.S. military capture amid Trump interest",
+      "url": "https://www.cp24.com/news/world/2026/12/21/greenland-leader-says-he-feared-us-military-capture-amid-trump-interest/",
+      "ts": 1797854365000,
+      "region": "us",
+      "snippet": "Greenland’s prime minister feared early this year that he could be captured in a U.S. military raid.",
+      "image": "https://www.cp24.com/resizer/v2/VP2P5YKWMNCXBMCY77ZRVX5DOU.jpg?auth=a6fa9c59fa1104ad336ebb8a1c33126d9b6d04b0e494e5b918631618f3638d4d&smart=true&width=6000&height=4000"
+    },
+    {
+      "time": "6:58 AM",
+      "title": "CP24 — Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
+      "url": "https://www.cp24.com/news/world/2026/12/21/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says/",
+      "ts": 1797854282000,
+      "region": "world",
+      "snippet": "Rail traffic on a landmark bridge linking Russia to the annexed Crimean Peninsula resumed on Monday after Ukrainian drone and rocket strikes damaged the structure a day earlier, authorities said.",
+      "image": "https://www.cp24.com/resizer/v2/CJUBIMPWRURPEHDKF7TXF2A56Q.jpg?auth=eaf2b885525e1d84287f4a4056e1e1e95b0964e1dcd567f989d48884b1627c73&smart=true&width=1400&height=810"
     },
     {
       "time": "6:55 AM",
@@ -655,31 +684,6 @@
       "ts": 1797853121000,
       "region": "us",
       "image": "https://content-media.investing.com/news/Altria_800x533_L_1604596085.jpg"
-    },
-    {
-      "time": "6:38 AM",
-      "title": "CP24 — Pope Leo XIV presses Vatican to show transparency and help abuse survivors heal",
-      "url": "https://www.cp24.com/news/world/2026/12/21/pope-leo-xiv-presses-vatican-to-show-humility-and-act-faster-for-abuse-survivors/",
-      "ts": 1797853097000,
-      "region": "ca",
-      "snippet": "Pope Leo XIV told cardinals, bishops and priests on Monday that they must do more to help abuse survivors heal, using his annual Christmas greetings to demand that the central government of the Catholic Church do…",
-      "image": "https://www.cp24.com/resizer/v2/CQV5J3KTXD46RYBCV476R25Z4Y.jpg?auth=313825efc45bb9b20edf687349fa532595864a37a7d9f8b78029f6ee9a32edcc&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "6:37 AM",
-      "title": "Investing.com — Merry but moderate: US consumers bring wellness mindset to holidays",
-      "url": "https://www.investing.com/news/stock-market-news/merry-but-moderate-us-consumers-bring-wellness-mindset-to-holidays-5097791",
-      "ts": 1797853064000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBK0TT_L.jpg"
-    },
-    {
-      "time": "6:37 AM",
-      "title": "Investing.com — Meta’s $16.8 billion settlement spurs scramble to ensure money helps teens",
-      "url": "https://www.investing.com/news/stock-market-news/metas-168-billion-settlement-spurs-scramble-to-ensure-money-helps-teens-5097794",
-      "ts": 1797853050000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBK0SS_L.jpg"
     }
   ]
 }
