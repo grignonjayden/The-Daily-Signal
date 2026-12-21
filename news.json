@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 8:20 PM ET",
+  "generated_at": "Dec 20, 2026, 8:23 PM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797816037470,
+  "updated_ts": 1797816237435,
   "articles": [
     {
       "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings",
@@ -365,6 +365,17 @@
       "ts": 1797807622000
     },
     {
+      "title": "OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "snippet": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
+      "time": "Dec 20, 8:20 PM",
+      "coverage": 2,
+      "region": "us",
+      "ts": 1797816040000
+    },
+    {
       "title": "U.S. Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
       "source": "CP24",
       "url": "https://www.cp24.com/news/world/2026/12/20/us-congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
@@ -376,14 +387,15 @@
       "ts": 1797815936000
     },
     {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "snippet": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
-      "time": "Dec 20, 2:30 PM",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ0EF_L.jpg",
+      "time": "Dec 20, 7:54 PM",
+      "coverage": 2,
       "region": "us",
-      "ts": 1797795058000
+      "ts": 1797814466000
     },
     {
       "title": "Asian Currencies Consolidate, But May Be Weighed by Fed Rate-Hike Expectations",
@@ -408,17 +420,6 @@
       "region": "world",
       "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
       "ts": 1797814478000
-    },
-    {
-      "title": "Wall St futures steady as investors weigh AI concerns, Fed outlook",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEM5H1MW_1200_L.jpg",
-      "time": "Dec 20, 7:28 PM",
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1797812892000
     },
     {
       "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
@@ -668,14 +669,6 @@
       "fallback_image": true
     },
     {
-      "time": "7:54 PM",
-      "title": "Investing.com — US Senate passes export-control legislation amid Nvidia concerns",
-      "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-      "ts": 1797814466000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ0EF_L.jpg"
-    },
-    {
       "time": "7:51 PM",
       "title": "Globe and Mail — With ouster of TTC CEO, tough questions remain for transit authority",
       "url": "https://www.theglobeandmail.com/canada/article-ttc-ceo-ouster-tough-questions-remain/",
@@ -692,6 +685,15 @@
       "region": "ca",
       "snippet": "Serbia is seeking international help with the investigation into a series of blasts at an explosives factory that killed 16 people, injured more than 1,700 and caused widespread destruction a week ago, acting…",
       "image": "https://www.cp24.com/resizer/v2/VXQGBFDLFV6QZI5ZRSDGLEM3M4.jpg?auth=fbeea6f8006cf8beb023ad5d2d08adc533ccba376a77d73b20a25b3676c921ed&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "7:50 PM",
+      "title": "CP24 — Fuel leak halts launch countdown for SpaceX's super-sized Starship",
+      "url": "https://www.cp24.com/news/world/2026/12/20/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/",
+      "ts": 1797814210000,
+      "region": "us",
+      "snippet": "A fuel leak nixed SpaceX’s attempt to launch its Starship rocket on Sunday afternoon.",
+      "image": "https://www.cp24.com/resizer/v2/KL4S7HI3S7WS5PDM5XHV247DQI.jpg?auth=eb8b3d2bb513caa4e21299974ee0124b03fdd5d42169216173b8fdfe5add6f31&smart=true&width=1400&height=933"
     }
   ]
 }
