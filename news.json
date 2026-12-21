@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 21, 2026, 3:40 AM ET",
+  "generated_at": "Dec 21, 2026, 3:44 AM ET",
   "date_key": "2026-12-21",
-  "updated_ts": 1797842450760,
+  "updated_ts": 1797842653220,
   "articles": [
     {
       "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings",
@@ -136,6 +136,17 @@
       "ts": 1797790692000
     },
     {
+      "title": "Anthropic Holds Key to How Far AI Rebound Runs: Market Analysis",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-holds-key-to-how-far-ai-rebound-runs-mliv-video",
+      "snippet": "Anna Edwards, Tom Mackenzie and David Savage break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 21, 3:37 AM",
+      "region": "us",
+      "ts": 1797842237000
+    },
+    {
       "title": "Canada's non-U.S. exports rise as work continues to diversify global trade",
       "source": "Global News",
       "url": "https://globalnews.ca/news/12200167/canada-non-us-exports-partnerships/",
@@ -146,17 +157,6 @@
       "region": "ca",
       "canus": true,
       "ts": 1797776348000
-    },
-    {
-      "title": "Altria, Japan Tobacco submit sweetened $38 billion bid for Imperial Brands",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands-5097561",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBK0EM_L.jpg",
-      "time": "Dec 21, 3:18 AM",
-      "coverage": 2,
-      "region": "world",
-      "ts": 1797841128000
     }
   ],
   "articles_ca": [
@@ -351,6 +351,17 @@
       "ts": 1797841692000
     },
     {
+      "title": "Anthropic Holds Key to How Far AI Rebound Runs: Market Analysis",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-holds-key-to-how-far-ai-rebound-runs-mliv-video",
+      "snippet": "Anna Edwards, Tom Mackenzie and David Savage break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 21, 3:37 AM",
+      "region": "us",
+      "ts": 1797842237000
+    },
+    {
       "title": "U.S. Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
       "source": "CP24",
       "url": "https://www.cp24.com/news/world/2026/12/20/us-congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
@@ -408,27 +419,15 @@
       "ts": 1797815940000
     },
     {
-      "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
+      "title": "Treasury yields hold steady as holiday-shortened week begins",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-      "snippet": "The moves come ahead of a holiday-shortened trading week after the three major averages posted weekly gains.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108574709-17976126472026-12-18t164822z_1832125959_rc2eapa5dfj4_rtrmadp_0_usa-stocks.jpeg?v=1797612733&w=1920&h=1080",
-      "time": "Dec 21, 3:19 AM",
-      "region": "us",
-      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1797841197000
-    },
-    {
-      "title": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
-      "snippet": "US rice futures climbed to the highest in 18 years as supplies tighten across major producing nations, spurring fears the staple grain will fan food inflation.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 21, 2:32 AM",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "snippet": "U.S. Treasury yields were nearly flat on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108572265-17974387882026-12-16t163033z_1207300322_rc219pay2uiv_rtrmadp_0_usa-stocks.jpeg?v=1797438849&w=1920&h=1080",
+      "time": "Dec 21, 3:41 AM",
       "region": "us",
       "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
-      "ts": 1797838327000
+      "ts": 1797842475000
     },
     {
       "title": "Euro Expected to Weaken Vs Dollar in 2027",
@@ -493,8 +492,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -582,6 +581,16 @@
   ],
   "ticker": [
     {
+      "time": "3:37 AM",
+      "title": "Bloomberg — Former Serbian PM Vucevic Arrested in Crackdown on Former Regime",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/former-serbian-pm-vucevic-arrested-in-crackdown-on-former-regime",
+      "ts": 1797842264000,
+      "region": "us",
+      "snippet": "Milos Vucevic, a top ally of Serbia’s former strongman Aleksandar Vucic, has been arrested on suspicion of abuse of office, tax evasion and money laundering. He is the highest-ranking official of the former…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "3:26 AM",
       "title": "MarketWatch — OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
       "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
@@ -605,6 +614,15 @@
       "ts": 1797841257000,
       "region": "world",
       "image": "https://content-media.investing.com/news/LYNXMPED0C0KP_M.jpg"
+    },
+    {
+      "time": "3:19 AM",
+      "title": "CNBC — Stock futures tick higher after Wall Street posts winning week: Live updates",
+      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+      "ts": 1797841197000,
+      "region": "us",
+      "snippet": "The moves come ahead of a holiday-shortened trading week after the three major averages posted weekly gains.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108574709-17976126472026-12-18t164822z_1832125959_rc2eapa5dfj4_rtrmadp_0_usa-stocks.jpeg?v=1797612733&w=1920&h=1080"
     },
     {
       "time": "3:16 AM",
@@ -663,26 +681,6 @@
       "ts": 1797839569000,
       "region": "us",
       "image": "https://content-media.investing.com/news/LYNXNPEC180BO_M.jpg"
-    },
-    {
-      "time": "2:47 AM",
-      "title": "Bloomberg — Altria, Japan Tobacco Submit New Bid for Imperial",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-21/altria-japan-tobacco-submit-new-bid-for-imperial-video",
-      "ts": 1797839270000,
-      "region": "world",
-      "snippet": "Altria Group and Japan Tobacco sweetened their bid to buy British tobacco company Imperial Brands for a fourth time, raising their offer to nearly £29 billion ($37 billion). The companies offered to pay £38.50 a…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "2:47 AM",
-      "title": "Bloomberg — GQG Said to Offload $1 Billion of Adani Flagship Shares",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/gqg-said-to-offload-1-billion-of-adani-flagship-shares",
-      "ts": 1797839267000,
-      "region": "us",
-      "snippet": "Funds managed by emerging-markets investor GQG Partners Inc. sold $1 billion worth of shares in billionaire Gautam Adani’s flagship company in an open-market transaction on Monday, according to a person familiar with…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
