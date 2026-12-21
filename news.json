@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 11:47 PM ET",
+  "generated_at": "Dec 20, 2026, 11:50 PM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797828448766,
+  "updated_ts": 1797828649636,
   "articles": [
     {
       "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings",
@@ -318,6 +318,18 @@
   ],
   "articles_us": [
     {
+      "title": "Defence bill fails to advance despite a 6-decade streak of passage in U.S. Congress",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/20/defence-bill-fails-to-advance-despite-a-6-decade-streak-of-passage-in-us-congress/",
+      "snippet": "The U.S. Senate failed to advance an estimated US$1 trillion defence policy bill early Sunday, ending for now what has been a 65-year record of Congress approving the annual package that sets pay raises for the…",
+      "image": "https://www.cp24.com/resizer/v2/GEYEXFIL76GAHRPSXWQ47DLROE.jpg?auth=03be46db4411733fb37c0f2fa013e88999d4b4de3fe1eac643acddf584481ba9&smart=true&width=1400&height=933",
+      "time": "Dec 20, 8:03 PM",
+      "coverage": 3,
+      "region": "us",
+      "affects": "Canada shares North American defence with the U.S. through NORAD and NATO.",
+      "ts": 1797815028000
+    },
+    {
       "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
       "source": "CP24",
       "url": "https://www.cp24.com/news/world/2026/12/20/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/",
@@ -352,17 +364,6 @@
       "ts": 1797818620000
     },
     {
-      "title": "U.S. Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/20/us-congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-      "snippet": "U.S. Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously approving export control legislation designed to stem the…",
-      "image": "https://www.cp24.com/resizer/v2/XDPEZEK6X3OEKAOCE7IJKY7HMI.jpg?auth=fbd1d2c2c59513853dc672efd4c5108f46826706baf785493ef879b08d069b59&smart=true&width=1400&height=933",
-      "time": "Dec 20, 8:18 PM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1797815936000
-    },
-    {
       "title": "Oil Rises Amid Concerns Over Supply Disruptions in Middle East",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c?mod=rss_markets_main",
@@ -374,6 +375,17 @@
       "region": "us",
       "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
       "ts": 1797815940000
+    },
+    {
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "snippet": "WASHINGTON (AP) — Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously approving export control legislation…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/904c912287dc1ef3bd55f6dc23270df9f8ba0fdcd643907de140c164b2bf6ecc-1.jpg",
+      "time": "Dec 20, 2:54 PM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797796447000
     },
     {
       "title": "Vanguard Australia names Renae Smith as new MD for Asia-Pacific",
@@ -461,17 +473,6 @@
       "coverage": 2,
       "region": "world",
       "ts": 1797790830000
-    },
-    {
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "snippet": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
-      "time": "Dec 20, 12:12 PM",
-      "coverage": 2,
-      "region": "us",
-      "ts": 1797786748000
     }
   ],
   "outlets": [
@@ -493,9 +494,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -582,6 +582,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "11:45 PM",
+      "title": "WSJ Markets — Asian Equities Rise Amid Improved AI Sentiment",
+      "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd?mod=rss_markets_main",
+      "ts": 1797828300000,
+      "region": "us",
+      "snippet": "Asian equities advanced Monday amid improved investor sentiment toward artificial intelligence.",
+      "image": "https://images.wsj.net/im-98798504"
+    },
     {
       "time": "11:43 PM",
       "title": "CityNews — ‘The Four Seasons' singer, ‘Jersey Boys' inspiration Frankie Valli dead at 92",
@@ -683,15 +692,6 @@
       "snippet": "Prime Minister Narendra Modi’s administration will seek to advance key banking and corporate reforms in an unusually short winter session of parliament starting Monday, with just seven days of sittings scheduled —…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "10:38 PM",
-      "title": "CNBC — Nvidia customer Megaspeed could face further action in Singapore",
-      "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-      "ts": 1797824281000,
-      "region": "us",
-      "snippet": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108557352-1795441644995-gettyimages-2304467664-boivin-illustra261113_npoNv.jpeg?v=1795441697&w=1920&h=1080"
     }
   ]
 }
