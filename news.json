@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 8:23 PM ET",
+  "generated_at": "Dec 20, 2026, 8:27 PM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797816237435,
+  "updated_ts": 1797816447402,
   "articles": [
     {
       "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings",
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -584,6 +584,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "8:25 PM",
+      "title": "CP24 — AI-powered hacking kits supercharge cyber criminals",
+      "url": "https://www.cp24.com/news/world/2026/12/21/ai-powered-hacking-kits-supercharge-cyber-criminals/",
+      "ts": 1797816352000,
+      "region": "ca",
+      "snippet": "Little-known AI-powered tools originally designed to help cybersecurity professionals test and defend their systems have been co-opted by hackers to supercharge their attacks on institutions worldwide.",
+      "image": "https://www.cp24.com/resizer/v2/H2ICCPGAYJCP3CROFRQDFWD4OI.jpg?auth=6e8a9927308c2422828d113ac48b205d37cbb4a00592b3ab7b003c625c03d799&smart=true&width=1588&height=894"
+    },
     {
       "time": "8:22 PM",
       "title": "CP24 — What is happening to Toronto’s pigeons? No one knows for sure",
@@ -685,15 +694,6 @@
       "region": "ca",
       "snippet": "Serbia is seeking international help with the investigation into a series of blasts at an explosives factory that killed 16 people, injured more than 1,700 and caused widespread destruction a week ago, acting…",
       "image": "https://www.cp24.com/resizer/v2/VXQGBFDLFV6QZI5ZRSDGLEM3M4.jpg?auth=fbeea6f8006cf8beb023ad5d2d08adc533ccba376a77d73b20a25b3676c921ed&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "7:50 PM",
-      "title": "CP24 — Fuel leak halts launch countdown for SpaceX's super-sized Starship",
-      "url": "https://www.cp24.com/news/world/2026/12/20/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/",
-      "ts": 1797814210000,
-      "region": "us",
-      "snippet": "A fuel leak nixed SpaceX’s attempt to launch its Starship rocket on Sunday afternoon.",
-      "image": "https://www.cp24.com/resizer/v2/KL4S7HI3S7WS5PDM5XHV247DQI.jpg?auth=eb8b3d2bb513caa4e21299974ee0124b03fdd5d42169216173b8fdfe5add6f31&smart=true&width=1400&height=933"
     }
   ]
 }
