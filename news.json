@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 21, 2026, 2:24 PM ET",
+  "generated_at": "Dec 21, 2026, 2:28 PM ET",
   "date_key": "2026-12-21",
-  "updated_ts": 1797881089696,
+  "updated_ts": 1797881290676,
   "articles": [
     {
       "title": "State funeral set for former prime minister Paul Martin on Jan. 30",
@@ -488,8 +488,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -577,6 +577,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "2:36 PM",
+      "title": "CP24 — What will the weather be like in Toronto during Christmas week?",
+      "url": "https://www.cp24.com/local/toronto/2026/12/21/what-will-the-weather-be-like-in-toronto-during-christmas-week/",
+      "ts": 1797881787000,
+      "region": "ca",
+      "snippet": "It is going to be a wet and mild Christmas week with at least one meterologist predicting that there is “no way” of that Toronto will see a white Christmas.",
+      "image": "https://www.cp24.com/resizer/v2/SMFDVOKXT3JS7WHU5SJDSZIEGI.jpg?auth=c3754b9b10331bd19722fee11e6e04f02e36677b9fcf070c71f1b3b96a5634fd&smart=true&width=1400&height=985"
+    },
     {
       "time": "2:30 PM",
       "title": "CTV News — Mark Carney faces backlash after cutting Trudeau-era climate policy",
@@ -673,14 +682,6 @@
       "ts": 1797879507000,
       "region": "us",
       "image": "https://content-media.investing.com/news/LYNXMPEM5H1MW_1200_L.jpg"
-    },
-    {
-      "time": "1:55 PM",
-      "title": "Investing.com — Huang apologizes to Nvidia staff, says he’s \"all in\"",
-      "url": "https://www.investing.com/news/stock-market-news/huang-apologizes-to-nvidia-staff-says-hes-all-in-5098730",
-      "ts": 1797879350000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEMB9272_L.jpg"
     }
   ]
 }
