@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 21, 2026, 4:22 PM ET",
+  "generated_at": "Dec 21, 2026, 4:26 PM ET",
   "date_key": "2026-12-21",
-  "updated_ts": 1797888167656,
+  "updated_ts": 1797888370228,
   "articles": [
     {
       "title": "U.S. approves Black Hawk helicopter sale to Canada in $1.8B package",
@@ -27,17 +27,6 @@
       "ts": 1797882715000
     },
     {
-      "title": "Son charged with murder after mother's death in Hamilton, Ont.",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12200942/willowglen-court-homicide-hamilton/",
-      "snippet": "Hamilton police said in a news release Monday that officers responded to an “incident” on Willowglen Court, near Olympic Drive and York Road, on Sunday evening.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Helen-Tarvydas.jpg?quality=65&#038;strip=all",
-      "time": "Dec 21, 8:20 AM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797859234000
-    },
-    {
       "title": "‘Good neighbours, they don’t always agree’: U.S. ambassador sends message to Canada after turbulent year",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/good-neighbours-they-dont-always-agree-us-ambassador-shares-year-end-message-on-canada-us-trade-relations/",
@@ -48,6 +37,17 @@
       "region": "ca",
       "canus": true,
       "ts": 1797885265000
+    },
+    {
+      "title": "‘Vigorous storm' prompts winter weather alert for parts of Saskatchewan",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12201194/winter-storm-warning-regina-saskatoon/",
+      "snippet": "Up to 30 centimetres of snow are expected in parts of southern Saskatchewan, according to Environment and Climate Change Canada, who have issued an orange winter storm warning.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/winter-storm-saskatoon-regina.jpg?quality=65&#038;strip=all",
+      "time": "Dec 21, 1:46 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797878763000
     },
     {
       "title": "Indie bookstore owners film customers and themselves to grow devoted customer base",
@@ -186,17 +186,6 @@
       "ts": 1797882715000
     },
     {
-      "title": "Son charged with murder after mother's death in Hamilton, Ont.",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12200942/willowglen-court-homicide-hamilton/",
-      "snippet": "Hamilton police said in a news release Monday that officers responded to an “incident” on Willowglen Court, near Olympic Drive and York Road, on Sunday evening.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Helen-Tarvydas.jpg?quality=65&#038;strip=all",
-      "time": "Dec 21, 8:20 AM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797859234000
-    },
-    {
       "title": "‘Good neighbours, they don’t always agree’: U.S. ambassador sends message to Canada after turbulent year",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/good-neighbours-they-dont-always-agree-us-ambassador-shares-year-end-message-on-canada-us-trade-relations/",
@@ -207,6 +196,17 @@
       "region": "ca",
       "canus": true,
       "ts": 1797885265000
+    },
+    {
+      "title": "‘Vigorous storm' prompts winter weather alert for parts of Saskatchewan",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12201194/winter-storm-warning-regina-saskatoon/",
+      "snippet": "Up to 30 centimetres of snow are expected in parts of southern Saskatchewan, according to Environment and Climate Change Canada, who have issued an orange winter storm warning.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/winter-storm-saskatoon-regina.jpg?quality=65&#038;strip=all",
+      "time": "Dec 21, 1:46 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797878763000
     },
     {
       "title": "Indie bookstore owners film customers and themselves to grow devoted customer base",
@@ -357,15 +357,15 @@
       "ts": 1797866185000
     },
     {
-      "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-      "snippet": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108572265-17974387882026-12-16t163033z_1207300322_rc219pay2uiv_rtrmadp_0_usa-stocks.jpeg?v=1797438849&w=1920&h=1080",
-      "time": "Dec 21, 4:07 PM",
+      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+      "snippet": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108130775-1744379250381-gettyimages-2194898632-rollins_hearing_162_012325.jpeg?v=1745598225&w=1920&h=1080",
+      "time": "Dec 21, 4:13 PM",
+      "coverage": 3,
       "region": "us",
-      "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
-      "ts": 1797887237000
+      "ts": 1797887590000
     },
     {
       "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
@@ -491,8 +491,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -663,13 +663,13 @@
       "image": "https://globalnews.ca/wp-content/uploads/2026/12/halifax-transit-but.jpg?quality=65&#038;strip=all"
     },
     {
-      "time": "4:05 PM",
-      "title": "CNBC — Capital One to buy Cars.com for about $993 million",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "ts": 1797887155000,
+      "time": "4:07 PM",
+      "title": "CNBC — 10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "ts": 1797887237000,
       "region": "us",
-      "snippet": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108433896-1792439512411-gettyimages-2301016381-capitaloneheadsintoq32026report0009.jpeg?v=1792439656&w=1920&h=1080"
+      "snippet": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108572265-17974387882026-12-16t163033z_1207300322_rc219pay2uiv_rtrmadp_0_usa-stocks.jpeg?v=1797438849&w=1920&h=1080"
     },
     {
       "time": "4:04 PM",
