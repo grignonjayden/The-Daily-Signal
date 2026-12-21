@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 21, 2026, 10:28 AM ET",
+  "generated_at": "Dec 21, 2026, 11:02 AM ET",
   "date_key": "2026-12-21",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Canada advances to next phase of Quantum Champions Program to strengthen sovereign computing capabilities",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html",
+      "image": "",
+      "source": "ISED",
+      "badge": "ISED",
+      "analysis": false,
+      "sector": "AI & tech",
+      "time": "Dec 21",
+      "date": "2026-12-21T15:30:10.000Z",
+      "group": "sector"
+    },
     {
       "title": "2026 Graphic Intelligence in Review",
       "url": "https://cdhowe.org/publication/2026-graphic-intelligence-in-review/",
@@ -124,18 +136,6 @@
       "group": "sector"
     },
     {
-      "title": "Government of Canada highlights more than $142 million to grow Canada’s food processing sector",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-highlights-more-than-142-million-to-grow-canadas-food-processing-sector0.html",
-      "image": "",
-      "source": "ISED",
-      "badge": "ISED",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 16",
-      "date": "2026-12-16T19:15:05.000Z",
-      "group": "sector"
-    },
-    {
       "title": "Elizabeth Wademan to conclude transformational five-year tenure as CDEV President and CEO",
       "url": "https://cdev.gc.ca/elizabeth-wademan-to-conclude-transformational-five-year-tenure-as-cdev-president-and-ceo/",
       "image": "",
@@ -156,7 +156,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 21",
-      "date": "2026-12-21T15:28:16.071Z",
+      "date": "2026-12-21T16:02:33.656Z",
       "group": "policy"
     },
     {
@@ -254,19 +254,24 @@
       "kept": 3
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
+    },
+    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 3
     },
     {
-      "source": "ISED",
-      "fetched": 20,
-      "kept": 2
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 1
+    },
+    {
+      "source": "ISED",
+      "fetched": 20,
+      "kept": 2
     },
     {
       "source": "Canada Media Fund",
@@ -276,11 +281,6 @@
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
-      "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
       "kept": 2
     }
   ]
