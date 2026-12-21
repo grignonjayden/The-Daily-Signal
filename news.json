@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 21, 2026, 12:45 AM ET",
+  "generated_at": "Dec 21, 2026, 12:48 AM ET",
   "date_key": "2026-12-21",
-  "updated_ts": 1797831909239,
+  "updated_ts": 1797832108284,
   "articles": [
     {
       "title": "Another 16-year-old charged with murder after deadly home invasion in affluent Toronto neighbourhood",
@@ -494,8 +494,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -583,6 +583,38 @@
   ],
   "ticker": [
     {
+      "time": "12:42 AM",
+      "title": "Investing.com — Why is Kia stock surging today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-kia-stock-surging-today-93CH-5097483",
+      "ts": 1797831773000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXNPEC740M6_M.jpg"
+    },
+    {
+      "time": "12:42 AM",
+      "title": "Investing.com — Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+      "url": "https://www.investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482",
+      "ts": 1797831740000,
+      "region": "us",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBK09W_L.jpg"
+    },
+    {
+      "time": "12:41 AM",
+      "title": "Investing.com — Why is Hyundai Motor stock surging today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-hyundai-motor-stock-surging-today-93CH-5097481",
+      "ts": 1797831707000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXMPEA6027S_M.jpg"
+    },
+    {
+      "time": "12:30 AM",
+      "title": "Investing.com — Australia stocks higher at close of trade; S&P/ASX 200 up 0.99%",
+      "url": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-099-5097469",
+      "ts": 1797831004000,
+      "region": "world",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPECB30MS_L.jpg"
+    },
+    {
       "time": "12:25 AM",
       "title": "CP24 — AI-powered hacking kits supercharge cyber criminals",
       "url": "https://www.cp24.com/news/world/2026/12/21/ai-powered-hacking-kits-supercharge-cyber-criminals/",
@@ -649,43 +681,6 @@
       "region": "us",
       "snippet": "Asian equities advanced Monday amid improved investor sentiment toward artificial intelligence.",
       "image": "https://images.wsj.net/im-98798504"
-    },
-    {
-      "time": "Dec 20",
-      "title": "Investing.com — Philippines’ Marcos nominates veteran senator Vicente Sotto for vice president",
-      "url": "https://www.investing.com/news/stock-market-news/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president-5097447",
-      "ts": 1797828142000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBK05Q_L.jpg"
-    },
-    {
-      "time": "Dec 20",
-      "title": "CP24 — Driver in custody for impaired driving following Scarborough collision: Toronto police",
-      "url": "https://www.cp24.com/local/toronto/2026/12/21/driver-in-custody-for-impaired-driving-following-scarborough-collision-toronto-police/",
-      "ts": 1797827865000,
-      "region": "ca",
-      "snippet": "Toronto police say they’ve taken a driver into custody for impaired driving following a collision in Scarborough on Sunday evening.",
-      "image": "https://www.cp24.com/resizer/v2/VHC2ZZTQVAWTFK3YU32SACVKZA.jpg?auth=f753b47942561f1104c153f68044f7748c224c62815a61888194d32fd8a6510b&smart=true&width=724&height=483"
-    },
-    {
-      "time": "Dec 20",
-      "title": "Bloomberg — Huafa Offshore Bonds Jump as Guangdong Authorities Calm Fears",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/huafa-offshore-bonds-jump-as-guangdong-authorities-calm-fears",
-      "ts": 1797827256000,
-      "region": "world",
-      "snippet": "Distressed Chinese conglomerate Zhuhai Huafa Group Co.’s dim sum notes hit a 10-day high on Monday, after Guangdong authorities said that the company’s bond repayment plans show its commitment to honor its debt…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "Dec 20",
-      "title": "Bloomberg — IMAX on \"Dunesday\" Opening in APAC",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-21/imax-on-dunesday-opening-in-apac-video",
-      "ts": 1797826262000,
-      "region": "world",
-      "snippet": "Daniel Manwaring, IMAX Managing Director for Asia Pacific and CEO of IMAX China, discusses the \"Dunesday\" opening weekend box office performance and cinemagoers' viewing trends. He speaks exclusively on \"Bloomberg:…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
