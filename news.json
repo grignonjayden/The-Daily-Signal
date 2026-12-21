@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 21, 2026, 2:33 AM ET",
+  "generated_at": "Dec 21, 2026, 2:36 AM ET",
   "date_key": "2026-12-21",
-  "updated_ts": 1797838394155,
+  "updated_ts": 1797838594085,
   "articles": [
     {
       "title": "Another 16-year-old charged with murder after deadly home invasion in affluent Toronto neighbourhood",
@@ -493,8 +493,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -582,6 +582,16 @@
   ],
   "ticker": [
     {
+      "time": "2:34 AM",
+      "title": "Bloomberg — FTSE 100 Shrinks as UK Takeover Bids Continue",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-21/ftse-100-shrinks-as-uk-takeover-bids-continue",
+      "ts": 1797838487000,
+      "region": "us",
+      "snippet": "Imperial Brands gets another offer",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "2:25 AM",
       "title": "Investing.com — Saint-Gobain sells Dahl Finland and Baltics unit to Sonepar",
       "url": "https://www.investing.com/news/stock-market-news/saintgobain-sells-dahl-finland-and-baltics-unit-to-sonepar-5097572",
@@ -613,6 +623,16 @@
       "ts": 1797837395000,
       "region": "world",
       "image": "https://content-media.investing.com/news/LYNXNPEB6R07D_M.jpg"
+    },
+    {
+      "time": "2:14 AM",
+      "title": "Bloomberg — Africa’s Top Hoteliers Eye $200 Billion Tourism Opportunity",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/africa-s-top-hoteliers-eye-200-billion-tourism-opportunity",
+      "ts": 1797837289000,
+      "region": "world",
+      "snippet": "Africa’s leading hoteliers are starting a program to work with governments across the continent to tackle investment barriers and bring viable hospitality projects to financial close in a bid to unlock about $200…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "2:12 AM",
@@ -665,23 +685,6 @@
       "ts": 1797836389000,
       "region": "us",
       "image": "https://content-media.investing.com/news/LYNXNPEB7Q0U9_M.jpg"
-    },
-    {
-      "time": "1:59 AM",
-      "title": "Investing.com — Kering takes €1.2 bln impairment on Valentino stake",
-      "url": "https://www.investing.com/news/stock-market-news/kering-takes-12-bln-impairment-on-valentino-stake-5097545",
-      "ts": 1797836348000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEI1F05X_L.jpg"
-    },
-    {
-      "time": "1:54 AM",
-      "title": "Bloomberg — FTSE 100 Live: UK Stocks Set to Dip and Miss Out on Broader Rally",
-      "url": "https://www.bloomberg.com/news/live-blog/2026-12-21/ftse-100-live-updates-pound-bonds-burnham-ai-stocks-oil-prices-what-s-moving-uk-markets-right-now-markets-today",
-      "ts": 1797836058000,
-      "region": "us",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
