@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 21, 2026, 9:19 AM ET",
+  "generated_at": "Dec 21, 2026, 9:53 AM ET",
   "date_key": "2026-12-21",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -18,7 +18,7 @@
     {
       "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings",
       "url": "https://www.cp24.com/news/canada/2026/12/20/some-canadians-stocking-up-on-cash-others-shrug-at-cyberattack-warnings/",
-      "image": "https://www.cp24.com/resizer/v2/SQGMQ4DRINFU7GCVDLGXA3KU6U.jpg?auth=37dc4bf6316f9ee4aeca476c9485842d6e65ba1b1f9e42824554c58bf646aab3&smart=true&width=6000&height=4000",
+      "image": "https://www.cp24.com/resizer/v2/7PL4JHSSRVAALJIGUNG6HROWHU.jpg?auth=b57cc52e1a1fbe019f54e9bdc41260765170ef3f57c395eb4cf9ace49c52d29e&smart=true&width=6729&height=3785",
       "source": "CP24",
       "badge": "CP24",
       "analysis": false,
@@ -156,7 +156,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 21",
-      "date": "2026-12-21T14:19:38.488Z",
+      "date": "2026-12-21T14:54:01.541Z",
       "group": "policy"
     },
     {
@@ -259,14 +259,19 @@
       "kept": 3
     },
     {
-      "source": "CDEV",
-      "fetched": 20,
-      "kept": 1
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
     },
     {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 2
+    },
+    {
+      "source": "CDEV",
+      "fetched": 20,
+      "kept": 1
     },
     {
       "source": "ISED",
@@ -276,11 +281,6 @@
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
-      "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
       "kept": 2
     }
   ]
