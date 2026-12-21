@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 7:57 PM ET",
+  "generated_at": "Dec 20, 2026, 8:00 PM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797814622423,
+  "updated_ts": 1797814821432,
   "articles": [
     {
       "title": "Another 16-year-old charged with murder after deadly home invasion in affluent Toronto neighbourhood",
@@ -363,6 +363,17 @@
       "ts": 1797807622000
     },
     {
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ0EF_L.jpg",
+      "time": "Dec 20, 5:36 PM",
+      "coverage": 2,
+      "region": "us",
+      "ts": 1797806184000
+    },
+    {
       "title": "U.S. Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
       "source": "CP24",
       "url": "https://www.cp24.com/news/world/2026/12/20/us-congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
@@ -372,17 +383,6 @@
       "coverage": 2,
       "region": "us",
       "ts": 1797801536000
-    },
-    {
-      "title": "Wall St futures steady as investors weigh AI concerns, Fed outlook",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEM5H1MW_1200_L.jpg",
-      "time": "Dec 20, 7:28 PM",
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1797812892000
     },
     {
       "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
@@ -492,8 +492,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -652,6 +652,14 @@
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBK00N_L.jpg"
     },
     {
+      "time": "7:28 PM",
+      "title": "Investing.com — Wall St futures steady as investors weigh AI concerns, Fed outlook",
+      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
+      "ts": 1797812892000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXMPEM5H1MW_1200_L.jpg"
+    },
+    {
       "time": "7:23 PM",
       "title": "CP24 — Scottie Barnes has no structural damage in knee, will be out a week for Raptors",
       "url": "https://www.cp24.com/news/sports/2026/12/20/scottie-barnes-has-no-structural-damage-in-knee-will-be-out-a-week-for-raptors/",
@@ -678,15 +686,6 @@
       "snippet": "Billionaire Brad Jacobs and CKX Lands Inc., a Louisiana land and mineral rights company he’s agreed to take control of, are nearing a deal to raise about $1.5 billion from investors, according to people familiar with…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "7:02 PM",
-      "title": "CP24 — Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
-      "url": "https://www.cp24.com/news/world/2026/12/20/israeli-city-celebrates-interfaith-holiday-even-as-arab-jewish-tensions-escalate/",
-      "ts": 1797811333000,
-      "region": "ca",
-      "snippet": "Cheerful families thronged streets festooned in twinkling lights to celebrate “the holidays of holidays” over the weekend in this northern Israeli city home to Jews, Muslims and Christians.",
-      "image": "https://www.cp24.com/resizer/v2/WVOXV2JSP53TCV4W2VM6ARO4JU.jpg?auth=be79075d6a7bf788e15e378f1a6242b49d80aa9cc54fa2b1d52704bcd084f41f&smart=true&width=1400&height=933"
     }
   ]
 }
