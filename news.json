@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 21, 2026, 4:43 PM ET",
+  "generated_at": "Dec 21, 2026, 4:46 PM ET",
   "date_key": "2026-12-21",
-  "updated_ts": 1797889400162,
+  "updated_ts": 1797889600695,
   "articles": [
     {
       "title": "U.S. approves Black Hawk helicopter sale to Canada in $1.8B package",
@@ -129,15 +129,26 @@
       "ts": 1797881262000
     },
     {
-      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-      "snippet": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108554244-1795016014396-gettyimages-2305717102-6k4a2892_vmlaymeh.jpeg?v=1795016036&w=1920&h=1080",
-      "time": "Dec 21, 9:37 AM",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "snippet": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108565138-1796431305033-gettyimages-2307762725-1r1_9943_f2afgusk.jpeg?v=1796431357&w=1920&h=1080",
+      "time": "Dec 21, 4:37 PM",
+      "coverage": 2,
+      "region": "us",
+      "ts": 1797889041000
+    },
+    {
+      "title": "OpenAI to offer select firms, researchers access to its powerful internal AI models",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-openai-offers-some-firms-access-to-internal-ai-models/",
+      "snippet": "Industry has been urging OpenAI, Anthropic to make models available more widely, arguing that access could boost research on potential risks and benefits",
+      "image": "https://www.theglobeandmail.com/resizer/v2/NDTJYC6DYBEM3P3V42NILQUZMA.JPG?auth=c52ddc90d1ab6438949cfbab175d668374dead44782a76c75c05ec65a237d106&smart=true&width=5000&height=3335",
+      "time": "Dec 21, 9:16 AM",
       "coverage": 4,
       "region": "us",
-      "ts": 1797863869000
+      "ts": 1797862562000
     },
     {
       "title": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes",
@@ -149,17 +160,6 @@
       "coverage": 3,
       "region": "us",
       "ts": 1797888634000
-    },
-    {
-      "title": "Ottawa advises Canadians to keep cash reserve to cover 72 hours' worth of essentials",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/ottawa-advises-canadians-to-keep-cash-reserve-to-cover-72-hours-worth-of-essentials/",
-      "snippet": "The federal government says Canadians should have enough cash on hand to cover 72 hours’ worth of essential goods.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/4NEPCG6F4AXX27EMTNTY5AWAXU.jpg?auth=d9ceae7752d4db1396d335ee1eabff0116b9cdef70e7f29e9dbb889fd414d0fa&smart=true&width=1400&height=1065",
-      "time": "Dec 21, 4:27 PM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1797888456000
     }
   ],
   "articles_ca": [
@@ -355,6 +355,17 @@
       "ts": 1797884314000
     },
     {
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "snippet": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108565138-1796431305033-gettyimages-2307762725-1r1_9943_f2afgusk.jpeg?v=1796431357&w=1920&h=1080",
+      "time": "Dec 21, 4:37 PM",
+      "coverage": 2,
+      "region": "us",
+      "ts": 1797889041000
+    },
+    {
       "title": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/ckjrrdenepp5o?at_medium=RSS&at_campaign=rss",
@@ -364,17 +375,6 @@
       "coverage": 3,
       "region": "us",
       "ts": 1797888634000
-    },
-    {
-      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-      "snippet": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108130775-1744379250381-gettyimages-2194898632-rollins_hearing_162_012325.jpeg?v=1745598225&w=1920&h=1080",
-      "time": "Dec 21, 4:13 PM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1797887590000
     },
     {
       "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
@@ -489,8 +489,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -588,6 +588,15 @@
       "image": "https://www.cp24.com/resizer/v2/WO6PP7EJRFCVDENLRG757Y6D6E.JPG?auth=a2c552389e88cd7583a2eeaf476171973dd36b000d219a6bdba385d39c35e91d&smart=true&width=5760&height=3840"
     },
     {
+      "time": "4:43 PM",
+      "title": "BBC — US Congress passes export control legislation in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "ts": 1797889400000,
+      "region": "us",
+      "snippet": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg"
+    },
+    {
       "time": "4:40 PM",
       "title": "CP24 — Deposit insurance head sorry for confusion caused by cyber-attack post",
       "url": "https://www.cp24.com/news/money/2026/12/21/head-of-federal-deposit-insurer-moves-to-reassure-canadians-over-cyber-threats/",
@@ -604,15 +613,6 @@
       "region": "us",
       "snippet": "Mexican President Claudia Sheinbaum warned Monday against military action in Cuba, amid growing speculation that US forces could intervene soon to topple the island’s communist leadership.",
       "image": "https://www.cp24.com/resizer/v2/JBAOUK5TKEM6WN44NG42YB22G4.jpg?auth=1214bc4bafea5858406de0a374797697fb736c4519dde79058d20c9b3990f129&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "4:37 PM",
-      "title": "CNBC — House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "ts": 1797889041000,
-      "region": "us",
-      "snippet": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108565138-1796431305033-gettyimages-2307762725-1r1_9943_f2afgusk.jpeg?v=1796431357&w=1920&h=1080"
     },
     {
       "time": "4:36 PM",
