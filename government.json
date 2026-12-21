@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 21, 2026, 5:30 AM ET",
+  "generated_at": "Dec 21, 2026, 6:04 AM ET",
   "date_key": "2026-12-21",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "2026 Graphic Intelligence in Review",
+      "url": "https://cdhowe.org/publication/2026-graphic-intelligence-in-review/",
+      "image": "https://cdhowe.org/wp-content/uploads/2026/12/Canadas-Health-Systems-are-Trailing-Behind-Global-Peers-150x150.png",
+      "source": "C.D. Howe Institute",
+      "badge": "CDH",
+      "analysis": true,
+      "sector": "Budget",
+      "time": "Dec 21",
+      "date": "2026-12-21T11:00:30.000Z",
+      "group": "sector"
+    },
     {
       "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings",
       "url": "https://www.cp24.com/news/canada/2026/12/20/some-canadians-stocking-up-on-cash-others-shrug-at-cyberattack-warnings/",
@@ -100,18 +112,6 @@
       "group": "sector"
     },
     {
-      "title": "Le Programme de financement des petites entreprises du Canada rapporte plus qu’il ne coûte",
-      "url": "https://cdhowe.org/publication/le-programme-de-financement-des-petites-entreprises-du-canada-rapporte-plus-quil-ne-coute/",
-      "image": "https://cdhowe.org/wp-content/uploads/2026/02/iStock-1145371340.jpg",
-      "source": "C.D. Howe Institute",
-      "badge": "CDH",
-      "analysis": true,
-      "sector": "Budget",
-      "time": "Dec 17",
-      "date": "2026-12-17T11:00:33.000Z",
-      "group": "sector"
-    },
-    {
       "title": "Legislation passes to ease grocery costs, support homeownership, and encourage homebuilding",
       "url": "https://www.canada.ca/en/department-finance/news/2026/12/legislation-passes-to-ease-grocery-costs-support-homeownership-and-encourage-homebuilding.html",
       "image": "",
@@ -156,7 +156,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 21",
-      "date": "2026-12-21T10:30:24.611Z",
+      "date": "2026-12-21T11:04:25.600Z",
       "group": "policy"
     },
     {
@@ -269,6 +269,11 @@
       "kept": 2
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
+    },
+    {
       "source": "ISED",
       "fetched": 20,
       "kept": 2
@@ -276,11 +281,6 @@
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
-      "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
       "kept": 2
     }
   ]
