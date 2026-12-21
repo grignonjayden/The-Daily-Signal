@@ -1,8 +1,44 @@
 {
-  "generated_at": "Dec 21, 2026, 11:36 AM ET",
+  "generated_at": "Dec 21, 2026, 12:11 PM ET",
   "date_key": "2026-12-21",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Low Ratio Mortgage Insurance Rule Changes",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/12/low-ratio-mortgage-insurance-rule-changes.html",
+      "image": "",
+      "source": "Finance Canada",
+      "badge": "FIN",
+      "analysis": false,
+      "sector": "Housing",
+      "time": "Dec 21",
+      "date": "2026-12-21T17:06:32.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Black Hawk helicopter deal cleared by U.S. Congress after trade war delay",
+      "url": "https://www.cbc.ca/news/politics/helicopters-special-forces-us-congress-canada-military-9.7470317?cmp=rss",
+      "image": "https://i.cbc.ca/ais/1.7231653,1718132106000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4236%2C2382%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Trade",
+      "time": "Dec 21",
+      "date": "2026-12-21T16:43:47.000Z",
+      "group": "sector"
+    },
+    {
+      "title": "Minister Champagne welcomes IMF recognition of Canada's economic resilience and investment agenda",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/12/minister-champagne-welcomes-imf-recognition-of-canadas-economic-resilience-and-investment-agenda.html",
+      "image": "",
+      "source": "Finance Canada",
+      "badge": "FIN",
+      "analysis": false,
+      "sector": "Budget",
+      "time": "Dec 21",
+      "date": "2026-12-21T16:35:56.000Z",
+      "group": "sector"
+    },
     {
       "title": "Canada advances to next phase of Quantum Champions Program to strengthen sovereign computing capabilities",
       "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html",
@@ -100,18 +136,6 @@
       "group": "sector"
     },
     {
-      "title": "Ottawa says Trump's Paris Agreement withdrawal is hindering Canada's climate goals",
-      "url": "https://www.cbc.ca/news/politics/trump-climate-paris-canada-emissions-9.7466111?cmp=rss",
-      "image": "https://i.cbc.ca/ais/65a27107-cdb3-4acc-91d6-6e2962b0edac,1797538452608/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C122%2C5104%2C2871%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 17",
-      "date": "2026-12-17T20:23:12.000Z",
-      "group": "sector"
-    },
-    {
       "title": "CMF outlines preliminary plan to allocate additional $213.4M in federal funding",
       "url": "https://cmf-fmc.ca/news/cmf-outlines-preliminary-plan-to-allocate-additional-213-4m-in-federal-funding/",
       "image": "https://cmf-fmc.ca/wp-content/uploads/2023/11/6230-CMF-Toolkit-Website-Modules-1920x1080_Exclamation-Arrow-Asterisk-700x394.jpg",
@@ -124,30 +148,6 @@
       "group": "sector"
     },
     {
-      "title": "Legislation passes to ease grocery costs, support homeownership, and encourage homebuilding",
-      "url": "https://www.canada.ca/en/department-finance/news/2026/12/legislation-passes-to-ease-grocery-costs-support-homeownership-and-encourage-homebuilding.html",
-      "image": "",
-      "source": "Finance Canada",
-      "badge": "FIN",
-      "analysis": false,
-      "sector": "Housing",
-      "time": "Dec 16",
-      "date": "2026-12-16T21:56:46.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Elizabeth Wademan to conclude transformational five-year tenure as CDEV President and CEO",
-      "url": "https://cdev.gc.ca/elizabeth-wademan-to-conclude-transformational-five-year-tenure-as-cdev-president-and-ceo/",
-      "image": "",
-      "source": "CDEV",
-      "badge": "CDEV",
-      "analysis": false,
-      "sector": "Infrastructure",
-      "time": "Dec 15",
-      "date": "2026-12-15T18:02:44.000Z",
-      "group": "sector"
-    },
-    {
       "title": "Release of the Bank of Canada’s summary of deliberations",
       "url": "https://www.bankofcanada.ca/2026/12/release-bank-canada-summary-deliberations-2026-12-23/",
       "image": "https://www.bankofcanada.ca/wp-content/uploads/2018/05/4.jpg",
@@ -156,7 +156,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 21",
-      "date": "2026-12-21T16:36:45.263Z",
+      "date": "2026-12-21T17:11:19.847Z",
       "group": "policy"
     },
     {
@@ -259,14 +259,14 @@
       "kept": 3
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 1
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 24,
+      "kept": 2
     },
     {
       "source": "ISED",
@@ -274,8 +274,8 @@
       "kept": 2
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 24,
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     },
     {
