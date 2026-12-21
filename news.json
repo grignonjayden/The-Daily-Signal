@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 21, 2026, 6:11 AM ET",
+  "generated_at": "Dec 21, 2026, 6:14 AM ET",
   "date_key": "2026-12-21",
-  "updated_ts": 1797851480268,
+  "updated_ts": 1797851680971,
   "articles": [
     {
       "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
@@ -46,6 +46,19 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1797804780000
+    },
+    {
+      "title": "Gold Falls Ahead of U.S. Inflation Data",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930?mod=rss_markets_main",
+      "snippet": "Gold prices fell as markets await key U.S. inflation data due this week.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 21, 4:11 AM",
+      "coverage": 3,
+      "region": "us",
+      "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
+      "ts": 1797844260000
     },
     {
       "title": "Teenage boy charged with second-degree murder in fatal Toronto home invasion",
@@ -103,17 +116,26 @@
       "ts": 1797850859000
     },
     {
-      "title": "U.S. PCE Inflation Data Could Move Treasury Yields, Dollar",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
-      "snippet": "U.S. personal consumption expenditures price data due on Wednesday have the ability to trigger big moves in Treasury yields and the dollar, VT Markets said.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 21, 6:05 AM",
-      "coverage": 2,
+      "title": "BC Ferries disables app features after identifying 'security vulnerability'",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/british-columbia/bc-ferries-disables-app-features-after-identifying-security-vulnerability/article_f202f5f7-fc1e-5e4b-a1e3-01498bc36a88.html",
+      "snippet": "VANCOUVER - BC Ferries says it has temporarily disabled booking features on its mobile app after identifying what it calls a \"security vulnerability.\"",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/02/2027f3f5-ae6e-59bb-8752-58e665c6b73a/6849d9474c3f6.image.jpg?resize=300%2C200",
+      "time": "Dec 20, 6:37 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797809820000
+    },
+    {
+      "title": "SpaceX aborts Starship test flight due to fuel leak",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "snippet": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108551595-17946921552026-11-14t212643z_1486324575_rc2xnoaitehx_rtrmadp_0_space-spacex-starship.jpeg?v=1794692167&w=1920&h=1080",
+      "time": "Dec 20, 5:39 PM",
+      "coverage": 4,
       "region": "us",
-      "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
-      "ts": 1797851100000
+      "ts": 1797806370000
     },
     {
       "title": "Vancouver celebrates Whitecaps’ MLS Cup win with parade",
@@ -136,28 +158,6 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797797113000
-    },
-    {
-      "title": "Missing Ontario air ambulance reported electrical problem before disappearance: TSB",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12200381/missing-air-ambulance-ontario-electrical-issue-tsb/",
-      "snippet": "The TSB says air traffic controllers lost communication with the flight 30 seconds later as the aircraft disappeared in international waters, south of Nantucket, Massachusetts.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/920edafefb118435736258c391b83c51d4a360823bfce2c26f8dfcc0b6c4e6fc.jpg?quality=65&#038;strip=all",
-      "time": "Dec 20, 1:18 PM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1797790692000
-    },
-    {
-      "title": "Peel police say missing vulnerable 9-year-old girl found safe and sound",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/20/peel-police-search-for-missing-vulnerable-9-year-old-girl-in-mississauga/",
-      "snippet": "Police in Peel Region say a missing vulnerable nine-year-old girl has been found safe and sound.",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/20/Peel-Regional-Police-headquarters-CITYNEWS.jpg",
-      "time": "Dec 20, 9:51 PM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1797821475000
     }
   ],
   "articles_ca": [
@@ -228,6 +228,17 @@
       "ts": 1797848880000
     },
     {
+      "title": "BC Ferries disables app features after identifying 'security vulnerability'",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/british-columbia/bc-ferries-disables-app-features-after-identifying-security-vulnerability/article_f202f5f7-fc1e-5e4b-a1e3-01498bc36a88.html",
+      "snippet": "VANCOUVER - BC Ferries says it has temporarily disabled booking features on its mobile app after identifying what it calls a \"security vulnerability.\"",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/02/2027f3f5-ae6e-59bb-8752-58e665c6b73a/6849d9474c3f6.image.jpg?resize=300%2C200",
+      "time": "Dec 20, 6:37 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797809820000
+    },
+    {
       "title": "Vancouver celebrates Whitecaps’ MLS Cup win with parade",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/sports/soccer/article-vancouver-celebrates-whitecaps-mls-cup-win-with-parade/",
@@ -292,17 +303,6 @@
       "ts": 1797843605000
     },
     {
-      "title": "BC Ferries disables app features after identifying 'security vulnerability'",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/british-columbia/bc-ferries-disables-app-features-after-identifying-security-vulnerability/article_f202f5f7-fc1e-5e4b-a1e3-01498bc36a88.html",
-      "snippet": "VANCOUVER - BC Ferries says it has temporarily disabled booking features on its mobile app after identifying what it calls a \"security vulnerability.\"",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/02/2027f3f5-ae6e-59bb-8752-58e665c6b73a/6849d9474c3f6.image.jpg?resize=300%2C200",
-      "time": "Dec 20, 6:37 PM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1797809820000
-    },
-    {
       "title": "The Week Ahead: Canada, U.S. monthly GDP",
       "source": "BNN Bloomberg",
       "url": "https://www.bnnbloomberg.ca/investing/2026/12/20/the-week-ahead-canada-us-monthly-gdp/",
@@ -325,6 +325,30 @@
       "coverage": 5,
       "region": "us",
       "ts": 1797831300000
+    },
+    {
+      "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/20/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/",
+      "snippet": "A fuel leak nixed SpaceX’s attempt to launch its Starship rocket on Sunday afternoon.",
+      "image": "https://www.cp24.com/resizer/v2/KL4S7HI3S7WS5PDM5XHV247DQI.jpg?auth=eb8b3d2bb513caa4e21299974ee0124b03fdd5d42169216173b8fdfe5add6f31&smart=true&width=1400&height=933",
+      "time": "Dec 20, 11:50 PM",
+      "coverage": 4,
+      "region": "us",
+      "ts": 1797828610000
+    },
+    {
+      "title": "Gold Falls Ahead of U.S. Inflation Data",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930?mod=rss_markets_main",
+      "snippet": "Gold prices fell as markets await key U.S. inflation data due this week.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 21, 4:11 AM",
+      "coverage": 3,
+      "region": "us",
+      "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
+      "ts": 1797844260000
     },
     {
       "title": "Vistra, X-Energy shares surge on Amazon nuclear energy deal at Beaver Valley",
@@ -360,30 +384,6 @@
       "ts": 1797850859000
     },
     {
-      "title": "U.S. PCE Inflation Data Could Move Treasury Yields, Dollar",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
-      "snippet": "U.S. personal consumption expenditures price data due on Wednesday have the ability to trigger big moves in Treasury yields and the dollar, VT Markets said.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 21, 6:05 AM",
-      "coverage": 2,
-      "region": "us",
-      "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
-      "ts": 1797851100000
-    },
-    {
-      "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/20/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/",
-      "snippet": "A fuel leak nixed SpaceX’s attempt to launch its Starship rocket on Sunday afternoon.",
-      "image": "https://www.cp24.com/resizer/v2/KL4S7HI3S7WS5PDM5XHV247DQI.jpg?auth=eb8b3d2bb513caa4e21299974ee0124b03fdd5d42169216173b8fdfe5add6f31&smart=true&width=1400&height=933",
-      "time": "Dec 20, 11:50 PM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1797828610000
-    },
-    {
       "title": "Anthropic Holds Key to How Far AI Rebound Runs: Market Analysis",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-holds-key-to-how-far-ai-rebound-runs-mliv-video",
@@ -395,6 +395,17 @@
       "ts": 1797842237000
     },
     {
+      "title": "World shares advance after U.S. stocks rallied to their best 3-day stretch since April 2025",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/money/2026/12/21/world-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/",
+      "snippet": "World markets advanced on Monday after U.S. stocks closed out last week with a rousing three-day rally.",
+      "image": "https://www.cp24.com/resizer/v2/VEX2XTN6XJGVVEB3N72J3JHR7U.jpg?auth=e0edfbf20fdfef1b67bf0aee79ad271dc3ae9135019bb6527c207e0e72daa5cd&smart=true&width=1400&height=933",
+      "time": "Dec 21, 6:08 AM",
+      "coverage": 2,
+      "region": "us",
+      "ts": 1797851284000
+    },
+    {
       "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
@@ -404,6 +415,17 @@
       "coverage": 2,
       "region": "us",
       "ts": 1797841692000
+    },
+    {
+      "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
+      "snippet": "Slowing U.S. population growth, rising retirements and artificial-intelligence layoffs put a durable and simple investing strategy in peril, a new report warns.",
+      "image": "https://images.mktw.net/im-35824825",
+      "time": "Dec 21, 6:12 AM",
+      "region": "us",
+      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1797851520000
     },
     {
       "title": "Goldman Says It Is Uncertain Whether Oil Market Is in Surplus",
@@ -428,18 +450,6 @@
       "ts": 1797848460000
     },
     {
-      "title": "Defence bill fails to advance despite a 6-decade streak of passage in U.S. Congress",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/20/defence-bill-fails-to-advance-despite-a-6-decade-streak-of-passage-in-us-congress/",
-      "snippet": "The U.S. Senate failed to advance an estimated US$1 trillion defence policy bill early Sunday, ending for now what has been a 65-year record of Congress approving the annual package that sets pay raises for the…",
-      "image": "https://www.cp24.com/resizer/v2/GEYEXFIL76GAHRPSXWQ47DLROE.jpg?auth=03be46db4411733fb37c0f2fa013e88999d4b4de3fe1eac643acddf584481ba9&smart=true&width=1400&height=933",
-      "time": "Dec 20, 8:03 PM",
-      "coverage": 2,
-      "region": "us",
-      "affects": "Canada shares North American defence with the U.S. through NORAD and NATO.",
-      "ts": 1797815028000
-    },
-    {
       "title": "How Trump administration visa policy has led to a new wave of family separations",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations",
@@ -451,26 +461,15 @@
       "ts": 1797847200000
     },
     {
-      "title": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
-      "snippet": "US rice futures climbed to the highest in 18 years as supplies tighten across major producing nations, spurring fears the staple grain will fan food inflation.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 21, 2:32 AM",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "snippet": "WASHINGTON (AP) — Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously approving export control legislation…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/904c912287dc1ef3bd55f6dc23270df9f8ba0fdcd643907de140c164b2bf6ecc-1.jpg",
+      "time": "Dec 20, 2:54 PM",
+      "coverage": 3,
       "region": "us",
-      "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
-      "ts": 1797838327000
-    },
-    {
-      "title": "World shares advance after U.S. stocks rallied to their best 3-day stretch since April 2025",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/world-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/",
-      "snippet": "World markets advanced on Monday after U.S. stocks closed out last week with a rousing three-day rally.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/VEX2XTN6XJGVVEB3N72J3JHR7U.jpg?auth=e0edfbf20fdfef1b67bf0aee79ad271dc3ae9135019bb6527c207e0e72daa5cd&smart=true&width=1400&height=933",
-      "time": "Dec 21, 6:08 AM",
-      "region": "us",
-      "ts": 1797851284000
+      "ts": 1797796447000
     }
   ],
   "outlets": [
@@ -492,9 +491,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "Financial Post: The operation was aborted due to timeout · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -600,6 +598,16 @@
       "image": "https://images.mktw.net/im-78764573"
     },
     {
+      "time": "6:05 AM",
+      "title": "WSJ Markets — U.S. PCE Inflation Data Could Move Treasury Yields, Dollar",
+      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
+      "ts": 1797851100000,
+      "region": "us",
+      "snippet": "U.S. personal consumption expenditures price data due on Wednesday have the ability to trigger big moves in Treasury yields and the dollar, VT Markets said.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "6:01 AM",
       "title": "Investing.com — Wall St futures tick higher as tech rebound boost hopes for year-end rally",
       "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
@@ -676,15 +684,6 @@
       "region": "ca",
       "snippet": "Staff claim the organization’s internal chatbot is fabricating insurance policies, inventing policy codes and referring them to non-existent departments",
       "image": "https://www.theglobeandmail.com/resizer/v2/FHYG5AMGIVAOLNKK6YQVPKLDSE.JPG?auth=f6c83ce1e0a244c44ce0954581d337f6947c4e89cb08923c11959a12ffd95f24&smart=true&width=2354&height=1766"
-    },
-    {
-      "time": "6:00 AM",
-      "title": "Globe and Mail — Our journalists’ most memorable reporting moments of 2026",
-      "url": "https://www.theglobeandmail.com/canada/article-our-journalists-most-memorable-reporting-moments-of-2026/",
-      "ts": 1797850800000,
-      "region": "ca",
-      "snippet": "From shadowing a drag queen to scrumming a minister in an elevator, these moments punctuated the year for our staff",
-      "image": "https://www.theglobeandmail.com/resizer/v2/EKJ4TGY54ZE23CO33IUXZ6DOWU.jpg?auth=94d993cd2d595fef024563b7dc9a34cfd2629c02f1ce035e2a2ff1a7aa63d950&smart=true&width=4000&height=2667"
     }
   ]
 }
