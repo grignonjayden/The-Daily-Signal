@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 8:10 PM ET",
+  "generated_at": "Dec 20, 2026, 8:13 PM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797815440300,
+  "updated_ts": 1797815638680,
   "articles": [
     {
       "title": "Another 16-year-old charged with murder after deadly home invasion in affluent Toronto neighbourhood",
@@ -380,6 +380,18 @@
       "ts": 1797814920000
     },
     {
+      "title": "Australia Is Already in a ‘Mild Recession,’ AMP’s Mousina Says",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/australia-is-already-in-a-mild-recession-amp-s-mousina-says",
+      "snippet": "Australia’s economy has already started contracting, according to AMP Ltd., with rising prices and interest rates and a housing slowdown hitting consumption and growth.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 20, 7:54 PM",
+      "region": "world",
+      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
+      "ts": 1797814478000
+    },
+    {
       "title": "Wall St futures steady as investors weigh AI concerns, Fed outlook",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
@@ -401,18 +413,6 @@
       "region": "us",
       "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
       "ts": 1797810251000
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 21",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
-      "snippet": "Oil rose as Iran intensified attacks on shipping in the Middle East and Tehran-backed Houthi rebels targeted a Saudi Arabian port.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 20, 6:05 PM",
-      "region": "world",
-      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
-      "ts": 1797807912000
     },
     {
       "title": "Storm to cause 'problems with Christmas travel' in the US",
@@ -487,9 +487,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -577,6 +577,24 @@
   ],
   "ticker": [
     {
+      "time": "8:22 PM",
+      "title": "CP24 — What is happening to Toronto’s pigeons? No one knows for sure",
+      "url": "https://www.cp24.com/local/toronto/2026/12/11/torontos-pigeons-are-acting-like-zombies-no-one-knows-why/",
+      "ts": 1797816173000,
+      "region": "ca",
+      "snippet": "Across Toronto's downtown, odd sights of idle birds that typically have naturally fast reflexes have been increasing.",
+      "image": "https://www.cp24.com/resizer/v2/ZAYYA2T5VIYPWQVGJGA25F62GM.jpg?auth=43ae1baaec1b488a36b16567bf2b3181a7fec638a78b4144faad43f4b8b8be21&smart=true&width=1400&height=940"
+    },
+    {
+      "time": "8:12 PM",
+      "title": "CNBC — Stock futures tick higher after Wall Street posts winning week: Live updates",
+      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+      "ts": 1797815574000,
+      "region": "us",
+      "snippet": "The moves come ahead of a holiday-shortened trading week after the three major averages posted weekly gains.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108574709-17976126472026-12-18t164822z_1832125959_rc2eapa5dfj4_rtrmadp_0_usa-stocks.jpeg?v=1797612733&w=1920&h=1080"
+    },
+    {
       "time": "8:10 PM",
       "title": "CP24 — NYPD Commissioner targets recidivists in effort to reduce subway crime: ‘It’s maddening’",
       "url": "https://www.cp24.com/news/world/2026/12/20/nypd-commissioner-targets-recidivists-in-effort-to-reduce-subway-crime-its-maddening/",
@@ -602,6 +620,16 @@
       "region": "us",
       "snippet": "Life insurance firms are bracing for tougher oversight in the wake of the Mark Walter probes: “The tone is definitely changing.”",
       "image": "https://images.wsj.net/im-67344411"
+    },
+    {
+      "time": "7:58 PM",
+      "title": "Bloomberg — Vanguard Australia Names Smith to Lead Asia-Pacific Business",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/vanguard-australia-names-smith-to-lead-asia-pacific-business",
+      "ts": 1797814715000,
+      "region": "world",
+      "snippet": "Vanguard Australia has appointed its personal investments chief Renae Smith to replace Daniel Shrimski as managing director of the investment giant’s Asia-Pacific operations.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "7:58 PM",
@@ -656,32 +684,6 @@
       "region": "us",
       "snippet": "A fuel leak nixed SpaceX’s attempt to launch its Starship rocket on Sunday afternoon.",
       "image": "https://www.cp24.com/resizer/v2/KL4S7HI3S7WS5PDM5XHV247DQI.jpg?auth=eb8b3d2bb513caa4e21299974ee0124b03fdd5d42169216173b8fdfe5add6f31&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "7:37 PM",
-      "title": "CP24 — Driver in custody for impaired driving following Scarborough collision: Toronto police",
-      "url": "https://www.cp24.com/local/toronto/2026/12/21/driver-in-custody-for-impaired-driving-following-scarborough-collision-toronto-police/",
-      "ts": 1797813465000,
-      "region": "ca",
-      "snippet": "Toronto police say they’ve taken a driver into custody for impaired driving following a collision in Scarborough on Sunday evening.",
-      "image": "https://www.cp24.com/resizer/v2/VHC2ZZTQVAWTFK3YU32SACVKZA.jpg?auth=f753b47942561f1104c153f68044f7748c224c62815a61888194d32fd8a6510b&smart=true&width=724&height=483"
-    },
-    {
-      "time": "7:36 PM",
-      "title": "CP24 — What were some of Canada’s most searched trends in 2026?",
-      "url": "https://www.cp24.com/news/canada/2026/12/20/what-were-some-of-canadas-most-searched-trends-in-2026/",
-      "ts": 1797813394000,
-      "region": "ca",
-      "snippet": "A same-sex hockey love story, a Puerto Rican hip-hop superstar and a documentary that blurred the lines between what’s real and fiction, were just some of the things Canadians Googled this year.",
-      "image": "https://www.cp24.com/resizer/v2/DGCSEQFZTZHHBDG46J5YXJMQLE.jpg?auth=a0c844cd790dddc9888c1a9023f76760f499ed749a0ae1797dbc5f391283752a&smart=true&width=6000&height=4000"
-    },
-    {
-      "time": "7:36 PM",
-      "title": "Investing.com — OpenAI halts AI experiment after agents begin pursuing own goals",
-      "url": "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
-      "ts": 1797813379000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBK00N_L.jpg"
     }
   ]
 }
