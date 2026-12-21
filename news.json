@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 7:53 PM ET",
+  "generated_at": "Dec 20, 2026, 7:57 PM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797814423546,
+  "updated_ts": 1797814622423,
   "articles": [
     {
       "title": "Another 16-year-old charged with murder after deadly home invasion in affluent Toronto neighbourhood",
@@ -334,11 +334,11 @@
       "url": "https://www.cp24.com/news/world/2026/12/20/defence-bill-fails-to-advance-despite-a-6-decade-streak-of-passage-in-us-congress/",
       "snippet": "The U.S. Senate failed to advance an estimated US$1 trillion defence policy bill early Sunday, ending for now what has been a 65-year record of Congress approving the annual package that sets pay raises for the…",
       "image": "https://www.cp24.com/resizer/v2/GEYEXFIL76GAHRPSXWQ47DLROE.jpg?auth=03be46db4411733fb37c0f2fa013e88999d4b4de3fe1eac643acddf584481ba9&smart=true&width=1400&height=933",
-      "time": "Dec 20, 4:03 PM",
+      "time": "Dec 20, 8:03 PM",
       "coverage": 3,
       "region": "us",
       "affects": "Canada shares North American defence with the U.S. through NORAD and NATO.",
-      "ts": 1797800628000
+      "ts": 1797815028000
     },
     {
       "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
@@ -492,8 +492,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -590,6 +590,15 @@
       "image": "https://www.cp24.com/resizer/v2/R4KF46UWJUMH26ZJBMBKOEARY4.jpg?auth=a6b35f56e6a03b358a72ee311154edf837f9d272a10b5e821576c6c75c98ea0f&smart=true&width=1400&height=1014"
     },
     {
+      "time": "7:51 PM",
+      "title": "Globe and Mail — With ouster of TTC CEO, tough questions remain for transit authority",
+      "url": "https://www.theglobeandmail.com/canada/article-ttc-ceo-ouster-tough-questions-remain/",
+      "ts": 1797814273000,
+      "region": "ca",
+      "snippet": "Agency needs to earn back public trust in its leadership, board member says",
+      "image": "https://www.theglobeandmail.com/resizer/v2/XSPVJQDAQRGRJABEHWKFFNPVYE.JPG?auth=6d0e4c75b5465aac897b8ea5bf7e7c992ddceee54359445693239aef7678e16b&smart=true&width=6232&height=4155"
+    },
+    {
       "time": "7:50 PM",
       "title": "CP24 — Serbia seeks international help to investigate blasts at an explosives factory",
       "url": "https://www.cp24.com/news/world/2026/12/20/serbia-seeks-international-help-to-investigate-blasts-at-an-explosives-factory/",
@@ -678,16 +687,6 @@
       "region": "ca",
       "snippet": "Cheerful families thronged streets festooned in twinkling lights to celebrate “the holidays of holidays” over the weekend in this northern Israeli city home to Jews, Muslims and Christians.",
       "image": "https://www.cp24.com/resizer/v2/WVOXV2JSP53TCV4W2VM6ARO4JU.jpg?auth=be79075d6a7bf788e15e378f1a6242b49d80aa9cc54fa2b1d52704bcd084f41f&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "7:00 PM",
-      "title": "Bloomberg — Slump in China Tech Triggers Record Options Trading in Hong Kong",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/slump-in-china-tech-triggers-record-options-trading-in-hong-kong",
-      "ts": 1797811200000,
-      "region": "world",
-      "snippet": "Hang Seng Tech Index derivatives are emerging as a bright spot in Hong Kong’s options market, whose overall growth has slowed this year.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
