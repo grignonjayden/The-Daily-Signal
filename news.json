@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 10:56 PM ET",
+  "generated_at": "Dec 20, 2026, 11:00 PM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797825406664,
+  "updated_ts": 1797825608765,
   "articles": [
     {
       "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings",
@@ -410,6 +410,18 @@
       "ts": 1797818454000
     },
     {
+      "title": "Wall Street’s China Stock Bets Go Awry in 2026",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-21/wall-street-s-china-stock-bets-go-awry-in-2026-video",
+      "snippet": "Wall Street keeps betting on a revival in Chinese stocks. And while much of what underpinned that optimism has failed to materialize, JPMorgan, Goldman Sachs, and Morgan Stanley are still forecasting gains in 2027.…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 20, 10:54 PM",
+      "region": "us",
+      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1797825243000
+    },
+    {
       "title": "Australian Dollar May Have Further Room to Weaken in 2027",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
@@ -420,18 +432,6 @@
       "region": "us",
       "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
       "ts": 1797823860000
-    },
-    {
-      "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/copper-extends-rebound-on-weaker-dollar-and-supply-disruptions",
-      "snippet": "Copper extended its rebound from a one-year low, as a weaker dollar aided demand and the shutdown at an Anglo American Plc mine in Chile added to global supply concerns.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 20, 9:35 PM",
-      "region": "us",
-      "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
-      "ts": 1797820538000
     },
     {
       "title": "Storm to cause 'problems with Christmas travel' in the US",
@@ -495,8 +495,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
