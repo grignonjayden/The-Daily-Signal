@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 20, 2026, 7:33 PM ET",
+  "generated_at": "Dec 20, 2026, 8:07 PM ET",
   "date_key": "2026-12-20",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings",
+      "url": "https://www.cp24.com/news/canada/2026/12/20/some-canadians-stocking-up-on-cash-others-shrug-at-cyberattack-warnings/",
+      "image": "https://www.cp24.com/resizer/v2/4PSEHXYNMYTT43SDU75RF44BNU.jpg?auth=6855ef28a2bcfc822183dbf192e9e3d348a32cf6548b4be1e5b38b77bf0fa7e9&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "General",
+      "time": "Dec 20",
+      "date": "2026-12-21T01:02:36.000Z",
+      "group": "sector"
+    },
     {
       "title": "Ethics commissioner looking into Carney’s friendship with CEO rules out further investigation into prime minister",
       "url": "https://www.cp24.com/news/canada/2026/12/20/ethics-commissioner-looking-into-carneys-friendship-with-ceo-rules-out-further-investigation-into-prime-minister/",
@@ -13,18 +25,6 @@
       "sector": "General",
       "time": "Dec 20",
       "date": "2026-12-21T00:13:31.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings",
-      "url": "https://www.cp24.com/news/canada/2026/12/20/some-canadians-stocking-up-on-cash-others-shrug-at-cyberattack-warnings/",
-      "image": "https://www.cp24.com/resizer/v2/4PSEHXYNMYTT43SDU75RF44BNU.jpg?auth=6855ef28a2bcfc822183dbf192e9e3d348a32cf6548b4be1e5b38b77bf0fa7e9&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 20",
-      "date": "2026-12-20T22:38:57.000Z",
       "group": "sector"
     },
     {
@@ -156,7 +156,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 20",
-      "date": "2026-12-21T00:33:28.669Z",
+      "date": "2026-12-21T01:07:15.928Z",
       "group": "policy"
     },
     {
@@ -254,6 +254,11 @@
       "kept": 3
     },
     {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
+    },
+    {
       "source": "CDEV",
       "fetched": 0,
       "kept": 0
@@ -264,23 +269,18 @@
       "kept": 0
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
       "source": "Canada Media Fund",
       "fetched": 0,
       "kept": 0
     },
     {
-      "source": "CP24",
-      "fetched": 200,
+      "source": "ISED",
+      "fetched": 20,
       "kept": 2
     },
     {
-      "source": "ISED",
-      "fetched": 20,
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     }
   ]
