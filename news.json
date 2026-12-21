@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 20, 2026, 9:07 PM ET",
+  "generated_at": "Dec 20, 2026, 9:11 PM ET",
   "date_key": "2026-12-20",
-  "updated_ts": 1797818869229,
+  "updated_ts": 1797819069422,
   "articles": [
     {
       "title": "Another 16-year-old charged with murder after deadly home invasion in affluent Toronto neighbourhood",
@@ -104,17 +104,6 @@
       "ts": 1797818620000
     },
     {
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "snippet": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
-      "time": "Dec 20, 8:35 PM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1797816958000
-    },
-    {
       "title": "BC Ferries disables app features after identifying 'security vulnerability'",
       "source": "Toronto Star",
       "url": "https://www.thestar.com/news/canada/british-columbia/bc-ferries-disables-app-features-after-identifying-security-vulnerability/article_f202f5f7-fc1e-5e4b-a1e3-01498bc36a88.html",
@@ -160,6 +149,17 @@
       "region": "us",
       "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
       "ts": 1797815940000
+    },
+    {
+      "title": "Driver and 2 pedestrians injured in serious Richmond Hill car crash",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/20/2-people-injured-in-serious-richmond-hill-car-crash/",
+      "snippet": "A driver and two pedestrians were injured during a serious collision in Richmond Hill on Sunday, according to York Regional Police. Emergency crews were called to the area of Yonge Street and 16th Avenue just after…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/20/image000000.jpeg",
+      "time": "Dec 20, 1:47 PM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1797792455000
     }
   ],
   "articles_ca": [
@@ -356,17 +356,6 @@
       "ts": 1797818620000
     },
     {
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "snippet": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
-      "time": "Dec 20, 8:35 PM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1797816958000
-    },
-    {
       "title": "Oil Rises Amid Concerns Over Supply Disruptions in Middle East",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c?mod=rss_markets_main",
@@ -380,14 +369,26 @@
       "ts": 1797815940000
     },
     {
-      "title": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
       "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-5097303",
+      "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
       "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH0P1_L.jpg",
-      "time": "Dec 20, 6:00 PM",
-      "region": "world",
-      "ts": 1797807622000
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ0EF_L.jpg",
+      "time": "Dec 20, 9:00 PM",
+      "coverage": 2,
+      "region": "us",
+      "ts": 1797818454000
+    },
+    {
+      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "snippet": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
+      "time": "Dec 20, 8:35 PM",
+      "coverage": 2,
+      "region": "us",
+      "ts": 1797816958000
     },
     {
       "title": "U.S. Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
@@ -497,8 +498,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -613,14 +614,6 @@
     },
     {
       "time": "9:00 PM",
-      "title": "Investing.com — US Senate passes export-control legislation amid Nvidia concerns",
-      "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-      "ts": 1797818454000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ0EF_L.jpg"
-    },
-    {
-      "time": "9:00 PM",
       "title": "Investing.com — Australia forecasts 25% drop in iron ore export value to $50 billion by 2031",
       "url": "https://www.investing.com/news/stock-market-news/australia-forecasts-25-drop-in-iron-ore-export-value-to-50-billion-by-2031-5097410",
       "ts": 1797818439000,
@@ -645,6 +638,15 @@
       "snippet": "Almonty Industries Inc.’s tungsten processing plant in South Korea has surpassed 55% of its initial design capacity, bringing the project closer to exporting a critical metal whose supply is dominated by China.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
+    },
+    {
+      "time": "8:56 PM",
+      "title": "CP24 — Two Tri-City Junior Roller Derby skaters set to compete in 2027 World Cup for Team Canada",
+      "url": "https://www.cp24.com/news/sports/2026/12/20/two-tri-city-junior-roller-derby-skaters-set-to-compete-in-2027-world-cup-for-team-canada/",
+      "ts": 1797818202000,
+      "region": "ca",
+      "snippet": "Two teens representing Tri-City Junior Roller Derby, a local roller derby organization, will play for Team Canada next summer at the 2027 Junior Roller Derby World Cup.",
+      "image": "https://www.cp24.com/resizer/v2/UPIKK2IJSZGBDDAJLFCYXYKFVY.jpg?auth=9b62e23b8620f31d9b0d37263b7952c2a429c047f490a901823bf114f819ae8a&smart=true&width=1920&height=1080"
     },
     {
       "time": "8:54 PM",
