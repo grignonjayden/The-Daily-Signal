@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 22, 2026, 1:05 PM ET",
+  "generated_at": "Dec 22, 2026, 1:08 PM ET",
   "date_key": "2026-12-22",
-  "updated_ts": 1797962717716,
+  "updated_ts": 1797962932165,
   "articles": [
     {
       "title": "OpenAI plans a hiring push for new office opening in Canada",
@@ -297,6 +297,16 @@
       "ts": 1797952500000
     },
     {
+      "title": "TSX swings between gains and losses as gold slides, oil rallies",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/tsx-futures-edge-down-amid-mixed-commodity-prices-5100433",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/moved_LYNXNPEI2D0Y2_L.jpg",
+      "time": "Dec 22, 12:56 PM",
+      "region": "ca",
+      "ts": 1797962169000
+    },
+    {
       "title": "S&P/TSX composite index up, U.S. markets down in late morning trading",
       "source": "BNN Bloomberg",
       "url": "https://www.bnnbloomberg.ca/markets/tsx/2026/12/22/sptsx-composite-index-up-us-markets-down-in-late-morning-trading/",
@@ -306,16 +316,6 @@
       "region": "ca",
       "canus": true,
       "ts": 1797957817000
-    },
-    {
-      "title": "Oil Still Biggest Swing Factor for Asian Macro Outlook",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f?mod=rss_markets_main",
-      "snippet": "Oil rises. Oil remains the biggest swing factor for Asian economies’ macro outlook, RBC BlueBay Asset Management said.",
-      "image": "https://images.wsj.net/im-44497478",
-      "time": "Dec 22, 4:49 AM",
-      "region": "ca",
-      "ts": 1797932940000
     }
   ],
   "articles_us": [
@@ -358,10 +358,10 @@
       "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
       "snippet": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
       "image": "https://image.cnbcfm.com/api/v1/image/108568737-17969433472026-12-10t220141z_1724627548_rc295pau3bye_rtrmadp_0_nvidia-ceo.jpeg?v=1796943381&w=1920&h=1080",
-      "time": "Dec 22, 1:02 PM",
+      "time": "Dec 22, 1:06 PM",
       "coverage": 3,
       "region": "us",
-      "ts": 1797962527000
+      "ts": 1797962772000
     },
     {
       "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
@@ -465,15 +465,15 @@
       "ts": 1797949740000
     },
     {
-      "title": "FTSE 100: Stocks close up despite mining drag; GDP revised down",
+      "title": "European shares extend winning streak to four sessions as autos offset tech drag",
       "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-advance-as-global-rally-outweighs-slower-gdp-growth-5099665",
+      "url": "https://www.investing.com/news/stock-market-news/european-shares-rise-as-banks-defence-stocks-gain-tech-lags-5099675",
       "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXNPEB8K0E7_M.jpg",
-      "time": "Dec 22, 12:25 PM",
-      "region": "us",
-      "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
-      "ts": 1797960322000
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBL0IA_L.jpg",
+      "time": "Dec 22, 1:00 PM",
+      "region": "world",
+      "affects": "Canada’s auto plants are built into U.S. supply chains.",
+      "ts": 1797962416000
     }
   ],
   "outlets": [
@@ -510,8 +510,8 @@
       "snippet": "Government consults Canadians on Budget 2026 tax measures",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ottawa_-_ON_-_Stadtansicht.jpg/330px-Ottawa_-_ON_-_Stadtansicht.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 22, 1:04 PM",
-      "ts": 1797962694951
+      "time": "Dec 22, 1:08 PM",
+      "ts": 1797962909455
     },
     {
       "title": "Annual Survey of Manufacturing Industries, 2025",
@@ -584,6 +584,32 @@
   ],
   "ticker": [
     {
+      "time": "1:16 PM",
+      "title": "CP24 — Stranded Mount Fuji climbers face hefty helicopter rescue fees",
+      "url": "https://www.cp24.com/news/world/2026/12/22/stranded-mount-fuji-climbers-face-hefty-helicopter-rescue-fees/",
+      "ts": 1797963385000,
+      "region": "ca",
+      "snippet": "Off-season Mount Fuji climbers who wind up needing a helicopter rescue were warned Tuesday they face fees of US$64 per five minutes of flight.",
+      "image": "https://www.cp24.com/resizer/v2/KRTH7AV7KZB37J5DRJNCI4ENLI.jpg?auth=370788a66858a5e4e89a6abb21ef8fe934b81a3fdb0e87344439771f6ce9346d&smart=true&width=3154&height=2103"
+    },
+    {
+      "time": "1:05 PM",
+      "title": "MarketWatch — What ‘Trump accounts’ can teach children about investing",
+      "url": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
+      "ts": 1797962700000,
+      "region": "us",
+      "snippet": "Introducing investing during childhood gives young people a chance to start building wealth years before retirement planning typically begins.",
+      "image": "https://images.mktw.net/im-11109931"
+    },
+    {
+      "time": "1:02 PM",
+      "title": "Investing.com — Piper Sandler names top picks in biotech for 2027",
+      "url": "https://www.investing.com/news/stock-market-news/piper-sandler-names-top-picks-in-biotech-for-2027-5100768",
+      "ts": 1797962531000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXMPEM4C1QN_1200_L.jpg"
+    },
+    {
       "time": "1:01 PM",
       "title": "CP24 — Special weather statements issued nationally: Environment Canada",
       "url": "https://www.cp24.com/news/canada/2026/12/22/special-weather-statements-issued-nationally-environment-canada/",
@@ -640,6 +666,14 @@
     },
     {
       "time": "12:54 PM",
+      "title": "Investing.com — DoorDash says DOJ seeks more information on Instacart buy",
+      "url": "https://www.investing.com/news/stock-market-news/doordash-says-doj-seeks-more-information-on-instacart-buy-5100753",
+      "ts": 1797962078000,
+      "region": "us",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBL1HI_L.jpg"
+    },
+    {
+      "time": "12:54 PM",
       "title": "Global News — WestJet Encore flight attendants approve strike mandate",
       "url": "https://globalnews.ca/news/12202770/westjet-encore-flight-attendant-strike-vote/",
       "ts": 1797962066000,
@@ -655,42 +689,6 @@
       "region": "us",
       "snippet": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
       "image": "https://image.cnbcfm.com/api/v1/image/108321059-1785871874808-108321059-1781273194282-IMG_9244.jpg?v=1785871902&w=1920&h=1080"
-    },
-    {
-      "time": "12:51 PM",
-      "title": "NPR — CDC releases a measles-response plan, but it's short on specifics",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-      "ts": 1797961878000,
-      "region": "us",
-      "snippet": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F47%2Fb7%2F5f24799b4a39a671c2409a56bf1d%2Fap26343506269303-1.jpg"
-    },
-    {
-      "time": "12:50 PM",
-      "title": "CP24 — Police pursuing suspect who allegedly assaulted officer, stole Hamilton police cruiser",
-      "url": "https://www.cp24.com/local/hamilton/2026/12/22/police-pursuing-suspect-who-allegedly-assaulted-officer-stole-hamilton-police-cruiser/",
-      "ts": 1797961824000,
-      "region": "ca",
-      "snippet": "Police are pursuing a suspect who allegedly assaulted an officer and stole a cruiser in Hamilton on Tuesday.",
-      "image": "https://www.cp24.com/resizer/v2/QNUMYZGAWLT4ZKMET4KWXD3VVQ.jpg?auth=34efd0e996899822c604a3dbc2b1a98ceda6ec32d5b85c5b79fb8a59bc734579&smart=true&width=1400&height=932"
-    },
-    {
-      "time": "12:49 PM",
-      "title": "CP24 — Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
-      "url": "https://www.cp24.com/news/world/2026/12/22/severe-storms-threaten-to-snarl-holiday-travel-as-seattle-faces-lingering-power-outages/",
-      "ts": 1797961773000,
-      "region": "ca",
-      "snippet": "Transportation officials prepared the nation’s airports and highways for severe weather Tuesday as storms threatened to disrupt holiday travel, and people around Seattle endured extended power outages that could make…",
-      "image": "https://www.cp24.com/resizer/v2/4LYIKWUNMH3KXN7W7AP4QOJAMU.jpg?auth=c9faba0114ac9e7356e1f4d4b592f846b0cecd7cd2da5c124751e3a48c0a6365&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "12:47 PM",
-      "title": "WSJ Markets — S&P Lowers Nvidia’s Credit Rating",
-      "url": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54?mod=rss_markets_main",
-      "ts": 1797961620000,
-      "region": "us",
-      "snippet": "The company pointed to investigations into internal controls at the chip maker.",
-      "image": "https://images.wsj.net/im-73884720"
     }
   ]
 }
