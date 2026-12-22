@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 21, 2026, 8:09 PM ET",
+  "generated_at": "Dec 21, 2026, 8:13 PM ET",
   "date_key": "2026-12-21",
-  "updated_ts": 1797901782939,
+  "updated_ts": 1797901984351,
   "articles": [
     {
       "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
@@ -138,6 +138,16 @@
       "ts": 1797878763000
     },
     {
+      "title": "What does the Canada Deposit Insurance Corporation actually cover? Here’s what experts say",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/investing/personal-finance/2026/12/22/what-does-the-canada-deposit-insurance-corporation-actually-cover-heres-what-experts-say/",
+      "snippet": "CDIC insurance covers eligible deposits up to $100,000 per insured category at each member institution in the event of a bank failure. That includes eligible savings accounts, term deposits and GICs.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/AOHS6P4SFQSZYO2HOY4J7Z76OE.jpg?auth=6a1b8c776db71859a2ca8f3b6d872aeff98d5bc47a2e6cd921d5032f372a3179&smart=true&width=1400&height=933",
+      "time": "Dec 21, 8:09 PM",
+      "region": "ca",
+      "ts": 1797901791000
+    },
+    {
       "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
@@ -147,17 +157,6 @@
       "coverage": 2,
       "region": "us",
       "ts": 1797895500000
-    },
-    {
-      "title": "Calgary finishes replacing water main, ends years of water woes",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/canada/alberta/article-calgary-finishes-replacing-water-main-ends-years-of-water-woes/",
-      "snippet": "City, surrounding communities were thrown into water restrictions twice because of the pipe’s ruptures",
-      "image": "https://www.theglobeandmail.com/resizer/v2/AWOMPKMXERF5DKF2KIYMDM7V4A.jpg?auth=873cc4c0139fafd82aff2d692a7521454b57f890999b013a7d2ee027903fb772&smart=true&width=5475&height=3886",
-      "time": "Dec 21, 7:23 PM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1797899032000
     }
   ],
   "articles_ca": [
@@ -263,6 +262,16 @@
       "ts": 1797878763000
     },
     {
+      "title": "What does the Canada Deposit Insurance Corporation actually cover? Here’s what experts say",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/investing/personal-finance/2026/12/22/what-does-the-canada-deposit-insurance-corporation-actually-cover-heres-what-experts-say/",
+      "snippet": "CDIC insurance covers eligible deposits up to $100,000 per insured category at each member institution in the event of a bank failure. That includes eligible savings accounts, term deposits and GICs.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/AOHS6P4SFQSZYO2HOY4J7Z76OE.jpg?auth=6a1b8c776db71859a2ca8f3b6d872aeff98d5bc47a2e6cd921d5032f372a3179&smart=true&width=1400&height=933",
+      "time": "Dec 21, 8:09 PM",
+      "region": "ca",
+      "ts": 1797901791000
+    },
+    {
       "title": "Calgary finishes replacing water main, ends years of water woes",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/canada/alberta/article-calgary-finishes-replacing-water-main-ends-years-of-water-woes/",
@@ -305,18 +314,6 @@
       "coverage": 2,
       "region": "ca",
       "ts": 1797881262000
-    },
-    {
-      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-      "snippet": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dde7/live/5aa4d3e0-fd3d-11f1-bbf3-2f61110603a9.jpg",
-      "time": "Dec 21, 10:23 AM",
-      "coverage": 2,
-      "region": "ca",
-      "canus": true,
-      "ts": 1797866585000
     }
   ],
   "articles_us": [
@@ -392,7 +389,8 @@
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
       "snippet": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108130775-1744379250381-gettyimages-2194898632-rollins_hearing_162_012325.jpeg?v=1745598225&w=1920&h=1080",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
       "time": "Dec 21, 6:37 PM",
       "coverage": 3,
       "region": "us",
@@ -493,8 +491,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
