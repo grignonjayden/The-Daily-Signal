@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 22, 2026, 6:09 AM ET",
+  "generated_at": "Dec 22, 2026, 6:13 AM ET",
   "date_key": "2026-12-22",
-  "updated_ts": 1797937788396,
+  "updated_ts": 1797937998790,
   "articles": [
     {
       "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
@@ -149,15 +149,15 @@
       "ts": 1797931104000
     },
     {
-      "title": "US House approves broad chips export-control legislation, sends bill to Trump",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584",
-      "snippet": "",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBK1B3_L.jpg",
-      "time": "Dec 22, 5:36 AM",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "snippet": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108149105-1747878898420-Thumbnail_5.jpg?v=1747881259&w=1920&h=1080",
+      "time": "Dec 22, 6:09 AM",
       "coverage": 3,
       "region": "us",
-      "ts": 1797935786000
+      "ts": 1797937778000
     }
   ],
   "articles_ca": [
@@ -262,17 +262,6 @@
       "ts": 1797937203000
     },
     {
-      "title": "Man dies after hit-and-run in Newmarket: York police",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/21/driver-allegedly-flees-the-scene-after-striking-pedestrian-in-newmarket-york-police/",
-      "snippet": "A man has died of his injuries after being struck by a vehicle in Newmarket on Monday evening, York police say. Officers were called to Aspenwood Drive and Yonge Street just before 6 p.m. for reports of a pedestrian…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/21/IMG_1170.jpeg",
-      "time": "Dec 21, 6:45 PM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1797896731000
-    },
-    {
       "title": "Are you stocking up on cash after recent cyberattack warnings?",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/21/cyberattack-warning-cash-withdrawal/",
@@ -282,6 +271,16 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797890573000
+    },
+    {
+      "title": "Sceptres place team captain Renata Fast on long-term injured reserve",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/21/sceptres-place-team-captain-renata-fast-on-long-term-injured-reserve/",
+      "snippet": "The Toronto Sceptres have placed captain Renata Fast on long-term injured reserve, the PWHL club announced Monday. The move is retroactive to Dec. 6, when the veteran defender sustained an upper-body injury in…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/21/renata-fast-768x432-1.jpg",
+      "time": "Dec 21, 10:59 PM",
+      "region": "ca",
+      "ts": 1797911961000
     },
     {
       "title": "‘Vigorous storm' prompts winter weather alert for parts of Saskatchewan",
@@ -491,8 +490,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -646,21 +646,21 @@
     },
     {
       "time": "6:00 AM",
-      "title": "Globe and Mail — Darlington nuclear reactor taken offline for maintenance",
-      "url": "https://www.theglobeandmail.com/business/article-darlington-nuclear-reactor-taken-offline-for-maintenance/",
-      "ts": 1797937200000,
-      "region": "ca",
-      "snippet": "Ontario’s nuclear stations are generating less power amid large-scale refurbishments and increased outage days",
-      "image": "https://www.theglobeandmail.com/resizer/v2/FZH7DSFM4ZFEXCEBTHBSI3MFEU.JPG?auth=b45854c1c3ab1e68d46f0ab1df58a0b29ddb273e80ddc6d48c07f59cabac6123&smart=true&width=6000&height=4500"
-    },
-    {
-      "time": "6:00 AM",
       "title": "Globe and Mail — New-build condo sales continue to lag in Toronto region despite HST rebate",
       "url": "https://www.theglobeandmail.com/business/article-new-build-condo-sales-lag-in-toronto-despite-hst-rebate/",
       "ts": 1797937200000,
       "region": "ca",
       "snippet": "Transactions in November were 88 per cent below the month’s 10-year average",
       "image": "https://www.theglobeandmail.com/resizer/v2/XFGOWZQAAZESLPZ6RV7C6HYVDA.JPG?auth=4849728d17aebfa0fe83ab9bbb8124af1af87f6acfa6ec8342573fff5609d9b0&smart=true&width=4500&height=3000"
+    },
+    {
+      "time": "6:00 AM",
+      "title": "Globe and Mail — Darlington nuclear reactor taken offline for maintenance",
+      "url": "https://www.theglobeandmail.com/business/article-darlington-nuclear-reactor-taken-offline-for-maintenance/",
+      "ts": 1797937200000,
+      "region": "ca",
+      "snippet": "Ontario’s nuclear stations are generating less power amid large-scale refurbishments and increased outage days",
+      "image": "https://www.theglobeandmail.com/resizer/v2/FZH7DSFM4ZFEXCEBTHBSI3MFEU.JPG?auth=b45854c1c3ab1e68d46f0ab1df58a0b29ddb273e80ddc6d48c07f59cabac6123&smart=true&width=6000&height=4500"
     },
     {
       "time": "6:00 AM",
