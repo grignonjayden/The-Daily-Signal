@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 22, 2026, 6:37 PM ET",
+  "generated_at": "Dec 22, 2026, 6:41 PM ET",
   "date_key": "2026-12-22",
-  "updated_ts": 1797982651742,
+  "updated_ts": 1797982881460,
   "articles": [
     {
       "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
@@ -16,15 +16,38 @@
       "ts": 1797975397000
     },
     {
-      "title": "Canadian Blood Services responding to cybersecurity breach; donor centres still open",
+      "title": "ChatGPT-maker OpenAI plans to open a new office in Toronto",
       "source": "CP24",
-      "url": "https://www.cp24.com/news/canada/2026/12/22/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open/",
-      "snippet": "Canadian Blood Services says it is responding to a cybersecurity breach but its donor centres remain open.",
-      "image": "https://www.cp24.com/resizer/v2/GQFAIRCDZURQ6TS5A336XSHGHQ.jpg?auth=5ec6f109f546669438c041d9475a124495dad7db27cd56776a21ed403d794854&smart=true&width=1400&height=933",
-      "time": "Dec 22, 6:42 PM",
-      "coverage": 4,
+      "url": "https://www.cp24.com/news/canada/2026/12/22/chatgpt-maker-openai-plans-to-open-a-new-office-in-toronto/",
+      "snippet": "Artificial intelligence company OpenAI says it’s opening a new office in downtown Toronto.",
+      "image": "https://www.cp24.com/resizer/v2/OP2RWCBLSTXA3R6L3PIBIQ62Z4.jpg?auth=6dedaeec3e9a9c14f4b087269c43d1ecea985afd837cf80502d72a9dc33b4362&smart=true&width=1400&height=933",
+      "time": "Dec 22, 1:55 PM",
+      "coverage": 5,
       "region": "ca",
-      "ts": 1797982974000
+      "canus": true,
+      "ts": 1797965715000
+    },
+    {
+      "title": "Quebec premier wants to replace ‘Je me souviens’ licence plate motto",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/montreal/politics/article/quebec-premier-wants-to-replace-je-me-souviens-licence-plate-motto/",
+      "snippet": "Quebec Premier Paul St-Pierre Plamondon would like to change the motto on the province’s licence plates, which have carried the words 'Je me souviens' — French for 'I remember' — since 1978.",
+      "image": "https://www.ctvnews.ca/resizer/v2/ZE35M2HLE5H4LARTGXE2QWIWHI.jpg?auth=b9e8127258613677191c3e4120050989cd3a7b4371e9c2e3e9cd8a982f6672db&smart=true&width=674&height=379",
+      "time": "Dec 22, 10:15 AM",
+      "coverage": 5,
+      "region": "ca",
+      "ts": 1797952516000
+    },
+    {
+      "title": "Blizzard conditions hamper efforts to reconnect thousands in Newfoundland",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/canada/2026/12/22/blizzard-conditions-hamper-efforts-to-reconnect-thousands-in-newfoundland/",
+      "snippet": "Thousands of homes in Newfoundland and Labrador were still in the dark and most schools in the province were closed Tuesday after massive snowfall and high winds rocked the region.",
+      "image": "https://www.cp24.com/resizer/v2/ZDWQD5STFBHJBPEECA7KITN5Q4.jpg?auth=45f63baccfdfc0e9099b0a9619f1718ebbc7215b16e823a0eee5a06002f366bb&smart=true&width=1400&height=1050",
+      "time": "Dec 22, 3:57 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797973030000
     },
     {
       "title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go",
@@ -38,15 +61,26 @@
       "ts": 1797976591000
     },
     {
-      "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/22/trump-administration-to-sell-red-cross-building-to-the-presidents-library-foundation-as-he-seeks-to-reshape-the-capital/",
-      "snippet": "U.S. President Donald Trump said Tuesday that the federal government is selling the century-old Washington headquarters of the American Red Cross to his library foundation for a White House expansion project, a…",
-      "image": "https://www.cp24.com/resizer/v2/U7N374QRTNIT7MTHQI5ZKJ75BQ.jpg?auth=45dd511cb0618239634ec997a5c003316e6c31d1a9a78b04883fd2402770dc7a&smart=true&width=1400&height=933",
-      "time": "Dec 22, 4:36 PM",
+      "title": "Canadian Blood Services cybersecurity breach forces shutdown of online system",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-canadian-blood-services-cybersecurity-breach/",
+      "snippet": "Organization is urging donors to keep their appointments as clinics remain open",
+      "image": "https://www.theglobeandmail.com/resizer/v2/A2TR547RZVGTHJKH5KH4C7DLII.jpg?auth=3badedb984bee4ad4592a39ef38e1b297078bce6139df5e0f380ad06efe39de9&smart=true&width=1200&height=800",
+      "time": "Dec 22, 2:46 PM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1797968789000
+    },
+    {
+      "title": "Trump says his library foundation is buying Red Cross HQ for $25 million in White House expansion project",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html",
+      "snippet": "Trump said that the \"main purpose\" of the purchase is to make the Red Cross building \"a part of\" the adjoining White House complex.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108576260-17979547662026-12-22t152857z_1606544307_rc23dpafthpf_rtrmadp_0_usa-trump-red-cross.jpeg?v=1797958360&w=1920&h=1080",
+      "time": "Dec 22, 2:14 PM",
       "coverage": 5,
       "region": "us",
-      "ts": 1797975382000
+      "ts": 1797966859000
     },
     {
       "title": "Team Canada will wear generic jerseys at world juniors, U18 women's worlds",
@@ -69,17 +103,6 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1797959303000
-    },
-    {
-      "title": "Quebec premier wants to replace ‘Je me souviens’ licence plate motto",
-      "source": "CTV News",
-      "url": "https://www.ctvnews.ca/montreal/politics/article/quebec-premier-wants-to-replace-je-me-souviens-licence-plate-motto/",
-      "snippet": "Quebec Premier Paul St-Pierre Plamondon would like to change the motto on the province’s licence plates, which have carried the words 'Je me souviens' — French for 'I remember' — since 1978.",
-      "image": "https://www.ctvnews.ca/resizer/v2/ZE35M2HLE5H4LARTGXE2QWIWHI.jpg?auth=b9e8127258613677191c3e4120050989cd3a7b4371e9c2e3e9cd8a982f6672db&smart=true&width=674&height=379",
-      "time": "Dec 22, 10:15 AM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797952516000
     },
     {
       "title": "WestJet Encore flight attendants vote to strike over ‘unpaid work,’ union says",
@@ -126,18 +149,6 @@
       "ts": 1797979500000
     },
     {
-      "title": "OpenAI setting up office in Toronto, planning hiring push",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/technology/article-openai-chatgpt-toronto-office-hiring-expansion/",
-      "snippet": "The ChatGPT maker has secured space for about 100 people in the city as it expands its Canadian presence",
-      "image": "https://www.theglobeandmail.com/resizer/v2/JBY7KKREHFAQZLHF3YYJEATVRI.jpg?auth=53c63e24dcd241c0494abb8040434ed82ee54e1ee570548dbcbb4053d334a6de&smart=true&width=5152&height=3435",
-      "time": "Dec 22, 5:00 AM",
-      "coverage": 4,
-      "region": "ca",
-      "canus": true,
-      "ts": 1797933600000
-    },
-    {
       "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
@@ -147,41 +158,64 @@
       "coverage": 4,
       "region": "us",
       "ts": 1797959010000
-    },
-    {
-      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-      "snippet": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8058x5372+0+0/resize/8058x5372!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe5%2F1b%2Ff5957eba47db8d486e8b24c93079%2Fap26337671041054.jpg",
-      "time": "Dec 22, 8:19 AM",
-      "coverage": 4,
-      "region": "us",
-      "ts": 1797945590000
     }
   ],
   "articles_ca": [
     {
-      "title": "Canadian Blood Services responding to cybersecurity breach; donor centres still open",
+      "title": "ChatGPT-maker OpenAI plans to open a new office in Toronto",
       "source": "CP24",
-      "url": "https://www.cp24.com/news/canada/2026/12/22/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open/",
-      "snippet": "Canadian Blood Services says it is responding to a cybersecurity breach but its donor centres remain open.",
-      "image": "https://www.cp24.com/resizer/v2/GQFAIRCDZURQ6TS5A336XSHGHQ.jpg?auth=5ec6f109f546669438c041d9475a124495dad7db27cd56776a21ed403d794854&smart=true&width=1400&height=933",
-      "time": "Dec 22, 6:42 PM",
-      "coverage": 4,
+      "url": "https://www.cp24.com/news/canada/2026/12/22/chatgpt-maker-openai-plans-to-open-a-new-office-in-toronto/",
+      "snippet": "Artificial intelligence company OpenAI says it’s opening a new office in downtown Toronto.",
+      "image": "https://www.cp24.com/resizer/v2/OP2RWCBLSTXA3R6L3PIBIQ62Z4.jpg?auth=6dedaeec3e9a9c14f4b087269c43d1ecea985afd837cf80502d72a9dc33b4362&smart=true&width=1400&height=933",
+      "time": "Dec 22, 1:55 PM",
+      "coverage": 5,
       "region": "ca",
-      "ts": 1797982974000
+      "canus": true,
+      "ts": 1797965715000
     },
     {
-      "title": "Canadian hockey players to wear generic jerseys at world juniors, U18 women's worlds",
+      "title": "Quebec premier wants to replace ‘Je me souviens’ licence plate motto",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/montreal/politics/article/quebec-premier-wants-to-replace-je-me-souviens-licence-plate-motto/",
+      "snippet": "Quebec Premier Paul St-Pierre Plamondon would like to change the motto on the province’s licence plates, which have carried the words 'Je me souviens' — French for 'I remember' — since 1978.",
+      "image": "https://www.ctvnews.ca/resizer/v2/ZE35M2HLE5H4LARTGXE2QWIWHI.jpg?auth=b9e8127258613677191c3e4120050989cd3a7b4371e9c2e3e9cd8a982f6672db&smart=true&width=674&height=379",
+      "time": "Dec 22, 10:15 AM",
+      "coverage": 5,
+      "region": "ca",
+      "ts": 1797952516000
+    },
+    {
+      "title": "Blizzard conditions hamper efforts to reconnect thousands in Newfoundland",
       "source": "CP24",
-      "url": "https://www.cp24.com/news/sports/2026/12/22/canadian-hockey-players-to-wear-generic-jerseys-at-world-juniors-u18-womens-worlds/",
-      "snippet": "Canadian hockey teams will wear generic jerseys at two upcoming world championship tournaments due to a continuing dispute over commercial rights.",
-      "image": "https://www.cp24.com/resizer/v2/XBYHFLGH4AGFUNAG3DUANEGP5I.jpg?auth=90624e38a37eda665212a5e49fd1a7936c9e0ea3befa76adca4297c3565c7d91&smart=true&width=1400&height=933",
-      "time": "Dec 22, 4:17 PM",
+      "url": "https://www.cp24.com/news/canada/2026/12/22/blizzard-conditions-hamper-efforts-to-reconnect-thousands-in-newfoundland/",
+      "snippet": "Thousands of homes in Newfoundland and Labrador were still in the dark and most schools in the province were closed Tuesday after massive snowfall and high winds rocked the region.",
+      "image": "https://www.cp24.com/resizer/v2/ZDWQD5STFBHJBPEECA7KITN5Q4.jpg?auth=45f63baccfdfc0e9099b0a9619f1718ebbc7215b16e823a0eee5a06002f366bb&smart=true&width=1400&height=1050",
+      "time": "Dec 22, 3:57 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797973030000
+    },
+    {
+      "title": "Canadian Blood Services cybersecurity breach forces shutdown of online system",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-canadian-blood-services-cybersecurity-breach/",
+      "snippet": "Organization is urging donors to keep their appointments as clinics remain open",
+      "image": "https://www.theglobeandmail.com/resizer/v2/A2TR547RZVGTHJKH5KH4C7DLII.jpg?auth=3badedb984bee4ad4592a39ef38e1b297078bce6139df5e0f380ad06efe39de9&smart=true&width=1200&height=800",
+      "time": "Dec 22, 2:46 PM",
       "coverage": 4,
       "region": "ca",
-      "ts": 1797974279000
+      "ts": 1797968789000
+    },
+    {
+      "title": "Team Canada will wear generic jerseys at world juniors, U18 women's worlds",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12203030/team-canada-world-juniors-generic-jerseys-iihf/",
+      "snippet": "Canada’s world junior team wore branded Hockey Canada gear at training camp this month in Calgary and will continue to do so for pre-tournament games.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/9405df4e1934862be3e32b2ac29b5989b615259bdde4d953d1fb3de3bc939325.jpg?quality=65&#038;strip=all",
+      "time": "Dec 22, 1:19 PM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1797963590000
     },
     {
       "title": "Toronto man faces 33 charges in Peel police drug and firearm investigation",
@@ -193,17 +227,6 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1797959303000
-    },
-    {
-      "title": "Quebec premier wants to replace ‘Je me souviens’ licence plate motto",
-      "source": "CTV News",
-      "url": "https://www.ctvnews.ca/montreal/politics/article/quebec-premier-wants-to-replace-je-me-souviens-licence-plate-motto/",
-      "snippet": "Quebec Premier Paul St-Pierre Plamondon would like to change the motto on the province’s licence plates, which have carried the words 'Je me souviens' — French for 'I remember' — since 1978.",
-      "image": "https://www.ctvnews.ca/resizer/v2/ZE35M2HLE5H4LARTGXE2QWIWHI.jpg?auth=b9e8127258613677191c3e4120050989cd3a7b4371e9c2e3e9cd8a982f6672db&smart=true&width=674&height=379",
-      "time": "Dec 22, 10:15 AM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797952516000
     },
     {
       "title": "WestJet Encore flight attendants vote to strike over ‘unpaid work,’ union says",
@@ -250,28 +273,27 @@
       "ts": 1797978088000
     },
     {
-      "title": "OpenAI setting up office in Toronto, planning hiring push",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/technology/article-openai-chatgpt-toronto-office-hiring-expansion/",
-      "snippet": "The ChatGPT maker has secured space for about 100 people in the city as it expands its Canadian presence",
-      "image": "https://www.theglobeandmail.com/resizer/v2/JBY7KKREHFAQZLHF3YYJEATVRI.jpg?auth=53c63e24dcd241c0494abb8040434ed82ee54e1ee570548dbcbb4053d334a6de&smart=true&width=5152&height=3435",
-      "time": "Dec 22, 5:00 AM",
-      "coverage": 4,
-      "region": "ca",
-      "canus": true,
-      "ts": 1797933600000
-    },
-    {
       "title": "U.S.-based Lummi Nation files legal challenge to B.C. port expansion project",
       "source": "BNN Bloomberg",
       "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/22/us-based-lummi-nation-files-legal-challenge-to-bc-port-expansion-project/",
       "snippet": "A Native American tribe in Washington state has filed a legal challenge to the federal government’s decision to designate the expansion of British Columbia’s Roberts Bank terminal as a project of national interest.",
       "image": "https://www.bnnbloomberg.ca/resizer/v2/X5IV3PKHFLSYKRO427QXYKDIMY.jpg?auth=45f87bf9e6316b1e30728c77ecfe7b1c2a1980b453e592ce40e07930903d03b2&smart=true&width=1400&height=925",
       "time": "Dec 22, 4:20 PM",
-      "coverage": 2,
+      "coverage": 3,
       "region": "ca",
       "canus": true,
       "ts": 1797974448000
+    },
+    {
+      "title": "Students and college association go to court over B.C. loan freeze",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/british-columbia/students-and-college-association-go-to-court-over-b-c-loan-freeze/article_2221cd30-3116-5609-9b60-3f1214b4be99.html",
+      "snippet": "VANCOUVER - British Columbia post-secondary students and an association representing private career colleges are asking a judge to step in and lift a freeze on student loans for private schools.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/46/f4681d3a-1435-54cd-8b18-f0b17617fa36/681137f7cf0c2.image.jpg?resize=300%2C200",
+      "time": "Dec 22, 4:10 PM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1797973847000
     },
     {
       "title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
@@ -287,36 +309,15 @@
       "ts": 1797973281000
     },
     {
-      "title": "Som Seif’s Purpose Investments Misled, Canada Regulator Finds",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/som-seif-s-purpose-investments-misled-canada-regulator-finds",
-      "snippet": "Canadian entrepreneur Som Seif and his asset management firm, Purpose Investments Inc., violated Ontario securities law by making misleading statements about the firm’s investment practices, according to a regulatory…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 22, 2:46 PM",
+      "title": "B.C. rejects Cowichan proposal to limit private sales in claim area to Crown",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/british-columbia/cowichan-want-to-limit-private-sales-in-land-claim-area-to-the-crown-during-appeal/article_aebdb2df-f75b-5801-886c-6d9d01ca6799.html",
+      "snippet": "VICTORIA - The B.C. government has rejected a proposal that sales of private lands subject to a landmark Aboriginal title claims case should be restricted to purchase by the Crown.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/0d/80d2ce69-ef32-5a51-bb4b-d00fd1011b40/6b2ae6078b9c9.image.jpg?resize=300%2C214",
+      "time": "Dec 22, 3:59 PM",
       "coverage": 2,
       "region": "ca",
-      "ts": 1797968808000
-    },
-    {
-      "title": "Calgary breaks daily December snowfall record as winter storm blows through",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12203538/calgary-daily-snowfall-record-broken/",
-      "snippet": "Average snowfall for Calgary dating back to 1991 is about 16 centimetres, while March usually sees an highest average of about 24 cm.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/snowfall-calgary.jpg?quality=65&#038;strip=all",
-      "time": "Dec 22, 6:23 PM",
-      "region": "ca",
-      "ts": 1797981825000
-    },
-    {
-      "title": "Makeshift shelters deemed to be ‘buildings' in city encampment dismantling operations",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12203252/makeshift-shelters-encampments-deemed-buildings-montreal/",
-      "snippet": "Internal Montreal documents show makeshift shelters in homeless encampments are being classified as buildings, allowing firefighters to dismantle them.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/cc3c9135bcef972416bb5118ec2918b159082cbedc4a0b1323b364252408b4ae_18d986.jpg?quality=65&#038;strip=all",
-      "time": "Dec 22, 3:40 PM",
-      "region": "ca",
-      "ts": 1797972056000
+      "ts": 1797973157000
     }
   ],
   "articles_us": [
@@ -486,6 +487,7 @@
     "Globe and Mail",
     "CTV News",
     "Global News",
+    "Toronto Star",
     "CP24",
     "CityNews",
     "BNN Bloomberg",
@@ -494,7 +496,6 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
@@ -585,6 +586,15 @@
   "ticker": [
     {
       "time": "6:42 PM",
+      "title": "CP24 — Canadian Blood Services responding to cybersecurity breach; donor centres still open",
+      "url": "https://www.cp24.com/news/canada/2026/12/22/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open/",
+      "ts": 1797982974000,
+      "region": "ca",
+      "snippet": "Canadian Blood Services says it is responding to a cybersecurity breach but its donor centres remain open.",
+      "image": "https://www.cp24.com/resizer/v2/GQFAIRCDZURQ6TS5A336XSHGHQ.jpg?auth=5ec6f109f546669438c041d9475a124495dad7db27cd56776a21ed403d794854&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "6:42 PM",
       "title": "CP24 — Gunmen kill at least 24 and abduct dozens more in northwestern Nigeria",
       "url": "https://www.cp24.com/news/world/2026/12/22/gunmen-kill-at-least-24-and-abduct-dozens-more-in-northwestern-nigeria/",
       "ts": 1797982937000,
@@ -594,12 +604,39 @@
     },
     {
       "time": "6:39 PM",
+      "title": "CNBC — Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
+      "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+      "ts": 1797982751000,
+      "region": "us",
+      "snippet": "Investors await fresh inflation data for clues on the Fed's interest rate path after renewed selling pressure in tech stocks",
+      "image": "https://image.cnbcfm.com/api/v1/image/108571097-1797356425442-gettyimages-2309853085-mms17838_rxxkn7r6.jpeg?v=1797356555&w=1920&h=1080"
+    },
+    {
+      "time": "6:39 PM",
       "title": "CP24 — Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
       "url": "https://www.cp24.com/news/world/2026/12/22/severe-storms-threaten-to-snarl-holiday-travel-as-seattle-faces-lingering-power-outages/",
       "ts": 1797982749000,
       "region": "ca",
       "snippet": "Transportation officials prepared the nation’s airports and highways for severe weather Tuesday as storms threatened to disrupt holiday travel, and people around Seattle endured extended power outages that could make…",
       "image": "https://www.cp24.com/resizer/v2/4LYIKWUNMH3KXN7W7AP4QOJAMU.jpg?auth=c9faba0114ac9e7356e1f4d4b592f846b0cecd7cd2da5c124751e3a48c0a6365&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "6:35 PM",
+      "title": "CP24 — Trump and Israel’s Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
+      "url": "https://www.cp24.com/news/world/2026/12/22/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/",
+      "ts": 1797982505000,
+      "region": "us",
+      "snippet": "U.S. President Donald Trump is set to take the measure of new Israeli Prime Minister Gadi Eisenkot on the Iran war as well as the volatile situation in Gaza, Syria and Lebanon when the leaders meet face to face for…",
+      "image": "https://www.cp24.com/resizer/v2/EY2XZIK3VDPCVYJCOBVN3IIURA.jpg?auth=62bfc1a4a913eef3c5324199d480be1be79e15b4b1ae10803fa50e1ff632007e&smart=true&width=1400&height=936"
+    },
+    {
+      "time": "6:33 PM",
+      "title": "CP24 — New York boat captain pleads guilty after deadly capsizing",
+      "url": "https://www.cp24.com/news/world/2026/12/22/new-york-boat-captain-pleads-guilty-after-deadly-capsizing/",
+      "ts": 1797982411000,
+      "region": "us",
+      "snippet": "A boat captain pleaded guilty to federal misconduct and neglect charges for capsizing a boat near the Statue of Liberty this summer, killing a mother and her baby.",
+      "image": "https://www.cp24.com/resizer/v2/6BLZ63JUQRAU3CNSVVAOWBB24A.JPG?auth=b6087bb0ec606418e71e5ab2a4a9a97ed14256b72e4db489647d9e716e54fd97&smart=true&width=3000&height=2000"
     },
     {
       "time": "6:30 PM",
@@ -647,48 +684,12 @@
     },
     {
       "time": "6:23 PM",
-      "title": "CNBC — Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
-      "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-      "ts": 1797981801000,
-      "region": "us",
-      "snippet": "Investors await fresh inflation data for clues on the Fed's interest rate path after renewed selling pressure in tech stocks",
-      "image": "https://image.cnbcfm.com/api/v1/image/108571097-1797356425442-gettyimages-2309853085-mms17838_rxxkn7r6.jpeg?v=1797356555&w=1920&h=1080"
-    },
-    {
-      "time": "6:20 PM",
-      "title": "Bloomberg — Woodside Ships First LNG From $12.5 Billion Scarborough Project",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project",
-      "ts": 1797981613000,
+      "title": "Global News — Calgary breaks daily December snowfall record as winter storm blows through",
+      "url": "https://globalnews.ca/news/12203538/calgary-daily-snowfall-record-broken/",
+      "ts": 1797981825000,
       "region": "ca",
-      "snippet": "Woodside Energy Group Ltd. shipped the first liquefied natural gas cargo from its $12.5 billion Scarborough project, a key part of the Australian producer’s plans to increase sales volumes by about a third by 2032.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "6:18 PM",
-      "title": "Investing.com — Court orders US to reconsider Washington, DC, flight award to Alaska Airlines",
-      "url": "https://www.investing.com/news/stock-market-news/court-orders-us-to-reconsider-2024-washington-dc-flight-award-to-alaska-airlines-5100800",
-      "ts": 1797981514000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBL1IX_L.jpg"
-    },
-    {
-      "time": "6:14 PM",
-      "title": "CP24 — Trump and Israel’s Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
-      "url": "https://www.cp24.com/news/world/2026/12/22/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/",
-      "ts": 1797981261000,
-      "region": "us",
-      "snippet": "U.S. President Donald Trump is set to take the measure of new Israeli Prime Minister Gadi Eisenkot on the Iran war as well as the volatile situation in Gaza, Syria and Lebanon when the leaders meet face to face for…",
-      "image": "https://www.cp24.com/resizer/v2/EY2XZIK3VDPCVYJCOBVN3IIURA.jpg?auth=62bfc1a4a913eef3c5324199d480be1be79e15b4b1ae10803fa50e1ff632007e&smart=true&width=1400&height=936"
-    },
-    {
-      "time": "6:12 PM",
-      "title": "CNBC — Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
-      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
-      "ts": 1797981164000,
-      "region": "us",
-      "snippet": "CNBC’s Jim Cramer identified five stock market “no-fly zones”: athleisure, gambling, discount retailers, data center builders and packaged food.",
-      "image": "https://image.cnbcfm.com/api/v1/image/107113455-NUP_198430_00728r.jpg?v=1697496177&w=1920&h=1080"
+      "snippet": "Average snowfall for Calgary dating back to 1991 is about 16 centimetres, while March usually sees an highest average of about 24 cm.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/snowfall-calgary.jpg?quality=65&#038;strip=all"
     }
   ]
 }
