@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 22, 2026, 3:18 PM ET",
+  "generated_at": "Dec 22, 2026, 3:22 PM ET",
   "date_key": "2026-12-22",
-  "updated_ts": 1797970715973,
+  "updated_ts": 1797970938776,
   "articles": [
     {
       "title": "ChatGPT-maker OpenAI plans to open a new office in Toronto",
@@ -22,7 +22,7 @@
       "snippet": "In a podcast interview, CEO expanded on previously announced measures to curb chip smuggling",
       "image": "https://www.theglobeandmail.com/resizer/v2/7G7UOURERJCTLEBHVS3454MFJM.jpg?auth=1b6cf550068137d4d5d313154a8087a4a503e42c65e65c2d53ac92967d5593bb&smart=true&width=7446&height=4964",
       "time": "Dec 22, 1:04 PM",
-      "coverage": 7,
+      "coverage": 6,
       "region": "us",
       "ts": 1797962645000
     },
@@ -324,7 +324,7 @@
       "snippet": "In a podcast interview, CEO expanded on previously announced measures to curb chip smuggling",
       "image": "https://www.theglobeandmail.com/resizer/v2/7G7UOURERJCTLEBHVS3454MFJM.jpg?auth=1b6cf550068137d4d5d313154a8087a4a503e42c65e65c2d53ac92967d5593bb&smart=true&width=7446&height=4964",
       "time": "Dec 22, 1:04 PM",
-      "coverage": 7,
+      "coverage": 6,
       "region": "us",
       "ts": 1797962645000
     },
@@ -420,6 +420,17 @@
       "ts": 1797969445000
     },
     {
+      "title": "Global chip stocks tumble after U.S. House passes sweeping export-control bill",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/european-chip-stocks-slide-after-us-house-passes-sweeping-exportcontrol-bill-5099703",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/moved_LYNXNPEL4R12O_L.jpg",
+      "time": "Dec 22, 2:32 PM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1797967979000
+    },
+    {
       "title": "Guilty verdict in hate crime killing of Black people at a New York supermarket may lead to execution",
       "source": "CP24",
       "url": "https://www.cp24.com/news/world/2026/12/21/guilty-verdict-in-hate-crime-killing-of-black-people-at-a-new-york-supermarket-may-lead-to-execution/",
@@ -464,17 +475,6 @@
       "region": "us",
       "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
       "ts": 1797957000000
-    },
-    {
-      "title": "Global chip stocks tumble after U.S. House passes sweeping export-control bill",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/european-chip-stocks-slide-after-us-house-passes-sweeping-exportcontrol-bill-5099703",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/moved_LYNXNPEL4R12O_L.jpg",
-      "time": "Dec 22, 2:32 PM",
-      "coverage": 2,
-      "region": "us",
-      "ts": 1797967979000
     }
   ],
   "outlets": [
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -511,8 +511,8 @@
       "snippet": "Government consults Canadians on Budget 2026 tax measures",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ottawa_-_ON_-_Stadtansicht.jpg/330px-Ottawa_-_ON_-_Stadtansicht.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 22, 3:18 PM",
-      "ts": 1797970693705
+      "time": "Dec 22, 3:21 PM",
+      "ts": 1797970916113
     },
     {
       "title": "Government Announces the 2027 Automobile Deduction Limits and Expense Benefit Rates for Businesses",
@@ -585,6 +585,15 @@
   ],
   "ticker": [
     {
+      "time": "3:29 PM",
+      "title": "CP24 — Man dead after being struck by two drivers in Newmarket, second vehicle fled scene",
+      "url": "https://www.cp24.com/local/toronto/2026/12/22/man-dead-after-being-struck-by-two-drivers-in-newmarket-second-vehicle-fled-scene/",
+      "ts": 1797971340000,
+      "region": "ca",
+      "snippet": "Police say that a man is dead after he was struck by two drivers in Newmarket on Monday night, one of whom left the scene.",
+      "image": "https://www.cp24.com/resizer/v2/5QZ4OYJPTRBQBAY3W7FB6DVNPA.jpg?auth=c03a6f6c67e6d91d08ca4c23e0f45e3cfa27e504b83f4c7e7abdcbece8033b7b&smart=true&width=1920&height=1080"
+    },
+    {
       "time": "3:24 PM",
       "title": "CP24 — Toronto could see high of 13 C before Christmas, rainfall expected",
       "url": "https://www.cp24.com/local/toronto/2026/12/22/toronto-could-see-high-of-13-c-before-christmas-rainfall-expected/",
@@ -592,6 +601,15 @@
       "region": "ca",
       "snippet": "As the winter holidays begin, Toronto will be enjoying a strange warm weather episode just before the flurries kick in.",
       "image": "https://www.cp24.com/resizer/v2/I5WDN7YZNO2XW4L7EJPDEFZVGU.jpg?auth=ce4db2a8f27222083342fa15035bc3f3aab48adacef568086b942b3e0c9a38f4&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "3:19 PM",
+      "title": "MarketWatch — Moderna is this year’s top stock. Here’s what next for its personalized cancer vaccine.",
+      "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+      "ts": 1797970740000,
+      "region": "us",
+      "snippet": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
+      "image": "https://images.mktw.net/im-50342742"
     },
     {
       "time": "3:17 PM",
@@ -610,6 +628,15 @@
       "region": "ca",
       "snippet": "Canada found new buyers for its crude oil, gold and canola during Prime Minister Mark Carney’s year of circumnavigating the globe in pursuit of trade deals, but had less success establishing new markets for…",
       "image": "https://www.cp24.com/resizer/v2/2A3BCOFT2NL7FM246EARNSSBBI.jpg?auth=6163e9a23a18a0a836c44da9f9bf9a31036d9fd436303c989814fd3529e82f7f&smart=true&width=980&height=551"
+    },
+    {
+      "time": "3:15 PM",
+      "title": "CNBC — Starbucks is once again betting on its social media buzz to draw consumers in",
+      "url": "https://www.cnbc.com/investingclub/2026/12/22/starbucks-viral-drinks-app-turnaround.html",
+      "ts": 1797970502000,
+      "region": "us",
+      "snippet": "The coffee giant wants to capitalize on this year's viral drinks, making three of them available for limited time only.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108259045-17697076772026-01-29t172604z_10150558_rc20bja2ybrx_rtrmadp_0_starbucks-investor-day.jpeg?v=1769707764&w=1920&h=1080"
     },
     {
       "time": "3:13 PM",
@@ -664,33 +691,6 @@
       "region": "ca",
       "snippet": "As temperatures continue to drop, people experiencing homelessness are bracing for a gruelling winter, while shelters across the country prepare for an influx of people seeking refuge.",
       "image": "https://www.ctvnews.ca/resizer/v2/B7DJPQBSJNAFLPG5R3W2WYMM44.JPG?auth=1fc9686cef98c1233ed12ce137241d37e9b8bdf03c2d7c7680c4132e1a3235ac&smart=true&width=3479&height=2319"
-    },
-    {
-      "time": "2:58 PM",
-      "title": "CP24 — Hamilton police searching for suspect who allegedly punched cop, stole cruiser",
-      "url": "https://www.cp24.com/local/hamilton/2026/12/22/police-pursuing-suspect-who-allegedly-assaulted-officer-stole-hamilton-police-cruiser/",
-      "ts": 1797969519000,
-      "region": "ca",
-      "snippet": "Police are pursuing a suspect who allegedly punched an officer and stole a cruiser in Hamilton on Tuesday.",
-      "image": "https://www.cp24.com/resizer/v2/2V2YAN2BQVA2PFB54RTVGMKI5E.jpg?auth=50decd029dda2317f0dd0378aa624a4ef09a7a554ad7e3a22582c5846f2aa732&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "2:57 PM",
-      "title": "CTV News — Forget tinsel: Canadian engineered wood producers say trees are covered in red tape",
-      "url": "https://www.ctvnews.ca/canada/article/forget-tinsel-canadian-engineered-wood-producers-say-trees-are-covered-in-red-tape/",
-      "ts": 1797969420000,
-      "region": "ca",
-      "snippet": "A key part of the plan is modernizing Canada’s embattled forestry sector by expanding production of higher-value forest products, including engineered wood materials like those made by Tolko.",
-      "image": "https://www.ctvnews.ca/resizer/v2/4XZIFY56XFOD7VUUHPUPHCDGWI.jpg?auth=cef89e9cb178bacfd08c66899287b57c12312e8c658a2a5fa00f9fe107fffedb&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "2:55 PM",
-      "title": "CNBC — It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
-      "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
-      "ts": 1797969342000,
-      "region": "us",
-      "snippet": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108576219-1797951019558-gettyimages-2040925267-2068077.jpeg?v=1797951165&w=1920&h=1080"
     }
   ]
 }
