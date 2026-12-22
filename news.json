@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 22, 2026, 7:36 AM ET",
+  "generated_at": "Dec 22, 2026, 7:39 AM ET",
   "date_key": "2026-12-22",
-  "updated_ts": 1797942972577,
+  "updated_ts": 1797943174162,
   "articles": [
     {
       "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
@@ -494,8 +494,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -584,12 +584,30 @@
   ],
   "ticker": [
     {
+      "time": "7:36 AM",
+      "title": "CNBC — Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+      "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+      "ts": 1797943012000,
+      "region": "us",
+      "snippet": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108576056-1797942957198-108576056-1797942819222-gettyimages-2310191912-NUP_212636_00029JPG.jpg?v=1797942975&w=1920&h=1080"
+    },
+    {
+      "time": "7:33 AM",
+      "title": "BBC — Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797942833000,
+      "region": "us",
+      "snippet": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg"
+    },
+    {
       "time": "7:31 AM",
       "title": "Globe and Mail — Red tape limiting Ottawa’s effort to expand higher-value forestry sector, industry officials warn",
       "url": "https://www.theglobeandmail.com/business/article-red-tape-limiting-ottawas-effort-to-expand-higher-value-forestry/",
       "ts": 1797942689000,
       "region": "ca",
-      "snippet": "Federal government outlined plans to support products such as Canadian engineered wood in a new $6.5-billion strategy",
+      "snippet": "Federal government pledged in the spring to speed up reviews and expand building codes to accommodate materials such as engineered wood",
       "image": "https://www.theglobeandmail.com/resizer/v2/TRFI37TFARFQ3A63DKW4U5HTPY.jpg?auth=e5a36648d70c1acde381bba4f7d99868135e43a13ceef29e4b7720532db7f942&smart=true&width=6720&height=4480"
     },
     {
@@ -674,23 +692,6 @@
       "snippet": "The dollar was little changed as investors awaited U.S. economic data for signals on the outlook for the Fed’s policy path.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "7:12 AM",
-      "title": "Investing.com — 5 tech stocks flash momentum warnings despite strong 1-year gains",
-      "url": "https://www.investing.com/news/stock-market-news/5-tech-stocks-flash-momentum-warnings-despite-strong-1year-gains-93CH-5100086",
-      "ts": 1797941573000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/moved_LYNXNPEM9T1B5_L.jpg"
-    },
-    {
-      "time": "7:11 AM",
-      "title": "CP24 — Police investigating after man walks into Toronto hospital with gunshot wound",
-      "url": "https://www.cp24.com/local/toronto/2026/12/22/police-investigating-after-man-walks-into-toronto-hospital-with-gunshot-wound/",
-      "ts": 1797941495000,
-      "region": "ca",
-      "snippet": "Police are investigating after a man walked into a Toronto police with a gunshot wound early Tuesday morning.",
-      "image": "https://www.cp24.com/resizer/v2/VI65PHPFIKDLSVZ5QPD4FSM3PE.jpg?auth=4c8cd7e26e3f7e4f75639498e258cf82a55998561f2ecd1ecf23b7a16b0087dd&smart=true&width=1020&height=575"
     }
   ]
 }
