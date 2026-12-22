@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 22, 2026, 7:05 AM ET",
+  "generated_at": "Dec 22, 2026, 7:08 AM ET",
   "date_key": "2026-12-22",
-  "updated_ts": 1797941103370,
+  "updated_ts": 1797941304093,
   "articles": [
     {
       "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
@@ -72,6 +72,18 @@
       "ts": 1797902651000
     },
     {
+      "title": "Global shares are mixed after U.S. approves chip exports controls on China",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/global-shares-are-mixed-after-us-approves-chip-exports-controls-on-china/",
+      "snippet": "Global shares were mixed on Tuesday after the U.S. Congress passed restrictions on chip exports to China, while oil prices advanced.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/DBMCFX7K7DGGH6DHFD23MFGZJM.jpg?auth=49c928221155bb2bb8f520628efa31251bdb9966ba0bf096395358de35f4f53e&smart=true&width=1400&height=933",
+      "time": "Dec 22, 6:15 AM",
+      "coverage": 4,
+      "region": "us",
+      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
+      "ts": 1797938119000
+    },
+    {
       "title": "Major winter storm cuts power to over 50,000 homes across Newfoundland and Labrador",
       "source": "CP24",
       "url": "https://www.cp24.com/news/canada/2026/12/22/major-winter-storm-cuts-power-to-over-50000-homes-across-newfoundland-and-labrador/",
@@ -104,18 +116,6 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797878763000
-    },
-    {
-      "title": "Global shares are mixed after U.S. approves chip exports controls on China",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/global-shares-are-mixed-after-us-approves-chip-exports-controls-on-china/",
-      "snippet": "Global shares were mixed on Tuesday after the U.S. Congress passed restrictions on chip exports to China, while oil prices advanced.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/DBMCFX7K7DGGH6DHFD23MFGZJM.jpg?auth=49c928221155bb2bb8f520628efa31251bdb9966ba0bf096395358de35f4f53e&smart=true&width=1400&height=933",
-      "time": "Dec 22, 6:15 AM",
-      "coverage": 3,
-      "region": "us",
-      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
-      "ts": 1797938119000
     },
     {
       "title": "Quebec children's welfare commissioner urges parents to put down their phones",
@@ -274,17 +274,6 @@
       "ts": 1797937203000
     },
     {
-      "title": "Man dies after hit-and-run in Newmarket: York police",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/21/driver-allegedly-flees-the-scene-after-striking-pedestrian-in-newmarket-york-police/",
-      "snippet": "A man has died of his injuries after being struck by a vehicle in Newmarket on Monday evening, York police say. Officers were called to Aspenwood Drive and Yonge Street just before 6 p.m. for reports of a pedestrian…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/21/IMG_1170.jpeg",
-      "time": "Dec 21, 6:45 PM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1797896731000
-    },
-    {
       "title": "Are you stocking up on cash after recent cyberattack warnings?",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/21/cyberattack-warning-cash-withdrawal/",
@@ -294,6 +283,16 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797890573000
+    },
+    {
+      "title": "Sceptres place team captain Renata Fast on long-term injured reserve",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/21/sceptres-place-team-captain-renata-fast-on-long-term-injured-reserve/",
+      "snippet": "The Toronto Sceptres have placed captain Renata Fast on long-term injured reserve, the PWHL club announced Monday. The move is retroactive to Dec. 6, when the veteran defender sustained an upper-body injury in…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/21/renata-fast-768x432-1.jpg",
+      "time": "Dec 21, 10:59 PM",
+      "region": "ca",
+      "ts": 1797911961000
     },
     {
       "title": "Indie bookstore owners film customers and themselves to grow devoted customer base",
@@ -348,7 +347,7 @@
       "snippet": "Global shares were mixed on Tuesday after the U.S. Congress passed restrictions on chip exports to China, while oil prices advanced.",
       "image": "https://www.bnnbloomberg.ca/resizer/v2/DBMCFX7K7DGGH6DHFD23MFGZJM.jpg?auth=49c928221155bb2bb8f520628efa31251bdb9966ba0bf096395358de35f4f53e&smart=true&width=1400&height=933",
       "time": "Dec 22, 6:15 AM",
-      "coverage": 3,
+      "coverage": 4,
       "region": "us",
       "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
       "ts": 1797938119000
@@ -495,8 +494,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -603,6 +603,14 @@
       "image": "https://www.theglobeandmail.com/resizer/v2/SUZVE7NSLJEYXNSN2OCW56RO5U.jpg?auth=1eb0b6160059635021e1db822ceae45e5ce0276057bc86cf700286af64c9ed8a&smart=true&width=6000&height=3438"
     },
     {
+      "time": "6:51 AM",
+      "title": "Investing.com — Do new U.S. chip export controls create a buy setup or more risk?",
+      "url": "https://www.investing.com/news/stock-market-news/do-new-us-chip-export-controls-create-a-buy-setup-or-more-risk-93CH-5100016",
+      "ts": 1797940269000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/Micron_800x533_L_1634733965.jpg"
+    },
+    {
       "time": "6:50 AM",
       "title": "WSJ Markets — Basic Materials Roundup: Market Talk",
       "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-adf7ee09?mod=rss_markets_main",
@@ -610,6 +618,14 @@
       "region": "us",
       "snippet": "Find insight on Capstone Copper, Southern Cross, Anglo American and more in the latest Market Talks covering Basic Materials.",
       "image": "https://images.wsj.net/im-98678783"
+    },
+    {
+      "time": "6:49 AM",
+      "title": "Investing.com — Santa Rally on hold? U.S. equity bears refuse to back down",
+      "url": "https://www.investing.com/news/stock-market-news/santa-rally-on-hold-us-equity-bears-refuse-to-back-down-5100014",
+      "ts": 1797940171000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXMPEM4J1W2_1200_L.jpg"
     },
     {
       "time": "6:48 AM",
@@ -674,25 +690,6 @@
       "region": "us",
       "snippet": "Some of the best analysis and insight on investing, the wealth-management business and more.",
       "image": "https://images.wsj.net/im-73977299"
-    },
-    {
-      "time": "6:28 AM",
-      "title": "Bloomberg — Zelenskyy Names Gavrysh as Ukraine’s Next Ambassador to US",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/zelenskyy-names-gavrysh-as-ukraine-s-next-ambassador-to-us",
-      "ts": 1797938893000,
-      "region": "world",
-      "snippet": "Ukrainian President Volodymyr Zelenskyy named Oleksiy Gavrysh as the country’s ambassador to the US, filling a key diplomatic post that’s remained vacant for more than four months.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "6:26 AM",
-      "title": "CP24 — Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
-      "url": "https://www.cp24.com/news/world/2026/12/22/zelenskyy-claims-first-successful-strike-on-russian-target-using-ukrainian-made-ballistic-missile/",
-      "ts": 1797938762000,
-      "region": "world",
-      "snippet": "Ukraine scored its first successful strike with its homemade FP-7 ballistic missile, hitting a Russian military target, Ukrainian President Volodymyr Zelenskyy said Tuesday, in a significant milestone in Ukraine’s…",
-      "image": "https://www.cp24.com/resizer/v2/3PZWMVGEQQKXWYACHNTWQ5EQDQ.jpg?auth=6546b16c1645e22c247ebaaea3ca85a64f8a26a9b6880d6a6a69b5439537be27&smart=true&width=1400&height=933"
     }
   ]
 }
