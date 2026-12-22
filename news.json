@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 22, 2026, 6:47 PM ET",
+  "generated_at": "Dec 22, 2026, 6:51 PM ET",
   "date_key": "2026-12-22",
-  "updated_ts": 1797983278149,
+  "updated_ts": 1797983478293,
   "articles": [
     {
       "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
@@ -9,22 +9,34 @@
       "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/22/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/",
       "snippet": "SpaceX’s Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability.",
       "image": "https://www.bnnbloomberg.ca/resizer/v2/6ZJZCSMPICNNT2VSXWBZ6GRWQY.jpg?auth=b44972c4e08e09d135bee3f8cc6fd8365e2042e365daa2fc979868c4ef282d1b&smart=true&width=1400&height=933",
-      "time": "Dec 22, 4:36 PM",
+      "time": "Dec 22, 6:48 PM",
       "coverage": 5,
       "region": "us",
       "affects": "Canada is a top supplier of this to the U.S.",
-      "ts": 1797975397000
+      "ts": 1797983305000
     },
     {
-      "title": "Canadian Blood Services responding to cybersecurity breach; donor centres still open",
+      "title": "ChatGPT-maker OpenAI plans to open a new office in Toronto",
       "source": "CP24",
-      "url": "https://www.cp24.com/news/canada/2026/12/22/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open/",
-      "snippet": "Canadian Blood Services says it is responding to a cybersecurity breach but its donor centres remain open.",
-      "image": "https://www.cp24.com/resizer/v2/GQFAIRCDZURQ6TS5A336XSHGHQ.jpg?auth=5ec6f109f546669438c041d9475a124495dad7db27cd56776a21ed403d794854&smart=true&width=1400&height=933",
-      "time": "Dec 22, 6:42 PM",
-      "coverage": 4,
+      "url": "https://www.cp24.com/news/canada/2026/12/22/chatgpt-maker-openai-plans-to-open-a-new-office-in-toronto/",
+      "snippet": "Artificial intelligence company OpenAI says it’s opening a new office in downtown Toronto.",
+      "image": "https://www.cp24.com/resizer/v2/OP2RWCBLSTXA3R6L3PIBIQ62Z4.jpg?auth=6dedaeec3e9a9c14f4b087269c43d1ecea985afd837cf80502d72a9dc33b4362&smart=true&width=1400&height=933",
+      "time": "Dec 22, 1:55 PM",
+      "coverage": 5,
       "region": "ca",
-      "ts": 1797982974000
+      "canus": true,
+      "ts": 1797965715000
+    },
+    {
+      "title": "Blizzard conditions hamper efforts to reconnect thousands in Newfoundland",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/canada/2026/12/22/blizzard-conditions-hamper-efforts-to-reconnect-thousands-in-newfoundland/",
+      "snippet": "Thousands of homes in Newfoundland and Labrador were still in the dark and most schools in the province were closed Tuesday after massive snowfall and high winds rocked the region.",
+      "image": "https://www.cp24.com/resizer/v2/ZDWQD5STFBHJBPEECA7KITN5Q4.jpg?auth=45f63baccfdfc0e9099b0a9619f1718ebbc7215b16e823a0eee5a06002f366bb&smart=true&width=1400&height=1050",
+      "time": "Dec 22, 3:57 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797973030000
     },
     {
       "title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go",
@@ -38,15 +50,26 @@
       "ts": 1797976591000
     },
     {
-      "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/22/trump-administration-to-sell-red-cross-building-to-the-presidents-library-foundation-as-he-seeks-to-reshape-the-capital/",
-      "snippet": "U.S. President Donald Trump said Tuesday that the federal government is selling the century-old Washington headquarters of the American Red Cross to his library foundation for a White House expansion project, a…",
-      "image": "https://www.cp24.com/resizer/v2/U7N374QRTNIT7MTHQI5ZKJ75BQ.jpg?auth=45dd511cb0618239634ec997a5c003316e6c31d1a9a78b04883fd2402770dc7a&smart=true&width=1400&height=933",
-      "time": "Dec 22, 4:36 PM",
+      "title": "Canadian Blood Services cybersecurity breach forces shutdown of online system",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-canadian-blood-services-cybersecurity-breach/",
+      "snippet": "Organization is urging donors to keep their appointments as clinics remain open",
+      "image": "https://www.theglobeandmail.com/resizer/v2/A2TR547RZVGTHJKH5KH4C7DLII.jpg?auth=3badedb984bee4ad4592a39ef38e1b297078bce6139df5e0f380ad06efe39de9&smart=true&width=1200&height=800",
+      "time": "Dec 22, 2:46 PM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1797968789000
+    },
+    {
+      "title": "Trump says his library foundation is buying Red Cross HQ for $25 million in White House expansion project",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html",
+      "snippet": "Trump said that the \"main purpose\" of the purchase is to make the Red Cross building \"a part of\" the adjoining White House complex.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108576260-17979547662026-12-22t152857z_1606544307_rc23dpafthpf_rtrmadp_0_usa-trump-red-cross.jpeg?v=1797958360&w=1920&h=1080",
+      "time": "Dec 22, 2:14 PM",
       "coverage": 5,
       "region": "us",
-      "ts": 1797975382000
+      "ts": 1797966859000
     },
     {
       "title": "Team Canada will wear generic jerseys at world juniors, U18 women's worlds",
@@ -104,18 +127,6 @@
       "ts": 1797979500000
     },
     {
-      "title": "OpenAI setting up office in Toronto, planning hiring push",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/technology/article-openai-chatgpt-toronto-office-hiring-expansion/",
-      "snippet": "The ChatGPT maker has secured space for about 100 people in the city as it expands its Canadian presence",
-      "image": "https://www.theglobeandmail.com/resizer/v2/JBY7KKREHFAQZLHF3YYJEATVRI.jpg?auth=53c63e24dcd241c0494abb8040434ed82ee54e1ee570548dbcbb4053d334a6de&smart=true&width=5152&height=3435",
-      "time": "Dec 22, 5:00 AM",
-      "coverage": 4,
-      "region": "ca",
-      "canus": true,
-      "ts": 1797933600000
-    },
-    {
       "title": "WestJet Encore flight attendants approve strike mandate",
       "source": "Global News",
       "url": "https://globalnews.ca/news/12202770/westjet-encore-flight-attendant-strike-vote/",
@@ -147,41 +158,53 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797959303000
-    },
-    {
-      "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
-      "snippet": "Nike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108576281-1797956531869-gettyimages-2310605993-_e3a5655_s3yhnozw.jpeg?v=1797956562&w=1920&h=1080",
-      "time": "Dec 22, 12:03 PM",
-      "coverage": 4,
-      "region": "us",
-      "ts": 1797959010000
     }
   ],
   "articles_ca": [
     {
-      "title": "Canadian Blood Services responding to cybersecurity breach; donor centres still open",
+      "title": "ChatGPT-maker OpenAI plans to open a new office in Toronto",
       "source": "CP24",
-      "url": "https://www.cp24.com/news/canada/2026/12/22/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open/",
-      "snippet": "Canadian Blood Services says it is responding to a cybersecurity breach but its donor centres remain open.",
-      "image": "https://www.cp24.com/resizer/v2/GQFAIRCDZURQ6TS5A336XSHGHQ.jpg?auth=5ec6f109f546669438c041d9475a124495dad7db27cd56776a21ed403d794854&smart=true&width=1400&height=933",
-      "time": "Dec 22, 6:42 PM",
-      "coverage": 4,
+      "url": "https://www.cp24.com/news/canada/2026/12/22/chatgpt-maker-openai-plans-to-open-a-new-office-in-toronto/",
+      "snippet": "Artificial intelligence company OpenAI says it’s opening a new office in downtown Toronto.",
+      "image": "https://www.cp24.com/resizer/v2/OP2RWCBLSTXA3R6L3PIBIQ62Z4.jpg?auth=6dedaeec3e9a9c14f4b087269c43d1ecea985afd837cf80502d72a9dc33b4362&smart=true&width=1400&height=933",
+      "time": "Dec 22, 1:55 PM",
+      "coverage": 5,
       "region": "ca",
-      "ts": 1797982974000
+      "canus": true,
+      "ts": 1797965715000
     },
     {
-      "title": "Canadian hockey players to wear generic jerseys at world juniors, U18 women's worlds",
+      "title": "Blizzard conditions hamper efforts to reconnect thousands in Newfoundland",
       "source": "CP24",
-      "url": "https://www.cp24.com/news/sports/2026/12/22/canadian-hockey-players-to-wear-generic-jerseys-at-world-juniors-u18-womens-worlds/",
-      "snippet": "Canadian hockey teams will wear generic jerseys at two upcoming world championship tournaments due to a continuing dispute over commercial rights.",
-      "image": "https://www.cp24.com/resizer/v2/XBYHFLGH4AGFUNAG3DUANEGP5I.jpg?auth=90624e38a37eda665212a5e49fd1a7936c9e0ea3befa76adca4297c3565c7d91&smart=true&width=1400&height=933",
-      "time": "Dec 22, 4:17 PM",
+      "url": "https://www.cp24.com/news/canada/2026/12/22/blizzard-conditions-hamper-efforts-to-reconnect-thousands-in-newfoundland/",
+      "snippet": "Thousands of homes in Newfoundland and Labrador were still in the dark and most schools in the province were closed Tuesday after massive snowfall and high winds rocked the region.",
+      "image": "https://www.cp24.com/resizer/v2/ZDWQD5STFBHJBPEECA7KITN5Q4.jpg?auth=45f63baccfdfc0e9099b0a9619f1718ebbc7215b16e823a0eee5a06002f366bb&smart=true&width=1400&height=1050",
+      "time": "Dec 22, 3:57 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797973030000
+    },
+    {
+      "title": "Canadian Blood Services cybersecurity breach forces shutdown of online system",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-canadian-blood-services-cybersecurity-breach/",
+      "snippet": "Organization is urging donors to keep their appointments as clinics remain open",
+      "image": "https://www.theglobeandmail.com/resizer/v2/A2TR547RZVGTHJKH5KH4C7DLII.jpg?auth=3badedb984bee4ad4592a39ef38e1b297078bce6139df5e0f380ad06efe39de9&smart=true&width=1200&height=800",
+      "time": "Dec 22, 2:46 PM",
       "coverage": 4,
       "region": "ca",
-      "ts": 1797974279000
+      "ts": 1797968789000
+    },
+    {
+      "title": "Team Canada will wear generic jerseys at world juniors, U18 women's worlds",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12203030/team-canada-world-juniors-generic-jerseys-iihf/",
+      "snippet": "Canada’s world junior team wore branded Hockey Canada gear at training camp this month in Calgary and will continue to do so for pre-tournament games.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/9405df4e1934862be3e32b2ac29b5989b615259bdde4d953d1fb3de3bc939325.jpg?quality=65&#038;strip=all",
+      "time": "Dec 22, 1:19 PM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1797963590000
     },
     {
       "title": "Quebec premier wants to replace ‘Je me souviens’ licence plate motto",
@@ -228,16 +251,16 @@
       "ts": 1797978088000
     },
     {
-      "title": "OpenAI setting up office in Toronto, planning hiring push",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/technology/article-openai-chatgpt-toronto-office-hiring-expansion/",
-      "snippet": "The ChatGPT maker has secured space for about 100 people in the city as it expands its Canadian presence",
-      "image": "https://www.theglobeandmail.com/resizer/v2/JBY7KKREHFAQZLHF3YYJEATVRI.jpg?auth=53c63e24dcd241c0494abb8040434ed82ee54e1ee570548dbcbb4053d334a6de&smart=true&width=5152&height=3435",
-      "time": "Dec 22, 5:00 AM",
-      "coverage": 4,
+      "title": "U.S.-based Lummi Nation files legal challenge to B.C. port expansion project",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/22/us-based-lummi-nation-files-legal-challenge-to-bc-port-expansion-project/",
+      "snippet": "A Native American tribe in Washington state has filed a legal challenge to the federal government’s decision to designate the expansion of British Columbia’s Roberts Bank terminal as a project of national interest.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/X5IV3PKHFLSYKRO427QXYKDIMY.jpg?auth=45f87bf9e6316b1e30728c77ecfe7b1c2a1980b453e592ce40e07930903d03b2&smart=true&width=1400&height=925",
+      "time": "Dec 22, 4:20 PM",
+      "coverage": 3,
       "region": "ca",
       "canus": true,
-      "ts": 1797933600000
+      "ts": 1797974448000
     },
     {
       "title": "WestJet Encore flight attendants approve strike mandate",
@@ -273,16 +296,15 @@
       "ts": 1797959303000
     },
     {
-      "title": "U.S.-based Lummi Nation files legal challenge to B.C. port expansion project",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/22/us-based-lummi-nation-files-legal-challenge-to-bc-port-expansion-project/",
-      "snippet": "A Native American tribe in Washington state has filed a legal challenge to the federal government’s decision to designate the expansion of British Columbia’s Roberts Bank terminal as a project of national interest.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/X5IV3PKHFLSYKRO427QXYKDIMY.jpg?auth=45f87bf9e6316b1e30728c77ecfe7b1c2a1980b453e592ce40e07930903d03b2&smart=true&width=1400&height=925",
-      "time": "Dec 22, 4:20 PM",
+      "title": "Students and college association go to court over B.C. loan freeze",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/british-columbia/students-and-college-association-go-to-court-over-b-c-loan-freeze/article_2221cd30-3116-5609-9b60-3f1214b4be99.html",
+      "snippet": "VANCOUVER - British Columbia post-secondary students and an association representing private career colleges are asking a judge to step in and lift a freeze on student loans for private schools.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/46/f4681d3a-1435-54cd-8b18-f0b17617fa36/681137f7cf0c2.image.jpg?resize=300%2C200",
+      "time": "Dec 22, 4:10 PM",
       "coverage": 2,
       "region": "ca",
-      "canus": true,
-      "ts": 1797974448000
+      "ts": 1797973847000
     },
     {
       "title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
@@ -296,28 +318,6 @@
       "region": "ca",
       "canus": true,
       "ts": 1797973281000
-    },
-    {
-      "title": "Som Seif’s Purpose Investments Misled, Canada Regulator Finds",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/som-seif-s-purpose-investments-misled-canada-regulator-finds",
-      "snippet": "Canadian entrepreneur Som Seif and his asset management firm, Purpose Investments Inc., violated Ontario securities law by making misleading statements about the firm’s investment practices, according to a regulatory…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 22, 2:46 PM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1797968808000
-    },
-    {
-      "title": "Calgary breaks daily December snowfall record as winter storm blows through",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12203538/calgary-daily-snowfall-record-broken/",
-      "snippet": "Average snowfall for Calgary dating back to 1991 is about 16 centimetres, while March usually sees an highest average of about 24 cm.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/snowfall-calgary.jpg?quality=65&#038;strip=all",
-      "time": "Dec 22, 6:23 PM",
-      "region": "ca",
-      "ts": 1797981825000
     }
   ],
   "articles_us": [
@@ -327,11 +327,11 @@
       "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/22/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/",
       "snippet": "SpaceX’s Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability.",
       "image": "https://www.bnnbloomberg.ca/resizer/v2/6ZJZCSMPICNNT2VSXWBZ6GRWQY.jpg?auth=b44972c4e08e09d135bee3f8cc6fd8365e2042e365daa2fc979868c4ef282d1b&smart=true&width=1400&height=933",
-      "time": "Dec 22, 4:36 PM",
+      "time": "Dec 22, 6:48 PM",
       "coverage": 5,
       "region": "us",
       "affects": "Canada is a top supplier of this to the U.S.",
-      "ts": 1797975397000
+      "ts": 1797983305000
     },
     {
       "title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go",
@@ -487,6 +487,7 @@
     "Globe and Mail",
     "CTV News",
     "Global News",
+    "Toronto Star",
     "CP24",
     "CityNews",
     "BNN Bloomberg",
@@ -495,9 +496,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -585,6 +586,24 @@
   ],
   "ticker": [
     {
+      "time": "6:58 PM",
+      "title": "CP24 — Hamilton police searching for suspect who allegedly punched cop, stole cruiser",
+      "url": "https://www.cp24.com/local/hamilton/2026/12/22/police-pursuing-suspect-who-allegedly-assaulted-officer-stole-hamilton-police-cruiser/",
+      "ts": 1797983919000,
+      "region": "ca",
+      "snippet": "Police are pursuing a suspect who allegedly punched an officer and stole a cruiser in Hamilton on Tuesday.",
+      "image": "https://www.cp24.com/resizer/v2/UX3W2V4NGBEULF5AJCUUSWK4HI.jpg?auth=f37dc9601e71be0968101e673d28746599052b7672b3cab8c611eea19edc3e02&smart=true&width=1920&height=1080"
+    },
+    {
+      "time": "6:49 PM",
+      "title": "CTV News — Santa should let reindeer retire, switch to electric sleigh, PETA urges Norad ahead of Christmas",
+      "url": "https://www.ctvnews.ca/canada/article/santa-claus-is-taking-flight-how-to-track-him-this-christmas/",
+      "ts": 1797983360000,
+      "region": "ca",
+      "snippet": "NORAD is preparing to track Santa Claus as he embarks on his annual Christmas Eve journey around the world, continuing a tradition that began in 1955. Here’s how families can follow his progress online, through a…",
+      "image": "https://www.ctvnews.ca/resizer/v2/SP4DRCXWGNDXLNGEFDQWNGDPGY.jpg?auth=db7fa43de4554b8f3bfea7b696a1930771b95dca49fccd33c2068aafb834ed2f&smart=true&width=8640&height=5760"
+    },
+    {
       "time": "6:45 PM",
       "title": "CNBC — Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
       "url": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
@@ -601,6 +620,15 @@
       "region": "ca",
       "snippet": "WestJet Encore flight attendants have voted in favour of striking.",
       "image": "https://www.ctvnews.ca/resizer/v2/5L5WRITWWZH6PPZ4ZRHHEWYPRE.jpg?auth=40e976283b93cefc02c335e726141df0ffefad65da17f099e3b91e1939917c4a&smart=true&width=1920&height=1080"
+    },
+    {
+      "time": "6:42 PM",
+      "title": "CP24 — Canadian Blood Services responding to cybersecurity breach; donor centres still open",
+      "url": "https://www.cp24.com/news/canada/2026/12/22/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open/",
+      "ts": 1797982974000,
+      "region": "ca",
+      "snippet": "Canadian Blood Services says it is responding to a cybersecurity breach but its donor centres remain open.",
+      "image": "https://www.cp24.com/resizer/v2/GQFAIRCDZURQ6TS5A336XSHGHQ.jpg?auth=5ec6f109f546669438c041d9475a124495dad7db27cd56776a21ed403d794854&smart=true&width=1400&height=933"
     },
     {
       "time": "6:42 PM",
@@ -665,33 +693,6 @@
       "region": "us",
       "snippet": "U.S. President Donald Trump is set to take the measure of new Israeli Prime Minister Gadi Eisenkot on the Iran war as well as the volatile situation in Gaza, Syria and Lebanon when the leaders meet face to face for…",
       "image": "https://www.cp24.com/resizer/v2/EY2XZIK3VDPCVYJCOBVN3IIURA.jpg?auth=62bfc1a4a913eef3c5324199d480be1be79e15b4b1ae10803fa50e1ff632007e&smart=true&width=1400&height=936"
-    },
-    {
-      "time": "6:33 PM",
-      "title": "CP24 — New York boat captain pleads guilty after deadly capsizing",
-      "url": "https://www.cp24.com/news/world/2026/12/22/new-york-boat-captain-pleads-guilty-after-deadly-capsizing/",
-      "ts": 1797982411000,
-      "region": "us",
-      "snippet": "A boat captain pleaded guilty to federal misconduct and neglect charges for capsizing a boat near the Statue of Liberty this summer, killing a mother and her baby.",
-      "image": "https://www.cp24.com/resizer/v2/6BLZ63JUQRAU3CNSVVAOWBB24A.JPG?auth=b6087bb0ec606418e71e5ab2a4a9a97ed14256b72e4db489647d9e716e54fd97&smart=true&width=3000&height=2000"
-    },
-    {
-      "time": "6:30 PM",
-      "title": "CP24 — Landslide in southern Peru kills at least 23 people",
-      "url": "https://www.cp24.com/news/world/2026/12/22/at-least-23-dead-in-new-peru-mudslide-triggered-by-el-nino-related-rains-authorities/",
-      "ts": 1797982240000,
-      "region": "ca",
-      "snippet": "A landslide killed at least 23 people in the southern Peruvian department of Puno on Monday night, the second major landslide in as many weeks to strike the Andean nation, which has been battered by the El Niño…",
-      "image": "https://www.cp24.com/resizer/v2/XVEJFMTF63MRUBYQZG6FW2AWCY.jpg?auth=7cec6cc7d819ecf6352636e0eb16eef3dc162ae5281974f7439a176fb2c09d29&smart=true&width=2000&height=1333"
-    },
-    {
-      "time": "6:30 PM",
-      "title": "CP24 — Georgia judge overturns victory of Democratic state House candidate after eligibility challenge",
-      "url": "https://www.cp24.com/news/world/2026/12/22/georgia-judge-overturns-victory-of-democratic-state-house-candidate-after-eligibility-challenge/",
-      "ts": 1797982222000,
-      "region": "us",
-      "snippet": "A Georgia judge on Tuesday overturned the election of a Democratic state House candidate and instead declared the Republican incumbent the only qualified candidate, a decision that could have implications for the…",
-      "image": "https://www.cp24.com/resizer/v2/H7YJE5F23PCLTMZSAMCDKHDWMY.jpg?auth=a3ca223fb347b853f9463e9e7a0c739e9867c2b4b4af0e01e45848a7133ab0de&smart=true&width=1400&height=787"
     }
   ]
 }
