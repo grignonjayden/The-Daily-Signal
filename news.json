@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 22, 2026, 10:16 AM ET",
+  "generated_at": "Dec 22, 2026, 10:19 AM ET",
   "date_key": "2026-12-22",
-  "updated_ts": 1797952595244,
+  "updated_ts": 1797952798867,
   "articles": [
     {
       "title": "Quebec premier wants to replace ‘Je me souviens’ licence plate motto",
@@ -497,8 +497,6 @@
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "Statistics Canada: HTTP 522 · https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -546,6 +544,25 @@
       "ts": 1797871961000
     },
     {
+      "title": "Travel between Canada and other countries, October 2026",
+      "source": "Statistics Canada",
+      "url": "https://www.statcan.gc.ca/daily-quotidien/261221/dq261221a-eng.htm",
+      "snippet": "In October, the number of Canadian-resident return trips from the United States increased 4.8% year over year, while trips to Canada by US residents rose 6.3%.",
+      "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261221/cg261221a001-eng.png",
+      "time": "Dec 21, 8:30 AM",
+      "ts": 1797859800000
+    },
+    {
+      "title": "Monthly Mineral Production Survey, October 2026",
+      "source": "Statistics Canada",
+      "url": "https://www.statcan.gc.ca/daily-quotidien/261221/dq261221b-eng.htm",
+      "snippet": "Data from the Monthly Mineral Production Survey and the Monthly Survey of Smelters and Metal Refineries are now available for October.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/TunneysPasture2022.jpg/330px-TunneysPasture2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 21, 8:30 AM",
+      "ts": 1797859800000
+    },
+    {
       "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
       "source": "U.S. SEC",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
@@ -584,6 +601,24 @@
       "region": "ca",
       "snippet": "Quebec’s commissioner for children’s well-being and rights is urging parents to put away their cell phones during the holidays and listen to their children, amid a marked decline in young people’s mental health.",
       "image": "https://www.ctvnews.ca/resizer/v2/M2LOSUETBVFJJOMIEOBSF4S3FQ.jpg?auth=fd00b8f2257e35eae59e879cfee85c12e18a7618facf11ef8cc234e96b23a6f8&smart=true&width=5760&height=3840"
+    },
+    {
+      "time": "10:18 AM",
+      "title": "CityNews — 2 injured in multi-vehicle crash in Brampton",
+      "url": "https://toronto.citynews.ca/2026/12/22/brampton-crash-airport-road/",
+      "ts": 1797952700000,
+      "region": "ca",
+      "snippet": "Two people have been injured in a crash involving three vehicles in Brampton on Tuesday. Peel police responded to the collision in the Airport Road and Intermodal Drive area near Highway 407 shortly after 7 a.m. One…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/08/29/peel-region-police-car-4.jpg"
+    },
+    {
+      "time": "10:15 AM",
+      "title": "MarketWatch — I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "ts": 1797952500000,
+      "region": "us",
+      "snippet": "“If they can afford a $1,000 dog, they don’t need my help.”",
+      "image": "https://images.mktw.net/im-45176413"
     },
     {
       "time": "10:10 AM",
@@ -657,24 +692,6 @@
       "region": "us",
       "snippet": "“I participate in a 12-step program and enabling is something we don’t do.”",
       "image": "https://images.mktw.net/im-83833120"
-    },
-    {
-      "time": "9:59 AM",
-      "title": "CNBC — Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-      "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-      "ts": 1797951590000,
-      "region": "us",
-      "snippet": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108575893-1797906432646-gettyimages-2309501343-AFP_E2N64BV.jpeg?v=1797943603&w=1920&h=1080"
-    },
-    {
-      "time": "9:58 AM",
-      "title": "CP24 — Nobel winners warn U.K. migrant reform threatens ‘future of science’",
-      "url": "https://www.cp24.com/news/world/2026/12/22/nobel-winners-warn-uk-migrant-reform-threatens-future-of-science/",
-      "ts": 1797951502000,
-      "region": "world",
-      "snippet": "Top scientists including three Nobel Prize winners on Tuesday warned that new U.K. immigration rules imposing stricter criteria for permanent residence “threatens the future of science” in the country.",
-      "image": "https://www.cp24.com/resizer/v2/2UM72ZJ4JCKMRQW2X4KLXLO3SA.jpg?auth=f38f344e88bf5ff2cc9e32c458eb6bf6aef1607d4a9ea78affd03a91c1f99b61&smart=true&width=1400&height=933"
     }
   ]
 }
