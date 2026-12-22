@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 22, 2026, 3:20 AM ET",
+  "generated_at": "Dec 22, 2026, 3:23 AM ET",
   "date_key": "2026-12-22",
-  "updated_ts": 1797927618289,
+  "updated_ts": 1797927827971,
   "articles": [
     {
       "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
@@ -378,6 +378,17 @@
       "ts": 1797927306000
     },
     {
+      "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "snippet": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3275/live/c4a998f0-fdd0-11f1-83aa-1be806eb3ef7.jpg",
+      "time": "Dec 21, 10:36 PM",
+      "coverage": 4,
+      "region": "world",
+      "ts": 1797910565000
+    },
+    {
       "title": "OpenAI to offer select firms, researchers access to its powerful internal AI models",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/world/article-openai-offers-some-firms-access-to-internal-ai-models/",
@@ -421,17 +432,6 @@
       "region": "world",
       "affects": "Canada shares North American defence with the U.S. through NORAD and NATO.",
       "ts": 1797919200000
-    },
-    {
-      "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "snippet": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3275/live/c4a998f0-fdd0-11f1-83aa-1be806eb3ef7.jpg",
-      "time": "Dec 21, 10:36 PM",
-      "coverage": 3,
-      "region": "world",
-      "ts": 1797910565000
     },
     {
       "title": "AstraZeneca lupus drug meets trial goal; cancer drug program scrapped",
@@ -495,8 +495,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
