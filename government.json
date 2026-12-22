@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 22, 2026, 12:02 PM ET",
+  "generated_at": "Dec 22, 2026, 12:36 PM ET",
   "date_key": "2026-12-22",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -148,6 +148,18 @@
       "group": "sector"
     },
     {
+      "title": "Government consults Canadians on Budget 2026 tax measures",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/12/government-consults-canadians-on-budget-2026-tax-measures.html",
+      "image": "",
+      "source": "Finance Canada",
+      "badge": "FIN",
+      "analysis": false,
+      "sector": "Fiscal",
+      "time": "Dec 22",
+      "date": "2026-12-22T17:36:18.024Z",
+      "group": "policy"
+    },
+    {
       "title": "Release of the Bank of Canada’s summary of deliberations",
       "url": "https://www.bankofcanada.ca/2026/12/release-bank-canada-summary-deliberations-2026-12-23/",
       "image": "https://www.bankofcanada.ca/wp-content/uploads/2018/05/4.jpg",
@@ -156,19 +168,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 22",
-      "date": "2026-12-22T17:02:59.127Z",
-      "group": "policy"
-    },
-    {
-      "title": "Government consults Canadians on Budget 2026 tax measures",
-      "url": "https://www.canada.ca/en/department-finance/news/2026/12/government-consults-canadians-on-budget-2026-tax-measures.html",
-      "image": "",
-      "source": "Finance Canada",
-      "badge": "FIN",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Dec 21",
-      "date": "2026-12-21T21:40:32.000Z",
+      "date": "2026-12-22T17:36:17.633Z",
       "group": "policy"
     },
     {
@@ -254,19 +254,14 @@
       "kept": 2
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 1
+    },
+    {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 4
     },
     {
       "source": "Canada Media Fund",
@@ -281,6 +276,11 @@
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
+      "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     }
   ]
