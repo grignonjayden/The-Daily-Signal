@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 22, 2026, 6:13 AM ET",
+  "generated_at": "Dec 22, 2026, 6:16 AM ET",
   "date_key": "2026-12-22",
-  "updated_ts": 1797937998790,
+  "updated_ts": 1797938200136,
   "articles": [
     {
       "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
@@ -262,6 +262,17 @@
       "ts": 1797937203000
     },
     {
+      "title": "Man dies after hit-and-run in Newmarket: York police",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/21/driver-allegedly-flees-the-scene-after-striking-pedestrian-in-newmarket-york-police/",
+      "snippet": "A man has died of his injuries after being struck by a vehicle in Newmarket on Monday evening, York police say. Officers were called to Aspenwood Drive and Yonge Street just before 6 p.m. for reports of a pedestrian…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/21/IMG_1170.jpeg",
+      "time": "Dec 21, 6:45 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797896731000
+    },
+    {
       "title": "Are you stocking up on cash after recent cyberattack warnings?",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/21/cyberattack-warning-cash-withdrawal/",
@@ -271,16 +282,6 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797890573000
-    },
-    {
-      "title": "Sceptres place team captain Renata Fast on long-term injured reserve",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/21/sceptres-place-team-captain-renata-fast-on-long-term-injured-reserve/",
-      "snippet": "The Toronto Sceptres have placed captain Renata Fast on long-term injured reserve, the PWHL club announced Monday. The move is retroactive to Dec. 6, when the veteran defender sustained an upper-body injury in…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/21/renata-fast-768x432-1.jpg",
-      "time": "Dec 21, 10:59 PM",
-      "region": "ca",
-      "ts": 1797911961000
     },
     {
       "title": "‘Vigorous storm' prompts winter weather alert for parts of Saskatchewan",
@@ -490,9 +491,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -580,6 +580,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "6:10 AM",
+      "title": "CP24 — Woman charged $15K after damage to rental van not covered by credit card auto insurance policy",
+      "url": "https://www.cp24.com/local/toronto/2026/12/22/woman-charged-15k-after-damage-to-rental-van-not-covered-by-credit-card-auto-insurance-policy/",
+      "ts": 1797937854000,
+      "region": "ca",
+      "snippet": "A Toronto woman who rented a moving van assuming that her credit card‘s personal auto policy would cover the cost of a $15,000 repair bill is now footing the bill following an accident when she rented a cargo van.",
+      "image": "https://www.cp24.com/resizer/v2/E7H3UJMEYJGFJAJQJJ7V67ZIHA.jpg?auth=8cf58434d4de502b651378eb49de7683dc211beb86dfd2bcf16b50cc9c076e8a&smart=true&width=1920&height=1080"
+    },
     {
       "time": "6:05 AM",
       "title": "CP24 — Inflation, AI and debt will test central bankers’ mettle in 2027",
@@ -679,16 +688,6 @@
       "region": "ca",
       "snippet": "The new category designed to recruit skilled foreign personnel under Express Entry was launched in February",
       "image": "https://www.theglobeandmail.com/resizer/v2/IXVONHNS45E6RAHAACMLMBTETM.JPG?auth=4aa39d886a5aa0477e97d5562e14e0a089850cfba7cb5c2e0bb4b973d6763f05&smart=true&width=5000&height=3332"
-    },
-    {
-      "time": "6:00 AM",
-      "title": "WSJ Markets — Dollar Looks Overvalued Against Euro and Sterling",
-      "url": "https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea?mod=rss_markets_main",
-      "ts": 1797937200000,
-      "region": "us",
-      "snippet": "The dollar traded lower and appeared overvalued against the euro and sterling due to market expectations of sharp interest rate rises by the U.S. Federal Reserve, MUFG said.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
