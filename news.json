@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 22, 2026, 6:41 PM ET",
+  "generated_at": "Dec 22, 2026, 6:44 PM ET",
   "date_key": "2026-12-22",
-  "updated_ts": 1797982881460,
+  "updated_ts": 1797983079955,
   "articles": [
     {
       "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -603,6 +603,24 @@
       "image": "https://www.cp24.com/resizer/v2/VUXBS7NDIAF2AA7KM3JXVAV4BI.jpg?auth=54e3b620016ac073e9d6bced0535d28b3dcce045d0e8bb8fbb79e3f59bb7288b&smart=true&width=1400&height=933"
     },
     {
+      "time": "6:41 PM",
+      "title": "BBC — Trump confirms deal to sell historic building near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797982887000,
+      "region": "us",
+      "snippet": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
+    },
+    {
+      "time": "6:39 PM",
+      "title": "CP24 — Pulitzer-winning novelist William Kennedy, master of Albany tales, dies at 98",
+      "url": "https://www.cp24.com/news/world/2026/12/22/pulitzer-winning-novelist-william-kennedy-master-of-albany-tales-dies-at-98/",
+      "ts": 1797982786000,
+      "region": "ca",
+      "snippet": "William Kennedy, the Pulitzer Prize-winning author who spun tales about fixers, swells and drifters from Albany’s wide-open past in such novels as “Ironweed,” “Roscoe” and “Legs,” died Tuesday. He was 98.",
+      "image": "https://www.cp24.com/resizer/v2/PBEG5T4Q6FAPFDBGMZO4XHWDXY.jpg?auth=fedac351cc50955dfe7aa5d0bef357c1e4ced1738e10446e8ddd7b5f5e4f6144&smart=true&width=3216&height=2336"
+    },
+    {
       "time": "6:39 PM",
       "title": "CNBC — Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
       "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
@@ -619,6 +637,16 @@
       "region": "ca",
       "snippet": "Transportation officials prepared the nation’s airports and highways for severe weather Tuesday as storms threatened to disrupt holiday travel, and people around Seattle endured extended power outages that could make…",
       "image": "https://www.cp24.com/resizer/v2/4LYIKWUNMH3KXN7W7AP4QOJAMU.jpg?auth=c9faba0114ac9e7356e1f4d4b592f846b0cecd7cd2da5c124751e3a48c0a6365&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "6:36 PM",
+      "title": "Bloomberg — Grab to Hike Singapore Customer Fees to Fund Worker Pensions",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/grab-to-hike-singapore-customer-fees-to-fund-worker-pensions",
+      "ts": 1797982578000,
+      "region": "us",
+      "snippet": "Grab Holdings Ltd. will raise platform fees for users in Singapore from Jan. 1, citing higher mandatory pension contributions for gig workers.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "6:35 PM",
@@ -664,32 +692,6 @@
       "region": "ca",
       "snippet": "Environment Canada has issued a special weather statement for the entire region, with up to 30 millimetres of rain and gusty winds expected over the next two days.",
       "image": "https://www.cp24.com/resizer/v2/PW75HNCX3VB6DJYLT5YG7NXP4M.png?auth=1f6b96a97bd8df931a422747535ab2c39e80fbe9d58e6d07a3483045dcb384ad&smart=true&width=1990&height=1120"
-    },
-    {
-      "time": "6:24 PM",
-      "title": "CNBC — This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-      "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-      "ts": 1797981872000,
-      "region": "us",
-      "snippet": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561747-1796152380599-108561747-1796152324907-gettyimages-2307232391-AFP_D97T7NU.jpg?v=1797980425&w=1920&h=1080"
-    },
-    {
-      "time": "6:24 PM",
-      "title": "Investing.com — SpaceX’s Starship lands in Texas, completing first full recovery of an orbital rocket",
-      "url": "https://www.investing.com/news/stock-market-news/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery-5099828",
-      "ts": 1797981865000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBL0OY_L.jpg"
-    },
-    {
-      "time": "6:23 PM",
-      "title": "Global News — Calgary breaks daily December snowfall record as winter storm blows through",
-      "url": "https://globalnews.ca/news/12203538/calgary-daily-snowfall-record-broken/",
-      "ts": 1797981825000,
-      "region": "ca",
-      "snippet": "Average snowfall for Calgary dating back to 1991 is about 16 centimetres, while March usually sees an highest average of about 24 cm.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/snowfall-calgary.jpg?quality=65&#038;strip=all"
     }
   ]
 }
