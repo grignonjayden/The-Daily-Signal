@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 22, 2026, 5:35 PM ET",
+  "generated_at": "Dec 22, 2026, 6:09 PM ET",
   "date_key": "2026-12-22",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Defence agency's new powers are a 'massive deal,' says procurement chief Stephen Fuhr",
+      "url": "https://www.cp24.com/politics/2026/12/22/defence-agencys-new-powers-are-a-massive-deal-says-procurement-chief-stephen-fuhr/",
+      "image": "https://www.cp24.com/resizer/v2/5ORIUI3NGTKTYNVY5SEUP32SBE.jpg?auth=83ba0fee00c9521e32a90b507360769d81c2e6cc4d79a33902b8193162109ef2&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Defence",
+      "time": "Dec 22",
+      "date": "2026-12-22T22:38:06.000Z",
+      "group": "sector"
+    },
     {
       "title": "Feds insist new Canada-India immigration pact fast-tracks applications. Opposition MPs want the details",
       "url": "https://www.cbc.ca/news/politics/modi-carney-9.7470827?cmp=rss",
@@ -25,18 +37,6 @@
       "sector": "General",
       "time": "Dec 22",
       "date": "2026-12-22T05:21:16.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Cuban Canadians urge Ottawa to do more to tackle suffering in Caribbean nation",
-      "url": "https://www.cp24.com/news/world/2026/12/21/cuban-canadians-urge-ottawa-to-do-more-to-tackle-suffering-in-caribbean-nation/",
-      "image": "https://www.cp24.com/resizer/v2/ROF37OGYAQPN2CLS6752F7SB6E.jpg?auth=8fdb446e15ee75276f208b0ec6d90c186e04eb14277af4814867846a404c68c0&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 21",
-      "date": "2026-12-22T03:25:12.000Z",
       "group": "sector"
     },
     {
@@ -156,7 +156,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 22",
-      "date": "2026-12-22T22:35:33.513Z",
+      "date": "2026-12-22T23:09:51.941Z",
       "group": "policy"
     },
     {
@@ -261,6 +261,11 @@
       "kept": 3
     },
     {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 4
+    },
+    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 2
@@ -269,11 +274,6 @@
       "source": "CP24",
       "fetched": 200,
       "kept": 3
-    },
-    {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 4
     },
     {
       "source": "CDEV",
