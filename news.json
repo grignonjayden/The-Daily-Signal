@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 21, 2026, 11:01 PM ET",
+  "generated_at": "Dec 21, 2026, 11:04 PM ET",
   "date_key": "2026-12-21",
-  "updated_ts": 1797912079298,
+  "updated_ts": 1797912278984,
   "articles": [
     {
       "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
@@ -263,15 +263,15 @@
       "ts": 1797872734000
     },
     {
-      "title": "Airport workers protest privatization at four major Canadian airports",
+      "title": "Weather could bring travel troubles heading into Christmas for the GTA",
       "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/21/airports-privatization-workers-protest-canada/",
-      "snippet": "Protests took place at some of Canada’s busiest airports on Monday in opposition to a federal plan that could see private investors take over operations.",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/e294538ca3cbb258b740e5a41b1b0eac851464fc9f88792574b38e4ba9bdcf31.jpg",
-      "time": "Dec 21, 11:52 AM",
-      "coverage": 4,
+      "url": "https://toronto.citynews.ca/2026/12/21/weather-travel-troubles-christmas-gta/",
+      "snippet": "Those travelling leading up to and on Christmas Day could have some weather trouble in the GTA with record high temperatures and rain dropping quickly Christmas Eve night. “The [next] three days, with rain, falling…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/21/7-Day-Forecast-1-1024x576.png",
+      "time": "Dec 21, 6:24 PM",
+      "coverage": 2,
       "region": "ca",
-      "ts": 1797871928000
+      "ts": 1797895457000
     },
     {
       "title": "Indie bookstore owners film customers and themselves to grow devoted customer base",
@@ -493,9 +493,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -583,6 +582,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "11:12 PM",
+      "title": "CP24 — B.C. parents guilty of manslaughter in malnutrition death of girl",
+      "url": "https://www.cp24.com/news/canada/2026/12/21/bc-parents-guilty-of-manslaughter-in-malnutrition-death-of-girl/",
+      "ts": 1797912730000,
+      "region": "ca",
+      "snippet": "The parents of a six-year-old British Columbia girl who a police witness said did “not look human” before she died of malnourishment in 2021 have been convicted of manslaughter.",
+      "image": "https://www.cp24.com/resizer/v2/ZWMLZSLTWJYJLNWB6UC4O3G6OA.jpg?auth=cc627d48599481efa3ab5d4024e1d5e6c2ff0f8186ad4577daea53c9e7144a57&smart=true&width=1400&height=917"
+    },
     {
       "time": "10:59 PM",
       "title": "CityNews — Sceptres place team captain Renata Fast on long-term injured reserve",
@@ -678,15 +686,6 @@
       "ts": 1797909503000,
       "region": "us",
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBK1B3_L.jpg"
-    },
-    {
-      "time": "10:01 PM",
-      "title": "CP24 — Iran’s Revolutionary Guards says they struck U.S. Patriot system at Kuwait airbase",
-      "url": "https://www.cp24.com/news/world/2026/12/22/irans-revolutionary-guards-says-they-struck-us-patriot-system-at-kuwait-airbase/",
-      "ts": 1797908473000,
-      "region": "us",
-      "snippet": "Iran’s Islamic Revolutionary Guard Corps said on Tuesday it targeted a U.S. Patriot missile defense system at a military base in Kuwait, while Kuwait’s army said it was responding to hostile drone and missile threats.",
-      "image": "https://www.cp24.com/resizer/v2/PWWS3EBIMPHNFJJKXA7MXCZ6VA.jpg?auth=21666b4ce724cb47b4737ffa728dec449b96ed374df0c0f9e6552fe9bcab371d&smart=true&width=2000&height=1334"
     }
   ]
 }
