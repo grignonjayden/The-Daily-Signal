@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 23, 2026, 7:20 AM ET",
+  "generated_at": "Dec 23, 2026, 7:54 AM ET",
   "date_key": "2026-12-23",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -88,18 +88,6 @@
       "group": "sector"
     },
     {
-      "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings",
-      "url": "https://www.cp24.com/news/canada/2026/12/20/some-canadians-stocking-up-on-cash-others-shrug-at-cyberattack-warnings/",
-      "image": "https://www.cp24.com/resizer/v2/7PL4JHSSRVAALJIGUNG6HROWHU.jpg?auth=b57cc52e1a1fbe019f54e9bdc41260765170ef3f57c395eb4cf9ace49c52d29e&smart=true&width=6729&height=3785",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 21",
-      "date": "2026-12-21T05:02:36.000Z",
-      "group": "sector"
-    },
-    {
       "title": "CMF adds Accelerate Plus track to Business Development Program",
       "url": "https://cmf-fmc.ca/news/cmf-adds-accelerate-plus-track-to-business-development-program/",
       "image": "https://cmf-fmc.ca/wp-content/uploads/2023/10/6230-CMF-Toolkit-Website-Modules-1920x1080_Megaphone-700x394.jpg",
@@ -156,7 +144,7 @@
       "analysis": false,
       "sector": "Monetary",
       "time": "Dec 23",
-      "date": "2026-12-23T12:20:20.230Z",
+      "date": "2026-12-23T12:54:10.557Z",
       "group": "policy"
     },
     {
@@ -256,19 +244,14 @@
   ],
   "feed_status": [
     {
-      "source": "Bank of Canada",
-      "fetched": 20,
-      "kept": 3
-    },
-    {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 4
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 2
+    },
+    {
+      "source": "Bank of Canada",
+      "fetched": 20,
+      "kept": 3
     },
     {
       "source": "CDEV",
@@ -278,6 +261,11 @@
     {
       "source": "CP24",
       "fetched": 200,
+      "kept": 3
+    },
+    {
+      "source": "Finance Canada",
+      "fetched": 20,
       "kept": 4
     },
     {
