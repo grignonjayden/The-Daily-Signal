@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 6:29 AM ET",
+  "generated_at": "Dec 23, 2026, 6:32 AM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798025364963,
+  "updated_ts": 1798025576634,
   "articles": [
     {
       "title": "Winter storms across Canada threaten holiday travel ahead of Christmas",
@@ -186,15 +186,16 @@
       "ts": 1797982974000
     },
     {
-      "title": "Toronto, southern Ontario under special weather statement with rain leading up to Christmas",
+      "title": "ChatGPT-maker OpenAI plans to open a new office in Toronto",
       "source": "CP24",
-      "url": "https://www.cp24.com/local/toronto/2026/12/22/toronto-southern-ontario-under-special-weather-statement-with-rain-leading-up-to-christmas/",
-      "snippet": "Environment Canada has issued a special weather statement for the entire region, with up to 30 millimetres of rain and gusty winds expected over the next two days.",
-      "image": "https://www.cp24.com/resizer/v2/PW75HNCX3VB6DJYLT5YG7NXP4M.png?auth=1f6b96a97bd8df931a422747535ab2c39e80fbe9d58e6d07a3483045dcb384ad&smart=true&width=1990&height=1120",
-      "time": "Dec 22, 11:22 PM",
-      "coverage": 4,
+      "url": "https://www.cp24.com/news/canada/2026/12/22/chatgpt-maker-openai-plans-to-open-a-new-office-in-toronto/",
+      "snippet": "Artificial intelligence company OpenAI says it’s opening a new office in downtown Toronto.",
+      "image": "https://www.cp24.com/resizer/v2/OP2RWCBLSTXA3R6L3PIBIQ62Z4.jpg?auth=6dedaeec3e9a9c14f4b087269c43d1ecea985afd837cf80502d72a9dc33b4362&smart=true&width=1400&height=933",
+      "time": "Dec 22, 1:55 PM",
+      "coverage": 5,
       "region": "ca",
-      "ts": 1797999724000
+      "canus": true,
+      "ts": 1797965715000
     },
     {
       "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
@@ -217,18 +218,6 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1797952516000
-    },
-    {
-      "title": "OpenAI setting up office in Toronto, planning hiring push",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/technology/article-openai-chatgpt-toronto-office-hiring-expansion/",
-      "snippet": "The ChatGPT maker has secured space for about 100 people in the city as it expands its Canadian presence",
-      "image": "https://www.theglobeandmail.com/resizer/v2/JBY7KKREHFAQZLHF3YYJEATVRI.jpg?auth=53c63e24dcd241c0494abb8040434ed82ee54e1ee570548dbcbb4053d334a6de&smart=true&width=5152&height=3435",
-      "time": "Dec 22, 5:00 AM",
-      "coverage": 5,
-      "region": "ca",
-      "canus": true,
-      "ts": 1797933600000
     },
     {
       "title": "Toronto police investigating after man walks into hospital with gunshot wound",
@@ -274,6 +263,17 @@
       "region": "ca",
       "canus": true,
       "ts": 1797988848000
+    },
+    {
+      "title": "Edmonton Oilers captain Connor McDavid expecting first child",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/sports/hockey/article-edmonton-oilers-captain-connor-mcdavid-expecting-first-child/",
+      "snippet": "NHL star and his wife Lauren Kyle McDavid announced the pregnancy on Tuesday",
+      "image": "https://www.theglobeandmail.com/resizer/v2/C4YGMBTT3JGFFOW3XSAV23IGUY.JPG?auth=974ae0d1010d1230b856b5679987d3b2084e968e9fefcaab3922115b20ae2a78&smart=true&width=2557&height=1705",
+      "time": "Dec 22, 7:19 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797985179000
     },
     {
       "title": "Ransomware attack forces City of Sault Ste. Marie to take online property tax service offline",
@@ -424,7 +424,7 @@
       "ts": 1798023555000
     },
     {
-      "title": "Stock Market Today: Stock Futures Muted After Trump Casts Uncertainty Over Fate of Chip Bill",
+      "title": "Stock Market Today: Stock Futures Muted After Trump Casts Uncertainty Over Chip Bill",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
       "snippet": "Oil drops after president says no immediate Iran strikes planned; investors await Fed's preferred inflation gauge",
@@ -591,6 +591,24 @@
   ],
   "ticker": [
     {
+      "time": "6:31 AM",
+      "title": "WSJ Markets — Great Investing Expectations Are Boosting America’s Economy",
+      "url": "https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c?mod=rss_markets_main",
+      "ts": 1798025460000,
+      "region": "us",
+      "snippet": "Plus, chip export curbs spooked investors",
+      "image": "https://images.wsj.net/im-95360526"
+    },
+    {
+      "time": "6:27 AM",
+      "title": "WSJ Markets — Financial Services Roundup: Market Talk",
+      "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-106d8a40?mod=rss_markets_main",
+      "ts": 1798025220000,
+      "region": "us",
+      "snippet": "Find insight on Bank of Thailand, Commerzbank and more in the latest Market Talks covering Financial Services.",
+      "image": "https://images.wsj.net/im-49803959"
+    },
+    {
       "time": "6:20 AM",
       "title": "CP24 — A courier posing as someone from her bank took her cut-up credit card. Then it was used to buy a Louis Vuitton bag.",
       "url": "https://www.cp24.com/local/toronto/2026/12/23/a-courier-posing-as-someone-from-her-bank-took-her-cut-up-credit-card-then-it-was-used-to-buy-a-louis-vuitton-bag/",
@@ -675,23 +693,6 @@
       "region": "ca",
       "snippet": "From choking challenges to dangerous stunts, researchers warn that viral social media trends are putting children and teens at risk of serious injury or death.",
       "image": "https://globalnews.ca/wp-content/uploads/2026/07/28fa6219241f0094812bfdc6099df40cfa8983411dc82072973557c8333392a2_856b75.jpg?quality=65&#038;strip=all"
-    },
-    {
-      "time": "6:00 AM",
-      "title": "Investing.com — New US chip bill threatens to widen tech war pain to suppliers, allies",
-      "url": "https://www.investing.com/news/stock-market-news/analysisnew-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies-5101451",
-      "ts": 1798023624000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBL1RV_L.jpg"
-    },
-    {
-      "time": "6:00 AM",
-      "title": "Globe and Mail — Telus CEO promotes plan to get company back on its ‘front feet’ without Quebecor",
-      "url": "https://www.theglobeandmail.com/business/article-telus-ceo-victor-dodig-program-signal-quebecor/",
-      "ts": 1798023600000,
-      "region": "ca",
-      "snippet": "Blueprint known internally as Program Signal involves major asset sales, cost cuts and moratorium on acquisitions",
-      "image": "https://www.theglobeandmail.com/resizer/v2/3B22WG6YGJFSXAGUZBQXWRARNI.JPG?auth=49c108f413e2775da707d1c3a44b10c3584ba8303d6c3405cd968e593dbad678&smart=true&width=6500&height=4333"
     }
   ]
 }
