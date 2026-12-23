@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 9:39 AM ET",
+  "generated_at": "Dec 23, 2026, 9:42 AM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798036766957,
+  "updated_ts": 1798036967976,
   "articles": [
     {
       "title": "Winter storms across Canada threaten holiday travel ahead of Christmas",
@@ -15,6 +15,19 @@
       "ts": 1798028568000
     },
     {
+      "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
+      "snippet": "US equity futures edge higher as investors await PCE data that could shape the Fed’s decision on whether to raise interest rates next month. Oil falls as President Trump says he has no immediate plan to strike Iran…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 23, 8:53 AM",
+      "coverage": 6,
+      "region": "us",
+      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
+      "ts": 1798034020000
+    },
+    {
       "title": "Real GDP up 0.2% in October as resource extraction surges: StatCan",
       "source": "CP24",
       "url": "https://www.cp24.com/news/money/2026/12/23/real-gdp-up-02-in-october-as-resource-extraction-surges-statcan/",
@@ -26,28 +39,15 @@
       "ts": 1798035596000
     },
     {
-      "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
-      "snippet": "US equity futures edge higher as investors await PCE data that could shape the Fed’s decision on whether to raise interest rates next month. Oil falls as President Trump says he has no immediate plan to strike Iran…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 23, 8:53 AM",
-      "coverage": 5,
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1798034020000
-    },
-    {
-      "title": "Brookfield Infrastructure sells rail network Arc to the state of Western Australia",
+      "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say: Reuters exclusive",
       "source": "CP24",
-      "url": "https://www.cp24.com/news/money/2026/12/23/brookfield-infrastructure-sells-rail-network-arc-to-the-state-of-western-australia/",
-      "snippet": "Brookfield Infrastructure Partners says it has agreed to sell its Australian rail business Arc Infrastructure to the state of Western Australia for $3.1 billion Australian ($2.9 billion).",
-      "image": "https://www.cp24.com/resizer/v2/SUY6M2YIGGE7OXZHUU3BLQ5J3U.jpg?auth=19233f12e0e2a432440ef9671ad65ce9716c4a9583319454e4c8aa5e0f9d867b&smart=true&width=1400&height=933",
-      "time": "Dec 23, 9:31 AM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1798036269000
+      "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+      "snippet": "China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for sweeping U.S. legislation aimed at its access to advanced artificial intelligence chips and…",
+      "image": "https://www.cp24.com/resizer/v2/JJPZJENJERKTUNNY4QNDAA33S4.jpg?auth=cc1a6e01c6c8835952de7912786dd9262f4cc647c2154ccc27372a61c5d4e123&smart=true&width=1400&height=933",
+      "time": "Dec 23, 9:49 AM",
+      "coverage": 4,
+      "region": "us",
+      "ts": 1798037391000
     },
     {
       "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
@@ -72,6 +72,29 @@
       "ts": 1798029394000
     },
     {
+      "title": "Brookfield to sell Arc Infrastructure to Western Australia for US$2-billion",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-brookfield-to-sell-arc-infrastructure-to-western-australia-for-us2/",
+      "snippet": "Asset manager acquired full ownership of Arc, which operates a freight rail network, in 2010",
+      "image": "https://www.theglobeandmail.com/resizer/v2/XGWYH2HVP5B7TD5TDHWPUTZMWY.JPG?auth=a95b1c9926d86b2482f5e3fb8dc1f12fb5dfc35695fe503e35b273844f5dd89a&smart=true&width=8640&height=5760",
+      "time": "Dec 23, 6:47 AM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1798026445000
+    },
+    {
+      "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/22/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/",
+      "snippet": "SpaceX’s Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/6ZJZCSMPICNNT2VSXWBZ6GRWQY.jpg?auth=b44972c4e08e09d135bee3f8cc6fd8365e2042e365daa2fc979868c4ef282d1b&smart=true&width=1400&height=933",
+      "time": "Dec 22, 10:48 PM",
+      "coverage": 3,
+      "region": "us",
+      "affects": "Canada is a top supplier of this to the U.S.",
+      "ts": 1797997705000
+    },
+    {
       "title": "Wall Street Banks Are Cashing In on the Wild Swings in Asian Markets",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main",
@@ -84,17 +107,6 @@
       "ts": 1798033800000
     },
     {
-      "title": "Driver in Whitchurch-Stouffville deadly crash gets additional sentence for collision involving Doug Ford",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/22/driver-in-whitchurch-stouffville-deadly-crash-gets-additional-sentence-for-collision-involving-doug-ford/",
-      "snippet": "A driver serving a prison sentence for a crash that killed a father of three has been handed an additional six months in custody for hitting a vehicle carrying Premier Doug Ford nearly two years ago. Barry Fox, the…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/11/58b0dee103cc7dda5c78566f89c8eaa014145256215ac7e06c07202c6a51430d.jpg",
-      "time": "Dec 22, 7:18 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797985102000
-    },
-    {
       "title": "Quebec premier wants to replace ‘Je me souviens’ licence plate motto",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/montreal/politics/article/quebec-premier-wants-to-replace-je-me-souviens-licence-plate-motto/",
@@ -104,6 +116,17 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1797952516000
+    },
+    {
+      "title": "Retail traders flock to Xerox, Kodak as cyberattack fears revive analog bets",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog/",
+      "snippet": "Xerox shares have more than doubled in four sessions; Kodak has gained about 43% in two weeks after announcing return to microfilm production",
+      "image": "https://www.theglobeandmail.com/resizer/v2/4CKPTWRNFFDEJNMLZFPYZXTGYA.jpg?auth=1b8123cfb5ad2a96359ac754d80b97352fee6abae806d142ff3e7452b42551f3&smart=true&width=4322&height=2997",
+      "time": "Dec 23, 9:34 AM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1798036471000
     },
     {
       "title": "At a hinge moment for Canada's economy, Ottawa's budget watchdog follows the money",
@@ -137,29 +160,6 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797994463000
-    },
-    {
-      "title": "What we know about the planned sale of Red Cross HQ to Trump foundation",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss",
-      "snippet": "The Trump administration's plan to sell off a building used by a humanitarian organisation has sparked controversy in Washington.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2be0/live/dffe34e0-fec4-11f1-83aa-1be806eb3ef7.jpg",
-      "time": "Dec 23, 6:36 AM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1798025805000
-    },
-    {
-      "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/22/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/",
-      "snippet": "SpaceX’s Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/6ZJZCSMPICNNT2VSXWBZ6GRWQY.jpg?auth=b44972c4e08e09d135bee3f8cc6fd8365e2042e365daa2fc979868c4ef282d1b&smart=true&width=1400&height=933",
-      "time": "Dec 22, 10:48 PM",
-      "coverage": 2,
-      "region": "us",
-      "affects": "Canada is a top supplier of this to the U.S.",
-      "ts": 1797997705000
     }
   ],
   "articles_ca": [
@@ -219,17 +219,6 @@
       "ts": 1797991331000
     },
     {
-      "title": "Driver in Whitchurch-Stouffville deadly crash gets additional sentence for collision involving Doug Ford",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/22/driver-in-whitchurch-stouffville-deadly-crash-gets-additional-sentence-for-collision-involving-doug-ford/",
-      "snippet": "A driver serving a prison sentence for a crash that killed a father of three has been handed an additional six months in custody for hitting a vehicle carrying Premier Doug Ford nearly two years ago. Barry Fox, the…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/11/58b0dee103cc7dda5c78566f89c8eaa014145256215ac7e06c07202c6a51430d.jpg",
-      "time": "Dec 22, 7:18 PM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1797985102000
-    },
-    {
       "title": "Quebec premier wants to replace ‘Je me souviens’ licence plate motto",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/montreal/politics/article/quebec-premier-wants-to-replace-je-me-souviens-licence-plate-motto/",
@@ -241,6 +230,17 @@
       "ts": 1797952516000
     },
     {
+      "title": "Retail traders flock to Xerox, Kodak as cyberattack fears revive analog bets",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog/",
+      "snippet": "Xerox shares have more than doubled in four sessions; Kodak has gained about 43% in two weeks after announcing return to microfilm production",
+      "image": "https://www.theglobeandmail.com/resizer/v2/4CKPTWRNFFDEJNMLZFPYZXTGYA.jpg?auth=1b8123cfb5ad2a96359ac754d80b97352fee6abae806d142ff3e7452b42551f3&smart=true&width=4322&height=2997",
+      "time": "Dec 23, 9:34 AM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1798036471000
+    },
+    {
       "title": "At a hinge moment for Canada's economy, Ottawa's budget watchdog follows the money",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/canada/article/at-a-hinge-moment-for-canadas-economy-ottawas-budget-watchdog-follows-the-money/",
@@ -250,6 +250,28 @@
       "coverage": 2,
       "region": "ca",
       "ts": 1798035501000
+    },
+    {
+      "title": "Canadian Blood Services cybersecurity breach forces shutdown of online system",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-canadian-blood-services-cybersecurity-breach/",
+      "snippet": "Organization is urging donors to keep their appointments as clinics remain open",
+      "image": "https://www.theglobeandmail.com/resizer/v2/A2TR547RZVGTHJKH5KH4C7DLII.jpg?auth=3badedb984bee4ad4592a39ef38e1b297078bce6139df5e0f380ad06efe39de9&smart=true&width=1200&height=800",
+      "time": "Dec 22, 2:46 PM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1797968789000
+    },
+    {
+      "title": "Toronto police investigating after man walks into hospital with gunshot wound",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/22/toronto-police-investigating-after-man-walks-into-hospital-with-gunshot-wound-2/",
+      "snippet": "Toronto police are investigating after a man walked into a hospital with a gunshot wound Tuesday night. Officers are still working to determine where the shooting took place. The extent of his injuries are non-life…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/02/28/toronto-police-badge.jpg",
+      "time": "Dec 22, 9:54 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1797994463000
     },
     {
       "title": "U.S.-based Lummi Nation files legal challenge to B.C. port expansion project",
@@ -264,36 +286,26 @@
       "ts": 1797988848000
     },
     {
-      "title": "Edmonton Oilers captain Connor McDavid expecting first child",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/sports/hockey/article-edmonton-oilers-captain-connor-mcdavid-expecting-first-child/",
-      "snippet": "NHL star and his wife Lauren Kyle McDavid announced the pregnancy on Tuesday",
-      "image": "https://www.theglobeandmail.com/resizer/v2/C4YGMBTT3JGFFOW3XSAV23IGUY.JPG?auth=974ae0d1010d1230b856b5679987d3b2084e968e9fefcaab3922115b20ae2a78&smart=true&width=2557&height=1705",
-      "time": "Dec 22, 7:19 PM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1797985179000
-    },
-    {
-      "title": "Alberta government portals, digital systems go offline in wake of cyberattack",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/canada/alberta/article-alberta-cyberattack-government-portals-digital-systems/",
-      "snippet": "Court of King’s Bench postponed hearings due to ‘unplanned maintenance’ to certain systems",
-      "image": "https://www.theglobeandmail.com/resizer/v2/FIP7M2DCQRE6BB533TWOTUYSKA.JPG?auth=7819efcc419d7b7c009c109dabc99a0e479197ae9f059c27d5c68de708f0278d&smart=true&width=6960&height=4640",
-      "time": "Dec 22, 7:15 PM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1797984941000
-    },
-    {
-      "title": "Should you bet against the biggest companies?: Jon Erlichman",
+      "title": "Ransomware attack forces City of Sault Ste. Marie to take online property tax service offline",
       "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/ticker-take/2026/12/23/should-you-bet-against-the-biggest-companies-jon-erlichman/",
-      "snippet": "Some of the biggest companies in the market have lost momentum this year. But in a world dominated by passive investing, a key question heading into 2027 is whether it makes sense to bet against them.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/ZKFAU2LKQ5CCLDF2SLBRFGIGNE.jpg?auth=3e5aace0cf45b14dd9072e4b6fb1bcc0b64acffa1a6c885a9e74533a12bfa647&smart=true&width=8256&height=5504",
-      "time": "Dec 23, 6:00 AM",
+      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/23/ransomware-attack-forces-city-of-sault-ste-marie-to-take-online-property-tax-service-offline/",
+      "snippet": "The City of Sault Ste. Marie has taken its Virtual City Hall property tax service offline after a cybersecurity incident exposed some users' personal information and left a ransomware message on a server.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/KLRXPWWW5VAHBH6WFABNUAXQN4.jpg?auth=f775e10a41caed41a5eedb6e43fe34e64116cc6d2f9e42336b473a62e0c333fb&smart=true&width=1920&height=1080",
+      "time": "Dec 23, 12:04 AM",
+      "coverage": 2,
       "region": "ca",
-      "ts": 1798023600000
+      "ts": 1798002285000
+    },
+    {
+      "title": "B.C. says massive KSM mine is substantially started, after court-ordered reassessment",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-says-massive-ksm-mine-is-substantially-started-after-court-ordered-reassessment/article_019305bf-d94c-584f-bb6b-b2b9c74a0a9c.html",
+      "snippet": "VICTORIA - British Columbia's Environmental Assessment Office has determined a huge copper and gold mine in the province's northwest has been substantially started, a designation meaning an environmental assessment…",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/0c/90c93a6d-6dcd-5104-b0fa-4d36dbf4ae36/6b2b12850ee06.image.jpg?resize=300%2C200",
+      "time": "Dec 22, 7:12 PM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1797984775000
     },
     {
       "title": "'Going to miss it': Last call at 24-hour B.C. eatery closing for first and final time",
@@ -304,17 +316,6 @@
       "time": "Dec 23, 4:00 AM",
       "region": "ca",
       "ts": 1798016414000
-    },
-    {
-      "title": "Manitoba inmate dead after altercation with another inmate, being reviewed",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/manitoba/manitoba-inmate-dead-after-altercation-with-another-inmate-being-reviewed/article_4ea51145-1e5b-5d40-8eb9-f5700b34536e.html",
-      "snippet": "WINNIPEG - Officials say a 25-year-old man serving a life sentence in Manitoba is dead after suffering injuries during an altercation with another inmate.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/8c/28c02c4d-61be-5337-be1c-e549c2872e1b/6b2b0ca9f0b79.image.jpg?resize=300%2C185",
-      "time": "Dec 22, 6:46 PM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1797983196000
     }
   ],
   "articles_us": [
@@ -326,10 +327,21 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 23, 8:53 AM",
-      "coverage": 5,
+      "coverage": 6,
       "region": "us",
       "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
       "ts": 1798034020000
+    },
+    {
+      "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say: Reuters exclusive",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+      "snippet": "China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for sweeping U.S. legislation aimed at its access to advanced artificial intelligence chips and…",
+      "image": "https://www.cp24.com/resizer/v2/JJPZJENJERKTUNNY4QNDAA33S4.jpg?auth=cc1a6e01c6c8835952de7912786dd9262f4cc647c2154ccc27372a61c5d4e123&smart=true&width=1400&height=933",
+      "time": "Dec 23, 9:49 AM",
+      "coverage": 4,
+      "region": "us",
+      "ts": 1798037391000
     },
     {
       "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
@@ -343,15 +355,16 @@
       "ts": 1798029395000
     },
     {
-      "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say: Reuters exclusive",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
-      "snippet": "China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for sweeping U.S. legislation aimed at its access to advanced artificial intelligence chips and…",
-      "image": "https://www.cp24.com/resizer/v2/JJPZJENJERKTUNNY4QNDAA33S4.jpg?auth=cc1a6e01c6c8835952de7912786dd9262f4cc647c2154ccc27372a61c5d4e123&smart=true&width=1400&height=933",
-      "time": "Dec 23, 5:49 AM",
-      "coverage": 4,
+      "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/22/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/",
+      "snippet": "SpaceX’s Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/6ZJZCSMPICNNT2VSXWBZ6GRWQY.jpg?auth=b44972c4e08e09d135bee3f8cc6fd8365e2042e365daa2fc979868c4ef282d1b&smart=true&width=1400&height=933",
+      "time": "Dec 22, 10:48 PM",
+      "coverage": 3,
       "region": "us",
-      "ts": 1798022991000
+      "affects": "Canada is a top supplier of this to the U.S.",
+      "ts": 1797997705000
     },
     {
       "title": "Wall Street Banks Are Cashing In on the Wild Swings in Asian Markets",
@@ -386,18 +399,6 @@
       "coverage": 3,
       "region": "us",
       "ts": 1798025805000
-    },
-    {
-      "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/22/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/",
-      "snippet": "SpaceX’s Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/6ZJZCSMPICNNT2VSXWBZ6GRWQY.jpg?auth=b44972c4e08e09d135bee3f8cc6fd8365e2042e365daa2fc979868c4ef282d1b&smart=true&width=1400&height=933",
-      "time": "Dec 22, 10:48 PM",
-      "coverage": 2,
-      "region": "us",
-      "affects": "Canada is a top supplier of this to the U.S.",
-      "ts": 1797997705000
     },
     {
       "title": "Trump confirms deal to sell historic property near White House to his library foundation",
@@ -449,15 +450,15 @@
       "ts": 1798032148000
     },
     {
-      "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+      "title": "Our top 10 things to watch in the stock market Wednesday",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-      "snippet": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108576780-1798032383102-gettyimages-2311280008-7k1a5904_s6kfhfcs.jpeg?v=1798032403&w=1920&h=1080",
-      "time": "Dec 23, 8:27 AM",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+      "snippet": "The November PCE came in hotter than expected.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108571371-1797373572660-gettyimages-2309441048-US_RETAIL_SALES.jpeg?v=1797373729&w=1920&h=1080",
+      "time": "Dec 23, 9:05 AM",
       "coverage": 2,
       "region": "us",
-      "ts": 1798032430000
+      "ts": 1798034759000
     },
     {
       "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
@@ -471,15 +472,15 @@
       "ts": 1798028077000
     },
     {
-      "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+      "title": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-      "snippet": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end 2026 with the highest inflation rate in four…",
-      "image": "https://images.mktw.net/im-85814560",
-      "time": "Dec 23, 9:25 AM",
+      "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+      "snippet": "Moderna’s shares soared this year as the biotech company’s personalized cancer vaccine moves closer to reality.",
+      "image": "https://images.mktw.net/im-50342742",
+      "time": "Dec 23, 9:37 AM",
       "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1798035900000
+      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798036620000
     }
   ],
   "outlets": [
@@ -502,7 +503,6 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
@@ -591,6 +591,16 @@
   ],
   "ticker": [
     {
+      "time": "9:37 AM",
+      "title": "WSJ Markets — Oil Returns Gains as Trump Says No Imminent Plans to Attack Iran",
+      "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a?mod=rss_markets_main",
+      "ts": 1798036620000,
+      "region": "us",
+      "snippet": "Oil futures were lower after President Trump said the U.S. and Israel don’t have any immediate plans for military action against Iran, removing some geopolitical risk premium.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "9:34 AM",
       "title": "CNBC — OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
       "url": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
@@ -638,12 +648,13 @@
       "fallback_image": true
     },
     {
-      "time": "9:24 AM",
-      "title": "Investing.com — Retail traders flock to Xerox, Kodak as cyberattack fears revive analog bets",
-      "url": "https://www.investing.com/news/stock-market-news/retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog-bets-5102497",
-      "ts": 1798035879000,
+      "time": "9:25 AM",
+      "title": "MarketWatch — Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+      "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+      "ts": 1798035900000,
       "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBM12Z_L.jpg"
+      "snippet": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end 2026 with the highest inflation rate in four…",
+      "image": "https://images.mktw.net/im-85814560"
     },
     {
       "time": "9:24 AM",
@@ -688,16 +699,6 @@
       "region": "us",
       "snippet": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
       "image": "https://image.cnbcfm.com/api/v1/image/108571366-1797373343281-gettyimages-2309437349-US_RETAIL_SALES.jpeg?v=1797373421&w=1920&h=1080"
-    },
-    {
-      "time": "9:20 AM",
-      "title": "WSJ Markets — U.S. Natural Gas Futures Lower Ahead of Storage Data",
-      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-ahead-of-storage-data-bc93c82e?mod=rss_markets_main",
-      "ts": 1798035600000,
-      "region": "us",
-      "snippet": "U.S. natural gas futures fell ahead of EIA inventory data.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
