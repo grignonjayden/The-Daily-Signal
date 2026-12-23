@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 10:40 AM ET",
+  "generated_at": "Dec 23, 2026, 10:44 AM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798040449833,
+  "updated_ts": 1798040651160,
   "articles": [
     {
       "title": "Real GDP up 0.2 per cent in October as resource extraction surges: StatCan",
@@ -416,17 +416,6 @@
       "ts": 1798037318000
     },
     {
-      "title": "Severe weather threatens busy US holiday travel",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "snippet": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4400/live/2a300160-fede-11f1-83aa-1be806eb3ef7.jpg",
-      "time": "Dec 23, 7:54 AM",
-      "coverage": 3,
-      "region": "world",
-      "ts": 1798030451000
-    },
-    {
       "title": "What we know about the planned sale of Red Cross HQ to Trump foundation",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss",
@@ -436,6 +425,17 @@
       "coverage": 3,
       "region": "us",
       "ts": 1798025805000
+    },
+    {
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "snippet": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+      "time": "Dec 23, 5:54 AM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1798023294000
     },
     {
       "title": "Wall Street drifts in quiet, mixed trading in its last full day of the week",
@@ -591,6 +591,15 @@
   ],
   "ticker": [
     {
+      "time": "10:50 AM",
+      "title": "CP24 — Winter storms forecast across Canada through holidays",
+      "url": "https://www.cp24.com/weather/2026/12/23/winter-storms-across-canada-threaten-holiday-travel-ahead-of-christmas/",
+      "ts": 1798041058000,
+      "region": "ca",
+      "snippet": "Holiday travellers across Canada could face further disruptions as several provinces contend with a variety of winter storms — and their aftermath.",
+      "image": "https://www.cp24.com/resizer/v2/76FBD33ZK5BYQ24DSWZCQMY2U4.jpg?auth=c47a54744435fa73c9376d00e4bc40f1a75a0345623884e574c9d6cb584dd743&smart=true&width=1400&height=931"
+    },
+    {
       "time": "10:46 AM",
       "title": "CP24 — Families grieving Ebola deaths in Congo wish for a little Christmas joy",
       "url": "https://www.cp24.com/news/world/2026/12/23/families-grieving-ebola-deaths-in-congo-wish-for-a-little-christmas-joy/",
@@ -598,6 +607,15 @@
       "region": "ca",
       "snippet": "More than 13,000 people have been infected since the Ebola outbreak began in May, and about half have died, according to Congolese government data. The rare Bundibugyo virus behind the outbreak has no approved…",
       "image": "https://www.cp24.com/resizer/v2/7OADH3QUOPCWIPN2ATTODTSPKM.jpg?auth=d0f2951160c248ebfc18c333e66ae9ccf97675c073beb325f99127b73b5638d7&smart=true&width=1400&height=934"
+    },
+    {
+      "time": "10:40 AM",
+      "title": "MarketWatch — SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+      "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+      "ts": 1798040400000,
+      "region": "us",
+      "snippet": "More than 70 million children have a “Trump account” in their name, and more than 30 million accounts have funds waiting to be claimed.",
+      "image": "https://images.mktw.net/im-77770215"
     },
     {
       "time": "10:39 AM",
@@ -618,6 +636,15 @@
       "image": "https://www.cp24.com/resizer/v2/DOPEDZROK2GJBY7VX5S7M4BZBA.jpg?auth=47edfed7275a7ed738d7a1c55276ba3291475405a14fee40b1d35dab0130b302&smart=true&width=1299&height=1400"
     },
     {
+      "time": "10:36 AM",
+      "title": "CP24 — Finnish fighter jets shoot down suspected drone in country’s airspace",
+      "url": "https://www.cp24.com/news/world/2026/12/23/finnish-fighter-jets-shoot-down-suspected-drone-flying-over-finlands-airspace/",
+      "ts": 1798040194000,
+      "region": "ca",
+      "snippet": "Finnish fighter jets shot down what was believed to be a drone flying through Finland’s airspace on Wednesday, the air force said.",
+      "image": "https://www.cp24.com/resizer/v2/3KFLXRWEVBBQVAIEIO62RDWJDU.jpg?auth=839d68428687941751db3fa384e751b3328c56eaf3facf6f4f3a09a37b846b1e&smart=true&width=1400&height=933"
+    },
+    {
       "time": "10:35 AM",
       "title": "CNBC — New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
       "url": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
@@ -625,6 +652,16 @@
       "region": "us",
       "snippet": "Claude Opus 5.6 and Sonnet 5.6 cost the same per token as their predecessors. Analysts are watching whether stronger models will lift paid usage.",
       "image": "https://image.cnbcfm.com/api/v1/image/108576476-17979743712026-12-21t125740z_1243218580_rc2ccpazaym8_rtrmadp_0_anthropic-ipo.jpeg?v=1797974404&w=1920&h=1080"
+    },
+    {
+      "time": "10:35 AM",
+      "title": "Bloomberg — Warren Asks Watchdog to Review Integrity of Statistical Agencies",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/warren-asks-watchdog-to-review-integrity-of-statistical-agencies",
+      "ts": 1798040117000,
+      "region": "us",
+      "snippet": "Senator Elizabeth Warren asked Congress’s non-partisan watchdog to conduct a review of “the independence, capacity and integrity” of the US agencies that produce job numbers, Census data and other key figures on the…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "10:32 AM",
@@ -662,42 +699,6 @@
       "snippet": "Sales of new US homes retreated in November by more than expected to the lowest since September 2022, as persistently high mortgage rates deterred would-be buyers. Michael McKee reports. (Source: Bloomberg)",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "10:26 AM",
-      "title": "BBC — No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "ts": 1798039597000,
-      "region": "us",
-      "snippet": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "time": "10:26 AM",
-      "title": "CP24 — Protests in Beirut intensify and Israeli strikes kill 3 in Gaza, and other Mideast news",
-      "url": "https://www.cp24.com/news/world/2026/12/23/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/",
-      "ts": 1798039588000,
-      "region": "world",
-      "snippet": "Supporters of the militant group Hezbollah blocked roads in and around Lebanon’s capital Wednesday as anti-government protests intensified. In Gaza, Israeli strikes killed at least three people, Palestinian health…",
-      "image": "https://www.cp24.com/resizer/v2/32EN6YQKWQCHCBB2P4SSZC5LL4.jpg?auth=9a2d284d09e9158103816e9f25e508b401ef8671dac3b23dff3e13485477c323&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "10:21 AM",
-      "title": "CityNews — Man, 21, arrested in brazen daylight stabbing on Scarborough hiking trail",
-      "url": "https://toronto.citynews.ca/2026/12/23/man-21-arrested-in-brazen-daylight-stabbing-on-scarborough-hiking-trail/",
-      "ts": 1798039308000,
-      "region": "ca",
-      "snippet": "A 21-year-old man is facing six charges in connection with a brazen daylight stabbing on a Scarborough hiking trail last month.",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/23/Toronto-police-patch-CP-Spencer-Colby.jpg"
-    },
-    {
-      "time": "10:21 AM",
-      "title": "CP24 — An hourslong Russian barrage on the eve of a Christmas ceasefire kills 16 in Ukraine",
-      "url": "https://www.cp24.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/",
-      "ts": 1798039293000,
-      "region": "world",
-      "snippet": "A Russian ballistic missile slammed into Kyiv on Wednesday, killing five people, the city administration said, part of a sustained barrage targeting Ukraine.",
-      "image": "https://www.cp24.com/resizer/v2/QPQ7ZVLTH53BDJ45EQFSFLO3DE.jpg?auth=6dfdfff77507f4109c3a91c2f5b357fd6a4dea7fe1c2bb9f60b571c891d038b6&smart=true&width=1400&height=933"
     }
   ]
 }
