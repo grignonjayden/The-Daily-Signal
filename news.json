@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 2:15 PM ET",
+  "generated_at": "Dec 23, 2026, 2:18 PM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798053313485,
+  "updated_ts": 1798053512709,
   "articles": [
     {
       "title": "Russian drone strike hits Canadian diplomat housing in Ukraine, GAC says",
@@ -481,9 +481,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -571,6 +571,15 @@
   ],
   "ticker": [
     {
+      "time": "2:16 PM",
+      "title": "MarketWatch — My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "ts": 1798053360000,
+      "region": "us",
+      "snippet": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "image": "https://images.mktw.net/im-87755380"
+    },
+    {
       "time": "2:13 PM",
       "title": "CP24 — Couples saying ‘I do’ to custom engagement rings together",
       "url": "https://www.cp24.com/news/canada/2026/12/23/couples-saying-i-do-to-custom-engagement-rings-together/",
@@ -641,6 +650,15 @@
       "image": "https://images.mktw.net/im-85577589"
     },
     {
+      "time": "1:58 PM",
+      "title": "CityNews — Half tonne of cannabis destined for the U.K. was intercepted in Halifax",
+      "url": "https://toronto.citynews.ca/2026/12/23/590-kilograms-of-cannabis-destined-for-the-u-k-was-intercepted-in-halifax/",
+      "ts": 1798052301000,
+      "region": "ca",
+      "snippet": "Canada Border Services Agency says officers seized 590 kilograms of cannabis in Halifax that was destined for the United Kingdom.",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/09/d28005b6bff1ea66a644c7d18ae0979a2b978392471db37901945b78f737ba92.jpg"
+    },
+    {
       "time": "1:54 PM",
       "title": "CP24 — 'Clear consensus' for December rate hike despite falling gas prices: Bank of Canada",
       "url": "https://www.cp24.com/news/money/2026/12/23/clear-consensus-for-december-rate-hike-despite-falling-gas-prices-bank-of-canada/",
@@ -651,31 +669,13 @@
     },
     {
       "time": "1:53 PM",
-      "title": "Bloomberg — Anglo’s Chile Mine Faces Open-Ended Halt Over Safety Failings",
+      "title": "Bloomberg — Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
       "url": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
       "ts": 1798051985000,
       "region": "us",
-      "snippet": "Chile’s mining regulator is ordering Anglo American Plc’s Los Bronces copper mine to remain shut until the company complies with safety requirements, escalating the government’s response to an environmental crisis…",
+      "snippet": "Chile’s mining regulator is ordering an Anglo American Plc copper mine to remain shut until it implements corrective measures needed to ensure safe operations, escalating the government’s response to an environmental…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "1:50 PM",
-      "title": "CP24 — Canfor to sell a portion of forest tenure to Carrier Lumber",
-      "url": "https://www.cp24.com/news/money/2026/12/23/canfor-to-sell-a-portion-of-forest-tenure-to-carrier-lumber/",
-      "ts": 1798051828000,
-      "region": "ca",
-      "snippet": "Canfor Corp. says it plans to sell a portion of its Prince George timber supply area forest tenure to Carrier Lumber Ltd. for $20 million.",
-      "image": "https://www.cp24.com/resizer/v2/QTZABXZCTKOTQNCFEPHOVOSI2M.jpg?auth=822a3469b3e913e801253c8a29abdea93e9d6c7815d21beb2c007c0da3114f7c&smart=true&width=1400&height=916"
-    },
-    {
-      "time": "1:50 PM",
-      "title": "CNBC — Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-      "ts": 1798051801000,
-      "region": "us",
-      "snippet": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108576938-1798049338473-gettyimages-2304972253-AFP_D7N928Y.jpeg?v=1798049356&w=1920&h=1080"
     }
   ]
 }
