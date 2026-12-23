@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 11:08 AM ET",
+  "generated_at": "Dec 23, 2026, 11:12 AM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798042091002,
+  "updated_ts": 1798042328534,
   "articles": [
     {
       "title": "Real GDP up 0.2 per cent in October as resource extraction surges: StatCan",
@@ -32,7 +32,7 @@
       "snippet": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
       "image": "https://image.cnbcfm.com/api/v1/image/108575705-1797883188287-gettyimages-2311077043-jr_12620_4fd5ygjl.jpeg?v=1797883234&w=1920&h=1080",
       "time": "Dec 23, 11:04 AM",
-      "coverage": 5,
+      "coverage": 4,
       "region": "us",
       "ts": 1798041856000
     },
@@ -322,20 +322,9 @@
       "snippet": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
       "image": "https://image.cnbcfm.com/api/v1/image/108575705-1797883188287-gettyimages-2311077043-jr_12620_4fd5ygjl.jpeg?v=1797883234&w=1920&h=1080",
       "time": "Dec 23, 11:04 AM",
-      "coverage": 5,
+      "coverage": 4,
       "region": "us",
       "ts": 1798041856000
-    },
-    {
-      "title": "Trump says he and new Israeli leader Eisenkot have `no immediate plan’ to take new military action against Iran",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/22/trump-says-he-and-new-israeli-leader-eisenkot-have-no-immediate-plan-to-take-new-military-action-against-iran/",
-      "snippet": "U.S. President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have “no immediate plan” to take new military action against Iran.",
-      "image": "https://www.cp24.com/resizer/v2/EY2XZIK3VDPCVYJCOBVN3IIURA.jpg?auth=62bfc1a4a913eef3c5324199d480be1be79e15b4b1ae10803fa50e1ff632007e&smart=true&width=1400&height=936",
-      "time": "Dec 23, 1:01 AM",
-      "coverage": 5,
-      "region": "us",
-      "ts": 1798005715000
     },
     {
       "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
@@ -361,6 +350,17 @@
       "ts": 1797997705000
     },
     {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "snippet": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+      "time": "Dec 23, 10:26 AM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1798039597000
+    },
+    {
       "title": "U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/world/u-a-e-royal-cuts-ties-with-trump-crypto-firm-as-democrats-scrutinize-investment-f5a4606a?mod=rss_markets_main",
@@ -384,17 +384,6 @@
       "ts": 1798025805000
     },
     {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "snippet": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-      "time": "Dec 23, 5:54 AM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1798023294000
-    },
-    {
       "title": "Wall Street drifts in quiet, mixed trading in its last full day of the week",
       "source": "CP24",
       "url": "https://www.cp24.com/news/money/2026/12/23/wall-street-drifts-in-quiet-mixed-trading-in-its-last-full-day-of-the-week/",
@@ -407,17 +396,29 @@
       "ts": 1798037865000
     },
     {
-      "title": "Gold Slips as PCE Inflation Lands Above Expectations",
+      "title": "Euro zone yields diverge as European equities weather AI doubts, oil price falls",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/money/2026/12/23/euro-zone-yields-diverge-as-european-equities-weather-ai-doubts-oil-price-falls/",
+      "snippet": "Euro zone bond yields diverged on Wednesday, as European shares were mostly spared from AI doubts that weighed on equity markets elsewhere and oil prices fell after jumping on Tuesday.",
+      "image": "https://www.cp24.com/resizer/v2/F32FFWMTF4MQCMPJCB7ZWZT444.jpg?auth=b02093a14200b78352a2ea7c287d784b3678b0d7de5aff51ed683d2d9bc4ec72&smart=true&width=1400&height=933",
+      "time": "Dec 23, 9:36 AM",
+      "coverage": 2,
+      "region": "world",
+      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
+      "ts": 1798036581000
+    },
+    {
+      "title": "Dollar Rises After U.S. Inflation Data",
       "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae?mod=rss_markets_main",
-      "snippet": "Gold turned lower after the U.S. PCE inflation reading for November came in above estimates, supporting expectations for further Fed interest-rate increases.",
+      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main",
+      "snippet": "The dollar climbed after November’s personal consumption expenditures data came in above forecasts.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 23, 9:25 AM",
+      "time": "Dec 23, 9:34 AM",
       "coverage": 2,
       "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1798035900000
+      "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
+      "ts": 1798036440000
     },
     {
       "title": "Why is Space Exploration Technologies stock surging today?",
@@ -492,8 +493,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -581,6 +582,15 @@
   ],
   "ticker": [
     {
+      "time": "11:18 AM",
+      "title": "CP24 — Spain’s new parliament meets as conservatives and far right negotiate coalition deal",
+      "url": "https://www.cp24.com/news/world/2026/12/23/spains-new-parliament-meets-as-conservatives-and-far-right-negotiate-coalition-deal/",
+      "ts": 1798042713000,
+      "region": "ca",
+      "snippet": "Spain’s new parliament met for the first time on Wednesday following last month’s national election as conservative and far-right parties continued private talks on forming a coalition government.",
+      "image": "https://www.cp24.com/resizer/v2/I3KHPK6PZBEN55ZT2WWAMKKRVE.jpg?auth=1963f80bbb827c395a5489798b0a994cad3191a24fd2f234e599e3d627edc8e4&smart=true&width=1400&height=933"
+    },
+    {
       "time": "11:14 AM",
       "title": "CP24 — These are some of Toronto’s most over-the-top Christmas light displays",
       "url": "https://www.cp24.com/local/toronto/2026/12/23/these-are-some-of-torontos-most-over-the-top-christmas-light-displays/",
@@ -588,6 +598,25 @@
       "region": "ca",
       "snippet": "Many homes and properties across Toronto are decorated for the holiday season. Some, however, have taken it to the next level, with colourful lights, garland, music, and decorations galore, not to mention dozens of…",
       "image": "https://www.cp24.com/resizer/v2/U35YNJCI3RAMNM2XLPNHI6MMA4.jpg?auth=9bb98abd071aca72528b744eb4b806214aba37317b2406d15bfad0cd8698e7d7&smart=true&width=1920&height=1080"
+    },
+    {
+      "time": "11:07 AM",
+      "title": "CP24 — Blizzard conditions snarl U.S. holiday travel while a Texas tornado leaves 1 person dead",
+      "url": "https://www.cp24.com/news/world/2026/12/23/blizzard-conditions-snarl-us-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/",
+      "ts": 1798042023000,
+      "region": "us",
+      "snippet": "A tornado killed at least one person and damaged more than 100 homes in southeast Texas, authorities said, as snow and strong winds disrupted Christmas travel in the U.S. and kept major stretches of two Iowa…",
+      "image": "https://www.cp24.com/resizer/v2/7QE6RVKNQN3NMXBMUF7PS4MOVI.jpg?auth=859060c844f50f837e28170a27889205e9871692b37c272d58ff3bf1d0cd00b1&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "11:05 AM",
+      "title": "Bloomberg — Private Credit Lenders Brace for More Defaults",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/private-credit-lenders-brace-for-more-defaults-video",
+      "ts": 1798041938000,
+      "region": "us",
+      "snippet": "Global private placement issuance reached a record $220 billion in 2026 through the end of November, more than double the $105.8 billion raised in 2023. Emily Graffeo has more on the state of the private credit…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "11:05 AM",
@@ -659,30 +688,6 @@
       "region": "ca",
       "snippet": "Earlier this month, American fast-food giant Kentucky Fried Chicken announced that they will be offering some Canadian customers an entire Christmas dinner on a budget.",
       "image": "https://globalnews.ca/wp-content/uploads/2026/12/Christmas-dinner-kits.jpg?quality=65&#038;strip=all"
-    },
-    {
-      "time": "10:55 AM",
-      "title": "Investing.com — Why is Netflix stock climbing today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-netflix-stock-climbing-today-93CH-5102597",
-      "ts": 1798041354000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXMPED1R0IB_M.jpg"
-    },
-    {
-      "time": "10:55 AM",
-      "title": "Investing.com — Norway stocks higher at close of trade; Oslo OBX up 0.54%",
-      "url": "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-054-5102596",
-      "ts": 1798041331000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXNPEC0D0AP_M.jpg"
-    },
-    {
-      "time": "10:55 AM",
-      "title": "Investing.com — US regulator approves TIM’s Sparkle sale to Italian state-led consortium",
-      "url": "https://www.investing.com/news/stock-market-news/us-fcc-clears-sale-of-telecom-italias-subsea-unit-5102031",
-      "ts": 1798041314000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBM0JX_L.jpg"
     }
   ]
 }
