@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 22, 2026, 11:49 PM ET",
+  "generated_at": "Dec 22, 2026, 11:52 PM ET",
   "date_key": "2026-12-22",
-  "updated_ts": 1798001368760,
+  "updated_ts": 1798001569035,
   "articles": [
     {
       "title": "Why Team Canada will be wearing generic jerseys at the 2027 World Juniors",
@@ -148,16 +148,15 @@
       "ts": 1797962066000
     },
     {
-      "title": "Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-traders-weigh-us-chip-curbs-await-pce-inflation-5101930",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEB310J3_M.jpg",
-      "time": "Dec 22, 10:08 PM",
-      "coverage": 2,
+      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+      "snippet": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8058x5372+0+0/resize/8058x5372!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe5%2F1b%2Ff5957eba47db8d486e8b24c93079%2Fap26337671041054.jpg",
+      "time": "Dec 22, 8:19 AM",
+      "coverage": 4,
       "region": "us",
-      "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
-      "ts": 1797995309000
+      "ts": 1797945590000
     }
   ],
   "articles_ca": [
@@ -285,15 +284,15 @@
       "ts": 1797962066000
     },
     {
-      "title": "Bombardier blames labour ‘disruptions’ for jet delivery shortfall",
+      "title": "Ransomware attack forces City of Sault Ste. Marie to take online property tax service offline",
       "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/22/bombardier-cuts-2026-jet-delivery-target-due-to-labour-disruptions/",
-      "snippet": "Bombardier could be nearly a dozen planes short of its aircraft delivery target for the year, with the luxury plane maker citing “operational disruptions” during a showdown with its Montreal plant workers earlier…",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/WZGJHLYHT4HBRQDDWOQB4K2CSE.jpg?auth=ea2f92b8de90786cf90d48b67f7c41fa2503ab07b597e5bd1220460dee90366d&smart=true&width=1400&height=846",
-      "time": "Dec 22, 5:21 PM",
+      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/23/ransomware-attack-forces-city-of-sault-ste-marie-to-take-online-property-tax-service-offline/",
+      "snippet": "The City of Sault Ste. Marie has taken its Virtual City Hall property tax service offline after a cybersecurity incident exposed some users' personal information and left a ransomware message on a server.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/KLRXPWWW5VAHBH6WFABNUAXQN4.jpg?auth=f775e10a41caed41a5eedb6e43fe34e64116cc6d2f9e42336b473a62e0c333fb&smart=true&width=1920&height=1080",
+      "time": "Dec 22, 8:04 PM",
       "coverage": 2,
       "region": "ca",
-      "ts": 1797978088000
+      "ts": 1797987885000
     },
     {
       "title": "Students and college association go to court over B.C. loan freeze",
@@ -374,18 +373,6 @@
       "coverage": 4,
       "region": "us",
       "ts": 1798000978000
-    },
-    {
-      "title": "Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-traders-weigh-us-chip-curbs-await-pce-inflation-5101930",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEB310J3_M.jpg",
-      "time": "Dec 22, 10:08 PM",
-      "coverage": 2,
-      "region": "us",
-      "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
-      "ts": 1797995309000
     },
     {
       "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
@@ -476,6 +463,17 @@
       "region": "world",
       "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
       "ts": 1797996718000
+    },
+    {
+      "title": "Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-traders-weigh-us-chip-curbs-await-pce-inflation-5101930",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/LYNXMPEB310J3_M.jpg",
+      "time": "Dec 22, 10:08 PM",
+      "region": "us",
+      "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
+      "ts": 1797995309000
     }
   ],
   "outlets": [
@@ -497,8 +495,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -622,6 +620,16 @@
       "image": "https://www.cp24.com/resizer/v2/VJHNVJZJGBBDLDFM6M4ICVIO5I.jpg?auth=32e54ed5860f2ad630f63e70dafb3a82e1a6110963cc31ce2d4745c742172138&smart=true&width=5712&height=3213"
     },
     {
+      "time": "11:26 PM",
+      "title": "Bloomberg — Soybeans Rise on Brazil Weather During Choppy Christmas Trade",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/soybeans-rise-on-brazil-weather-during-choppy-christmas-trade",
+      "ts": 1797999992000,
+      "region": "world",
+      "snippet": "Soybeans recovered some losses – after falling more than 2% on Tuesday – on expectations that hot and dry weather in Brazil could boost demand for US exports.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "11:24 PM",
       "title": "Investing.com — Trump names energy official Jarrod Agen as White House communications director",
       "url": "https://www.investing.com/news/stock-market-news/trump-appoints-jarrod-agen-as-white-house-communications-director-5100947",
@@ -679,15 +687,6 @@
       "ts": 1797998360000,
       "region": "us",
       "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
-    },
-    {
-      "time": "10:53 PM",
-      "title": "CP24 — Iran grants women motorcycle licences for the first time",
-      "url": "https://www.cp24.com/news/world/2026/12/22/iran-grants-women-motorcycle-licences-for-the-first-time/",
-      "ts": 1797997995000,
-      "region": "world",
-      "snippet": "Iran handed out motorcycle licences to women for the first time on Tuesday, marking a shift in a country where women’s freedoms have long been curbed by the state.",
-      "image": "https://www.cp24.com/resizer/v2/MDRXFG53IJHBJOHBJZPZ73EKWY.JPG?auth=0392cd4029a73ef08199a0a4d5d8f223e85b6a7fb449da757d0f4bc5670618d2&smart=true&width=3000&height=2000"
     }
   ]
 }
