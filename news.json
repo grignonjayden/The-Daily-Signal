@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 3:16 PM ET",
+  "generated_at": "Dec 23, 2026, 3:19 PM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798056971080,
+  "updated_ts": 1798057171697,
   "articles": [
     {
       "title": "Russian drone damages Canadian building in Ukraine",
@@ -83,17 +83,6 @@
       "ts": 1798053688000
     },
     {
-      "title": "UAE investors are pulling stake in Trump family-linked crypto firm as Democrats prepare for more oversight of president",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/23/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm-as-democrats-prepare-for-more-oversight-of-president/",
-      "snippet": "WASHINGTON (AP) — UAE investors are pulling stake in Trump family-linked crypto firm as Democrats prepare for more oversight of president.",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/23/trump.jpg",
-      "time": "Dec 23, 12:49 PM",
-      "coverage": 5,
-      "region": "us",
-      "ts": 1798048144000
-    },
-    {
       "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
@@ -115,6 +104,17 @@
       "coverage": 4,
       "region": "world",
       "ts": 1798051702000
+    },
+    {
+      "title": "UAE investors are pulling stake in Trump family-linked crypto firm as Democrats prepare for more oversight of president",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/23/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm-as-democrats-prepare-for-more-oversight-of-president/",
+      "snippet": "WASHINGTON (AP) — UAE investors are pulling stake in Trump family-linked crypto firm as Democrats prepare for more oversight of president.",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/23/trump.jpg",
+      "time": "Dec 23, 12:49 PM",
+      "coverage": 4,
+      "region": "us",
+      "ts": 1798048144000
     },
     {
       "title": "Markham men charged in retail fraud probe involving 14,000 fraudulent gift cards worth $1.35M",
@@ -344,17 +344,6 @@
       "ts": 1798053578000
     },
     {
-      "title": "UAE investors are pulling stake in Trump family-linked crypto firm as Democrats prepare for more oversight of president",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/23/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm-as-democrats-prepare-for-more-oversight-of-president/",
-      "snippet": "WASHINGTON (AP) — UAE investors are pulling stake in Trump family-linked crypto firm as Democrats prepare for more oversight of president.",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/23/trump.jpg",
-      "time": "Dec 23, 12:49 PM",
-      "coverage": 5,
-      "region": "us",
-      "ts": 1798048144000
-    },
-    {
       "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
@@ -376,6 +365,17 @@
       "coverage": 4,
       "region": "world",
       "ts": 1798051702000
+    },
+    {
+      "title": "UAE investors are pulling stake in Trump family-linked crypto firm as Democrats prepare for more oversight of president",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/23/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm-as-democrats-prepare-for-more-oversight-of-president/",
+      "snippet": "WASHINGTON (AP) — UAE investors are pulling stake in Trump family-linked crypto firm as Democrats prepare for more oversight of president.",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/23/trump.jpg",
+      "time": "Dec 23, 12:49 PM",
+      "coverage": 4,
+      "region": "us",
+      "ts": 1798048144000
     },
     {
       "title": "Russia sticks to forecast of oil output at 17-year low despite rise in December",
@@ -499,8 +499,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -588,6 +588,33 @@
   ],
   "ticker": [
     {
+      "time": "3:18 PM",
+      "title": "CNBC — SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "ts": 1798057125000,
+      "region": "us",
+      "snippet": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108527173-17939031852025-04-11t081630z_353253419_rc2zudaxjbzh_rtrmadp_0_ukraine-crisis-pokrovsk-starlink.jpeg?v=1793903207&w=1920&h=1080"
+    },
+    {
+      "time": "3:16 PM",
+      "title": "CNBC — S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
+      "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+      "ts": 1798057009000,
+      "region": "us",
+      "snippet": "The S&P 500 rose on Wednesday as the year-end rally resumed, with investors looking past data showing a three-year high in core inflation.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108571097-1797356425442-gettyimages-2309853085-mms17838_rxxkn7r6.jpeg?v=1797356555&w=1920&h=1080"
+    },
+    {
+      "time": "3:16 PM",
+      "title": "Global News — Wayne Ewasko, former Manitoba PC interim leader, won't seek re-election",
+      "url": "https://globalnews.ca/news/12204793/wayne-ewasko-former-manitoba-pc-interim-leader-wont-seek-re-election/",
+      "ts": 1798056972000,
+      "region": "ca",
+      "snippet": "Wayne Ewasko says after having conversations with his family he has decided not to run for office again after serving four terms as the member for the Lac du Bonnet constituency.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/ad2f35c7f084c282e2bc236ea848adee250d395f7267faf0d4af335ca0e98324.jpg?quality=65&#038;strip=all"
+    },
+    {
       "time": "3:10 PM",
       "title": "CP24 — Wall Street drifts higher in its last full day of trading this week",
       "url": "https://www.cp24.com/news/money/2026/12/23/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/",
@@ -604,15 +631,6 @@
       "region": "world",
       "snippet": "Combined company will have more than 1,000 employees and seek to sell sovereign AI tools to businesses and governments",
       "image": "https://www.theglobeandmail.com/resizer/v2/XXHGVIP44ZBTBAKS7HMVLK2HXE.JPG?auth=f67caa556ec78855d4cd76b2d9481a3d95a9e5dd157a8aa2e3a7abe7cba15ad0&smart=true&width=6000&height=4800"
-    },
-    {
-      "time": "3:06 PM",
-      "title": "CNBC — S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
-      "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-      "ts": 1798056362000,
-      "region": "us",
-      "snippet": "The S&P 500 rose on Wednesday as the year-end rally resumed, with investors looking past data showing a three-year high in core inflation.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108571097-1797356425442-gettyimages-2309853085-mms17838_rxxkn7r6.jpeg?v=1797356555&w=1920&h=1080"
     },
     {
       "time": "3:04 PM",
@@ -676,24 +694,6 @@
       "region": "us",
       "snippet": "Carvana, Airbnb and a little-known manufacturing marketplace are among favored internet picks.",
       "image": "https://images.mktw.net/im-26882294"
-    },
-    {
-      "time": "2:49 PM",
-      "title": "CNBC — SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "ts": 1798055370000,
-      "region": "us",
-      "snippet": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108527173-17939031852025-04-11t081630z_353253419_rc2zudaxjbzh_rtrmadp_0_ukraine-crisis-pokrovsk-starlink.jpeg?v=1793903207&w=1920&h=1080"
-    },
-    {
-      "time": "2:48 PM",
-      "title": "CP24 — UN set to give final approval to Catherine Pollard as caretaker secretary-general",
-      "url": "https://www.cp24.com/news/world/2026/12/23/un-set-to-give-final-approval-to-catherine-pollard-as-caretaker-secretary-general/",
-      "ts": 1798055305000,
-      "region": "world",
-      "snippet": "The United Nations is set to give final approval Wednesday for senior U.N. official Catherine Pollard to run the global organization as a caretaker secretary-general starting Jan. 1, while the deeply divided Security…",
-      "image": "https://www.cp24.com/resizer/v2/RMLNSDX4WL5ZADFOVCKL6IAU7E.jpg?auth=8d56328c0f005883ada7867aa3d0da5c563371d70f16018f66f4e79f6d5d32a6&smart=true&width=1400&height=863"
     }
   ]
 }
