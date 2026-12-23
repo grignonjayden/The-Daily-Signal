@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 4:27 PM ET",
+  "generated_at": "Dec 23, 2026, 4:30 PM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798061247605,
+  "updated_ts": 1798061450150,
   "articles": [
     {
       "title": "Russian drone damages Canadian building in Ukraine",
@@ -26,17 +26,6 @@
       "ts": 1798053688000
     },
     {
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108278350-17736693212026-03-16t132532z_1775551828_rc2p5kaagqj7_rtrmadp_0_usa-china.jpeg?v=1773669380&w=1920&h=1080",
-      "time": "Dec 23, 4:15 PM",
-      "coverage": 7,
-      "region": "us",
-      "ts": 1798060548000
-    },
-    {
       "title": "Wiseman meets with Democrats ahead of changeover in Congress",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/politics/article/wiseman-meets-with-democrats-ahead-of-changeover-in-congress/",
@@ -47,6 +36,17 @@
       "region": "ca",
       "canus": true,
       "ts": 1798054304000
+    },
+    {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108278350-17736693212026-03-16t132532z_1775551828_rc2p5kaagqj7_rtrmadp_0_usa-china.jpeg?v=1773669380&w=1920&h=1080",
+      "time": "Dec 23, 4:27 PM",
+      "coverage": 6,
+      "region": "us",
+      "ts": 1798061258000
     },
     {
       "title": "Winter storms across Canada threaten holiday travel ahead of Christmas",
@@ -323,10 +323,10 @@
       "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
       "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
       "image": "https://image.cnbcfm.com/api/v1/image/108278350-17736693212026-03-16t132532z_1775551828_rc2p5kaagqj7_rtrmadp_0_usa-china.jpeg?v=1773669380&w=1920&h=1080",
-      "time": "Dec 23, 4:15 PM",
-      "coverage": 7,
+      "time": "Dec 23, 4:27 PM",
+      "coverage": 6,
       "region": "us",
-      "ts": 1798060548000
+      "ts": 1798061258000
     },
     {
       "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
@@ -603,13 +603,22 @@
       "image": "https://www.cp24.com/resizer/v2/UZEQTVIB2QTWHI3GOUZFW66EM4.jpg?auth=ca8e1d5b6eadbbbb164bf04829f6300641c0b435c4b9ee6fc9e0a93e199b0f18&smart=true&width=1400&height=853"
     },
     {
-      "time": "4:26 PM",
+      "time": "4:28 PM",
       "title": "CNBC — Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended: Live updates",
       "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-      "ts": 1798061177000,
+      "ts": 1798061325000,
       "region": "us",
       "snippet": "The year-end rally resumed on Wednesday, boosted by gains in Nvidia, with sentiment getting a bid on a trade truce extension between the U.S. and China.",
       "image": "https://image.cnbcfm.com/api/v1/image/108571097-1797356425442-gettyimages-2309853085-mms17838_rxxkn7r6.jpeg?v=1797356555&w=1920&h=1080"
+    },
+    {
+      "time": "4:26 PM",
+      "title": "WSJ Markets — Chip Stocks Swing On Trump Question",
+      "url": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
+      "ts": 1798061160000,
+      "region": "us",
+      "snippet": "Plus, Treasurys shrug off inflation data and SpaceX gains",
+      "image": "https://images.wsj.net/im-75135609"
     },
     {
       "time": "4:25 PM",
@@ -680,15 +689,6 @@
       "region": "ca",
       "snippet": "The Coronation Sports and Recreation Centre has earned international recognition from an architecture and design awarding body.",
       "image": "https://www.cp24.com/resizer/v2/SXKZSJI2QRAABMQ2Y2ILN4WZEQ.png?auth=68591eb31923a7dd8140421befbedc432d9136fdad86c53b536e3fdf5f6be466&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "4:08 PM",
-      "title": "CP24 — Suspect vehicle sought in Toronto hit-and-run being investigated as attempted murder",
-      "url": "https://www.cp24.com/local/toronto/2026/12/23/suspect-vehicle-sought-in-toronto-hit-and-run-being-investigated-as-attempted-murder/",
-      "ts": 1798060118000,
-      "region": "ca",
-      "snippet": "Toronto police are searching for the driver of a vehicle after a pedestrian was seriously injured in a hit-and-run in the city’s east end early Wednesday.",
-      "image": "https://www.cp24.com/resizer/v2/N4ZPXMI4RVFJ3K2AVCWS3DWQYE.png?auth=5243f8c751056ac0e216b12389f058c55772c87ad7b164a7f8781c013765c0a8&smart=true&width=1920&height=1080"
     }
   ]
 }
