@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 4:57 AM ET",
+  "generated_at": "Dec 23, 2026, 5:01 AM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798019868458,
+  "updated_ts": 1798020069751,
   "articles": [
     {
       "title": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
@@ -500,8 +500,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -588,6 +588,16 @@
     }
   ],
   "ticker": [
+    {
+      "time": "4:47 AM",
+      "title": "Bloomberg — Boeing Wins $6.8 Billion Jet Order From Taiwan’s Eva Air",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/boeing-wins-6-8-billion-jet-order-from-taiwan-s-eva-air",
+      "ts": 1798019272000,
+      "region": "us",
+      "snippet": "Boeing Co. secured an order for 16 widebody jets from Taiwan’s Eva Airways Corp. in a deal valued at $6.8 billion, marking another commercial win for one of the largest US exporters.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
     {
       "time": "4:42 AM",
       "title": "Investing.com — Rare earth stocks rally on U.S. chip curbs as China retaliation fears grow",
@@ -682,16 +692,6 @@
       "ts": 1798016491000,
       "region": "us",
       "image": "https://content-media.investing.com/news/LYNXNPEC0E0NG_M.jpg"
-    },
-    {
-      "time": "4:00 AM",
-      "title": "Bloomberg — Hiroshima and Nagasaki: The Radiation Secret",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-23/hiroshima-and-nagasaki-the-radiation-secret-video",
-      "ts": 1798016459000,
-      "region": "us",
-      "snippet": "Eighty years after the US dropped atomic bombs on the Japanese cities of Hiroshima and Nagasaki, the true dangers of radiation are still being uncovered. Bloomberg Investigates reveals how American scientists studied…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
