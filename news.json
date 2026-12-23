@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 12:06 AM ET",
+  "generated_at": "Dec 23, 2026, 12:10 AM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798002402849,
+  "updated_ts": 1798002615901,
   "articles": [
     {
       "title": "Why Team Canada will be wearing generic jerseys at the 2027 World Juniors",
@@ -365,15 +365,15 @@
       "ts": 1797976591000
     },
     {
-      "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/clint-eastwood-dies-at-96-hollywood-actor.html",
-      "snippet": "Clint Eastwood, who portrayed characters such as Dirty Harry and \"The Man with No Name\" before becoming an Oscar-winning director, has died at the age of 96.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108576596-1797992494162-gettyimages-1197349373-kw4_4211_20200103121359156.jpeg?v=1797992517&w=1920&h=1080",
-      "time": "Dec 22, 9:24 PM",
+      "title": "Clint Eastwood, icon of machismo and masterful storyteller, dead at 96",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/entertainment/2026/12/23/clint-eastwood-legendary-actor-and-director-dead-at-96/",
+      "snippet": "Clint Eastwood, the grizzled actor who defined American machismo in some of the most celebrated Westerns of all time before winning widespread acclaim as a director, has died, his family spokesperson Susie Arons told…",
+      "image": "https://www.cp24.com/resizer/v2/VG5UOKIIKRESLO4257JQ5FUA5A.jpeg?auth=873c5bb5cb1c80457e152401395ef5a99477b2b8a73f05c75475762dffc81f02&smart=true&width=1920&height=1080",
+      "time": "Dec 22, 11:42 PM",
       "coverage": 4,
       "region": "us",
-      "ts": 1797992662000
+      "ts": 1798000978000
     },
     {
       "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
@@ -399,17 +399,6 @@
       "ts": 1797999455000
     },
     {
-      "title": "Trump says he and new Israeli leader Eisenkot have `no immediate plan’ to take new military action against Iran",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/22/trump-says-he-and-new-israeli-leader-eisenkot-have-no-immediate-plan-to-take-new-military-action-against-iran/",
-      "snippet": "U.S. President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have “no immediate plan” to take new military action against Iran.",
-      "image": "https://www.cp24.com/resizer/v2/EY2XZIK3VDPCVYJCOBVN3IIURA.jpg?auth=62bfc1a4a913eef3c5324199d480be1be79e15b4b1ae10803fa50e1ff632007e&smart=true&width=1400&height=936",
-      "time": "Dec 22, 9:01 PM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1797991315000
-    },
-    {
       "title": "Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
@@ -431,6 +420,17 @@
       "coverage": 2,
       "region": "world",
       "ts": 1797997509000
+    },
+    {
+      "title": "Trump says 'no immediate plan' for new military action against Iran",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+      "snippet": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108576525-1797977585687-gettyimages-2311266494-jr_14234_isxfkn9a.jpeg?v=1797977692&w=1920&h=1080",
+      "time": "Dec 22, 10:11 PM",
+      "coverage": 2,
+      "region": "us",
+      "ts": 1797995467000
     },
     {
       "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -585,6 +585,15 @@
   ],
   "ticker": [
     {
+      "time": "12:07 AM",
+      "title": "CNBC — Japan’s megabanks are betting billions on India’s credit boom",
+      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "ts": 1798002459000,
+      "region": "world",
+      "snippet": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108575376-1797854008958-gettyimages-536044240-mumbai1431.jpeg?v=1797854019&w=1920&h=1080"
+    },
+    {
       "time": "12:00 AM",
       "title": "Investing.com — Tesla sued over fatal 2025 crash tied to driver-assistance technology",
       "url": "https://www.investing.com/news/stock-market-news/tesla-sued-over-fatal-2025-crash-tied-to-driverassistance-technology-5101904",
@@ -634,15 +643,6 @@
       "region": "us",
       "snippet": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
       "image": "https://image.cnbcfm.com/api/v1/image/108410314-1792006490122-gettyimages-2297502760-boivin-photoill261001_npTPF.jpeg?v=1792024446&w=1920&h=1080"
-    },
-    {
-      "time": "Dec 22",
-      "title": "CP24 — Clint Eastwood, icon of machismo and masterful storyteller, dead at 96",
-      "url": "https://www.cp24.com/news/entertainment/2026/12/23/clint-eastwood-legendary-actor-and-director-dead-at-96/",
-      "ts": 1798000978000,
-      "region": "us",
-      "snippet": "Clint Eastwood, the grizzled actor who defined American machismo in some of the most celebrated Westerns of all time before winning widespread acclaim as a director, has died, his family spokesperson Susie Arons told…",
-      "image": "https://www.cp24.com/resizer/v2/VG5UOKIIKRESLO4257JQ5FUA5A.jpeg?auth=873c5bb5cb1c80457e152401395ef5a99477b2b8a73f05c75475762dffc81f02&smart=true&width=1920&height=1080"
     },
     {
       "time": "Dec 22",
