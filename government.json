@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 23, 2026, 9:02 AM ET",
+  "generated_at": "Dec 23, 2026, 9:36 AM ET",
   "date_key": "2026-12-23",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -136,6 +136,18 @@
       "group": "sector"
     },
     {
+      "title": "At a hinge moment for Canada's economy, Ottawa's budget watchdog follows the money",
+      "url": "https://www.cp24.com/news/canada/2026/12/23/at-a-hinge-moment-for-canadas-economy-ottawas-budget-watchdog-follows-the-money/",
+      "image": "https://www.cp24.com/resizer/v2/ARMDUL3HFE7AGGB3ZBJDT4NYWM.jpg?auth=71c03f24b3e620144a45dc941f55db8b099c4a14daa916284cd901d4b67f31a5&smart=true&width=1400&height=933",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Fiscal",
+      "time": "Dec 23",
+      "date": "2026-12-23T14:18:21.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Release of the Bank of Canada’s summary of deliberations",
       "url": "https://www.bankofcanada.ca/2026/12/release-bank-canada-summary-deliberations-2026-12-23/",
       "image": "https://www.bankofcanada.ca/wp-content/uploads/2018/05/4.jpg",
@@ -145,18 +157,6 @@
       "sector": "Monetary",
       "time": "Dec 23",
       "date": "2026-12-23T13:30:12.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "At a hinge moment for Canada's economy, Ottawa's budget watchdog follows the money",
-      "url": "https://www.cp24.com/news/canada/2026/12/23/at-a-hinge-moment-for-canadas-economy-ottawas-budget-watchdog-follows-the-money/",
-      "image": "https://www.cp24.com/resizer/v2/ARMDUL3HFE7AGGB3ZBJDT4NYWM.jpg?auth=71c03f24b3e620144a45dc941f55db8b099c4a14daa916284cd901d4b67f31a5&smart=true&width=1400&height=933",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Dec 23",
-      "date": "2026-12-23T10:18:21.000Z",
       "group": "policy"
     },
     {
@@ -249,24 +249,19 @@
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 2
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 1
     },
     {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 2
+    },
+    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 4
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
     },
     {
       "source": "Canada Media Fund",
@@ -282,6 +277,11 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
     }
   ]
 }
