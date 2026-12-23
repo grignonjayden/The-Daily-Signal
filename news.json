@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 22, 2026, 11:15 PM ET",
+  "generated_at": "Dec 22, 2026, 11:19 PM ET",
   "date_key": "2026-12-22",
-  "updated_ts": 1797999344206,
+  "updated_ts": 1797999544286,
   "articles": [
     {
       "title": "Why Team Canada will be wearing generic jerseys at the 2027 World Juniors",
@@ -493,8 +493,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -581,6 +581,16 @@
     }
   ],
   "ticker": [
+    {
+      "time": "11:18 PM",
+      "title": "CNBC — Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
+      "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+      "ts": 1797999484000,
+      "region": "us",
+      "snippet": "Investors await fresh inflation data for clues on the Fed's interest rate path after renewed selling pressure in tech stocks",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
     {
       "time": "11:08 PM",
       "title": "CTV News — Christmas food hampers offer relief for Canadians, but advocates say more needs to change",
@@ -677,15 +687,6 @@
       "region": "ca",
       "snippet": "An investigation is currently ongoing, and police are asking those in the area to expect traffic delays and to consider alternate routes.",
       "image": "https://www.cp24.com/resizer/v2/ACCMEGMNA5BBNEYQCCFBNCKIII.png?auth=2c349ab8549c09bbcd29de593380d9e3609e51ee939faef1b8fa77ce3e19db48&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "9:59 PM",
-      "title": "CP24 — Flavio Bolsonaro targeted in Brazil money-laundering raids",
-      "url": "https://www.cp24.com/news/world/2026/12/23/flavio-bolsonaro-targeted-in-brazil-money-laundering-raids/",
-      "ts": 1797994786000,
-      "region": "world",
-      "snippet": "Brazilian police on Tuesday raided the home and office of failed presidential candidate Flavio Bolsonaro as part of a money-laundering probe, a police source and family member told AFP.",
-      "image": "https://www.cp24.com/resizer/v2/LSXPHKSW3VH5FBL7RTJYZZ673A.jpeg?auth=3e94335e4792b37899432b5487705c3bfe151d50db9e95b9050cbd0bab17cfec&smart=true&width=1920&height=1080"
     }
   ]
 }
