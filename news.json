@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 3:22 PM ET",
+  "generated_at": "Dec 23, 2026, 3:26 PM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798057370808,
+  "updated_ts": 1798057570449,
   "articles": [
     {
       "title": "Russian drone damages Canadian building in Ukraine",
@@ -10,7 +10,7 @@
       "snippet": "Prime Minister Mark Carney is condemning what he calls a “large-scale” attack on Ukraine after Russian missile and drone strikes killed 17 people and damaged a building housing Government of Canada accommodations in…",
       "image": "https://www.ctvnews.ca/resizer/v2/WFJKA5AGGZFD5O2TB3KDO45FMM.jpg?auth=32a3b48a31c687af4e89838d4146321f3b38d9af0bd04a826ad52c9511b6ea52&smart=true&width=3000&height=1688",
       "time": "Dec 23, 2:42 PM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "ca",
       "ts": 1798054922000
     },
@@ -170,7 +170,7 @@
       "snippet": "Prime Minister Mark Carney is condemning what he calls a “large-scale” attack on Ukraine after Russian missile and drone strikes killed 17 people and damaged a building housing Government of Canada accommodations in…",
       "image": "https://www.ctvnews.ca/resizer/v2/WFJKA5AGGZFD5O2TB3KDO45FMM.jpg?auth=32a3b48a31c687af4e89838d4146321f3b38d9af0bd04a826ad52c9511b6ea52&smart=true&width=3000&height=1688",
       "time": "Dec 23, 2:42 PM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "ca",
       "ts": 1798054922000
     },
@@ -495,8 +495,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
@@ -585,6 +585,33 @@
   ],
   "ticker": [
     {
+      "time": "3:35 PM",
+      "title": "CP24 — Winter storms forecast across Canada through holidays",
+      "url": "https://www.cp24.com/weather/2026/12/23/winter-storms-across-canada-threaten-holiday-travel-ahead-of-christmas/",
+      "ts": 1798058144000,
+      "region": "ca",
+      "snippet": "Holiday travellers across Canada could face further disruptions as several provinces contend with a variety of winter storms — and their aftermath.",
+      "image": "https://www.cp24.com/resizer/v2/76FBD33ZK5BYQ24DSWZCQMY2U4.jpg?auth=c47a54744435fa73c9376d00e4bc40f1a75a0345623884e574c9d6cb584dd743&smart=true&width=1400&height=931"
+    },
+    {
+      "time": "3:33 PM",
+      "title": "CP24 — Will cyberattacks make cash king once again?",
+      "url": "https://www.cp24.com/news/world/2026/12/23/will-cyberattacks-make-cash-king-once-again/",
+      "ts": 1798058031000,
+      "region": "ca",
+      "snippet": "Cash has been sliding in popularity for years as people turn to cards, phones and crypto, but could the threat of debilitating cyberattacks turn that around?",
+      "image": "https://www.cp24.com/resizer/v2/NECZUA3OQTPES5LDIJEG56GZ6U.jpg?auth=612017e649a0c858815f717707c4be9c790f3298b080db80c9d0ad8355941880&smart=true&width=1020&height=574"
+    },
+    {
+      "time": "3:22 PM",
+      "title": "CNBC — SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "ts": 1798057365000,
+      "region": "us",
+      "snippet": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108527173-17939031852025-04-11t081630z_353253419_rc2zudaxjbzh_rtrmadp_0_ukraine-crisis-pokrovsk-starlink.jpeg?v=1793903207&w=1920&h=1080"
+    },
+    {
       "time": "3:21 PM",
       "title": "CNBC — S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
       "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
@@ -594,13 +621,13 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108571097-1797356425442-gettyimages-2309853085-mms17838_rxxkn7r6.jpeg?v=1797356555&w=1920&h=1080"
     },
     {
-      "time": "3:18 PM",
-      "title": "CNBC — SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "ts": 1798057137000,
+      "time": "3:21 PM",
+      "title": "MarketWatch — Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
+      "url": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
+      "ts": 1798057260000,
       "region": "us",
-      "snippet": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108527173-17939031852025-04-11t081630z_353253419_rc2zudaxjbzh_rtrmadp_0_ukraine-crisis-pokrovsk-starlink.jpeg?v=1793903207&w=1920&h=1080"
+      "snippet": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.",
+      "image": "https://images.mktw.net/im-22206105"
     },
     {
       "time": "3:16 PM",
@@ -665,32 +692,6 @@
       "region": "us",
       "snippet": "A U.S. federal judge on Wednesday temporarily halted a plan by the Trump administration to deport thousands of Somali refugees it claims could pose a national security threat.",
       "image": "https://www.cp24.com/resizer/v2/44JY754TBZSUP5ON5SFT4HTN7I.jpg?auth=471fe94af4b3deeb9717c11889dbafa9227356ed3a773aa1488bb6b9da8bf4a9&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "2:54 PM",
-      "title": "Investing.com — Brazil’s Lula names Camilo Santana to key chief of staff post",
-      "url": "https://www.investing.com/news/stock-market-news/brazils-lula-names-camilo-santana-to-key-chief-of-staff-post-5102796",
-      "ts": 1798055659000,
-      "region": "world",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBM1IX_L.jpg"
-    },
-    {
-      "time": "2:51 PM",
-      "title": "MarketWatch — Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
-      "url": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
-      "ts": 1798055460000,
-      "region": "us",
-      "snippet": "Carvana, Airbnb and a little-known manufacturing marketplace are among favored internet picks.",
-      "image": "https://images.mktw.net/im-26882294"
-    },
-    {
-      "time": "2:48 PM",
-      "title": "CP24 — UN set to give final approval to Catherine Pollard as caretaker secretary-general",
-      "url": "https://www.cp24.com/news/world/2026/12/23/un-set-to-give-final-approval-to-catherine-pollard-as-caretaker-secretary-general/",
-      "ts": 1798055305000,
-      "region": "world",
-      "snippet": "The United Nations is set to give final approval Wednesday for senior U.N. official Catherine Pollard to run the global organization as a caretaker secretary-general starting Jan. 1, while the deeply divided Security…",
-      "image": "https://www.cp24.com/resizer/v2/RMLNSDX4WL5ZADFOVCKL6IAU7E.jpg?auth=8d56328c0f005883ada7867aa3d0da5c563371d70f16018f66f4e79f6d5d32a6&smart=true&width=1400&height=863"
     }
   ]
 }
