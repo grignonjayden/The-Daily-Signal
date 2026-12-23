@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 22, 2026, 11:29 PM ET",
+  "generated_at": "Dec 22, 2026, 11:32 PM ET",
   "date_key": "2026-12-22",
-  "updated_ts": 1798000153089,
+  "updated_ts": 1798000353284,
   "articles": [
     {
       "title": "Why Team Canada will be wearing generic jerseys at the 2027 World Juniors",
@@ -126,17 +126,6 @@
       "ts": 1797952516000
     },
     {
-      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-      "snippet": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8058x5372+0+0/resize/8058x5372!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe5%2F1b%2Ff5957eba47db8d486e8b24c93079%2Fap26337671041054.jpg",
-      "time": "Dec 22, 8:19 AM",
-      "coverage": 5,
-      "region": "us",
-      "ts": 1797945590000
-    },
-    {
       "title": "Nova Scotia approves EverWind's backup power plan at its $10-billion AI data centre",
       "source": "Global News",
       "url": "https://globalnews.ca/news/12203213/everwind-ai-data-centre-backup-power-plan/",
@@ -157,6 +146,17 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1797962066000
+    },
+    {
+      "title": "B.C. says massive KSM mine is substantially started, after court-ordered reassessment",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-says-massive-ksm-mine-is-substantially-started-after-court-ordered-reassessment/article_019305bf-d94c-584f-bb6b-b2b9c74a0a9c.html",
+      "snippet": "VICTORIA - British Columbia's Environmental Assessment Office has determined a huge copper and gold mine in the province's northwest has been substantially started, a designation meaning an environmental assessment…",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/0c/90c93a6d-6dcd-5104-b0fa-4d36dbf4ae36/6b2b12850ee06.image.jpg?resize=300%2C200",
+      "time": "Dec 22, 7:12 PM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1797984775000
     }
   ],
   "articles_ca": [
@@ -364,17 +364,6 @@
       "ts": 1797976591000
     },
     {
-      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-      "snippet": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8058x5372+0+0/resize/8058x5372!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe5%2F1b%2Ff5957eba47db8d486e8b24c93079%2Fap26337671041054.jpg",
-      "time": "Dec 22, 8:19 AM",
-      "coverage": 5,
-      "region": "us",
-      "ts": 1797945590000
-    },
-    {
       "title": "Clint Eastwood, icon of machismo and masterful storyteller, dead at 96",
       "source": "CP24",
       "url": "https://www.cp24.com/news/entertainment/2026/12/23/clint-eastwood-legendary-actor-and-director-dead-at-96/",
@@ -396,6 +385,17 @@
       "region": "us",
       "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
       "ts": 1797995309000
+    },
+    {
+      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+      "snippet": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8058x5372+0+0/resize/8058x5372!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe5%2F1b%2Ff5957eba47db8d486e8b24c93079%2Fap26337671041054.jpg",
+      "time": "Dec 22, 8:19 AM",
+      "coverage": 4,
+      "region": "us",
+      "ts": 1797945590000
     },
     {
       "title": "Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite",
@@ -499,6 +499,7 @@
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -586,6 +587,24 @@
   ],
   "ticker": [
     {
+      "time": "11:41 PM",
+      "title": "CP24 — PETA asks Norad to ditch the reindeer from their Santa tracker",
+      "url": "https://www.cp24.com/news/world/2026/12/22/santa-should-let-reindeer-retire-switch-to-electric-sleigh-peta-urges-norad-ahead-of-christmas/",
+      "ts": 1798000893000,
+      "region": "ca",
+      "snippet": "In an open letter, PETA proposed to Norad that Santa Claus use an electric sleigh instead of the traditional reindeer-powered ride, offering a more animal-friendly alternative.",
+      "image": "https://www.cp24.com/resizer/v2/SP4DRCXWGNDXLNGEFDQWNGDPGY.jpg?auth=db7fa43de4554b8f3bfea7b696a1930771b95dca49fccd33c2068aafb834ed2f&smart=true&width=8640&height=5760"
+    },
+    {
+      "time": "11:39 PM",
+      "title": "CTV News — ‘It’s a lifetime sentence’: Families of impaired driving victims urge people to make safe choices",
+      "url": "https://www.ctvnews.ca/canada/article/its-a-lifetime-sentence-families-of-impaired-driving-victims-urge-people-to-make-safe-choices/",
+      "ts": 1798000796000,
+      "region": "ca",
+      "snippet": "Winnipeg Police Service is holding its holiday check stop program. So far, 58 drivers have been found to be under the influence of alcohol or drugs, including 21 in the program’s third week.",
+      "image": "https://www.ctvnews.ca/resizer/v2/ANH7D54MDRDRRPZRGOEATZ6BDE.jpeg?auth=66d1d23a392fd9f78d7dd7f6786bc9b5271c712d0fca73cc5f17605a012ab939&smart=true&width=1920&height=1080"
+    },
+    {
       "time": "11:29 PM",
       "title": "CP24 — Motorcyclist seriously injured in Brampton collision",
       "url": "https://www.cp24.com/local/peel/2026/12/23/motorcyclist-seriously-injured-in-brampton-collision/",
@@ -671,23 +690,6 @@
       "snippet": "Thailand’s first venture capital-backed startup to go public is offering a rare bright spot for a stock market where new listings have fallen to the lowest level in at least 24 years despite a double-digit rally in…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "10:52 PM",
-      "title": "CityNews — Pedestrian struck by vehicle in Richmond Hill",
-      "url": "https://toronto.citynews.ca/2026/12/22/pedestrian-struck-by-vehicle-in-richmond-hill-3/",
-      "ts": 1797997956000,
-      "region": "ca",
-      "snippet": "A pedestrian has suffered serious injuries after being struck by a vehicle in Richmond Hill. York police were called to Highway 7 East and Times Avenue just before 9 p.m. for reports of a collision. The pedestrian…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/07/25/York-Region-Police-cruiser-CITY.jpeg"
-    },
-    {
-      "time": "10:45 PM",
-      "title": "Investing.com — Brookfield to sell Australian rail business to state for $2 billion",
-      "url": "https://www.investing.com/news/stock-market-news/brookfield-to-sell-australian-rail-business-to-state-for-2-billion-5101943",
-      "ts": 1797997544000,
-      "region": "ca",
-      "image": "https://content-media.investing.com/news/LYNXNPEB7G0WB_M.jpg"
     }
   ]
 }
