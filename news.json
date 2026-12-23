@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 6:16 AM ET",
+  "generated_at": "Dec 23, 2026, 6:19 AM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798024562857,
+  "updated_ts": 1798024763058,
   "articles": [
     {
       "title": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
@@ -505,8 +505,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -594,6 +594,24 @@
   ],
   "ticker": [
     {
+      "time": "6:15 AM",
+      "title": "MarketWatch — My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "ts": 1798024500000,
+      "region": "us",
+      "snippet": "“Her employer does not offer any retirement plan.”",
+      "image": "https://images.mktw.net/im-85577589"
+    },
+    {
+      "time": "6:13 AM",
+      "title": "Globe and Mail — Morning Update: Ontario’s diploma integrity",
+      "url": "https://www.theglobeandmail.com/canada/article-morning-update-ontarios-diploma-integrity/",
+      "ts": 1798024388000,
+      "region": "ca",
+      "snippet": "Also in today’s edition: the power of awe and our year-end news quiz",
+      "image": "https://www.theglobeandmail.com/resizer/v2/LOSDR5XD7NHFJBPTUGWZTMKTWE.JPG?auth=ec9ff26f3c7eb1c873d98bd690db9209038dd5be88bef950e0c3c016b490d134&smart=true&width=6192&height=4038"
+    },
+    {
       "time": "6:07 AM",
       "title": "CP24 — Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
       "url": "https://www.cp24.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/",
@@ -680,24 +698,6 @@
       "region": "ca",
       "snippet": "This year was an odyssey packed with big stories, but how well do you remember them?",
       "image": "https://www.theglobeandmail.com/resizer/v2/KCFPD7Q7D5HU5GXB2X5EQPGI6M.jpg?auth=96f81f840665974fad8bbc97c9106536119e55685c6839d594196d890467139e&smart=true&width=1600&height=1066"
-    },
-    {
-      "time": "6:00 AM",
-      "title": "Globe and Mail — How the renos in Ottawa’s parliamentary precinct are shaping up so far",
-      "url": "https://www.theglobeandmail.com/politics/article-ottawa-parliament-supreme-court-renovations-update/",
-      "ts": 1798023600000,
-      "region": "ca",
-      "snippet": "Centre Block, the Supreme Court and Block 2 are undergoing a major overhaul, with a bill in the billions",
-      "image": "https://www.theglobeandmail.com/resizer/v2/AXCZN62LVBGWFFP36CTWQZYSQ4.JPG?auth=45876e74b0493e6d4fcc0cf2450647ea00ac12028ec41ade92f13a1c4c5970fe&smart=true&width=5336&height=3557"
-    },
-    {
-      "time": "6:00 AM",
-      "title": "BNN Bloomberg — Should you bet against the biggest companies?: Jon Erlichman",
-      "url": "https://www.bnnbloomberg.ca/ticker-take/2026/12/23/should-you-bet-against-the-biggest-companies-jon-erlichman/",
-      "ts": 1798023600000,
-      "region": "ca",
-      "snippet": "Some of the biggest companies in the market have lost momentum this year. But in a world dominated by passive investing, a key question heading into 2027 is whether it makes sense to bet against them.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/ZKFAU2LKQ5CCLDF2SLBRFGIGNE.jpg?auth=3e5aace0cf45b14dd9072e4b6fb1bcc0b64acffa1a6c885a9e74533a12bfa647&smart=true&width=8256&height=5504"
     }
   ]
 }
