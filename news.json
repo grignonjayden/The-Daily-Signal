@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 22, 2026, 11:19 PM ET",
+  "generated_at": "Dec 22, 2026, 11:22 PM ET",
   "date_key": "2026-12-22",
-  "updated_ts": 1797999544286,
+  "updated_ts": 1797999742613,
   "articles": [
     {
       "title": "Why Team Canada will be wearing generic jerseys at the 2027 World Juniors",
@@ -442,6 +442,18 @@
       "ts": 1797973200000
     },
     {
+      "title": "Costco cutting prices on popular items after receiving tariff refunds",
+      "source": "Fox Business",
+      "url": "https://www.foxbusiness.com/markets/costco-cutting-prices-popular-items-after-receiving-tariff-refunds",
+      "snippet": "Costco is turning $489 million in IEEPA tariff refunds into lower prices on ribeye steaks, Kirkland coffee, Christmas trees and more, Ron Vachris says.",
+      "image": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2025/01/costco.jpg",
+      "time": "Dec 22, 3:59 PM",
+      "coverage": 2,
+      "region": "us",
+      "affects": "Trade rules decide what Canadian exporters can sell in the U.S., our biggest customer.",
+      "ts": 1797973194000
+    },
+    {
       "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
@@ -461,17 +473,6 @@
       "region": "world",
       "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
       "ts": 1797996718000
-    },
-    {
-      "title": "Wall Street Is Making More Money Than Ever on an Asian Stock Boom",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main",
-      "snippet": "Banks are reaping fees, traders are signing office leases and it seems like everyone is seeking a piece of the AI-fueled boom in Asian markets.",
-      "image": "https://images.wsj.net/im-89743792",
-      "time": "Dec 22, 10:00 PM",
-      "region": "us",
-      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1797994800000
     }
   ],
   "outlets": [
@@ -493,8 +494,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -581,6 +582,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "11:29 PM",
+      "title": "CP24 — Motorcyclist seriously injured in Brampton collision",
+      "url": "https://www.cp24.com/local/peel/2026/12/23/motorcyclist-seriously-injured-in-brampton-collision/",
+      "ts": 1798000149000,
+      "region": "ca",
+      "snippet": "A motorcyclist has been seriously injured in a collision in Brampton, Peel police say.",
+      "image": "https://www.cp24.com/resizer/v2/VJHNVJZJGBBDLDFM6M4ICVIO5I.jpg?auth=32e54ed5860f2ad630f63e70dafb3a82e1a6110963cc31ce2d4745c742172138&smart=true&width=5712&height=3213"
+    },
     {
       "time": "11:18 PM",
       "title": "CNBC — Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
@@ -678,15 +688,6 @@
       "region": "ca",
       "snippet": "The holiday season is in full swing in Toronto and GTHA with Christmas just days away, if you are making last-minute shopping plans or just planning for the season, here is everything that is open and closed on…",
       "image": "https://www.cp24.com/resizer/v2/WFKS6XAOEBA45I5GKMYYUFI75U.JPG?auth=5dfa0cd5906c04ab8a748303e76b3a529de5ee8c88cbc0a920fea67b9645f9c0&smart=true&width=5000&height=3333"
-    },
-    {
-      "time": "10:01 PM",
-      "title": "CP24 — Child taken to hospital after being struck by driver of vehicle in Etobicoke",
-      "url": "https://www.cp24.com/local/toronto/2026/12/22/child-struck-by-driver-of-vehicle-in-etobicoke/",
-      "ts": 1797994867000,
-      "region": "ca",
-      "snippet": "An investigation is currently ongoing, and police are asking those in the area to expect traffic delays and to consider alternate routes.",
-      "image": "https://www.cp24.com/resizer/v2/ACCMEGMNA5BBNEYQCCFBNCKIII.png?auth=2c349ab8549c09bbcd29de593380d9e3609e51ee939faef1b8fa77ce3e19db48&smart=true&width=1920&height=1080"
     }
   ]
 }
