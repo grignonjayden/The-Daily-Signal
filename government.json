@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 23, 2026, 2:01 PM ET",
+  "generated_at": "Dec 23, 2026, 2:35 PM ET",
   "date_key": "2026-12-23",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -160,6 +160,18 @@
       "group": "policy"
     },
     {
+      "title": "Economy rebounds in October but Q4 is tracking below Bank of Canada's forecast",
+      "url": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883?cmp=rss",
+      "image": "https://i.cbc.ca/ais/738a31b9-a709-40fe-9970-d60ba15b7318,1798052803528/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 23",
+      "date": "2026-12-23T14:10:23.000Z",
+      "group": "policy"
+    },
+    {
       "title": "Release of the Bank of Canada’s summary of deliberations",
       "url": "https://www.bankofcanada.ca/2026/12/release-bank-canada-summary-deliberations-2026-12-23/",
       "image": "https://www.bankofcanada.ca/wp-content/uploads/2018/05/4.jpg",
@@ -193,18 +205,6 @@
       "sector": "Monetary",
       "time": "Dec 18",
       "date": "2026-12-18T12:30:30.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Second piece of legislation passes to implement Budget 2025: Canada Strong",
-      "url": "https://www.canada.ca/en/department-finance/news/2026/12/second-piece-of-legislation-passes-to-implement-budget-2025-canada-strong.html",
-      "image": "",
-      "source": "Finance Canada",
-      "badge": "FIN",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Dec 16",
-      "date": "2026-12-16T22:23:55.000Z",
       "group": "policy"
     }
   ],
@@ -251,11 +251,11 @@
     {
       "source": "CBC News",
       "fetched": 40,
-      "kept": 2
+      "kept": 3
     },
     {
-      "source": "CP24",
-      "fetched": 200,
+      "source": "Finance Canada",
+      "fetched": 20,
       "kept": 4
     },
     {
@@ -269,6 +269,11 @@
       "kept": 0
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
+    },
+    {
       "source": "CDEV",
       "fetched": 0,
       "kept": 0
@@ -277,11 +282,6 @@
       "source": "ISED",
       "fetched": 20,
       "kept": 2
-    },
-    {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 4
     }
   ]
 }
