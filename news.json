@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 4:30 PM ET",
+  "generated_at": "Dec 23, 2026, 4:34 PM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798061450150,
+  "updated_ts": 1798061650000,
   "articles": [
     {
       "title": "Russian drone damages Canadian building in Ukraine",
@@ -26,6 +26,17 @@
       "ts": 1798053688000
     },
     {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108278350-17736693212026-03-16t132532z_1775551828_rc2p5kaagqj7_rtrmadp_0_usa-china.jpeg?v=1773669380&w=1920&h=1080",
+      "time": "Dec 23, 4:27 PM",
+      "coverage": 7,
+      "region": "us",
+      "ts": 1798061258000
+    },
+    {
       "title": "Wiseman meets with Democrats ahead of changeover in Congress",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/politics/article/wiseman-meets-with-democrats-ahead-of-changeover-in-congress/",
@@ -36,17 +47,6 @@
       "region": "ca",
       "canus": true,
       "ts": 1798054304000
-    },
-    {
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108278350-17736693212026-03-16t132532z_1775551828_rc2p5kaagqj7_rtrmadp_0_usa-china.jpeg?v=1773669380&w=1920&h=1080",
-      "time": "Dec 23, 4:27 PM",
-      "coverage": 6,
-      "region": "us",
-      "ts": 1798061258000
     },
     {
       "title": "Winter storms across Canada threaten holiday travel ahead of Christmas",
@@ -324,7 +324,7 @@
       "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
       "image": "https://image.cnbcfm.com/api/v1/image/108278350-17736693212026-03-16t132532z_1775551828_rc2p5kaagqj7_rtrmadp_0_usa-china.jpeg?v=1773669380&w=1920&h=1080",
       "time": "Dec 23, 4:27 PM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "us",
       "ts": 1798061258000
     },
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -603,6 +603,15 @@
       "image": "https://www.cp24.com/resizer/v2/UZEQTVIB2QTWHI3GOUZFW66EM4.jpg?auth=ca8e1d5b6eadbbbb164bf04829f6300641c0b435c4b9ee6fc9e0a93e199b0f18&smart=true&width=1400&height=853"
     },
     {
+      "time": "4:30 PM",
+      "title": "MarketWatch — ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "ts": 1798061400000,
+      "region": "us",
+      "snippet": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "image": "https://images.mktw.net/im-88436405"
+    },
+    {
       "time": "4:28 PM",
       "title": "CNBC — Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended: Live updates",
       "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
@@ -619,6 +628,16 @@
       "region": "us",
       "snippet": "Plus, Treasurys shrug off inflation data and SpaceX gains",
       "image": "https://images.wsj.net/im-75135609"
+    },
+    {
+      "time": "4:25 PM",
+      "title": "Bloomberg — Massachusetts Opts Into Trump’s School Choice Program on a Lag",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/massachusetts-opts-into-trump-s-school-choice-program-on-a-lag",
+      "ts": 1798061159000,
+      "region": "us",
+      "snippet": "Massachusetts Governor Maura Healey agreed to participate in President Donald Trump’s divisive federal school choice program but will delay her state’s entry until 2028.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "4:25 PM",
@@ -672,23 +691,6 @@
       "region": "us",
       "snippet": "The family of an Illinois doctor killed in a 2025 crash has sued Tesla TSLA.O, alleging the company’s driver-assistance software failed to warn or brake after detecting a semi-truck crossing the car’s path on a highway.",
       "image": "https://www.cp24.com/resizer/v2/MJXFFKYFX6W3G43XM6BFZFHG4E.jpg?auth=fefab2dd294f28594b220d4ec7340d6d56c6e3c762de1b813770248ede839a3c&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "4:11 PM",
-      "title": "Investing.com — Resources Connection stock surges on $74M Countsy unit sale",
-      "url": "https://www.investing.com/news/stock-market-news/resources-connection-stock-surges-on-74m-countsy-unit-sale-5102892",
-      "ts": 1798060272000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXMPEM4D1J3_1200_L.jpg"
-    },
-    {
-      "time": "4:10 PM",
-      "title": "CP24 — Edmonton sports centre only Canadian project to earn international architecture award",
-      "url": "https://www.cp24.com/news/canada/2026/12/23/edmonton-sports-centre-only-canadian-project-to-earn-international-architecture-award/",
-      "ts": 1798060232000,
-      "region": "ca",
-      "snippet": "The Coronation Sports and Recreation Centre has earned international recognition from an architecture and design awarding body.",
-      "image": "https://www.cp24.com/resizer/v2/SXKZSJI2QRAABMQ2Y2ILN4WZEQ.png?auth=68591eb31923a7dd8140421befbedc432d9136fdad86c53b536e3fdf5f6be466&smart=true&width=1920&height=1080"
     }
   ]
 }
