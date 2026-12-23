@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 7:23 AM ET",
+  "generated_at": "Dec 23, 2026, 7:27 AM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798028621557,
+  "updated_ts": 1798028822755,
   "articles": [
     {
       "title": "Winter storms across Canada threaten holiday travel ahead of Christmas",
@@ -13,17 +13,6 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1798028568000
-    },
-    {
-      "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say: Reuters exclusive",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
-      "snippet": "China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for sweeping U.S. legislation aimed at its access to advanced artificial intelligence chips and…",
-      "image": "https://www.cp24.com/resizer/v2/JJPZJENJERKTUNNY4QNDAA33S4.jpg?auth=cc1a6e01c6c8835952de7912786dd9262f4cc647c2154ccc27372a61c5d4e123&smart=true&width=1400&height=933",
-      "time": "Dec 23, 5:49 AM",
-      "coverage": 6,
-      "region": "us",
-      "ts": 1798022991000
     },
     {
       "title": "Man arrested after allegedly assaulting Hamilton police officer, stealing cruiser",
@@ -46,6 +35,17 @@
       "coverage": 5,
       "region": "us",
       "ts": 1798023543000
+    },
+    {
+      "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say: Reuters exclusive",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+      "snippet": "China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for sweeping U.S. legislation aimed at its access to advanced artificial intelligence chips and…",
+      "image": "https://www.cp24.com/resizer/v2/JJPZJENJERKTUNNY4QNDAA33S4.jpg?auth=cc1a6e01c6c8835952de7912786dd9262f4cc647c2154ccc27372a61c5d4e123&smart=true&width=1400&height=933",
+      "time": "Dec 23, 5:49 AM",
+      "coverage": 5,
+      "region": "us",
+      "ts": 1798022991000
     },
     {
       "title": "Stock Futures Largely Steady Ahead of U.S. Inflation Data",
@@ -321,17 +321,6 @@
   ],
   "articles_us": [
     {
-      "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say: Reuters exclusive",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
-      "snippet": "China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for sweeping U.S. legislation aimed at its access to advanced artificial intelligence chips and…",
-      "image": "https://www.cp24.com/resizer/v2/JJPZJENJERKTUNNY4QNDAA33S4.jpg?auth=cc1a6e01c6c8835952de7912786dd9262f4cc647c2154ccc27372a61c5d4e123&smart=true&width=1400&height=933",
-      "time": "Dec 23, 5:49 AM",
-      "coverage": 6,
-      "region": "us",
-      "ts": 1798022991000
-    },
-    {
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
@@ -341,6 +330,17 @@
       "coverage": 5,
       "region": "us",
       "ts": 1798023543000
+    },
+    {
+      "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say: Reuters exclusive",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+      "snippet": "China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for sweeping U.S. legislation aimed at its access to advanced artificial intelligence chips and…",
+      "image": "https://www.cp24.com/resizer/v2/JJPZJENJERKTUNNY4QNDAA33S4.jpg?auth=cc1a6e01c6c8835952de7912786dd9262f4cc647c2154ccc27372a61c5d4e123&smart=true&width=1400&height=933",
+      "time": "Dec 23, 5:49 AM",
+      "coverage": 5,
+      "region": "us",
+      "ts": 1798022991000
     },
     {
       "title": "Stock Futures Largely Steady Ahead of U.S. Inflation Data",
@@ -501,10 +501,9 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Federal Reserve: HTTP 404 · https://www.federalreserve.gov/feeds/press_all.xml",
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Financial Post: The operation was aborted due to timeout · https://financialpost.com/category/news/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -550,6 +549,16 @@
       "ts": 1797946200000
     },
     {
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "snippet": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 21, 4:00 PM",
+      "ts": 1797886800000
+    },
+    {
       "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
       "source": "U.S. SEC",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
@@ -568,9 +577,27 @@
       "fallback_image": true,
       "time": "Dec 18, 4:12 PM",
       "ts": 1797628359000
+    },
+    {
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "snippet": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 17, 3:30 PM",
+      "ts": 1797539400000
     }
   ],
   "ticker": [
+    {
+      "time": "7:24 AM",
+      "title": "Investing.com — BofA’s Top Picks for 2027 have Growth, Deal Firepower and a Dash of Takeover Buzz",
+      "url": "https://www.investing.com/news/stock-market-news/bofas-top-picks-for-2027-have-growth-deal-firepower-and-a-dash-of-takeover-buzz-5102252",
+      "ts": 1798028640000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg"
+    },
     {
       "time": "7:20 AM",
       "title": "MarketWatch — Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
@@ -579,6 +606,23 @@
       "region": "us",
       "snippet": "With exports to Asia of Nvidia’s industry-leading chips under the spotlight, reshoring a significant portion of revenue to the U.S. is good news for the California-headquartered chip designer.",
       "image": "https://images.mktw.net/im-30193644"
+    },
+    {
+      "time": "7:18 AM",
+      "title": "CP24 — Spain’s new parliament meets as conservatives and far right negotiate coalition deal",
+      "url": "https://www.cp24.com/news/world/2026/12/23/spains-new-parliament-meets-as-conservatives-and-far-right-negotiate-coalition-deal/",
+      "ts": 1798028313000,
+      "region": "ca",
+      "snippet": "Spain’s new parliament met for the first time on Wednesday following last month’s national election as conservative and far-right parties continued private talks on forming a coalition government.",
+      "image": "https://www.cp24.com/resizer/v2/I3KHPK6PZBEN55ZT2WWAMKKRVE.jpg?auth=1963f80bbb827c395a5489798b0a994cad3191a24fd2f234e599e3d627edc8e4&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "7:18 AM",
+      "title": "Investing.com — Pakistani airstrike in Afghanistan kills 12, Taliban says, amid mine attack tensions",
+      "url": "https://www.investing.com/news/stock-market-news/pakistani-airstrike-in-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions-5102250",
+      "ts": 1798028301000,
+      "region": "us",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBM0VC_L.jpg"
     },
     {
       "time": "7:17 AM",
@@ -620,12 +664,28 @@
     },
     {
       "time": "7:10 AM",
+      "title": "Investing.com — Why is Xerox stock surging today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-xerox-stock-surging-today-93CH-5102238",
+      "ts": 1798027839000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
+    },
+    {
+      "time": "7:10 AM",
       "title": "CP24 — Finnish fighter jets shoot down suspected drone flying over Finland's airspace",
       "url": "https://www.cp24.com/news/world/2026/12/23/finnish-fighter-jets-shoot-down-suspected-drone-flying-over-finlands-airspace/",
       "ts": 1798027832000,
       "region": "ca",
       "snippet": "Finnish fighter jets shot down what was believed to be a drone flying through Finland’s airspace on Wednesday, the air force said.",
       "image": "https://www.cp24.com/resizer/v2/3KFLXRWEVBBQVAIEIO62RDWJDU.jpg?auth=839d68428687941751db3fa384e751b3328c56eaf3facf6f4f3a09a37b846b1e&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "7:09 AM",
+      "title": "Investing.com — Citi sees Anthropic revenue topping $1 trillion by 2031, backs $185 target",
+      "url": "https://www.investing.com/news/stock-market-news/citi-sees-anthropic-revenue-topping-1-trillion-by-2031-backs-185-target-5102235",
+      "ts": 1798027762000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/moved_LYNXNPEMAI2JW_L.jpg"
     },
     {
       "time": "7:07 AM",
@@ -635,52 +695,6 @@
       "region": "us",
       "snippet": "Very few causes have the political power for MAGA to turn the tides against their leader – the Epstein files top that list. In a stunning non-partisan act of defiance, America's Republican Congress overturned…",
       "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/11/48acb3c9bd527d8169416f98024a044bbb6360bb6684d8a1085dc8225b8c6a2e.jpg"
-    },
-    {
-      "time": "7:06 AM",
-      "title": "BBC — Why are tensions high between the US and Cuba right now?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "ts": 1798027583000,
-      "region": "us",
-      "snippet": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-    },
-    {
-      "time": "7:06 AM",
-      "title": "Bloomberg — Dangote Refinery Weighs Free-Float Boost to Meet New Bourse Rule",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/dangote-refinery-weighs-free-float-boost-to-meet-new-bourse-rule",
-      "ts": 1798027565000,
-      "region": "us",
-      "snippet": "Dangote Petroleum Refinery and Petrochemicals FZE is weighing how to increase the number of shares in public hands to comply with tighter listing requirements that Nigeria’s bourse will introduce next month.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "7:04 AM",
-      "title": "Bloomberg — Saudi Arabia Set to Sell Stakes in Al Ittihad, Al Riyadh Football Clubs",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/saudi-arabia-set-to-sell-stakes-in-al-ittihad-al-riyadh-football-clubs",
-      "ts": 1798027498000,
-      "region": "us",
-      "snippet": "Saudi Arabia is moving closer to selling stakes in two more domestic football clubs, according to Asharq Bloomberg, advancing efforts to draw investors as the kingdom refocuses its spending priorities.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "7:03 AM",
-      "title": "Investing.com — U.S. stock futures stabilize with key inflation report ahead",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
-      "ts": 1798027420000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXMPEM4K17E_1200_L.jpg"
-    },
-    {
-      "time": "7:01 AM",
-      "title": "CP24 — Austrian man fined 150 euros over loud alarm clock",
-      "url": "https://www.cp24.com/news/world/2026/12/23/austrian-man-fined-150-euros-over-loud-alarm-clock/",
-      "ts": 1798027309000,
-      "region": "ca",
-      "snippet": "A man in rural Austria was fined 150 euros (US$160) because his loud alarm clock repeatedly disturbed the neighbours, local authorities said Wednesday.",
-      "image": "https://www.cp24.com/resizer/v2/FK3PBSLMDBWY666TIR3UBOK2VE.jpg?auth=6cb312e88d626e5d1e4482dccc49250d289144af15c87316cb9f9a400fbe4151&smart=true&width=1020&height=572"
     }
   ]
 }
