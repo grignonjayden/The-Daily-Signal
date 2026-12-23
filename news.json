@@ -1,21 +1,8 @@
 {
-  "generated_at": "Dec 23, 2026, 6:26 AM ET",
+  "generated_at": "Dec 23, 2026, 6:29 AM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798025164440,
+  "updated_ts": 1798025364963,
   "articles": [
-    {
-      "title": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
-      "snippet": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 23, 2:47 AM",
-      "coverage": 6,
-      "region": "us",
-      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
-      "ts": 1798012068000
-    },
     {
       "title": "Winter storms across Canada threaten holiday travel ahead of Christmas",
       "source": "Toronto Star",
@@ -26,6 +13,17 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1798022880000
+    },
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "snippet": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+      "time": "Dec 23, 5:59 AM",
+      "coverage": 5,
+      "region": "us",
+      "ts": 1798023543000
     },
     {
       "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say: Reuters exclusive",
@@ -323,17 +321,15 @@
   ],
   "articles_us": [
     {
-      "title": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
-      "snippet": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 23, 2:47 AM",
-      "coverage": 6,
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "snippet": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+      "time": "Dec 23, 5:59 AM",
+      "coverage": 5,
       "region": "us",
-      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
-      "ts": 1798012068000
+      "ts": 1798023543000
     },
     {
       "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say: Reuters exclusive",
@@ -475,15 +471,16 @@
       "ts": 1798024121000
     },
     {
-      "title": "Belgium’s December 2026 inflation rises to 5.15%",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/belgiums-december-2026-inflation-rises-to-515-93CH-5102069",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXNPEC0Q0MJ_M.jpg",
-      "time": "Dec 23, 5:51 AM",
+      "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet",
+      "snippet": "An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region, with only a limited pool of aging carriers available to keep shipments flowing.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 23, 5:52 AM",
       "region": "us",
-      "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
-      "ts": 1798023100000
+      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
+      "ts": 1798023172000
     }
   ],
   "outlets": [
@@ -505,8 +502,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Financial Post: The operation was aborted due to timeout · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -612,6 +609,14 @@
       "image": "https://www.theglobeandmail.com/resizer/v2/UKTU3NJOZZHALDVEZK3YCWEKHY.JPG?auth=3380d7c30f452ca78ed343c9efe54013616d0953c09000035e15a26a7602fbd6&smart=true&width=4010&height=2673"
     },
     {
+      "time": "6:16 AM",
+      "title": "Investing.com — Why is TomTom stock surging today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-tomtom-stock-surging-today-93CH-5102132",
+      "ts": 1798024597000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
+    },
+    {
       "time": "6:15 AM",
       "title": "MarketWatch — My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
       "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
@@ -630,6 +635,30 @@
       "image": "https://www.theglobeandmail.com/resizer/v2/LOSDR5XD7NHFJBPTUGWZTMKTWE.JPG?auth=ec9ff26f3c7eb1c873d98bd690db9209038dd5be88bef950e0c3c016b490d134&smart=true&width=6192&height=4038"
     },
     {
+      "time": "6:12 AM",
+      "title": "Investing.com — TomTom launches €15 mln share buyback program; shares jump 5%",
+      "url": "https://www.investing.com/news/stock-market-news/tomtom-launches-15-mln-share-buyback-program-shares-jump-5-93CH-5102115",
+      "ts": 1798024376000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXNPEB9M0BY_M.jpg"
+    },
+    {
+      "time": "6:12 AM",
+      "title": "Investing.com — Major chip-gear makers facing revenue risks from tighter US curbs on China",
+      "url": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5101454",
+      "ts": 1798024353000,
+      "region": "world",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBL1S3_L.jpg"
+    },
+    {
+      "time": "6:07 AM",
+      "title": "Investing.com — Kering drops to 10-year low as investors lose patience with Gucci turnaround",
+      "url": "https://www.investing.com/news/stock-market-news/kering-drops-to-10year-low-as-investors-lose-patience-with-gucci-turnaround-5102100",
+      "ts": 1798024063000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXNPEA9M0V8_M.jpg"
+    },
+    {
       "time": "6:07 AM",
       "title": "CP24 — Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
       "url": "https://www.cp24.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/",
@@ -637,14 +666,6 @@
       "region": "world",
       "snippet": "A barrage of Russian ballistic missiles slammed into Kyiv, killing two people and injuring 20, including an eight-year-old child, Ukraine’s National Police said Wednesday. The deadly overnight attack came shortly…",
       "image": "https://www.cp24.com/resizer/v2/FGSQHY7F7YLIBIHS2TDYQDYFG4.jpg?auth=a54bd2bb8eba3a3dfc59a8dac2a1ed920f5d46ee2238c22793de1cc437c8179c&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "6:00 AM",
-      "title": "Investing.com — Major chip-gear makers facing revenue risks from tighter US curbs on China",
-      "url": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5101454",
-      "ts": 1798023640000,
-      "region": "world",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBL1S3_L.jpg"
     },
     {
       "time": "6:00 AM",
@@ -671,33 +692,6 @@
       "region": "ca",
       "snippet": "Blueprint known internally as Program Signal involves major asset sales, cost cuts and moratorium on acquisitions",
       "image": "https://www.theglobeandmail.com/resizer/v2/3B22WG6YGJFSXAGUZBQXWRARNI.JPG?auth=49c108f413e2775da707d1c3a44b10c3584ba8303d6c3405cd968e593dbad678&smart=true&width=6500&height=4333"
-    },
-    {
-      "time": "6:00 AM",
-      "title": "Globe and Mail — Ottawa tight-lipped about transition to encryption that quantum computers can’t break",
-      "url": "https://www.theglobeandmail.com/business/technology/article-federal-government-post-quantum-cryptography-ai-encryption/",
-      "ts": 1798023600000,
-      "region": "ca",
-      "snippet": "Federal departments and agencies were required to have plans in place for post-quantum cryptography several months ago",
-      "image": "https://www.theglobeandmail.com/resizer/v2/3KD2HJDU3JCRNPSZJBQD7PQCVQ.JPG?auth=a19fbe05fbc9d341d4503243280e3c52c57b1c15189aa8bf81c6a0987405d048&smart=true&width=8470&height=5647"
-    },
-    {
-      "time": "6:00 AM",
-      "title": "Globe and Mail — Test your memory of 2026 with our year-end news quiz",
-      "url": "https://www.theglobeandmail.com/canada/article-news-quiz-2026/",
-      "ts": 1798023600000,
-      "region": "ca",
-      "snippet": "This year was an odyssey packed with big stories, but how well do you remember them?",
-      "image": "https://www.theglobeandmail.com/resizer/v2/KCFPD7Q7D5HU5GXB2X5EQPGI6M.jpg?auth=96f81f840665974fad8bbc97c9106536119e55685c6839d594196d890467139e&smart=true&width=1600&height=1066"
-    },
-    {
-      "time": "6:00 AM",
-      "title": "Globe and Mail — Ontario Education Minister vows to hold private schools accountable after foreign-ownership revelations",
-      "url": "https://www.theglobeandmail.com/canada/article-ontario-education-minister-calandra-private-schools-foreign-ownership/",
-      "ts": 1798023600000,
-      "region": "ca",
-      "snippet": "Calandra under fire after Globe investigation finds schools are being sold to buyers in China and India",
-      "image": "https://www.theglobeandmail.com/resizer/v2/IX43NFPYPFGTFHLGNBXQRPKREU.JPG?auth=d093a10a4ed6d2b0ee9bd3cb30dc8c9686b2d76fab44b40b0ae78b0964f1cc4d&smart=true&width=6192&height=4128"
     }
   ]
 }
