@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 11:52 PM ET",
+  "generated_at": "Dec 23, 2026, 11:55 PM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798087936963,
+  "updated_ts": 1798088137330,
   "articles": [
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -458,16 +458,16 @@
       "ts": 1798062240000
     },
     {
-      "title": "Toyota Car Sales Fall For Tenth Month as China Slump Worsens",
+      "title": "Transport Fuels to Boost Indian Influence Over Global Oil Demand",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/toyota-car-sales-fall-for-tenth-month-as-china-slump-worsens",
-      "snippet": "Toyota Motor Corp.’s monthly global sales fell again due to a prolonged downturn in China, where electric vehicles have come to dominate the world’s largest automobile market as soaring energy prices weigh on demand…",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/transport-fuels-to-boost-indian-influence-over-global-oil-demand",
+      "snippet": "Transport fuels will drive Indian oil demand over the next decade, cementing the country’s position as a key engine of global consumption growth even as electric vehicles and biofuels make inroads.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 23, 11:30 PM",
-      "region": "world",
-      "affects": "Canada’s auto plants are built into U.S. supply chains.",
-      "ts": 1798086600000
+      "time": "Dec 23, 11:14 PM",
+      "region": "us",
+      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
+      "ts": 1798085662000
     },
     {
       "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
@@ -500,8 +500,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -644,16 +644,6 @@
       "image": "https://content-media.investing.com/news/moved_LYNXMPEL4K0QW_L.jpg"
     },
     {
-      "time": "11:14 PM",
-      "title": "Bloomberg — Transport Fuels to Boost Indian Influence Over Global Oil Demand",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/transport-fuels-to-boost-indian-influence-over-global-oil-demand",
-      "ts": 1798085662000,
-      "region": "us",
-      "snippet": "Transport fuels will drive Indian oil demand over the next decade, cementing the country’s position as a key engine of global consumption growth even as electric vehicles and biofuels make inroads.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
       "time": "11:02 PM",
       "title": "CP24 — Man struck by driver of vehicle in Scarborough",
       "url": "https://www.cp24.com/local/toronto/2026/12/24/man-struck-by-driver-of-vehicle-in-scarborough/",
@@ -696,6 +686,14 @@
       "ts": 1798083930000,
       "region": "us",
       "image": "https://content-media.investing.com/news/LYNXNPEC3B0CQ_M.jpg"
+    },
+    {
+      "time": "10:41 PM",
+      "title": "Investing.com — OpenAI to resume experimental AI use under tighter restrictions",
+      "url": "https://www.investing.com/news/stock-market-news/openai-to-resume-experimental-ai-use-under-tighter-restrictions-5103651",
+      "ts": 1798083680000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM5B1QY_L.jpg"
     }
   ]
 }
