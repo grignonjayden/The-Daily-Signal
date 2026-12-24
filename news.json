@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 24, 2026, 2:03 AM ET",
+  "generated_at": "Dec 24, 2026, 2:07 AM ET",
   "date_key": "2026-12-24",
-  "updated_ts": 1798095837534,
+  "updated_ts": 1798096037596,
   "articles": [
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -458,17 +458,6 @@
       "ts": 1798062240000
     },
     {
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "snippet": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
-      "time": "Dec 23, 7:36 AM",
-      "coverage": 2,
-      "region": "world",
-      "ts": 1798029377000
-    },
-    {
       "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
@@ -478,6 +467,16 @@
       "coverage": 2,
       "region": "us",
       "ts": 1798063980000
+    },
+    {
+      "title": "UBS sees 38% median upside across 33 European energy-transition stocks",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/ubs-sees-38-median-upside-across-33-european-energytransition-stocks-5103672",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM6N11N_L.jpg",
+      "time": "Dec 24, 1:42 AM",
+      "region": "world",
+      "ts": 1798094533000
     }
   ],
   "outlets": [
@@ -499,8 +498,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -588,6 +587,15 @@
   ],
   "ticker": [
     {
+      "time": "2:05 AM",
+      "title": "Bloomberg — Horizons Middle East & Africa 12/24/2026 (Video)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/horizons-middle-east-africa-12-24-2026-video",
+      "ts": 1798095937000,
+      "region": "world",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "1:53 AM",
       "title": "CP24 — Man seriously injured in collision on Hwy. 410 ramp in Brampton",
       "url": "https://www.cp24.com/local/peel/2026/12/24/man-seriously-injured-in-collision-on-hwy-410-ramp-in-brampton/",
@@ -613,14 +621,6 @@
       "region": "us",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "1:42 AM",
-      "title": "Investing.com — UBS sees 38% median upside across 33 European energy-transition stocks",
-      "url": "https://www.investing.com/news/stock-market-news/ubs-sees-38-median-upside-across-33-european-energytransition-stocks-5103672",
-      "ts": 1798094533000,
-      "region": "world",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEM6N11N_L.jpg"
     },
     {
       "time": "1:41 AM",
