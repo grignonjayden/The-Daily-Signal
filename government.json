@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 24, 2026, 9:54 AM ET",
+  "generated_at": "Dec 24, 2026, 10:28 AM ET",
   "date_key": "2026-12-24",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -121,18 +121,6 @@
       "sector": "General",
       "time": "Dec 18",
       "date": "2026-12-18T11:00:37.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "CMF outlines preliminary plan to allocate additional $213.4M in federal funding",
-      "url": "https://cmf-fmc.ca/news/cmf-outlines-preliminary-plan-to-allocate-additional-213-4m-in-federal-funding/",
-      "image": "https://cmf-fmc.ca/wp-content/uploads/2023/11/6230-CMF-Toolkit-Website-Modules-1920x1080_Exclamation-Arrow-Asterisk-700x394.jpg",
-      "source": "Canada Media Fund",
-      "badge": "CMF",
-      "analysis": false,
-      "sector": "Media",
-      "time": "Dec 17",
-      "date": "2026-12-17T15:00:00.000Z",
       "group": "sector"
     },
     {
@@ -259,6 +247,11 @@
       "kept": 4
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
+    },
+    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 1
@@ -277,11 +270,6 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
     }
   ]
 }
