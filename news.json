@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 24, 2026, 3:21 AM ET",
+  "generated_at": "Dec 24, 2026, 3:25 AM ET",
   "date_key": "2026-12-24",
-  "updated_ts": 1798100501378,
+  "updated_ts": 1798100715797,
   "articles": [
     {
       "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
@@ -441,14 +441,14 @@
       "ts": 1798093320000
     },
     {
-      "title": "Neuberger Berman 'Optimistic' About US Inflation in 2027 (Video)",
+      "title": "Neuberger Berman 'Optimistic' About US Inflation in 2027",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/videos/2026-12-24/neuberger-berman-optimistic-about-us-inflation-in-2027-video",
-      "snippet": "",
+      "snippet": "Robert Dishner, senior portfolio manager and London trading head at Neuberger Berman, discusses the inflation situation in the US and what to expect in 2027. \"We're still optimistic on inflation returning to target…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 24, 3:19 AM",
-      "region": "us",
+      "region": "world",
       "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
       "ts": 1798100386000
     },
@@ -492,8 +492,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -581,6 +581,25 @@
   ],
   "ticker": [
     {
+      "time": "3:24 AM",
+      "title": "CNBC — Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+      "ts": 1798100656000,
+      "region": "us",
+      "snippet": "Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108576906-1798046336839-NYSE_Traders-OB-Photo-AS-20261222-PRESS-08.jpg?v=1798046422&w=1920&h=1080"
+    },
+    {
+      "time": "3:11 AM",
+      "title": "Bloomberg — Zimbabwe Considers Lithium Export Permits for Certain Miners",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/zimbabwe-considers-lithium-export-permits-for-certain-miners",
+      "ts": 1798099908000,
+      "region": "us",
+      "snippet": "Zimbabwe may continue issuing export permits to certain lithium producers despite a planned ban on shipments overseas starting in January.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "2:45 AM",
       "title": "Investing.com — Why is JS Link stock dropping today?",
       "url": "https://www.investing.com/news/stock-market-news/why-is-js-link-stock-dropping-today-93CH-5103695",
@@ -633,15 +652,6 @@
       "fallback_image": true
     },
     {
-      "time": "2:28 AM",
-      "title": "CNBC — Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
-      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-      "ts": 1798097332000,
-      "region": "us",
-      "snippet": "Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108576906-1798046336839-NYSE_Traders-OB-Photo-AS-20261222-PRESS-08.jpg?v=1798046422&w=1920&h=1080"
-    },
-    {
       "time": "2:26 AM",
       "title": "Investing.com — Asia rare earth stocks fall as U.S.-China trade truce extension eases supply fears",
       "url": "https://www.investing.com/news/stock-market-news/rare-earth-stocks-fall-as-uschina-trade-truce-extension-eases-supply-fears-5103679",
@@ -676,14 +686,6 @@
       "snippet": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "2:00 AM",
-      "title": "Investing.com — Japan stocks higher at close of trade; Nikkei 225 up 0.77%",
-      "url": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-077-5103677",
-      "ts": 1798095604000,
-      "region": "world",
-      "image": "https://content-media.investing.com/news/TOKYO-STOCK-EXCHANGE-IN-JAPAN_M_1440048975.jpg"
     }
   ]
 }
