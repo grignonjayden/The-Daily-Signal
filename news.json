@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 24, 2026, 6:43 AM ET",
+  "generated_at": "Dec 24, 2026, 6:46 AM ET",
   "date_key": "2026-12-24",
-  "updated_ts": 1798112589640,
+  "updated_ts": 1798112790703,
   "articles": [
     {
       "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
@@ -493,32 +493,15 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Statistics Canada: HTTP 522 · https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics"
   ],
   "official": [
-    {
-      "title": "Gross domestic product by industry, October 2026",
-      "source": "Statistics Canada",
-      "url": "https://www.statcan.gc.ca/daily-quotidien/261223/dq261223a-eng.htm",
-      "snippet": "Real gross domestic product grew 0.2% in October, partially offsetting September's 0.3% decline.",
-      "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/cg261223a001-eng.png",
-      "time": "Dec 23, 8:30 AM",
-      "ts": 1798032600000
-    },
-    {
-      "title": "Payroll employment, earnings and hours, and job vacancies, October 2026",
-      "source": "Statistics Canada",
-      "url": "https://www.statcan.gc.ca/daily-quotidien/261223/dq261223b-eng.htm",
-      "snippet": "The number of employees receiving pay and benefits from their employer—measured as \"payroll employment\" in the Survey of Employment, Payrolls and Hours—edged up in October (+14,400; +0.1%) following an increase of…",
-      "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/cg261223b001-eng.png",
-      "time": "Dec 23, 8:30 AM",
-      "ts": 1798032600000
-    },
     {
       "title": "Government consults Canadians on Budget 2026 tax measures",
       "source": "Finance Canada",
@@ -581,6 +564,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "6:42 AM",
+      "title": "MarketWatch — Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.",
+      "url": "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
+      "ts": 1798112520000,
+      "region": "world",
+      "snippet": "Davidoff maker Imperial Brands said it would be “minded to recommend” a takeover offer from Altria and Japan Tobacco.",
+      "image": "https://images.mktw.net/im-29122313"
+    },
     {
       "time": "6:30 AM",
       "title": "CNBC — 12 anonymous executives predict the events that will shake up sports and media in 2027",
@@ -679,14 +671,6 @@
       "region": "us",
       "snippet": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4128x3096+0+0/resize/4128x3096!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbd%2F24%2F60f4a21d4cc988610b01a8c1aaf4%2Fap26358333959409.jpg"
-    },
-    {
-      "time": "6:12 AM",
-      "title": "Investing.com — Imperial provisionally backs ’final’ $38.5 billion Altria, Japan Tobacco offer",
-      "url": "https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719",
-      "ts": 1798110775000,
-      "region": "world",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0C0_L.jpg"
     }
   ]
 }
