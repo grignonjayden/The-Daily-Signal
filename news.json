@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 24, 2026, 2:17 AM ET",
+  "generated_at": "Dec 24, 2026, 2:20 AM ET",
   "date_key": "2026-12-24",
-  "updated_ts": 1798096649231,
+  "updated_ts": 1798096849392,
   "articles": [
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -10,7 +10,7 @@
       "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
       "image": "https://image.cnbcfm.com/api/v1/image/108577044-1798064069460-108577044-1798062758728-gettyimages-2295806857-AFP_C8UX3MD.jpeg?v=1798064085&w=1920&h=1080",
       "time": "Dec 23, 5:12 PM",
-      "coverage": 12,
+      "coverage": 13,
       "region": "us",
       "ts": 1798063969000
     },
@@ -116,18 +116,6 @@
       "ts": 1798094441000
     },
     {
-      "title": "US-China Trade Truce, Tech Rally Lift Sentiment",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-asia-trade-12-24-2026-video",
-      "snippet": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Singapore with Haidi Stroud-Watts and Avril Hong, getting…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 23, 11:21 PM",
-      "coverage": 3,
-      "region": "world",
-      "ts": 1798086075000
-    },
-    {
       "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
@@ -138,6 +126,18 @@
       "region": "us",
       "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "ts": 1798068684000
+    },
+    {
+      "title": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+      "snippet": "Rare earth-related stocks fell after the US and China agreed to extend a trade truce, easing the threat of supply disruptions.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 23, 10:02 PM",
+      "coverage": 3,
+      "region": "world",
+      "ts": 1798081368000
     },
     {
       "title": "UAE investors are pulling stake in Trump family-linked crypto firm as Democrats prepare for more oversight of president",
@@ -326,7 +326,7 @@
       "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
       "image": "https://image.cnbcfm.com/api/v1/image/108577044-1798064069460-108577044-1798062758728-gettyimages-2295806857-AFP_C8UX3MD.jpeg?v=1798064085&w=1920&h=1080",
       "time": "Dec 23, 5:12 PM",
-      "coverage": 12,
+      "coverage": 13,
       "region": "us",
       "ts": 1798063969000
     },
@@ -341,18 +341,6 @@
       "coverage": 3,
       "region": "world",
       "ts": 1798094441000
-    },
-    {
-      "title": "US-China Trade Truce, Tech Rally Lift Sentiment",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-asia-trade-12-24-2026-video",
-      "snippet": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Singapore with Haidi Stroud-Watts and Avril Hong, getting…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 23, 11:21 PM",
-      "coverage": 3,
-      "region": "world",
-      "ts": 1798086075000
     },
     {
       "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
@@ -376,6 +364,18 @@
       "coverage": 3,
       "region": "us",
       "ts": 1798081809000
+    },
+    {
+      "title": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+      "snippet": "Rare earth-related stocks fell after the US and China agreed to extend a trade truce, easing the threat of supply disruptions.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 23, 10:02 PM",
+      "coverage": 3,
+      "region": "world",
+      "ts": 1798081368000
     },
     {
       "title": "UAE investors are pulling stake in Trump family-linked crypto firm as Democrats prepare for more oversight of president",
@@ -499,7 +499,6 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
@@ -587,6 +586,16 @@
     }
   ],
   "ticker": [
+    {
+      "time": "2:10 AM",
+      "title": "Bloomberg — India Eases Foreign Investment Rules Tied to China, Neighbors",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/india-eases-foreign-investment-rules-tied-to-china-neighbors",
+      "ts": 1798096205000,
+      "region": "world",
+      "snippet": "India has eased disclosure rules for investments coming into the country from China and other neighboring nations as it seeks to attract overseas capital and bolster domestic manufacturing.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
     {
       "time": "2:05 AM",
       "title": "Bloomberg — Horizons Middle East & Africa 12/24/2026 (Video)",
@@ -685,16 +694,6 @@
       "region": "world",
       "snippet": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
       "image": "https://image.cnbcfm.com/api/v1/image/108569288-1797007951931-gettyimages-2241812214-rosebankdemo18-10-25-8.jpeg?v=1797008082&w=1920&h=1080"
-    },
-    {
-      "time": "1:04 AM",
-      "title": "Bloomberg — Botswana's Diamond Dilemma: What Comes Next?",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-24/botswana-s-diamond-dilemma-what-comes-next-video",
-      "ts": 1798092289000,
-      "region": "world",
-      "snippet": "Botswana's diamond industry is facing a crisis as lab-grown stones gain popularity and demand for natural diamonds weakens in key markets, including China. The downturn has hit an economy heavily dependent on diamond…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
