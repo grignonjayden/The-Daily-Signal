@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 7:07 PM ET",
+  "generated_at": "Dec 23, 2026, 7:11 PM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798070860944,
+  "updated_ts": 1798071060380,
   "articles": [
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -400,6 +400,18 @@
       "ts": 1798066478000
     },
     {
+      "title": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65%",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-065-5103017",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/LYNXMPEM5M0L4_1200_L.jpg",
+      "time": "Dec 23, 4:31 PM",
+      "coverage": 2,
+      "region": "us",
+      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798061489000
+    },
+    {
       "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
@@ -463,18 +475,6 @@
       "region": "world",
       "affects": "Canada shares North American defence with the U.S. through NORAD and NATO.",
       "ts": 1798069361000
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 24",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
-      "snippet": "Oil steadied — following a slump of almost 4% on Wednesday — as traders assessed threats to shipping in the Middle East.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 23, 6:10 PM",
-      "region": "us",
-      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
-      "ts": 1798067441000
     }
   ],
   "outlets": [
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -638,6 +638,15 @@
       "image": "https://globalnews.ca/wp-content/uploads/2026/12/Cohere-e1798070210163.jpg?quality=65&#038;strip=all"
     },
     {
+      "time": "6:54 PM",
+      "title": "CNBC — Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+      "ts": 1798070075000,
+      "region": "us",
+      "snippet": "Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108576906-1798046336839-NYSE_Traders-OB-Photo-AS-20261222-PRESS-08.jpg?v=1798046422&w=1920&h=1080"
+    },
+    {
       "time": "6:52 PM",
       "title": "CP24 — ‘Pivot point’: Clint Eastwood’s ‘Unforgiven’ helped put Alberta on Hollywood’s radar",
       "url": "https://www.cp24.com/news/2026/12/23/pivot-point-clint-eastwoods-unforgiven-helped-put-alberta-on-hollywoods-radar/",
@@ -681,15 +690,6 @@
       "region": "us",
       "snippet": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d7ff/live/5f1364f0-ff27-11f1-90da-e3ecd3b19d81.jpg"
-    },
-    {
-      "time": "6:35 PM",
-      "title": "CP24 — Arrest made in Scarborough hiking trail stabbing involving masked suspect",
-      "url": "https://www.cp24.com/local/toronto/2026/12/23/arrest-made-in-scarborough-hiking-trail-stabbing-involving-masked-suspect/",
-      "ts": 1798068932000,
-      "region": "ca",
-      "snippet": "Toronto police have made an arrest in connection with an “unprovoked” stabbing on a Scarborough hiking trail last month involving a masked man.",
-      "image": "https://www.cp24.com/resizer/v2/J6G6CCTRTBADXFWQQJMWYPAQZI.jpg?auth=598cc2cf758b897d3801eb8253a10c78b295603e18d75b5942a90ea70b034c39&smart=true&width=2560&height=1440"
     }
   ]
 }
