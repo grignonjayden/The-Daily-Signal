@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 24, 2026, 9:20 AM ET",
+  "generated_at": "Dec 24, 2026, 9:23 AM ET",
   "date_key": "2026-12-24",
-  "updated_ts": 1798122010347,
+  "updated_ts": 1798122224787,
   "articles": [
     {
       "title": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
@@ -385,7 +385,7 @@
       "ts": 1798121514000
     },
     {
-      "title": "Imperial Brands provisionally backs ‘final’ $38.5-billion Altria, Japan Tobacco takeover bid",
+      "title": "Imperial Brands provisionally backs ‘final’ US$38.5-billion Altria, Japan Tobacco takeover bid",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
       "snippet": "Tobacco group had rejected four previous bids in takeover that will reshape global tobacco industry",
@@ -495,8 +495,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -583,6 +583,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "9:32 AM",
+      "title": "CP24 — ‘Have the audacity to step forward:’ York U. grad behind two non-profits on his message to young people",
+      "url": "https://www.cp24.com/local/toronto/2026/12/24/have-the-audacity-to-step-forward-york-u-grad-behind-two-non-profits-on-his-message-to-young-people/",
+      "ts": 1798122764000,
+      "region": "ca",
+      "snippet": "At just 22, Nebiyou Timotewos is making a difference in the lives of thousands of young people in Canada and around the world.",
+      "image": "https://www.cp24.com/resizer/v2/QRRTT2UP6RFU5CDLN62545GRTE.jpeg?auth=5fa1b5d6898400f233ad0bf7aea58e4ce8a4b7a95384d005974baa42c7143ac2&smart=true&width=1920&height=1080"
+    },
     {
       "time": "9:26 AM",
       "title": "CP24 — Pedestrian struck by driver in Scarborough sustains life-threatening injuries",
@@ -681,14 +690,6 @@
       "region": "ca",
       "snippet": "Santa doles out a sleigh-full of workplace wisdom in The Lanterns of Leadership including his four pillars: Belief, care, trust and alignment",
       "image": "https://www.theglobeandmail.com/resizer/v2/YDYESQQPVNH5HEH7NR7GZD6MXY.jpg?auth=86d8dd1fc5936bbf88623c4eebc4f8fa815d46b6f69b61032166c702c3911c6b&smart=true&width=2308&height=1298"
-    },
-    {
-      "time": "8:54 AM",
-      "title": "Investing.com — Wall St set to open higher as US-China trade truce brings Christmas cheer",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
-      "ts": 1798120460000,
-      "region": "world",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0LK_L.jpg"
     }
   ]
 }
