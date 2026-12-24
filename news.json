@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 24, 2026, 1:47 AM ET",
+  "generated_at": "Dec 24, 2026, 1:50 AM ET",
   "date_key": "2026-12-24",
-  "updated_ts": 1798094827046,
+  "updated_ts": 1798095027182,
   "articles": [
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -437,15 +437,15 @@
       "ts": 1798077480000
     },
     {
-      "title": "Nissan shares jump 13% on revived Honda merger, Toyota tie-up reports",
+      "title": "Honda has approached Nissan on ties, including capital tie-up, NHK reports",
       "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/nissan-shares-jump-13-on-revived-honda-merger-toyota-tieup-reports-5103661",
+      "url": "https://www.investing.com/news/stock-market-news/honda-has-approached-nissan-on-ties-including-capital-tieup-nhk-reports-5103664",
       "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXNPEEAJ0HR_M.jpg",
-      "time": "Dec 24, 12:10 AM",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN080_L.jpg",
+      "time": "Dec 24, 12:30 AM",
       "coverage": 2,
       "region": "us",
-      "ts": 1798089036000
+      "ts": 1798090225000
     },
     {
       "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
@@ -498,6 +498,7 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Federal Reserve: HTTP 404 · https://www.federalreserve.gov/feeds/press_all.xml",
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
@@ -546,16 +547,6 @@
       "ts": 1797968441000
     },
     {
-      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-      "snippet": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 21, 4:00 PM",
-      "ts": 1797886800000
-    },
-    {
       "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
       "source": "U.S. SEC",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
@@ -574,16 +565,6 @@
       "fallback_image": true,
       "time": "Dec 18, 4:12 PM",
       "ts": 1797628359000
-    },
-    {
-      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-      "snippet": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 17, 3:30 PM",
-      "ts": 1797539400000
     }
   ],
   "ticker": [
@@ -606,6 +587,14 @@
       "image": "https://www.cp24.com/resizer/v2/25VLHWANT6I7JCJY2TLPVHNSFE.jpg?auth=19056ce047174691568af775229b4affece7ca61f0b4400bfa9c94474ebc191d&smart=true&width=1400&height=933"
     },
     {
+      "time": "1:42 AM",
+      "title": "Investing.com — UBS sees 38% median upside across 33 European energy-transition stocks",
+      "url": "https://www.investing.com/news/stock-market-news/ubs-sees-38-median-upside-across-33-european-energytransition-stocks-5103672",
+      "ts": 1798094533000,
+      "region": "world",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM6N11N_L.jpg"
+    },
+    {
       "time": "1:41 AM",
       "title": "CNBC — From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
       "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
@@ -622,6 +611,16 @@
       "region": "us",
       "snippet": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric…",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2836x1891+0+0/resize/2836x1891!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Faf%2Fd9c25c884a909d67c16f85faadcd%2Fap26349852655325.jpg"
+    },
+    {
+      "time": "1:32 AM",
+      "title": "Bloomberg — Nissan Credit Outlook Brightens on Reported Honda, Toyota Ties",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/nissan-credit-outlook-brightens-on-reported-honda-toyota-ties",
+      "ts": 1798093946000,
+      "region": "us",
+      "snippet": "Nissan Motor Co.’s prospects of securing a partnership with one of its domestic rivals are offering some hope to bond investors, with credit analysts saying closer ties could ease concerns over the struggling…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "1:24 AM",
@@ -677,22 +676,6 @@
       "snippet": "Edward Enninful, the former editor of British Vogue, tells Mishal Husain in a 2025 interview about the future of media, championing diversity no matter the cost and his nostalgia for the 1990s. (Source: Bloomberg)",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "1:00 AM",
-      "title": "Investing.com — Singapore to charge Megaspeed in court on Monday",
-      "url": "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
-      "ts": 1798092025000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN09K_L.jpg"
-    },
-    {
-      "time": "1:00 AM",
-      "title": "Investing.com — Taiwan stocks higher at close of trade; Taiwan Weighted up 2.17%",
-      "url": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-217-5103667",
-      "ts": 1798092004000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/Taiwan_M_1440053341.jpg"
     }
   ]
 }
