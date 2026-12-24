@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 8:15 PM ET",
+  "generated_at": "Dec 23, 2026, 8:18 PM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798074925937,
+  "updated_ts": 1798075128100,
   "articles": [
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -10,7 +10,7 @@
       "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
       "image": "https://image.cnbcfm.com/api/v1/image/108278350-17736693212026-03-16t132532z_1775551828_rc2p5kaagqj7_rtrmadp_0_usa-china.jpeg?v=1773669380&w=1920&h=1080",
       "time": "Dec 23, 5:12 PM",
-      "coverage": 10,
+      "coverage": 11,
       "region": "us",
       "ts": 1798063969000
     },
@@ -326,7 +326,7 @@
       "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
       "image": "https://image.cnbcfm.com/api/v1/image/108278350-17736693212026-03-16t132532z_1775551828_rc2p5kaagqj7_rtrmadp_0_usa-china.jpeg?v=1773669380&w=1920&h=1080",
       "time": "Dec 23, 5:12 PM",
-      "coverage": 10,
+      "coverage": 11,
       "region": "us",
       "ts": 1798063969000
     },
@@ -400,6 +400,17 @@
       "ts": 1798048144000
     },
     {
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "snippet": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
+      "time": "Dec 23, 11:02 AM",
+      "coverage": 3,
+      "region": "world",
+      "ts": 1798041739000
+    },
+    {
       "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/nissan-shares-surge-most-in-2-years-on-reports-of-toyota-tieup-talks-5103491",
@@ -419,17 +430,6 @@
       "time": "Dec 23, 4:44 PM",
       "region": "us",
       "ts": 1798062240000
-    },
-    {
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "snippet": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
-      "time": "Dec 23, 7:36 AM",
-      "coverage": 2,
-      "region": "world",
-      "ts": 1798029377000
     },
     {
       "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
@@ -496,9 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
