@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 24, 2026, 5:13 PM ET",
+  "generated_at": "Dec 24, 2026, 5:17 PM ET",
   "date_key": "2026-12-24",
-  "updated_ts": 1798150436064,
+  "updated_ts": 1798150634887,
   "articles": [
     {
       "title": "Canadians are 'stronger together,' Carney says in Christmas message",
@@ -15,17 +15,6 @@
       "ts": 1798148671000
     },
     {
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577044-1798064069460-108577044-1798062758728-gettyimages-2295806857-AFP_C8UX3MD.jpeg?v=1798064085&w=1920&h=1080",
-      "time": "Dec 23, 5:12 PM",
-      "coverage": 10,
-      "region": "us",
-      "ts": 1798063969000
-    },
-    {
       "title": "Christmas Eve brings heavy rain to Southern Ontario as snow hampers travel on B.C. highways",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/canada/article-southern-ontario-bc-weather-travel/",
@@ -35,6 +24,17 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1798130138000
+    },
+    {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108577044-1798064069460-108577044-1798062758728-gettyimages-2295806857-AFP_C8UX3MD.jpeg?v=1798064085&w=1920&h=1080",
+      "time": "Dec 23, 5:12 PM",
+      "coverage": 9,
+      "region": "us",
+      "ts": 1798063969000
     },
     {
       "title": "Canadian astronaut Joshua Kutryk begins third spacewalk",
@@ -149,15 +149,17 @@
       "ts": 1798122836000
     },
     {
-      "title": "Leader Emily Lowan says BC Greens will be 'only true opposition' voice",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/british-columbia/leader-emily-lowan-says-bc-greens-will-be-only-true-opposition-voice/article_a0a4cfae-a48b-5e25-ad7e-b5af5d40efab.html",
-      "snippet": "VICTORIA - The BC NDP may have 27 seats in the new provincial legislature compared to two for the Greens, but as far as the smaller party's leader is concerned, it's the \"only true opposition voice\" facing the…",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/50/d50f1c6a-a8f6-5318-8d52-119e50018cb0/6b2d72b915ab5.image.jpg?resize=300%2C200",
-      "time": "Dec 24, 2:24 PM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1798140284000
+      "title": "Stocks edge higher following US-China trade truce extension",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
+      "snippet": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 24, 11:16 AM",
+      "coverage": 3,
+      "region": "us",
+      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798129018000
     }
   ],
   "articles_ca": [
@@ -324,7 +326,7 @@
       "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
       "image": "https://image.cnbcfm.com/api/v1/image/108577044-1798064069460-108577044-1798062758728-gettyimages-2295806857-AFP_C8UX3MD.jpeg?v=1798064085&w=1920&h=1080",
       "time": "Dec 23, 5:12 PM",
-      "coverage": 10,
+      "coverage": 9,
       "region": "us",
       "ts": 1798063969000
     },
@@ -374,6 +376,19 @@
       "ts": 1798141426000
     },
     {
+      "title": "Stocks edge higher following US-China trade truce extension",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
+      "snippet": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 24, 11:16 AM",
+      "coverage": 3,
+      "region": "us",
+      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798129018000
+    },
+    {
       "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
@@ -383,19 +398,6 @@
       "coverage": 3,
       "region": "us",
       "ts": 1798137591000
-    },
-    {
-      "title": "Stocks edge higher following US-China trade truce extension",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
-      "snippet": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 24, 11:16 AM",
-      "coverage": 2,
-      "region": "us",
-      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798129018000
     },
     {
       "title": "SpaceX says it imposed satellite speed restrictions in Ukraine over drone warfare use",
@@ -467,15 +469,14 @@
       "ts": 1798139820000
     },
     {
-      "title": "Imperial Brands provisionally backs ‘final’ US$38.5-billion Altria, Japan Tobacco takeover bid",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
-      "snippet": "Tobacco group had rejected four previous bids in takeover that will reshape global tobacco industry",
-      "image": "https://www.theglobeandmail.com/resizer/v2/F73DQBBTPNA2ZH3ENTKEQPIOOM.JPG?auth=21ff77e933d20c5b51489cdc7bd3fa9fa3673f554687b074398d801c84b43fe2&smart=true&width=4000&height=2668",
-      "time": "Dec 24, 8:04 AM",
-      "coverage": 2,
-      "region": "world",
-      "ts": 1798117471000
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "snippet": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+      "image": "https://images.mktw.net/im-62481411",
+      "time": "Dec 24, 5:15 PM",
+      "region": "us",
+      "ts": 1798150500000
     }
   ],
   "outlets": [
@@ -497,8 +498,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
