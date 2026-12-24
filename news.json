@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 24, 2026, 4:16 PM ET",
+  "generated_at": "Dec 24, 2026, 4:19 PM ET",
   "date_key": "2026-12-24",
-  "updated_ts": 1798146972898,
+  "updated_ts": 1798147171953,
   "articles": [
     {
       "title": "Canadians are 'stronger together,' Carney says in Christmas message",
@@ -26,6 +26,17 @@
       "ts": 1798063969000
     },
     {
+      "title": "Christmas Eve travellers can expect heavy rain and snow across the eastern U.S.",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/24/christmas-eve-travellers-can-expect-heavy-rain-and-snow-across-the-eastern-us/",
+      "snippet": "Holiday travelers in the central and eastern U.S. woke up to a stormy Christmas Eve a day after flight delays piled up nationwide.",
+      "image": "https://www.cp24.com/resizer/v2/4F6ERFX3MBNTQICNCL5Z4HGN3E.jpg?auth=12d5cac2bb770f4f6f75f6a1b68b4d6a854885b472db8a65d6446bf1c45b7169&smart=true&width=1400&height=933",
+      "time": "Dec 24, 4:12 PM",
+      "coverage": 6,
+      "region": "us",
+      "ts": 1798146759000
+    },
+    {
       "title": "Canadian astronaut Joshua Kutryk begins third spacewalk",
       "source": "CP24",
       "url": "https://www.cp24.com/news/canada/2026/12/24/canadian-astronaut-joshua-kutryk-scheduled-to-conduct-another-spacewalk/",
@@ -46,17 +57,6 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1798138953000
-    },
-    {
-      "title": "Christmas Eve travellers can expect heavy rain and snow across the eastern U.S.",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/24/christmas-eve-travellers-can-expect-heavy-rain-and-snow-across-the-eastern-us/",
-      "snippet": "Holiday travelers in the central and eastern U.S. woke up to a stormy Christmas Eve a day after flight delays piled up nationwide.",
-      "image": "https://www.cp24.com/resizer/v2/4F6ERFX3MBNTQICNCL5Z4HGN3E.jpg?auth=12d5cac2bb770f4f6f75f6a1b68b4d6a854885b472db8a65d6446bf1c45b7169&smart=true&width=1400&height=933",
-      "time": "Dec 24, 11:57 AM",
-      "coverage": 6,
-      "region": "us",
-      "ts": 1798131432000
     },
     {
       "title": "Wall Street closed positive ahead of Christmas break on trade optimism",
@@ -335,10 +335,10 @@
       "url": "https://www.cp24.com/news/world/2026/12/24/christmas-eve-travellers-can-expect-heavy-rain-and-snow-across-the-eastern-us/",
       "snippet": "Holiday travelers in the central and eastern U.S. woke up to a stormy Christmas Eve a day after flight delays piled up nationwide.",
       "image": "https://www.cp24.com/resizer/v2/4F6ERFX3MBNTQICNCL5Z4HGN3E.jpg?auth=12d5cac2bb770f4f6f75f6a1b68b4d6a854885b472db8a65d6446bf1c45b7169&smart=true&width=1400&height=933",
-      "time": "Dec 24, 11:57 AM",
+      "time": "Dec 24, 4:12 PM",
       "coverage": 6,
       "region": "us",
-      "ts": 1798131432000
+      "ts": 1798146759000
     },
     {
       "title": "Wall Street closed positive ahead of Christmas break on trade optimism",
@@ -498,8 +498,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -578,6 +578,15 @@
   ],
   "ticker": [
     {
+      "time": "4:15 PM",
+      "title": "MarketWatch — ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "ts": 1798146900000,
+      "region": "us",
+      "snippet": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "image": "https://images.mktw.net/im-81259084"
+    },
+    {
       "time": "4:12 PM",
       "title": "Global News — Judge finds Jeff Rath breached First Nation trust to enrich himself and his firm",
       "url": "https://globalnews.ca/news/12206309/judge-finds-jeff-rath-breached-first-nation-trust-to-enrich-himself-and-his-firm/",
@@ -585,6 +594,15 @@
       "region": "ca",
       "snippet": "'My observation is that the only priority of RathPC was remunerating both itself and Mr. Rath,' Nixon wrote in the 32-page ruling.",
       "image": "https://globalnews.ca/wp-content/uploads/2026/07/jeff-Rath-separatism.png"
+    },
+    {
+      "time": "4:12 PM",
+      "title": "CP24 — Teen charged, 3 sought after group breaks into home, crashes into police cruiser while fleeing: Toronto police",
+      "url": "https://www.cp24.com/local/toronto/2026/12/24/teen-charged-3-sought-after-group-breaks-into-home-crashes-into-police-cruiser-while-fleeing-toronto-police/",
+      "ts": 1798146731000,
+      "region": "ca",
+      "snippet": "A 17-year-old boy has been charged and three suspects are wanted following a home invasion in Etobicoke early Thursday morning that left one person with non-life-threatening injuries.",
+      "image": "https://www.cp24.com/resizer/v2/BODDDLLPAVA5VOQPCWKJ5HWC6A.JPG?auth=4e936e2972d95538aa3a07a21b09408cd0100f5cfc0b2c9ff14a63e555de27e9&smart=true&width=5666&height=3770"
     },
     {
       "time": "4:06 PM",
@@ -665,24 +683,6 @@
       "region": "us",
       "snippet": "“If they can afford a $1,000 dog, they don’t need my help.”",
       "image": "https://images.mktw.net/im-45176413"
-    },
-    {
-      "time": "3:19 PM",
-      "title": "CP24 — Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people",
-      "url": "https://www.cp24.com/news/world/2026/12/24/singapore-police-kill-indian-bus-driver-after-he-rams-45-vehicles-and-injures-21-people/",
-      "ts": 1798143590000,
-      "region": "ca",
-      "snippet": "Police in Singapore shot and killed an Indian national after he rammed a bus into 45 vehicles across several expressways and injured 21 people Wednesday evening, authorities said.",
-      "image": "https://www.cp24.com/resizer/v2/MGI4L4D4EPKX7HZ7LJ53TG6IHM.jpg?auth=2d724373beba850b4220ae9a89f3d5d5e169c6eaad15f801cd9f796be3125354&smart=true&width=1020&height=574"
-    },
-    {
-      "time": "3:16 PM",
-      "title": "CP24 — Alberta government issues guidance for treating and releasing oilsands tailings",
-      "url": "https://www.cp24.com/news/canada/2026/12/24/alberta-government-issues-guidance-for-treating-and-releasing-oilsands-tailings/",
-      "ts": 1798143363000,
-      "region": "ca",
-      "snippet": "The Alberta government has released guidelines for how water from oilsands tailings ponds would need to be treated, tested and monitored before any potential release into the environment.",
-      "image": "https://www.cp24.com/resizer/v2/V4CI4EUO3VD4VWFEWKN4KGGYRE.jpg?auth=a2226d87772fcb87a897d17cebe1e9a7d98f68c626dd10fb139ae2e376293678&smart=true&width=1400&height=915"
     }
   ]
 }
