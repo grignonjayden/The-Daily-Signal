@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 11:11 PM ET",
+  "generated_at": "Dec 23, 2026, 11:15 PM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798085509146,
+  "updated_ts": 1798085707251,
   "articles": [
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -10,7 +10,7 @@
       "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
       "image": "https://image.cnbcfm.com/api/v1/image/108278350-17736693212026-03-16t132532z_1775551828_rc2p5kaagqj7_rtrmadp_0_usa-china.jpeg?v=1773669380&w=1920&h=1080",
       "time": "Dec 23, 5:12 PM",
-      "coverage": 11,
+      "coverage": 12,
       "region": "us",
       "ts": 1798063969000
     },
@@ -327,7 +327,7 @@
       "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
       "image": "https://image.cnbcfm.com/api/v1/image/108278350-17736693212026-03-16t132532z_1775551828_rc2p5kaagqj7_rtrmadp_0_usa-china.jpeg?v=1773669380&w=1920&h=1080",
       "time": "Dec 23, 5:12 PM",
-      "coverage": 11,
+      "coverage": 12,
       "region": "us",
       "ts": 1798063969000
     },
@@ -389,17 +389,6 @@
       "ts": 1798048144000
     },
     {
-      "title": "Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/23/musks-spacex-says-it-restricted-ukraines-use-of-starlink-over-its-use-of-attack-drones-on-network-against-russia/",
-      "snippet": "After months of finger-pointing between Ukraine, the U.S. government and leadership at SpaceX, including Elon Musk, the company acknowledged Wednesday that it caused a major disruption in October to Ukraine’s aerial…",
-      "image": "https://www.cp24.com/resizer/v2/LUKYOSJZDNDWDGIIQCP47KMSNU.JPG?auth=6b9c57253b3b55c7bf7174c71dc82c5daeea9778f32b27b7bdc1a9782bb5657f&smart=true&width=3000&height=2085",
-      "time": "Dec 23, 9:39 PM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1798079994000
-    },
-    {
       "title": "U.S. Stocks Rise as AI Optimism Returns",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd?mod=rss_markets_main",
@@ -410,6 +399,18 @@
       "region": "us",
       "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
       "ts": 1798062960000
+    },
+    {
+      "title": "Group purchases idled sawmills in Nairn Centre, Gogama",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/canada/2026/12/22/group-purchases-idled-sawmills-in-nairn-centre-gogama/",
+      "snippet": "The BMI Group has bought two sawmills from Interfor that have been idle largely because of the trade war initiated by the United States.",
+      "image": "https://www.cp24.com/resizer/v2/IXF4AJHZ2VEO7J6XDLBEHA57WQ.jpg?auth=47c9271c444a83ece2e9440f93e254f2bd0b3879ec8de4e4504814b9ba5848c6&smart=true&width=1920&height=1080",
+      "time": "Dec 23, 10:05 PM",
+      "coverage": 2,
+      "region": "us",
+      "affects": "Trade rules decide what Canadian exporters can sell in the U.S., our biggest customer.",
+      "ts": 1798081500000
     },
     {
       "title": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
@@ -498,8 +499,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
