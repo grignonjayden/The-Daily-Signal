@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 24, 2026, 6:39 AM ET",
+  "generated_at": "Dec 24, 2026, 7:13 AM ET",
   "date_key": "2026-12-24",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -136,6 +136,18 @@
       "group": "sector"
     },
     {
+      "title": "Housing market under pressure from Bank of Canada rate hikes in 2027",
+      "url": "https://www.cp24.com/news/canada/2026/12/24/housing-market-under-pressure-from-bank-of-canada-rate-hikes-in-2027/",
+      "image": "https://www.cp24.com/resizer/v2/PAXJ54JEYSHGD3JQQOTJUJEEAM.jpg?auth=7ab8470ec9c4754f04825289769f3eea10fca594a95811f01ee1a8e57bcd1c07&smart=true&width=1400&height=945",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 24",
+      "date": "2026-12-24T11:46:29.000Z",
+      "group": "policy"
+    },
+    {
       "title": "'Clear consensus' for December rate hike despite falling gas prices: Bank of Canada",
       "url": "https://www.cp24.com/news/money/2026/12/23/clear-consensus-for-december-rate-hike-despite-falling-gas-prices-bank-of-canada/",
       "image": "https://www.cp24.com/resizer/v2/EXRZU65DVPGKV6Y74YWUZRB4F4.jpg?auth=b930cae9c701bfcbae4553ae2bea6d658b25889ea1677132808ed3ba1e62c452&smart=true&width=1400&height=877",
@@ -145,18 +157,6 @@
       "sector": "Monetary",
       "time": "Dec 23",
       "date": "2026-12-23T22:54:21.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Economy rebounds in October but Q4 is tracking below Bank of Canada’s forecast",
-      "url": "https://www.cp24.com/news/money/2026/12/23/economy-rebounds-in-october-but-q4-is-tracking-below-bank-of-canadas-forecast/",
-      "image": "https://www.cp24.com/resizer/v2/UZEQTVIB2QTWHI3GOUZFW66EM4.jpg?auth=ca8e1d5b6eadbbbb164bf04829f6300641c0b435c4b9ee6fc9e0a93e199b0f18&smart=true&width=1400&height=853",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 23",
-      "date": "2026-12-23T21:30:19.000Z",
       "group": "policy"
     },
     {
@@ -254,6 +254,11 @@
       "kept": 3
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
+    },
+    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 4
@@ -277,11 +282,6 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
     }
   ]
 }
