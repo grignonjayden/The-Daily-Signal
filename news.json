@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 10:00 PM ET",
+  "generated_at": "Dec 23, 2026, 10:03 PM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798081221054,
+  "updated_ts": 1798081421714,
   "articles": [
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -346,15 +346,15 @@
       "ts": 1798068684000
     },
     {
-      "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+      "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
       "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/23/un-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961/",
-      "snippet": "The United Nations is set to give final approval Wednesday for senior U.N. official Catherine Pollard to run the global organization as a caretaker secretary-general starting Jan. 1, while the deeply divided Security…",
-      "image": "https://www.cp24.com/resizer/v2/5637IS6PSJBHZETHBMVUKMVG4I.jpg?auth=247f04520e3f3eb96922a9900570ea5c32aca92dae5ad220b47e228cbe23a2eb&smart=true&width=4808&height=3205",
-      "time": "Dec 23, 9:54 PM",
+      "url": "https://www.cp24.com/news/world/2026/12/23/blizzard-conditions-snarl-us-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/",
+      "snippet": "A tornado killed at least one person and damaged more than 100 homes in southeast Texas, authorities said, as snow and strong winds disrupted Christmas travel in the U.S. and kept major stretches of two Iowa…",
+      "image": "https://www.cp24.com/resizer/v2/THBZQZNUIRABXHV2GQE7JWMTYQ.png?auth=e2e143dce97d297a946e3813eb1805afc2c7bd9ac78f12c17930de31ba7a9996&smart=true&width=908&height=536",
+      "time": "Dec 23, 10:10 PM",
       "coverage": 3,
-      "region": "world",
-      "ts": 1798080878000
+      "region": "us",
+      "ts": 1798081809000
     },
     {
       "title": "UAE investors are pulling stake in Trump family-linked crypto firm as Democrats prepare for more oversight of president",
@@ -366,6 +366,17 @@
       "coverage": 4,
       "region": "us",
       "ts": 1798048144000
+    },
+    {
+      "title": "Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/23/musks-spacex-says-it-restricted-ukraines-use-of-starlink-over-its-use-of-attack-drones-on-network-against-russia/",
+      "snippet": "After months of finger-pointing between Ukraine, the U.S. government and leadership at SpaceX, including Elon Musk, the company acknowledged Wednesday that it caused a major disruption in October to Ukraine’s aerial…",
+      "image": "https://www.cp24.com/resizer/v2/LUKYOSJZDNDWDGIIQCP47KMSNU.JPG?auth=6b9c57253b3b55c7bf7174c71dc82c5daeea9778f32b27b7bdc1a9782bb5657f&smart=true&width=3000&height=2085",
+      "time": "Dec 23, 9:39 PM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1798079994000
     },
     {
       "title": "U.S. Stocks Rise as AI Optimism Returns",
@@ -389,17 +400,6 @@
       "coverage": 3,
       "region": "world",
       "ts": 1798076772000
-    },
-    {
-      "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/23/blizzard-conditions-snarl-us-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/",
-      "snippet": "A tornado killed at least one person and damaged more than 100 homes in southeast Texas, authorities said, as snow and strong winds disrupted Christmas travel in the U.S. and kept major stretches of two Iowa…",
-      "image": "https://www.cp24.com/resizer/v2/THBZQZNUIRABXHV2GQE7JWMTYQ.png?auth=e2e143dce97d297a946e3813eb1805afc2c7bd9ac78f12c17930de31ba7a9996&smart=true&width=908&height=536",
-      "time": "Dec 23, 6:10 PM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1798067409000
     },
     {
       "title": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
@@ -500,8 +500,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Financial Post: The operation was aborted due to timeout · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -589,6 +589,24 @@
   ],
   "ticker": [
     {
+      "time": "10:12 PM",
+      "title": "CP24 — Toronto doctors perform non-invasive uterine fibroid removal surgery in Canada first",
+      "url": "https://www.cp24.com/news/canada/2026/12/23/toronto-doctors-perform-non-invasive-uterine-fibroid-removal-surgery-in-canada-first/",
+      "ts": 1798081926000,
+      "region": "ca",
+      "snippet": "A Toronto hospital has become the first in Canada to surgically remove fibroids in the uterus without making incisions.",
+      "image": "https://www.cp24.com/resizer/v2/66WLLZIRV5EPDLULDHQ3OBYFS4.jpg?auth=56c9bd76de29a3b9c673a1a59b2363d7ead3bc14a1e561d580c7d246ebf3cb96&smart=true&width=1441&height=810"
+    },
+    {
+      "time": "10:11 PM",
+      "title": "CP24 — Death toll rises to 54 in Peru mudslide linked to El Niño",
+      "url": "https://www.cp24.com/news/world/2026/12/23/death-toll-rises-to-54-in-peru-mudslide-linked-to-el-nino/",
+      "ts": 1798081908000,
+      "region": "ca",
+      "snippet": "The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 54 on Wednesday, following the disaster triggered by rains linked to the El Niño weather phenomenon.",
+      "image": "https://www.cp24.com/resizer/v2/3B7RD5U4FNCDDNWYSWEGAUG4A4.jpg?auth=f7f86ebce2b82875734aa987279cb9a116f5783f2d3943c705588f0db6528684&smart=true&width=3925&height=2617"
+    },
+    {
       "time": "10:05 PM",
       "title": "CP24 — Group purchases idled sawmills in Nairn Centre, Gogama",
       "url": "https://www.cp24.com/news/canada/2026/12/22/group-purchases-idled-sawmills-in-nairn-centre-gogama/",
@@ -605,6 +623,15 @@
       "region": "ca",
       "snippet": "The 25 per cent increase from last year prompted the Salvation Army to close registration last Friday, nearly a week before Christmas--something it's never done before.",
       "image": "https://globalnews.ca/wp-content/uploads/2026/12/bell-ringer-dec-23.jpg?quality=65&#038;strip=all"
+    },
+    {
+      "time": "9:54 PM",
+      "title": "CP24 — UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+      "url": "https://www.cp24.com/news/world/2026/12/23/un-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961/",
+      "ts": 1798080878000,
+      "region": "world",
+      "snippet": "The United Nations is set to give final approval Wednesday for senior U.N. official Catherine Pollard to run the global organization as a caretaker secretary-general starting Jan. 1, while the deeply divided Security…",
+      "image": "https://www.cp24.com/resizer/v2/5637IS6PSJBHZETHBMVUKMVG4I.jpg?auth=247f04520e3f3eb96922a9900570ea5c32aca92dae5ad220b47e228cbe23a2eb&smart=true&width=4808&height=3205"
     },
     {
       "time": "9:53 PM",
@@ -652,15 +679,6 @@
       "image": "https://globalnews.ca/wp-content/uploads/2026/12/Screenshot-2026-12-23-173046.png"
     },
     {
-      "time": "9:39 PM",
-      "title": "CP24 — Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia",
-      "url": "https://www.cp24.com/news/world/2026/12/23/musks-spacex-says-it-restricted-ukraines-use-of-starlink-over-its-use-of-attack-drones-on-network-against-russia/",
-      "ts": 1798079994000,
-      "region": "us",
-      "snippet": "After months of finger-pointing between Ukraine, the U.S. government and leadership at SpaceX, including Elon Musk, the company acknowledged Wednesday that it caused a major disruption in October to Ukraine’s aerial…",
-      "image": "https://www.cp24.com/resizer/v2/LUKYOSJZDNDWDGIIQCP47KMSNU.JPG?auth=6b9c57253b3b55c7bf7174c71dc82c5daeea9778f32b27b7bdc1a9782bb5657f&smart=true&width=3000&height=2085"
-    },
-    {
       "time": "9:34 PM",
       "title": "Bloomberg — India Stock Turnover Trails Record as Retail Investors Stay Wary",
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/india-stock-turnover-trails-record-as-retail-investors-stay-wary",
@@ -678,25 +696,6 @@
       "region": "ca",
       "snippet": "Farber never lost his intense empathy as he dedicated his life to fighting ignorance",
       "image": "https://www.theglobeandmail.com/resizer/v2/Q7JRYVEHXRFRZNL5GTZN26VHJ4.JPG?auth=8919845dd8a369cbc87101e6bdc0638ed50dd136ecd0c459a2dc07cc4df5b48f&smart=true&width=3750&height=2500"
-    },
-    {
-      "time": "9:29 PM",
-      "title": "WSJ Markets — Gold Falls; Prices May Remain Weighed by Elevated Yields",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
-      "ts": 1798079340000,
-      "region": "us",
-      "snippet": "Gold edged lower in thin pre-holiday trading. Tighter monetary policy across major economies could keep global yields elevated and continue to favor interest-bearing assets over gold, Kudo.com said.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "9:23 PM",
-      "title": "CP24 — Ikea Canada alerts customers after data breach exposes personal information",
-      "url": "https://www.cp24.com/news/canada/2026/12/23/ikea-canada-warns-customers-of-data-breach-involving-product-reviews/",
-      "ts": 1798079029000,
-      "region": "ca",
-      "snippet": "Ikea Canada is notifying customers about a data breach involving a third-party service provider, warning that some shoppers’ personal information may have been exposed.",
-      "image": "https://www.cp24.com/resizer/v2/EUETZQEZBJFG3D5AI6M4UV7BIU.jpeg?auth=eaad91c2c2474337aeea31f9813377596bc45582aa07e081b5d553837676aa22&smart=true&width=2796&height=1290"
     }
   ]
 }
