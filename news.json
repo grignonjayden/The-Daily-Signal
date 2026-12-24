@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 24, 2026, 6:05 PM ET",
+  "generated_at": "Dec 24, 2026, 6:08 PM ET",
   "date_key": "2026-12-24",
-  "updated_ts": 1798153521183,
+  "updated_ts": 1798153734036,
   "articles": [
     {
       "title": "Explainer-Here’s what’s in the China chip curbs bill Trump will sign",
@@ -148,15 +148,15 @@
       "ts": 1798139326000
     },
     {
-      "title": "Will a ‘Santa Claus rally' give a boost to the stock markets this year?",
+      "title": "Ikea Canada says customers impacted by personal data breach",
       "source": "Global News",
-      "url": "https://globalnews.ca/news/12205619/santa-claus-rally-2026/",
-      "snippet": "A 'Santa Claus rally' is typically seen in the five final trading days of the year and the first two of the new year, and could be starting Thursday.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP23404598-e1798127663508.jpg?quality=65&#038;strip=all",
-      "time": "Dec 24, 11:36 AM",
+      "url": "https://globalnews.ca/news/12205755/ikea-canada-data-breach/",
+      "snippet": "Ikea Canada says some personal information of Canadian customers may have been compromised in a recent data breach which is being investigated.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/IKEA-data-breach.jpg?quality=65&#038;strip=all",
+      "time": "Dec 24, 11:19 AM",
       "coverage": 3,
       "region": "ca",
-      "ts": 1798130202000
+      "ts": 1798129146000
     }
   ],
   "articles_ca": [
@@ -249,17 +249,6 @@
       "ts": 1798139326000
     },
     {
-      "title": "Will a ‘Santa Claus rally' give a boost to the stock markets this year?",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12205619/santa-claus-rally-2026/",
-      "snippet": "A 'Santa Claus rally' is typically seen in the five final trading days of the year and the first two of the new year, and could be starting Thursday.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP23404598-e1798127663508.jpg?quality=65&#038;strip=all",
-      "time": "Dec 24, 11:36 AM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1798130202000
-    },
-    {
       "title": "Ikea Canada says customers impacted by personal data breach",
       "source": "Global News",
       "url": "https://globalnews.ca/news/12205755/ikea-canada-data-breach/",
@@ -269,6 +258,17 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1798129146000
+    },
+    {
+      "title": "Canadian astronaut Joshua Kutryk begins his 3rd spacewalk",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12205801/canadian-astronaut-joshua-kutryk-spacewalk-2/",
+      "snippet": "The Canadian Space Agency says Joshua Kutryk and NASA astronaut Anil Menon will work together to tackle a cooling issue on the International Space Station.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Canadian-astronaut-Joshua-Kutryk-spacewalk.jpg?quality=65&#038;strip=all",
+      "time": "Dec 24, 11:15 AM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1798128908000
     },
     {
       "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
@@ -394,17 +394,6 @@
       "ts": 1798141426000
     },
     {
-      "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-      "snippet": "U.S. equities closed higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561431-1796131269570-gettyimages-2307059170-AFP_D9373ZA.jpeg?v=1796131287&w=1920&h=1080",
-      "time": "Dec 24, 1:39 PM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1798137591000
-    },
-    {
       "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
@@ -447,6 +436,17 @@
       "coverage": 2,
       "region": "us",
       "ts": 1798141189000
+    },
+    {
+      "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+      "snippet": "U.S. equities closed higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561431-1796131269570-gettyimages-2307059170-AFP_D9373ZA.jpeg?v=1796131287&w=1920&h=1080",
+      "time": "Dec 24, 1:39 PM",
+      "coverage": 2,
+      "region": "us",
+      "ts": 1798137591000
     },
     {
       "title": "U.S. Dollar Little Changed",
@@ -492,8 +492,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -571,6 +571,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "6:15 PM",
+      "title": "CP24 — Church hopes to replace donations after ‘Grinches’ allegedly steal toys meant for 1,700 kids",
+      "url": "https://www.cp24.com/news/world/2026/12/24/church-hopes-to-replace-donations-after-grinches-allegedly-steal-toys-meant-for-1700-kids/",
+      "ts": 1798154142000,
+      "region": "ca",
+      "snippet": "A Dallas church is hoping for a Christmas miracle after police say burglars stole toys intended for approximately 1,700 children. The church’s founder believes the suspects may have known the building’s layout and…",
+      "image": "https://www.cp24.com/resizer/v2/4GK2Z5YNENDODMN47LUANXH46A.JPG?auth=3205309fb657a1de13e6a7676b64b5cc30555c003abc2626fe322805148e8a36&smart=true&width=1920&height=1080"
+    },
     {
       "time": "5:57 PM",
       "title": "CP24 — At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
@@ -669,15 +678,6 @@
       "region": "us",
       "snippet": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
       "image": "https://images.mktw.net/im-62481411"
-    },
-    {
-      "time": "5:09 PM",
-      "title": "CP24 — Record high holiday food bank demand: Daily Bread CEO",
-      "url": "https://www.cp24.com/local/toronto/2026/12/24/record-high-holiday-food-bank-demand-daily-bread-ceo/",
-      "ts": 1798150172000,
-      "region": "ca",
-      "snippet": "Toronto’s Daily Bread food bank is seeing record high demand for its services during the holiday season.",
-      "image": "https://www.cp24.com/resizer/v2/4DEB2MW3U5HCXAWGLLDBSJJI3E.jpg?auth=a6843cce9806d31b75ef2dac4da1714650fb9457c95b86d7774fef48c0609d73&smart=true&width=1652&height=929"
     }
   ]
 }
