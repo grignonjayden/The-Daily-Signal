@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 24, 2026, 8:52 AM ET",
+  "generated_at": "Dec 24, 2026, 8:55 AM ET",
   "date_key": "2026-12-24",
-  "updated_ts": 1798120348833,
+  "updated_ts": 1798120550776,
   "articles": [
     {
       "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
@@ -305,14 +305,15 @@
       "ts": 1798110011000
     },
     {
-      "title": "Santa's sleigh cleared for takeoff after officials ‘overrule' AI errors",
+      "title": "Cohere completes merger with German company to grow sovereign AI capacity",
       "source": "Global News",
-      "url": "https://globalnews.ca/news/12204752/santa-flight-plan-ai-blunder/",
-      "snippet": "Flight service specialists noticed several prompts in a filing from the North Pole that suggested the flight plan had been developed using AI.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Santa-Claus-parade-e1798059519955.jpg?quality=65&#038;strip=all",
-      "time": "Dec 23, 3:59 PM",
+      "url": "https://globalnews.ca/news/12205113/cohere-merger-german-ai-company/",
+      "snippet": "The deal was announced in April, as part of an effort to create what the companies called an independent alternative to global tech giants.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Cohere-e1798070210163.jpg?quality=65&#038;strip=all",
+      "time": "Dec 23, 6:57 PM",
+      "coverage": 2,
       "region": "ca",
-      "ts": 1798059576000
+      "ts": 1798070234000
     }
   ],
   "articles_us": [
@@ -600,6 +601,16 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108576906-1798118337235-108576906-1798046336839-NYSE_Traders-OB-Photo-AS-20261222-PRESS-08.jpg?v=1798118358&w=1920&h=1080"
     },
     {
+      "time": "8:50 AM",
+      "title": "WSJ Markets — U.S. Natural Gas Futures Lower on Weather Outlook",
+      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7?mod=rss_markets_main",
+      "ts": 1798120200000,
+      "region": "us",
+      "snippet": "U.S. natural gas futures fell as the outlook for weather-driven demand remained subdued and inventories are comfortably above the five-year average for the time of year.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "8:46 AM",
       "title": "WSJ Markets — Gold Futures Gain in Thin Pre-Christmas Trade",
       "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
@@ -676,15 +687,6 @@
       "ts": 1798119294000,
       "region": "us",
       "image": "https://content-media.investing.com/news/EuropeanCentralBankECB_800x533_L_1631176344.jpg"
-    },
-    {
-      "time": "8:25 AM",
-      "title": "CP24 — Canada’s economy appears to be withstanding U.S. trade war, but at a cost: expert",
-      "url": "https://www.cp24.com/news/canada/2026/12/24/canadas-economy-appears-to-be-withstanding-us-trade-war-but-at-a-cost-expert/",
-      "ts": 1798118723000,
-      "region": "ca",
-      "snippet": "A small rebound in the Canadian economy – as displayed in October’s 0.2 per cent climb in real GDP – is proof Canada can withstand the trade war with the U.S., though not unscathed, economists and experts tell CTV News.",
-      "image": "https://www.cp24.com/resizer/v2/LRAPOSMXIJDV3HW6EFIWQCCNEM.png?auth=03960307e1586eb89e279902c7af147db9f112a97e0680e1d969903c525ab21d&smart=true&width=1920&height=1080"
     }
   ]
 }
