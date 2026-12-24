@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 24, 2026, 3:59 AM ET",
+  "generated_at": "Dec 24, 2026, 4:02 AM ET",
   "date_key": "2026-12-24",
-  "updated_ts": 1798102771851,
+  "updated_ts": 1798102974223,
   "articles": [
     {
       "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
@@ -497,8 +497,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -586,6 +586,26 @@
   ],
   "ticker": [
     {
+      "time": "4:00 AM",
+      "title": "Bloomberg — How Pablo Torre Transformed Sports Media",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/how-pablo-torre-transformed-sports-media",
+      "ts": 1798102817000,
+      "region": "us",
+      "snippet": "A conversation with the Pulitzer Prize-winning sports journalist.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "4:00 AM",
+      "title": "Bloomberg — Odd Lots: How Pablo Torre Transformed Sports Media (Podcast)",
+      "url": "https://www.bloomberg.com/news/audio/2026-12-24/odd-lots-how-pablo-torre-transformed-sports-media-podcast",
+      "ts": 1798102800000,
+      "region": "us",
+      "snippet": "In the last three years, Pablo Torre's video podcast Pablo Torre Finds Out has done a lot to change the way sports journalism is done. His best-known story, which garnered him a Pulitzer Prize, is a multi-part series…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "3:48 AM",
       "title": "CNBC — Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
       "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
@@ -672,22 +692,6 @@
       "ts": 1798099098000,
       "region": "us",
       "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
-    },
-    {
-      "time": "2:45 AM",
-      "title": "Investing.com — Why is JS Link stock dropping today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-js-link-stock-dropping-today-93CH-5103695",
-      "ts": 1798098355000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg"
-    },
-    {
-      "time": "2:45 AM",
-      "title": "Investing.com — Why is Nissan Motor stock surging today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-nissan-motor-stock-surging-today-93CH-5103694",
-      "ts": 1798098328000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXMPEBB10A2_M.jpg"
     }
   ]
 }
