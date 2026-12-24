@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 24, 2026, 1:03 AM ET",
+  "generated_at": "Dec 24, 2026, 1:06 AM ET",
   "date_key": "2026-12-24",
-  "updated_ts": 1798092191518,
+  "updated_ts": 1798092391980,
   "articles": [
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -10,7 +10,7 @@
       "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
       "image": "https://image.cnbcfm.com/api/v1/image/108278350-17736693212026-03-16t132532z_1775551828_rc2p5kaagqj7_rtrmadp_0_usa-china.jpeg?v=1773669380&w=1920&h=1080",
       "time": "Dec 23, 5:12 PM",
-      "coverage": 12,
+      "coverage": 11,
       "region": "us",
       "ts": 1798063969000
     },
@@ -327,7 +327,7 @@
       "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
       "image": "https://image.cnbcfm.com/api/v1/image/108278350-17736693212026-03-16t132532z_1775551828_rc2p5kaagqj7_rtrmadp_0_usa-china.jpeg?v=1773669380&w=1920&h=1080",
       "time": "Dec 23, 5:12 PM",
-      "coverage": 12,
+      "coverage": 11,
       "region": "us",
       "ts": 1798063969000
     },
@@ -501,8 +501,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -590,6 +590,15 @@
   ],
   "ticker": [
     {
+      "time": "1:04 AM",
+      "title": "Bloomberg — Botswana's Diamond Dilemma: What Comes Next? (Video)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/botswana-s-diamond-dilemma-what-comes-next-video",
+      "ts": 1798092289000,
+      "region": "us",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "1:01 AM",
       "title": "Bloomberg — Edward Enninful on Leaving Vogue and the ‘90s",
       "url": "https://www.bloomberg.com/news/videos/2026-12-24/edward-enninful-on-leaving-vogue-and-the-90s",
@@ -598,6 +607,15 @@
       "snippet": "Edward Enninful, the former editor of British Vogue, tells Mishal Husain in a 2025 interview about the future of media, championing diversity no matter the cost and his nostalgia for the 1990s. (Source: Bloomberg)",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
+    },
+    {
+      "time": "1:00 AM",
+      "title": "CNBC — AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "ts": 1798092002000,
+      "region": "us",
+      "snippet": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108572832-1797497898888-gettyimages-2303578991-dsc_3938.jpeg?v=1797497941&w=1920&h=1080"
     },
     {
       "time": "12:58 AM",
@@ -679,23 +697,6 @@
       "ts": 1798089815000,
       "region": "world",
       "image": "https://content-media.investing.com/news/LYNXMPEBBF0GH_M.jpg"
-    },
-    {
-      "time": "12:18 AM",
-      "title": "Investing.com — Megaspeed International to be charged in Singapore court on Monday",
-      "url": "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
-      "ts": 1798089504000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN09K_L.jpg"
-    },
-    {
-      "time": "12:17 AM",
-      "title": "CNBC — From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "ts": 1798089474000,
-      "region": "us",
-      "snippet": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577123-1798084865868-gettyimages-2308778318-ksl26089664.jpeg?v=1798085035&w=1920&h=1080"
     }
   ]
 }
