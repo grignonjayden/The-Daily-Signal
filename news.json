@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 23, 2026, 8:08 PM ET",
+  "generated_at": "Dec 23, 2026, 8:12 PM ET",
   "date_key": "2026-12-23",
-  "updated_ts": 1798074511953,
+  "updated_ts": 1798074727033,
   "articles": [
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -379,15 +379,16 @@
       "ts": 1798062960000
     },
     {
-      "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+      "title": "Russia sticks to forecast of oil output at 17-year low despite rise in December",
       "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/23/un-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961/",
-      "snippet": "The United Nations is set to give final approval Wednesday for senior U.N. official Catherine Pollard to run the global organization as a caretaker secretary-general starting Jan. 1, while the deeply divided Security…",
-      "image": "https://www.cp24.com/resizer/v2/5637IS6PSJBHZETHBMVUKMVG4I.jpg?auth=247f04520e3f3eb96922a9900570ea5c32aca92dae5ad220b47e228cbe23a2eb&smart=true&width=4808&height=3205",
-      "time": "Dec 23, 5:54 PM",
+      "url": "https://www.cp24.com/news/world/2026/12/23/russia-sticks-to-forecast-of-oil-output-at-17-year-low-despite-rise-in-december/",
+      "snippet": "Russia’s oil production has risen so far in December from November, Deputy Prime ​Minister Alexander Novak told ​reporters on Wednesday, while reiterating expectations for full-year production to fall to a 17-year low.",
+      "image": "https://www.cp24.com/resizer/v2/574ULZB6SP4KJJ6GXGBUQAKVAU.jpg?auth=22dc8563e0f8b12159f3bc2b5983d60a2b5c5730d4c6b548b7f4fab6fc236781&smart=true&width=1020&height=574",
+      "time": "Dec 23, 9:30 AM",
       "coverage": 3,
       "region": "world",
-      "ts": 1798066478000
+      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
+      "ts": 1798036207000
     },
     {
       "title": "UAE investors are pulling stake in Trump family-linked crypto firm as Democrats prepare for more oversight of president",
@@ -455,6 +456,18 @@
       "ts": 1798050934000
     },
     {
+      "title": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+      "snippet": "Asian currencies consolidated against the dollar but may be weighed by prospects for Fed rate hikes that typically enhance the appeal of U.S. fixed-income assets.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 23, 8:07 PM",
+      "region": "us",
+      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
+      "ts": 1798074420000
+    },
+    {
       "title": "Cohere completes merger with Germany’s Aleph Alpha, establishing foothold in Europe",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23/",
@@ -464,18 +477,6 @@
       "coverage": 2,
       "region": "world",
       "ts": 1798056452000
-    },
-    {
-      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
-      "snippet": "Gold held a modest gain, as traders assessed the Federal Reserve’s interest-rate path after US consumer spending picked up in November.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 23, 7:06 PM",
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1798070812000
     }
   ],
   "outlets": [
@@ -497,8 +498,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
