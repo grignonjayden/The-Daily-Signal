@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 24, 2026, 10:06 PM ET",
+  "generated_at": "Dec 24, 2026, 10:10 PM ET",
   "date_key": "2026-12-24",
-  "updated_ts": 1798168019915,
+  "updated_ts": 1798168219141,
   "articles": [
     {
       "title": "Canadians are 'stronger together,' Carney says in Christmas message",
@@ -493,8 +493,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -572,6 +572,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "10:16 PM",
+      "title": "CP24 — At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+      "url": "https://www.cp24.com/news/world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa-2/",
+      "ts": 1798168600000,
+      "region": "ca",
+      "snippet": "Days of flooding in Congo’s capital have killed at least 115 people, authorities said Thursday.",
+      "image": "https://www.cp24.com/resizer/v2/3SRTUD6BYQAJ5DT5KJR6NX4WHA.jpg?auth=ad318d549af1d36d812f26fefdfa7f46720a1d3db287b2a2cd12db3c44326d10&smart=true&width=1400&height=933"
+    },
     {
       "time": "10:10 PM",
       "title": "CP24 — LeBron James faces former team, son when 76ers visit Lakers",
@@ -670,15 +679,6 @@
       "region": "ca",
       "snippet": "The Bank of Canada says demand for bank notes from financial institutions is “over and above regular holiday demand” — and some Canadians say they’re having trouble withdrawing cash ahead of Christmas.",
       "image": "https://www.cp24.com/resizer/v2/BU3U2WWRPYUZEDPGPPPJJLGXPU.jpg?auth=37b1c57a433751bde72f5065fbccacfa3899ec88cbee45297e7a47c11ff7f2ac&smart=true&width=1400&height=877"
-    },
-    {
-      "time": "7:47 PM",
-      "title": "CP24 — Woman in life-threatening condition after being struck by driver of vehicle in Etobicoke",
-      "url": "https://www.cp24.com/local/toronto/2026/12/25/woman-in-life-threatening-condition-after-being-struck-by-driver-of-vehicle-in-etobicoke/",
-      "ts": 1798159669000,
-      "region": "ca",
-      "snippet": "A woman in her 50s has been taken to hospital with life-threatening injuries after being struck by the driver of a vehicle in Etobicoke Thursday afternoon.",
-      "image": "https://www.cp24.com/resizer/v2/KAEVS554CJF6LARELTJTDRL5LY.jpg?auth=79e0183ef5b47b3778978ed458183206f775c9dc5454112f7fc402c14153d767&smart=true&width=5712&height=3213"
     }
   ]
 }
