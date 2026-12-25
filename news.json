@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 25, 2026, 11:48 AM ET",
+  "generated_at": "Dec 25, 2026, 11:51 AM ET",
   "date_key": "2026-12-25",
-  "updated_ts": 1798217315102,
+  "updated_ts": 1798217515575,
   "articles": [
     {
       "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
@@ -166,7 +166,7 @@
       "snippet": "It is shaping up to be dark and stormy Christmas morning for some Canadians.",
       "image": "https://www.cp24.com/resizer/v2/2NCFBMF7KQBOFJXVD564VIJCF4.jpg?auth=491b6c65c1926b3ea9663faee6ca0d815b877992b8d845e0365ac1307df5f40b&smart=true&width=1400&height=933",
       "time": "Dec 25, 9:50 AM",
-      "coverage": 7,
+      "coverage": 6,
       "region": "ca",
       "ts": 1798210251000
     },
@@ -487,8 +487,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -566,6 +566,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "11:46 AM",
+      "title": "CP24 — NASA shares image of cosmic Christmas tree",
+      "url": "https://www.cp24.com/news/world/2026/12/25/nasa-shares-image-of-cosmic-christmas-tree/",
+      "ts": 1798217189000,
+      "region": "ca",
+      "snippet": "NASA has released an image of a space “Christmas tree,” replete with its trademark pointed green ends and sparkling “ornaments.”",
+      "image": "https://www.cp24.com/resizer/v2/QCBZ3BASY5F7BO4WCDM3YKL6TQ.jpeg?auth=9ea60d741177d66026fd8bbc8081a67c4321e8c06849b54c3a60973c636dcb83&smart=true&width=1920&height=1080"
+    },
     {
       "time": "11:42 AM",
       "title": "CP24 — Savannah Guthrie shares emotional Christmas Eve tribute to missing mother Nancy",
@@ -663,14 +672,6 @@
       "region": "ca",
       "snippet": "A driver has received a seven day licence suspension after crashing into an ambulance on Highway 401 overnight in Scarborough, according to police. The Ontario Provincial Police (OPP) says the crash happened around…",
       "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/10/30/OPP-badge-CP-Nathan-Denette.jpg"
-    },
-    {
-      "time": "10:10 AM",
-      "title": "Investing.com — Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
-      "url": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
-      "ts": 1798211403000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXMPEM3E1BM_1200_L.jpg"
     }
   ]
 }
