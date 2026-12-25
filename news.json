@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 25, 2026, 1:30 AM ET",
+  "generated_at": "Dec 25, 2026, 1:34 AM ET",
   "date_key": "2026-12-25",
-  "updated_ts": 1798180249585,
+  "updated_ts": 1798180460532,
   "articles": [
     {
       "title": "Canadians are 'stronger together,' Carney says in Christmas message",
@@ -494,8 +494,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -573,6 +573,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "1:42 AM",
+      "title": "CP24 — Cedric Doumbe knocks out YouTuber-turned-boxer Jake Paul in 6th round",
+      "url": "https://www.cp24.com/news/sports/2026/12/25/cedric-doumbe-knocks-out-youtuber-turned-boxer-jake-paul-in-6th-round/",
+      "ts": 1798180971000,
+      "region": "ca",
+      "snippet": "YouTuber-turned-boxer Jake Paul was knocked out by Cedric Doumbe early Friday morning in another brutal defeat after returning to the ring following a one-year absence.",
+      "image": "https://www.cp24.com/resizer/v2/ASJVNMBDMVEIVOCF5NB4TOHR3M.jpg?auth=4ae6a8ea316ad357887abef2586291b9e5bdf8f46485e8a4893568f7ead3ea77&smart=true&width=6062&height=4041"
+    },
     {
       "time": "1:29 AM",
       "title": "CP24 — ‘A litany of meteorological misery’ leading up to Christmas",
@@ -668,15 +677,6 @@
       "region": "ca",
       "snippet": "The Bank of Canada says demand for bank notes from financial institutions is “over and above regular holiday demand” — and some Canadians say they’re having trouble withdrawing cash ahead of Christmas.",
       "image": "https://www.cp24.com/resizer/v2/BU3U2WWRPYUZEDPGPPPJJLGXPU.jpg?auth=37b1c57a433751bde72f5065fbccacfa3899ec88cbee45297e7a47c11ff7f2ac&smart=true&width=1400&height=877"
-    },
-    {
-      "time": "Dec 24",
-      "title": "CP24 — Woman in life-threatening condition after being struck by driver of vehicle in Etobicoke",
-      "url": "https://www.cp24.com/local/toronto/2026/12/25/woman-in-life-threatening-condition-after-being-struck-by-driver-of-vehicle-in-etobicoke/",
-      "ts": 1798174069000,
-      "region": "ca",
-      "snippet": "A woman in her 50s has been taken to hospital with life-threatening injuries after being struck by the driver of a vehicle in Etobicoke Thursday afternoon.",
-      "image": "https://www.cp24.com/resizer/v2/KAEVS554CJF6LARELTJTDRL5LY.jpg?auth=79e0183ef5b47b3778978ed458183206f775c9dc5454112f7fc402c14153d767&smart=true&width=5712&height=3213"
     }
   ]
 }
