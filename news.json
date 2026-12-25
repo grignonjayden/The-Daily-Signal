@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 24, 2026, 10:57 PM ET",
+  "generated_at": "Dec 24, 2026, 11:01 PM ET",
   "date_key": "2026-12-24",
-  "updated_ts": 1798171066632,
+  "updated_ts": 1798171266967,
   "articles": [
     {
       "title": "Canadians are 'stronger together,' Carney says in Christmas message",
@@ -37,6 +37,17 @@
       "ts": 1798164357000
     },
     {
+      "title": "The weather outside is frightful: Christmas Eve travellers face delayed flights and flooded roads",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/24/christmas-eve-travellers-can-expect-heavy-rain-and-snow-across-the-eastern-us/",
+      "snippet": "Holiday travelers in the central and eastern U.S. woke up to a stormy Christmas Eve a day after flight delays piled up nationwide.",
+      "image": "https://www.cp24.com/resizer/v2/XTHLUJ3X6VDBBMYSFTBBLM7OIM.png?auth=c24efe7a9ddedf4246a6e86456078517559b3ffdb2dcb0765e38bdede0c1e0dd&smart=true&width=909&height=601",
+      "time": "Dec 24, 8:58 PM",
+      "coverage": 6,
+      "region": "us",
+      "ts": 1798163928000
+    },
+    {
       "title": "US-China trade truce extended by six months",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
@@ -57,17 +68,6 @@
       "coverage": 6,
       "region": "us",
       "ts": 1798149292000
-    },
-    {
-      "title": "The weather outside is frightful: Christmas Eve travellers face delayed flights and flooded roads",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/24/christmas-eve-travellers-can-expect-heavy-rain-and-snow-across-the-eastern-us/",
-      "snippet": "Holiday travelers in the central and eastern U.S. woke up to a stormy Christmas Eve a day after flight delays piled up nationwide.",
-      "image": "https://www.cp24.com/resizer/v2/XTHLUJ3X6VDBBMYSFTBBLM7OIM.png?auth=c24efe7a9ddedf4246a6e86456078517559b3ffdb2dcb0765e38bdede0c1e0dd&smart=true&width=909&height=601",
-      "time": "Dec 24, 8:58 PM",
-      "coverage": 5,
-      "region": "us",
-      "ts": 1798163928000
     },
     {
       "title": "Wall Street closed positive ahead of Christmas break on trade optimism",
@@ -201,7 +201,7 @@
       "snippet": "Holiday travellers across Canada could face further disruptions as several provinces contend with a variety of winter storms -- and their aftermath.",
       "image": "https://www.cp24.com/resizer/v2/76FBD33ZK5BYQ24DSWZCQMY2U4.jpg?auth=c47a54744435fa73c9376d00e4bc40f1a75a0345623884e574c9d6cb584dd743&smart=true&width=1400&height=931",
       "time": "Dec 24, 12:28 AM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "ca",
       "ts": 1798090087000
     },
@@ -493,8 +493,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
