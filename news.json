@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 24, 2026, 8:59 PM ET",
+  "generated_at": "Dec 24, 2026, 9:02 PM ET",
   "date_key": "2026-12-24",
-  "updated_ts": 1798163955822,
+  "updated_ts": 1798164154718,
   "articles": [
     {
       "title": "Canadians are 'stronger together,' Carney says in Christmas message",
@@ -500,13 +500,31 @@
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Statistics Canada: The operation was aborted due to timeout · https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics"
   ],
   "official": [
+    {
+      "title": "Energy statistics, October 2026",
+      "source": "Statistics Canada",
+      "url": "https://www.statcan.gc.ca/daily-quotidien/261224/dq261224a-eng.htm",
+      "snippet": "Primary energy production increased 3.3% year over year to 2.1 million terajoules in October, with five of six subsectors posting gains.",
+      "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261224/cg261224a001-eng.png",
+      "time": "Dec 24, 8:30 AM",
+      "ts": 1798119000000
+    },
+    {
+      "title": "Wholesale trade: Advance indicator, November 2026",
+      "source": "Statistics Canada",
+      "url": "https://www.statcan.gc.ca/daily-quotidien/261224/dq261224b-eng.htm",
+      "snippet": "Statistics Canada is providing an advance estimate of sales in the wholesale trade sector. The advance results for November indicate that wholesale sales (excluding petroleum, petroleum products, and other…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/TunneysPasture2022.jpg/330px-TunneysPasture2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 24, 8:30 AM",
+      "ts": 1798119000000
+    },
     {
       "title": "Government consults Canadians on Budget 2026 tax measures",
       "source": "Finance Canada",
@@ -567,6 +585,15 @@
       "region": "ca",
       "snippet": "Pope Leo on Thursday lamented the “tangled threads” of world affairs as he compared current geopolitical tensions to those at the height of the Cold War in the 1960s, and urged people in a Christmas Eve sermon to…",
       "image": "https://www.cp24.com/resizer/v2/EGRLOTZWRBHKFGDFPDDWSRHOIA.jpg?auth=4a1519ec1d1d320b2e7225f8207a890ff589191a2dc4e60c69e0d439803ce04a&smart=true&width=3482&height=2321"
+    },
+    {
+      "time": "8:52 PM",
+      "title": "CP24 — Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "url": "https://www.cp24.com/news/world/2026/12/24/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire/",
+      "ts": 1798163556000,
+      "region": "world",
+      "snippet": "Russia and Ukraine accused each other Thursday of violating a two-day Christmas ceasefire, though Ukrainian President Volodymyr Zelenskyy said Moscow had held off on long-range strikes after a deadly barrage hours…",
+      "image": "https://www.cp24.com/resizer/v2/4OLCILJ72U3XH37UNYFC36WOH4.jpg?auth=4ac4d59a841ba9eaf29fa130df8216e0f194edcce56661b63e596936b2339d34&smart=true&width=1400&height=933"
     },
     {
       "time": "8:47 PM",
@@ -656,15 +683,6 @@
       "region": "ca",
       "snippet": "Those looking forward to getting their skates on and hitting the rink may have to put their plans on ice.",
       "image": "https://www.cp24.com/resizer/v2/R6AMX6WIA3Y4XHVKILUU26LB7E.jpg?auth=03ada91cd9cbbd364b4a4789e447494b7f1fba3945b4d67cacef69d942811d16&smart=true&width=1020&height=572"
-    },
-    {
-      "time": "7:37 PM",
-      "title": "CP24 — Landmark flight for Türkiye’s homemade Kaan fighter jet",
-      "url": "https://www.cp24.com/news/world/2026/12/25/landmark-flight-for-turkiyes-homemade-kaan-fighter-jet/",
-      "ts": 1798159022000,
-      "region": "ca",
-      "snippet": "The second prototype version of Turkey’s Kaan stealth fighter carried out its first 15-minute flight Thursday, its developers announced.",
-      "image": "https://www.cp24.com/resizer/v2/MK5DZHRA5NE2REEDLWF5BMG2KQ.JPG?auth=301a8a3649ab50914eeb862792b9376664aa4f055cb0f5258571de812d43d77c&smart=true&width=5568&height=3712"
     }
   ]
 }
