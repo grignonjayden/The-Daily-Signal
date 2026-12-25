@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 25, 2026, 6:13 AM ET",
+  "generated_at": "Dec 25, 2026, 6:17 AM ET",
   "date_key": "2026-12-25",
-  "updated_ts": 1798197215600,
+  "updated_ts": 1798197439908,
   "articles": [
     {
       "title": "Canadians are 'stronger together,' Carney says in Christmas message",
@@ -406,6 +406,18 @@
       "ts": 1798118101000
     },
     {
+      "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+      "snippet": "A prolonged war in Iran was expected to send oil prices soaring past $150 a barrel, with potentially devastating consequences for the global economy. So why hasn’t that happened? Javier Blas joins Stacey Vanek Smith…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 25, 6:10 AM",
+      "region": "world",
+      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
+      "ts": 1798197006000
+    },
+    {
       "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
@@ -426,17 +438,6 @@
       "time": "Dec 25, 6:06 AM",
       "region": "world",
       "ts": 1798196776000
-    },
-    {
-      "title": "Stubb Says Finland Shot Down a Likely Russian Missile This Week",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
-      "snippet": "Finland said the unmanned missile its airforce shot down in its airspace on Wednesday was “highly likely” Russian.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 25, 5:58 AM",
-      "region": "us",
-      "ts": 1798196322000
     },
     {
       "title": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
@@ -488,8 +489,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -567,6 +568,16 @@
     }
   ],
   "ticker": [
+    {
+      "time": "5:58 AM",
+      "title": "Bloomberg — Stubb Says Finland Shot Down a Likely Russian Missile This Week",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+      "ts": 1798196322000,
+      "region": "us",
+      "snippet": "Finland said the unmanned missile its airforce shot down in its airspace on Wednesday was “highly likely” Russian.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
     {
       "time": "5:41 AM",
       "title": "Bloomberg — Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
@@ -668,15 +679,6 @@
       "region": "ca",
       "snippet": "YouTuber-turned-boxer Jake Paul was knocked out by Cedric Doumbe early Friday morning in another brutal defeat after returning to the ring following a one-year absence.",
       "image": "https://www.cp24.com/resizer/v2/ASJVNMBDMVEIVOCF5NB4TOHR3M.jpg?auth=4ae6a8ea316ad357887abef2586291b9e5bdf8f46485e8a4893568f7ead3ea77&smart=true&width=6062&height=4041"
-    },
-    {
-      "time": "1:29 AM",
-      "title": "CP24 — ‘A litany of meteorological misery’ leading up to Christmas",
-      "url": "https://www.cp24.com/news/canada/2026/12/25/dreaming-of-a-white-christmas-canadians-may-have-to-settle-for-flurries/",
-      "ts": 1798180157000,
-      "region": "ca",
-      "snippet": "Though you’re unlikely to wake up to a true white Christmas, millions of Canadians will at least see a few flurries in the air and a stark difference from the “litany of meteorological misery” they’ve faced the past…",
-      "image": "https://www.cp24.com/resizer/v2/U56MRB5MHJCQDLQX2AJKYA6FC4.png?auth=201ee472e076b9750b7d2363bb8a3185a4b76baeab8a5012d8d299c05b23981b&smart=true&width=1920&height=1080"
     }
   ]
 }
