@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 25, 2026, 12:36 AM ET",
+  "generated_at": "Dec 25, 2026, 12:40 AM ET",
   "date_key": "2026-12-25",
-  "updated_ts": 1798176999768,
+  "updated_ts": 1798177200373,
   "articles": [
     {
       "title": "Canadians are 'stronger together,' Carney says in Christmas message",
@@ -15,6 +15,17 @@
       "ts": 1798148671000
     },
     {
+      "title": "Christmas Eve brings heavy rain to Southern Ontario as snow hampers travel on B.C. highways",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-southern-ontario-bc-weather-travel/",
+      "snippet": "Toronto’s Pearson airport is asking travellers to check their flight status and allow extra time to get to the airport",
+      "image": "https://www.theglobeandmail.com/resizer/v2/WSFO3FMQORBXXOPK2E75LVDRL4.JPG?auth=2f02f5158aca61e8e187630cfb50fe646c0ca7870dd8367b579f96a77824a1c6&smart=true&width=4028&height=2685",
+      "time": "Dec 24, 11:35 AM",
+      "coverage": 7,
+      "region": "ca",
+      "ts": 1798130138000
+    },
+    {
       "title": "Ontario adds vaginal cream to drug plan after Pfizer discontinues product in Canada",
       "source": "CP24",
       "url": "https://www.cp24.com/news/canada/2026/12/24/ontario-adds-vaginal-cream-to-drug-plan-after-pfizer-discontinues-product-in-canada/",
@@ -24,17 +35,6 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1798164357000
-    },
-    {
-      "title": "Christmas Eve brings heavy rain to Southern Ontario as snow hampers travel on B.C. highways",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/canada/article-southern-ontario-bc-weather-travel/",
-      "snippet": "Toronto’s Pearson airport is asking travellers to check their flight status and allow extra time to get to the airport",
-      "image": "https://www.theglobeandmail.com/resizer/v2/WSFO3FMQORBXXOPK2E75LVDRL4.JPG?auth=2f02f5158aca61e8e187630cfb50fe646c0ca7870dd8367b579f96a77824a1c6&smart=true&width=4028&height=2685",
-      "time": "Dec 24, 11:35 AM",
-      "coverage": 6,
-      "region": "ca",
-      "ts": 1798130138000
     },
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -173,6 +173,17 @@
       "ts": 1798148671000
     },
     {
+      "title": "Christmas Eve brings heavy rain to Southern Ontario as snow hampers travel on B.C. highways",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-southern-ontario-bc-weather-travel/",
+      "snippet": "Toronto’s Pearson airport is asking travellers to check their flight status and allow extra time to get to the airport",
+      "image": "https://www.theglobeandmail.com/resizer/v2/WSFO3FMQORBXXOPK2E75LVDRL4.JPG?auth=2f02f5158aca61e8e187630cfb50fe646c0ca7870dd8367b579f96a77824a1c6&smart=true&width=4028&height=2685",
+      "time": "Dec 24, 11:35 AM",
+      "coverage": 7,
+      "region": "ca",
+      "ts": 1798130138000
+    },
+    {
       "title": "Ontario adds vaginal cream to drug plan after Pfizer discontinues product in Canada",
       "source": "CP24",
       "url": "https://www.cp24.com/news/canada/2026/12/24/ontario-adds-vaginal-cream-to-drug-plan-after-pfizer-discontinues-product-in-canada/",
@@ -182,17 +193,6 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1798164357000
-    },
-    {
-      "title": "Christmas Eve brings heavy rain to Southern Ontario as snow hampers travel on B.C. highways",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/canada/article-southern-ontario-bc-weather-travel/",
-      "snippet": "Toronto’s Pearson airport is asking travellers to check their flight status and allow extra time to get to the airport",
-      "image": "https://www.theglobeandmail.com/resizer/v2/WSFO3FMQORBXXOPK2E75LVDRL4.JPG?auth=2f02f5158aca61e8e187630cfb50fe646c0ca7870dd8367b579f96a77824a1c6&smart=true&width=4028&height=2685",
-      "time": "Dec 24, 11:35 AM",
-      "coverage": 6,
-      "region": "ca",
-      "ts": 1798130138000
     },
     {
       "title": "Winter storms across Canada threaten holiday travel ahead of Christmas",
@@ -494,8 +494,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
