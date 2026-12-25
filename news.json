@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 25, 2026, 4:03 PM ET",
+  "generated_at": "Dec 25, 2026, 4:06 PM ET",
   "date_key": "2026-12-25",
-  "updated_ts": 1798232583987,
+  "updated_ts": 1798232785268,
   "articles": [
     {
       "title": "Stormy Christmas morning for parts of Canada, thousands without power in Maritimes",
@@ -318,7 +318,7 @@
       "snippet": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
       "time": "Dec 25, 12:30 PM",
-      "coverage": 8,
+      "coverage": 7,
       "region": "world",
       "ts": 1798219813000
     },
@@ -482,8 +482,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -561,6 +561,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "4:13 PM",
+      "title": "CP24 — Japan says data of 300,000 people exposed after cyberattack",
+      "url": "https://www.cp24.com/news/world/2026/12/25/japan-says-data-of-300000-people-exposed-after-cyberattack/",
+      "ts": 1798233184000,
+      "region": "world",
+      "snippet": "Japan said on Friday that the personal data of around 300,000 people may have been exposed following a cyberattack on an online portal for government services.",
+      "image": "https://www.cp24.com/resizer/v2/EFKZVZEHCJHZHAMORJYOLTIB3Y.jpg?auth=e36aa04cfd23ac5ef333a3cc671191319f235fc36bd62ad9f25041877e9555cc&smart=true&width=6000&height=3999"
+    },
     {
       "time": "3:54 PM",
       "title": "CP24 — Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
@@ -659,15 +668,6 @@
       "region": "ca",
       "snippet": "Prime Minister Mark Carney has condemned Russia for launching what he describes as a “highly likely” cruise missile into Finnish airspace.",
       "image": "https://www.ctvnews.ca/resizer/v2/HWG6KIVKHPWFMPVH3Q4Q3QM46U.jpg?auth=08dd29bb3aeb9a1f69743a21f0abbc99626ddd1c2c7fd5051c78d588254eca85&smart=true&width=1400&height=934"
-    },
-    {
-      "time": "2:15 PM",
-      "title": "MarketWatch — I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "ts": 1798226100000,
-      "region": "us",
-      "snippet": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-      "image": "https://images.mktw.net/im-62481411"
     }
   ]
 }
