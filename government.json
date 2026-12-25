@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 25, 2026, 8:30 AM ET",
+  "generated_at": "Dec 25, 2026, 9:04 AM ET",
   "date_key": "2026-12-25",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -109,18 +109,6 @@
       "sector": "Media",
       "time": "Dec 18",
       "date": "2026-12-18T14:30:00.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Canada invests in the future of green steel and strengthens its leadership in critical minerals processing",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-invests-in-the-future-of-green-steel-and-strengthens-its-leadership-in-critical-minerals-processing.html",
-      "image": "",
-      "source": "ISED",
-      "badge": "ISED",
-      "analysis": false,
-      "sector": "Minerals",
-      "time": "Dec 18",
-      "date": "2026-12-18T13:40:58.000Z",
       "group": "sector"
     },
     {
@@ -252,6 +240,11 @@
       "kept": 1
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
+    },
+    {
       "source": "Canada Media Fund",
       "fetched": 24,
       "kept": 2
@@ -265,11 +258,6 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
     }
   ]
 }
