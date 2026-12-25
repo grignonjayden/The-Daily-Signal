@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 25, 2026, 4:34 AM ET",
+  "generated_at": "Dec 25, 2026, 4:37 AM ET",
   "date_key": "2026-12-25",
-  "updated_ts": 1798191270418,
+  "updated_ts": 1798191471002,
   "articles": [
     {
       "title": "Canadians are 'stronger together,' Carney says in Christmas message",
@@ -26,6 +26,17 @@
       "ts": 1798161675000
     },
     {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108577044-1798064069460-108577044-1798062758728-gettyimages-2295806857-AFP_C8UX3MD.jpeg?v=1798064085&w=1920&h=1080",
+      "time": "Dec 23, 5:12 PM",
+      "coverage": 10,
+      "region": "us",
+      "ts": 1798063969000
+    },
+    {
       "title": "Ontario adds vaginal cream to drug plan after Pfizer discontinues product in Canada",
       "source": "CP24",
       "url": "https://www.cp24.com/news/canada/2026/12/24/ontario-adds-vaginal-cream-to-drug-plan-after-pfizer-discontinues-product-in-canada/",
@@ -35,17 +46,6 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1798164357000
-    },
-    {
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577044-1798064069460-108577044-1798062758728-gettyimages-2295806857-AFP_C8UX3MD.jpeg?v=1798064085&w=1920&h=1080",
-      "time": "Dec 23, 5:12 PM",
-      "coverage": 9,
-      "region": "us",
-      "ts": 1798063969000
     },
     {
       "title": "Atlantic Canada bracing for high winds, heavy rain on Christmas Day",
@@ -318,6 +318,17 @@
   ],
   "articles_us": [
     {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108577044-1798064069460-108577044-1798062758728-gettyimages-2295806857-AFP_C8UX3MD.jpeg?v=1798064085&w=1920&h=1080",
+      "time": "Dec 23, 5:12 PM",
+      "coverage": 10,
+      "region": "us",
+      "ts": 1798063969000
+    },
+    {
       "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
@@ -327,17 +338,6 @@
       "coverage": 8,
       "region": "us",
       "ts": 1798124023000
-    },
-    {
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577044-1798064069460-108577044-1798062758728-gettyimages-2295806857-AFP_C8UX3MD.jpeg?v=1798064085&w=1920&h=1080",
-      "time": "Dec 23, 5:12 PM",
-      "coverage": 9,
-      "region": "us",
-      "ts": 1798063969000
     },
     {
       "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
@@ -493,8 +493,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -572,6 +572,14 @@
     }
   ],
   "ticker": [
+    {
+      "time": "4:30 AM",
+      "title": "Investing.com — Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+      "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+      "ts": 1798191021000,
+      "region": "us",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0YM_L.jpg"
+    },
     {
       "time": "4:00 AM",
       "title": "Bloomberg — Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
@@ -668,15 +676,6 @@
       "ts": 1798176667000,
       "region": "us",
       "image": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg"
-    },
-    {
-      "time": "12:23 AM",
-      "title": "CNBC — China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
-      "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
-      "ts": 1798176197000,
-      "region": "us",
-      "snippet": "Chinese blue chips fell on Friday, poised to lose 2% for the week, as the prospect of tighter U.S. chip curbs dampened risk appetite.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108316445-1780531868664-gettyimages-2267522618-Stock_Market.jpeg?v=1780531885&w=1920&h=1080"
     }
   ]
 }
