@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 25, 2026, 5:39 AM ET",
+  "generated_at": "Dec 25, 2026, 6:13 AM ET",
   "date_key": "2026-12-25",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -124,18 +124,6 @@
       "group": "sector"
     },
     {
-      "title": "Banks Can Handle a Private Credit Shock. Business Lending Not so Much",
-      "url": "https://cdhowe.org/publication/banks-can-handle-a-private-credit-shock-business-lending-not-so-much/",
-      "image": "https://cdhowe.org/wp-content/uploads/2026/12/iStock-531536510.jpg",
-      "source": "C.D. Howe Institute",
-      "badge": "CDH",
-      "analysis": true,
-      "sector": "General",
-      "time": "Dec 18",
-      "date": "2026-12-18T11:00:37.000Z",
-      "group": "sector"
-    },
-    {
       "title": "Housing market under pressure from Bank of Canada rate hikes in 2027",
       "url": "https://www.cp24.com/news/canada/2026/12/24/housing-market-under-pressure-from-bank-of-canada-rate-hikes-in-2027/",
       "image": "https://www.cp24.com/resizer/v2/PAXJ54JEYSHGD3JQQOTJUJEEAM.jpg?auth=7ab8470ec9c4754f04825289769f3eea10fca594a95811f01ee1a8e57bcd1c07&smart=true&width=1400&height=945",
@@ -254,19 +242,24 @@
       "kept": 3
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
+    },
+    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 4
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 2
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 1
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 24,
+      "kept": 2
     },
     {
       "source": "ISED",
@@ -277,11 +270,6 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
     }
   ]
 }
