@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 25, 2026, 1:57 PM ET",
+  "generated_at": "Dec 25, 2026, 2:00 PM ET",
   "date_key": "2026-12-25",
-  "updated_ts": 1798225034762,
+  "updated_ts": 1798225235220,
   "articles": [
     {
       "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
@@ -10,7 +10,7 @@
       "snippet": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
       "time": "Dec 25, 12:30 PM",
-      "coverage": 10,
+      "coverage": 9,
       "region": "world",
       "ts": 1798219813000
     },
@@ -171,17 +171,6 @@
       "ts": 1798222815000
     },
     {
-      "title": "Toronto sees flurries and chilly winds Christmas Day",
-      "source": "CP24",
-      "url": "https://www.cp24.com/local/toronto/2026/12/25/toronto-sees-flurries-and-chilly-winds-christmas-day/",
-      "snippet": "It’s not enough to go skiing, but Toronto saw a light dusting of snow Christmas morning amid a special weather statement warning of frosty winds.",
-      "image": "https://www.cp24.com/resizer/v2/PSLLPUO6URFJ7NR25F357CUWFM.JPG?auth=2a1c4a56fea49d2451fccae124770057b10fb1a7f1cbd356d8becce883185751&smart=true&width=4496&height=3000",
-      "time": "Dec 25, 12:27 PM",
-      "coverage": 6,
-      "region": "ca",
-      "ts": 1798219673000
-    },
-    {
       "title": "Carney highlights Canadian unity in Christmas message to Canadians",
       "source": "Global News",
       "url": "https://globalnews.ca/news/12202772/mark-carney-christmas-message-2026/",
@@ -213,6 +202,17 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1798222967000
+    },
+    {
+      "title": "Toronto sees flurries and chilly winds Christmas Day",
+      "source": "CP24",
+      "url": "https://www.cp24.com/local/toronto/2026/12/25/toronto-sees-flurries-and-chilly-winds-christmas-day/",
+      "snippet": "It’s not enough to go skiing, but Toronto saw a light dusting of snow Christmas morning amid a special weather statement warning of frosty winds.",
+      "image": "https://www.cp24.com/resizer/v2/PSLLPUO6URFJ7NR25F357CUWFM.JPG?auth=2a1c4a56fea49d2451fccae124770057b10fb1a7f1cbd356d8becce883185751&smart=true&width=4496&height=3000",
+      "time": "Dec 25, 12:27 PM",
+      "coverage": 5,
+      "region": "ca",
+      "ts": 1798219673000
     },
     {
       "title": "Crisis advocate urges Canada to test German disaster-volunteer plan",
@@ -320,7 +320,7 @@
       "snippet": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
       "time": "Dec 25, 12:30 PM",
-      "coverage": 10,
+      "coverage": 9,
       "region": "world",
       "ts": 1798219813000
     },
@@ -486,8 +486,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
