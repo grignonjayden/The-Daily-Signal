@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 25, 2026, 11:11 AM ET",
+  "generated_at": "Dec 25, 2026, 11:14 AM ET",
   "date_key": "2026-12-25",
-  "updated_ts": 1798215063254,
+  "updated_ts": 1798215279129,
   "articles": [
     {
       "title": "Trump says he will sign a bill curbing China’s access to advanced U.S. computing chips",
@@ -18,7 +18,7 @@
       "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "snippet": "The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others are cancelled so far.",
+      "snippet": "The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others cancelled so far.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
       "time": "Dec 25, 11:07 AM",
       "coverage": 7,
@@ -326,7 +326,7 @@
       "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "snippet": "The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others are cancelled so far.",
+      "snippet": "The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others cancelled so far.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
       "time": "Dec 25, 11:07 AM",
       "coverage": 7,
@@ -484,8 +484,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Financial Post: The operation was aborted due to timeout · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -563,6 +563,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "11:10 AM",
+      "title": "CP24 — A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
+      "url": "https://www.cp24.com/news/world/2026/12/25/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/",
+      "ts": 1798215046000,
+      "region": "ca",
+      "snippet": "A stampede in southern Nigeria killed at least 19 people on Friday as crowds gathered to collect food and other items at a Christmas charity event, police said.",
+      "image": "https://www.cp24.com/resizer/v2/CFRTKWDI6VE3PH5QSMADEOXUNU.jpg?auth=f909a6ad4abdc5f4f67481d61c72fc4e3b252bdd92cb768e8a0cd3e44ab8a9f4&smart=true&width=5472&height=3648"
+    },
     {
       "time": "10:56 AM",
       "title": "CP24 — Israel says soldier was likely killed by its strikes early in Gaza war, and other Mideast news",
@@ -660,15 +669,6 @@
       "region": "world",
       "snippet": "Ukraine moved its official Christmas holiday from Jan. 7 to Dec. 25 in 2023, breaking with Russia, where the Russian Orthodox Church still celebrates Christmas on Jan. 7.",
       "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-25-2026%2Ft_3443ca5756774e6ea7ae60a344d61392_name_ba03117d42fc4d4f801ae880b0ccfafc_thumbnail.jpg?auth=629230d503237716e46dfa21f48a4f76b377fe2581e83ff3ec6829a77826ccb2&smart=true&width=1280&height=720"
-    },
-    {
-      "time": "9:25 AM",
-      "title": "CP24 — OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
-      "url": "https://www.cp24.com/news/world/2026/12/25/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
-      "ts": 1798208726000,
-      "region": "us",
-      "snippet": "OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas.",
-      "image": "https://www.cp24.com/resizer/v2/4OFIKLD55BF5OQQZV3KMTAW5UI.jpg?auth=efcb6dce07f81ab0dab4b9dafdaffb3a59f79017aa74ba248ac149dbb0a1206b&smart=true&width=1400&height=933"
     }
   ]
 }
