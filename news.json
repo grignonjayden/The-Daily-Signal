@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 25, 2026, 4:00 AM ET",
+  "generated_at": "Dec 25, 2026, 4:03 AM ET",
   "date_key": "2026-12-25",
-  "updated_ts": 1798189231943,
+  "updated_ts": 1798189432379,
   "articles": [
     {
       "title": "Canadians are 'stronger together,' Carney says in Christmas message",
@@ -408,19 +408,6 @@
       "ts": 1798179516000
     },
     {
-      "title": "Stocks edge higher following US-China trade truce extension",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
-      "snippet": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 24, 11:16 AM",
-      "coverage": 3,
-      "region": "us",
-      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798129018000
-    },
-    {
       "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
       "source": "CP24",
       "url": "https://www.cp24.com/news/world/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns/",
@@ -430,6 +417,17 @@
       "coverage": 3,
       "region": "us",
       "ts": 1798141426000
+    },
+    {
+      "title": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
+      "snippet": "A conversation with the founder of Union Square Hospitality Group.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 25, 4:00 AM",
+      "region": "us",
+      "ts": 1798189227000
     },
     {
       "title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
@@ -494,8 +492,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -573,6 +571,16 @@
     }
   ],
   "ticker": [
+    {
+      "time": "4:00 AM",
+      "title": "Bloomberg — Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
+      "url": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
+      "ts": 1798189200000,
+      "region": "us",
+      "snippet": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985. Over his four decades as a restaurateur, he’s had his fair share of successes — Shake Shack — and some failures, namely Tabla, an ahead-of-its-time…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
     {
       "time": "2:05 AM",
       "title": "Investing.com — Japan stocks lower at close of trade; Nikkei 225 down 0.59%",
@@ -668,16 +676,6 @@
       "ts": 1798175542000,
       "region": "us",
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBO04Q_L.jpg"
-    },
-    {
-      "time": "12:08 AM",
-      "title": "Bloomberg — China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
-      "ts": 1798175292000,
-      "region": "world",
-      "snippet": "Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
