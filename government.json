@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 25, 2026, 9:38 AM ET",
+  "generated_at": "Dec 25, 2026, 10:12 AM ET",
   "date_key": "2026-12-25",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -112,18 +112,6 @@
       "group": "policy"
     },
     {
-      "title": "'Clear consensus' for December rate hike despite falling gas prices: Bank of Canada",
-      "url": "https://www.cp24.com/news/money/2026/12/23/clear-consensus-for-december-rate-hike-despite-falling-gas-prices-bank-of-canada/",
-      "image": "https://www.cp24.com/resizer/v2/EXRZU65DVPGKV6Y74YWUZRB4F4.jpg?auth=b930cae9c701bfcbae4553ae2bea6d658b25889ea1677132808ed3ba1e62c452&smart=true&width=1400&height=877",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 23",
-      "date": "2026-12-23T22:54:21.000Z",
-      "group": "policy"
-    },
-    {
       "title": "Economy rebounds in October but Q4 is tracking below Bank of Canada's forecast",
       "url": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883?cmp=rss",
       "image": "https://i.cbc.ca/ais/738a31b9-a709-40fe-9970-d60ba15b7318,1798052803528/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B",
@@ -169,6 +157,18 @@
       "sector": "Monetary",
       "time": "Dec 18",
       "date": "2026-12-18T12:30:30.000Z",
+      "group": "policy"
+    },
+    {
+      "title": "Second piece of legislation passes to implement Budget 2025: Canada Strong",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/12/second-piece-of-legislation-passes-to-implement-budget-2025-canada-strong.html",
+      "image": "",
+      "source": "Finance Canada",
+      "badge": "FIN",
+      "analysis": false,
+      "sector": "Fiscal",
+      "time": "Dec 16",
+      "date": "2026-12-16T22:23:55.000Z",
       "group": "policy"
     }
   ],
@@ -238,14 +238,14 @@
       "kept": 2
     },
     {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
+    },
+    {
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
     }
   ]
 }
