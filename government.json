@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 25, 2026, 9:04 AM ET",
+  "generated_at": "Dec 25, 2026, 9:38 AM ET",
   "date_key": "2026-12-25",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -97,18 +97,6 @@
       "sector": "Budget",
       "time": "Dec 21",
       "date": "2026-12-21T11:00:30.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "CMF adds Accelerate Plus track to Business Development Program",
-      "url": "https://cmf-fmc.ca/news/cmf-adds-accelerate-plus-track-to-business-development-program/",
-      "image": "https://cmf-fmc.ca/wp-content/uploads/2023/10/6230-CMF-Toolkit-Website-Modules-1920x1080_Megaphone-700x394.jpg",
-      "source": "Canada Media Fund",
-      "badge": "CMF",
-      "analysis": false,
-      "sector": "Media",
-      "time": "Dec 18",
-      "date": "2026-12-18T14:30:00.000Z",
       "group": "sector"
     },
     {
@@ -225,24 +213,19 @@
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 3
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 4
     },
     {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 3
+    },
+    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 1
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 4
     },
     {
       "source": "Canada Media Fund",
@@ -258,6 +241,11 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 4
     }
   ]
 }
