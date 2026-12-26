@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 25, 2026, 9:26 PM ET",
+  "generated_at": "Dec 25, 2026, 9:29 PM ET",
   "date_key": "2026-12-25",
-  "updated_ts": 1798251970334,
+  "updated_ts": 1798252170405,
   "articles": [
     {
       "title": "Stormy Christmas Day for parts of Canada, thousands regain power in the Maritimes",
@@ -482,8 +482,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -561,13 +561,22 @@
       "image": "https://www.cp24.com/resizer/v2/3SUGFWQB266KIM6BIYVCFNA2FM.jpg?auth=1196f4a60ebeeee76d0474a621b262527f1027fd1053c2d91925109969960dbf&smart=true&width=1400&height=933"
     },
     {
-      "time": "9:16 PM",
-      "title": "CTV News — Ottawa Ukrainian Catholic shrine draws growing, diverse crowd on Christmas Day",
+      "time": "9:22 PM",
+      "title": "CTV News — Skates, swims and prayers: Christmas around the world",
       "url": "https://www.ctvnews.ca/canada/article/bringing-people-together-how-christmas-was-celebrated-around-the-world/",
-      "ts": 1798251414000,
+      "ts": 1798251741000,
       "region": "ca",
       "snippet": "From morning skates at Winnipeg’s The Forks to icy plunges in Europe and calls for global peace at the Vatican, people marked Christmas in diverse ways.",
       "image": "https://www.ctvnews.ca/resizer/v2/34H4B4WCXRDUBMOICMTYZSH6VM.png?auth=19b1369919a0bf4b0e42c09493459c31dcceaa8c51041ecc64094e5b8f3a3257&smart=true&width=1332&height=742"
+    },
+    {
+      "time": "9:21 PM",
+      "title": "CTV News — Ottawa Ukrainian Catholic shrine draws growing, diverse crowd on Christmas Day",
+      "url": "https://www.ctvnews.ca/canada/article/we-pray-for-them-ottawa-ukrainian-parish-draws-diverse-crowd-at-christmas/",
+      "ts": 1798251676000,
+      "region": "ca",
+      "snippet": "As the war in Ukraine nears five years, worshippers of all backgrounds gathered at an Ottawa parish on Christmas Day to offer prayers and support.",
+      "image": "https://www.ctvnews.ca/resizer/v2/D37GGGT6INFNBCTDQB2JATIBXA.jpeg?auth=f6c7d514e2388e24f201a8363fe9d05dc7462ccc2a28e00da81d990b210f2738&smart=true&width=1920&height=1080"
     },
     {
       "time": "9:15 PM",
@@ -649,15 +658,6 @@
       "region": "ca",
       "snippet": "Toronto’s largest food bank sees low holiday donations this year",
       "image": "https://www.cp24.com/resizer/v2/LXS5UOS2SIUN7VAOGWHD3T2NIM.jpg?auth=dc826045b80ba3acd2c5d1c5d52ea065ab8c23dcf4dea3d38136c77eb0a90caf&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "7:46 PM",
-      "title": "CTV News — ‘We pray for them’: Ottawa Ukrainian parish draws diverse crowd at Christmas",
-      "url": "https://www.ctvnews.ca/canada/article/we-pray-for-them-ottawa-ukrainian-parish-draws-diverse-crowd-at-christmas/",
-      "ts": 1798245962000,
-      "region": "ca",
-      "snippet": "As the war in Ukraine nears five years, worshippers of all backgrounds gathered at an Ottawa parish on Christmas Day to offer prayers and support.",
-      "image": "https://www.ctvnews.ca/resizer/v2/D37GGGT6INFNBCTDQB2JATIBXA.jpeg?auth=f6c7d514e2388e24f201a8363fe9d05dc7462ccc2a28e00da81d990b210f2738&smart=true&width=1920&height=1080"
     }
   ]
 }
