@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 26, 2026, 2:54 PM ET",
+  "generated_at": "Dec 26, 2026, 2:58 PM ET",
   "date_key": "2026-12-26",
-  "updated_ts": 1798314878262,
+  "updated_ts": 1798315093909,
   "articles": [
     {
       "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
@@ -70,17 +70,6 @@
       "ts": 1798295067000
     },
     {
-      "title": "Police probing suspicious Christmas Eve fire in Hamilton that sent man to the hospital with burns to his legs",
-      "source": "CP24",
-      "url": "https://www.cp24.com/local/hamilton/2026/12/26/police-probing-suspicious-christmas-eve-fire-in-hamilton-that-sent-man-to-the-hospital-with-burns-to-his-legs/",
-      "snippet": "Police in Hamilton are investigating a suspicious fire that sent a 63-year-old man to the hospital with second and third-degree burns to both of his legs on Christmas Eve.",
-      "image": "https://www.cp24.com/resizer/v2/D2BCFT5XKG7457L3O2YWELOZ7Q.jpg?auth=d92b6d3b39b5cd391deceebbde05aadf18413ba800e8d67a1106deed7731a5ea&smart=true&width=1400&height=932",
-      "time": "Dec 26, 12:24 AM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1798262665000
-    },
-    {
       "title": "Lotto Max jackpot hits $90 million for only second time in history",
       "source": "CP24",
       "url": "https://www.cp24.com/local/toronto/2026/12/26/lotto-max-jackpot-hits-90-million-for-only-second-time-in-history/",
@@ -101,6 +90,17 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1798308153000
+    },
+    {
+      "title": "Woman in her 80s seriously injured after being struck by vehicle in Scarborough",
+      "source": "CP24",
+      "url": "https://www.cp24.com/local/toronto/2026/12/26/woman-in-her-80s-seriously-injured-after-being-struck-by-vehicle-in-scarborough/",
+      "snippet": "A woman in her 80s is in hospital with serious injuries after being struck by a vehicle in Scarborough, Toronto police say.",
+      "image": "https://www.cp24.com/resizer/v2/VIC4RXPTUPJWBZDS3K4JGLMXCU.jpg?auth=edec1e54f28b7f05b1dc976a2a169c08890686736e8d21a1314e07387d0a7f05&smart=true&width=1400&height=932",
+      "time": "Dec 26, 12:59 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1798307985000
     },
     {
       "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
@@ -227,17 +227,6 @@
       "ts": 1798295067000
     },
     {
-      "title": "Police probing suspicious Christmas Eve fire in Hamilton that sent man to the hospital with burns to his legs",
-      "source": "CP24",
-      "url": "https://www.cp24.com/local/hamilton/2026/12/26/police-probing-suspicious-christmas-eve-fire-in-hamilton-that-sent-man-to-the-hospital-with-burns-to-his-legs/",
-      "snippet": "Police in Hamilton are investigating a suspicious fire that sent a 63-year-old man to the hospital with second and third-degree burns to both of his legs on Christmas Eve.",
-      "image": "https://www.cp24.com/resizer/v2/D2BCFT5XKG7457L3O2YWELOZ7Q.jpg?auth=d92b6d3b39b5cd391deceebbde05aadf18413ba800e8d67a1106deed7731a5ea&smart=true&width=1400&height=932",
-      "time": "Dec 26, 12:24 AM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1798262665000
-    },
-    {
       "title": "Lotto Max jackpot hits $90 million for only second time in history",
       "source": "CP24",
       "url": "https://www.cp24.com/local/toronto/2026/12/26/lotto-max-jackpot-hits-90-million-for-only-second-time-in-history/",
@@ -258,6 +247,17 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1798308153000
+    },
+    {
+      "title": "Woman in her 80s seriously injured after being struck by vehicle in Scarborough",
+      "source": "CP24",
+      "url": "https://www.cp24.com/local/toronto/2026/12/26/woman-in-her-80s-seriously-injured-after-being-struck-by-vehicle-in-scarborough/",
+      "snippet": "A woman in her 80s is in hospital with serious injuries after being struck by a vehicle in Scarborough, Toronto police say.",
+      "image": "https://www.cp24.com/resizer/v2/VIC4RXPTUPJWBZDS3K4JGLMXCU.jpg?auth=edec1e54f28b7f05b1dc976a2a169c08890686736e8d21a1314e07387d0a7f05&smart=true&width=1400&height=932",
+      "time": "Dec 26, 12:59 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1798307985000
     },
     {
       "title": "55% Canadians want delay in U.S. trade deal until Trump’s gone: poll",
@@ -485,9 +485,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
