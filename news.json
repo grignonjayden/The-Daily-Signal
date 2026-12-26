@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 26, 2026, 5:30 PM ET",
+  "generated_at": "Dec 26, 2026, 5:34 PM ET",
   "date_key": "2026-12-26",
-  "updated_ts": 1798324252370,
+  "updated_ts": 1798324452919,
   "articles": [
     {
       "title": "Is Canada's Boxing Day losing momentum and consumers?",
@@ -485,8 +485,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -554,6 +554,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "5:30 PM",
+      "title": "CP24 — French-Moroccan rapper Maes arrested on suspicion of ordering murders",
+      "url": "https://www.cp24.com/news/world/2026/12/26/french-moroccan-rapper-maes-arrested-on-suspicion-of-ordering-murders/",
+      "ts": 1798324213000,
+      "region": "ca",
+      "snippet": "A French-Moroccan rapper known as Maes is to face a judge in Tangiers on Sunday after being arrested in Morocco on a French warrant accusing him of ordering murders, a French source close to the case told AFP.",
+      "image": "https://www.cp24.com/resizer/v2/XLUXSW7KFLMALWMXBNCO7BSN44.jpg?auth=414441496ef367df6f4346515aadff5adaeead1e057277158645620b970d9653&smart=true&width=1400&height=933"
+    },
     {
       "time": "5:27 PM",
       "title": "CP24 — Ottawa police conducting search near Kanata trail after human remains found",
@@ -652,15 +661,6 @@
       "region": "world",
       "snippet": "The Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
       "image": "https://www.cp24.com/resizer/v2/VFUSUNY52KPAPL47E5JMQZQ5CQ.jpg?auth=83ad39d5a05e7a5e805ecb48460f177e2c328aa2f5ea0b3b65e9b4213b59cede&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "4:43 PM",
-      "title": "CTV News — Notable Canadians who died in 2026",
-      "url": "https://www.ctvnews.ca/canada/article/notable-canadians-who-died-in-2026/",
-      "ts": 1798321437000,
-      "region": "ca",
-      "snippet": "As 2026 comes to a close, here’s a list of six well-known Canadians who died this year.",
-      "image": "https://www.ctvnews.ca/resizer/v2/7NFR5ZULMWGARZEAL2ESPEORQE.jpg?auth=4a806d81a9f48cc77da50964e3d095762056b7dba629026bcdbff3175f3e5fe4&smart=true&width=1400&height=880"
     }
   ]
 }
