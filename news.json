@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 26, 2026, 4:19 PM ET",
+  "generated_at": "Dec 26, 2026, 4:22 PM ET",
   "date_key": "2026-12-26",
-  "updated_ts": 1798319961976,
+  "updated_ts": 1798320176869,
   "articles": [
     {
       "title": "Is Canada's Boxing Day losing momentum and consumers?",
@@ -10,7 +10,7 @@
       "snippet": "Shoppers across Canada brace for a hectic Boxing Day every year. But it’s starting to lose some of its magic.",
       "image": "https://www.cp24.com/resizer/v2/357JUPT4SNMENCGJQT6XBBB25Y.jpg?auth=043cf383a0a39444a1b34656a1d617ecbcad72137787cdeee396083ff685f53b&smart=true&width=1400&height=933",
       "time": "Dec 26, 3:59 PM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "ca",
       "ts": 1798318763000
     },
@@ -167,7 +167,7 @@
       "snippet": "Shoppers across Canada brace for a hectic Boxing Day every year. But it’s starting to lose some of its magic.",
       "image": "https://www.cp24.com/resizer/v2/357JUPT4SNMENCGJQT6XBBB25Y.jpg?auth=043cf383a0a39444a1b34656a1d617ecbcad72137787cdeee396083ff685f53b&smart=true&width=1400&height=933",
       "time": "Dec 26, 3:59 PM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "ca",
       "ts": 1798318763000
     },
@@ -338,17 +338,6 @@
       "ts": 1798284723000
     },
     {
-      "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
-      "snippet": "Finland said Friday an object it shot down in its airspace two days ago was highly likely to have been a Russian cruise missile.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108367926-1790322173235-gettyimages-2285750030-260716_TTAA_PHT214.jpeg?v=1790322266&w=1920&h=1080",
-      "time": "Dec 25, 11:38 AM",
-      "coverage": 5,
-      "region": "us",
-      "ts": 1798216692000
-    },
-    {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
@@ -399,6 +388,17 @@
       "time": "Dec 26, 3:11 PM",
       "region": "world",
       "ts": 1798315878000
+    },
+    {
+      "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+      "snippet": "Finland said Friday an object it shot down in its airspace two days ago was highly likely to have been a Russian cruise missile.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108367926-1790322173235-gettyimages-2285750030-260716_TTAA_PHT214.jpeg?v=1790322266&w=1920&h=1080",
+      "time": "Dec 25, 11:38 AM",
+      "coverage": 4,
+      "region": "us",
+      "ts": 1798216692000
     },
     {
       "title": "Trump says he will sign a bill curbing China’s access to advanced U.S. computing chips",
@@ -463,10 +463,10 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
