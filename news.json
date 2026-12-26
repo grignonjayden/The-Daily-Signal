@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 26, 2026, 1:36 AM ET",
+  "generated_at": "Dec 26, 2026, 1:40 AM ET",
   "date_key": "2026-12-26",
-  "updated_ts": 1798267001842,
+  "updated_ts": 1798267202580,
   "articles": [
     {
       "title": "Stormy Christmas Day for parts of Canada, thousands regain power in the Maritimes",
@@ -81,6 +81,18 @@
       "ts": 1798130138000
     },
     {
+      "title": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+      "snippet": "A Russian ballistic missile attack on Kyiv injured at least 11 people hours after a two-day Christmas ceasefire brokered by US President Donald Trump ended, according to the Kyiv City Military Administration.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 25, 8:32 PM",
+      "coverage": 4,
+      "region": "us",
+      "ts": 1798248760000
+    },
+    {
       "title": "Carney highlights Canadian unity in Christmas message to Canadians",
       "source": "Global News",
       "url": "https://globalnews.ca/news/12202772/mark-carney-christmas-message-2026/",
@@ -101,18 +113,6 @@
       "coverage": 2,
       "region": "ca",
       "ts": 1798256368000
-    },
-    {
-      "title": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
-      "snippet": "Ukraine’s capital Kyiv came under ballistic missile attack hours after a two-day Christmas ceasefire brokered by US President Donald Trump ended.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 25, 8:32 PM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1798248760000
     },
     {
       "title": "Man in critical condition after being pulled from Lake Ontario",
@@ -313,6 +313,17 @@
   ],
   "articles_us": [
     {
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "snippet": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+      "time": "Dec 25, 4:15 PM",
+      "coverage": 7,
+      "region": "world",
+      "ts": 1798233305000
+    },
+    {
       "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
@@ -335,24 +346,13 @@
       "ts": 1798214320000
     },
     {
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "snippet": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-      "time": "Dec 25, 4:15 PM",
-      "coverage": 6,
-      "region": "world",
-      "ts": 1798233305000
-    },
-    {
       "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
       "source": "CP24",
       "url": "https://www.cp24.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
       "snippet": "Russian and Ukrainian attacks killed and wounded civilians along the Ukraine front line, officials on both sides said Friday, as Kyiv and Moscow accused each other of violating a two-day Christmas ceasefire.",
       "image": "https://www.cp24.com/resizer/v2/LIV53XM5LXNI3TK7K3PYQ7XWZA.jpg?auth=22d29a31802c1beedd8a701f10aa604f261d4e6b066825a82e688c5a696434bd&smart=true&width=1400&height=933",
       "time": "Dec 25, 12:12 PM",
-      "coverage": 5,
+      "coverage": 6,
       "region": "world",
       "ts": 1798218773000
     },
@@ -485,31 +485,13 @@
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Statistics Canada: HTTP 522 · https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics"
   ],
   "official": [
-    {
-      "title": "Energy statistics, October 2026",
-      "source": "Statistics Canada",
-      "url": "https://www.statcan.gc.ca/daily-quotidien/261224/dq261224a-eng.htm",
-      "snippet": "Primary energy production increased 3.3% year over year to 2.1 million terajoules in October, with five of six subsectors posting gains.",
-      "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261224/cg261224a001-eng.png",
-      "time": "Dec 24, 8:30 AM",
-      "ts": 1798119000000
-    },
-    {
-      "title": "Wholesale trade: Advance indicator, November 2026",
-      "source": "Statistics Canada",
-      "url": "https://www.statcan.gc.ca/daily-quotidien/261224/dq261224b-eng.htm",
-      "snippet": "Statistics Canada is providing an advance estimate of sales in the wholesale trade sector. The advance results for November indicate that wholesale sales (excluding petroleum, petroleum products, and other…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/TunneysPasture2022.jpg/330px-TunneysPasture2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 24, 8:30 AM",
-      "ts": 1798119000000
-    },
     {
       "title": "Government consults Canadians on Budget 2026 tax measures",
       "source": "Finance Canada",
