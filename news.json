@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 26, 2026, 12:45 PM ET",
+  "generated_at": "Dec 26, 2026, 12:48 PM ET",
   "date_key": "2026-12-26",
-  "updated_ts": 1798307115038,
+  "updated_ts": 1798307329034,
   "articles": [
     {
       "title": "Rogers says customer data may have been accessed in cyberattack",
@@ -486,8 +486,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -563,6 +563,15 @@
       "region": "ca",
       "snippet": "Chemistry over insurance is the buzz around the Canadian junior men’s hockey team.",
       "image": "https://www.cp24.com/resizer/v2/XGFRORZTOTJBRCIX2T4NEG763U.jpg?auth=10bf14b7f45ba5d7a226d61b681d670ca0470c3a7e85be0537a17ebb50dee0ce&smart=true&width=1400&height=983"
+    },
+    {
+      "time": "12:43 PM",
+      "title": "CP24 — Notable Canadians who died in 2026",
+      "url": "https://www.cp24.com/news/canada/2026/12/26/notable-canadians-who-died-in-2026/",
+      "ts": 1798307037000,
+      "region": "ca",
+      "snippet": "As 2026 comes to a close, here’s a list of six well-known Canadians who died this year.",
+      "image": "https://www.cp24.com/resizer/v2/7NFR5ZULMWGARZEAL2ESPEORQE.jpg?auth=4a806d81a9f48cc77da50964e3d095762056b7dba629026bcdbff3175f3e5fe4&smart=true&width=1400&height=880"
     },
     {
       "time": "12:21 PM",
@@ -653,16 +662,6 @@
       "region": "ca",
       "snippet": "At least 20 women have been killed in a new stampede in the northeastern Nigerian state of Bauchi, the state governor and police said on Saturday.",
       "image": "https://www.cp24.com/resizer/v2/HSI2FTO5SJ2P2OC6BOIOXEFHZU.jpg?auth=de9c2f40e870ecb8e8da8272fcb6d3f66ceb047a2a703c073b9ee2349c6dc251&smart=true&width=1400&height=645"
-    },
-    {
-      "time": "10:56 AM",
-      "title": "Bloomberg — More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
-      "ts": 1798300602000,
-      "region": "us",
-      "snippet": "More than a dozen US Air Force aerial-refueling tankers flew to Florida on Friday and Saturday, Miami Herald reports, citing open-source flight-tracking data.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
