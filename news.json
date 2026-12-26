@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 26, 2026, 6:34 PM ET",
+  "generated_at": "Dec 26, 2026, 6:38 PM ET",
   "date_key": "2026-12-26",
-  "updated_ts": 1798328098876,
+  "updated_ts": 1798328309917,
   "articles": [
     {
       "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
@@ -484,9 +484,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -554,6 +554,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "6:30 PM",
+      "title": "NPR — Nor'easter could disrupt travel as millions head home after Christmas",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+      "ts": 1798327851000,
+      "region": "us",
+      "snippet": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8453x5635+0+0/resize/8453x5635!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff2%2F9a34a77141c9a1cc89679d05159e%2Fap26358752116764.jpg"
+    },
     {
       "time": "6:30 PM",
       "title": "CP24 — Pedestrian seriously hurt in Richmond Hill collision that involved a bus",
@@ -652,15 +661,6 @@
       "region": "ca",
       "snippet": "An investigation is underway after a male was found dead inside a burning home in Stoney Creek on Christmas Day.",
       "image": "https://www.cp24.com/resizer/v2/XA2BGMM5LRGFZLC7D6E3WYEM7I.png?auth=1594a7fc9484b7c5567fbae8abc7109dc5d823e78138fc89958fc0adb1b56e3f&smart=true&width=1015&height=561"
-    },
-    {
-      "time": "5:07 PM",
-      "title": "CP24 — Fire in a Brazilian retirement home kills 14 people",
-      "url": "https://www.cp24.com/news/world/2026/12/26/fire-in-a-brazilian-retirement-home-kills-14-people/",
-      "ts": 1798322847000,
-      "region": "world",
-      "snippet": "A fire which broke out in a retirement home in southern Brazil killed 14 people, officials said Saturday.",
-      "image": "https://www.cp24.com/resizer/v2/JJTJ7AGW5JF6BOQH2IKKQUSHMA.jpg?auth=3bfe84c088c4991da7550d3883e4ba57af67f8d365acf018ef0a9c7bab3c3b62&smart=true&width=5275&height=2967"
     }
   ]
 }
