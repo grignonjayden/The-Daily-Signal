@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 26, 2026, 4:31 AM ET",
+  "generated_at": "Dec 26, 2026, 4:34 AM ET",
   "date_key": "2026-12-26",
-  "updated_ts": 1798277495859,
+  "updated_ts": 1798277697460,
   "articles": [
     {
       "title": "Stormy Christmas Day for parts of Canada, thousands regain power in the Maritimes",
@@ -379,6 +379,18 @@
       "ts": 1798230600000
     },
     {
+      "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+      "snippet": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 26, 3:46 AM",
+      "region": "world",
+      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
+      "ts": 1798274762000
+    },
+    {
       "title": "Alternative lender CMI sees growing demand for second mortgages from strapped homeowners",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-alternative-lender-cmi-sees-growing-demand-for-second-mortgages-from/",
@@ -442,17 +454,6 @@
       "ts": 1798224632000
     },
     {
-      "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
-      "snippet": "Britons are increasingly using the post-Christmas sales to stock up on everyday essentials rather than splash out on pricey items, as the cost-of-living squeeze reshapes one of the year’s biggest shopping events.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 25, 7:01 PM",
-      "region": "us",
-      "ts": 1798243260000
-    },
-    {
       "title": "Faith leaders warn AI personhood would harm society",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
@@ -482,8 +483,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
