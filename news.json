@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 26, 2026, 11:40 AM ET",
+  "generated_at": "Dec 26, 2026, 11:44 AM ET",
   "date_key": "2026-12-26",
-  "updated_ts": 1798303253531,
+  "updated_ts": 1798303452361,
   "articles": [
     {
       "title": "Rogers says customer data may have been accessed in cyberattack",
@@ -75,10 +75,10 @@
       "url": "https://www.cp24.com/news/world/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/",
       "snippet": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.",
       "image": "https://www.cp24.com/resizer/v2/ZCI4UBBJ2T3FL75BA5WCR53WJU.jpg?auth=e9cd14c0f3029ef37efdaf82180d0ca90f500427845b9b96764453c3ef6458d0&smart=true&width=1400&height=933",
-      "time": "Dec 26, 11:44 AM",
+      "time": "Dec 26, 11:38 AM",
       "coverage": 5,
       "region": "world",
-      "ts": 1798303454000
+      "ts": 1798303106000
     },
     {
       "title": "Joshua Kutryk to conduct fourth spacewalk Sunday after setting a Canadian record",
@@ -321,10 +321,10 @@
       "url": "https://www.cp24.com/news/world/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/",
       "snippet": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.",
       "image": "https://www.cp24.com/resizer/v2/ZCI4UBBJ2T3FL75BA5WCR53WJU.jpg?auth=e9cd14c0f3029ef37efdaf82180d0ca90f500427845b9b96764453c3ef6458d0&smart=true&width=1400&height=933",
-      "time": "Dec 26, 11:44 AM",
+      "time": "Dec 26, 11:38 AM",
       "coverage": 5,
       "region": "world",
-      "ts": 1798303454000
+      "ts": 1798303106000
     },
     {
       "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
@@ -486,8 +486,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -555,6 +555,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "11:36 AM",
+      "title": "CP24 — 20 women killed in second Nigeria stampede during Christmas food distribution",
+      "url": "https://www.cp24.com/news/world/2026/12/26/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution/",
+      "ts": 1798302966000,
+      "region": "ca",
+      "snippet": "At least 20 women have been killed in a new stampede in the northeastern Nigerian state of Bauchi, the state governor and police said on Saturday.",
+      "image": "https://www.cp24.com/resizer/v2/HSI2FTO5SJ2P2OC6BOIOXEFHZU.jpg?auth=de9c2f40e870ecb8e8da8272fcb6d3f66ceb047a2a703c073b9ee2349c6dc251&smart=true&width=1400&height=645"
+    },
     {
       "time": "10:42 AM",
       "title": "MarketWatch — This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
@@ -654,15 +663,6 @@
       "snippet": "Bloomberg Sports Reporters Randall Williams and Vanessa Perdomo join Bloomberg This Weekend to discuss how Major League Baseball’s lockout and dispute over a proposed salary cap could jeopardize the 2027 season while…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "9:37 AM",
-      "title": "CTV News — Rogers reports cyber security incident, warns customer data may have been accessed",
-      "url": "https://www.ctvnews.ca/canada/article/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/",
-      "ts": 1798295831000,
-      "region": "ca",
-      "snippet": "Rogers says it has identified a cyber security incident that may impact some of its internet and television customers.",
-      "image": "https://www.ctvnews.ca/resizer/v2/7656QGWOQELJ4HY7NRKQNLJ45I.jpg?auth=ef175ba118e5f3d382e9e90d0d7e949d70a98d7da0f6cb26c36e31e7f9afa70e&smart=true&width=1400&height=933"
     }
   ]
 }
