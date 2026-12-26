@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 26, 2026, 2:16 PM ET",
+  "generated_at": "Dec 26, 2026, 2:20 PM ET",
   "date_key": "2026-12-26",
-  "updated_ts": 1798312614627,
+  "updated_ts": 1798312835367,
   "articles": [
     {
       "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
@@ -59,6 +59,17 @@
       "ts": 1798308764000
     },
     {
+      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+      "snippet": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108577487-17982832042026-12-26t092117z_1249243844_rc2kfpa1oyfv_rtrmadp_0_ukraine-crisis-attack-kyiv.jpeg?v=1798283247&w=1920&h=1080",
+      "time": "Dec 26, 12:42 PM",
+      "coverage": 5,
+      "region": "world",
+      "ts": 1798306950000
+    },
+    {
       "title": "Likely Russian missile shot down over Finland an act of provocation, Carney says",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/politics/article-carney-says-likely-downed-object-over-finland-russian-missile/",
@@ -101,17 +112,6 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1798307985000
-    },
-    {
-      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
-      "snippet": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577487-17982832042026-12-26t092117z_1249243844_rc2kfpa1oyfv_rtrmadp_0_ukraine-crisis-attack-kyiv.jpeg?v=1798283247&w=1920&h=1080",
-      "time": "Dec 26, 12:42 PM",
-      "coverage": 4,
-      "region": "world",
-      "ts": 1798306950000
     },
     {
       "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
@@ -322,7 +322,7 @@
       "snippet": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
       "image": "https://image.cnbcfm.com/api/v1/image/108577487-17982832042026-12-26t092117z_1249243844_rc2kfpa1oyfv_rtrmadp_0_ukraine-crisis-attack-kyiv.jpeg?v=1798283247&w=1920&h=1080",
       "time": "Dec 26, 12:42 PM",
-      "coverage": 4,
+      "coverage": 5,
       "region": "world",
       "ts": 1798306950000
     },
@@ -347,17 +347,6 @@
       "coverage": 6,
       "region": "us",
       "ts": 1798216692000
-    },
-    {
-      "title": "Storms continue interrupting U.S. travel as the holidays provide no break from winter’s grasp",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/25/storms-continue-interrupting-us-travel-as-the-holidays-provide-no-break-from-winters-grasp/",
-      "snippet": "Storms that forced hundreds of flight cancellations and disrupted holiday travel plans for thousands of travellers continued into the long weekend, ensuring that the weather in the final week of 2026 would not go…",
-      "image": "https://www.cp24.com/resizer/v2/XFXR6WD7FX6B54VNGZVSR4KPXI.jpg?auth=771622ad0cefda160d5b58197d7ae99498113d27a8de981777c17cae1a126477&smart=true&width=1400&height=933",
-      "time": "Dec 25, 3:27 PM",
-      "coverage": 5,
-      "region": "us",
-      "ts": 1798230458000
     },
     {
       "title": "Boko Haram attack kills dozens of Chadian soldiers",
@@ -391,6 +380,17 @@
       "coverage": 2,
       "region": "us",
       "ts": 1798310700000
+    },
+    {
+      "title": "Storms continue interrupting U.S. travel as the holidays provide no break from winter’s grasp",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/25/storms-continue-interrupting-us-travel-as-the-holidays-provide-no-break-from-winters-grasp/",
+      "snippet": "Storms that forced hundreds of flight cancellations and disrupted holiday travel plans for thousands of travellers continued into the long weekend, ensuring that the weather in the final week of 2026 would not go…",
+      "image": "https://www.cp24.com/resizer/v2/XFXR6WD7FX6B54VNGZVSR4KPXI.jpg?auth=771622ad0cefda160d5b58197d7ae99498113d27a8de981777c17cae1a126477&smart=true&width=1400&height=933",
+      "time": "Dec 25, 3:27 PM",
+      "coverage": 4,
+      "region": "us",
+      "ts": 1798230458000
     },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -485,9 +485,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
