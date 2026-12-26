@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 26, 2026, 12:11 PM ET",
+  "generated_at": "Dec 26, 2026, 12:45 PM ET",
   "date_key": "2026-12-26",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -25,18 +25,6 @@
       "sector": "Autos",
       "time": "Dec 26",
       "date": "2026-12-26T15:04:17.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Canada moves ahead with $10B military base expansions in the North",
-      "url": "https://www.cp24.com/news/canada/2026/12/24/canada-advances-10b-in-arctic-military-base-upgrades-in-nwt/",
-      "image": "https://www.cp24.com/resizer/v2/XCPR72X6JFBR7G5UUHVHDYA66Y.jpg?auth=733bd2b88c2204cda0e8ec1d540a44adc63db6cfa011095cd19f2f9cd0ab10ed&smart=true&width=1024&height=683",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Defence",
-      "time": "Dec 24",
-      "date": "2026-12-24T23:19:15.000Z",
       "group": "sector"
     },
     {
@@ -100,18 +88,6 @@
       "group": "sector"
     },
     {
-      "title": "Housing market under pressure from Bank of Canada rate hikes in 2027",
-      "url": "https://www.cp24.com/news/canada/2026/12/24/housing-market-under-pressure-from-bank-of-canada-rate-hikes-in-2027/",
-      "image": "https://www.cp24.com/resizer/v2/PAXJ54JEYSHGD3JQQOTJUJEEAM.jpg?auth=7ab8470ec9c4754f04825289769f3eea10fca594a95811f01ee1a8e57bcd1c07&smart=true&width=1400&height=945",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 24",
-      "date": "2026-12-24T15:46:29.000Z",
-      "group": "policy"
-    },
-    {
       "title": "Economy rebounds in October but Q4 is tracking below Bank of Canada's forecast",
       "url": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883?cmp=rss",
       "image": "https://i.cbc.ca/ais/738a31b9-a709-40fe-9970-d60ba15b7318,1798052803528/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B",
@@ -170,6 +146,18 @@
       "time": "Dec 16",
       "date": "2026-12-16T22:23:55.000Z",
       "group": "policy"
+    },
+    {
+      "title": "Bank of Canada Media Interview – The Globe and Mail",
+      "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/",
+      "image": "https://www.bankofcanada.ca/wp-content/uploads/2018/05/4.jpg",
+      "source": "Bank of Canada",
+      "badge": "BoC",
+      "analysis": false,
+      "sector": "Monetary",
+      "time": "Dec 15",
+      "date": "2026-12-15T17:00:42.000Z",
+      "group": "policy"
     }
   ],
   "sources": [
@@ -208,13 +196,13 @@
   ],
   "feed_status": [
     {
-      "source": "CBC News",
-      "fetched": 40,
+      "source": "Bank of Canada",
+      "fetched": 20,
       "kept": 3
     },
     {
-      "source": "Bank of Canada",
-      "fetched": 20,
+      "source": "CBC News",
+      "fetched": 40,
       "kept": 3
     },
     {
@@ -224,8 +212,8 @@
     },
     {
       "source": "CP24",
-      "fetched": 197,
-      "kept": 3
+      "fetched": 198,
+      "kept": 1
     },
     {
       "source": "CDEV",
