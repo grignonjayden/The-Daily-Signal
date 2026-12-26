@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 25, 2026, 8:07 PM ET",
+  "generated_at": "Dec 25, 2026, 8:11 PM ET",
   "date_key": "2026-12-25",
-  "updated_ts": 1798247267373,
+  "updated_ts": 1798247482987,
   "articles": [
     {
       "title": "Stormy Christmas Day for parts of Canada, thousands regain power in the Maritimes",
@@ -335,15 +335,15 @@
       "ts": 1798216692000
     },
     {
-      "title": "The weather outside is frightful: Christmas Eve travellers face delayed flights and flooded roads in U.S.",
+      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
       "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/25/the-weather-outside-is-frightful-christmas-eve-travellers-face-delayed-flights-and-flooded-roads-in-us/",
-      "snippet": "Travellers heading home and elsewhere for the holidays struggled through Christmas Eve storms Thursday, facing delayed flights and roads either covered in snow or under water.",
-      "image": "https://www.cp24.com/resizer/v2/XTHLUJ3X6VDBBMYSFTBBLM7OIM.png?auth=c24efe7a9ddedf4246a6e86456078517559b3ffdb2dcb0765e38bdede0c1e0dd&smart=true&width=909&height=601",
-      "time": "Dec 25, 2:14 PM",
-      "coverage": 4,
-      "region": "us",
-      "ts": 1798226052000
+      "url": "https://www.cp24.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
+      "snippet": "Russian and Ukrainian attacks killed and wounded civilians along the Ukraine front line, officials on both sides said Friday, as Kyiv and Moscow accused each other of violating a two-day Christmas ceasefire.",
+      "image": "https://www.cp24.com/resizer/v2/LIV53XM5LXNI3TK7K3PYQ7XWZA.jpg?auth=22d29a31802c1beedd8a701f10aa604f261d4e6b066825a82e688c5a696434bd&smart=true&width=1400&height=933",
+      "time": "Dec 25, 12:12 PM",
+      "coverage": 5,
+      "region": "world",
+      "ts": 1798218773000
     },
     {
       "title": "King Charles’s Christmas speech calls for compassion in an age of rapid tech advances",
@@ -366,18 +366,6 @@
       "coverage": 3,
       "region": "us",
       "ts": 1798230600000
-    },
-    {
-      "title": "U.S. and China will extend trade truce for six months",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-us-china-extend-busan-trade-deal-december-23/",
-      "snippet": "Deal was struck last year after trade war pushed up tariffs on Chinese imports to as high as 145%",
-      "image": "https://www.theglobeandmail.com/resizer/v2/VKKISBEHLVCNFOWSYCX6X3K23Q.jpg?auth=95611306fe8de09bc67247164e97118ede86d73c58a50d5ddfa558c4e9d8fa7e&smart=true&width=5355&height=3570",
-      "time": "Dec 23, 4:33 PM",
-      "coverage": 7,
-      "region": "us",
-      "affects": "Trade rules decide what Canadian exporters can sell in the U.S., our biggest customer.",
-      "ts": 1798061590000
     },
     {
       "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
@@ -421,6 +409,17 @@
       "time": "Dec 25, 5:13 PM",
       "region": "us",
       "ts": 1798236786000
+    },
+    {
+      "title": "Trade Truce Helps Extend Stock Rally",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main",
+      "snippet": "Plus, Anthropic gains and yields stay high",
+      "image": "https://images.wsj.net/im-31324357",
+      "time": "Dec 24, 1:21 PM",
+      "coverage": 4,
+      "region": "us",
+      "ts": 1798136460000
     },
     {
       "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
@@ -472,8 +471,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
