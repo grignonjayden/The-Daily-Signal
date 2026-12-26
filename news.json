@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 26, 2026, 5:17 PM ET",
+  "generated_at": "Dec 26, 2026, 5:20 PM ET",
   "date_key": "2026-12-26",
-  "updated_ts": 1798323440250,
+  "updated_ts": 1798323640105,
   "articles": [
     {
       "title": "Is Canada's Boxing Day losing momentum and consumers?",
@@ -10,7 +10,7 @@
       "snippet": "Shoppers across Canada brace for a hectic Boxing Day every year. But it’s starting to lose some of its magic.",
       "image": "https://www.cp24.com/resizer/v2/357JUPT4SNMENCGJQT6XBBB25Y.jpg?auth=043cf383a0a39444a1b34656a1d617ecbcad72137787cdeee396083ff685f53b&smart=true&width=1400&height=933",
       "time": "Dec 26, 3:59 PM",
-      "coverage": 8,
+      "coverage": 7,
       "region": "ca",
       "ts": 1798318763000
     },
@@ -167,7 +167,7 @@
       "snippet": "Shoppers across Canada brace for a hectic Boxing Day every year. But it’s starting to lose some of its magic.",
       "image": "https://www.cp24.com/resizer/v2/357JUPT4SNMENCGJQT6XBBB25Y.jpg?auth=043cf383a0a39444a1b34656a1d617ecbcad72137787cdeee396083ff685f53b&smart=true&width=1400&height=933",
       "time": "Dec 26, 3:59 PM",
-      "coverage": 8,
+      "coverage": 7,
       "region": "ca",
       "ts": 1798318763000
     },
@@ -487,8 +487,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -556,6 +556,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "5:27 PM",
+      "title": "CP24 — Ottawa police conducting search near Kanata trail after human remains found",
+      "url": "https://www.cp24.com/news/canada/2026/12/26/ottawa-police-conducting-search-near-kanata-trail-after-human-remains-found/",
+      "ts": 1798324032000,
+      "region": "ca",
+      "snippet": "Ottawa police are conducting searches near a west-end trail after pieces of “skeletal remains” found in the area were later discovered to be human.",
+      "image": "https://www.cp24.com/resizer/v2/CS25QWQ2BJGF7NCGLYOVKDY7HQ.jpeg?auth=06c79935ad69c529088457e0bab943d0808d495893f3e67113e342269f571ae1&smart=true&width=1920&height=1080"
+    },
     {
       "time": "5:26 PM",
       "title": "CP24 — Woman who went missing near Fort Qu’Appelle found dead: RCMP",
@@ -654,15 +663,6 @@
       "region": "ca",
       "snippet": "There was a large turnout on Saturday for Mount St. Louis Moonstone’s opening day",
       "image": "https://www.cp24.com/resizer/v2/EUSKIXN5Y5ESZLDDOYUPVPKXYM.jpeg?auth=693799e406c2302c11c9705f1e5e375df5cb7d2572555806d7581a5bee8a5653&smart=true&width=4032&height=3024"
-    },
-    {
-      "time": "4:21 PM",
-      "title": "CP24 — Man in his 80s rushed to hospital after being struck by tow truck in Toronto",
-      "url": "https://www.cp24.com/local/toronto/2026/12/26/man-in-his-80s-rushed-to-hospital-after-being-struck-by-tow-truck-in-toronto/",
-      "ts": 1798320109000,
-      "region": "ca",
-      "snippet": "A man in his 80s has been rushed to hospital after being struck by a tow truck in Toronto late Saturday morning.",
-      "image": "https://www.cp24.com/resizer/v2/K2MWG5GDC4KLVCZ6AQW2STPZKI.jpg?auth=43d5b0c1222222fbf0d976017c113f40c505065c22717c1836dea9226e09edc4&smart=true&width=1020&height=575"
     }
   ]
 }
