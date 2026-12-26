@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 26, 2026, 5:14 PM ET",
+  "generated_at": "Dec 26, 2026, 5:17 PM ET",
   "date_key": "2026-12-26",
-  "updated_ts": 1798323240843,
+  "updated_ts": 1798323440250,
   "articles": [
     {
       "title": "Is Canada's Boxing Day losing momentum and consumers?",
@@ -10,7 +10,7 @@
       "snippet": "Shoppers across Canada brace for a hectic Boxing Day every year. But it’s starting to lose some of its magic.",
       "image": "https://www.cp24.com/resizer/v2/357JUPT4SNMENCGJQT6XBBB25Y.jpg?auth=043cf383a0a39444a1b34656a1d617ecbcad72137787cdeee396083ff685f53b&smart=true&width=1400&height=933",
       "time": "Dec 26, 3:59 PM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "ca",
       "ts": 1798318763000
     },
@@ -167,7 +167,7 @@
       "snippet": "Shoppers across Canada brace for a hectic Boxing Day every year. But it’s starting to lose some of its magic.",
       "image": "https://www.cp24.com/resizer/v2/357JUPT4SNMENCGJQT6XBBB25Y.jpg?auth=043cf383a0a39444a1b34656a1d617ecbcad72137787cdeee396083ff685f53b&smart=true&width=1400&height=933",
       "time": "Dec 26, 3:59 PM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "ca",
       "ts": 1798318763000
     },
@@ -487,8 +487,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -556,6 +556,24 @@
     }
   ],
   "ticker": [
+    {
+      "time": "5:26 PM",
+      "title": "CP24 — Woman who went missing near Fort Qu’Appelle found dead: RCMP",
+      "url": "https://www.cp24.com/news/canada/2026/12/26/woman-who-went-missing-near-fort-quappelle-found-dead-rcmp/",
+      "ts": 1798323987000,
+      "region": "ca",
+      "snippet": "A missing woman who was last seen on Dec. 20 near Fort Qu’Appelle has been found dead.",
+      "image": "https://www.cp24.com/resizer/v2/6UF5IOND7VECZCNY7VJZNHZQHA.jpeg?auth=ad66cfe487af528d357cad1ca2fc3b0da6d81b726fc5bfb428b497c77347f46c&smart=true&width=1920&height=1080"
+    },
+    {
+      "time": "5:09 PM",
+      "title": "CP24 — Male found dead in burning home in Stoney Creek on Christmas Day",
+      "url": "https://www.cp24.com/local/hamilton/2026/12/26/male-found-dead-in-burning-home-in-stoney-creek-on-christmas-day/",
+      "ts": 1798322948000,
+      "region": "ca",
+      "snippet": "An investigation is underway after a male was found dead inside a burning home in Stoney Creek on Christmas Day.",
+      "image": "https://www.cp24.com/resizer/v2/XA2BGMM5LRGFZLC7D6E3WYEM7I.png?auth=1594a7fc9484b7c5567fbae8abc7109dc5d823e78138fc89958fc0adb1b56e3f&smart=true&width=1015&height=561"
+    },
     {
       "time": "5:07 PM",
       "title": "CP24 — Fire in a Brazilian retirement home kills 14 people",
@@ -645,24 +663,6 @@
       "region": "ca",
       "snippet": "A man in his 80s has been rushed to hospital after being struck by a tow truck in Toronto late Saturday morning.",
       "image": "https://www.cp24.com/resizer/v2/K2MWG5GDC4KLVCZ6AQW2STPZKI.jpg?auth=43d5b0c1222222fbf0d976017c113f40c505065c22717c1836dea9226e09edc4&smart=true&width=1020&height=575"
-    },
-    {
-      "time": "4:17 PM",
-      "title": "CP24 — Mexico seizes 1.2 tonnes of cocaine in Pacific waters",
-      "url": "https://www.cp24.com/news/world/2026/12/26/mexico-seizes-12-tonnes-of-cocaine-in-pacific-waters/",
-      "ts": 1798319858000,
-      "region": "us",
-      "snippet": "Mexico seized a shipment of 1.2 tonnes of cocaine in Pacific waters, a route used by drug cartels to transport narcotics to the United States, security officials said Saturday.",
-      "image": "https://www.cp24.com/resizer/v2/JBAOUK5TKEM6WN44NG42YB22G4.jpg?auth=1214bc4bafea5858406de0a374797697fb736c4519dde79058d20c9b3990f129&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "4:14 PM",
-      "title": "CP24 — Judge formally charges man accused of throwing twin babies out of window in Paris suburb",
-      "url": "https://www.cp24.com/news/world/2026/12/26/judge-formally-charges-man-accused-of-throwing-twin-babies-out-of-window-in-paris-suburb/",
-      "ts": 1798319672000,
-      "region": "ca",
-      "snippet": "A man accused of throwing baby twins out of a third-floor window in a Paris suburb, killing one and critically hurting the other, is to face a judge on Saturday, a prosecutor said.",
-      "image": "https://www.cp24.com/resizer/v2/KZRV3GAXRGD5AV2NJYN32NSPBE.jpg?auth=5f9887229bcd9483efc28c5ad41de65d515debace3f4a12a200d4f11b6bb2b60&smart=true&width=1400&height=787"
     }
   ]
 }
