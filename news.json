@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 26, 2026, 2:28 AM ET",
+  "generated_at": "Dec 26, 2026, 2:31 AM ET",
   "date_key": "2026-12-26",
-  "updated_ts": 1798270094406,
+  "updated_ts": 1798270296221,
   "articles": [
     {
       "title": "Stormy Christmas Day for parts of Canada, thousands regain power in the Maritimes",
@@ -484,33 +484,15 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Statistics Canada: HTTP 522 · https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics"
   ],
   "official": [
-    {
-      "title": "Energy statistics, October 2026",
-      "source": "Statistics Canada",
-      "url": "https://www.statcan.gc.ca/daily-quotidien/261224/dq261224a-eng.htm",
-      "snippet": "Primary energy production increased 3.3% year over year to 2.1 million terajoules in October, with five of six subsectors posting gains.",
-      "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261224/cg261224a001-eng.png",
-      "time": "Dec 24, 8:30 AM",
-      "ts": 1798119000000
-    },
-    {
-      "title": "Wholesale trade: Advance indicator, November 2026",
-      "source": "Statistics Canada",
-      "url": "https://www.statcan.gc.ca/daily-quotidien/261224/dq261224b-eng.htm",
-      "snippet": "Statistics Canada is providing an advance estimate of sales in the wholesale trade sector. The advance results for November indicate that wholesale sales (excluding petroleum, petroleum products, and other…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/TunneysPasture2022.jpg/330px-TunneysPasture2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 24, 8:30 AM",
-      "ts": 1798119000000
-    },
     {
       "title": "Government consults Canadians on Budget 2026 tax measures",
       "source": "Finance Canada",
