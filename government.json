@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 26, 2026, 7:15 AM ET",
+  "generated_at": "Dec 26, 2026, 7:49 AM ET",
   "date_key": "2026-12-26",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Canadians claimed $460 million in EV rebates through November but EV sales still lag",
+      "url": "https://www.cp24.com/news/canada/2026/12/26/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/",
+      "image": "https://www.cp24.com/resizer/v2/ZRMIFW2U3RSCGZWAF7LZXIPWRE.jpg?auth=ca0dcc1ea4eb7816c23e40838c5e3b069b8e8002fef3c5ed3008034aa7cd934e&smart=true&width=1400&height=918",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Autos",
+      "time": "Dec 26",
+      "date": "2026-12-26T12:28:27.000Z",
+      "group": "sector"
+    },
     {
       "title": "Canada moves ahead with $10B military base expansions in the North",
       "url": "https://www.cp24.com/news/canada/2026/12/24/canada-advances-10b-in-arctic-military-base-upgrades-in-nwt/",
@@ -201,19 +213,14 @@
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 3
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 4
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 3
     },
     {
       "source": "CDEV",
@@ -234,6 +241,11 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 3
     }
   ]
 }
