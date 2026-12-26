@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 26, 2026, 10:26 AM ET",
+  "generated_at": "Dec 26, 2026, 10:29 AM ET",
   "date_key": "2026-12-26",
-  "updated_ts": 1798298771428,
+  "updated_ts": 1798298971501,
   "articles": [
     {
       "title": "Rogers says customer data may have been accessed in cyberattack",
@@ -282,15 +282,14 @@
       "ts": 1798207329000
     },
     {
-      "title": "Fierce rain, snow and wind gripping Canada from one end to the other this Christmas",
+      "title": "Man dies after downtown Montreal assault, marking city's 22nd homicide of the year",
       "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/fierce-rain-snow-and-wind-gripping-canada-from-one-end-to-the-other-this-christmas/article_bc3c9f09-9ffd-5b0e-83b6-9a9b502caf67.html",
-      "snippet": "Old Man Winter and Mother Nature appear to be teaming up to put Canadians to the test this Christmas as a roundhouse punch of rain, snow and fierce winds is in the forecast.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/6b/46bbaed6-a416-5648-8e57-a3c3173098d9/67d304934aeca.image.jpg?resize=300%2C201",
-      "time": "Dec 24, 2:26 PM",
-      "coverage": 4,
+      "url": "https://www.thestar.com/news/canada/quebec/man-dies-after-downtown-montreal-assault-marking-city-s-22nd-homicide-of-the-year/article_fd55bdc3-cc71-5eb9-abb8-d5b67316a6d2.html",
+      "snippet": "MONTREAL - Montreal police say a man has died after being injured with a sharp object in the city's downtown, marking the city's 22nd homicide of the year.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/38/538b6862-84a3-5c6b-9c8a-001e3d72b27c/69c977efd44cf.image.jpg?resize=300%2C200",
+      "time": "Dec 26, 10:21 AM",
       "region": "ca",
-      "ts": 1798140387000
+      "ts": 1798298494000
     },
     {
       "title": "7 stocks that could profit from using AI: Jon Erlichman",
@@ -486,8 +485,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -555,6 +554,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "10:22 AM",
+      "title": "CP24 — 2 women killed in Saudi capital by debris from an intercepted missile that is blamed on Houthis",
+      "url": "https://www.cp24.com/news/world/2026/12/26/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed-on-houthis/",
+      "ts": 1798298572000,
+      "region": "world",
+      "snippet": "Saudi Arabia said that two women were killed in Riyadh on Saturday by debris from an intercepted missile that the kingdom blamed on Iran-backed Houthi rebels.",
+      "image": "https://www.cp24.com/resizer/v2/S5MXVSG7CFAPFBFVXV2CAMHA2Y.jpg?auth=03f17aa7b7c07b87f2b43b65178f78319fdf97aad572f0d969dd2fe5ea3476dd&smart=true&width=6000&height=4000"
+    },
     {
       "time": "10:10 AM",
       "title": "MarketWatch — ‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
@@ -654,15 +662,6 @@
       "region": "us",
       "snippet": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
       "image": "https://image.cnbcfm.com/api/v1/image/108572391-1797446266286-261118_DECISION_COACH.png?v=1797449862&w=1920&h=1080"
-    },
-    {
-      "time": "9:04 AM",
-      "title": "CP24 — Returning a gift? That could cost you",
-      "url": "https://www.cp24.com/news/world/2026/12/26/returning-a-gift-that-could-cost-you/",
-      "ts": 1798293885000,
-      "region": "ca",
-      "snippet": "A sweater that doesn’t fit. A camera that would be perfect for you — if you didn’t already own the exact same one. Or a gift so far out of left field that you wonder, “Was this even meant for me?”",
-      "image": "https://www.cp24.com/resizer/v2/6526SJ2QFVCNRAIAWYCUXM5ZWE.jpg?auth=4dee11f2c168569db606497a2f7d54fa1e021327aa23ad5003edbd3a983b9cfc&smart=true&width=6000&height=4000"
     }
   ]
 }

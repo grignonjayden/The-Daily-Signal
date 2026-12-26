@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 26, 2026, 9:55 AM ET",
+  "generated_at": "Dec 26, 2026, 10:29 AM ET",
   "date_key": "2026-12-26",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Canadians claimed $460M in EV rebates through November, but EV sales still lag",
+      "url": "https://www.cbc.ca/news/politics/canadians-claim-ev-rebates-november-9.7474995?cmp=rss",
+      "image": "https://i.cbc.ca/ais/5b4e4f5f-4507-4d47-bb25-67bd93956b59,1798295274246/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C390%2C8325%2C4682%29%3B",
+      "source": "CBC News",
+      "badge": "CBC",
+      "analysis": false,
+      "sector": "Autos",
+      "time": "Dec 26",
+      "date": "2026-12-26T15:04:17.000Z",
+      "group": "sector"
+    },
     {
       "title": "Canadians claimed $460 million in EV rebates through November but EV sales still lag",
       "url": "https://www.cp24.com/news/canada/2026/12/26/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/",
@@ -49,18 +61,6 @@
       "sector": "Housing",
       "time": "Dec 21",
       "date": "2026-12-21T17:06:32.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Black Hawk helicopter deal cleared by U.S. Congress after trade war delay",
-      "url": "https://www.cbc.ca/news/politics/helicopters-special-forces-us-congress-canada-military-9.7470317?cmp=rss",
-      "image": "https://i.cbc.ca/ais/1.7231653,1718132106000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4236%2C2382%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Trade",
-      "time": "Dec 21",
-      "date": "2026-12-21T16:43:47.000Z",
       "group": "sector"
     },
     {
@@ -233,11 +233,6 @@
       "kept": 2
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 3
-    },
-    {
       "source": "ISED",
       "fetched": 20,
       "kept": 2
@@ -246,6 +241,11 @@
       "source": "C.D. Howe Institute",
       "fetched": 24,
       "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 199,
+      "kept": 3
     }
   ]
 }
