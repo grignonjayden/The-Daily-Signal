@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 25, 2026, 7:10 PM ET",
+  "generated_at": "Dec 25, 2026, 7:13 PM ET",
   "date_key": "2026-12-25",
-  "updated_ts": 1798243810876,
+  "updated_ts": 1798244010966,
   "articles": [
     {
       "title": "Stormy Christmas Day for parts of Canada, thousands regain power in the Maritimes",
@@ -92,6 +92,17 @@
       "ts": 1798207226000
     },
     {
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "snippet": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3401/live/a9730cb0-ff97-11f1-9dfe-497ae87e6995.jpg",
+      "time": "Dec 24, 9:53 AM",
+      "coverage": 7,
+      "region": "us",
+      "ts": 1798124023000
+    },
+    {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
@@ -112,17 +123,6 @@
       "coverage": 2,
       "region": "ca",
       "ts": 1798229810000
-    },
-    {
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "snippet": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3401/live/a9730cb0-ff97-11f1-9dfe-497ae87e6995.jpg",
-      "time": "Dec 24, 9:53 AM",
-      "coverage": 6,
-      "region": "us",
-      "ts": 1798124023000
     },
     {
       "title": "Man in critical condition after being pulled from Lake Ontario",
@@ -482,8 +482,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
