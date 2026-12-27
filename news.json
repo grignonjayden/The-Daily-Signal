@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 26, 2026, 7:05 PM ET",
+  "generated_at": "Dec 26, 2026, 7:08 PM ET",
   "date_key": "2026-12-26",
-  "updated_ts": 1798329934653,
+  "updated_ts": 1798330135031,
   "articles": [
     {
       "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
@@ -401,6 +401,17 @@
       "ts": 1798307760000
     },
     {
+      "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+      "snippet": "Colombian President Abelardo de la Espriella notified ministers of his intention to start cutting bureaucratic costs by 40%, following the approval of his economic rescue package earlier this month.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 26, 6:56 PM",
+      "region": "us",
+      "ts": 1798329416000
+    },
+    {
       "title": "Coinbase says hackers exploited bug to steal corporate cash",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
@@ -452,17 +463,6 @@
       "region": "world",
       "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
       "ts": 1798292983000
-    },
-    {
-      "title": "Christmas Saturday Special",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
-      "snippet": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “American Pope”…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 26, 12:51 PM",
-      "region": "us",
-      "ts": 1798307491000
     }
   ],
   "outlets": [
@@ -484,9 +484,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
