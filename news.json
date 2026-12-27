@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 4:40 PM ET",
+  "generated_at": "Dec 27, 2026, 4:43 PM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798407626978,
+  "updated_ts": 1798407827769,
   "articles": [
     {
       "title": "Ottawa’s made a big bet on Cohere, but some say it’s raising red flags",
@@ -489,8 +489,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -558,6 +558,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "4:40 PM",
+      "title": "CP24 — Companies need stronger cybersecurity measures after string of attacks: experts",
+      "url": "https://www.cp24.com/news/canada/2026/12/27/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/",
+      "ts": 1798407609000,
+      "region": "ca",
+      "snippet": "Cybersecurity experts say Canadian companies need to adopt stronger security measures faster, following an incident that affected Rogers.",
+      "image": "https://www.cp24.com/resizer/v2/JTVKOCA4SAPVXPBNN22SSATUDY.jpg?auth=904aec3bfc17e33711657774dac5b2f6540bbbd5bc15f1001f0a91f1e61299ae&smart=true&width=1400&height=933"
+    },
     {
       "time": "4:31 PM",
       "title": "CP24 — A stampede ahead of French rapper Tiakola’s concert in Cameroon kills at least 21 people",
@@ -658,15 +667,6 @@
       "snippet": "Guyanese President Irfaan Ali said Sunday he will decide whether to downgrade diplomatic relations with Cuba after he meets with regional leaders on Tuesday at US President Donald Trump’s Mar-a-Lago residence in Palm…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "2:30 PM",
-      "title": "CP24 — Boxing Day fight involving more than 200 people shuts down Square One in Mississauga",
-      "url": "https://www.cp24.com/local/peel/2026/12/27/boxing-day-fight-involving-more-than-200-people-shuts-down-square-one-in-mississauga/",
-      "ts": 1798399834000,
-      "region": "ca",
-      "snippet": "More than 200 people, mainly youths, were involved in a fight that shut down Mississauga’s Square One Shopping Centre early on Boxing Day, Peel Regional Police say.",
-      "image": "https://www.cp24.com/resizer/v2/FC7O64B6CRAT3AJZDDIE3E6XHY.jpg?auth=a47e4c8b7a2457caa4ac9f80f5076982519c74ade95ab51f2a06c36108cd9b37&smart=true&width=1920&height=1080"
     }
   ]
 }
