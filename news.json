@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 7:30 AM ET",
+  "generated_at": "Dec 27, 2026, 7:33 AM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798374602225,
+  "updated_ts": 1798374815107,
   "articles": [
     {
       "title": "Is Boxing Day still popular? Here's what shoppers across Canada have to say",
@@ -13,6 +13,17 @@
       "coverage": 7,
       "region": "ca",
       "ts": 1798308764000
+    },
+    {
+      "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/article_39cd64f4-eba7-588f-9b10-271841cd37ac.html",
+      "snippet": "Canadian astronaut Joshua Kutryk is scheduled to go on his fourth spacewalk today, three days after setting a Canadian record for time spent walking in space.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/b0/7b092850-4ed1-58b3-b9e2-f1e079b65e0a/69cbd239248a4.image.jpg?resize=300%2C200",
+      "time": "Dec 27, 4:00 AM",
+      "coverage": 5,
+      "region": "ca",
+      "ts": 1798362009000
     },
     {
       "title": "Rogers reports cybersecurity incident, warns customer data may have been accessed",
@@ -35,17 +46,6 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1798302507000
-    },
-    {
-      "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/article_39cd64f4-eba7-588f-9b10-271841cd37ac.html",
-      "snippet": "Canadian astronaut Joshua Kutryk is scheduled to go on his fourth spacewalk today, three days after setting a Canadian record for time spent walking in space.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/b0/7b092850-4ed1-58b3-b9e2-f1e079b65e0a/69cbd239248a4.image.jpg?resize=300%2C200",
-      "time": "Dec 27, 4:00 AM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1798362009000
     },
     {
       "title": "HelloFresh says AI was used to access customer information across its brands",
@@ -171,6 +171,17 @@
       "ts": 1798308764000
     },
     {
+      "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/article_39cd64f4-eba7-588f-9b10-271841cd37ac.html",
+      "snippet": "Canadian astronaut Joshua Kutryk is scheduled to go on his fourth spacewalk today, three days after setting a Canadian record for time spent walking in space.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/b0/7b092850-4ed1-58b3-b9e2-f1e079b65e0a/69cbd239248a4.image.jpg?resize=300%2C200",
+      "time": "Dec 27, 4:00 AM",
+      "coverage": 5,
+      "region": "ca",
+      "ts": 1798362009000
+    },
+    {
       "title": "Rogers reports cybersecurity incident, warns customer data may have been accessed",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/canada/article-rogers-reports-cybersecurity-incident/",
@@ -191,17 +202,6 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1798302507000
-    },
-    {
-      "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/article_39cd64f4-eba7-588f-9b10-271841cd37ac.html",
-      "snippet": "Canadian astronaut Joshua Kutryk is scheduled to go on his fourth spacewalk today, three days after setting a Canadian record for time spent walking in space.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/b0/7b092850-4ed1-58b3-b9e2-f1e079b65e0a/69cbd239248a4.image.jpg?resize=300%2C200",
-      "time": "Dec 27, 4:00 AM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1798362009000
     },
     {
       "title": "HelloFresh says AI was used to access customer information across its brands",
@@ -487,8 +487,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -556,6 +556,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "7:26 AM",
+      "title": "CP24 — 3 people transported to hospital after fire at downtown apartment building",
+      "url": "https://www.cp24.com/local/toronto/2026/12/27/3-people-transported-to-hospital-after-fire-at-downtown-apartment-building/",
+      "ts": 1798374402000,
+      "region": "ca",
+      "snippet": "Three young people were transported to hospital after a fire broke out an apartment building downtown Saturday night.",
+      "image": "https://www.cp24.com/resizer/v2/RIQLABFXZJF5ZLKP7FDC32SQHA.jpg?auth=7a6fb5f2d8f22f841b8aac76202b7684678b52e0b272babecbc6f0753ae6c24e&smart=true&width=1920&height=1080"
+    },
     {
       "time": "7:04 AM",
       "title": "CP24 — One person rushed to hospital after Mississauga stabbing",
@@ -654,15 +663,6 @@
       "region": "us",
       "snippet": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3772x2348+0+0/resize/3772x2348!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2Ffc%2Fcf65f0af460993ba33decfe7ee57%2Fgettyimages-167251908.jpg"
-    },
-    {
-      "time": "5:00 AM",
-      "title": "NPR — The president is now in charge of picking the head of the Copyright Office",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-      "ts": 1798365600000,
-      "region": "us",
-      "snippet": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4245x2830+0+0/resize/4245x2830!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fef%2F04abe640484e9e5e2af1eeb2a7ee%2Fap24318749787861.jpg"
     }
   ]
 }
