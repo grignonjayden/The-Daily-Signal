@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 6:27 PM ET",
+  "generated_at": "Dec 27, 2026, 6:30 PM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798414033751,
+  "updated_ts": 1798414236234,
   "articles": [
     {
       "title": "Trump says he won’t sign China chip bill but will let it become law",
@@ -395,6 +395,18 @@
       "ts": 1798410609000
     },
     {
+      "title": "US Stock Futures Dip on Chip Concerns, Oil Slips: Markets Wrap",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+      "snippet": "US equity-index futures opened lower after President Donald Trump said he would allow legislation restricting US chip exports to become law.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 27, 5:04 PM",
+      "region": "us",
+      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
+      "ts": 1798409088000
+    },
+    {
       "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
@@ -404,18 +416,6 @@
       "coverage": 3,
       "region": "us",
       "ts": 1798356689000
-    },
-    {
-      "title": "Japan Life Insurers Revamp Products in Battle for Savings",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-life-insurers-revamp-products-in-battle-for-savings",
-      "snippet": "Japan’s life insurers are revamping their product offerings as rising interest rates and the growing popularity of tax-free investment accounts intensify competition for household savings.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 27, 4:00 PM",
-      "region": "world",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "ts": 1798405200000
     },
     {
       "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
@@ -558,6 +558,15 @@
   ],
   "ticker": [
     {
+      "time": "6:38 PM",
+      "title": "CTV News — Health Canada issues food recall warnings for BBQ rubs, hot chocolate",
+      "url": "https://www.ctvnews.ca/canada/article/food-products-recalled-in-canada-over-undeclared-allergens/",
+      "ts": 1798414704000,
+      "region": "ca",
+      "snippet": "Two food recall warnings have been issued in Canada for BBQ seasonings and hot chocolate containing undeclared allergens. The Canadian Food Inspection Agency says the products could pose serious health risks to…",
+      "image": "https://www.ctvnews.ca/resizer/v2/SWA7ZK4VG5FW7HUI5E6YSO2RWM.jpeg?auth=a9cf7326392aaf3a83d41d40c598977108c72aaa2ff9e9ec1358409ee8ce7c26&smart=true&width=1920&height=1080"
+    },
+    {
       "time": "6:29 PM",
       "title": "CP24 — She said yes: Paul Skenes, Livvy Dunne engaged",
       "url": "https://www.cp24.com/news/entertainment/2026/12/27/she-said-yes-paul-skenes-livvy-dunne-engaged/",
@@ -656,15 +665,6 @@
       "region": "us",
       "snippet": "The Federal Reserve's December meeting minutes are the main event.",
       "image": "https://image.cnbcfm.com/api/v1/image/108568184-17969101172026-12-09t215135z_1979370475_rc2i4pa1th5h_rtrmadp_0_usa-markets-fed.jpeg?v=1796910138&w=1920&h=1080"
-    },
-    {
-      "time": "5:29 PM",
-      "title": "CP24 — Finland confirms downed object was Russian cruise missile",
-      "url": "https://www.cp24.com/news/world/2026/12/27/finland-confirms-downed-object-was-russian-cruise-missile/",
-      "ts": 1798410594000,
-      "region": "ca",
-      "snippet": "An object shot down by Finland’s air force this week was a Russian cruise missile carrying explosives, Finnish authorities confirmed on Sunday.",
-      "image": "https://www.cp24.com/resizer/v2/2UFKERTSHBDPNJCRBK5KB44FGM.jpg?auth=59428ef92239e6174d16b2ce014c15e738d0433ddfb5a56dfb78dd380a63c515&smart=true&width=2248&height=1501"
     }
   ]
 }
