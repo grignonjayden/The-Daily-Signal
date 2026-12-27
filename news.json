@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 5:56 PM ET",
+  "generated_at": "Dec 27, 2026, 5:59 PM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798412160244,
+  "updated_ts": 1798412393673,
   "articles": [
     {
       "title": "Canadian astronaut Joshua Kutryk tackles space station repairs on fourth spacewalk",
@@ -24,17 +24,6 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1798389744000
-    },
-    {
-      "title": "Trump says he won’t sign China chip bill but will let it become law",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/moved_LYNXNPEMAP0XO_1200_L.jpg",
-      "time": "Dec 27, 5:16 PM",
-      "coverage": 6,
-      "region": "us",
-      "ts": 1798409764000
     },
     {
       "title": "Canadian Food Inspection Agency lifts some containment orders on poultry facilities",
@@ -68,6 +57,17 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1798399429000
+    },
+    {
+      "title": "Trump says he won’t sign China chip bill but will let it become law",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/moved_LYNXNPEMAP0XO_1200_L.jpg",
+      "time": "Dec 27, 5:16 PM",
+      "coverage": 5,
+      "region": "us",
+      "ts": 1798409764000
     },
     {
       "title": "Rogers reports cybersecurity incident, warns customer data may have been accessed",
@@ -323,7 +323,7 @@
       "snippet": "",
       "image": "https://content-media.investing.com/news/moved_LYNXNPEMAP0XO_1200_L.jpg",
       "time": "Dec 27, 5:16 PM",
-      "coverage": 6,
+      "coverage": 5,
       "region": "us",
       "ts": 1798409764000
     },
@@ -418,6 +418,16 @@
       "ts": 1798401600000
     },
     {
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+      "snippet": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+      "image": "https://images.mktw.net/im-29492890",
+      "time": "Dec 27, 5:56 PM",
+      "region": "us",
+      "ts": 1798412160000
+    },
+    {
       "title": "US northeast braces for another powerful winter storm",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
@@ -457,16 +467,6 @@
       "region": "us",
       "affects": "U.S. border and immigration rules can change travel and migration into Canada.",
       "ts": 1798390140000
-    },
-    {
-      "title": "Offbeat sponsorships steal the show at U.S. college Bowl Week",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/sports/football/article-offbeat-sponsorships-steal-the-show-at-us-college-bowl-week/",
-      "snippet": "Duke’s Mayo, Pop-Tarts and Snoop Dogg stand to be big talking points during Bowl games",
-      "image": "https://www.theglobeandmail.com/resizer/v2/EQMYN4ONTJBRDFMSSS55A327GE.jpg?auth=02549beb3c99404e13bdc4d4cca35850628241382a0956ef1d564693cb34c1bd&smart=true&width=5067&height=3378",
-      "time": "Dec 27, 3:48 PM",
-      "region": "us",
-      "ts": 1798404518000
     }
   ],
   "outlets": [
@@ -558,19 +558,19 @@
   ],
   "ticker": [
     {
-      "time": "5:53 PM",
+      "time": "5:58 PM",
       "title": "CNBC — Trump says he will let export-control bill become law without his signature",
       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "ts": 1798412024000,
+      "ts": 1798412311000,
       "region": "us",
       "snippet": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
       "image": "https://image.cnbcfm.com/api/v1/image/108577110-1798076601136-gettyimages-2302155357-cs012566_mjqqgpzh.jpeg?v=1798115483&w=1920&h=1080"
     },
     {
-      "time": "5:45 PM",
+      "time": "5:57 PM",
       "title": "BBC — Trump says he will not sign bill that puts tight limits on AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "ts": 1798411537000,
+      "ts": 1798412266000,
       "region": "us",
       "snippet": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
