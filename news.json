@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 12:50 AM ET",
+  "generated_at": "Dec 27, 2026, 12:53 AM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798350619862,
+  "updated_ts": 1798350820546,
   "articles": [
     {
       "title": "Rogers reports cybersecurity incident, warns customer data may have been accessed",
@@ -131,7 +131,7 @@
       "snippet": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
       "image": "https://image.cnbcfm.com/api/v1/image/108577487-17982832042026-12-26t092117z_1249243844_rc2kfpa1oyfv_rtrmadp_0_ukraine-crisis-attack-kyiv.jpeg?v=1798283247&w=1920&h=1080",
       "time": "Dec 26, 3:05 PM",
-      "coverage": 3,
+      "coverage": 4,
       "region": "world",
       "ts": 1798315520000
     },
@@ -326,6 +326,17 @@
       "ts": 1798305196000
     },
     {
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/",
+      "snippet": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.",
+      "image": "https://www.cp24.com/resizer/v2/ZCI4UBBJ2T3FL75BA5WCR53WJU.jpg?auth=e9cd14c0f3029ef37efdaf82180d0ca90f500427845b9b96764453c3ef6458d0&smart=true&width=1400&height=933",
+      "time": "Dec 26, 3:38 PM",
+      "coverage": 4,
+      "region": "world",
+      "ts": 1798317506000
+    },
+    {
       "title": "Israel kills Hezbollah military commander near Beirut",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
@@ -335,17 +346,6 @@
       "coverage": 3,
       "region": "world",
       "ts": 1798349305000
-    },
-    {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/",
-      "snippet": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.",
-      "image": "https://www.cp24.com/resizer/v2/ZCI4UBBJ2T3FL75BA5WCR53WJU.jpg?auth=e9cd14c0f3029ef37efdaf82180d0ca90f500427845b9b96764453c3ef6458d0&smart=true&width=1400&height=933",
-      "time": "Dec 26, 3:38 PM",
-      "coverage": 3,
-      "region": "world",
-      "ts": 1798317506000
     },
     {
       "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
@@ -483,7 +483,6 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Federal Reserve: HTTP 404 · https://www.federalreserve.gov/feeds/press_all.xml",
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
@@ -532,6 +531,16 @@
       "fallback_image": true,
       "time": "Dec 22, 2:40 PM",
       "ts": 1797968441000
+    },
+    {
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "snippet": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/330px-Eccles_Building_%2826088200676%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 21, 4:00 PM",
+      "ts": 1797886800000
     },
     {
       "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
