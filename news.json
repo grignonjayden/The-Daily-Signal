@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 11:57 AM ET",
+  "generated_at": "Dec 27, 2026, 12:00 PM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798390630383,
+  "updated_ts": 1798390829862,
   "articles": [
     {
       "title": "Ottawa’s made a big bet on Cohere, but some say it’s raising red flags",
@@ -114,7 +114,7 @@
       "ts": 1798383407000
     },
     {
-      "title": "Stolen car ‘deliberately' crashed into 2 Thornhill stores during early morning break-in: YRP",
+      "title": "Stolen car ‘deliberately' crashed into Thornhill jewellery store during early morning break-in: YRP",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/27/stolen-vehicle-deliberately-crashed-into-2-thornhill-stores-during-early-morning-break-in-yrp/",
       "snippet": "York Regional Police are investigating after a stolen vehicle “deliberately” crashed into two Thornhill businesses during an early morning break-in. Officers were called to a plaza near Yonge Street and Clark Avenue…",
@@ -260,7 +260,7 @@
       "ts": 1798295067000
     },
     {
-      "title": "Stolen car ‘deliberately' crashed into 2 Thornhill stores during early morning break-in: YRP",
+      "title": "Stolen car ‘deliberately' crashed into Thornhill jewellery store during early morning break-in: YRP",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/27/stolen-vehicle-deliberately-crashed-into-2-thornhill-stores-during-early-morning-break-in-yrp/",
       "snippet": "York Regional Police are investigating after a stolen vehicle “deliberately” crashed into two Thornhill businesses during an early morning break-in. Officers were called to a plaza near Yonge Street and Clark Avenue…",
@@ -404,17 +404,6 @@
       "ts": 1798380000000
     },
     {
-      "title": "US storm continues to disrupt holiday travel",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "snippet": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-      "time": "Dec 26, 10:12 AM",
-      "coverage": 4,
-      "region": "world",
-      "ts": 1798297928000
-    },
-    {
       "title": "An Affordable Youth Sport Becomes a Gold Rush for Private Equity",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/business/an-affordable-youth-sport-becomes-a-gold-rush-for-private-equity-4637a10b?mod=rss_markets_main",
@@ -466,6 +455,17 @@
       "time": "Dec 27, 9:15 AM",
       "region": "us",
       "ts": 1798380901000
+    },
+    {
+      "title": "Food and Dining Trends to Watch in 2027",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video",
+      "snippet": "Bloomberg Pursuits Food Editor Kate Krader joins Bloomberg This Weekend to discuss the food and dining trends expected to shape 2027, including growing demand for protein, fiber and wellness-focused products.…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 27, 8:59 AM",
+      "region": "us",
+      "ts": 1798379962000
     }
   ],
   "outlets": [
@@ -488,6 +488,7 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
@@ -564,6 +565,15 @@
       "region": "ca",
       "snippet": "Police are investigating after a car slammed into a jewelry store in Thornhill early Sunday morning.",
       "image": "https://www.cp24.com/resizer/v2/OSKQGYNJS5HMFFBKARAAMFXDCI.jpg?auth=2a2e941d5421f2770f01865f75669100579c72fac2cbf856fedd73c98e2b20b6&smart=true&width=1600&height=900"
+    },
+    {
+      "time": "11:55 AM",
+      "title": "CP24 — At least 21 killed in stampede ahead of French rapper Tiakola’s concert in Cameroon, authorities say",
+      "url": "https://www.cp24.com/news/world/2026/12/27/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-authorities-say/",
+      "ts": 1798390559000,
+      "region": "ca",
+      "snippet": "A stampede in Cameroon’s capital, Yaoundé, ahead of a concert by French rapper Tiakola, left at least 21 people dead, authorities said Sunday. It was the second show on the artist’s African tour to face major issues.",
+      "image": "https://www.cp24.com/resizer/v2/MV6IDPZOKNFZVNCDTMSSPYT67U.jpg?auth=b4793bccec6ecb70406edc1c564830492d8b49ef43ad47bab7d07eae988c40d2&smart=true&width=2904&height=4356"
     },
     {
       "time": "11:48 AM",
@@ -653,15 +663,6 @@
       "region": "ca",
       "snippet": "The number of confirmed cases in Congo’s Ebola outbreak has exceeded 14,000, government data showed Sunday.",
       "image": "https://www.cp24.com/resizer/v2/EX4AXNNHAGXUXFSKDYH3Q3LVZM.jpg?auth=a549990937fcee9ad5c7b61d5386d242653bbb71e946355477cdb8066441f13f&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "10:54 AM",
-      "title": "Toronto Star — Power restored for most Atlantic Canadians after holiday storm",
-      "url": "https://www.thestar.com/news/canada/power-restored-for-most-atlantic-canadians-after-holiday-storm/article_f3c5c022-539e-54c8-bf38-575f9a06559f.html",
-      "ts": 1798386876000,
-      "region": "ca",
-      "snippet": "About 3,000 NB Power customers are still waiting for power to return after a Christmas Day storm brought high winds and heavy rain to much of Atlantic Canada.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/custom/image/f84403b8-7d76-11ee-9d02-a72a4951957f.png?resize=600%2C600"
     }
   ]
 }
