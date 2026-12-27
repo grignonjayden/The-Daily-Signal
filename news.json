@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 3:49 AM ET",
+  "generated_at": "Dec 27, 2026, 3:53 AM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798361393726,
+  "updated_ts": 1798361594266,
   "articles": [
     {
       "title": "Rogers reports cybersecurity incident, warns customer data may have been accessed",
@@ -37,6 +37,17 @@
       "ts": 1798302507000
     },
     {
+      "title": "HelloFresh says AI was used to access customer information across its brands",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/hellofresh-says-hackers-used-ai-to-access-customer-information-across-its-brands/article_14ddde19-ca8b-41f7-8b75-93f33f6ca12d.html",
+      "snippet": "The meal kit delivery company says customers' passwords and full payment information were not exposed in the breach.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/59/a59a69bd-28ef-53f2-b459-544ca01e8697/6b2fc11e698b4.image.jpg?resize=300%2C199",
+      "time": "Dec 26, 8:31 AM",
+      "coverage": 6,
+      "region": "ca",
+      "ts": 1798291860000
+    },
+    {
       "title": "Power slowly returning in Atlantic Canada after Christmas Day storms",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/canada/article-power-slowly-returning-atlantic-canada-christmas-day-storms/",
@@ -46,17 +57,6 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1798295067000
-    },
-    {
-      "title": "HelloFresh says AI was used to access customer information across its brands",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/hellofresh-says-hackers-used-ai-to-access-customer-information-across-its-brands/article_14ddde19-ca8b-41f7-8b75-93f33f6ca12d.html",
-      "snippet": "The meal kit delivery company says customers' passwords and full payment information were not exposed in the breach.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/59/a59a69bd-28ef-53f2-b459-544ca01e8697/6b2fc11e698b4.image.jpg?resize=300%2C199",
-      "time": "Dec 26, 8:31 AM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1798291860000
     },
     {
       "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
@@ -193,6 +193,17 @@
       "ts": 1798302507000
     },
     {
+      "title": "HelloFresh says AI was used to access customer information across its brands",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/hellofresh-says-hackers-used-ai-to-access-customer-information-across-its-brands/article_14ddde19-ca8b-41f7-8b75-93f33f6ca12d.html",
+      "snippet": "The meal kit delivery company says customers' passwords and full payment information were not exposed in the breach.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/59/a59a69bd-28ef-53f2-b459-544ca01e8697/6b2fc11e698b4.image.jpg?resize=300%2C199",
+      "time": "Dec 26, 8:31 AM",
+      "coverage": 6,
+      "region": "ca",
+      "ts": 1798291860000
+    },
+    {
       "title": "Power slowly returning in Atlantic Canada after Christmas Day storms",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/canada/article-power-slowly-returning-atlantic-canada-christmas-day-storms/",
@@ -202,17 +213,6 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1798295067000
-    },
-    {
-      "title": "HelloFresh says AI was used to access customer information across its brands",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/hellofresh-says-hackers-used-ai-to-access-customer-information-across-its-brands/article_14ddde19-ca8b-41f7-8b75-93f33f6ca12d.html",
-      "snippet": "The meal kit delivery company says customers' passwords and full payment information were not exposed in the breach.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/59/a59a69bd-28ef-53f2-b459-544ca01e8697/6b2fc11e698b4.image.jpg?resize=300%2C199",
-      "time": "Dec 26, 8:31 AM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1798291860000
     },
     {
       "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
@@ -482,9 +482,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
+    "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
