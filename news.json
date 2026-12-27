@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 6:21 AM ET",
+  "generated_at": "Dec 27, 2026, 6:25 AM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798370517273,
+  "updated_ts": 1798370718620,
   "articles": [
     {
       "title": "Is Boxing Day still popular? Here's what shoppers across Canada have to say",
@@ -446,8 +446,7 @@
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
       "snippet": "Botswana is seeking to increase its stake in De Beers as the natural diamond industry faces structural changes and growing competition from cheaper lab-grown alternatives. Minerals and Energy Minister Bogolo Joy…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iquC7fZSIWj0/v3/500x-1.webp",
       "time": "Dec 27, 12:00 AM",
       "region": "us",
       "ts": 1798347632000
@@ -483,8 +482,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "U.S. SEC: fetch failed · https://www.sec.gov/news/pressreleases.rss",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
@@ -540,16 +540,6 @@
       "fallback_image": true,
       "time": "Dec 21, 4:00 PM",
       "ts": 1797886800000
-    },
-    {
-      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
-      "source": "U.S. SEC",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-      "snippet": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/330px-US_Capitol_east_side.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 21, 11:52 AM",
-      "ts": 1797871961000
     }
   ],
   "ticker": [
