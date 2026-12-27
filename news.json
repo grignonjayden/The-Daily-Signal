@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 26, 2026, 11:21 PM ET",
+  "generated_at": "Dec 26, 2026, 11:25 PM ET",
   "date_key": "2026-12-26",
-  "updated_ts": 1798345317588,
+  "updated_ts": 1798345518250,
   "articles": [
     {
       "title": "Is Boxing Day still popular? Here's what shoppers across Canada have to say",
@@ -484,34 +484,16 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Statistics Canada: HTTP 522 · https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics"
   ],
   "official": [
-    {
-      "title": "Energy statistics, October 2026",
-      "source": "Statistics Canada",
-      "url": "https://www.statcan.gc.ca/daily-quotidien/261224/dq261224a-eng.htm",
-      "snippet": "Primary energy production increased 3.3% year over year to 2.1 million terajoules in October, with five of six subsectors posting gains.",
-      "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261224/cg261224a001-eng.png",
-      "time": "Dec 24, 8:30 AM",
-      "ts": 1798119000000
-    },
-    {
-      "title": "Wholesale trade: Advance indicator, November 2026",
-      "source": "Statistics Canada",
-      "url": "https://www.statcan.gc.ca/daily-quotidien/261224/dq261224b-eng.htm",
-      "snippet": "Statistics Canada is providing an advance estimate of sales in the wholesale trade sector. The advance results for November indicate that wholesale sales (excluding petroleum, petroleum products, and other…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/TunneysPasture2022.jpg/330px-TunneysPasture2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 24, 8:30 AM",
-      "ts": 1798119000000
-    },
     {
       "title": "Government consults Canadians on Budget 2026 tax measures",
       "source": "Finance Canada",
@@ -554,6 +536,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "11:32 PM",
+      "title": "CP24 — Rogers warns customers of cyberattack. What could hackers do with your account number?",
+      "url": "https://www.cp24.com/news/canada/2026/12/27/rogers-warns-customers-of-cyberattack-what-could-hackers-do-with-your-account-number/",
+      "ts": 1798345971000,
+      "region": "ca",
+      "snippet": "Rogers is the latest in a string of companies to warn Canadians that hackers may have accessed their personal information.",
+      "image": "https://www.cp24.com/resizer/v2/Q7NFT3OB3ALWIWJ3BCD7QQSCWM.jpg?auth=8b8d631e272fcb3b46e8f9b5d5c90ce2b3a7e4c1dd6f390cdb99fda7f157bbcb&smart=true&width=1400&height=933"
+    },
     {
       "time": "10:53 PM",
       "title": "CP24 — Sask. family away for holidays finds out house burned down on Christmas morning",
@@ -651,15 +642,6 @@
       "region": "ca",
       "snippet": "A French-Moroccan rapper known as Maes is to face a judge in Tangiers on Sunday after being arrested in Morocco on a French warrant accusing him of ordering murders, a French source close to the case told AFP.",
       "image": "https://www.cp24.com/resizer/v2/XLUXSW7KFLMALWMXBNCO7BSN44.jpg?auth=414441496ef367df6f4346515aadff5adaeead1e057277158645620b970d9653&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "9:25 PM",
-      "title": "CP24 — A wave of local moratoriums is testing Ontario's AI data centre push",
-      "url": "https://www.cp24.com/local/hamilton/2026/12/27/a-wave-of-local-moratoriums-is-testing-ontarios-ai-data-centre-push/",
-      "ts": 1798338344000,
-      "region": "ca",
-      "snippet": "Nick Tsergas came home with his asthma flaring, took off the N95 face mask he’d worn against the wildfire smoke turning Hamilton’s sky orange and opened his inbox.",
-      "image": "https://www.cp24.com/resizer/v2/GMJZIRGI2L2VKFUKQPTQ4R7QUM.jpg?auth=1ee46d5cd5707cd038a81dbc7e48c43fb184df4bbf52ad2e1433b3e64ae7d76c&smart=true&width=1400&height=933"
     }
   ]
 }
