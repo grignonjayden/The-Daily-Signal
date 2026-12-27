@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 26, 2026, 8:58 PM ET",
+  "generated_at": "Dec 26, 2026, 9:01 PM ET",
   "date_key": "2026-12-26",
-  "updated_ts": 1798336716458,
+  "updated_ts": 1798336915785,
   "articles": [
     {
       "title": "Is Boxing Day still popular? Here's what shoppers across Canada have to say",
@@ -473,8 +473,8 @@
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -542,6 +542,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "9:09 PM",
+      "title": "CP24 — Male found dead in burning home in Stoney Creek on Christmas Day",
+      "url": "https://www.cp24.com/local/hamilton/2026/12/26/male-found-dead-in-burning-home-in-stoney-creek-on-christmas-day/",
+      "ts": 1798337348000,
+      "region": "ca",
+      "snippet": "An investigation is underway after a male was found dead inside a burning home in Stoney Creek on Christmas Day.",
+      "image": "https://www.cp24.com/resizer/v2/XA2BGMM5LRGFZLC7D6E3WYEM7I.png?auth=1594a7fc9484b7c5567fbae8abc7109dc5d823e78138fc89958fc0adb1b56e3f&smart=true&width=1015&height=561"
+    },
     {
       "time": "8:46 PM",
       "title": "CP24 — 10 people, including 3 kids and 2 police officers, taken to the hospital following Hamilton apartment fire",
@@ -639,15 +648,6 @@
       "region": "ca",
       "snippet": "Nobody has ever done family time on Christmas quite like LeBron and Bronny James did Friday.",
       "image": "https://www.cp24.com/resizer/v2/ORIYKSKWIWESLR3EZZW2OIOEYQ.jpg?auth=e1cddaf5daa18fa3760485d48e35cbae26abcededa72ce866a8e3311457b71f1&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "6:38 PM",
-      "title": "CP24 — Three children are among 4 killed in a stabbing at an apartment in Florida",
-      "url": "https://www.cp24.com/news/world/2026/12/26/three-children-are-among-4-killed-in-a-stabbing-at-an-apartment-in-florida/",
-      "ts": 1798328321000,
-      "region": "us",
-      "snippet": "A man fatally stabbed a woman and three children in a Florida apartment Saturday morning and then tried to kill himself, police said. Two other children were seriously injured.",
-      "image": "https://www.cp24.com/resizer/v2/FVMJPMF5XJFTBHDMPRFKZ6UAWU.jpg?auth=e843f8ecb57f34ba8a6c48a7cfdf8064aeb8d4d80807c4249c0234d1a8d285a5&smart=true&width=2529&height=1686"
     }
   ]
 }
