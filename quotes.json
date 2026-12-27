@@ -1,4 +1,4 @@
-{"generated_at":"Dec 27, 1:32 AM ET","updated_ts":1798353124307,"source":{"title":"Yahoo Finance","url":"https://finance.yahoo.com/"},"quotes":[
+{"generated_at":"Dec 27, 1:41 AM ET","updated_ts":1798353700017,"source":{"title":"Yahoo Finance","url":"https://finance.yahoo.com/"},"quotes":[
 {"s":"6B=F","x":"FUT","t":"f","n":"British pound","k":62500,"r":33,"c":"USD","p":1.2811,"pc":1.2811},
 {"s":"6C=F","x":"FUT","t":"f","n":"Canadian dollar","k":100000,"r":30,"c":"USD","p":0.6997,"pc":0.6997},
 {"s":"6E=F","x":"FUT","t":"f","n":"Euro","k":125000,"r":31,"c":"USD","p":1.0745,"pc":1.0745},
@@ -32,7 +32,7 @@
 {"s":"ZB=F","x":"FUT","t":"f","n":"U.S. 30-year Treasury bond","k":1000,"r":26,"c":"USD","p":105.7188,"pc":105.7188},
 {"s":"ZC=F","x":"FUT","t":"f","n":"Corn","k":50,"r":17,"c":"USX","p":445.75,"pc":445.75},
 {"s":"ZF=F","x":"FUT","t":"f","n":"U.S. 5-year Treasury note","k":1000,"r":28,"c":"USD","p":104.25,"pc":104.25},
-{"s":"ZN=F","x":"FUT","t":"f","n":"U.S. 10-year Treasury note","k":1000,"r":27,"c":"USD","p":105.9219,"pc":105.8906},
+{"s":"ZN=F","x":"FUT","t":"f","n":"U.S. 10-year Treasury note","k":1000,"r":27,"c":"USD","p":105.8906,"pc":105.8906},
 {"s":"ZS=F","x":"FUT","t":"f","n":"Soybeans","k":50,"r":19,"c":"USX","p":1276.5,"pc":1276.5},
 {"s":"ZT=F","x":"FUT","t":"f","n":"U.S. 2-year Treasury note","k":2000,"r":29,"c":"USD","p":101.7422,"pc":101.7422},
 {"s":"ZW=F","x":"FUT","t":"f","n":"Wheat","k":50,"r":18,"c":"USX","p":550.25,"pc":550.25},
@@ -53,7 +53,7 @@
 {"s":"^NDX","x":"IDX","t":"i","n":"Nasdaq-100","r":2,"c":"USD","p":28003.512,"pc":27865.043},
 {"s":"^NSEI","x":"IDX","t":"i","n":"Nifty 50 (India)","r":16,"c":"INR","p":25280.4,"pc":25526},
 {"s":"^RUT","x":"IDX","t":"i","n":"Russell 2000","r":4,"c":"USD","p":2701.3967,"pc":2688.7798},
-{"s":"^STOXX50E","x":"IDX","t":"i","n":"Euro Stoxx 50","r":10,"c":"USD","p":6257.19,"pc":6173.03},
+{"s":"^STOXX50E","x":"IDX","t":"i","n":"Euro Stoxx 50","r":10,"c":"EUR","p":6257.19,"pc":6173.03},
 {"s":"^TNX","x":"IDX","t":"i","n":"U.S. 10-year Treasury yield","r":19,"c":"USD","p":5.028,"pc":5.028},
 {"s":"^TYX","x":"IDX","t":"i","n":"U.S. 30-year Treasury yield","r":21,"c":"USD","p":5.432,"pc":5.426},
 {"s":"^VIX","x":"IDX","t":"i","n":"VIX (fear gauge)","r":6,"c":"USD","p":14.82,"pc":14.82},
