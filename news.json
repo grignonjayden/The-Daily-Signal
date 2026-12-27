@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 2:45 AM ET",
+  "generated_at": "Dec 27, 2026, 2:49 AM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798357545454,
+  "updated_ts": 1798357745913,
   "articles": [
     {
       "title": "Rogers reports cybersecurity incident, warns customer data may have been accessed",
@@ -325,17 +325,6 @@
       "ts": 1798305196000
     },
     {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/",
-      "snippet": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.",
-      "image": "https://www.cp24.com/resizer/v2/ZCI4UBBJ2T3FL75BA5WCR53WJU.jpg?auth=e9cd14c0f3029ef37efdaf82180d0ca90f500427845b9b96764453c3ef6458d0&smart=true&width=1400&height=933",
-      "time": "Dec 26, 3:38 PM",
-      "coverage": 4,
-      "region": "world",
-      "ts": 1798317506000
-    },
-    {
       "title": "Israel kills Hezbollah military commander near Beirut",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
@@ -345,6 +334,17 @@
       "coverage": 3,
       "region": "world",
       "ts": 1798349305000
+    },
+    {
+      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+      "snippet": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108577487-17982832042026-12-26t092117z_1249243844_rc2kfpa1oyfv_rtrmadp_0_ukraine-crisis-attack-kyiv.jpeg?v=1798283247&w=1920&h=1080",
+      "time": "Dec 26, 3:05 PM",
+      "coverage": 4,
+      "region": "world",
+      "ts": 1798315520000
     },
     {
       "title": "Houthi Missile Attack Kills Two People, Injures Dozens in Riyadh",
@@ -434,17 +434,6 @@
       "ts": 1798351200000
     },
     {
-      "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
-      "snippet": "Finland said Friday an object it shot down in its airspace two days ago was highly likely to have been a Russian cruise missile.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108367926-1790322173235-gettyimages-2285750030-260716_TTAA_PHT214.jpeg?v=1790322266&w=1920&h=1080",
-      "time": "Dec 25, 11:38 AM",
-      "coverage": 5,
-      "region": "us",
-      "ts": 1798216692000
-    },
-    {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
@@ -454,6 +443,16 @@
       "coverage": 2,
       "region": "us",
       "ts": 1798310700000
+    },
+    {
+      "title": "Weekend pause in violent storms as skies reload for early week impact on U.S. East and West coasts",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/26/weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-us-east-and-west-coasts/",
+      "snippet": "Severe weather that ravaged holiday travel for days largely took a weekend breather before new storms were expected to snarl travel plans and deal a second blow to start the new week in coastal communities still…",
+      "image": "https://www.cp24.com/resizer/v2/LKVQLCHFZGT7W5X4CLJNTV7GZY.jpg?auth=2cbdff82c6e2d91252e3f4e1f2803c7d258c3093aee814bbe45405a0fcdd4596&smart=true&width=1400&height=933",
+      "time": "Dec 26, 10:32 PM",
+      "region": "us",
+      "ts": 1798342330000
     },
     {
       "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
@@ -485,9 +484,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
