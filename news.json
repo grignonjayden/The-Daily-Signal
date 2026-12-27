@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 4:10 AM ET",
+  "generated_at": "Dec 27, 2026, 4:13 AM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798362603458,
+  "updated_ts": 1798362803321,
   "articles": [
     {
       "title": "Is Boxing Day still popular? Here's what shoppers across Canada have to say",
@@ -260,17 +260,6 @@
       "ts": 1798241456000
     },
     {
-      "title": "Man dies after downtown Montreal assault, marking city's 22nd homicide of the year",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/quebec/man-dies-after-downtown-montreal-assault-marking-city-s-22nd-homicide-of-the-year/article_fd55bdc3-cc71-5eb9-abb8-d5b67316a6d2.html",
-      "snippet": "MONTREAL - Montreal police say a man has died after being injured with a sharp object in the city's downtown, marking the city's 22nd homicide of the year.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/38/538b6862-84a3-5c6b-9c8a-001e3d72b27c/69c977efd44cf.image.jpg?resize=300%2C200",
-      "time": "Dec 26, 10:21 AM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1798298494000
-    },
-    {
       "title": "55% Canadians want delay in U.S. trade deal until Trump’s gone: poll",
       "source": "Global News",
       "url": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/",
@@ -281,6 +270,16 @@
       "region": "ca",
       "canus": true,
       "ts": 1798282805000
+    },
+    {
+      "title": "Career colleges warn of closings, student dropouts if OSAP freeze continues into new year",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/career-colleges-warn-of-closings-student-dropouts-if-osap-freeze-continues-into-new-year/article_d95da058-78da-47d0-9798-09944dcdb8ed.html",
+      "snippet": "Colleges and Universities Minister Nolan Quinn says student aid funding should begin moving, but has offered no firm timeline.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/06/c06220c7-b3f9-5909-8d75-e9353207f365/6b2fe4834a0b1.image.jpg?resize=300%2C200",
+      "time": "Dec 26, 10:33 AM",
+      "region": "ca",
+      "ts": 1798299180000
     },
     {
       "title": "Manitoba ER wait times braces for more visits due to flu season and holidays",
@@ -485,9 +484,10 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
