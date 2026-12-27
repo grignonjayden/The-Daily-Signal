@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 4:13 AM ET",
+  "generated_at": "Dec 27, 2026, 4:16 AM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798362803321,
+  "updated_ts": 1798363014620,
   "articles": [
     {
       "title": "Is Boxing Day still popular? Here's what shoppers across Canada have to say",
@@ -35,6 +35,17 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1798302507000
+    },
+    {
+      "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/article_39cd64f4-eba7-588f-9b10-271841cd37ac.html",
+      "snippet": "Canadian astronaut Joshua Kutryk is scheduled to go on his fourth spacewalk today, three days after setting a Canadian record for time spent walking in space.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/b0/7b092850-4ed1-58b3-b9e2-f1e079b65e0a/69cbd239248a4.image.jpg?resize=300%2C200",
+      "time": "Dec 27, 4:00 AM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1798362009000
     },
     {
       "title": "HelloFresh says AI was used to access customer information across its brands",
@@ -145,18 +156,6 @@
       "coverage": 2,
       "region": "world",
       "ts": 1798353711000
-    },
-    {
-      "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
-      "snippet": "Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power failure disrupted essential services in freezing temperatures.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 27, 3:19 AM",
-      "region": "world",
-      "affects": "Canada shares North American defence with the U.S. through NORAD and NATO.",
-      "ts": 1798359576000
     }
   ],
   "articles_ca": [
@@ -192,6 +191,17 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1798302507000
+    },
+    {
+      "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/article_39cd64f4-eba7-588f-9b10-271841cd37ac.html",
+      "snippet": "Canadian astronaut Joshua Kutryk is scheduled to go on his fourth spacewalk today, three days after setting a Canadian record for time spent walking in space.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/b0/7b092850-4ed1-58b3-b9e2-f1e079b65e0a/69cbd239248a4.image.jpg?resize=300%2C200",
+      "time": "Dec 27, 4:00 AM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1798362009000
     },
     {
       "title": "HelloFresh says AI was used to access customer information across its brands",
@@ -270,16 +280,6 @@
       "region": "ca",
       "canus": true,
       "ts": 1798282805000
-    },
-    {
-      "title": "Career colleges warn of closings, student dropouts if OSAP freeze continues into new year",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/career-colleges-warn-of-closings-student-dropouts-if-osap-freeze-continues-into-new-year/article_d95da058-78da-47d0-9798-09944dcdb8ed.html",
-      "snippet": "Colleges and Universities Minister Nolan Quinn says student aid funding should begin moving, but has offered no firm timeline.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/06/c06220c7-b3f9-5909-8d75-e9353207f365/6b2fe4834a0b1.image.jpg?resize=300%2C200",
-      "time": "Dec 26, 10:33 AM",
-      "region": "ca",
-      "ts": 1798299180000
     },
     {
       "title": "Manitoba ER wait times braces for more visits due to flu season and holidays",
@@ -484,10 +484,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
+    "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -555,6 +554,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "4:00 AM",
+      "title": "Toronto Star — Ottawa’s made a big bet on Cohere, but some say it’s raising red flags",
+      "url": "https://www.thestar.com/news/canada/ottawa-s-made-a-big-bet-on-cohere-but-some-say-it-s-raising-red-flags/article_134cc656-4595-5a12-8de6-d3fb1988c43b.html",
+      "ts": 1798362005000,
+      "region": "ca",
+      "snippet": "OTTAWA - Prime Minister Mark Carney says artificial intelligence company Cohere gives Canada a \"seat at the table\" when international rules for AI are set, and will help boost Canada’s digital sovereignty.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/9a/89a6b894-971a-5b37-80f2-ace779148a03/6b30d5ceaea48.image.jpg?resize=300%2C205"
+    },
     {
       "time": "3:04 AM",
       "title": "Investing.com — UBS names top small- and mid-cap biotech picks for 2027",
@@ -652,15 +660,6 @@
       "region": "ca",
       "snippet": "A Saskatchewan family away for the holidays in Ontario learned their home burned down on Christmas morning.",
       "image": "https://www.cp24.com/resizer/v2/UBNW5R5AIBGBZKW6OYUNRSA2WM.jpeg?auth=0caecae55937e6f5c1a0c8f9fe567c11dab99b0640ec527778cc38cf562f8376&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "Dec 26",
-      "title": "CP24 — Man kills woman, 3 children in stabbing at Florida apartment",
-      "url": "https://www.cp24.com/news/world/2026/12/27/man-kills-woman-3-children-in-stabbing-at-florida-apartment/",
-      "ts": 1798342721000,
-      "region": "us",
-      "snippet": "A man fatally stabbed a woman and three children in a Florida apartment Saturday morning and then tried to kill himself, police said. Two other children were seriously injured.",
-      "image": "https://www.cp24.com/resizer/v2/FVMJPMF5XJFTBHDMPRFKZ6UAWU.jpg?auth=e843f8ecb57f34ba8a6c48a7cfdf8064aeb8d4d80807c4249c0234d1a8d285a5&smart=true&width=2529&height=1686"
     }
   ]
 }
