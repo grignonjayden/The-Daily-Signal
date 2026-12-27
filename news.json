@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 6:52 AM ET",
+  "generated_at": "Dec 27, 2026, 6:56 AM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798372350405,
+  "updated_ts": 1798372572446,
   "articles": [
     {
       "title": "Is Boxing Day still popular? Here's what shoppers across Canada have to say",
@@ -147,15 +147,15 @@
       "ts": 1798353711000
     },
     {
-      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
-      "snippet": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577487-17982832042026-12-26t092117z_1249243844_rc2kfpa1oyfv_rtrmadp_0_ukraine-crisis-attack-kyiv.jpeg?v=1798283247&w=1920&h=1080",
-      "time": "Dec 26, 3:05 PM",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "snippet": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108577490-1798303854860-2026-12-26T055813Z_1807321151_RC2BFPACF8Z6_RTRMADP_3_USA-DEFENCE-CUBA_1.JPG?v=1798304303&w=1920&h=1080",
+      "time": "Dec 26, 4:04 PM",
       "coverage": 3,
-      "region": "world",
-      "ts": 1798315520000
+      "region": "us",
+      "ts": 1798319080000
     }
   ],
   "articles_ca": [
@@ -337,6 +337,17 @@
       "ts": 1798305196000
     },
     {
+      "title": "‘Wow, this is crazy’: Cruise passengers spot U.S. warship off Cuba",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/26/wow-this-is-crazy-cruise-passengers-spot-us-warship-off-cuba/",
+      "snippet": "The U.S. navy warship Hershel “Woody” Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship as fears of a possible U.S. military strike grip the communist-run island.",
+      "image": "https://www.cp24.com/resizer/v2/CKUSNBJQJBC5BLDZVZDP4AF2HQ.jpg?auth=d9917c1beac62bfbc3eeb071d337e876f33613771a3f6618c2ac0c95445680c2&smart=true&width=7673&height=5116",
+      "time": "Dec 26, 7:23 PM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1798330989000
+    },
+    {
       "title": "China securities group urges coordinated support to stabilize stock market: report",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
@@ -412,17 +423,6 @@
       "ts": 1798365660000
     },
     {
-      "title": "‘Wow, this is crazy’: Cruise passengers spot U.S. warship off Cuba",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/26/wow-this-is-crazy-cruise-passengers-spot-us-warship-off-cuba/",
-      "snippet": "The U.S. navy warship Hershel “Woody” Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship as fears of a possible U.S. military strike grip the communist-run island.",
-      "image": "https://www.cp24.com/resizer/v2/CKUSNBJQJBC5BLDZVZDP4AF2HQ.jpg?auth=d9917c1beac62bfbc3eeb071d337e876f33613771a3f6618c2ac0c95445680c2&smart=true&width=7673&height=5116",
-      "time": "Dec 26, 7:23 PM",
-      "coverage": 2,
-      "region": "us",
-      "ts": 1798330989000
-    },
-    {
       "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
@@ -484,9 +484,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
