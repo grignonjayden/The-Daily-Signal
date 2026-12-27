@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 12:04 PM ET",
+  "generated_at": "Dec 27, 2026, 12:07 PM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798391043957,
+  "updated_ts": 1798391244388,
   "articles": [
     {
       "title": "Ottawa’s made a big bet on Cohere, but some say it’s raising red flags",
@@ -59,17 +59,6 @@
       "ts": 1798295736000
     },
     {
-      "title": "Stolen car ‘deliberately' crashed into Thornhill jewellery store during early morning break-in: YRP",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/27/stolen-vehicle-deliberately-crashed-into-2-thornhill-stores-during-early-morning-break-in-yrp/",
-      "snippet": "York Regional Police are investigating after a stolen vehicle “deliberately” crashed into two Thornhill businesses during an early morning break-in. Officers were called to a plaza near Yonge Street and Clark Avenue…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/27/IMG_0239-1024x768.jpeg",
-      "time": "Dec 27, 9:50 AM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1798383007000
-    },
-    {
       "title": "Israeli military kills Hezbollah commander, group says",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
@@ -90,6 +79,17 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1798323877000
+    },
+    {
+      "title": "Stolen car ‘deliberately' crashed into Thornhill jewellery store during early morning break-in: YRP",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/27/stolen-vehicle-deliberately-crashed-into-2-thornhill-stores-during-early-morning-break-in-yrp/",
+      "snippet": "York Regional Police are investigating after a stolen vehicle “deliberately” crashed into two Thornhill businesses during an early morning break-in. Officers were called to a plaza near Yonge Street and Clark Avenue…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/27/IMG_0239-1024x768.jpeg",
+      "time": "Dec 27, 9:50 AM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1798383007000
     },
     {
       "title": "Cootes' hat trick helps Canada cruise past Switzerland in world junior opener",
@@ -216,17 +216,6 @@
       "ts": 1798295736000
     },
     {
-      "title": "Stolen car ‘deliberately' crashed into Thornhill jewellery store during early morning break-in: YRP",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/27/stolen-vehicle-deliberately-crashed-into-2-thornhill-stores-during-early-morning-break-in-yrp/",
-      "snippet": "York Regional Police are investigating after a stolen vehicle “deliberately” crashed into two Thornhill businesses during an early morning break-in. Officers were called to a plaza near Yonge Street and Clark Avenue…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/27/IMG_0239-1024x768.jpeg",
-      "time": "Dec 27, 9:50 AM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1798383007000
-    },
-    {
       "title": "Gretzky's first hockey boss, Nelson Skalbania, dies at 88",
       "source": "Global News",
       "url": "https://globalnews.ca/news/12207355/gretzky-nelson-skalbania-dies-88/",
@@ -236,6 +225,17 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1798323877000
+    },
+    {
+      "title": "Stolen car ‘deliberately' crashed into Thornhill jewellery store during early morning break-in: YRP",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/27/stolen-vehicle-deliberately-crashed-into-2-thornhill-stores-during-early-morning-break-in-yrp/",
+      "snippet": "York Regional Police are investigating after a stolen vehicle “deliberately” crashed into two Thornhill businesses during an early morning break-in. Officers were called to a plaza near Yonge Street and Clark Avenue…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/27/IMG_0239-1024x768.jpeg",
+      "time": "Dec 27, 9:50 AM",
+      "coverage": 2,
+      "region": "ca",
+      "ts": 1798383007000
     },
     {
       "title": "Cootes' hat trick helps Canada cruise past Switzerland in world junior opener",
@@ -476,8 +476,9 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
