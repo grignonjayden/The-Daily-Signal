@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 1:02 PM ET",
+  "generated_at": "Dec 27, 2026, 1:06 PM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798394531641,
+  "updated_ts": 1798394769684,
   "articles": [
     {
       "title": "Ottawa’s made a big bet on Cohere, but some say it’s raising red flags",
@@ -414,6 +414,17 @@
       "ts": 1798380000000
     },
     {
+      "title": "US storm continues to disrupt holiday travel",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "snippet": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+      "time": "Dec 26, 10:12 AM",
+      "coverage": 4,
+      "region": "world",
+      "ts": 1798297928000
+    },
+    {
       "title": "US northeast braces for another powerful winter storm",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
@@ -454,17 +465,6 @@
       "time": "Dec 27, 11:44 AM",
       "region": "us",
       "ts": 1798389862000
-    },
-    {
-      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-      "snippet": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his…",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/7638x5092!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg",
-      "time": "Dec 27, 2:31 AM",
-      "coverage": 2,
-      "region": "us",
-      "ts": 1798356689000
     }
   ],
   "outlets": [
@@ -486,9 +486,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -584,6 +583,15 @@
       "image": "https://www.cp24.com/resizer/v2/D7L37KIXPVVDFZUMGFJTU2EDFU.jpg?auth=200b579e8406dcb3ab556a40d926faf6a55c78961a95dbb2f359aee20c4ed6d1&smart=true&width=1400&height=933"
     },
     {
+      "time": "12:58 PM",
+      "title": "CP24 — PWHL rescinds Roberts' one-game ban for illegal check to the head",
+      "url": "https://www.cp24.com/news/sports/2026/12/27/pwhl-rescinds-roberts-one-game-ban-for-illegal-check-to-the-head/",
+      "ts": 1798394334000,
+      "region": "us",
+      "snippet": "The Professional Women’s Hockey League announced Sunday that the one-game suspension assessed to New York Sirens forward Katelyn Roberts has been rescinded and replaced with a warning.",
+      "image": "https://www.cp24.com/resizer/v2/EV3CLL7O7FFUITB3UDUI3UQRWY.jpg?auth=a086d7e2156e504b64ce4665e7170e3e8dfb6106453d2479b3ac97dc411e95b5&smart=true&width=1400&height=933"
+    },
+    {
       "time": "12:53 PM",
       "title": "CP24 — The number of confirmed Ebola cases in Congo tops 14,000, government says",
       "url": "https://www.cp24.com/news/world/2026/12/27/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says/",
@@ -654,15 +662,6 @@
       "region": "ca",
       "snippet": "Cleanup continues across British Columbia after a powerful windstorm and tidal flooding swept through the province this holiday weekend, triggering blackouts in several parts of the province.",
       "image": "https://www.cp24.com/resizer/v2/2UDWFZSU5TMBEUJ4FYHBRO44EA.jpg?auth=0505af86757065d821d12e9923c21e2993c3610c295157435fd75c0f5cdcfacb&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "11:45 AM",
-      "title": "MarketWatch — ‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "ts": 1798389900000,
-      "region": "us",
-      "snippet": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-      "image": "https://images.mktw.net/im-83587290"
     }
   ]
 }
