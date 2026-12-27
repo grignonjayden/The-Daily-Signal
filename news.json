@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 5:51 AM ET",
+  "generated_at": "Dec 27, 2026, 5:54 AM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798368670301,
+  "updated_ts": 1798368874637,
   "articles": [
     {
       "title": "Is Boxing Day still popular? Here's what shoppers across Canada have to say",
@@ -13,17 +13,6 @@
       "coverage": 7,
       "region": "ca",
       "ts": 1798308764000
-    },
-    {
-      "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/article_39cd64f4-eba7-588f-9b10-271841cd37ac.html",
-      "snippet": "Canadian astronaut Joshua Kutryk is scheduled to go on his fourth spacewalk today, three days after setting a Canadian record for time spent walking in space.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/b0/7b092850-4ed1-58b3-b9e2-f1e079b65e0a/69cbd239248a4.image.jpg?resize=300%2C200",
-      "time": "Dec 27, 4:00 AM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1798362009000
     },
     {
       "title": "Rogers reports cybersecurity incident, warns customer data may have been accessed",
@@ -46,6 +35,17 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1798302507000
+    },
+    {
+      "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/article_39cd64f4-eba7-588f-9b10-271841cd37ac.html",
+      "snippet": "Canadian astronaut Joshua Kutryk is scheduled to go on his fourth spacewalk today, three days after setting a Canadian record for time spent walking in space.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/b0/7b092850-4ed1-58b3-b9e2-f1e079b65e0a/69cbd239248a4.image.jpg?resize=300%2C200",
+      "time": "Dec 27, 4:00 AM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1798362009000
     },
     {
       "title": "HelloFresh says AI was used to access customer information across its brands",
@@ -171,17 +171,6 @@
       "ts": 1798308764000
     },
     {
-      "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/article_39cd64f4-eba7-588f-9b10-271841cd37ac.html",
-      "snippet": "Canadian astronaut Joshua Kutryk is scheduled to go on his fourth spacewalk today, three days after setting a Canadian record for time spent walking in space.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/b0/7b092850-4ed1-58b3-b9e2-f1e079b65e0a/69cbd239248a4.image.jpg?resize=300%2C200",
-      "time": "Dec 27, 4:00 AM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1798362009000
-    },
-    {
       "title": "Rogers reports cybersecurity incident, warns customer data may have been accessed",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/canada/article-rogers-reports-cybersecurity-incident/",
@@ -202,6 +191,17 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1798302507000
+    },
+    {
+      "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/article_39cd64f4-eba7-588f-9b10-271841cd37ac.html",
+      "snippet": "Canadian astronaut Joshua Kutryk is scheduled to go on his fourth spacewalk today, three days after setting a Canadian record for time spent walking in space.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/b0/7b092850-4ed1-58b3-b9e2-f1e079b65e0a/69cbd239248a4.image.jpg?resize=300%2C200",
+      "time": "Dec 27, 4:00 AM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1798362009000
     },
     {
       "title": "HelloFresh says AI was used to access customer information across its brands",
@@ -483,9 +483,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "CTV News: no items · https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
