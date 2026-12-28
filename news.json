@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 3:49 AM ET",
+  "generated_at": "Dec 28, 2026, 3:52 AM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798447744414,
+  "updated_ts": 1798447944879,
   "articles": [
     {
       "title": "Trump says he won’t sign chips export control bill but it can become law without him",
@@ -104,6 +104,19 @@
       "ts": 1798447233000
     },
     {
+      "title": "European Natural Gas Prices Rise as Weather Set to Turn Colder",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/european-natural-gas-prices-rise-as-weather-set-to-turn-colder",
+      "snippet": "European natural gas prices gained as the weather in parts of the region is set to turn colder in the coming days.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 28, 3:38 AM",
+      "coverage": 2,
+      "region": "world",
+      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
+      "ts": 1798447108000
+    },
+    {
       "title": "Rogers reports cybersecurity incident, warns customer data may have been accessed",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/canada/article-rogers-reports-cybersecurity-incident/",
@@ -146,17 +159,6 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1798383007000
-    },
-    {
-      "title": "Japan’s education minister resigns amid fundraising scandal",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/japans-education-minister-resigns-amid-fundraising-scandal-93CH-5104275",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXNPEC3B0CQ_M.jpg",
-      "time": "Dec 28, 2:25 AM",
-      "coverage": 2,
-      "region": "world",
-      "ts": 1798442703000
     }
   ],
   "articles_ca": [
@@ -373,6 +375,19 @@
       "ts": 1798447233000
     },
     {
+      "title": "European Natural Gas Prices Rise as Weather Set to Turn Colder",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/european-natural-gas-prices-rise-as-weather-set-to-turn-colder",
+      "snippet": "European natural gas prices gained as the weather in parts of the region is set to turn colder in the coming days.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 28, 3:38 AM",
+      "coverage": 2,
+      "region": "world",
+      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
+      "ts": 1798447108000
+    },
+    {
       "title": "Japan’s education minister resigns amid fundraising scandal",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/japans-education-minister-resigns-amid-fundraising-scandal-93CH-5104275",
@@ -405,19 +420,6 @@
       "region": "us",
       "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
       "ts": 1798446564000
-    },
-    {
-      "title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
-      "snippet": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc.…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 27, 6:27 PM",
-      "coverage": 2,
-      "region": "us",
-      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798414024000
     },
     {
       "title": "Oil Edges Higher on U.S.-Iran Talks Report",
@@ -495,8 +497,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
