@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 5:01 PM ET",
+  "generated_at": "Dec 28, 2026, 5:04 PM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798495287175,
+  "updated_ts": 1798495486912,
   "articles": [
     {
       "title": "U.S. stocks fall following U.S. strikes on Cuba, pullback in big tech stocks",
@@ -50,17 +50,6 @@
       "ts": 1798492877000
     },
     {
-      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-      "snippet": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108566650-1796757393541-gettyimages-2304467518-boivin-illustra261113_npKRb.jpeg?v=1796757422&w=1920&h=1080",
-      "time": "Dec 28, 12:16 PM",
-      "coverage": 6,
-      "region": "us",
-      "ts": 1798478205000
-    },
-    {
       "title": "Canada ‘deeply concerned' by U.S. airstrikes on Cuba: PM Carney",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/28/canada-deeply-concerned-by-u-s-airstrikes-on-cuba-pm-carney/",
@@ -82,6 +71,17 @@
       "coverage": 7,
       "region": "us",
       "ts": 1798429348000
+    },
+    {
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "snippet": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566650-1796757393541-gettyimages-2304467518-boivin-illustra261113_npKRb.jpeg?v=1796757422&w=1920&h=1080",
+      "time": "Dec 28, 12:16 PM",
+      "coverage": 5,
+      "region": "us",
+      "ts": 1798478205000
     },
     {
       "title": "Heavy snow and ice pellets expected across much of Quebec",
@@ -355,17 +355,6 @@
       "ts": 1798455660000
     },
     {
-      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-      "snippet": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108566650-1796757393541-gettyimages-2304467518-boivin-illustra261113_npKRb.jpeg?v=1796757422&w=1920&h=1080",
-      "time": "Dec 28, 12:16 PM",
-      "coverage": 6,
-      "region": "us",
-      "ts": 1798478205000
-    },
-    {
       "title": "A group of Caribbean nations offers to mediate as tensions between the U.S. and Cuba escalate",
       "source": "CP24",
       "url": "https://www.cp24.com/news/world/2026/12/27/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-the-us-and-cuba-escalate/",
@@ -375,6 +364,17 @@
       "coverage": 7,
       "region": "us",
       "ts": 1798429348000
+    },
+    {
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "snippet": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566650-1796757393541-gettyimages-2304467518-boivin-illustra261113_npKRb.jpeg?v=1796757422&w=1920&h=1080",
+      "time": "Dec 28, 12:16 PM",
+      "coverage": 5,
+      "region": "us",
+      "ts": 1798478205000
     },
     {
       "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
@@ -501,8 +501,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -550,6 +550,24 @@
     }
   ],
   "ticker": [
+    {
+      "time": "5:11 PM",
+      "title": "CP24 — The U.S. strike on Cuba was almost certainly a violation of international law, experts say",
+      "url": "https://www.cp24.com/news/world/2026/12/28/the-us-strike-on-cuba-was-almost-certainly-a-violation-of-international-law-experts-say/",
+      "ts": 1798495877000,
+      "region": "us",
+      "snippet": "The United States’ airstrikes on Cuba on Monday almost certainly violated international law, legal experts say.",
+      "image": "https://www.cp24.com/resizer/v2/4OPBQYADHIJM44DDWXNX5X4W6I.jpg?auth=e94c86b8d1d006eda647e2ea10103debac58fe4b08d1815c2bc0f51f30362510&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "5:02 PM",
+      "title": "CNBC — U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "ts": 1798495355000,
+      "region": "us",
+      "snippet": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108313841-1780065358471-gettyimages-2260500263-img_8603.jpeg?v=1780065387&w=1920&h=1080"
+    },
     {
       "time": "4:55 PM",
       "title": "CityNews — Woman injured in 2-vehicle Mississauga crash",
@@ -640,22 +658,6 @@
       "region": "ca",
       "snippet": "The Ontario Provincial Police (OPP) said officers received a call about a man in distress on Boxing Day. Preliminary information from the SIU said the man had threatened to harm himself.",
       "image": "https://www.cp24.com/resizer/v2/5O2ZPJZ565TTTI7FWIDTRAD3T4.jpg?auth=b59313a5a7f4cc577d3520cc606f7801cfbd39688ccf067a99768ce5606fd96d&smart=true&width=1400&height=865"
-    },
-    {
-      "time": "4:31 PM",
-      "title": "Investing.com — US strikes, Cuban airspace bans raise fears of regional flight delays",
-      "url": "https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482",
-      "ts": 1798493468000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBR0V0_L.jpg"
-    },
-    {
-      "time": "4:31 PM",
-      "title": "Investing.com — U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.11%",
-      "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-011-5105189",
-      "ts": 1798493462000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXMPEM1M0B0_1200_L.jpg"
     }
   ]
 }
