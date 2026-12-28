@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 28, 2026, 2:27 AM ET",
+  "generated_at": "Dec 28, 2026, 3:01 AM ET",
   "date_key": "2026-12-28",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -86,18 +86,6 @@
       "time": "Dec 21",
       "date": "2026-12-21T11:00:30.000Z",
       "group": "sector"
-    },
-    {
-      "title": "Economy rebounds in October but Q4 is tracking below Bank of Canada's forecast",
-      "url": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883?cmp=rss",
-      "image": "https://i.cbc.ca/ais/738a31b9-a709-40fe-9970-d60ba15b7318,1798052803528/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 23",
-      "date": "2026-12-23T14:10:23.000Z",
-      "group": "policy"
     },
     {
       "title": "Release of the Bank of Canada’s summary of deliberations",
@@ -196,24 +184,24 @@
   ],
   "feed_status": [
     {
+      "source": "CBC News",
+      "fetched": 20,
+      "kept": 2
+    },
+    {
       "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 3
+      "source": "CDEV",
+      "fetched": 20,
+      "kept": 1
     },
     {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 4
-    },
-    {
-      "source": "CDEV",
-      "fetched": 20,
-      "kept": 1
     },
     {
       "source": "Canada Media Fund",
@@ -226,14 +214,14 @@
       "kept": 2
     },
     {
-      "source": "C.D. Howe Institute",
-      "fetched": 24,
-      "kept": 2
-    },
-    {
       "source": "CP24",
       "fetched": 195,
       "kept": 1
+    },
+    {
+      "source": "C.D. Howe Institute",
+      "fetched": 24,
+      "kept": 2
     }
   ]
 }
