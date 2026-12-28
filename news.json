@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 2:03 PM ET",
+  "generated_at": "Dec 28, 2026, 2:06 PM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798484580290,
+  "updated_ts": 1798484779598,
   "articles": [
     {
       "title": "Hotel Stocks Mostly Up After Cuba Strikes",
@@ -427,15 +427,15 @@
       "ts": 1798479840000
     },
     {
-      "title": "Defense stocks near-term outlook after the Havana strikes",
+      "title": "Mercuria set to bring first oil imports to Argentina since 2018 - Bloomberg",
       "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/defense-stocks-nearterm-outlook-after-the-havana-strikes-93CH-5104936",
+      "url": "https://www.investing.com/news/stock-market-news/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018--bloomberg-93CH-5104986",
       "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEC0409P_M.jpg",
-      "time": "Dec 28, 12:57 PM",
+      "image": "https://content-media.investing.com/news/LYNXMPECB60NB_M.jpg",
+      "time": "Dec 28, 1:50 PM",
       "region": "us",
-      "affects": "Canada shares North American defence with the U.S. through NORAD and NATO.",
-      "ts": 1798480664000
+      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
+      "ts": 1798483832000
     },
     {
       "title": "Hedge Funds Privately Meet Trump Officials While Betting on Deals",
@@ -480,9 +480,8 @@
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -559,6 +558,66 @@
       "image": "https://www.ctvnews.ca/resizer/v2/4OPBQYADHIJM44DDWXNX5X4W6I.jpg?auth=e94c86b8d1d006eda647e2ea10103debac58fe4b08d1815c2bc0f51f30362510&smart=true&width=1400&height=933"
     },
     {
+      "time": "2:01 PM",
+      "title": "Investing.com — Oracle, Tesla among market cap stock movers on Monday",
+      "url": "https://www.investing.com/news/stock-market-news/oracle-tesla-among-market-cap-stock-movers-on-monday-93CH-5104998",
+      "ts": 1798484486000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXNPEB6G10B_M.jpg"
+    },
+    {
+      "time": "2:00 PM",
+      "title": "Investing.com — S&P/Case-Shiller home prices and Treasury auction among key data due Tuesday",
+      "url": "https://www.investing.com/news/stock-market-news/spcaseshiller-home-prices-and-treasury-auction-among-key-data-due-tuesday-93CH-5104997",
+      "ts": 1798484447000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
+    },
+    {
+      "time": "2:00 PM",
+      "title": "Investing.com — Anavex Life Sciences and more set to report earnings Tuesday",
+      "url": "https://www.investing.com/news/stock-market-news/anavex-life-sciences-and-more-set-to-report-earnings-tuesday-93CH-5104996",
+      "ts": 1798484438000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg"
+    },
+    {
+      "time": "2:00 PM",
+      "title": "Investing.com — US strikes, Cuban airspace bans raise fears of regional flight delays",
+      "url": "https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482",
+      "ts": 1798484432000,
+      "region": "us",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBR0V0_L.jpg"
+    },
+    {
+      "time": "2:00 PM",
+      "title": "WSJ Markets — Dollar Strengthens After U.S. Attack on Cuba",
+      "url": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
+      "ts": 1798484400000,
+      "region": "us",
+      "snippet": "The dollar rose against other developed-market currencies due to safe-haven demand after President Trump said the U.S. attacked a Cuban naval shipyard in Havana.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "2:00 PM",
+      "title": "MarketWatch — My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "ts": 1798484400000,
+      "region": "us",
+      "snippet": "“He has given them until March 2027 to move out.”",
+      "image": "https://images.mktw.net/im-64126630"
+    },
+    {
+      "time": "1:58 PM",
+      "title": "CP24 — California Sikh temple shooting leaves 6 hospitalized, one arrested",
+      "url": "https://www.cp24.com/news/world/2026/12/28/california-sikh-temple-shooting-leaves-6-hospitalized-one-arrested/",
+      "ts": 1798484332000,
+      "region": "us",
+      "snippet": "A weekend shooting wounded at least six people at a Sikh temple in Northern California, authorities said.",
+      "image": "https://www.cp24.com/resizer/v2/QVZODZP54JQPJIS3FG7Z2C7DT4.jpg?auth=c6c40304c5eb04dd97e8be99d3f09ca0e4f9fcb71ee4b9f9c0264785d40f3497&smart=true&width=1400&height=787"
+    },
+    {
       "time": "1:58 PM",
       "title": "Bloomberg — Bokeh's Forrest Sees 'Rocky' Year Ahead for Stocks",
       "url": "https://www.bloomberg.com/news/videos/2026-12-28/bokeh-s-forrest-sees-rocky-year-ahead-for-stocks-video",
@@ -578,73 +637,12 @@
       "image": "https://www.cp24.com/resizer/v2/4HA6QPX4HZPBVJJL264BJURB6Y.jpg?auth=19e46d82cad735ad86c6ce1308badc500cbe174a513787fff79843b4ef5f2a09&smart=true&width=1400&height=933"
     },
     {
-      "time": "1:39 PM",
-      "title": "Investing.com — Cuba strike market jitters likely to fade unless conflict widens, deVere CEO says",
-      "url": "https://www.investing.com/news/stock-market-news/cuba-strike-market-jitters-likely-to-fade-unless-conflict-widens-devere-ceo-says-5104971",
-      "ts": 1798483149000,
+      "time": "1:43 PM",
+      "title": "Investing.com — NXPI vs QCOM: value and growth compared",
+      "url": "https://www.investing.com/news/stock-market-news/nxpi-vs-qcom-value-and-growth-compared-93CH-5104975",
+      "ts": 1798483401000,
       "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXMPEM381B2_1200_L.jpg"
-    },
-    {
-      "time": "1:36 PM",
-      "title": "Investing.com — Coinbase says hackers exploited bug to steal corporate cash",
-      "url": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224",
-      "ts": 1798482986000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP0DM_L.jpg"
-    },
-    {
-      "time": "1:35 PM",
-      "title": "CNBC — The housing market is still struggling, but prices keep rising. Here's why",
-      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-      "ts": 1798482911000,
-      "region": "us",
-      "snippet": "Home sales are falling, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560266-1795803602408-gettyimages-2305797078-261121_tohomes_111.jpeg?v=1795803714&w=1920&h=1080"
-    },
-    {
-      "time": "1:34 PM",
-      "title": "Bloomberg — Odd Lots: Why We’re Still Learning From Perry Mehrling",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-28/odd-lots-why-we-re-still-learning-from-perry-mehrling-video",
-      "ts": 1798482841000,
-      "region": "us",
-      "snippet": "Economist, historian and professor Perry Mehrling was a friend of Odd Lots. As both a teacher to many and a longtime guest of the show, he changed the way we and others think about money and its central role in our…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "1:31 PM",
-      "title": "BBC — Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "ts": 1798482692000,
-      "region": "us",
-      "snippet": "Schumer, who will soon be Senate Majority Leader, said that lawmakers were not given a briefing on the plans for - and reasons behind - the attack.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e4b8/live/3046fca0-02c8-11f2-abcf-c1c05d62fe1b.jpg"
-    },
-    {
-      "time": "1:30 PM",
-      "title": "Investing.com — US strikes, Cuban airspace bans raise fears of regional flight delays",
-      "url": "https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482",
-      "ts": 1798482642000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBR0V0_L.jpg"
-    },
-    {
-      "time": "1:27 PM",
-      "title": "CP24 — California Sikh temple shooting leaves 6 hospitalized, one arrested",
-      "url": "https://www.cp24.com/news/world/2026/12/28/california-sikh-temple-shooting-leaves-6-hospitalized-one-arrested/",
-      "ts": 1798482456000,
-      "region": "us",
-      "snippet": "A shooting at a Sikh temple in northern California left six people hospitalized on Sunday, authorities said.",
-      "image": "https://www.cp24.com/resizer/v2/QVZODZP54JQPJIS3FG7Z2C7DT4.jpg?auth=c6c40304c5eb04dd97e8be99d3f09ca0e4f9fcb71ee4b9f9c0264785d40f3497&smart=true&width=1400&height=787"
-    },
-    {
-      "time": "1:24 PM",
-      "title": "Investing.com — US FDA ends all COVID-19 medical device emergency use authorizations",
-      "url": "https://www.investing.com/news/stock-market-news/us-fda-ends-all-covid19-medical-device-emergency-use-authorizations-5104954",
-      "ts": 1798482285000,
-      "region": "us",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBR1DT_L.jpg"
+      "image": "https://content-media.investing.com/news/LYNXMPEABF03X_M.jpg"
     }
   ]
 }
