@@ -4,6 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Daily Signal</title>
+<meta name="description" content="A free daily briefing on markets, crypto and the news in plain language, made for Canadians who don’t work in finance. Built by Jayden Grignon.">
+<meta name="author" content="Jayden Grignon">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Daily Signal: financial news made easier">
+<meta property="og:description" content="Markets, crypto, Canadian news and a portfolio visualizer in plain language. Built by Jayden Grignon.">
+<meta property="og:url" content="https://grignonjayden.github.io/The-Daily-Signal/">
+<meta property="og:image" content="https://grignonjayden.github.io/The-Daily-Signal/share.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231C2E52'/%3E%3Cpath d='M8 23v-6M14 23V12M20 23v-8' stroke='%23fff' stroke-width='3.4' stroke-linecap='round'/%3E%3Cpath d='M26 23V8' stroke='%23D9722C' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>/* No card boxes by default; add ?boxes=1 to the link to see the old boxed look */try{if(new URLSearchParams(location.search).get('boxes')!=='1')document.documentElement.classList.add('no-boxes');}catch(e){document.documentElement.classList.add('no-boxes');}</script>
@@ -966,13 +976,13 @@
   .disclaimer p, .disclaimer #pageNotes .item-summary { font-size: 12px; line-height: 1.65; color: var(--ink-faint); margin: 8px 0 0; font-weight: 500; }
   .disclaimer #pageNotes .pf-foot { display: block; margin: 0; }
 
-  /* ---------- Loading screen (5s, then words split apart) ---------- */
-  .splash { position: fixed; inset: 0; z-index: 2000; background: var(--bg); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; animation: splashOut 0.6s ease 4.4s forwards; }
+  /* ---------- Loading screen (Dec 28: about 2s, once per visit, tap to skip; words split apart) ---------- */
+  .splash { position: fixed; inset: 0; z-index: 2000; background: var(--bg); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; animation: splashOut 0.4s ease 1.6s forwards; }
   .splash-word { font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(42px, 9vw, 88px); letter-spacing: -0.03em; line-height: 1; display: flex; gap: 0.25em; }
-  .splash-word span { display: inline-block; opacity: 0; animation: splashIn 0.8s cubic-bezier(.2,.8,.2,1) forwards; }
-  .splash-word .w1 { color: var(--mint); animation: splashIn 0.8s cubic-bezier(.2,.8,.2,1) 0.2s forwards, splitL 0.9s cubic-bezier(.7,0,.3,1) 3.6s forwards; }
-  .splash-word .w2 { color: var(--pink); animation: splashIn 0.8s cubic-bezier(.2,.8,.2,1) 0.45s forwards, splitR 0.9s cubic-bezier(.7,0,.3,1) 3.6s forwards; }
-  .splash-sub { font-family: 'Inter', sans-serif; font-size: clamp(15px, 2.4vw, 20px); font-weight: 600; color: var(--ink-soft); margin: 18px 0 0; opacity: 0; animation: splashIn 0.8s ease 1s forwards, splashFade 0.5s ease 3.5s forwards; }
+  .splash-word span { display: inline-block; opacity: 0; animation: splashIn 0.45s cubic-bezier(.2,.8,.2,1) forwards; }
+  .splash-word .w1 { color: var(--mint); animation: splashIn 0.45s cubic-bezier(.2,.8,.2,1) 0.05s forwards, splitL 0.6s cubic-bezier(.7,0,.3,1) 1.35s forwards; }
+  .splash-word .w2 { color: var(--pink); animation: splashIn 0.45s cubic-bezier(.2,.8,.2,1) 0.2s forwards, splitR 0.6s cubic-bezier(.7,0,.3,1) 1.35s forwards; }
+  .splash-sub { font-family: 'Inter', sans-serif; font-size: clamp(15px, 2.4vw, 20px); font-weight: 600; color: var(--ink-soft); margin: 18px 0 0; opacity: 0; animation: splashIn 0.45s ease 0.35s forwards, splashFade 0.3s ease 1.3s forwards; }
   @keyframes splashIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
   @keyframes splitL { from { opacity: 1; transform: translateX(0); } to { opacity: 0; transform: translateX(-60vw); } }
   @keyframes splitR { from { opacity: 1; transform: translateX(0); } to { opacity: 0; transform: translateX(60vw); } }
@@ -982,6 +992,20 @@
   @media (prefers-reduced-motion: reduce) {
     .splash-word span, .splash-sub { animation: splashFade 0.01s reverse forwards !important; opacity: 1; }
   }
+  /* Dec 28: builder credit, one-line takeaway, live line in Pulse rows, Controversial in Canada, sample portfolio */
+  .by-link { all: unset; cursor: pointer; font-weight: 700; color: var(--ink); text-decoration: underline; text-decoration-color: var(--pink); text-underline-offset: 3px; }
+  .by-link:focus-visible { outline: 2px solid var(--mint); outline-offset: 2px; border-radius: 4px; }
+  .takeaway { grid-column: 1 / -1; margin: 0; padding: 2px 4px 4px; font-size: 17px; line-height: 1.5; font-weight: 500; color: var(--ink); max-width: 920px; }
+  .takeaway b { font-weight: 800; }
+  .takeaway small { display: block; font-size: 13px; color: var(--ink-soft); margin-top: 2px; }
+  .status-line { grid-column: 1 / -1; margin: 0; padding: 0 4px; font-size: 12.5px; line-height: 1.5; font-weight: 600; color: var(--ink-soft); }
+  .pulse-now { font-size: 13.5px; line-height: 1.5; font-weight: 600; color: var(--ink); }
+  .debate-topic { font-size: 12px; font-weight: 700; color: var(--pink-deep); }
+  .news-also { font-size: 12.5px; color: var(--ink-soft); margin: -4px 4px 10px; line-height: 1.6; }
+  .news-also a { color: var(--ink); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+  .pf-demo-bar { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 10px 4px; font-size: 13.5px; line-height: 1.5; font-weight: 600; color: var(--pink-deep); }
+  .pf-demo-try { margin-top: 14px; }
+  .ca-asof.ca-asof, .live-updated, .cite.cite, .mood-scale, .news-time, .news-source, .ticker-time, .ticker-caption { font-size: 12px !important; }
   /* Scroll arrows on sideways-scrolling rows */
   .scroll-wrap { position: relative; }
   .scroll-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--mint); box-shadow: var(--shadow-md); display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 800; line-height: 1; cursor: pointer; padding: 0; opacity: 0.96; transition: opacity .2s var(--ease); -webkit-tap-highlight-color: transparent; }
@@ -1333,13 +1357,18 @@
   <div class="splash-word"><span class="w1">Daily</span><span class="w2">Signal</span></div>
   <p class="splash-sub">Financial news made easier</p>
 </div>
-<script>setTimeout(function () { var s = document.getElementById('splash'); if (s) s.remove(); document.body.classList.remove('splash-on'); }, 5000);</script>
+<script>(function () { // plays once per visit; tap or press any key to skip
+  var s = document.getElementById('splash'), done = function () { if (s) s.remove(); s = null; document.body.classList.remove('splash-on'); };
+  var seen = false; try { seen = sessionStorage.getItem('tds-intro') === '1'; sessionStorage.setItem('tds-intro', '1'); } catch (e) { /* storage blocked */ }
+  if (seen || matchMedia('(prefers-reduced-motion: reduce)').matches) return done();
+  s.addEventListener('click', done); document.addEventListener('keydown', done, { once: true }); setTimeout(done, 2000);
+})();</script>
 <div class="wrap">
 
   <div class="hero">
     <div class="hero-row">
       <div>
-        <p class="greeting"><span class="live-dot"></span>Market Dispatch · Personal Edition<svg class="ca-flag" viewBox="0 0 9600 4800" role="img" aria-label="Canadian flag"><rect width="9600" height="4800" fill="#fff"/><rect width="2400" height="4800" fill="#D52B1E"/><rect x="7200" width="2400" height="4800" fill="#D52B1E"/><path fill="#D52B1E" d="m4890 4430-45-863a95 95 0 0 1 111-98l859 151-116-320a65 65 0 0 1 20-73l941-762-212-99a65 65 0 0 1-34-79l186-572-542 115a65 65 0 0 1-73-38l-105-247-423 454a65 65 0 0 1-111-57l204-1052-327 189a65 65 0 0 1-91-27l-332-652-332 652a65 65 0 0 1-91 27l-327-189 204 1052a65 65 0 0 1-111 57l-423-454-105 247a65 65 0 0 1-73 38l-542-115 186 572a65 65 0 0 1-34 79l-212 99 941 762a65 65 0 0 1 20 73l-116 320 859-151a95 95 0 0 1 111 98l-45 863z"/></svg></p>
+        <p class="greeting"><span class="live-dot"></span><span>Market Dispatch · by <button class="by-link" id="byLink" type="button">Jayden Grignon</button></span><svg class="ca-flag" viewBox="0 0 9600 4800" role="img" aria-label="Canadian flag"><rect width="9600" height="4800" fill="#fff"/><rect width="2400" height="4800" fill="#D52B1E"/><rect x="7200" width="2400" height="4800" fill="#D52B1E"/><path fill="#D52B1E" d="m4890 4430-45-863a95 95 0 0 1 111-98l859 151-116-320a65 65 0 0 1 20-73l941-762-212-99a65 65 0 0 1-34-79l186-572-542 115a65 65 0 0 1-73-38l-105-247-423 454a65 65 0 0 1-111-57l204-1052-327 189a65 65 0 0 1-91-27l-332-652-332 652a65 65 0 0 1-91 27l-327-189 204 1052a65 65 0 0 1-111 57l-423-454-105 247a65 65 0 0 1-73 38l-542-115 186 572a65 65 0 0 1-34 79l-212 99 941 762a65 65 0 0 1 20 73l-116 320 859-151a95 95 0 0 1 111 98l-45 863z"/></svg></p>
         <h1 class="title">The Daily Signal</h1>
         <p class="dateline" id="dateline">Loading today's briefing…</p>
       </div>
@@ -1718,6 +1747,81 @@ function buildLiveMoves(title, iconKey, rows) {
 const MOODS = [null,
   { label: 'Big drop', cls: 'down' }, { label: 'Slight dip', cls: 'down' }, { label: 'Calm', cls: 'flat' },
   { label: 'Slight gain', cls: 'up' }, { label: 'Strong day', cls: 'up' }];
+function pulseHit(p) { // the live price behind a Pulse row (prices.json / CoinGecko)
+  const first = (p.index || '').toLowerCase().split(' ')[0];
+  return PRICES && first ? [].concat(PRICES.markets || [], PRICES.crypto || []).find(x => (x.name || '').toLowerCase().split(' ')[0] === first) : null;
+}
+// Dec 28: the first line of every Pulse row is written from the same live number as its bar and label, so they can't disagree.
+function pulseNow(p) {
+  const name = (p.index || '').toLowerCase(), g = PRICES && PRICES.crypto_global;
+  if (name.includes('dominance')) return g ? 'Bitcoin makes up ' + g.btc_dominance.toFixed(1) + '% of the whole crypto market.' : '';
+  const crypto = name.includes('market cap') || (PRICES && (PRICES.crypto || []).includes(pulseHit(p)));
+  const h = name.includes('market cap') ? (g ? { price: g.market_cap_usd, prefix: '$', change_pct: g.market_cap_change_pct } : null) : pulseHit(p);
+  if (!h || typeof h.change_pct !== 'number') return '';
+  const n = h.change_pct, dir = Math.abs(n) < 0.05 ? 'Flat' : (n > 0 ? 'Up ' : 'Down ') + Math.abs(n).toFixed(2) + '%';
+  return dir + ' at ' + (h.prefix || '') + fmtNum(h.price) + (h.suffix || '') + (crypto ? ', over the past 24 hours.' : marketsOpenNow() ? ' so far today.' : ' in the latest session.');
+}
+// Plain, undated background for a Pulse row's pop-up, used when there's no current write-up.
+const PULSE_ABOUT = {
+  's&p': 'The S&P 500 tracks about 500 of the biggest U.S. companies, so it’s a good single snapshot of the U.S. market. Many Canadian RRSPs and TFSAs hold it through funds.',
+  nasdaq: 'The Nasdaq is packed with technology companies, so it tends to swing more than other indexes when big tech stocks move.',
+  dow: 'The Dow follows 30 large, well-known U.S. companies. It holds fewer tech stocks than the Nasdaq, so it often moves less.',
+  's&p/tsx': 'Canada’s main index leans on banks, energy and mining rather than tech, so it doesn’t always move with Wall Street.',
+  bitcoin: 'Bitcoin is the largest cryptocurrency, and most other coins tend to move in the same direction as it does.',
+  ethereum: 'Ethereum is the second-largest cryptocurrency, and many crypto apps and tokens run on its network.',
+  total: 'This is the combined value of all cryptocurrencies, so it shows how the whole market is doing rather than one coin.',
+};
+function pulseAbout(p) { return PULSE_ABOUT[(p.index || '').toLowerCase().split(' ')[0]] || ''; }
+function marketsOpenNow() {
+  const et = KT_ET(), tag = US_MARKET_DAYS[et.date];
+  if (et.dow === 'Sat' || et.dow === 'Sun' || tag === 'closed') return false;
+  return et.min >= 570 && et.min < (tag === 'early' ? 780 : 960);
+}
+// Builds one Market / Crypto Pulse row. The written note shows only while the write-up is current.
+function pulseRow(p, fresh) {
+  const mood = moodFor(p, inferDirection(p.note)), now = pulseNow(p), note = fresh || !now && !PRICES ? (p.note || '') : '';
+  const chip = el('div', { className: 'pulse-chip pro-row' });
+  const top = el('div', { className: 'pulse-chip-top' });
+  top.appendChild(el('div', { className: 'idx', text: p.index || '' }));
+  top.appendChild(el('div', { className: 'delta-pill ' + mood.cls, text: mood.label }));
+  chip.appendChild(top);
+  chip.appendChild(moodMeter(mood)); // level bars back (Nov 30, Jayden)
+  if (now) chip.appendChild(el('div', { className: 'pulse-now', text: now }));
+  if (note) { const n = noteWithCite((now && fresh && fresh.time ? 'At ' + fresh.time + ': ' : '') + note); chip.appendChild(n); }
+  makePoppable(chip, p.index || '', mood.label, [now, note].filter(Boolean).join(' '), fresh ? p.detail : pulseAbout(p));
+  return chip;
+}
+// One plain sentence on how the day is going, from live prices only (Dec 28).
+function takeaway(kind) {
+  if (!PRICES) return null;
+  const find = s => (PRICES.markets || []).find(x => x.symbol === s);
+  const g = PRICES.crypto_global, btc = (PRICES.crypto || []).find(x => /^bitcoin/i.test(x.name || ''));
+  const pair = kind === 'crypto' ? [btc && ['Bitcoin', btc.change_pct], g && ['the whole crypto market', g.market_cap_change_pct]] : [find('^GSPTSE') && ['The TSX', find('^GSPTSE').change_pct], find('^GSPC') && ['the S&P 500', find('^GSPC').change_pct]];
+  if (pair.some(x => !x || typeof x[1] !== 'number')) return null;
+  const [a, b] = pair.map(x => x[1]), big = Math.max(Math.abs(a), Math.abs(b)), same = a * b > 0;
+  const crypto = kind === 'crypto', open = crypto || marketsOpenNow();
+  const mood = big < 0.5 ? 'A calm day' : !same ? 'A mixed day' : a > 0 ? (big >= 1.5 ? 'A strong day' : 'A good day') : (big >= 1.5 ? 'A rough day' : 'A slightly down day');
+  const say = v => Math.abs(v) < 0.05 ? 'flat' : (v > 0 ? 'up ' : 'down ') + Math.abs(v).toFixed(1) + '%';
+  const w = el('p', { className: 'takeaway' });
+  w.appendChild(el('b', { text: mood + (crypto ? ' for crypto' : ' for stocks') + (crypto ? '. ' : open ? ' so far. ' : ' in the latest session. ') }));
+  w.appendChild(document.createTextNode(pair[0][0] + ' is ' + say(a) + ' and ' + pair[1][0] + ' is ' + say(b) + (crypto ? ' over the past 24 hours.' : '.')));
+  w.appendChild(el('small', { text: big < 0.5 ? 'Moves this small are normal day-to-day noise.' : big < 1.5 ? 'Moves like this are common and don’t say much on their own.' : crypto ? 'Swings this size happen often in crypto.' : 'That’s a bigger move than most days. One day still doesn’t make a trend.' }));
+  return w;
+}
+// "Prices updated … · written analysis from …" at the top of Markets and Crypto. Says plainly when the write-up is too old to show.
+function statusLine(data, kind) {
+  const a = writeupAge(data && data.generated_at), old = !a || a.hours >= WRITEUP_MAX_H;
+  const ts = PRICES && (kind === 'crypto' ? PRICES.crypto_ts || PRICES.updated_ts : PRICES.updated_ts);
+  const m = ts ? Math.round((Date.now() - ts) / 60000) : null;
+  const ago = m == null ? 'loading' : m < 2 ? 'updated just now' : m < 60 ? 'updated ' + m + ' min ago' : 'last updated ' + new Date(ts).toLocaleString('en-US', { timeZone: 'America/Toronto', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' ET';
+  return el('p', { className: 'status-line', text: 'Prices ' + ago + ' · ' + (old ? 'Showing live numbers only. The written analysis returns with its next update' + (a ? ' (last one: ' + a.day + ').' : '.') : 'Written analysis from ' + a.label + ' ET') });
+}
+const WRITEUP_MAX_H = 20; // older than this, the notes, sectors and themes are hidden instead of sitting beside today's prices
+function currentWriteup(data) { // returns { data, fresh }: fresh is null when the write-up is out of date
+  const a = writeupAge(data && data.generated_at);
+  if (a && a.hours < WRITEUP_MAX_H) return { data, fresh: { time: a.time } };
+  return { data: { ...data, themes: [], sectors: [], categories: [], movers: [], sources: [] }, fresh: null };
+}
 function pulsePct(p, dir) {
   const name = (p.index || '').toLowerCase();
   if (PRICES) {
@@ -2029,21 +2133,12 @@ function writeupAge(gen) {
   const m = String(gen || '').match(/^([A-Z][a-z]{2} \d{1,2}, \d{4}),? (\d{1,2}:\d{2} [AP]M)?/);
   if (!m) return null;
   const t = Date.parse(m[1] + ' ' + (m[2] || '12:00 PM') + ' EST');
-  return isNaN(t) ? null : { t, day: m[1], hours: (Date.now() - t) / 3600000 };
+  return isNaN(t) ? null : { t, day: m[1], time: m[2] || '', label: m[1].replace(/, \d{4}/, '') + (m[2] ? ', ' + m[2] : ''), hours: (Date.now() - t) / 3600000 };
 }
-function staleBanner(data, what) {
-  const a = writeupAge(data && data.generated_at);
-  if (!a || a.hours < 20) return;
-  const b = el('div', { className: 'error-box note-box stale-box' });
-  b.appendChild(el('b', { text: 'Out of date: ' }));
-  b.appendChild(document.createTextNode('the ' + what + ' write-up below was last updated ' + a.day + '. Live prices are current, but the notes and themes may not reflect what\u2019s happened since.'));
-  mainPanel.prepend(b);
-}
-
 function renderBriefing(data, dateKey) {
-  dateline.textContent = 'Dispatch for ' + fmtDateHuman(dateKey) + ' · generated ' + (data.generated_at || '');
+  dateline.textContent = 'Dispatch for ' + fmtDateHuman(dateKey);
   mainPanel.innerHTML = '';
-  setTimeout(() => activeTab === 'markets' && !mainPanel.querySelector('.stale-box') && staleBanner(data, 'Markets'), 0);
+  const written = data, cw = currentWriteup(data), fresh = cw.fresh; data = cw.data;
 
   const hasAny = [data.market_pulse, data.themes, data.sectors, data.watch_list, data.sources].some(a => Array.isArray(a) && a.length);
   if (!hasAny) {
@@ -2059,13 +2154,13 @@ function renderBriefing(data, dateKey) {
     if (Array.isArray(PRICES.sectors) && PRICES.sectors.length) {
       const rows = PRICES.sectors.slice().sort((a, b) => (b.change_pct ?? 0) - (a.change_pct ?? 0))
         .map(s => ({ name: s.name, pct: s.change_pct, url: s.url, sub: s.symbol + ' sector ETF' }));
-      mainPanel.appendChild(buildLiveMoves('Sectors Today (live)', 'sectors', rows));
+      mainPanel.appendChild(buildLiveMoves('Sectors Today', 'sectors', rows));
     }
     if (Array.isArray(PRICES.stock_movers) && PRICES.stock_movers.length) {
       const rows = PRICES.stock_movers.map(m => ({ name: m.name + (m.symbol ? ' (' + m.symbol + ')' : ''), pct: m.pct, url: m.url, sub: '$' + fmtNum(m.price) }));
-      mainPanel.appendChild(buildLiveMoves("Today's Biggest Stock Moves (US$2B+ companies, live)", 'trophy', rows));
+      mainPanel.appendChild(buildLiveMoves("Today's Biggest Stock Moves (US$2B+ companies)", 'trophy', rows));
     }
-    if (Array.isArray(PRICES.stocks) && PRICES.stocks.length) { const bn = buildLivePrices('Big Names (live)', PRICES.stocks); bn.dataset.live = 'bignames'; mainPanel.appendChild(bn); }
+    if (Array.isArray(PRICES.stocks) && PRICES.stocks.length) { const bn = buildLivePrices('Big Names', PRICES.stocks); bn.dataset.live = 'bignames'; mainPanel.appendChild(bn); }
   }
 
   // (Day/Crypto in 3 sentences removed, Nov 28)
@@ -2097,17 +2192,7 @@ function renderBriefing(data, dateKey) {
     addInfoButton(widget, 'Market Pulse', 'A quick snapshot of how the major stock indexes and oil moved in the latest trading session: up, down or flat. The bar and label on each one show how big the move was: Big drop means it fell 1.5% or more, Calm means it barely moved (less than 0.5% either way), and Big gain means it rose 1.5% or more. The steps in between are a slight dip or slight gain.');
     const scroll = el('div', { className: 'pro-list' });
     data.market_pulse.forEach((p, i) => {
-      const dir = inferDirection(p.note);
-      const dl = deltaLabel(dir);
-      const chip = el('div', { className: 'pulse-chip pro-row' });
-      const top = el('div', { className: 'pulse-chip-top' });
-      top.appendChild(el('div', { className: 'idx', text: p.index || '' }));
-      const mood = moodFor(p, dir);
-      top.appendChild(el('div', { className: 'delta-pill ' + mood.cls, text: mood.label }));
-      chip.appendChild(top);
-      chip.appendChild(moodMeter(mood)); // level bars back (Nov 30, Jayden)
-      chip.appendChild(noteWithCite(p.note || ''));
-      makePoppable(chip, p.index || '', mood.label, p.note || '', p.detail);
+      const chip = pulseRow(p, fresh);
       scroll.appendChild(chip);
     });
     widget.appendChild(scroll);
@@ -2161,7 +2246,9 @@ function renderBriefing(data, dateKey) {
   const bnw = mainPanel.querySelector('[data-live="bignames"]');
   if (lw && bnw) lw.after(bnw); // Big Names right after Live Markets
   ringAboveThemes();
+  topLines(written, 'markets');
 }
+function topLines(written, kind) { mainPanel.prepend(statusLine(written, kind)); const t = takeaway(kind); if (t) mainPanel.prepend(t); }
 // The "confirmed today" ring sits right above Today's Themes (Markets and Crypto).
 // "In Motion" (sectors / crypto categories) sits right above the ring.
 function ringAboveThemes() { const r = mainPanel.querySelector('.ring-widget'), t = mainPanel.querySelector('[data-top="2"]'), m = mainPanel.querySelector('[data-motion="1"]'); if (r && t) t.before(r); if (m && r) r.before(m); }
@@ -2175,9 +2262,9 @@ function buildHistoryWidget() {
 }
 
 function renderCrypto(data, dateKey) {
-  dateline.textContent = 'Crypto dispatch for ' + fmtDateHuman(dateKey) + ' · generated ' + (data.generated_at || '');
+  dateline.textContent = 'Crypto dispatch for ' + fmtDateHuman(dateKey);
   mainPanel.innerHTML = '';
-  setTimeout(() => activeTab === 'crypto' && !mainPanel.querySelector('.stale-box') && staleBanner(data, 'Crypto'), 0);
+  const written = data, cw = currentWriteup(data), fresh = cw.fresh; data = cw.data;
 
   const hasAny = [data.market_pulse, data.themes, data.categories, data.watch_list, data.movers, data.sources].some(a => Array.isArray(a) && a.length);
   if (!hasAny) {
@@ -2199,7 +2286,7 @@ function renderCrypto(data, dateKey) {
     mainPanel.appendChild(buildLivePrices('Live Crypto', PRICES.crypto_live_items));
     if (Array.isArray(PRICES.crypto_movers) && PRICES.crypto_movers.length) {
       const rows = PRICES.crypto_movers.map(m => ({ name: m.name, pct: m.pct, url: m.url, sub: '$' + fmtNum(m.price) }));
-      mainPanel.appendChild(buildLiveMoves('Biggest 24h Moves (top 100, live)', 'trophy', rows));
+      mainPanel.appendChild(buildLiveMoves('Biggest 24h Moves (top 100)', 'trophy', rows));
     }
   }
 
@@ -2228,17 +2315,7 @@ function renderCrypto(data, dateKey) {
     addInfoButton(widget, 'Crypto Pulse', 'A quick snapshot of where Bitcoin, Ethereum and the overall crypto market stand right now: up, down or flat. The bar and label on each one show how big the move was over the last 24 hours: Big drop means it fell 1.5% or more, Calm means it barely moved (less than 0.5% either way), and Big gain means it rose 1.5% or more. Crypto swings more than stocks, so big moves show up more often here.');
     const scroll = el('div', { className: 'pro-list' });
     data.market_pulse.forEach((p, i) => {
-      const dir = inferDirection(p.note);
-      const dl = deltaLabel(dir);
-      const chip = el('div', { className: 'pulse-chip pro-row' });
-      const top = el('div', { className: 'pulse-chip-top' });
-      top.appendChild(el('div', { className: 'idx', text: p.index || '' }));
-      const mood = moodFor(p, dir);
-      top.appendChild(el('div', { className: 'delta-pill ' + mood.cls, text: mood.label }));
-      chip.appendChild(top);
-      chip.appendChild(moodMeter(mood)); // level bars back (Nov 30, Jayden)
-      chip.appendChild(noteWithCite(p.note || ''));
-      makePoppable(chip, p.index || '', mood.label, p.note || '', p.detail);
+      const chip = pulseRow(p, fresh);
       scroll.appendChild(chip);
     });
     widget.appendChild(scroll);
@@ -2290,6 +2367,7 @@ function renderCrypto(data, dateKey) {
 
   moveToTop();
   ringAboveThemes();
+  topLines(written, 'crypto');
 }
 
 const SOURCE_BADGES = { 'Federal Reserve': 'FED', 'Bank of Canada': 'BoC', 'Finance Canada': 'FIN CA', 'Statistics Canada': 'StatCan', 'U.S. SEC': 'SEC', 'WSJ Markets': 'WSJ', 'CNBC': 'CNBC', 'MarketWatch': 'MW', 'Globe and Mail': 'G&M' };
@@ -2308,12 +2386,12 @@ function newsThumb(a, official) {
 }
 
 // News tab age limits: headlines 4 days; slower sections stay longer.
-const NEWS_DAYS = { headlines: 4, official: 7, sector: 7, policy: 14 };
+const NEWS_DAYS = { headlines: 1.6, ticker: 0.6, finance: 2.6, debates: 3.1, official: 5, sector: 4, policy: 8 }; // tightened Dec 28 (same limits as scripts/fetch-news.mjs)
 function freshOnly(list, when, days) { return (list || []).filter(a => { const t = when(a); return !t || Date.now() - t < (days || NEWS_DAYS.headlines) * 864e5; }); }
 function renderNews(data, dateKey) {
-  data = { ...data, articles: freshOnly(data.articles, a => a.ts), articles_ca: data.articles_ca && freshOnly(data.articles_ca, a => a.ts), articles_us: data.articles_us && freshOnly(data.articles_us, a => a.ts), official: freshOnly(data.official, a => a.ts, NEWS_DAYS.official), ticker: freshOnly(data.ticker, a => a.ts) };
+  data = { ...data, articles: freshOnly(data.articles, a => a.ts), articles_ca: data.articles_ca && freshOnly(data.articles_ca, a => a.ts), articles_us: data.articles_us && freshOnly(data.articles_us, a => a.ts), official: freshOnly(data.official, a => a.ts, NEWS_DAYS.official), ticker: freshOnly(data.ticker, a => a.ts, NEWS_DAYS.ticker), finance: freshOnly(data.finance, a => a.ts, NEWS_DAYS.finance), debates: freshOnly(data.debates, a => a.ts, NEWS_DAYS.debates) };
   if (data.date_key) dateKey = data.date_key;
-  dateline.textContent = 'News dispatch for ' + fmtDateHuman(dateKey) + ' · generated ' + (data.generated_at || '');
+  dateline.textContent = 'News dispatch for ' + fmtDateHuman(dateKey) + ' · updated ' + (data.generated_at || '');
   mainPanel.innerHTML = '';
 
   if (!Array.isArray(data.articles) || !data.articles.length) {
@@ -2322,6 +2400,10 @@ function renderNews(data, dateKey) {
     mainPanel.appendChild(w);
     return;
   }
+
+  // Dec 28 (Jayden): strictly financial news, then the Canadian stories people are arguing about
+  if (data.finance && data.finance.length) mainPanel.appendChild(newsSection('Financial news', 'coin', 'Only money stories: markets, companies, jobs, rates and prices. Newest first.', data.finance, 5, data));
+  if (data.debates && data.debates.length) mainPanel.appendChild(newsSection('Controversial in Canada', 'maple', 'Canadian stories people disagree about. TDS doesn’t take a side: each one shows what the debate is about, and how other outlets covered it when more than one did.', data.debates, 4, data));
 
   const REG = NEWS_UI.region;
   const headList = REG === 'ca' && Array.isArray(data.articles_ca) && data.articles_ca.length ? data.articles_ca : REG === 'us' && Array.isArray(data.articles_us) && data.articles_us.length ? data.articles_us : data.articles;
@@ -2444,7 +2526,42 @@ function renderNews(data, dateKey) {
   if (storyList(data).length) mainPanel.prepend(storyEntryWidget()); // Story mode button at the top of News
   collapseNewsWidgets();
 }
-// Every News card except Story mode starts collapsed to its title bar; open/closed is remembered across auto-refreshes.
+// A short list of stories with "Show more" (Financial news, Controversial in Canada).
+function newsSection(title, icon, sub, items, show, data) {
+  const w = widgetShell('w-span-12', icon, 'var(--pink-soft)', 'var(--pink-deep)', title, items.length);
+  if (NEWS_UI.open[title] === undefined) NEWS_UI.open[title] = true; // these two start open
+  w.appendChild(el('p', { className: 'item-summary gov-sub', text: sub }));
+  const list = el('div', { className: 'news-list' }), key = title + ':all', groups = [];
+  items.forEach(a => {
+    const g = el('div'), card = el('a', { className: 'news-card has-thumb', href: a.url || '#' });
+    card.appendChild(newsThumb(a, false));
+    const body = el('div', { className: 'news-card-body' }), top = el('div', { className: 'news-card-top' });
+    top.appendChild(el('span', { className: 'news-source', text: a.source || '' }));
+    if (a.topic) top.appendChild(el('span', { className: 'debate-topic', text: a.topic }));
+    else if (a.region) top.appendChild(el('span', { className: 'news-region' + (a.region === 'ca' ? ' ca' : ''), text: regionLabel(a) }));
+    top.appendChild(el('span', { className: 'news-time', text: storyAgo(a) }));
+    body.appendChild(top);
+    body.appendChild(el('p', { className: 'news-title', text: a.title || '' }));
+    if (a.question) { const q = el('p', { className: 'news-why' }); q.appendChild(el('b', { text: 'The debate: ' })); q.appendChild(document.createTextNode(a.question)); body.appendChild(q); }
+    else if (a.snippet) body.appendChild(el('p', { className: 'news-snippet', text: a.snippet }));
+    card.appendChild(body); g.appendChild(card);
+    if (a.also && a.also.length) {
+      const p = el('p', { className: 'news-also', text: 'Also covered by ' });
+      a.also.forEach((o, i) => { if (i) p.appendChild(document.createTextNode(', ')); p.appendChild(el('a', { href: o.url, text: o.source })); });
+      g.appendChild(p);
+    }
+    list.appendChild(g); groups.push(g);
+  });
+  w.appendChild(list);
+  if (items.length > show) {
+    const more = el('button', { className: 'info-btn gov-more' }); more.type = 'button';
+    const set = () => { groups.forEach((g, i) => { g.hidden = i >= show && !NEWS_UI[key]; }); more.textContent = NEWS_UI[key] ? 'Show fewer' : 'Show ' + (items.length - show) + ' more'; };
+    more.onclick = () => { NEWS_UI[key] = !NEWS_UI[key]; set(); }; set(); w.appendChild(more);
+  }
+  w.appendChild(el('p', { className: 'live-updated', text: freshness(data.updated_ts, 'Updated ' + (data.generated_at || '')) + ' · checks for new stories every few minutes' }));
+  return w;
+}
+// Every other News card except Story mode starts collapsed to its title bar; open/closed is remembered across auto-refreshes.
 function collapseNewsWidgets() {
   mainPanel.querySelectorAll(':scope > .widget').forEach(w => {
     if (w.classList.contains('story-entry') || w.dataset.coll) return;
@@ -2488,7 +2605,7 @@ function storyList(d) {
   const push = (a, kind) => { const k = (a.url || a.title || '').split('?')[0]; if (!a.title || seen.has(k)) return; seen.add(k); out.push({ ...a, kind }); };
   freshOnly(d.articles || [], a => a.ts).forEach(a => push(a, 'news'));
   freshOnly(d.official || [], a => a.ts, NEWS_DAYS.official).forEach(a => push(a, 'official'));
-  freshOnly(d.ticker || [], a => a.ts).forEach(t => { const m = /^(.+?) — (.+)$/.exec(t.title || ''); push({ ...t, source: m ? m[1] : (t.source || ''), title: m ? m[2] : t.title }, 'ticker'); });
+  freshOnly(d.ticker || [], a => a.ts, NEWS_DAYS.ticker).forEach(t => { const m = /^(.+?) — (.+)$/.exec(t.title || ''); push({ ...t, source: m ? m[1] : (t.source || ''), title: m ? m[2] : t.title }, 'ticker'); });
   return out;
 }
 const storyDec = s => { const t = document.createElement('textarea'); t.innerHTML = String(s || ''); return t.value; }; // &apos; → ’ etc.
@@ -2497,7 +2614,7 @@ const storyWords = s => new Set((s.toLowerCase().match(/[a-z0-9']{4,}/g) || []).
 function storyExplain(a) {
   const title = storyDec(a.title), snip = storyDec(a.snippet);
   const text = title + ' ' + snip;
-  const th = PF_THEMES.find(t => t.re.test(text));
+  const th = PF_THEMES.find(t => t.re.test(title)) || (a.fin ? PF_THEMES.find(t => t.re.test(text)) : null); // the summary alone only counts for money stories
   let what = snip.replace(/\s+/g, ' ').trim();
   // Skip teaser-style summaries that share no key word with the headline (they don't explain the story).
   if (what) { const tw = storyWords(title); if (![...storyWords(what)].some(w => tw.has(w))) what = ''; }
@@ -2511,8 +2628,8 @@ function storyExplain(a) {
   const why = th ? STORY_WHY[th.key]
     : co ? co.name + ' (' + co.sym + ') is one of the most widely held stocks, so news like this can move its shares and the funds that own them.'
     : a.kind === 'official' ? 'This comes straight from a government agency or regulator, the original source other news reports quote.'
-    : 'Stories like this shape how investors feel about the market. Tap “Read the full story” for the details.';
-  return { what, why, tag: th ? STORY_TAG[th.key] : co ? co.sym : a.kind === 'official' ? 'Official' : 'Markets' };
+    : a.fin ? 'Stories like this shape how investors feel about the market. Tap “Read” for the details.' : '';
+  return { what, why, tag: th ? STORY_TAG[th.key] : co ? co.sym : a.kind === 'official' ? 'Official' : a.fin ? 'Markets' : a.region === 'ca' ? 'Canada' : a.region === 'us' ? 'U.S.' : 'World' };
 }
 function storyAgo(a) {
   if (a.ts) { const m = Math.round((Date.now() - a.ts) / 60e3); if (m >= 0 && m < 60) return m <= 1 ? 'just now' : m + ' min ago'; const h = Math.round(m / 60); if (h < 24) return h + 'h ago'; if (h < 24 * 7) return Math.round(h / 24) + 'd ago'; }
@@ -3523,8 +3640,24 @@ const PF_CATS = {
   deriv: { label: 'Options & futures', color: '#7B4FB8' },
 };
 const PF = { quotes: null, quotesTs: 0, coins: null, coinsTs: 0, addType: 'stock', timer: null };
-function pfLoad() { try { const d = JSON.parse(localStorage.getItem(PF_KEY) || '{}'); return Array.isArray(d.holdings) ? d.holdings : []; } catch (e) { return []; } }
-function pfSave(h) { try { localStorage.setItem(PF_KEY, JSON.stringify({ holdings: h })); } catch (e) { /* storage blocked */ } }
+// Sample portfolio (Dec 28): made-up holdings with live prices, so visitors can see Portfolio and Analysis without adding anything. Never saved.
+const PF_SAMPLE = [
+  { id: 's1', type: 'stock', sym: 'XEQT', x: 'TSX', name: 'iShares Core Equity ETF', cur: 'CAD', qty: 120, acct: 'TFSA' },
+  { id: 's2', type: 'stock', sym: 'RY', x: 'TSX', name: 'Royal Bank of Canada', cur: 'CAD', qty: 10, acct: 'TFSA' },
+  { id: 's3', type: 'stock', sym: 'ENB', x: 'TSX', name: 'Enbridge Inc', cur: 'CAD', qty: 25, acct: 'RRSP' },
+  { id: 's4', type: 'stock', sym: 'AAPL', x: 'US', name: 'Apple Inc.', cur: 'USD', qty: 4, acct: 'RRSP' },
+  { id: 's5', type: 'stock', sym: 'ZAG', x: 'TSX', name: 'BMO Aggregate Bond Index ETF', cur: 'CAD', qty: 100, acct: 'RRSP' },
+  { id: 's6', type: 'cash', name: 'GIC', amount: 2000, rate: 2.5, acct: 'FHSA' },
+];
+function pfDemoStart() { PF.demo = PF_SAMPLE.slice(); if (activeTab === 'portfolio') { mainPanel.innerHTML = ''; renderPortfolio(); window.scrollTo(0, 0); } else switchTab('portfolio'); }
+function pfDemoEnd() { PF.demo = null; if (activeTab === 'portfolio') pfDraw(); else if (activeTab === 'analysis') renderAnalysis(); }
+function pfDemoTry() { const b = el('button', { className: 'info-btn pf-demo-try', text: 'Try a sample portfolio' }); b.type = 'button'; b.onclick = pfDemoStart; return b; }
+function pfDemoBar() {
+  const d = el('div', { className: 'pf-demo-bar' }); d.appendChild(el('span', { text: 'Sample portfolio: made-up holdings at real prices. Not a suggestion of what to buy.' }));
+  const b = el('button', { className: 'info-btn', text: 'Exit sample' }); b.type = 'button'; b.onclick = pfDemoEnd; d.appendChild(b); return d;
+}
+function pfLoad() { if (PF.demo) return PF.demo; try { const d = JSON.parse(localStorage.getItem(PF_KEY) || '{}'); return Array.isArray(d.holdings) ? d.holdings : []; } catch (e) { return []; } }
+function pfSave(h) { if (PF.demo) { PF.demo = h.length ? h : null; return; } try { localStorage.setItem(PF_KEY, JSON.stringify({ holdings: h })); } catch (e) { /* storage blocked */ } }
 const pfMoney = (v, cur) => (cur === 'USD' ? 'US$' : '$') + (Math.abs(v) >= 1000 ? Math.round(v).toLocaleString('en-CA') : v.toLocaleString('en-CA', { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
 const pfSigned = v => (v >= 0 ? '+' : '−') + pfMoney(Math.abs(v));
 const pfPct = v => (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(2) + '%';
@@ -3676,12 +3809,14 @@ function pfDraw() {
   });
   addCard.appendChild(acRow);
   addCard.appendChild(el('p', { className: 'pf-msg', text: PF.lastAdded ? '✓ Added ' + PF.lastAdded + '.' : '' })); PF.lastAdded = '';
+  if (PF.demo) mainPanel.appendChild(pfDemoBar());
   mainPanel.appendChild(addCard);
   // 1) Summary
   const sum = widgetShell('w-span-12 pf-root', 'pie', 'var(--mint-soft)', 'var(--mint-deep)', 'Your portfolio', holdings.length || undefined);
   if (!holdings.length) {
     sum.appendChild(el('p', { className: 'item-summary why-p', text: 'Add what you own, like shares of a Canadian bank, an ETF in your TFSA, some Bitcoin or a GIC, and see it all in one place: what it’s worth today in Canadian dollars, how much it moved, and how it’s split up.' }));
     sum.appendChild(el('p', { className: 'pf-private', text: 'Saved only in this browser on this device. Nothing is sent anywhere.' }));
+    sum.appendChild(pfDemoTry());
   } else {
     const day = vals.reduce((s, x) => s + x.v.day, 0), dayBase = total - day;
     const withCost = vals.filter(x => x.v.gain != null), gain = withCost.reduce((s, x) => s + x.v.gain, 0), cost = withCost.reduce((s, x) => s + x.v.cost, 0);
@@ -3833,6 +3968,7 @@ function pfLabel(h) { return h.type === 'cash' ? (h.name || 'Cash') : h.type ===
 // Activity log: everything you add, remove or change on Portfolio, Watchlist and Net worth.
 function actLoad() {
   let a = lsGet(ACT_KEY, null);
+  if (PF.demo) return Array.isArray(a) ? a : [];
   if (!Array.isArray(a)) { // first visit: start the log with what's already in the portfolio
     a = pfLoad().filter(h => /^\d{12,}$/.test(h.id || '')).map(h => ({ t: +h.id, area: 'portfolio', kind: 'add', text: 'Added ' + pfLabel(h), sub: h.acct || '' })).sort((x, y) => y.t - x.t);
     lsSet(ACT_KEY, a);
@@ -3840,6 +3976,7 @@ function actLoad() {
   return a;
 }
 function actLog(area, kind, text, sub, amount) {
+  if (PF.demo) return; // nothing from the sample is recorded
   const a = actLoad(); a.unshift({ t: Date.now(), area, kind, text, sub: sub || '', amount: amount == null ? undefined : amount });
   lsSet(ACT_KEY, a.slice(0, 500));
 }
@@ -4236,10 +4373,11 @@ async function renderAnalysis() {
     const e = widgetShell('w-span-12', 'shield', 'var(--lavender-soft)', 'var(--lavender)', 'Analysis');
     e.appendChild(el('p', { className: 'item-summary why-p', text: 'Add what you own on Portfolio, and this page shows how risky your mix is and which of today’s stories could reach your holdings, even when they don’t name them.' }));
     const go = el('button', { className: 'info-btn', text: 'Go to Portfolio' }); go.type = 'button'; go.onclick = () => switchTab('portfolio');
-    e.appendChild(go); mainPanel.appendChild(e); return;
+    e.appendChild(go); e.appendChild(document.createTextNode(' ')); const tr = pfDemoTry(); tr.onclick = () => { PF.demo = PF_SAMPLE.slice(); renderAnalysis(); }; e.appendChild(tr); mainPanel.appendChild(e); return;
   }
   const vals = holdings.map(h => ({ h, v: pfValue(h, fx) }));
   const total = vals.reduce((s, x) => s + x.v.value, 0);
+  if (PF.demo) mainPanel.appendChild(pfDemoBar());
   const risk = pfRiskWidget(vals, total); risk.id = 'pf-a-risk'; mainPanel.appendChild(risk);
   const news = pfIndirectWidget(vals, total, true); news.id = 'pf-a-news'; mainPanel.appendChild(news);
   const foot = el('div', { className: 'pf-foot' });
@@ -4518,7 +4656,7 @@ const PF_THEMES = [
       utilities: 'AI data centres use huge amounts of electricity, which can boost demand for power companies.' } },
   { key: 'loonie', re: /canadian dollar|\bloonie\b|USD\/CAD|exchange rate|currency/i,
     hits: { loonie: 'Your U.S. holdings are priced in U.S. dollars: a weaker loonie raises their value in Canadian dollars, a stronger one lowers it.' } },
-  { key: 'housing', re: /housing|mortgage|home (sales|prices)|real estate|homebuy|condo|rent/i,
+  { key: 'housing', re: /housing|mortgage|home (sales|prices)|real estate|homebuy|\bcondos?\b|\brent(s|al|als|ers?)?\b/i,
     hits: { banks: 'Mortgages are a big part of Canadian banks’ lending, so housing news can affect them.', reits: 'Real estate trusts own buildings, so property market news matters directly.' } },
   { key: 'gold', re: /\bgold\b|safe[- ]haven|precious metal|silver/i,
     hits: { gold: 'Gold miners’ profits rise and fall with the gold price, usually by more.', silver: 'Silver often moves with gold when investors seek safety.' } },
@@ -4608,7 +4746,7 @@ function pfWhyMoved(vals, total) {
   }
   if (ctx) { lines.push(ctx); if (!info.split) info.ctx = ctx; }
   // A headline that mentions one of the top movers (or the index it tracks)
-  const stories = pfStories(), themes = ((TAB_CONFIG.markets && TAB_CONFIG.markets.data && TAB_CONFIG.markets.data.themes) || []).map(t => ({ title: t.title, source: 'TDS Markets', url: '' }));
+  const stories = pfStories(), themes = (currentWriteup((TAB_CONFIG.markets && TAB_CONFIG.markets.data) || {}).data.themes || []).map(t => ({ title: t.title, source: 'TDS Markets', url: '' }));
   for (const m of top) {
     const re = pfNameRe(m.h); if (!re) continue;
     const hit = stories.find(st => re.test(st.title)) || themes.find(t => re.test(t.title));
@@ -5126,6 +5264,7 @@ function pfAddModal(type) {
   const first = box.querySelector('.pf-form input'); if (first && matchMedia('(hover: hover)').matches) first.focus();
 }
 function pfAdded(h) {
+  PF.demo = null; // adding something real leaves the sample
   pfSave(pfLoad().concat(h));
   try { actLog('portfolio', 'add', 'Added ' + pfLabel(h), pfActSub(h), pfValue(h, pfFx()).value || undefined); } catch (e) { /* log is optional */ }
   const o = document.querySelector('.pf-add-overlay'); if (o) o.remove();
@@ -5152,11 +5291,13 @@ function pfAddWidget(type) {
   const T = PF.addType;
   const w = widgetShell('w-span-12 pf-add', 'coin', 'var(--pink-soft)', 'var(--pink-deep)', 'Add an investment');
   const seg = el('div', { className: 'pf-seg pf-pills' });
-  PF_ADD_TYPES.forEach(([k, label]) => {
+  const BASIC = ['stock', 'etf', 'crypto', 'cash'], allTypes = PF.moreTypes || !BASIC.includes(T); // Dec 28: four everyday types first, the rest behind "More types"
+  PF_ADD_TYPES.filter(([k]) => allTypes || BASIC.includes(k)).forEach(([k, label]) => {
     const b = el('button', { className: 'chip' + (k === T ? ' active' : ''), text: label }); b.type = 'button';
     b.onclick = () => { const nw = pfAddWidget(k); w.replaceWith(nw); const s = nw.querySelector('.pf-search input'); if (s && matchMedia('(hover: hover)').matches) s.focus(); };
     seg.appendChild(b);
   });
+  if (!allTypes) { const m = el('button', { className: 'chip', text: 'More types…' }); m.type = 'button'; m.onclick = () => { PF.moreTypes = true; w.replaceWith(pfAddWidget(T)); }; seg.appendChild(m); }
   w.appendChild(seg);
   const form = el('div', { className: 'pf-form' });
   const field = (label, input, hint) => { const f = el('label', { className: 'pf-field' }); f.appendChild(el('span', { text: label })); f.appendChild(input); if (hint) f.appendChild(el('small', { text: hint })); form.appendChild(f); return input; };
@@ -5275,7 +5416,10 @@ function pfAddWidget(type) {
       return list.slice(0, 40).map(toOpt);
     }
     const score = q => { const s = q.s.toLowerCase(), n = (q.n || '').toLowerCase(); return s === t ? 0 : s.startsWith(t) ? 1 : n.startsWith(t) ? 2 : (' ' + n).includes(' ' + t) ? 3 : n.includes(t) ? 4 : 9; };
-    return qs.map(q => [score(q), q]).filter(([s]) => s < 9).sort((a, b) => a[0] - b[0] || (b[1].m || 0) - (a[1].m || 0) || (a[1].r ?? 999) - (b[1].r ?? 999) || (a[1].x === 'TSX' ? -1 : 1)).slice(0, 25).map(([, q]) => toOpt(q));
+    const usSyms = new Set(qs.filter(q => q.x === 'US').map(q => q.s)), dual = q => q.x === 'TSX' && usSyms.has(q.s) && q.r != null ? 1 : 0;
+    return qs.map(q => [score(q), q]).filter(([s]) => s < 9)
+      // a company listed in both countries: its Toronto shares come first (Dec 28)
+      .sort((a, b) => a[0] - b[0] || (dual(b[1]) - dual(a[1])) || (b[1].m || 0) - (a[1].m || 0) || (a[1].r ?? 999) - (b[1].r ?? 999) || (a[1].x === 'TSX' ? -1 : 1)).slice(0, 25).map(([, q]) => toOpt(q));
   };
   const showSug = keepOpen => {
     if (keepOpen !== true && document.activeElement !== search) return;
@@ -5350,6 +5494,12 @@ function renderWhy() {
   const intro = card('w-span-12', 'signal', 'var(--sky-soft)', 'var(--sky)', 'What is The Daily Signal?');
   para(intro, 'The Daily Signal is a free daily briefing on markets, crypto and the news, written for Canadians who don’t work in finance. Financial news is loud, full of jargon and easy to tune out. TDS cuts it down to what moved, why it matters and where to read more, in plain language and on one simple page.');
 
+  const build = card('w-span-12', 'lightbulb', 'var(--pink-soft)', 'var(--pink-deep)', 'Behind the build');
+  para(build, 'TDS was designed and built by Jayden Grignon, one module at a time: first the daily briefing, then live updates, then the Canadian focus, then the Portfolio Visualizer. Prices and headlines come from public data feeds that update automatically, and the written analysis is researched with Claude, an AI assistant, then published to the site. The whole project is open on GitHub.');
+  const link = el('a', { href: 'https://github.com/grignonjayden/The-Daily-Signal', text: 'See the project on GitHub ↗' });
+  link.className = 'why-link';
+  build.appendChild(link);
+
   const who = card('w-span-6', 'people', 'var(--lavender-soft)', 'var(--lavender)', 'Who it’s for');
   rows(who, [
     ['Curious beginners', 'You want to know what’s going on with the economy without learning a new vocabulary first.', 'var(--lavender)'],
@@ -5360,8 +5510,8 @@ function renderWhy() {
   const fresh = card('w-span-6', 'pulse', 'var(--mint-soft)', 'var(--mint-deep)', 'How it stays fresh');
   rows(fresh, [
     ['Prices', 'Stock and crypto prices refresh every few minutes on their own.', 'var(--mint)'],
-    ['Headlines', 'The News tab pulls new stories about every five minutes.', 'var(--mint)'],
-    ['The big picture', 'Themes and explanations are researched and rewritten before the open, at midday and after the close (7:35 AM, 12:35 PM and 4:35 PM ET).', 'var(--mint)'],
+    ['Headlines', 'The News tab checks for new stories every few minutes and drops old ones.', 'var(--mint)'],
+    ['The big picture', 'Themes and explanations are written for each trading day. If a write-up gets too old, TDS hides it and shows live numbers only.', 'var(--mint)'],
     ['Canada stats', 'Gas prices, rates and other Canadian numbers update daily from official sources.', 'var(--mint)']
   ]);
 
@@ -5369,8 +5519,10 @@ function renderWhy() {
   rows(tabs, [
     ['Markets', 'How stocks did today, which sectors led, the biggest movers and the themes behind them.', '#1E9E5A'],
     ['Crypto', 'Bitcoin, Ethereum and the rest of the top 100, with live prices and the day’s biggest swings.', '#F2930F'],
-    ['News', 'The latest business headlines, Industry Moves from Ottawa (federal decisions that shake up one industry), Canada’s Economic Policy (interest rates, budgets and taxes) and official releases, each linked to the original story.', '#2F63D6'],
-    ['Canada', 'Everyday Canadian numbers, like gas, interest rates and groceries, with their sources.', '#D52B1E']
+    ['News', 'The latest business headlines, Industry Moves from Ottawa (federal decisions that shake up one industry), Canada’s Economic Policy (interest rates, budgets and taxes) and official releases, each linked to the original story. Financial news holds only money stories, and Controversial in Canada covers what people are arguing about.', '#2F63D6'],
+    ['Canada', 'Everyday Canadian numbers, like gas, interest rates and groceries, with their sources.', '#D52B1E'],
+    ['Benefits', 'Answer a few questions to see which government benefits you may qualify for, plus the payment dates.', '#0F8B8D'],
+    ['Portfolio', 'See what you own in plain numbers: what it’s worth, why it moved, how risky it is and which news could reach it. You can try it with a sample portfolio.', '#7B4FB8']
   ]);
 
   const rules = card('w-span-6', 'shield', 'var(--sky-soft)', 'var(--sky)', 'Ground rules');
@@ -5389,11 +5541,6 @@ function renderWhy() {
     ['Bank of Canada · bankofcanada.ca', 'The Bank sets the interest rate that moves mortgages, car loans, lines of credit and savings rates, eight times a year. Its site explains each decision in plain language and has handy free tools, like an inflation calculator (what $100 from years ago is worth today) and daily exchange rates for the loonie.', '#D52B1E', 'https://www.bankofcanada.ca/']
   ]);
 
-  const build = card('w-span-6', 'lightbulb', 'var(--pink-soft)', 'var(--pink-deep)', 'Behind the build');
-  para(build, 'TDS was designed and built by Jayden Grignon, one module at a time: first the daily briefing, then live updates, then the Canadian focus. Prices and headlines come from public data feeds that update automatically, and the written analysis is researched with Claude, an AI assistant, then published to the site several times a day. The whole project is open on GitHub.');
-  const link = el('a', { href: 'https://github.com/grignonjayden/The-Daily-Signal', text: 'See the project on GitHub ↗' });
-  link.className = 'why-link';
-  build.appendChild(link);
 }
 
 // ---------- Profile (Dec 9, 2026, Jayden: desktop profile button with initials) ----------
@@ -5583,6 +5730,7 @@ async function switchTab(key, fromHistory) {
   if (key === 'insights' || key === 'mynews') key = 'analysis'; // merged into Analysis (Nov 30)
   if (!TAB_CONFIG[key] || TAB_CONFIG[key].hidden) key = 'markets';
   if (key === activeTab) return;
+  if (key !== 'analysis' && key !== 'portfolio') PF.demo = null; // the sample never reaches Net worth, Watchlist or Activity
   activeTab = key;
   if (!fromHistory) { try { history.pushState({ tab: key }, '', key === 'markets' ? location.pathname + location.search : '#' + key); } catch (e) { /* file:// or blocked */ } }
   window.scrollTo(0, 0);
@@ -5617,10 +5765,6 @@ async function generateBriefing() {
   try {
     await loadPastList(activeTab);
   } catch (e) { /* handled inside loadPastList */ }
-  if (TAB_CONFIG[activeTab].isStatic) return; // personal pages opened from a link skip the briefing note
-  const note = el('div', { className: 'error-box note-box' });
-  note.textContent = "Prices refresh every few minutes · analysis updated at 7:35 AM, 12:35 PM and 4:35 PM ET";
-  mainPanel.prepend(note);
 }
 
 
@@ -5707,6 +5851,8 @@ setInterval(function () { if (['markets', 'crypto', 'government'].includes(activ
 (async function init() {
   const start = location.hash.slice(1);
   if (TAB_CONFIG[start] && !TAB_CONFIG[start].hidden) activeTab = start;
+  if (start === 'sample') { PF.demo = PF_SAMPLE.slice(); activeTab = 'portfolio'; } // …/#sample opens the sample portfolio
+  document.getElementById('byLink').onclick = () => { if (activeTab !== 'why') switchTab('why'); };
   if (start === 'insights' || start === 'mynews') activeTab = 'analysis'; // links like …/#watchlist open that page
   window.addEventListener('popstate', () => switchTab(location.hash.slice(1) || 'markets', true));
   renderTabBar();
@@ -5827,7 +5973,7 @@ document.addEventListener('click', e => {
     <span class="dock-bubble" id="dockBubble"></span>
     <button class="dock-btn" data-dock="home" type="button"><svg viewBox="0 0 24 24"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9v10.5h4.5v-6h4v6h4.5V9"/></svg>Home</button>
     <button class="dock-btn" data-dock="watchlist" type="button"><svg viewBox="0 0 24 24"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg>Watchlist</button>
-    <button class="dock-btn" data-dock="profile" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.2-3.8 4.3-5.5 8-5.5s6.8 1.7 8 5.5"/></svg>Profile</button>
+    <button class="dock-btn" data-dock="profile" type="button"><svg viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5H12z"/><path d="M15.5 3.9a8.5 8.5 0 0 1 4.6 4.6h-4.6z"/></svg>Portfolio</button>
     <button class="dock-btn" data-dock="news" type="button"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="13" height="15" rx="2"/><path d="M16.5 8.5h3a1 1 0 0 1 1 1v8a2 2 0 0 1-2 2h-2M7 8.5h6M7 12h6M7 15.5h4"/></svg>News</button>
     <button class="dock-btn" data-dock="settings" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings</button>
   </div>
@@ -5837,6 +5983,7 @@ document.addEventListener('click', e => {
   <div class="grab"></div>
   <h3>Settings</h3>
   <div class="ds-row" style="cursor:default">Appearance <span class="ds-seg" id="dsTheme"><button type="button" data-t="light">Light</button><button type="button" data-t="dark">Dark</button></span></div>
+  <button class="ds-row" type="button" id="dsProfile">Your profile <small>›</small></button>
   <button class="ds-row" type="button" id="dsWhy">Why TDS <small>›</small></button>
   <button class="ds-row" type="button" id="dsNotes">Disclaimer &amp; notes <small>›</small></button>
   <button class="ds-done" type="button" id="dsDone">Done</button>
@@ -5890,9 +6037,11 @@ document.addEventListener('click', e => {
   btns.forEach(b => b.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(b.dataset.dock); } }));
   scrim.onclick = closeSheet; document.getElementById('dsDone').onclick = closeSheet;
   document.querySelectorAll('#dsTheme button').forEach(b => b.onclick = () => { setTheme(b.dataset.t, true); themeSeg(); });
+  document.getElementById('dsProfile').onclick = () => { closeSheet(); switchTab('profile'); };
   document.getElementById('dsWhy').onclick = () => { closeSheet(); switchTab('why'); };
   document.getElementById('dsNotes').onclick = () => { closeSheet(); const f = document.getElementById('pageFoot'); f.open = true; setTimeout(() => f.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); };
   addEventListener('resize', () => place(idx(current)));
+  sync(); // pages opened from a link hide the top row too (Dec 28)
   mark(dockFor(activeTab), false);
 })();
 </script>

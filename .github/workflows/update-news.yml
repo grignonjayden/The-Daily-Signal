@@ -6,7 +6,7 @@ on:
   workflow_dispatch:          # lets you run it by hand from the Actions tab
   push:                       # also runs right away when its script changes
     branches: [main]
-    paths: ['scripts/fetch-news.mjs', 'scripts/fetch-quotes.mjs', 'scripts/fetch-history.mjs', 'scripts/fetch-intraday.mjs', '.github/workflows/update-news.yml']
+    paths: ['scripts/fetch-news.mjs', 'scripts/news-topics.mjs', 'scripts/fetch-prices.mjs', 'scripts/fetch-quotes.mjs', 'scripts/fetch-history.mjs', 'scripts/fetch-intraday.mjs', '.github/workflows/update-news.yml']
 
 permissions:
   contents: write
@@ -14,7 +14,7 @@ permissions:
 
 concurrency:
   group: update-news
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'push' }} # a code change restarts the loop right away; backup starts just wait their turn
 
 jobs:
   update:
@@ -25,7 +25,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      # Headlines refresh every 3 minutes; Portfolio stock/ETF prices every ~15 minutes;
+      # Headlines and Markets/Crypto prices refresh every 3 minutes (prices moved here Dec 28: GitHub kept skipping their own schedule); Portfolio stock/ETF prices every ~15 minutes;
       # government stories (Industry Moves / Economic Policy) every ~30 minutes.
       # One run lasts about 5.5 hours, then hands off to a fresh run, so updates keep going around the clock.
       - name: Refresh news every 3 minutes for ~5.5 hours
@@ -36,9 +36,12 @@ jobs:
           round=0
           while [ "$(date +%s)" -lt "$end" ]; do
             round=$((round + 1))
-            git pull -q --rebase origin main || true
+            # start every round from a clean copy of main, so one failed push can't block the next ones
+            git rebase --abort 2>/dev/null || true
+            git fetch -q --depth 20 origin main && git reset -q --hard origin/main || true
             node scripts/fetch-news.mjs || echo "news fetch failed this round"
-            files="news.json"
+            node scripts/fetch-prices.mjs || echo "prices fetch failed this round"
+            files="news.json prices.json"
             if [ $((round % 5)) = 1 ]; then
               node scripts/fetch-quotes.mjs || echo "portfolio quotes fetch failed this round"
               files="$files quotes.json"
@@ -53,10 +56,10 @@ jobs:
               node scripts/fetch-canada.mjs || echo "government fetch failed this round"
               files="$files canada.json government.json"
             fi
-            git add $files 2>/dev/null || git add news.json
+            git add $files 2>/dev/null || git add news.json prices.json
             if git diff --cached --quiet; then echo "No changes"; else
               git commit -q -m "Update news $(date -u +'%Y-%m-%d %H:%M UTC')"
-              for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 7; done
+              for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; git rebase --abort 2>/dev/null; sleep 7; done
             fi
             sleep 175
           done

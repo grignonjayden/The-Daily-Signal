@@ -255,9 +255,9 @@ const SECTORS = [
 
 // ---------- Deals in the works (headlines from Canadian news and federal sources) ----------
 const GC = (dept) => `https://api.io.canada.ca/io-server/gc/news/en/v2?dept=${dept}&sort=publishedDate&orderBy=desc&pick=20&format=atom`;
-// How long stories stay in the News tab: industry stories a week, economic policy two weeks
+// How long stories stay in the News tab: industry stories 4 days, economic policy 8 days (tightened Dec 28, 2026)
 // (the Bank of Canada and Finance Canada post less often).
-const SECTOR_MAX_DAYS = 7, POLICY_MAX_DAYS = 14, GOV_MAX_DAYS = POLICY_MAX_DAYS;
+const SECTOR_MAX_DAYS = 4, POLICY_MAX_DAYS = 8, GOV_MAX_DAYS = POLICY_MAX_DAYS;
 const DEAL_FEEDS = [
   { source: 'CBC News', badge: 'CBC', news: true, urls: ['https://www.cbc.ca/webfeed/rss/rss-business', 'https://www.cbc.ca/webfeed/rss/rss-politics'] },
   { source: 'CP24', badge: 'CP24', news: true, urls: ['https://www.cp24.com/arc/outboundfeeds/rss/?outputType=xml', 'https://www.cp24.com/arc/outboundfeeds/rss/category/news/?outputType=xml'] },
@@ -353,7 +353,8 @@ async function deals() {
       if (seen.has(i.title)) return false; seen.add(i.title);
       if (!i.date || i.date < Date.now() - GOV_MAX_DAYS * 864e5) return false;
       const t = i.title + ' ' + i.summary;
-      if (f.policyOnly) return !/availability|advisory|webcast|upcoming|blackout|appoint|museum|bank note|unclaimed|^speech:/i.test(i.title);
+      if (f.policyOnly) return !/availability|advisory|webcast|media interview|upcoming|blackout|appoint|museum|bank note|unclaimed|^speech:/i.test(i.title);
+      if (f.news && /\/news\/world\//.test(i.url)) return false; // foreign stories aren't Ottawa decisions
       if (isPolicy(i.title)) return true;
       if (f.news) return DEAL_RE.test(t) && FED_RE.test(t) && !/trump administration|american samoa/i.test(i.title);
       if (f.analysis) return ANALYSIS_RE.test(t);

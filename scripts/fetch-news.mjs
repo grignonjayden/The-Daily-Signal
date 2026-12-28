@@ -1,6 +1,7 @@
 // Pulls the latest headlines from official and Wall Street news feeds and writes news.json.
 // Runs on a schedule in GitHub Actions (.github/workflows/update-news.yml). No dependencies.
 import { writeFileSync, existsSync, readFileSync } from 'node:fs';
+import { isFinancial, debateFor } from './news-topics.mjs';
 
 const FEEDS = [
   // Central banks, regulators and governments
@@ -50,8 +51,14 @@ const PER_SOURCE = 2;    // cap per outlet so one source can't take over the lis
 const MAX_OFFICIAL = 8;  // "Official releases" card
 const OFFICIAL_PER_SOURCE = 2;
 const MAX_TICKER = 12;   // rows in "Throughout the Day"
-const MAX_AGE_DAYS = 4;      // headlines and 'Throughout the Day' drop off after 4 days
-const OFFICIAL_MAX_DAYS = 7; // official releases come out less often, so they stay a week
+// Dec 28, 2026 (Jayden: "a lot of the news stories are out of date"): tighter age limits.
+const MAX_AGE_DAYS = 3;       // oldest story looked at (only the Controversial section reaches back this far, and only when it's thin)
+const HEADLINE_MAX_H = 36;    // Latest headlines
+const TICKER_MAX_H = 12;      // Throughout the Day
+const FINANCE_MAX_H = 24;     // Financial news (stretched to 60 h only when a weekend or holiday leaves it thin)
+const DEBATE_MAX_H = 48;      // Controversial in Canada
+const OFFICIAL_MAX_DAYS = 5;  // official releases come out less often
+const MAX_FINANCE = 14, FINANCE_PER_SOURCE = 3, MAX_DEBATE = 8, DEBATE_PER_SOURCE = 2;
 const TZ = 'America/Toronto';
 
 const decode = s => s
@@ -221,12 +228,28 @@ const seenTitle = new Set();
 const news = rank(unique.filter(i => !i.official && !OPINION.test(i.url) && !OPINION_TITLE.test(i.title))).filter(i => !i.signal)
   // The same Canadian Press wire story often runs word-for-word on CP24, CTV, CityNews and BNN: keep the best-ranked copy.
   .filter((i, _, __, k = i.title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()) => !seenTitle.has(k) && seenTitle.add(k));
-const articles = pickStories(news, PER_SOURCE, MAX_ARTICLES);
+const ageHrs = i => (Date.now() - i.date) / 36e5;
+const recent = news.filter(i => ageHrs(i) <= HEADLINE_MAX_H);
+const articles = pickStories(recent, PER_SOURCE, MAX_ARTICLES);
 // Lists behind the News tab's Canada and U.S. & world switch (same ranking, same per-outlet cap).
-const articlesCa = pickStories(news.filter(i => i.region === 'ca'), PER_SOURCE, MAX_ARTICLES);
-const articlesUs = pickStories(news.filter(i => i.region !== 'ca'), PER_SOURCE, MAX_ARTICLES);
-const used = new Set([...articles, ...articlesCa, ...articlesUs].map(a => a.url));
-const ticker = news.filter(i => !used.has(i.url)).sort((a, b) => b.date - a.date).slice(0, MAX_TICKER);
+const articlesCa = pickStories(recent.filter(i => i.region === 'ca'), PER_SOURCE, MAX_ARTICLES);
+const articlesUs = pickStories(recent.filter(i => i.region !== 'ca'), PER_SOURCE, MAX_ARTICLES);
+// Uses the widest window only when the normal one is thin (weekends, holidays).
+const within = (list, h, wide, min) => { const a = list.filter(i => ageHrs(i) <= h); return a.length >= min ? a : list.filter(i => ageHrs(i) <= wide); };
+// Financial news: strictly money stories, newest first (Canadian and U.S.).
+const financeAll = news.filter(isFinancial);
+financeAll.forEach(i => { i.fin = true; });
+const finance = pickStories(within(financeAll, FINANCE_MAX_H, 60, 8).sort((a, b) => b.date - a.date), FINANCE_PER_SOURCE, MAX_FINANCE);
+// Controversial in Canada: stories people are arguing about, with links to how other outlets covered them.
+const debateScore = i => (i._debate.strong ? 4 : 0) + (i.coverage - 1) * 2 - ageHrs(i) / 6;
+news.forEach(i => { i._debate = debateFor(i); });
+const debates = pickStories(within(news.filter(i => i._debate), DEBATE_MAX_H, 72, 4).sort((a, b) => debateScore(b) - debateScore(a)), DEBATE_PER_SOURCE, MAX_DEBATE);
+debates.forEach(i => {
+  const seenSrc = new Set([i.source]);
+  i.also = news.filter(o => o !== i && sameStory(o, i) && !seenSrc.has(o.source) && seenSrc.add(o.source)).slice(0, 3).map(o => ({ source: o.source, url: o.url }));
+});
+const used = new Set([...articles, ...articlesCa, ...articlesUs, ...finance, ...debates].map(a => a.url));
+const ticker = news.filter(i => !used.has(i.url) && ageHrs(i) <= TICKER_MAX_H && !(i.coverage < 2 && LOCAL_RE.test(i.title))).sort((a, b) => b.date - a.date).slice(0, MAX_TICKER);
 const official = capBy(unique.filter(i => i.official), OFFICIAL_PER_SOURCE, MAX_OFFICIAL);
 
 // ---------- Better photos ----------
@@ -238,7 +261,7 @@ const prevImages = {};
 try {
   if (existsSync('news.json')) {
     const prev = JSON.parse(readFileSync('news.json', 'utf8'));
-    [].concat(prev.articles || [], prev.official || [], prev.ticker || []).forEach(a => { if (a.url && a.image && !a.fallback_image) prevImages[a.url] = a.image; });
+    [].concat(prev.articles || [], prev.articles_ca || [], prev.articles_us || [], prev.finance || [], prev.debates || [], prev.official || [], prev.ticker || []).forEach(a => { if (a.url && a.image && !a.fallback_image) prevImages[a.url] = a.image; });
   }
 } catch (e) { /* first run */ }
 
@@ -315,7 +338,7 @@ async function fillImages(items) {
   const n = items.filter(i => i.image).length;
   console.log(`Images: ${n}/${items.length} (${items.filter(i => i.fallback_image).length} are source photos)`);
 }
-await fillImages([...new Set([...articles, ...articlesCa, ...articlesUs]), ...official, ...ticker]); // ticker images feed the News story mode (Reels)
+await fillImages([...new Set([...articles, ...articlesCa, ...articlesUs, ...finance, ...debates]), ...official, ...ticker]); // ticker images feed the News story mode (Reels)
 
 const now = new Date();
 const card = a => ({
@@ -323,7 +346,7 @@ const card = a => ({
   time: fmt(a.date, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }),
   coverage: a.coverage > 1 ? a.coverage : undefined,
   region: a.region, canus: a.canus || undefined, affects: a.affects || undefined,
-  ts: a.date.getTime(),
+  fin: a.fin || undefined, ts: a.date.getTime(),
 });
 const out = {
   generated_at: fmt(now, { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' ET',
@@ -332,15 +355,17 @@ const out = {
   articles: articles.map(card),
   articles_ca: articlesCa.map(card),
   articles_us: articlesUs.map(card),
+  finance: finance.map(card),
+  debates: debates.map(a => ({ ...card(a), topic: a._debate.topic, question: a._debate.question || undefined, also: a.also.length ? a.also : undefined })),
   outlets: [...new Set(results.flat().filter(i => !i.official && !i.signal).map(i => i.source))],
   feeds_failed: feedStatus.filter(f => !f.ok).map(f => f.source + ': ' + (f.error || 'no items') + ' · ' + f.url),
   official: official.map(card),
   ticker: ticker.map(t => {
     const sameDay = t.date.toLocaleDateString('en-CA', { timeZone: TZ }) === now.toLocaleDateString('en-CA', { timeZone: TZ });
-    return { time: fmt(t.date, sameDay ? { hour: 'numeric', minute: '2-digit' } : { month: 'short', day: 'numeric' }), title: t.source + ' — ' + t.title, url: t.url, ts: t.date.getTime(), region: t.region,
+    return { time: fmt(t.date, sameDay ? { hour: 'numeric', minute: '2-digit' } : { month: 'short', day: 'numeric' }), title: t.source + ' — ' + t.title, url: t.url, ts: t.date.getTime(), region: t.region, fin: t.fin || undefined,
       snippet: t.snippet || undefined, image: t.image || undefined, fallback_image: t.fallback_image || undefined };
   }),
 };
 
 writeFileSync('news.json', JSON.stringify(out, null, 2) + '\n');
-console.log(`Wrote news.json: ${out.articles.length} articles, ${out.official.length} official, ${out.ticker.length} ticker rows.`);
+console.log(`Wrote news.json: ${out.articles.length} articles, ${out.finance.length} finance, ${out.debates.length} debates, ${out.official.length} official, ${out.ticker.length} ticker rows.`);

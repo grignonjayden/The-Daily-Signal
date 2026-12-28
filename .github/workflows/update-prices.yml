@@ -1,13 +1,9 @@
 name: Update prices
 
+# Dec 28, 2026: prices now refresh every 3 minutes inside update-news.yml, because GitHub kept skipping this schedule
+# (on Dec 28 it only ran for 30 minutes of the trading day). This stays as a by-hand backup.
 on:
-  schedule:
-    - cron: '3,33 * * * *'   # starts twice an hour (off-peak minutes); each run then refreshes every 5 min for ~30 min,
-                              # so the page stays fresh even when GitHub skips or delays scheduled runs
-  workflow_dispatch:          # lets you run it by hand from the Actions tab
-  push:                       # also runs right away when its script changes
-    branches: [main]
-    paths: ['scripts/fetch-prices.mjs']
+  workflow_dispatch:
 
 permissions:
   contents: write
