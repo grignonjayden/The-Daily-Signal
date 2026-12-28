@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 5:54 AM ET",
+  "generated_at": "Dec 28, 2026, 5:57 AM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798455276619,
+  "updated_ts": 1798455476394,
   "articles": [
     {
       "title": "Trump says U.S. has launched strikes on Cuba in a major escalation",
@@ -374,6 +374,18 @@
       "ts": 1798452146000
     },
     {
+      "title": "Japanese Yen Hits Five-Month Low Versus Dollar",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
+      "snippet": "The Japanese yen fell to its lowest level since July against the dollar, mainly due to the dollar’s strength after the U.S. said it struck Cuba.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 28, 5:53 AM",
+      "region": "us",
+      "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
+      "ts": 1798455180000
+    },
+    {
       "title": "The Investing Calls I Got Right—and Wrong—and What It Means for the Year Ahead",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/stocks/the-investing-calls-i-got-rightand-wrongand-what-it-means-for-the-year-ahead-bbb0361f?mod=rss_markets_main",
@@ -385,18 +397,6 @@
       "ts": 1798453800000
     },
     {
-      "title": "Dollar Rises After U.S. Says it Struck Cuba",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
-      "snippet": "The U.S. dollar rose after Trump said a U.S. strike against Cuba had destroyed a military facility and naval shipyard in the Port of Havana.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 28, 4:56 AM",
-      "region": "us",
-      "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
-      "ts": 1798451760000
-    },
-    {
       "title": "What to know about rising tensions between the US and Cuba",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/27/what-to-know-about-rising-tensions-between-the-us-and-cuba/",
@@ -406,6 +406,17 @@
       "coverage": 3,
       "region": "us",
       "ts": 1798401995000
+    },
+    {
+      "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/27/6-people-hospitalized-after-shooting-at-northern-california-sikh-temple-police-say/",
+      "snippet": "A shooting at a Sikh temple in northern California left six people hospitalized on Sunday, authorities said.",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2024/03/25/TitleCards_CityNews_1920x1080.jpg",
+      "time": "Dec 27, 11:32 PM",
+      "coverage": 2,
+      "region": "us",
+      "ts": 1798432325000
     },
     {
       "title": "Odd Lots: Why We’re Still Learning From Perry Mehrling (Podcast)",
@@ -461,16 +472,6 @@
       "time": "Dec 28, 5:02 AM",
       "region": "us",
       "ts": 1798452120000
-    },
-    {
-      "title": "How botched executions and a firing squad defined the death penalty in 2026",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
-      "snippet": "Botched lethal injections and the military's first firing squad execution in more than half a century made headlines in 2026, as public support for the death penalty sunk to new lows.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4457x2972+0+0/resize/4457x2972!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fa0%2F9f%2Fc7d5542a49389ecd43645d75afea%2Fap26274095205700.jpg",
-      "time": "Dec 28, 5:00 AM",
-      "region": "us",
-      "ts": 1798452000000
     }
   ],
   "outlets": [
@@ -492,8 +493,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
