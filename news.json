@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 11:53 PM ET",
+  "generated_at": "Dec 27, 2026, 11:57 PM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798433623958,
+  "updated_ts": 1798433826301,
   "articles": [
     {
       "title": "Canadian astronaut Joshua Kutryk tackles space station repairs on fourth spacewalk",
@@ -26,6 +26,17 @@
       "ts": 1798422632000
     },
     {
+      "title": "Mississauga mall closes early on Boxing Day after disturbances involving more than 200 young people",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-square-one-mississauga-boxing-day-closes-early-fights-disturbances/",
+      "snippet": "Police say multiple people were arrested at Square One Shopping Centre after fights broke out",
+      "image": "https://www.theglobeandmail.com/resizer/v2/FG5CQHLI3VALJCEF55YADHT72A.JPG?auth=966fdafa5ca0e31d4931d26e6c3a6a401aed95ead263e7cb98931f375effc5a1&smart=true&width=7514&height=5012",
+      "time": "Dec 27, 5:02 PM",
+      "coverage": 6,
+      "region": "ca",
+      "ts": 1798408950000
+    },
+    {
       "title": "Consumer expert warns shoppers about fake deals and delivery scams during Boxing Day sales",
       "source": "CP24",
       "url": "https://www.cp24.com/news/money/2026/12/27/consumer-expert-warns-shoppers-about-fake-deals-and-delivery-scams-during-boxing-day-sales/",
@@ -35,17 +46,6 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1798413829000
-    },
-    {
-      "title": "Mississauga mall closes early on Boxing Day after disturbances involving more than 200 young people",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/canada/article-square-one-mississauga-boxing-day-closes-early-fights-disturbances/",
-      "snippet": "Police say multiple people were arrested at Square One Shopping Centre after fights broke out",
-      "image": "https://www.theglobeandmail.com/resizer/v2/FG5CQHLI3VALJCEF55YADHT72A.JPG?auth=966fdafa5ca0e31d4931d26e6c3a6a401aed95ead263e7cb98931f375effc5a1&smart=true&width=7514&height=5012",
-      "time": "Dec 27, 5:02 PM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1798408950000
     },
     {
       "title": "Bob Rae urges Ottawa to take stronger stance against U.S. intervention in Cuba",
@@ -173,6 +173,17 @@
       "ts": 1798423711000
     },
     {
+      "title": "Mississauga mall closes early on Boxing Day after disturbances involving more than 200 young people",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-square-one-mississauga-boxing-day-closes-early-fights-disturbances/",
+      "snippet": "Police say multiple people were arrested at Square One Shopping Centre after fights broke out",
+      "image": "https://www.theglobeandmail.com/resizer/v2/FG5CQHLI3VALJCEF55YADHT72A.JPG?auth=966fdafa5ca0e31d4931d26e6c3a6a401aed95ead263e7cb98931f375effc5a1&smart=true&width=7514&height=5012",
+      "time": "Dec 27, 5:02 PM",
+      "coverage": 6,
+      "region": "ca",
+      "ts": 1798408950000
+    },
+    {
       "title": "Consumer expert warns shoppers about fake deals and delivery scams during Boxing Day sales",
       "source": "CP24",
       "url": "https://www.cp24.com/news/money/2026/12/27/consumer-expert-warns-shoppers-about-fake-deals-and-delivery-scams-during-boxing-day-sales/",
@@ -182,17 +193,6 @@
       "coverage": 5,
       "region": "ca",
       "ts": 1798413829000
-    },
-    {
-      "title": "Mississauga mall closes early on Boxing Day after disturbances involving more than 200 young people",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/canada/article-square-one-mississauga-boxing-day-closes-early-fights-disturbances/",
-      "snippet": "Police say multiple people were arrested at Square One Shopping Centre after fights broke out",
-      "image": "https://www.theglobeandmail.com/resizer/v2/FG5CQHLI3VALJCEF55YADHT72A.JPG?auth=966fdafa5ca0e31d4931d26e6c3a6a401aed95ead263e7cb98931f375effc5a1&smart=true&width=7514&height=5012",
-      "time": "Dec 27, 5:02 PM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1798408950000
     },
     {
       "title": "Bob Rae urges Ottawa to take stronger stance against U.S. intervention in Cuba",
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
