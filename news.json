@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 6:45 PM ET",
+  "generated_at": "Dec 28, 2026, 6:48 PM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798501515153,
+  "updated_ts": 1798501713602,
   "articles": [
     {
       "title": "PM Carney speaks out on U.S. strikes on Cuba",
@@ -515,6 +515,17 @@
       "ts": 1798501174000
     },
     {
+      "title": "US judge closes Musk, Tesla fund created through SEC settlement",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/us-judge-closes-musk-tesla-fund-created-through-sec-settlement-5105443",
+      "snippet": "",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBR1PV_L.jpg",
+      "time": "Dec 28, 6:36 PM",
+      "region": "us",
+      "fin": true,
+      "ts": 1798500977000
+    },
+    {
       "title": "Latest Oil Market News and Analysis for Dec. 29",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
@@ -549,17 +560,6 @@
       "region": "us",
       "fin": true,
       "ts": 1798498597000
-    },
-    {
-      "title": "U.S. chip stocks claw back losses to end session higher",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/chip-shares-fall-as-strict-new-us-chip-export-curbs-loom-5104389",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/moved_LYNXNPEL4R12O_L.jpg",
-      "time": "Dec 28, 5:42 PM",
-      "region": "us",
-      "fin": true,
-      "ts": 1798497775000
     },
     {
       "title": "Asian Stocks Set to Advance as Cuba Concerns Fade: Markets Wrap",
@@ -746,6 +746,7 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Federal Reserve: HTTP 404 · https://www.federalreserve.gov/feeds/press_all.xml",
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
@@ -870,6 +871,15 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108577803-17984779362026-12-28t155437z_2091283468_rc23hpap1qwu_rtrmadp_0_usa-trump.jpeg?v=1798477964&w=1920&h=1080"
     },
     {
+      "time": "5:42 PM",
+      "title": "Investing.com — U.S. chip stocks claw back losses to end session higher",
+      "url": "https://www.investing.com/news/stock-market-news/chip-shares-fall-as-strict-new-us-chip-export-curbs-loom-5104389",
+      "ts": 1798497775000,
+      "region": "us",
+      "fin": true,
+      "image": "https://content-media.investing.com/news/moved_LYNXNPEL4R12O_L.jpg"
+    },
+    {
       "time": "5:39 PM",
       "title": "Investing.com — Why is IONQ stock climbing today?",
       "url": "https://www.investing.com/news/stock-market-news/why-is-ionq-stock-climbing-today-93CH-5105354",
@@ -877,15 +887,6 @@
       "region": "us",
       "fin": true,
       "image": "https://content-media.investing.com/news/LYNXNPEC0E0NI_M.jpg"
-    },
-    {
-      "time": "5:36 PM",
-      "title": "CP24 — Avalanche Canada extends special warning for elevated danger in Alberta, B.C.",
-      "url": "https://www.cp24.com/news/canada/2026/12/28/avalanche-canada-extends-special-warning-for-elevated-danger-in-alberta-bc/",
-      "ts": 1798497392000,
-      "region": "ca",
-      "snippet": "Avalanche Canada has extended a special warning about heightened avalanche danger across parts of Alberta and Interior British Columbia, urging anyone heading into the backcountry to use extra caution.",
-      "image": "https://www.cp24.com/resizer/v2/SZTMS6XHSVFKTKLV3FDXC3US5U.png?auth=c37ec884fa0f3554f3c81b0f6c8c97a32bdf50dd9fcf0d708f5897024de639fb&smart=true&width=1920&height=1080"
     }
   ]
 }
