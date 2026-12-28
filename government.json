@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 28, 2026, 11:59 AM ET",
+  "generated_at": "Dec 28, 2026, 12:33 PM ET",
   "date_key": "2026-12-28",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -37,30 +37,6 @@
       "sector": "Autos",
       "time": "Dec 26",
       "date": "2026-12-26T15:04:17.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Feds insist new Canada-India immigration pact fast-tracks applications. Opposition MPs want the details",
-      "url": "https://www.cbc.ca/news/politics/modi-carney-9.7470827?cmp=rss",
-      "image": "https://i.cbc.ca/ais/30c28a42-5710-4200-a37d-832a8850ceb5,1797899069635/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C769%2C7648%2C4302%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "General",
-      "time": "Dec 22",
-      "date": "2026-12-22T09:00:00.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Low Ratio Mortgage Insurance Rule Changes",
-      "url": "https://www.canada.ca/en/department-finance/news/2026/12/low-ratio-mortgage-insurance-rule-changes.html",
-      "image": "",
-      "source": "Finance Canada",
-      "badge": "FIN",
-      "analysis": false,
-      "sector": "Housing",
-      "time": "Dec 21",
-      "date": "2026-12-21T17:06:32.000Z",
       "group": "sector"
     },
     {
@@ -172,14 +148,14 @@
   ],
   "feed_status": [
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 3
-    },
-    {
       "source": "Bank of Canada",
       "fetched": 20,
       "kept": 3
+    },
+    {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 2
     },
     {
       "source": "Finance Canada",
@@ -192,13 +168,13 @@
       "kept": 1
     },
     {
-      "source": "CP24",
-      "fetched": 200,
+      "source": "Canada Media Fund",
+      "fetched": 24,
       "kept": 2
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 24,
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     },
     {
