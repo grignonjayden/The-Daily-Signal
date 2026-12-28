@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 12:48 AM ET",
+  "generated_at": "Dec 28, 2026, 12:51 AM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798436880508,
+  "updated_ts": 1798437080605,
   "articles": [
     {
       "title": "Trump says he won’t sign chips export control bill but it can become law without him",
@@ -26,17 +26,6 @@
       "ts": 1798423711000
     },
     {
-      "title": "Consumer expert warns shoppers about fake deals and delivery scams during Boxing Day sales",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/money/2026/12/27/consumer-expert-warns-shoppers-about-fake-deals-and-delivery-scams-during-boxing-day-sales/",
-      "snippet": "As shoppers head out in search of Boxing Day bargains, the Better Business Bureau (BBB) is warning consumers to watch for misleading discounts, fake online advertisements and fraudulent delivery notifications.",
-      "image": "https://www.cp24.com/resizer/v2/V6Q4NXQHGFF2BEG362ETPPUQZQ.jpg?auth=c729265df97dd72b4e389c68680b70d8e910bcafaabd76557102363e6b95b658&smart=true&width=944&height=608",
-      "time": "Dec 27, 6:23 PM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1798413829000
-    },
-    {
       "title": "Mississauga mall closes early on Boxing Day after disturbances involving more than 200 young people",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/canada/article-square-one-mississauga-boxing-day-closes-early-fights-disturbances/",
@@ -58,6 +47,17 @@
       "region": "ca",
       "canus": true,
       "ts": 1798432700000
+    },
+    {
+      "title": "Finland confirms downed object was Russian cruise missile",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/27/finland-confirms-downed-object-was-russian-cruise-missile/",
+      "snippet": "An object shot down by Finland’s air force this week was a Russian cruise missile carrying explosives, Finnish authorities confirmed on Sunday.",
+      "image": "https://www.cp24.com/resizer/v2/2UFKERTSHBDPNJCRBK5KB44FGM.jpg?auth=59428ef92239e6174d16b2ce014c15e738d0433ddfb5a56dfb78dd380a63c515&smart=true&width=2248&height=1501",
+      "time": "Dec 27, 9:29 PM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1798424994000
     },
     {
       "title": "Feds' bet on AI company Cohere raises red flags among some critics",
@@ -174,17 +174,6 @@
       "ts": 1798423711000
     },
     {
-      "title": "Consumer expert warns shoppers about fake deals and delivery scams during Boxing Day sales",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/money/2026/12/27/consumer-expert-warns-shoppers-about-fake-deals-and-delivery-scams-during-boxing-day-sales/",
-      "snippet": "As shoppers head out in search of Boxing Day bargains, the Better Business Bureau (BBB) is warning consumers to watch for misleading discounts, fake online advertisements and fraudulent delivery notifications.",
-      "image": "https://www.cp24.com/resizer/v2/V6Q4NXQHGFF2BEG362ETPPUQZQ.jpg?auth=c729265df97dd72b4e389c68680b70d8e910bcafaabd76557102363e6b95b658&smart=true&width=944&height=608",
-      "time": "Dec 27, 6:23 PM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1798413829000
-    },
-    {
       "title": "Mississauga mall closes early on Boxing Day after disturbances involving more than 200 young people",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/canada/article-square-one-mississauga-boxing-day-closes-early-fights-disturbances/",
@@ -217,6 +206,17 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1798424994000
+    },
+    {
+      "title": "Canadian Food Inspection Agency lifts some containment orders on poultry facilities",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/canada/2026/12/27/canadian-food-inspection-agency-lifts-some-containment-orders-on-poultry-facilities/",
+      "snippet": "The CIFA has lifted its containment orders for four commercial and non-commercial poultry sites in Alberta, B.C. and Manitoba after finding no cases of avian influenza.",
+      "image": "https://www.cp24.com/resizer/v2/RBQD4PTMVPFBQDNUPEJMY6XVMQ.jpg?auth=f99ba7d5423402c880ab9ef88adf3bc563b29ae451201dae1202435e87efeab4&smart=true&width=1400&height=940",
+      "time": "Dec 27, 9:04 PM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1798423467000
     },
     {
       "title": "Feds' bet on AI company Cohere raises red flags among some critics",
@@ -498,8 +498,9 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -567,6 +568,16 @@
     }
   ],
   "ticker": [
+    {
+      "time": "12:36 AM",
+      "title": "Bloomberg — Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
+      "ts": 1798436189000,
+      "region": "world",
+      "snippet": "Some Asian refiners are seeking better protections in term-supply deals with Middle Eastern producers for 2027 after the US-Iran war roiled the market, as talks continue in the final days before year-end.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
     {
       "time": "12:18 AM",
       "title": "Investing.com — OpenAI revenue growth slows as Q4 results miss targets, FT reports",
@@ -662,14 +673,6 @@
       "region": "us",
       "snippet": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
       "image": "https://image.cnbcfm.com/api/v1/image/108566650-1796757393541-gettyimages-2304467518-boivin-illustra261113_npKRb.jpeg?v=1796757422&w=1920&h=1080"
-    },
-    {
-      "time": "Dec 27",
-      "title": "Investing.com — Why is Yes Bank stock climbing today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-yes-bank-stock-climbing-today-93CH-5104245",
-      "ts": 1798430647000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXMPED0C0KP_M.jpg"
     }
   ]
 }
