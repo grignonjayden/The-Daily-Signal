@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 9:06 PM ET",
+  "generated_at": "Dec 27, 2026, 9:10 PM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798423601036,
+  "updated_ts": 1798423811239,
   "articles": [
     {
       "title": "Canadian astronaut Joshua Kutryk tackles space station repairs on fourth spacewalk",
@@ -494,8 +494,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -563,6 +563,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "9:04 PM",
+      "title": "CP24 — Japan executes 2 death row inmates including 2016 care home killer",
+      "url": "https://www.cp24.com/news/world/2026/12/28/japan-executes-2-death-row-inmates-including-2016-care-home-killer/",
+      "ts": 1798423472000,
+      "region": "world",
+      "snippet": "Japan on Monday executed two death row inmates, including a man convicted of a 2016 mass murder at a care center near Tokyo, justice officials said.",
+      "image": "https://www.cp24.com/resizer/v2/WYPNCPLFCN6VDUPOV2QSDGFJMI.jpg?auth=c4eb884c22b7e646d85b8778261592627267cbb2198397684af15fca860cb10c&smart=true&width=1400&height=1026"
+    },
     {
       "time": "9:03 PM",
       "title": "CP24 — Ottawa supermarket works to keep unsold food out of landfills",
@@ -662,15 +671,6 @@
       "region": "ca",
       "snippet": "If you want to get stronger in the new year, how many of your January workouts should end with push-ups until your arms give out? None.",
       "image": "https://www.cp24.com/resizer/v2/WW5UGLQULRDWZBMSGZSLSB55IQ.JPG?auth=1398adf1212bc76f800ef292dfbbfe1cfdf283f2c77c947ae7fc0c7db4d60e27&smart=true&width=2500&height=1406"
-    },
-    {
-      "time": "8:18 PM",
-      "title": "CP24 — 'You don't quit': Malhotra's meteoric rise continuing with Canada at world juniors",
-      "url": "https://www.cp24.com/news/sports/2026/12/28/you-dont-quit-malhotras-meteoric-rise-continuing-with-canada-at-world-juniors/",
-      "ts": 1798420700000,
-      "region": "ca",
-      "snippet": "Malhotra is playing on the wing in Edmonton with fellow Vancouver prospect Braeden Cootes, who had a hat trick against the Swiss, and Brady Martin, while also getting time on Canada’s second power-play unit.",
-      "image": "https://www.cp24.com/resizer/v2/7PI2RPHJKP7RINK3O6LICPN6CQ.jpg?auth=97e6145cb25d3af2acb9faa93dc49135754b3122ad81c9dd8ff58bd46eeec59c&smart=true&width=1400&height=978"
     }
   ]
 }
