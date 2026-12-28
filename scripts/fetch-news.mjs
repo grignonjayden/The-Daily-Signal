@@ -58,7 +58,7 @@ const TICKER_MAX_H = 12;      // Throughout the Day
 const FINANCE_MAX_H = 24;     // Financial news (stretched to 60 h only when a weekend or holiday leaves it thin)
 const DEBATE_MAX_H = 48;      // Controversial in Canada
 const OFFICIAL_MAX_DAYS = 5;  // official releases come out less often
-const MAX_FINANCE = 14, FINANCE_PER_SOURCE = 3, MAX_DEBATE = 8, DEBATE_PER_SOURCE = 2;
+const MAX_FINANCE = 14, FINANCE_PER_SOURCE = 2, MAX_DEBATE = 8, DEBATE_PER_SOURCE = 2;
 const TZ = 'America/Toronto';
 
 const decode = s => s
@@ -236,18 +236,18 @@ const articlesCa = pickStories(recent.filter(i => i.region === 'ca'), PER_SOURCE
 const articlesUs = pickStories(recent.filter(i => i.region !== 'ca'), PER_SOURCE, MAX_ARTICLES);
 // Uses the widest window only when the normal one is thin (weekends, holidays).
 const within = (list, h, wide, min) => { const a = list.filter(i => ageHrs(i) <= h); return a.length >= min ? a : list.filter(i => ageHrs(i) <= wide); };
-// Financial news: strictly money stories, newest first, with Canadian ones counted as 6 hours newer so they aren't crowded out.
-const finAge = i => ageHrs(i) - (i.region === 'ca' ? 6 : 0);
+// Financial news: strictly money stories, newest first, with Canadian ones counted as 10 hours newer (and kept up to 40 h) so they aren't crowded out.
+const finAge = i => ageHrs(i) - (i.region === 'ca' ? 10 : 0);
 const financeAll = news.filter(isFinancial);
 financeAll.forEach(i => { i.fin = true; });
-const finance = pickStories(within(financeAll, FINANCE_MAX_H, 60, 8).sort((a, b) => finAge(a) - finAge(b)), FINANCE_PER_SOURCE, MAX_FINANCE);
+const finance = pickStories(within(financeAll, FINANCE_MAX_H, 60, 8).concat(financeAll.filter(i => i.region === 'ca' && ageHrs(i) > FINANCE_MAX_H && ageHrs(i) <= 40)).filter((x, k, a) => a.indexOf(x) === k).sort((a, b) => finAge(a) - finAge(b)), FINANCE_PER_SOURCE, MAX_FINANCE);
 // Controversial in Canada: stories people are arguing about, with links to how other outlets covered them.
 const debateScore = i => (i._debate.strong ? 4 : 0) + (i.coverage - 1) * 2 - ageHrs(i) / 6;
 news.forEach(i => { i._debate = debateFor(i); });
 const debates = pickStories(within(news.filter(i => i._debate), DEBATE_MAX_H, 72, 4).sort((a, b) => debateScore(b) - debateScore(a)), DEBATE_PER_SOURCE, MAX_DEBATE);
 debates.forEach(i => {
   const seenSrc = new Set([i.source]);
-  i.also = news.filter(o => o !== i && sameStory(o, i) && !seenSrc.has(o.source) && seenSrc.add(o.source)).slice(0, 3).map(o => ({ source: o.source, url: o.url }));
+  i.also = news.filter(o => o !== i && o.region === 'ca' && !o.fin && sameStory(o, i) && !seenSrc.has(o.source) && seenSrc.add(o.source)).slice(0, 3).map(o => ({ source: o.source, url: o.url }));
 });
 const used = new Set([...articles, ...articlesCa, ...articlesUs, ...finance, ...debates].map(a => a.url));
 const ticker = news.filter(i => !used.has(i.url) && ageHrs(i) <= TICKER_MAX_H && !(i.coverage < 2 && LOCAL_RE.test(i.title))).sort((a, b) => b.date - a.date).slice(0, MAX_TICKER);

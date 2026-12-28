@@ -2614,7 +2614,7 @@ const storyWords = s => new Set((s.toLowerCase().match(/[a-z0-9']{4,}/g) || []).
 function storyExplain(a) {
   const title = storyDec(a.title), snip = storyDec(a.snippet);
   const text = title + ' ' + snip;
-  const th = PF_THEMES.find(t => t.re.test(title)) || (a.fin ? PF_THEMES.find(t => t.re.test(text)) : null); // the summary alone only counts for money stories
+  const th = PF_THEMES.find(t => t.re.test(title)); // headline only: summaries mention too many side topics
   let what = snip.replace(/\s+/g, ' ').trim();
   // Skip teaser-style summaries that share no key word with the headline (they don't explain the story).
   if (what) { const tw = storyWords(title); if (![...storyWords(what)].some(w => tw.has(w))) what = ''; }

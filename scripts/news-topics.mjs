@@ -27,14 +27,14 @@ const DEBATES = [
   ['Guns', /\b(firearms?|gun (ban|buyback|control|laws?|owners?)|buyback)\b/i, 'Do tighter gun rules make people safer, or mostly affect licensed owners?'],
   ['Assisted dying', /\b(maid|medical assistance in dying|assisted dying)\b/i, 'Who should qualify for medical assistance in dying, and what safeguards are needed?'],
   ['Drug policy', /\b(safe(r)? supply|supervised (consumption|injection)|decriminali\w*|involuntary (care|treatment)|overdose prevention)\b/i, 'Should drug policy lean more on treatment and enforcement or on harm reduction?'],
-  ['Justice & policing', /\b(bail|parole|sentenc\w*|charter|supreme court of canada|rcmp|police (conduct|oversight|budget)|siu|watchdog)\b/i, 'How should the system balance public safety with people’s rights and accountability?'],
+  ['Justice & policing', /\b(bail|parole|sentenc\w*|charter|supreme court of canada|rcmp|police (conduct|oversight|budget)|police watchdog)\b/i, 'How should the system balance public safety with people’s rights and accountability?'],
   ['Labour disputes', /\b(labou?r (dispute|action|board)|lockout|picket\w*|back-to-work|unions?|strike (vote|mandate|deadline)|walkout|job action)\b/i, 'What is fair pay and job security, and when should governments step in?'],
   ['Health care', /\b(health ?care|hospitals?|emergency rooms?|private clinics?|pharmacare|nurses?|doctors?|surger(y|ies)|blood services)\b/i, 'How should health care be paid for and run, and who should deliver it?'],
   ['Schools & gender', /\b(pronouns?|gender|transgender|school boards?|book ban|curriculum|parental rights|dei)\b/i, 'Who should decide what happens in schools: parents, educators or government?'],
   ['Speech & media', /\b(online harms|censor\w*|hate speech|cbc funding|defund the cbc|online (news|streaming) act|free speech|antisemiti\w*|islamophobi\w*)\b/i, 'Where should Canada draw the line between free expression and preventing harm?'],
   ['Housing', /\b(housing|encampments?|homeless\w*|rent (control|increase|hike)s?|renters?|tenants?|landlords?|zoning|bike lanes?)\b/i, 'Who should housing rules protect, and who should pay to fix the shortage?'],
   ['Foreign policy & defence', /\b(gaza|israel\w*|palestin\w*|ukraine|cuba|airstrikes?|air strikes?|nato|defen[cs]e spending|fighter jets?|f-35s?|submarines?|foreign interference|china|india|sanctions)\b/i, 'What role should Canada play abroad, and how closely should it line up with its allies?'],
-  ['Trade with the U.S.', /\b(tariffs?|cusma|usmca|trade (war|talks|deal)|counter-?tariffs?|buy canadian|51st state|annex\w*)\b/i, 'Should Canada push back harder on U.S. trade pressure or make concessions to get a deal?'],
+  ['Trade with the U.S.', /\b(tariffs?|cusma|usmca|trade (war|talks|deal)|counter-?tariffs?|buy canadian|51st state|annex\w*)\b/i, 'How hard should Canada push back against U.S. pressure, and what is it worth giving up for a deal?'],
   ['Public money', /\b(taxpayers?|subsid\w*|bailouts?|stellantis|\$[\d.,]+ ?(m|b|million|billion)|budget|deficit|tax(es)?|spending|procurement|contracts?|crown corporation)\b/i, 'Is this a good use of public money, and who benefits?'],
   ['Politics & ethics', /\b(ethics|conflict of interest|carney|poilievre|premiers?|ministers?|mps?|mpps?|liberals?|conservatives?|ndp|bloc|parliament|house of commons|senate|doug ford|danielle smith|legault|eby|mayor)\b/i, 'Did those in power act properly, and what should happen next?'],
 ];
@@ -42,7 +42,7 @@ const DEBATES = [
 const HEAT_STRONG = /\b(controvers\w*|backlash|outrage\w*|uproar|under fire|scandal\w*|divisive|polariz\w*|boycott\w*|fierce debate|heated debate)\b/i;
 const HEAT = /\b(critic(s|ize[sd]?|izing|ism|al of)|slams?|slammed|condemn\w*|denounc\w*|blast(s|ed)|accus\w*|defends?|defended|oppos(e|es|ed|ing|ition)|protest\w*|rall(y|ies|ied) against|calls? (for|on)|resign\w*|lawsuit|sues?|sued|suing|court challenge|unconstitutional|scrap(s|ped|ping)?|bans?|banned|disput\w*|clash\w*|divided?|debat\w*|poll|majority of canadians|violat\w*|(public|judicial|ethics|commons|coroner.s|national) (inquiry|probe)|reject\w*|demands?|blockade\w*|walkout|repeal\w*|deeply concerned|concerns? (over|about)|pushback|push back|fears?|warns?|threaten\w*|split over|at odds|standoff|fallout)\b/i;
 const NOT_DEBATE = /\b(world juniors|hockey|leafs|canucks|oilers|habs|raptors|blue jays|goalie|coach|movie|album|concert|recipe|lottery|dead at|storm|snowfall|freezing rain|weather|smash-and-grab|collision|recall(s|ed)?)\b/i;
-const LOCAL_CRIME = /\b(stabb\w*|shooting|homicide|murder\w*|sexual assault|charged (with|after|in)|arrested|missing (man|woman|person|boy|girl|teen)|carjack\w*|robbery)\b/i;
+const LOCAL_CRIME = /\b(found dead|dies|killed|siu investigat\w*|police (seek|search|investigat\w*)|stabb\w*|shooting|homicide|murder\w*|sexual assault|charged (with|after|in)|arrested|missing (man|woman|person|boy|girl|teen)|carjack\w*|robbery)\b/i;
 export function debateFor(i) {
   if (i.region !== 'ca') return null;
   const t = i.title || '', all = t + ' ' + (i.snippet || '');
