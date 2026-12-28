@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 5:48 PM ET",
+  "generated_at": "Dec 28, 2026, 5:51 PM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798498110568,
+  "updated_ts": 1798498315816,
   "articles": [
     {
       "title": "PM Carney speaks out on U.S. strikes on Cuba",
@@ -749,9 +749,9 @@
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -779,6 +779,24 @@
     }
   ],
   "ticker": [
+    {
+      "time": "5:49 PM",
+      "title": "CNBC — Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "ts": 1798498188000,
+      "region": "us",
+      "snippet": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108577803-17984779362026-12-28t155437z_2091283468_rc23hpap1qwu_rtrmadp_0_usa-trump.jpeg?v=1798477964&w=1920&h=1080"
+    },
+    {
+      "time": "5:46 PM",
+      "title": "CP24 — Man dies after California Sikh temple shooting. Police say no indication of anti-religious bias",
+      "url": "https://www.cp24.com/news/world/2026/12/28/man-dies-after-california-sikh-temple-shooting-police-say-no-indication-of-anti-religious-bias/",
+      "ts": 1798497979000,
+      "region": "us",
+      "snippet": "A weekend shooting wounded at least six people at a Sikh temple in Northern California, authorities said.",
+      "image": "https://www.cp24.com/resizer/v2/QVZODZP54JQPJIS3FG7Z2C7DT4.jpg?auth=c6c40304c5eb04dd97e8be99d3f09ca0e4f9fcb71ee4b9f9c0264785d40f3497&smart=true&width=1400&height=787"
+    },
     {
       "time": "5:35 PM",
       "title": "CP24 — Montreal prepares for first winter storm of the season",
@@ -868,24 +886,6 @@
       "region": "us",
       "snippet": "Gain insight on precious metals, palm oil and more in the latest Market Talks covering basic materials.",
       "image": "https://images.wsj.net/im-71222980"
-    },
-    {
-      "time": "4:45 PM",
-      "title": "Investing.com — Block nears resolution of Cash App oversight suit with $150M settlement",
-      "url": "https://www.investing.com/news/stock-market-news/block-nears-resolution-of-cash-app-oversight-suit-with-150m-settlement-5105236",
-      "ts": 1798494359000,
-      "region": "us",
-      "fin": true,
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEL410N2_L.jpg"
-    },
-    {
-      "time": "4:42 PM",
-      "title": "CTV News — Ontario man, 20, killed while vacationing with family in Mexico",
-      "url": "https://www.ctvnews.ca/london/article/ontario-man-20-killed-while-vacationing-with-family-in-mexico/",
-      "ts": 1798494137000,
-      "region": "ca",
-      "snippet": "A 20-year-old man from Kincardine, Ont., was killed while vacationing with his family in Mexico on Christmas Eve.",
-      "image": "https://www.ctvnews.ca/resizer/v2/2SJCKSHTJOA5JKW4GLKSNPHOAQ.jpg?auth=7d0574c2040778fb08e19d58566f77efcf6efc3dfdc0332272a3340f06e99e31&smart=true&width=1020&height=575"
     }
   ]
 }
