@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 7:12 AM ET",
+  "generated_at": "Dec 28, 2026, 7:16 AM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798459964468,
+  "updated_ts": 1798460164809,
   "articles": [
     {
       "title": "Stock Futures Fall After Trump Says U.S. Struck Cuba",
@@ -557,6 +557,15 @@
   ],
   "ticker": [
     {
+      "time": "7:14 AM",
+      "title": "CNBC — Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
+      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+      "ts": 1798460072000,
+      "region": "us",
+      "snippet": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108571093-1797356418611-gettyimages-2309277510-US_STOCKS.jpeg?v=1797356555&w=1920&h=1080"
+    },
+    {
       "time": "7:01 AM",
       "title": "CNBC — Trump says U.S. launched a ‘precision strike’ against Cuba",
       "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
@@ -592,6 +601,16 @@
       "region": "us",
       "snippet": "Reports of the U.S. attack against Cuba sent oil benchmarks higher before paring gains.",
       "image": "https://images.wsj.net/im-85641015"
+    },
+    {
+      "time": "7:00 AM",
+      "title": "Bloomberg — Banco Guayaquil Braces for Loan Losses as El Niño Pounds Ecuador",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/banco-guayaquil-braces-for-loan-losses-as-el-nino-pounds-ecuador",
+      "ts": 1798459200000,
+      "region": "us",
+      "snippet": "Banco Guayaquil is setting aside more money to cover potential loan losses as a historic El Niño batters Ecuador’s nation’s farmers and shrimp producers.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "6:54 AM",
@@ -644,24 +663,6 @@
       "snippet": "The US launched an airstrike on a Cuban naval shipyard, a major escalation in the Trump administration's push to weaken the country's Communist regime. George Pollack, partner and senior analyst at Signum Global,…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "6:40 AM",
-      "title": "CityNews — Firefighter injured during east-end blaze on the Danforth",
-      "url": "https://toronto.citynews.ca/2026/12/28/firefighter-injured-during-east-end-blaze/",
-      "ts": 1798458009000,
-      "region": "ca",
-      "snippet": "A Toronto firefighter was sent to a hospital after getting injured while responding to a blaze in the east-end early Monday morning. Emergency crews were initially called to Broadview and Danforth Avenues just after…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/28/IMG_4919-scaled.jpeg"
-    },
-    {
-      "time": "6:36 AM",
-      "title": "CNBC — Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
-      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
-      "ts": 1798457812000,
-      "region": "us",
-      "snippet": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108571093-1797356418611-gettyimages-2309277510-US_STOCKS.jpeg?v=1797356555&w=1920&h=1080"
     }
   ]
 }
