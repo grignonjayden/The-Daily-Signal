@@ -1,20 +1,8 @@
 {
-  "generated_at": "Dec 28, 2026, 5:32 PM ET",
+  "generated_at": "Dec 28, 2026, 5:35 PM ET",
   "date_key": "2026-12-28",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
-    {
-      "title": "Delta flight lands safely after midair collision alert triggered in incident involving private jet",
-      "url": "https://www.cp24.com/news/world/2026/12/28/delta-flight-lands-safely-after-midair-collision-alert-triggered-in-incident-involving-private-jet/",
-      "image": "https://www.cp24.com/resizer/v2/JWXHCGRJ5VCYFHW2UDO2H3N5QM.JPG?auth=db31148e4287751e85847b635cc4fb2f9a3867d62fcb2f34e081949c58db3a0a&smart=true&width=3000&height=2073",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Infrastructure",
-      "time": "Dec 28",
-      "date": "2026-12-28T17:51:35.000Z",
-      "group": "sector"
-    },
     {
       "title": "Majority of Canadians oppose $477M government Stellantis deal: Nanos",
       "url": "https://www.cp24.com/news/canada/2026/12/28/majority-of-canadians-oppose-477m-government-stellantis-deal-nanos/",
@@ -74,42 +62,6 @@
       "time": "Dec 22",
       "date": "2026-12-22T21:40:00.000Z",
       "group": "policy"
-    },
-    {
-      "title": "Bank of Canada Media Interview – Global National News",
-      "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-global-national-news/",
-      "image": "https://www.bankofcanada.ca/wp-content/uploads/2018/05/4.jpg",
-      "source": "Bank of Canada",
-      "badge": "BoC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 18",
-      "date": "2026-12-18T12:30:30.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Second piece of legislation passes to implement Budget 2025: Canada Strong",
-      "url": "https://www.canada.ca/en/department-finance/news/2026/12/second-piece-of-legislation-passes-to-implement-budget-2025-canada-strong.html",
-      "image": "",
-      "source": "Finance Canada",
-      "badge": "FIN",
-      "analysis": false,
-      "sector": "Fiscal",
-      "time": "Dec 16",
-      "date": "2026-12-16T22:23:55.000Z",
-      "group": "policy"
-    },
-    {
-      "title": "Bank of Canada Media Interview – The Globe and Mail",
-      "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/",
-      "image": "https://www.bankofcanada.ca/wp-content/uploads/2018/05/4.jpg",
-      "source": "Bank of Canada",
-      "badge": "BoC",
-      "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 15",
-      "date": "2026-12-15T17:00:42.000Z",
-      "group": "policy"
     }
   ],
   "sources": [
@@ -150,7 +102,7 @@
     {
       "source": "Bank of Canada",
       "fetched": 20,
-      "kept": 3
+      "kept": 1
     },
     {
       "source": "CBC News",
@@ -158,34 +110,34 @@
       "kept": 2
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 4
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
-      "kept": 1
-    },
-    {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 2
+      "kept": 0
     },
     {
       "source": "CP24",
       "fetched": 200,
-      "kept": 2
+      "kept": 1
+    },
+    {
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 24,
+      "kept": 0
     },
     {
       "source": "ISED",
       "fetched": 20,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
-      "kept": 2
+      "kept": 1
     }
   ]
 }
