@@ -1,8 +1,20 @@
 {
-  "generated_at": "Dec 28, 2026, 12:33 PM ET",
+  "generated_at": "Dec 28, 2026, 1:07 PM ET",
   "date_key": "2026-12-28",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
+    {
+      "title": "Delta flight lands safely after midair collision alert triggered in incident involving private jet",
+      "url": "https://www.cp24.com/news/world/2026/12/28/delta-flight-lands-safely-after-midair-collision-alert-triggered-in-incident-involving-private-jet/",
+      "image": "https://www.cp24.com/resizer/v2/JWXHCGRJ5VCYFHW2UDO2H3N5QM.JPG?auth=db31148e4287751e85847b635cc4fb2f9a3867d62fcb2f34e081949c58db3a0a&smart=true&width=3000&height=2073",
+      "source": "CP24",
+      "badge": "CP24",
+      "analysis": false,
+      "sector": "Infrastructure",
+      "time": "Dec 28",
+      "date": "2026-12-28T17:51:35.000Z",
+      "group": "sector"
+    },
     {
       "title": "Majority of Canadians oppose $477M government Stellantis deal: Nanos",
       "url": "https://www.cp24.com/news/canada/2026/12/28/majority-of-canadians-oppose-477m-government-stellantis-deal-nanos/",
@@ -13,18 +25,6 @@
       "sector": "General",
       "time": "Dec 28",
       "date": "2026-12-28T14:00:00.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Delta flight lands safely after midair collision alert triggered in incident involving private jet",
-      "url": "https://www.cp24.com/news/world/2026/12/28/delta-flight-lands-safely-after-midair-collision-alert-triggered-in-incident-involving-private-jet/",
-      "image": "https://www.cp24.com/resizer/v2/JWXHCGRJ5VCYFHW2UDO2H3N5QM.JPG?auth=db31148e4287751e85847b635cc4fb2f9a3867d62fcb2f34e081949c58db3a0a&smart=true&width=3000&height=2073",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Infrastructure",
-      "time": "Dec 28",
-      "date": "2026-12-28T13:51:35.000Z",
       "group": "sector"
     },
     {
@@ -158,23 +158,18 @@
       "kept": 2
     },
     {
-      "source": "Finance Canada",
-      "fetched": 20,
-      "kept": 4
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
       "kept": 1
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 2
+      "source": "Finance Canada",
+      "fetched": 20,
+      "kept": 4
     },
     {
-      "source": "CP24",
-      "fetched": 200,
+      "source": "Canada Media Fund",
+      "fetched": 24,
       "kept": 2
     },
     {
@@ -185,6 +180,11 @@
     {
       "source": "C.D. Howe Institute",
       "fetched": 24,
+      "kept": 2
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
       "kept": 2
     }
   ]
