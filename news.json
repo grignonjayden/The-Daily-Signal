@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 10:34 PM ET",
+  "generated_at": "Dec 27, 2026, 10:38 PM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798428896618,
+  "updated_ts": 1798429105074,
   "articles": [
     {
       "title": "Canadian astronaut Joshua Kutryk tackles space station repairs on fourth spacewalk",
@@ -495,8 +495,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -564,6 +564,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "10:45 PM",
+      "title": "CP24 — At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
+      "url": "https://www.cp24.com/news/world/2026/12/27/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-as-heavy-rains-linked-to-el-nino-lash-region/",
+      "ts": 1798429514000,
+      "region": "ca",
+      "snippet": "A boat capsized off the coast of Ecuador in an area affected by heavy rains and floods linked to the El Niño weather pattern, leaving at least six people dead and three reported missing, authorities said Sunday.",
+      "image": "https://www.cp24.com/resizer/v2/JKOJS244OQHRZIUQ3VG5EUZGGI.jpg?auth=46b8159d79555aaaea8937beb9c46bb53bd04059ff2a995408eb72f3c04a26c9&smart=true&width=1400&height=933"
+    },
     {
       "time": "9:59 PM",
       "title": "CNBC — Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
@@ -663,15 +672,6 @@
       "region": "ca",
       "snippet": "The CIFA has lifted its containment orders for four commercial and non-commercial poultry sites in Alberta, B.C. and Manitoba after finding no cases of avian influenza.",
       "image": "https://www.cp24.com/resizer/v2/RBQD4PTMVPFBQDNUPEJMY6XVMQ.jpg?auth=f99ba7d5423402c880ab9ef88adf3bc563b29ae451201dae1202435e87efeab4&smart=true&width=1400&height=940"
-    },
-    {
-      "time": "9:03 PM",
-      "title": "CP24 — Ottawa supermarket works to keep unsold food out of landfills",
-      "url": "https://www.cp24.com/news/canada/2026/12/27/ottawa-supermarket-works-to-keep-unsold-food-out-of-landfills/",
-      "ts": 1798423392000,
-      "region": "ca",
-      "snippet": "The Westboro grocer was one of Loblaw's top performing locations in the country for food waste diversion in 2025.",
-      "image": "https://www.cp24.com/resizer/v2/6C6U725GVZENDJTHS7GYFT4O3E.jpg?auth=4ca5c6bda5965c71a6abe8b6503612afb49eba9596b5ff27f1c026d9c31e5a4d&smart=true&width=1920&height=1080"
     }
   ]
 }
