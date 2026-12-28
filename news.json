@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 8:24 AM ET",
+  "generated_at": "Dec 28, 2026, 8:28 AM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798464294804,
+  "updated_ts": 1798464495092,
   "articles": [
     {
       "title": "World shares are mixed and U.S. futures slip after U.S. launches strikes on Cuba",
@@ -141,6 +141,17 @@
       "ts": 1798455255000
     },
     {
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "snippet": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108111486-1741201315595-gettyimages-2202704152-c3a3523.jpeg?v=1797967181&w=1920&h=1080",
+      "time": "Dec 28, 8:00 AM",
+      "region": "ca",
+      "canus": true,
+      "ts": 1798462841000
+    },
+    {
       "title": "P.E.I. premier not planning early election call despite polling drop, party unrest",
       "source": "Toronto Star",
       "url": "https://www.thestar.com/news/canada/prince-edward-island/p-e-i-premier-not-planning-early-election-call-despite-polling-drop-party-unrest/article_bca6b4b2-1700-5d77-aefd-492b3605dd1d.html",
@@ -149,17 +160,6 @@
       "time": "Dec 28, 6:00 AM",
       "region": "ca",
       "ts": 1798455600000
-    },
-    {
-      "title": "Alberta town warns public to stay away from water line after snowmobiles hit it",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/canada/alberta/alberta-town-warns-public-to-stay-away-from-water-line-after-snowmobiles-hit-it/article_f1f82458-cdcd-5d7f-8953-770cb0e8970f.html",
-      "snippet": "The Alberta town of Strathmore is warning people to stay away from its temporary water line after snowmobiles struck the pipe on Christmas Day.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/cd/8cdf2dd5-009e-5dfc-9763-084ce4d18678/68b9b07b1186c.image.jpg?resize=300%2C201",
-      "time": "Dec 27, 8:04 PM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1798419840000
     }
   ],
   "articles_ca": [
@@ -252,6 +252,17 @@
       "ts": 1798460150000
     },
     {
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "snippet": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108111486-1741201315595-gettyimages-2202704152-c3a3523.jpeg?v=1797967181&w=1920&h=1080",
+      "time": "Dec 28, 8:00 AM",
+      "region": "ca",
+      "canus": true,
+      "ts": 1798462841000
+    },
+    {
       "title": "P.E.I. premier not planning early election call despite polling drop, party unrest",
       "source": "Toronto Star",
       "url": "https://www.thestar.com/news/canada/prince-edward-island/p-e-i-premier-not-planning-early-election-call-despite-polling-drop-party-unrest/article_bca6b4b2-1700-5d77-aefd-492b3605dd1d.html",
@@ -304,17 +315,6 @@
       "time": "Dec 25, 7:00 PM",
       "region": "ca",
       "ts": 1798243217000
-    },
-    {
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "snippet": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
-      "time": "Dec 24, 2:16 PM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1798139787000
     }
   ],
   "articles_us": [
@@ -493,15 +493,33 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Statistics Canada: HTTP 522 · https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics"
   ],
   "official": [
+    {
+      "title": "Energy statistics, October 2026",
+      "source": "Statistics Canada",
+      "url": "https://www.statcan.gc.ca/daily-quotidien/261224/dq261224a-eng.htm",
+      "snippet": "Primary energy production increased 3.3% year over year to 2.1 million terajoules in October, with five of six subsectors posting gains.",
+      "image": "https://www150.statcan.gc.ca/n1/daily-quotidien/261224/cg261224a001-eng.png",
+      "time": "Dec 24, 8:30 AM",
+      "ts": 1798119000000
+    },
+    {
+      "title": "Wholesale trade: Advance indicator, November 2026",
+      "source": "Statistics Canada",
+      "url": "https://www.statcan.gc.ca/daily-quotidien/261224/dq261224b-eng.htm",
+      "snippet": "Statistics Canada is providing an advance estimate of sales in the wholesale trade sector. The advance results for November indicate that wholesale sales (excluding petroleum, petroleum products, and other…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/TunneysPasture2022.jpg/330px-TunneysPasture2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 24, 8:30 AM",
+      "ts": 1798119000000
+    },
     {
       "title": "Government consults Canadians on Budget 2026 tax measures",
       "source": "Finance Canada",
@@ -545,13 +563,32 @@
   ],
   "ticker": [
     {
-      "time": "8:23 AM",
+      "time": "8:25 AM",
+      "title": "CNBC — Trump says U.S. launched a ‘precision strike’ against Cuba",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "ts": 1798464315000,
+      "region": "us",
+      "snippet": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108577590-1798449657314-gettyimages-2310972202-AFP_E3H88KE.jpeg?v=1798462286&w=1920&h=1080"
+    },
+    {
+      "time": "8:24 AM",
       "title": "CNBC — Dow futures fall 200 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
       "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
-      "ts": 1798464187000,
+      "ts": 1798464299000,
       "region": "us",
       "snippet": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
       "image": "https://image.cnbcfm.com/api/v1/image/108571093-1797356418611-gettyimages-2309277510-US_STOCKS.jpeg?v=1797356555&w=1920&h=1080"
+    },
+    {
+      "time": "8:24 AM",
+      "title": "WSJ Markets — Treasury Yields Fall After U.S. Attacks Cuba",
+      "url": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
+      "ts": 1798464240000,
+      "region": "us",
+      "snippet": "Treasury yields fell amid risk-off sentiment and high demand for safe-haven assets after Trump said the U.S. launched a strike against Cuba.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "8:15 AM",
@@ -615,15 +652,6 @@
     },
     {
       "time": "7:48 AM",
-      "title": "CNBC — Trump says U.S. launched a ‘precision strike’ against Cuba",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "ts": 1798462121000,
-      "region": "us",
-      "snippet": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577590-1798449657314-gettyimages-2310972202-AFP_E3H88KE.jpeg?v=1798462286&w=1920&h=1080"
-    },
-    {
-      "time": "7:48 AM",
       "title": "Bloomberg — US Stock Futures Today: Alphabet, Coinbase, Lockheed Martin, Nvidia",
       "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-today-alphabet-coinbase-lockheed-martin-nvidia",
       "ts": 1798462092000,
@@ -641,14 +669,6 @@
       "snippet": "Norman Roule, Transitional Threats Project senior adviser (non-resident) at CSIS and former senior US intelligence official, says Cuba does not have the ability to retaliate after the US launched airstrikes on a…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "7:45 AM",
-      "title": "Investing.com — Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.16%",
-      "url": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-016-5104514",
-      "ts": 1798461903000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEHB708Y_L.jpg"
     }
   ]
 }
