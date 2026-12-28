@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 12:24 AM ET",
+  "generated_at": "Dec 28, 2026, 12:27 AM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798435451909,
+  "updated_ts": 1798435663732,
   "articles": [
     {
       "title": "Canadian astronaut Joshua Kutryk tackles space station repairs on fourth spacewalk",
@@ -497,8 +497,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -566,6 +566,14 @@
     }
   ],
   "ticker": [
+    {
+      "time": "12:18 AM",
+      "title": "Investing.com — OpenAI revenue growth slows as Q4 results miss targets, FT reports",
+      "url": "https://www.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252",
+      "ts": 1798435110000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/moved_LYNXNPEL2U127_L.jpg"
+    },
     {
       "time": "12:18 AM",
       "title": "CP24 — 'You don't quit': Malhotra's meteoric rise continuing with Canada at world juniors",
@@ -661,14 +669,6 @@
       "ts": 1798430647000,
       "region": "us",
       "image": "https://content-media.investing.com/news/LYNXMPED0C0KP_M.jpg"
-    },
-    {
-      "time": "Dec 27",
-      "title": "Investing.com — Samsung cloud systems breached through hacked vendor, lawmaker says",
-      "url": "https://www.investing.com/news/stock-market-news/samsung-cloud-systems-breached-through-hacked-vendor-lawmaker-says-5104244",
-      "ts": 1798430082000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEM6L181_L.jpg"
     }
   ]
 }
