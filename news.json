@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 10:07 PM ET",
+  "generated_at": "Dec 27, 2026, 10:11 PM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798427268329,
+  "updated_ts": 1798427467536,
   "articles": [
     {
       "title": "Trump says he won’t sign chips export control bill but it can become law without him",
@@ -388,17 +388,6 @@
       "ts": 1798426320000
     },
     {
-      "title": "US northeast braces for another powerful winter storm",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-      "snippet": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
-      "time": "Dec 27, 5:04 PM",
-      "coverage": 2,
-      "region": "us",
-      "ts": 1798409080000
-    },
-    {
       "title": "Singapore Dollar Weakens Slightly Amid Risk-Off Sentiment",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
@@ -453,6 +442,16 @@
       "coverage": 3,
       "region": "us",
       "ts": 1798356689000
+    },
+    {
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "snippet": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "image": "https://images.mktw.net/im-81259084",
+      "time": "Dec 27, 8:02 PM",
+      "region": "us",
+      "ts": 1798419720000
     }
   ],
   "outlets": [
@@ -473,8 +472,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
