@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 27, 2026, 11:50 PM ET",
+  "generated_at": "Dec 27, 2026, 11:53 PM ET",
   "date_key": "2026-12-27",
-  "updated_ts": 1798433409683,
+  "updated_ts": 1798433623958,
   "articles": [
     {
       "title": "Canadian astronaut Joshua Kutryk tackles space station repairs on fourth spacewalk",
@@ -496,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -565,6 +565,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "11:52 PM",
+      "title": "BBC — Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "ts": 1798433561000,
+      "region": "us",
+      "snippet": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
+    },
     {
       "time": "11:41 PM",
       "title": "CNBC — Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
@@ -659,15 +668,6 @@
       "region": "ca",
       "snippet": "Nearly two years after U.S. President Donald Trump announced tariffs on Canadian goods, prompting some Canadians to cancel their travel plans, trips south of the border are picking up again.",
       "image": "https://www.cp24.com/resizer/v2/AMSXJF5AW5DMVIMQPJNS337D34.JPG?auth=c8579469567cbed2614cc5a865eda16d900978c580c891d5964d2a0e74d054dc&smart=true&width=3565&height=2532"
-    },
-    {
-      "time": "10:45 PM",
-      "title": "CP24 — At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
-      "url": "https://www.cp24.com/news/world/2026/12/27/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-as-heavy-rains-linked-to-el-nino-lash-region/",
-      "ts": 1798429514000,
-      "region": "ca",
-      "snippet": "A boat capsized off the coast of Ecuador in an area affected by heavy rains and floods linked to the El Niño weather pattern, leaving at least six people dead and three reported missing, authorities said Sunday.",
-      "image": "https://www.cp24.com/resizer/v2/JKOJS244OQHRZIUQ3VG5EUZGGI.jpg?auth=46b8159d79555aaaea8937beb9c46bb53bd04059ff2a995408eb72f3c04a26c9&smart=true&width=1400&height=933"
     }
   ]
 }
