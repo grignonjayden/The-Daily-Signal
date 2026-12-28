@@ -8,9 +8,11 @@ const FIN_STRONG = /\b(stock ?markets?|stocks?|equities|tsx|s&p 500|nasdaq|dow j
 // Words that are about money in a business outlet but not always elsewhere ("shares a story", "gold medal", "signs a deal").
 const FIN_WEAK = /\b(shares?|markets?|economic|profits?|revenue|sales|(?<!big )deal|tariffs?|fed|bonds?|yields?|treasur(y|ies)|oil|gold|silver|copper|lumber|dollar|currency|banks?|lenders?|loans?|debt|deficit|budget|tax(es)?|exports?|imports?|prices?|costs?|fund|funds|funding|invest\w*|valuation|billion|million|trillion|chipmakers?|automakers?|retailers?|insurers?|ceo|cfo|companies|startup|rally|slump|forecast|guidance|commodit(y|ies)|futures|settlement)\b/i;
 const NOT_FIN = /\b(world juniors|olympic|playoffs?|goalie|hockey|nba|nfl|nhl|mlb|movie|film|album|concert|recipe|horoscope|obituary|dead at|killed|stabb\w*|shooting|homicide|murder|crash(es)? on highway|collision|smash-and-grab|arrested|snow|storm|weather|lottery)\b/i;
+// Stock-pick columns and data-feed stubs: TDS never tells anyone what to buy.
+const PICKS = /\b(investment case|stocks? to (buy|own|watch|sell)|should you buy|best stocks?|top (stock )?picks?|buy the dip|strategy does better|price target|market talk|time to buy|worth buying|analysts? (love|like))\b/i;
 export function isFinancial(i) {
   const t = i.title || '';
-  if (NOT_FIN.test(t)) return false;
+  if (NOT_FIN.test(t) || PICKS.test(t)) return false;
   return FIN_STRONG.test(t) || (FINANCE_OUTLETS.has(i.source) && FIN_WEAK.test(t));
 }
 
@@ -45,7 +47,7 @@ export function debateFor(i) {
   if (i.region !== 'ca') return null;
   const t = i.title || '', all = t + ' ' + (i.snippet || '');
   if (NOT_DEBATE.test(t) || LOCAL_CRIME.test(t)) return null;
-  const strong = HEAT_STRONG.test(all), heat = strong || HEAT.test(t);
+  const strong = HEAT_STRONG.test(all), heat = strong || HEAT.test(all);
   if (!heat) return null;
   const topic = DEBATES.find(([, re]) => re.test(t)) || (strong ? DEBATES.find(([, re]) => re.test(all)) : null);
   if (!topic && !strong) return null;

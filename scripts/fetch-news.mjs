@@ -236,10 +236,11 @@ const articlesCa = pickStories(recent.filter(i => i.region === 'ca'), PER_SOURCE
 const articlesUs = pickStories(recent.filter(i => i.region !== 'ca'), PER_SOURCE, MAX_ARTICLES);
 // Uses the widest window only when the normal one is thin (weekends, holidays).
 const within = (list, h, wide, min) => { const a = list.filter(i => ageHrs(i) <= h); return a.length >= min ? a : list.filter(i => ageHrs(i) <= wide); };
-// Financial news: strictly money stories, newest first (Canadian and U.S.).
+// Financial news: strictly money stories, newest first, with Canadian ones counted as 6 hours newer so they aren't crowded out.
+const finAge = i => ageHrs(i) - (i.region === 'ca' ? 6 : 0);
 const financeAll = news.filter(isFinancial);
 financeAll.forEach(i => { i.fin = true; });
-const finance = pickStories(within(financeAll, FINANCE_MAX_H, 60, 8).sort((a, b) => b.date - a.date), FINANCE_PER_SOURCE, MAX_FINANCE);
+const finance = pickStories(within(financeAll, FINANCE_MAX_H, 60, 8).sort((a, b) => finAge(a) - finAge(b)), FINANCE_PER_SOURCE, MAX_FINANCE);
 // Controversial in Canada: stories people are arguing about, with links to how other outlets covered them.
 const debateScore = i => (i._debate.strong ? 4 : 0) + (i.coverage - 1) * 2 - ageHrs(i) / 6;
 news.forEach(i => { i._debate = debateFor(i); });

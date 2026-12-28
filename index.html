@@ -2402,7 +2402,7 @@ function renderNews(data, dateKey) {
   }
 
   // Dec 28 (Jayden): strictly financial news, then the Canadian stories people are arguing about
-  if (data.finance && data.finance.length) mainPanel.appendChild(newsSection('Financial news', 'coin', 'Only money stories: markets, companies, jobs, rates and prices. Newest first.', data.finance, 5, data));
+  if (data.finance && data.finance.length) mainPanel.appendChild(newsSection('Financial news', 'coin', 'Only money stories: markets, companies, jobs, rates and prices. Recent stories first, with Canadian ones given priority.', data.finance, 5, data));
   if (data.debates && data.debates.length) mainPanel.appendChild(newsSection('Controversial in Canada', 'maple', 'Canadian stories people disagree about. TDS doesn’t take a side: each one shows what the debate is about, and how other outlets covered it when more than one did.', data.debates, 4, data));
 
   const REG = NEWS_UI.region;
