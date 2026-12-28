@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 4:40 PM ET",
+  "generated_at": "Dec 28, 2026, 4:44 PM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798494041715,
+  "updated_ts": 1798494262402,
   "articles": [
     {
       "title": "Hundreds celebrate U.S. strikes on Cuba in Miami’s Little Havana neighbourhood",
@@ -10,7 +10,7 @@
       "snippet": "Hundreds of people flooded Miami’s Little Havana neighbourhood, the centre of the Cuban expatriate community, before dawn Monday to celebrate the news of U.S. military airstrikes on Cuba, cramming into the streets in…",
       "image": "https://www.cp24.com/resizer/v2/4UN4LPALT4KL3QJSQDVO3NZ6D4.jpg?auth=1681d74ffa6fd1a76c0e265b0caed74d9dbbd4ef2507c488a45481b03a22f974&smart=true&width=1400&height=933",
       "time": "Dec 28, 4:25 PM",
-      "coverage": 13,
+      "coverage": 12,
       "region": "us",
       "ts": 1798493102000
     },
@@ -21,7 +21,7 @@
       "snippet": "Plus, skyrocketing health costs hit jobs and pay, and Trump warns a Chinese attack on Taiwan could be ‘inevitable’ due to a chip export bill",
       "image": "https://images.wsj.net/im-77661411",
       "time": "Dec 28, 6:01 AM",
-      "coverage": 11,
+      "coverage": 10,
       "region": "us",
       "ts": 1798455660000
     },
@@ -168,7 +168,7 @@
       "snippet": "Prime Minister Mark Carney said Canada is “deeply concerned” after the U.S. launched air strikes against Cuba on Monday.",
       "image": "https://www.ctvnews.ca/resizer/v2/KRJNZQQBVOLY4FAPQDZUWDKP6Q.jpg?auth=1260f7f3558c64c50c8a01480a2c370176da48df81caf10908ae950182a8f028&smart=true&width=1400&height=933",
       "time": "Dec 28, 4:09 PM",
-      "coverage": 12,
+      "coverage": 11,
       "region": "ca",
       "canus": true,
       "ts": 1798492175000
@@ -326,7 +326,7 @@
       "snippet": "Hundreds of people flooded Miami’s Little Havana neighbourhood, the centre of the Cuban expatriate community, before dawn Monday to celebrate the news of U.S. military airstrikes on Cuba, cramming into the streets in…",
       "image": "https://www.cp24.com/resizer/v2/4UN4LPALT4KL3QJSQDVO3NZ6D4.jpg?auth=1681d74ffa6fd1a76c0e265b0caed74d9dbbd4ef2507c488a45481b03a22f974&smart=true&width=1400&height=933",
       "time": "Dec 28, 4:25 PM",
-      "coverage": 13,
+      "coverage": 12,
       "region": "us",
       "ts": 1798493102000
     },
@@ -337,7 +337,7 @@
       "snippet": "Plus, skyrocketing health costs hit jobs and pay, and Trump warns a Chinese attack on Taiwan could be ‘inevitable’ due to a chip export bill",
       "image": "https://images.wsj.net/im-77661411",
       "time": "Dec 28, 6:01 AM",
-      "coverage": 11,
+      "coverage": 10,
       "region": "us",
       "ts": 1798455660000
     },
@@ -549,19 +549,29 @@
   ],
   "ticker": [
     {
-      "time": "4:34 PM",
+      "time": "4:40 PM",
+      "title": "Bloomberg — Trump Says “We’re Not Finished” After US Strikes",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-we-re-not-finished-after-us-strikes-video",
+      "ts": 1798494011000,
+      "region": "us",
+      "snippet": "President Donald Trump launched airstrikes against Cuba on Monday and threatened further military action if talks with Havana fail to yield results, marking a major escalation in the administration’s push to weaken —…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "4:39 PM",
       "title": "WSJ Markets — U.S. Stocks Decline Slightly After Cuba Strike",
       "url": "https://www.wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a?mod=rss_markets_main",
-      "ts": 1798493640000,
+      "ts": 1798493940000,
       "region": "us",
-      "snippet": "U.S. stocks ended modestly lower, as investors are hopeful a U.S. strike on Cuba overnight won’t evolve into a bigger conflict.",
+      "snippet": "U.S. stocks ended modestly lower, as investors hope a U.S. strike on Cuba overnight won’t evolve into a bigger conflict.",
       "image": "https://images.wsj.net/im-11498499"
     },
     {
       "time": "4:33 PM",
       "title": "CP24 — ‘Violation of international law’: World leaders react to U.S. strikes on Cuba. Live updates here.",
-      "url": "https://www.cp24.com/news/world/2026/12/28/canada-is-deeply-concerned-carney-responds-after-us-military-strikes-on-cuba-live-updates-here/",
-      "ts": 1798493587000,
+      "url": "https://www.cp24.com/news/world/2026/12/28/violation-of-international-law-world-leaders-react-to-us-strikes-on-cuba-live-updates-here/",
+      "ts": 1798493599000,
       "region": "us",
       "snippet": "Donald Trump said the U.S. launched a series of airstrikes on a Cuban naval shipyard after months of threats and a tightening economic stranglehold on the island, which has worsened living conditions for Cubans.",
       "image": "https://www.cp24.com/resizer/v2/GA56OXEZHJGIDMRUJGDVTPA4UU.jpg?auth=00a3649d8ba28aba7b1de99536a9272fce7c4949c396e649c198f09be0d6c724&smart=true&width=3000&height=1688"
@@ -646,15 +656,6 @@
       "region": "us",
       "snippet": "U.S. futures slipped Monday and oil prices climbed after the United States announced it launched strikes on Cuba’s drone and missile program.",
       "image": "https://www.cp24.com/resizer/v2/VVJJMLQB37T2KU4L3FCJPT4A6E.jpg?auth=ce55cf8108c0c60aa3f9acddec353d6a7d9aaf330779bda38c46deb5fa0d1246&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "4:01 PM",
-      "title": "CityNews — Michael Garron Hospital activates hold and secure protocol",
-      "url": "https://toronto.citynews.ca/2026/12/28/michael-garron-hospital-activates-hold-and-secure/",
-      "ts": 1798491668000,
-      "region": "ca",
-      "snippet": "Toronto police say their explosives disposal unit is at Michael Garron Hospital as it activates a hold and secure protocol on Monday afternoon. Police say they were called to the hospital in East York just after 2:30…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/06/19/Michael-Garron-hospital-emergency-room.jpg"
     }
   ]
 }
