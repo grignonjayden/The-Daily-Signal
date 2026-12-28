@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 2:37 PM ET",
+  "generated_at": "Dec 28, 2026, 2:40 PM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798486628707,
+  "updated_ts": 1798486831266,
   "articles": [
     {
       "title": "‘Canada is deeply concerned’: Carney responds after U.S. military strikes on Cuba. Live updates here",
@@ -277,17 +277,6 @@
       "ts": 1798482703000
     },
     {
-      "title": "Behind the Montreal company testing medical technology in space",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/28/behind-the-montreal-company-testing-medical-technology-in-space/",
-      "snippet": "MONTREAL — In a room simulating a doctor’s office on a moon base, Frédéric Lemaire asks an artificial intelligence assistant which medications he can administer for pain relief.",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/68c327bb77c9485a1833ee90375cdb387cf8cf1347f380ffe58d7d3bf4efff5c.jpg",
-      "time": "Dec 28, 6:00 AM",
-      "coverage": 2,
-      "region": "ca",
-      "ts": 1798455603000
-    },
-    {
       "title": "When will banks step up and reassure us about the AI risk to our money?",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/investing/personal-finance/article-when-will-banks-step-up-and-reassure-us-about-the-ai-risk-to-our-money/",
@@ -296,6 +285,16 @@
       "time": "Dec 28, 1:00 PM",
       "region": "ca",
       "ts": 1798480800000
+    },
+    {
+      "title": "Bandits slam car into Ossington vintage store but make off with nothing, store says",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/28/thieves-slam-car-into-ossington-vintage-store/",
+      "snippet": "Toronto police are investigating an attempted burglary at a vintage store in the Ossington area early Monday morning. Officers were called to I Miss You Vintage at 63 Ossington Avenue, north of Queen Street, just…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/28/Image-14-scaled.jpg",
+      "time": "Dec 28, 11:30 AM",
+      "region": "ca",
+      "ts": 1798475448000
     },
     {
       "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
@@ -497,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -556,6 +555,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "2:37 PM",
+      "title": "CNBC — The housing market is still struggling, but prices keep rising. Here's why",
+      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+      "ts": 1798486662000,
+      "region": "us",
+      "snippet": "Home sales are falling, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560266-1795803602408-gettyimages-2305797078-261121_tohomes_111.jpeg?v=1795803714&w=1920&h=1080"
+    },
     {
       "time": "2:35 PM",
       "title": "CP24 — Peel police boost patrols at Sikh gurdwaras in wake of California shooting",
@@ -654,15 +662,6 @@
       "region": "world",
       "snippet": "Russia’s President Vladimir Putin on Monday confirmed that a Russian cruise missile crossed into Finland last week in what he called an “unintentional” incident.",
       "image": "https://www.cp24.com/resizer/v2/AYXCDVMZXHET5P6P77M7D6FVHE.jpg?auth=8bf03a0e58592ccbb3ccb20b93b267d8b9108550c2cb8e96a68c77fed2fcda67&smart=true&width=1400&height=1006"
-    },
-    {
-      "time": "2:02 PM",
-      "title": "CTV News — Canada issues travel advisory for Cuba",
-      "url": "https://www.ctvnews.ca/canada/article/canada-issues-travel-advisory-for-cuba/",
-      "ts": 1798484522000,
-      "region": "ca",
-      "snippet": "Ottawa has updated its travel advisory for Cuba, as the U.S. launches “precision strikes” on the country.",
-      "image": "https://www.ctvnews.ca/resizer/v2/4OPBQYADHIJM44DDWXNX5X4W6I.jpg?auth=e94c86b8d1d006eda647e2ea10103debac58fe4b08d1815c2bc0f51f30362510&smart=true&width=1400&height=933"
     }
   ]
 }
