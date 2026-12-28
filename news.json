@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 6:38 PM ET",
+  "generated_at": "Dec 28, 2026, 6:41 PM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798501119032,
+  "updated_ts": 1798501317006,
   "articles": [
     {
       "title": "PM Carney speaks out on U.S. strikes on Cuba",
@@ -508,11 +508,11 @@
       "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
       "snippet": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory.",
       "image": "https://image.cnbcfm.com/api/v1/image/108556533-1795189630976-gettyimages-2306070268-mms16298_cwclsmid.jpeg?v=1795189734&w=1920&h=1080",
-      "time": "Dec 28, 6:37 PM",
+      "time": "Dec 28, 6:39 PM",
       "region": "us",
       "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "fin": true,
-      "ts": 1798501073000
+      "ts": 1798501174000
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 29",
@@ -749,9 +749,9 @@
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -779,6 +779,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "6:49 PM",
+      "title": "CP24 — An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say",
+      "url": "https://www.cp24.com/news/world/2026/12/28/an-attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria-a-lawmaker-and-residents-say/",
+      "ts": 1798501799000,
+      "region": "ca",
+      "snippet": "Gunmen in northwestern Nigeria killed at least 18 people over the weekend, a lawmaker and residents said Monday, the latest such attack in a region plagued by armed violence, militant attacks, banditry and kidnappings.",
+      "image": "https://www.cp24.com/resizer/v2/GDOKZV3YJCTCHV7UOTXLJHOGD4.jpg?auth=cfef9c4522b50ee1dfa6cfb9f70848df3338fe6e402a63a4fc8b1f9d0ff23dcc&smart=true&width=1400&height=933"
+    },
     {
       "time": "6:33 PM",
       "title": "CTV News — OPP officer says he’s been ‘thrown away like a broken toy’ in aftermath of fatal shooting",
@@ -877,15 +886,6 @@
       "region": "ca",
       "snippet": "Avalanche Canada has extended a special warning about heightened avalanche danger across parts of Alberta and Interior British Columbia, urging anyone heading into the backcountry to use extra caution.",
       "image": "https://www.cp24.com/resizer/v2/SZTMS6XHSVFKTKLV3FDXC3US5U.png?auth=c37ec884fa0f3554f3c81b0f6c8c97a32bdf50dd9fcf0d708f5897024de639fb&smart=true&width=1920&height=1080"
-    },
-    {
-      "time": "5:35 PM",
-      "title": "CP24 — Montreal’s first winter storm of the season begins Monday evening",
-      "url": "https://www.cp24.com/news/canada/2026/12/28/first-major-winter-storm-of-the-season-heading-to-montreal-monday-night/",
-      "ts": 1798497338000,
-      "region": "ca",
-      "snippet": "The City of Montreal says it has deployed nearly 1,000 personnel and equipment across the city as it prepares for the first snowstorm of the season, which is forecast to begin Monday evening.",
-      "image": "https://www.cp24.com/resizer/v2/MMPXRW2KMNCINJ3AS3GXF4GBLA.JPG?auth=6014f9df63d18e41435957269672c0de1e9ac67498e3f86ff173cc7e3bb2e9ce&smart=true&width=7574&height=5004"
     }
   ]
 }
