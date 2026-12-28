@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 10:31 AM ET",
+  "generated_at": "Dec 28, 2026, 10:34 AM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798471865478,
+  "updated_ts": 1798472064177,
   "articles": [
     {
       "title": "World shares are mixed and U.S. futures slip after U.S. launches strikes on Cuba",
@@ -22,7 +22,7 @@
       "snippet": "Plus, skyrocketing health costs hit jobs and pay, and Trump warns a Chinese attack on Taiwan could be ‘inevitable’ due to a chip export bill",
       "image": "https://images.wsj.net/im-77661411",
       "time": "Dec 28, 6:01 AM",
-      "coverage": 8,
+      "coverage": 9,
       "region": "us",
       "ts": 1798455660000
     },
@@ -106,19 +106,6 @@
       "ts": 1798381620000
     },
     {
-      "title": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/us-strike-on-cuba-sends-dollar-higher-equity-futures-lower",
-      "snippet": "The dollar rose after the US launched a “precision” strike on Cuba.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 28, 6:26 AM",
-      "coverage": 4,
-      "region": "us",
-      "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
-      "ts": 1798457217000
-    },
-    {
       "title": "Trump says he will let export control bill become law without his signature",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
@@ -162,6 +149,17 @@
       "coverage": 3,
       "region": "us",
       "ts": 1798466366000
+    },
+    {
+      "title": "Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach",
+      "source": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/27/toronto-maple-leafs-hire-gerard-gallant-interim-head-coach-replacing-jim-hiller/",
+      "snippet": "Jim Hiller lasted just 40 games with the Maple Leafs. Toronto fired its first-year head coach on Sunday night with the Original Six franchise languishing in the Eastern Conference basement with a 12-21-7 record,…",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/06/17/Jim-Hiller.jpg",
+      "time": "Dec 27, 11:11 PM",
+      "coverage": 3,
+      "region": "ca",
+      "ts": 1798431098000
     }
   ],
   "articles_ca": [
@@ -339,7 +337,7 @@
       "snippet": "Plus, skyrocketing health costs hit jobs and pay, and Trump warns a Chinese attack on Taiwan could be ‘inevitable’ due to a chip export bill",
       "image": "https://images.wsj.net/im-77661411",
       "time": "Dec 28, 6:01 AM",
-      "coverage": 8,
+      "coverage": 9,
       "region": "us",
       "ts": 1798455660000
     },
@@ -367,19 +365,6 @@
       "ts": 1798459200000
     },
     {
-      "title": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/us-strike-on-cuba-sends-dollar-higher-equity-futures-lower",
-      "snippet": "The dollar rose after the US launched a “precision” strike on Cuba.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 28, 6:26 AM",
-      "coverage": 4,
-      "region": "us",
-      "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
-      "ts": 1798457217000
-    },
-    {
       "title": "Trump says he will let export control bill become law without his signature",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
@@ -401,6 +386,19 @@
       "coverage": 3,
       "region": "us",
       "ts": 1798466366000
+    },
+    {
+      "title": "Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Curb News | Stock Movers",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/defense-stocks-move-on-cuba-strike-nvidia-falls-video",
+      "snippet": "On this episode of Stock Movers: - Lockheed Martin (LMT) is higher this morning along with other defense stocks amid the US precision strike on Cuba. - Nvidia (NDVA) shares are falling after President Trump signaled…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 28, 9:28 AM",
+      "coverage": 2,
+      "region": "us",
+      "affects": "Canada shares North American defence with the U.S. through NORAD and NATO.",
+      "ts": 1798468110000
     },
     {
       "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
@@ -498,8 +496,8 @@
   ],
   "feeds_failed": [
     "Yahoo Finance: HTTP 404 · https://finance.yahoo.com/news/rssindex",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -577,6 +575,25 @@
       "image": "https://www.cp24.com/resizer/v2/4EKGLCNJUX3FV4EVXHVCTWC4WI.jpg?auth=e3b764dc60d99069ef056a6cd18e2d50c29af0cdbeef7d4b746c7e1125d29bfc&smart=true&width=1400&height=933"
     },
     {
+      "time": "10:29 AM",
+      "title": "CP24 — U.S. goods trade deficit hits a record on AI-led imports surge",
+      "url": "https://www.cp24.com/news/money/2026/12/28/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge/",
+      "ts": 1798471768000,
+      "region": "us",
+      "snippet": "The U.S. trade deficit in goods surged to a record in November as frenetic artificial intelligence investment again drove up imports of the high-tech materials and equipment being used in the buildout, government…",
+      "image": "https://www.cp24.com/resizer/v2/6AOB5YLCCIY6X4DGNSFXFQ3FUA.jpg?auth=77ba6a4d45eb112c895cd9136707bcd8bb82549b3e0a1d766f32a607a6544768&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "10:29 AM",
+      "title": "Bloomberg — Trump Has ‘Obligation’ to Strike Cuba Over Weapons, Rubio Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-has-obligation-to-hit-cuba-over-weapons-rubio-video",
+      "ts": 1798471740000,
+      "region": "us",
+      "snippet": "Secretary of State Marco Rubio says it is “unacceptable” for Cuba to possess “sophisticated offensive drone capabilities” as he addresses the United States’ airstrike on a Cuban naval shipyard. (Source: Bloomberg)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "10:28 AM",
       "title": "CP24 — A company with ties to the GTA says it can turn any basketball hoop into a ‘smart hoop.’ Here is how",
       "url": "https://www.cp24.com/local/toronto/2026/12/28/a-company-with-ties-to-the-gta-says-it-can-turn-any-basketball-hoop-into-a-smart-hoop-here-is-how/",
@@ -592,6 +609,15 @@
       "ts": 1798471548000,
       "region": "us",
       "image": "https://image.cnbcfm.com/api/v1/image/108577727-1798470412293-108577727-17984698622026-12-28t145603z_1565337545_rc22hpawzrwo_rtrmadp_0_usa-trump-1.jpg?v=1798470497&w=1920&h=1080"
+    },
+    {
+      "time": "10:25 AM",
+      "title": "CP24 — U.S. strikes Cuba in a major escalation after threatening the island for months",
+      "url": "https://www.cp24.com/news/world/2026/12/28/cuba-orders-us-diplomats-out-of-havana-after-early-morning-attack/",
+      "ts": 1798471524000,
+      "region": "us",
+      "snippet": "U.S. President Donald Trump said Monday that the U.S. launched military strikes on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that…",
+      "image": "https://www.cp24.com/resizer/v2/GA56OXEZHJGIDMRUJGDVTPA4UU.jpg?auth=00a3649d8ba28aba7b1de99536a9272fce7c4949c396e649c198f09be0d6c724&smart=true&width=3000&height=1688"
     },
     {
       "time": "10:24 AM",
@@ -644,30 +670,6 @@
       "ts": 1798471277000,
       "region": "us",
       "image": "https://content-media.investing.com/news/Crudeoil_800x533_L_1629277580.jpg"
-    },
-    {
-      "time": "10:19 AM",
-      "title": "Investing.com — Why is Lam Research stock climbing today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-lam-research-stock-climbing-today-93CH-5104803",
-      "ts": 1798471140000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXNPEC180BO_M.jpg"
-    },
-    {
-      "time": "10:18 AM",
-      "title": "Investing.com — Why is SK hynix stock sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-sliding-today-93CH-5104802",
-      "ts": 1798471134000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXNPEC0E0NI_M.jpg"
-    },
-    {
-      "time": "10:18 AM",
-      "title": "Investing.com — Why is Photronics stock climbing today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-photronics-stock-climbing-today-93CH-5104801",
-      "ts": 1798471130000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXNPEC3B0CQ_M.jpg"
     }
   ]
 }
