@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 5:23 AM ET",
+  "generated_at": "Dec 29, 2026, 5:26 AM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798539804449,
+  "updated_ts": 1798539983633,
   "articles": [
     {
       "title": "Carney says U.S. must respect Cuba’s territorial independence after strikes",
@@ -773,13 +773,13 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: The operation was aborted due to timeout · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
@@ -804,6 +804,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "5:23 AM",
+      "title": "CNBC — U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+      "ts": 1798539833000,
+      "region": "us",
+      "snippet": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108577888-17984867322026-12-28t165943z_207925687_rc24hpac33tm_rtrmadp_0_cuba-crisis-usa.jpeg?v=1798486757&w=1920&h=1080"
+    },
     {
       "time": "5:14 AM",
       "title": "CP24 — Carly Rae Jepsen looks ahead to 'packed' 2027 with North American tour, Broadway show",
@@ -902,15 +911,6 @@
       "region": "us",
       "snippet": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3768x2524+0+0/resize/3768x2524!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fb8%2F8d%2F8a0e17294694872f89a1cda2bdcd%2Fgettyimages-2267141542-1.jpg"
-    },
-    {
-      "time": "4:55 AM",
-      "title": "CNBC — Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "ts": 1798538134000,
-      "region": "us",
-      "snippet": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577803-1798498280769-108577803-17984779362026-12-28t155437z_2091283468_rc23hpap1qwu_rtrmadp_0_usa-trump.jpg?v=1798498318&w=1920&h=1080"
     }
   ]
 }
