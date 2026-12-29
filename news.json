@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 1:00 AM ET",
+  "generated_at": "Dec 29, 2026, 1:03 AM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798524048492,
+  "updated_ts": 1798524227312,
   "articles": [
     {
       "title": "China’s Wang Yi opposes U.S. strikes on Cuba, cites international law",
@@ -55,11 +55,11 @@
       "url": "https://www.ctvnews.ca/canada/article/pm-carney-speaks-out-on-us-strikes-on-cuba/",
       "snippet": "Prime Minister Mark Carney said Canada is 'deeply concerned' after the U.S. launched air strikes against Cuba on Monday.",
       "image": "https://www.ctvnews.ca/resizer/v2/KRJNZQQBVOLY4FAPQDZUWDKP6Q.jpg?auth=1260f7f3558c64c50c8a01480a2c370176da48df81caf10908ae950182a8f028&smart=true&width=1400&height=933",
-      "time": "Dec 28, 9:11 PM",
+      "time": "Dec 29, 1:11 AM",
       "coverage": 5,
       "region": "ca",
       "canus": true,
-      "ts": 1798510268000
+      "ts": 1798524668000
     },
     {
       "title": "One Canadian dead, three other Canadians detained in Mexico: Global Affairs",
@@ -129,17 +129,6 @@
       "ts": 1798486258000
     },
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "snippet": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-      "time": "Dec 28, 3:29 AM",
-      "coverage": 6,
-      "region": "us",
-      "ts": 1798446563000
-    },
-    {
       "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
@@ -162,6 +151,17 @@
       "coverage": 4,
       "region": "ca",
       "ts": 1798460150000
+    },
+    {
+      "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+      "snippet": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108578019-1798508678174-gettyimages-2296772361-kbd20865_qkon9qxn.jpeg?v=1798508700&w=1920&h=1080",
+      "time": "Dec 28, 11:42 PM",
+      "coverage": 3,
+      "region": "us",
+      "ts": 1798519362000
     }
   ],
   "articles_ca": [
@@ -390,17 +390,6 @@
       "ts": 1798486258000
     },
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "snippet": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-      "time": "Dec 28, 3:29 AM",
-      "coverage": 6,
-      "region": "us",
-      "ts": 1798446563000
-    },
-    {
       "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
@@ -437,6 +426,17 @@
       "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
       "fin": true,
       "ts": 1798502865000
+    },
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "snippet": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+      "time": "Dec 28, 3:29 AM",
+      "coverage": 5,
+      "region": "us",
+      "ts": 1798446563000
     },
     {
       "title": "U.S. goods trade deficit hits a record on AI-led imports surge",
@@ -536,7 +536,7 @@
       "title": "Saudi Prince Alwaleed’s Firm Sells $2 Billion of Global Stocks",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
-      "snippet": "Saudi Prince Alwaleed bin Talal’s Kingdom Holding Co. said it sold part of its stakes in more than ten of its international investments for more than $2 billion, as it continues to reshape its investment portfolio.",
+      "snippet": "Saudi Prince Alwaleed bin Talal’s Kingdom Holding Co. sold part of its stakes in more than ten of its international investments for about $2 billion as it continues to reshape its portfolio.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 29, 12:24 AM",
@@ -772,7 +772,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc"
   ],
   "official": [
     {
