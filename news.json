@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 6:02 AM ET",
+  "generated_at": "Dec 29, 2026, 6:06 AM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798542179315,
+  "updated_ts": 1798542366028,
   "articles": [
     {
       "title": "Carney says U.S. must respect Cuba’s territorial independence after strikes",
@@ -779,7 +779,7 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc"
+    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en"
   ],
   "official": [
     {
@@ -803,6 +803,32 @@
     }
   ],
   "ticker": [
+    {
+      "time": "6:02 AM",
+      "title": "WSJ Markets — How Trump Landed on a Warning Shot for Cuba",
+      "url": "https://www.wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_markets_main",
+      "ts": 1798542120000,
+      "region": "us",
+      "snippet": "Plus, Wall Street’s capital bonanza is about to get more intense, and Ohio State places a risky bet on an “AI-first” education.",
+      "image": "https://images.wsj.net/im-45069897"
+    },
+    {
+      "time": "6:00 AM",
+      "title": "Globe and Mail — How the AI training gap is creating a new divide in the workplace",
+      "url": "https://www.theglobeandmail.com/business/technology/article-artificial-intelligence-training-gap-creating-divide-workplace/",
+      "ts": 1798542000000,
+      "region": "ca",
+      "snippet": "Executives receive training on the technology at nearly twice the rate of non-executive professionals",
+      "image": "https://www.theglobeandmail.com/resizer/v2/ILGSNTAIXVH4XF66OW4I3BEBCM.JPG?auth=1fba7205f899b6e5ecad52d636cd1af19bbc8bcf406f2ee5f943b5a9a9a9a57f&smart=true&width=8192&height=5464"
+    },
+    {
+      "time": "5:56 AM",
+      "title": "Investing.com — Metlen sells 155 MW battery storage projects in Germany to Nofar",
+      "url": "https://www.investing.com/news/stock-market-news/metlen-sells-155-mw-battery-storage-projects-in-germany-to-nofar-93CH-5105843",
+      "ts": 1798541817000,
+      "region": "world",
+      "image": "https://content-media.investing.com/news/LYNXMPEDAF0IH_M.jpg"
+    },
     {
       "time": "5:55 AM",
       "title": "CP24 — Singapore’s Seatrium bags over US$2.3 billion contract for Mexico LNG project",
@@ -881,32 +907,6 @@
       "ts": 1798539857000,
       "region": "us",
       "image": "https://content-media.investing.com/news/LYNXMPEB4S15M_M.jpg"
-    },
-    {
-      "time": "5:23 AM",
-      "title": "CNBC — U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
-      "ts": 1798539833000,
-      "region": "us",
-      "snippet": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577888-17984867322026-12-28t165943z_207925687_rc24hpac33tm_rtrmadp_0_cuba-crisis-usa.jpeg?v=1798486757&w=1920&h=1080"
-    },
-    {
-      "time": "5:19 AM",
-      "title": "Investing.com — Jefferies comments as CXMT removed from US military list on technicality, not policy shift",
-      "url": "https://www.investing.com/news/stock-market-news/jefferies-comments-as-cxmt-removed-from-us-military-list-on-technicality-not-policy-shift-93CH-5105828",
-      "ts": 1798539572000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXNPEB7Q0U9_M.jpg"
-    },
-    {
-      "time": "5:14 AM",
-      "title": "CP24 — Carly Rae Jepsen looks ahead to 'packed' 2027 with North American tour, Broadway show",
-      "url": "https://www.cp24.com/news/entertainment/2026/12/29/carly-rae-jepsen-looks-ahead-to-packed-2027-with-north-american-tour-broadway-show/",
-      "ts": 1798539262000,
-      "region": "ca",
-      "snippet": "The Canadian singer-songwriter released a 24-track double album, saw an old song reach new heights thanks to a popular video game, and she welcomed her first child.",
-      "image": "https://www.cp24.com/resizer/v2/CQTPP62LBT7DLX4YXZKDDW2SU4.jpg?auth=f435790b6cb44019696b4910a4ea0a4f041fbf67dae8dadbf0e13977a7cc04f1&smart=true&width=1400&height=933"
     }
   ]
 }
