@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 6:09 AM ET",
+  "generated_at": "Dec 29, 2026, 6:12 AM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798542546036,
+  "updated_ts": 1798542725109,
   "articles": [
     {
       "title": "Carney says U.S. must respect Cuba’s territorial independence after strikes",
@@ -33,7 +33,7 @@
       "snippet": "Driver of the vehicle, an 85-year-old man, was taken to hospital in critical condition and later died in hospital",
       "image": "https://www.theglobeandmail.com/resizer/v2/35T5G5ZOKJEMTL4APIH7EHRIUY.jpg?auth=acdda8a735f13287aea3db52da664a4d7b6c7c9a0668adf65558b6b2e1e39455&smart=true&width=4258&height=2817",
       "time": "Dec 28, 8:42 PM",
-      "coverage": 6,
+      "coverage": 5,
       "region": "ca",
       "ts": 1798508572000
     },
@@ -187,7 +187,7 @@
       "snippet": "Driver of the vehicle, an 85-year-old man, was taken to hospital in critical condition and later died in hospital",
       "image": "https://www.theglobeandmail.com/resizer/v2/35T5G5ZOKJEMTL4APIH7EHRIUY.jpg?auth=acdda8a735f13287aea3db52da664a4d7b6c7c9a0668adf65558b6b2e1e39455&smart=true&width=4258&height=2817",
       "time": "Dec 28, 8:42 PM",
-      "coverage": 6,
+      "coverage": 5,
       "region": "ca",
       "ts": 1798508572000
     },
@@ -778,7 +778,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en"
   ],
   "official": [
     {
@@ -802,6 +803,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "6:06 AM",
+      "title": "CP24 — Rents are rising in Ontario once again. Here is what tenants need to know",
+      "url": "https://www.cp24.com/local/toronto/2026/12/29/rents-are-rising-in-ontario-once-again-here-is-what-tenants-need-to-know/",
+      "ts": 1798542417000,
+      "region": "ca",
+      "snippet": "Toronto’s rental market is showing signs of another shift and with rents beginning to climb again tenants are facing renewed financial pressure.",
+      "image": "https://www.cp24.com/resizer/v2/BN52DLAGGPCECE7IWC555B5MTM.jpg?auth=3f0a274df583ea62d96d8095656790ffd0fed6782d50745d519ebfe46b209e13&smart=true&width=1400&height=933"
+    },
     {
       "time": "6:02 AM",
       "title": "WSJ Markets — How Trump Landed on a Warning Shot for Cuba",
@@ -840,21 +850,21 @@
     },
     {
       "time": "6:00 AM",
-      "title": "Globe and Mail — CRA reports revenue surge after crackdown on trucking companies’ use of self-employed drivers",
-      "url": "https://www.theglobeandmail.com/canada/article-cra-revenue-surge-crackdown-trucking-companies-self-employed-drivers/",
-      "ts": 1798542000000,
-      "region": "ca",
-      "snippet": "Industry groups concerned over fleet owners misclassifying drivers in order to avoid payroll contributions, tax obligations",
-      "image": "https://www.theglobeandmail.com/resizer/v2/6WAPV6LZYFBEJPN3LRAHFRVKEQ.JPG?auth=6114736811dce1f70bb48bba2f326d724a5d0c8599246e9da897a08ca40eaa20&smart=true&width=6000&height=4000"
-    },
-    {
-      "time": "6:00 AM",
       "title": "Globe and Mail — The Globe’s 2026 science quiz is for curious cats only",
       "url": "https://www.theglobeandmail.com/canada/article-2026-science-quiz-discoveries/",
       "ts": 1798542000000,
       "region": "ca",
       "snippet": "From record-breaking space flight to the discovery of a new species, see how closely you were following the year’s big scientific stories",
       "image": "https://www.theglobeandmail.com/resizer/v2/QGSBALQQBBFEPPYHTT7ZRQIVXE.jpg?auth=ec430435ca242fc060f602affd4b917e400d52d463a2263a86566185c3158657&smart=true&width=1600&height=1066"
+    },
+    {
+      "time": "6:00 AM",
+      "title": "Globe and Mail — CRA reports revenue surge after crackdown on trucking companies’ use of self-employed drivers",
+      "url": "https://www.theglobeandmail.com/canada/article-cra-revenue-surge-crackdown-trucking-companies-self-employed-drivers/",
+      "ts": 1798542000000,
+      "region": "ca",
+      "snippet": "Industry groups concerned over fleet owners misclassifying drivers in order to avoid payroll contributions, tax obligations",
+      "image": "https://www.theglobeandmail.com/resizer/v2/6WAPV6LZYFBEJPN3LRAHFRVKEQ.JPG?auth=6114736811dce1f70bb48bba2f326d724a5d0c8599246e9da897a08ca40eaa20&smart=true&width=6000&height=4000"
     },
     {
       "time": "5:56 AM",
@@ -898,15 +908,6 @@
       "ts": 1798540949000,
       "region": "us",
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBR0P7_L.jpg"
-    },
-    {
-      "time": "5:37 AM",
-      "title": "CP24 — Cuba defiant as Trump threatens more U.S. attacks",
-      "url": "https://www.cp24.com/news/world/2026/12/29/cuba-defiant-as-trump-threatens-more-us-attacks/",
-      "ts": 1798540664000,
-      "region": "us",
-      "snippet": "The threat of fresh U.S. military action hung over Cuba on Tuesday with American aircraft still deployed nearby after U.S. President Donald Trump warned he would make its communist leaders bend to his will following…",
-      "image": "https://www.cp24.com/resizer/v2/52CF3E6YDJMJ5AZAQDEE43K5HE.jpg?auth=d041da637e0aff28a0963d1af2f5918b3a2d9d2fede0697ffdb0d42dc68d758b&smart=true&width=1400&height=933"
     }
   ]
 }
