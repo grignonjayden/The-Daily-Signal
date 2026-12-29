@@ -1,115 +1,186 @@
 {
-  "generated_at": "Nov 23, 2026, 10:25 AM ET (markets open; figures are from Monday morning and will change through the day)",
-  "tldr": ["Stocks bounced back hard Monday morning after the worst week in years, with the S&P 500 up about 4.6% and the TSX up about 2.5%.", "Nvidia led the rebound after its board brought back Jensen Huang as CEO, lifting chipmakers and other AI stocks.", "Wall Street’s fear gauge has calmed down but is still high, and U.S. markets close Thursday for Thanksgiving."],
+  "generated_at": "Dec 28, 2026, 8:39 PM ET",
+  "tldr": [
+    "The S&P 500 slipped 0.2% to about 7,419 on Monday, while the TSX was closed for Boxing Day after rising 0.5% on Thursday.",
+    "A U.S. strike on Cuba and a coming law limiting chip sales to China made investors more cautious, and big tech stocks fell.",
+    "The TSX reopens Tuesday, and the U.S. Federal Reserve publishes notes from its December meeting on Wednesday."
+  ],
   "market_pulse": [
     {
       "index": "S&P 500",
-      "note": "Up about 4.6% Monday morning near 7,228, bouncing back after seven straight losing days that ended Friday at 6,910.39 (Yahoo Finance).",
-      "detail": "The S&P 500 tracks 500 of the biggest U.S. companies, so it is the best single snapshot of the U.S. market. Last week it fell 8.6%, its worst week since April 2025, so today's jump only wins back part of that drop."
+      "note": "Slipped 0.2% Monday as big tech stocks fell after a U.S. strike on Cuba and news that a chip export bill will become law. It was down as much as 0.7% early, then recovered most of that by the close (TheStreet Pro; Yahoo Finance).",
+      "detail": "The S&P 500 tracks about 500 large U.S. companies, and the biggest ones count the most. That is why a few falling tech giants can pull it down even when many other stocks rise. Many Canadian retirement and index funds hold it."
     },
     {
       "index": "Nasdaq Composite",
-      "note": "Up roughly 6.5% to 7% Monday morning, the biggest gain of the major indexes, after a 5.28% drop Friday to 22,617.73 (Yahoo Finance; JournalArta).",
-      "detail": "The Nasdaq is packed with technology companies, so it swings the most when big tech stocks move. Most of today's gain is coming from chipmakers and AI-related companies."
+      "note": "Fell the most of the three main U.S. indexes Monday, down 0.4%, as Tesla lost about 2% and Alphabet and Meta about 1% each (TheStreet Pro; Yahoo Finance).",
+      "detail": "The Nasdaq is full of technology companies, so tech news moves it more than other indexes. This was a small move by its usual standards."
     },
     {
       "index": "Dow Jones",
-      "note": "Up more than 1,200 points, close to 3%, Monday morning after Friday's close of 48,147.33 capped its worst week since 2020 (Yahoo Finance).",
-      "detail": "The Dow follows 30 large, well-known U.S. companies. It is rising less than the Nasdaq today because it holds fewer of the tech stocks leading the rebound."
+      "note": "Dipped 0.1% Monday, less than the Nasdaq, because the selling was centred on big technology stocks rather than the whole market (Yahoo Finance; TheStreet Pro).",
+      "detail": "The Dow follows only 30 large U.S. companies. Comparing it with the Nasdaq shows whether a drop is broad or mostly about tech."
     },
     {
       "index": "S&P/TSX (Canada)",
-      "note": "Up about 2.5% at Monday's open, following Wall Street higher (JournalArta).",
-      "detail": "Canada's main index leans more on banks, energy and mining than on tech, which is why it usually moves less than the Nasdaq on days led by U.S. tech stocks. U.S. markets close Thursday for Thanksgiving while the TSX stays open."
+      "note": "Closed Monday in place of Boxing Day, so the latest number is from Thursday, Dec. 24. It rose 0.5% in that shortened session, with gains in most sectors, and reopens Tuesday (Canadian News Media; Nacionale).",
+      "detail": "The S&P/TSX Composite is the broad Canadian market, led by banks, energy and mining. Because it was closed, Canadian stocks have not yet had a chance to react to Monday's news."
     }
   ],
   "themes": [
     {
-      "title": "Nvidia jumps after Jensen Huang is reinstated as CEO",
-      "summary": "Nvidia shares rose more than 30% Monday morning after its board unanimously reinstated co-founder Jensen Huang as CEO, effective immediately. The stock opened at $167.04, about 27% above Friday's close (Yahoo Finance; The Hill; CNBC).",
+      "title": "U.S. strike on Cuba makes investors cautious",
+      "summary": "The U.S. hit a military facility and a shipyard in Havana, saying it targeted Cuba's drone and missile program. Cuba condemned the strike and cut diplomatic ties. U.S. stocks fell early Monday, then recovered most of the loss (Babypips; TheStreet Pro).",
       "confidence": "confirmed",
-      "detail": "Nvidia makes the chips that power most AI systems, and it is one of the largest companies in the world, so its moves pull the whole market. Even after today's jump, the stock is still well below where it was in October."
+      "detail": "Conflict is a market-wide risk, meaning it can touch almost every investment at once. Airline and cruise stocks fell Monday, and flights around Cuba were disrupted. That matters to Canadians with Caribbean travel plans."
     },
     {
-      "title": "Relief rally after the worst week in years",
-      "summary": "All three major U.S. indexes are sharply higher after last week's selloff, when the S&P 500 fell 8.6% and the Nasdaq dropped about 10% (Yahoo Finance).",
+      "title": "New U.S. limits on chip sales to China",
+      "summary": "President Trump said he will not sign the Export Controls Modernization Act but will let it become law, which is expected around Jan. 1. It bars licences to sell the most advanced AI chips to Chinese companies (ABC News; TrendForce).",
       "confidence": "confirmed",
-      "detail": "After very steep drops, markets often have strong bounce days as some buyers step back in. One strong day does not by itself mean the slide is over, which is why many outlets are calling this a relief rally."
+      "detail": "Supporters in Congress want tighter control of advanced technology. Trump argues the bill is unnecessary and harms relations with China. Chip companies could lose some sales, and China has warned it will respond."
     },
     {
-      "title": "Chipmakers and AI stocks lead the rebound",
-      "summary": "Intel rose about 13% to 14%, AMD about 6% to 7% and Oracle about 13%, while cloud-computing firms CoreWeave and Nebius jumped as much as 30% (Yahoo Finance; City A.M.).",
+      "title": "Oil settles lower despite the strike",
+      "summary": "U.S. crude fell 1.3% to settle at US$79.89 a barrel Monday, and Brent, the global benchmark, fell 0.7% to US$90.15. Traders saw little threat to supply, and a stronger U.S. dollar also weighed on prices (Rigzone; The Nation).",
       "confidence": "confirmed",
-      "detail": "Many companies depend on Nvidia's chips or sell to the same AI customers, so good news for Nvidia tends to lift the whole group. These same stocks led last week's drop."
+      "detail": "Oil feeds into gas prices, and energy is a big part of the Canadian market. Cuba is not a major oil supplier, which helps explain why the first jump in prices faded."
     },
     {
-      "title": "Fear gauge eases but stays high",
-      "summary": "The VIX, Wall Street's measure of expected volatility, fell about 25% to roughly 26.8 at the open, though it remains in a range associated with nervous markets (JournalArta; 24/7 Wall St.).",
+      "title": "Macklem signals comfort with current rates",
+      "summary": "Bank of Canada Governor Tiff Macklem said it is fair to think more rate increases in 2027 are unlikely, though he would not prejudge the next meeting. The policy rate is 2.75% after a quarter-point rise on Dec. 9 (Yahoo News Canada; Bank of Canada).",
+      "confidence": "confirmed",
+      "detail": "The policy rate guides variable mortgages, lines of credit and savings rates. Canadian inflation slowed to 2.4% in November from 3.1% in October, mostly because of gas prices. The next decision is Jan. 27."
+    },
+    {
+      "title": "Canadian auto tariffs could double on Jan. 1",
+      "summary": "Trump has threatened to raise tariffs on Canadian cars, trucks and parts to 50% from about 25% on Jan. 1. No order had been issued as of Monday, and a U.S. ambassador said the deadline could be extended (MLQ; Global News).",
       "confidence": "developing",
-      "detail": "The VIX rises when investors expect big price swings. A falling VIX means fear is cooling, but a reading in the mid-20s still signals more uncertainty than usual."
-    },
-    {
-      "title": "Short holiday week",
-      "summary": "U.S. markets are closed Thursday for Thanksgiving and close early at 1:00 PM ET Friday; Canada's TSX keeps normal hours (NYSE).",
-      "confidence": "confirmed",
-      "detail": "Holiday weeks often have fewer traders, which can make moves bigger than usual. Several major economic reports are being squeezed into Wednesday before the break."
+      "detail": "A tariff is a tax on imports, paid when goods cross the border. Higher ones could hurt Canadian auto plants and the communities around them. It is still unclear how the change would apply to parts covered by the CUSMA trade deal."
     }
   ],
   "sectors": [
     {
       "name": "Technology",
-      "note": "Leading the market Monday, driven by Nvidia and other chipmakers, after being the weakest sector last week (Yahoo Finance; CNBC).",
-      "momentum": 88,
-      "detail": "Technology is the biggest part of the U.S. market by value, so when it moves, the indexes follow. Today's leadership is a reversal of last week's heavy selling."
+      "note": "Slightly lower Monday: Apple and Microsoft each fell about 0.6%, while Nvidia was little changed (TheStreet Pro).",
+      "momentum": 42,
+      "detail": "Technology is the largest part of the U.S. market, so small drops in its biggest companies show up in the main indexes. Many Canadians own these companies through index funds."
     },
     {
       "name": "Semiconductors",
-      "note": "Chip stocks are rebounding sharply: Nvidia up about 30%, Intel up about 13% to 14% and AMD up about 6% to 7% (Yahoo Finance; City A.M.).",
-      "momentum": 92,
-      "detail": "Semiconductors are the chips inside everything from phones to AI data centres. They tend to swing more than the overall market in both directions."
-    },
-    {
-      "name": "AI cloud providers",
-      "note": "CoreWeave and Nebius jumped as much as 30% after Huang's return (Yahoo Finance).",
-      "momentum": 85,
-      "detail": "These companies rent out computing power built on Nvidia chips. Their shares often move with Nvidia because their businesses depend on it."
+      "note": "Chip stocks opened lower on the export bill, then turned around. A main chip index closed up 0.8% Monday, with ASML up 4.3% and Micron down 1.8% (TheStreet Pro).",
+      "momentum": 63,
+      "detail": "Semiconductors are the chips inside phones, cars and AI data centres. The mixed results show investors do not expect the new law to affect every chip company in the same way."
     },
     {
       "name": "Energy",
-      "note": "Oil prices are lower Monday, which is weighing on energy shares relative to tech (JournalArta).",
-      "momentum": 45,
-      "detail": "Energy companies earn more when oil prices are high, so falling oil usually holds them back. This matters for Canada, where energy is a large part of the TSX."
+      "note": "The strongest S&P 500 sector Monday, up 0.5%, helped by Chevron and Exxon, even though oil settled lower (TheStreet Pro).",
+      "momentum": 66,
+      "detail": "Energy shares and oil prices usually move together, but not every day. Energy is also one of the largest parts of the Canadian market, which reopens Tuesday."
+    },
+    {
+      "name": "Communication services",
+      "note": "The weakest S&P 500 sector Monday, down about 1%, as Alphabet and Meta fell (TheStreet Pro).",
+      "momentum": 25,
+      "detail": "This group includes the owners of Google, Facebook and Instagram. Two very large companies make up much of it, so their moves can decide the whole sector's day."
     }
   ],
   "watch_list": [
     {
-      "topic": "Wednesday's economic reports",
-      "why": "October PCE inflation, the second estimate of third-quarter GDP, durable goods orders and jobless claims are all due Wednesday, Nov. 25 at 8:30 AM ET (JournalArta; Schwab).",
+      "topic": "Fed meeting notes on Wednesday",
+      "why": "The U.S. Federal Reserve releases the minutes of its December meeting on Wednesday, Dec. 30 at 2:00 PM ET. It raised its rate range to 4%–4.25% at that meeting (Babypips; Federal Reserve).",
       "confidence": "confirmed",
-      "detail": "PCE is the inflation measure the U.S. Federal Reserve watches most closely. Hotter-than-expected numbers could change expectations for interest rates, which affects both stocks and borrowing costs."
+      "detail": "Minutes are a written summary of what officials discussed. Investors read them for clues about future rates. U.S. rates can influence the loonie and Canadian fixed mortgage rates."
     },
     {
-      "topic": "Whether the rebound holds",
-      "why": "Monday's jump follows seven straight losing days; outlets note the VIX is still elevated heading into a short, data-heavy week (24/7 Wall St.; Yahoo Finance).",
-      "confidence": "developing",
-      "detail": "Big bounce days are common during sharp selloffs. How stocks behave over the next few sessions will say more than any single day."
+      "topic": "TSX reopens after a long weekend",
+      "why": "Canadian stocks trade Tuesday for the first time since Thursday, after the strike on Cuba and the chip bill news. Markets close again Friday for New Year's Day (Canadian News Media; Nacionale).",
+      "confidence": "confirmed",
+      "detail": "A market that was closed often adjusts to several days of news at once. Holiday weeks also tend to have fewer buyers and sellers, which can make prices jumpier."
     },
     {
-      "topic": "Central bank decisions on Dec. 9",
-      "why": "The Bank of Canada announces its rate decision at 9:45 AM ET and the U.S. Federal Reserve at 2:00 PM ET on Wednesday, Dec. 9 (Bank of Canada; Federal Reserve).",
+      "topic": "Jobs reports on Jan. 8",
+      "why": "Canada and the U.S. both release December job numbers on Jan. 8. In November, the unemployment rate was 6.4% in Canada and 4.0% in the U.S. (Statistics Canada; U.S. Bureau of Labor Statistics).",
       "confidence": "confirmed",
-      "detail": "These decisions set the base for mortgage, loan and savings rates. Markets often move in the days leading up to them as expectations shift."
+      "detail": "The unemployment rate is the share of people in the labour force who are looking for work. Central banks weigh it alongside inflation when they set interest rates."
     }
   ],
   "sources": [
-    { "title": "Yahoo Finance — Stock market today: Nvidia soars after company reinstates Jensen Huang as CEO (Nov 23, 2026)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-091118583.html" },
-    { "title": "Yahoo Finance — Stock Market News for Nov 23, 2026 (Friday closes, weekly roundup)", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-nov-23-073600160.html" },
-    { "title": "CNBC — Tech stocks rally after Nvidia board approves Jensen Huang's return as CEO", "url": "https://cnbc.com/2026/11/23/anthropic-nvidia-shares.html" },
-    { "title": "The Hill — Nvidia stock surges as board reinstates CEO Jensen Huang", "url": "https://thehill.com/business/6237101-nvidia-stock-surges-huang-reinstated/" },
-    { "title": "City A.M. — Tech stocks surge as Jensen Huang is reinstated as Nvidia chief executive", "url": "https://www.cityam.com/tech-stocks-surge-as-jensen-huang-is-reinstated-as-nvidia-chief-executive/" },
-    { "title": "JournalArta — S&P 500 +3.9%, Nasdaq +5.8% at the open as VIX drops", "url": "https://journalarta.com/en/2026/11/23/stock-market-today-sp-500-jumps-3-9-and-nasdaq-5-8-at-the-open-as-vix-drops/" },
-    { "title": "24/7 Wall St. — Dow, S&P 500 and Nasdaq surge as Nvidia leads a major AI rebound", "url": "https://247wallst.com/investing/2026/11/23/stock-market-today-dow-sp-500-and-nasdaq-surge-as-nvidia-leads-a-major-ai-rebound/" },
-    { "title": "NYSE — Holidays & trading hours", "url": "https://www.nyse.com/trade/hours-calendars" },
-    { "title": "Bank of Canada — 2026 rate announcement schedule", "url": "https://www.bankofcanada.ca/2025/08/bank-canada-publishes-2026-schedule-policy-interest-rate-announcements-other-major-publications/" }
+    {
+      "title": "Yahoo Finance — Stock market today: Dow, S&P 500, Nasdaq slip on chip curb concerns and U.S. attack on Cuba (Dec 28, 2026)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    },
+    {
+      "title": "Yahoo Finance — How major U.S. stock indexes fared Monday 12/28/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+    },
+    {
+      "title": "TheStreet Pro — Stock Market Today: December 28, 2026",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+    },
+    {
+      "title": "WNEM — US stocks lower following US strikes on Cuba, pullback in big tech stocks (Dec 28, 2026)",
+      "url": "https://www.wnem.com/2026/12/28/us-stocks-lower-following-us-strikes-cuba-pullback-big-tech-stocks/"
+    },
+    {
+      "title": "Canadian News Media — TSX closes up 185 points in short Christmas Eve session",
+      "url": "https://canadanewsmedia.ca/tsx-closes-up-185-points-christmas-eve"
+    },
+    {
+      "title": "Nacionale — Banks, Canada Post and the TSX close Monday for Boxing Day",
+      "url": "https://www.nacionale.com/en/articles/is-december-28-a-holiday-canada-2026-boxing-day-observed-banks-canada-post-tsx-closed"
+    },
+    {
+      "title": "Babypips — Financial & Forex Market Recap: Dec 28, 2026",
+      "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+    },
+    {
+      "title": "ABC News — Trump says he won't sign chip export control bill but will let it become law",
+      "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    },
+    {
+      "title": "TrendForce — Trump won't sign AI chip export bill but will let it become law on January 1",
+      "url": "https://www.trendforce.com/news/2026/12/28/news-trump-wont-sign-ai-chip-export-bill-over-concerns-about-china-ties-but-will-let-it-become-law-on-january-1"
+    },
+    {
+      "title": "Rigzone — Crude falls as stronger dollar limits gains (Dec 28, 2026)",
+      "url": "https://www.rigzone.com/news/wire/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article/"
+    },
+    {
+      "title": "The Nation — Oil prices fall after US strike on Havana sparks brief rally",
+      "url": "https://www.nationthailand.com/news/world/40075178"
+    },
+    {
+      "title": "Yahoo News Canada — BoC's Macklem 'more comfortable' with current rates as inflation cools",
+      "url": "https://ca.news.yahoo.com/boc-macklem-more-comfortable-current-231200099.html"
+    },
+    {
+      "title": "Bank of Canada — Policy rate decision, Dec 9, 2026",
+      "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+    },
+    {
+      "title": "Federal Reserve — FOMC statement, Dec 9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "title": "Statistics Canada — Consumer Price Index, November 2026",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
+    },
+    {
+      "title": "Statistics Canada — Labour Force Survey, November 2026",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+    },
+    {
+      "title": "U.S. Bureau of Labor Statistics — Employment Situation, November 2026",
+      "url": "https://www.bls.gov/news.release/empsit.htm"
+    },
+    {
+      "title": "MLQ — 50% tariff threat on Canadian cars nears Jan. 1 with no order yet (Dec 28, 2026)",
+      "url": "https://mlq.ai/news/trumps-50-tariff-threat-on-canadian-cars-nears-jan-1-with-no-order-yet/"
+    },
+    {
+      "title": "Global News — Another U.S. tariff increase is looming for Jan. 1 for Canada",
+      "url": "https://globalnews.ca/news/12198682/donald-trump-tariffs-jan-1/"
+    }
   ]
 }

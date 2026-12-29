@@ -1,132 +1,136 @@
 {
-  "generated_at": "Nov 23, 2026, 10:25 AM ET",
-  "tldr": ["Crypto bounced along with tech stocks, with Bitcoin up about 3.6% to roughly $62,900 after dipping near $55,000 over the weekend.", "Ethereum and other large coins rose a little more than Bitcoin, about 4.1% for Ethereum.", "The mood is still fragile, and investors are watching interest rates and the Fed for what comes next."],
+  "generated_at": "Dec 28, 2026, 8:39 PM ET",
+  "tldr": [
+    "Bitcoin was nearly flat over 24 hours at about $49,000 on Monday evening, after dipping to about $47,700 earlier in the day.",
+    "The dip came as the U.S. struck Cuba, tech stocks fell and a large amount of old Mt. Gox bitcoin moved.",
+    "The next scheduled event is Wednesday, when the U.S. Federal Reserve publishes notes from its December meeting."
+  ],
   "market_pulse": [
     {
       "index": "Bitcoin (BTC)",
-      "note": "About $62,925 Monday morning, up about 3.6% over 24 hours, after touching a low near $55,000 over the weekend (CoinGecko; Cryptonews).",
-      "detail": "Bitcoin is the largest cryptocurrency and usually sets the direction for the rest of the market. It is still roughly half of its October 2025 record of about $126,000, so today's gain is a bounce within a long slide."
+      "note": "Dipped to about $47,700 in Asian trading Monday after the U.S. strike on Cuba, then recovered to about $49,000 by Monday evening ET (DailyCoin; CoinGecko).",
+      "detail": "Bitcoin is the largest cryptocurrency and often sets the tone for the rest. It trades day and night, so it can react to news while stock markets are closed. It is still down about 45% this year."
     },
     {
       "index": "Ethereum (ETH)",
-      "note": "About $1,779, up about 4.1% over 24 hours (CoinGecko).",
-      "detail": "Ethereum is the second-largest crypto and runs many apps and tokens. It often moves a bit more than Bitcoin in both directions."
+      "note": "Followed the same path as Bitcoin: lower during Monday's stock trading day as investors avoided riskier assets, then back to about $1,575 by Monday evening ET (Motley Fool; CoinGecko).",
+      "detail": "Ethereum is the second-largest cryptocurrency and runs many apps and other tokens. It usually moves in the same direction as Bitcoin, sometimes by more."
     },
     {
       "index": "Total Crypto Market Cap",
-      "note": "About $2.17 trillion, up about 1.9% over 24 hours (CoinGecko).",
-      "detail": "This adds up the value of every coin CoinGecko tracks. It gives a quick read on whether money is flowing into or out of crypto overall."
+      "note": "About $1.81 trillion Monday evening ET, lower over 24 hours. Worry about Cuba and U.S.-China trade had investors pulling back from riskier assets (CoinGecko; Motley Fool).",
+      "detail": "This adds up the value of all the coins CoinGecko tracks. It is a quick way to see whether crypto as a whole is growing or shrinking, rather than just one coin."
     },
     {
       "index": "Bitcoin Dominance",
-      "note": "Bitcoin makes up about 58.1% of the total crypto market; Ethereum about 10.0% (CoinGecko).",
-      "detail": "Dominance shows how much of the crypto market sits in Bitcoin. When it is high, investors are sticking with the biggest, most established coin rather than smaller, riskier ones."
+      "note": "Bitcoin made up about 54% of the total crypto market Monday evening ET, and Ethereum about 11%. Bitcoin held steadier over 24 hours than XRP and Litecoin, which fell (CoinGecko).",
+      "detail": "Dominance is Bitcoin's share of all crypto value. A higher share means more of the money is in the largest coin, and less is spread across smaller ones."
     }
   ],
   "themes": [
     {
-      "title": "Crypto bounces with tech stocks",
-      "summary": "Bitcoin, Ether and other large coins are higher Monday as U.S. tech stocks rebound sharply after Nvidia reinstated Jensen Huang as CEO (CoinGecko; Yahoo Finance).",
+      "title": "Crypto dips after U.S. strike on Cuba",
+      "summary": "Bitcoin and Ethereum fell during the U.S. stock trading day Monday as the strike on Cuba and a coming chip export law made investors more cautious (Motley Fool). Bitcoin had recovered to about $49,000 by evening (CoinGecko).",
       "confidence": "confirmed",
-      "detail": "Crypto has been moving closely with big tech stocks this year, so a strong day on the Nasdaq often lifts crypto too. Both fell hard last week."
+      "detail": "Some people describe Bitcoin as a safe place during a crisis, like gold. On Monday it moved more like a tech stock, falling when investors became nervous."
     },
     {
-      "title": "Recovery from the weekend low",
-      "summary": "Bitcoin climbed back above $60,000 after touching about $55,000 over the weekend, its lowest level in more than a year (Cryptonews; FXStreet).",
-      "confidence": "confirmed",
-      "detail": "Weekend trading is thinner, so prices can fall or rise faster than usual. The weekend low is now a level many traders are watching."
-    },
-    {
-      "title": "Large altcoins lead the gains",
-      "summary": "Solana is up about 8.2%, XRP about 7.7% and Hyperliquid about 8.4% over 24 hours, outpacing Bitcoin (CoinGecko).",
-      "confidence": "confirmed",
-      "detail": "Smaller coins tend to swing more than Bitcoin. Bigger gains on up days usually come with bigger losses on down days."
-    },
-    {
-      "title": "Sentiment is still fragile",
-      "summary": "Coverage describes the move as a rebound in a market that remains well below its highs, with Bitcoin down sharply over the past month (FXStreet; Cryptonews).",
+      "title": "Old Mt. Gox bitcoin moves",
+      "summary": "Wallets linked to Mt. Gox, an exchange that failed years ago, moved about 34,358 bitcoin worth roughly $1.66 billion late Sunday ET. No reason has been given (The Block; The Defiant).",
       "confidence": "developing",
-      "detail": "A single green day does not change the bigger picture. Bitcoin is still down about 25% from a month ago."
+      "detail": "Mt. Gox has been paying back former customers, so traders watch these coins in case they are sold. A move between wallets is not proof of a sale. The deadline for repayments is Oct. 31, 2027."
     },
     {
-      "title": "Rates and the Fed remain in focus",
-      "summary": "U.S. PCE inflation data on Wednesday and the Dec. 9 Federal Reserve decision are key events for crypto as well as stocks (FXStreet; JournalArta).",
+      "title": "Coinbase confirms a Christmas Day theft",
+      "summary": "Coinbase said a bug in its platform was used to take a small amount of company cash, and that customer funds were not affected. Outside researchers estimate $80 million or more, which Coinbase has not confirmed (BleepingComputer).",
       "confidence": "developing",
-      "detail": "Higher interest rates make riskier assets like crypto less attractive, so inflation data and Fed decisions often move prices."
+      "detail": "Coinbase is one of the largest crypto exchanges and says the bug is fixed. In Canada, CDIC deposit insurance does not cover crypto, so how a platform protects customer assets matters."
+    },
+    {
+      "title": "Bitcoin funds head for a first yearly outflow",
+      "summary": "Investors have pulled a net $7.45 billion from U.S. spot Bitcoin ETFs in 2026 through Dec. 24, after net inflows in 2024 and 2025 (CoinReporter, citing Farside Investors).",
+      "confidence": "confirmed",
+      "detail": "A spot Bitcoin ETF is a fund that holds bitcoin and trades like a stock. Money leaving these funds is one sign of weaker demand. It is not the only one, and about $282 million came in on Christmas Eve alone."
+    },
+    {
+      "title": "Strategy pauses its bitcoin buying",
+      "summary": "Strategy, a company known for holding bitcoin, bought none from Dec. 21 to 27, ending an eight-week buying streak. It held 855,000 bitcoin as of Dec. 27 (SEC filing; Yahoo Finance).",
+      "confidence": "confirmed",
+      "detail": "Strategy has been one of the largest regular buyers of bitcoin. Its average cost is about $75,340 per coin, well above Monday's price. That shows how far bitcoin has fallen from the levels at which many holders bought."
     }
   ],
   "categories": [
     {
       "name": "Majors (BTC/ETH)",
-      "note": "Bitcoin up about 3.6% and Ether up about 4.1% over 24 hours (CoinGecko).",
-      "detail": "Together these two make up close to 70% of the whole crypto market. When both rise, it usually signals broad buying rather than a single-coin story."
+      "note": "Bitcoin and Ethereum both moved less than 1% over the 24 hours to Monday evening ET, after recovering from an earlier dip (CoinGecko).",
+      "detail": "These two coins make up about two-thirds of the whole crypto market. When they are steady, the overall market usually is too, even if smaller coins jump around."
     },
     {
       "name": "Large-cap altcoins",
-      "note": "Solana near $75.82 (+8.2%), XRP near $0.99 (+7.7%) and BNB near $571 (+2.7%) (CoinGecko).",
-      "detail": "These are the next-largest coins after Bitcoin and Ether. They tend to rise more on rebound days."
+      "note": "Mixed over the 24 hours to Monday evening ET: XRP fell about 2%, BNB slipped slightly and Solana edged up about 0.5% (CoinGecko).",
+      "detail": "Altcoins are any cryptocurrencies other than Bitcoin. Even large ones can move differently from each other on the same day, for reasons specific to each project."
     },
     {
       "name": "Trending on CoinGecko",
-      "note": "Bitcoin, Hyperliquid (HYPE), Pudgy Penguins (PENGU) and Pearl (PEARL) are among the most-searched coins in the past 24 hours (CoinGecko).",
-      "detail": "Trending lists show what people are looking up, not what is a good buy. Small trending tokens can be very risky."
+      "note": "Solana, Pump.fun, XRP and Venice Token were among the most-searched coins Monday evening ET (CoinGecko).",
+      "detail": "This list shows what people are looking up, not what is safe or worth owning. Small tokens can rise and fall very quickly, and it can be hard to sell them at a fair price."
     },
     {
       "name": "Crypto stocks",
-      "note": "Shares of crypto-linked companies such as Strategy (MSTR) and Coinbase (COIN) trade alongside the broader tech rebound Monday after a hard week.",
-      "detail": "These companies' shares often move more than Bitcoin itself because their businesses are tied to crypto prices and trading activity."
+      "note": "Coinbase closed down 3.6% and Strategy down 3.5% on Monday, alongside bitcoin's dip and news about each company (Yahoo Finance; Benzinga).",
+      "detail": "These are shares of companies tied to crypto, not coins. They carry crypto's ups and downs plus the usual risks of a single company. They trade only when the stock market is open."
     }
   ],
   "watch_list": [
     {
-      "topic": "$55,000 weekend low",
-      "why": "Bitcoin's weekend low near $55,000 is the level outlets are pointing to after Monday's bounce (Cryptonews; FXStreet).",
-      "confidence": "developing",
-      "detail": "Traders often watch recent lows to judge whether a drop has run its course. Falling back below it would undo the rebound."
-    },
-    {
-      "topic": "Strategy index removal",
-      "why": "MSCI is set to remove Strategy (MSTR), a large Bitcoin holder, from some U.S. indexes after the close on Nov. 30 (CoinStats).",
-      "confidence": "developing",
-      "detail": "Index funds that track MSCI would have to sell the stock. Because Strategy owns a lot of Bitcoin, news about it can ripple into crypto prices."
-    },
-    {
-      "topic": "PCE data and the Fed",
-      "why": "October PCE inflation is due Wednesday, Nov. 25 at 8:30 AM ET, ahead of the Fed's Dec. 9 decision at 2:00 PM ET (JournalArta; Federal Reserve).",
+      "topic": "Fed meeting notes on Wednesday",
+      "why": "The U.S. Federal Reserve releases the minutes of its December meeting on Wednesday, Dec. 30 at 2:00 PM ET. It raised rates at that meeting (Babypips; Federal Reserve).",
       "confidence": "confirmed",
-      "detail": "Inflation data shapes what the Fed does with interest rates, which affects how much investors are willing to put into riskier assets like crypto."
+      "detail": "When interest rates rise, safer savings pay more, so some investors have less reason to hold riskier assets such as crypto. The notes may show how officials see 2027."
+    },
+    {
+      "topic": "Bitcoin near $50,000",
+      "why": "Bitcoin has struggled repeatedly around $50,000, according to the Motley Fool, and was about $49,000 Monday evening ET (CoinGecko).",
+      "confidence": "developing",
+      "detail": "Round numbers get a lot of attention from traders and headlines. They do not have any special power over the price, and crossing one does not tell you what happens next."
+    },
+    {
+      "topic": "Answers on Mt. Gox and Coinbase",
+      "why": "It is not known why the Mt. Gox coins moved, and Coinbase has not said how much was taken (The Block; BleepingComputer).",
+      "confidence": "developing",
+      "detail": "Early reports about large transfers and thefts are often incomplete. Official statements from the companies involved will be more reliable than social media guesses."
     }
   ],
   "movers": [
     {
-      "name": "Pearl (PEARL)",
-      "pct": 16.38,
-      "note": "Up about 16.4% over 24 hours and trending on CoinGecko (CoinGecko)."
+      "name": "Venice Token (VVV)",
+      "pct": 16.95,
+      "note": "Up about 17% over the 24 hours to Monday evening ET, after setting a record price. No specific cause was reported (CoinGecko; The Defiant)."
     },
     {
-      "name": "Pudgy Penguins (PENGU)",
-      "pct": 9.22,
-      "note": "Up about 9.2% over 24 hours (CoinGecko)."
+      "name": "Pump.fun (PUMP)",
+      "pct": 7.38,
+      "note": "Up about 7% over the 24 hours to Monday evening ET (CoinGecko)."
     },
     {
-      "name": "Hyperliquid (HYPE)",
-      "pct": 8.39,
-      "note": "Up about 8.4% to near $68 (CoinGecko)."
+      "name": "Algorand (ALGO)",
+      "pct": 6.24,
+      "note": "Up about 6% over the 24 hours to Monday evening ET (CoinGecko)."
     },
     {
-      "name": "Solana (SOL)",
-      "pct": 8.18,
-      "note": "Up about 8.2% to near $75.82 (CoinGecko)."
+      "name": "Zcash (ZEC)",
+      "pct": 3.1,
+      "note": "Up about 3% to near $815 over the 24 hours to Monday evening ET (CoinGecko)."
     },
     {
       "name": "XRP (XRP)",
-      "pct": 7.72,
-      "note": "Up about 7.7% to near $0.99 (CoinGecko)."
+      "pct": -1.94,
+      "note": "Down about 2% to near $0.77 over the 24 hours to Monday evening ET (CoinGecko)."
     },
     {
-      "name": "Sky (SKY)",
-      "pct": -2.14,
-      "note": "Down about 2.1% over 24 hours, one of the few trending coins lower (CoinGecko)."
+      "name": "Litecoin (LTC)",
+      "pct": -4.47,
+      "note": "Down about 4.5% to near $40 over the 24 hours to Monday evening ET (CoinGecko)."
     }
   ],
   "sources": [
@@ -151,36 +155,92 @@
       "url": "https://www.coingecko.com/en/coins/xrp"
     },
     {
-      "title": "CoinGecko — Hyperliquid",
-      "url": "https://www.coingecko.com/en/coins/hyperliquid"
+      "title": "CoinGecko — BNB",
+      "url": "https://www.coingecko.com/en/coins/bnb"
+    },
+    {
+      "title": "CoinGecko — Venice Token",
+      "url": "https://www.coingecko.com/en/coins/venice-token"
+    },
+    {
+      "title": "CoinGecko — Pump.fun",
+      "url": "https://www.coingecko.com/en/coins/pump-fun"
+    },
+    {
+      "title": "CoinGecko — Algorand",
+      "url": "https://www.coingecko.com/en/coins/algorand"
+    },
+    {
+      "title": "CoinGecko — Zcash",
+      "url": "https://www.coingecko.com/en/coins/zcash"
+    },
+    {
+      "title": "CoinGecko — Litecoin",
+      "url": "https://www.coingecko.com/en/coins/litecoin"
     },
     {
       "title": "CoinGecko — Trending",
       "url": "https://www.coingecko.com/en/highlights/trending-crypto"
     },
     {
-      "title": "Cryptonews — Bitcoin and Ethereum bounce back",
-      "url": "https://cryptonews.com/news/crypto-news-bitcoin-ethereum-recovery"
+      "title": "Motley Fool via Yahoo Finance — Crypto Market Today, Dec 28: Bitcoin and Ethereum slide as U.S. strikes on Cuba heighten tensions",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-28-224638137.html"
     },
     {
-      "title": "FXStreet — Bitcoin, Ethereum, XRP rise despite fragile sentiment",
-      "url": "https://fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rise-despite-persistent-fragile-market-sentiment-202611231123"
+      "title": "DailyCoin — BTC tests $47K after Cuba strike, ETF flows stall (Dec 28, 2026)",
+      "url": "https://dailycoin.com/bitcoin-drops-trump-cuba-strike-etf-flows-soft"
     },
     {
-      "title": "Yahoo Finance — Stock market today, Nov 23, 2026",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-091118583.html"
+      "title": "Yahoo Finance — Stock market today, Dec 28, 2026 (Bitcoin year to date)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
     },
     {
-      "title": "JournalArta — Stock market today, Nov 23, 2026",
-      "url": "https://journalarta.com/en/2026/11/23/stock-market-today-sp-500-jumps-3-9-and-nasdaq-5-8-at-the-open-as-vix-drops/"
+      "title": "The Block — Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets",
+      "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
     },
     {
-      "title": "Federal Reserve — FOMC meeting calendar",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      "title": "The Defiant — Mt. Gox-linked wallets move 34,358 bitcoin",
+      "url": "https://thedefiant.io/news/markets/mt-gox-linked-wallets-move-34-358-bitcoin"
     },
     {
-      "title": "CoinStats — Bitcoin (BTC) News Today",
-      "url": "https://coinstats.app/ai/a/latest-news-for-bitcoin"
+      "title": "The Defiant — Venice Token hits $37 Coinbase record as Bitcoin falls",
+      "url": "https://thedefiant.io/news/markets/venice-token-hits-37-coinbase-record-as-bitcoin-falls"
+    },
+    {
+      "title": "BleepingComputer — Coinbase confirms Christmas Day exploit",
+      "url": "https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
+    },
+    {
+      "title": "CoinReporter — US spot Bitcoin ETFs head for first annual outflow (Dec 27, 2026)",
+      "url": "https://www.coinreporter.io/2026/12/us-spot-bitcoin-etfs-first-annual-outflow-7-45-billion/"
+    },
+    {
+      "title": "SEC — Strategy Inc. Form 8-K, Dec 28, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm"
+    },
+    {
+      "title": "Yahoo Finance — Strategy falls 4% as Bitcoin slides below $50K",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-falls-4-bitcoin-slides-173339774.html"
+    },
+    {
+      "title": "Yahoo Finance — Coinbase (COIN) quote",
+      "url": "https://finance.yahoo.com/quote/COIN"
+    },
+    {
+      "title": "Yahoo Finance — Strategy (MSTR) quote",
+      "url": "https://finance.yahoo.com/quote/MSTR"
+    },
+    {
+      "title": "Benzinga — Why is Coinbase stock falling on Monday?",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64460585/why-is-coinbase-stock-falling-on-monday"
+    },
+    {
+      "title": "Babypips — Financial & Forex Market Recap: Dec 28, 2026",
+      "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+    },
+    {
+      "title": "Federal Reserve — FOMC statement, Dec 9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     }
   ]
 }
