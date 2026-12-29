@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 10:51 AM ET",
+  "generated_at": "Dec 29, 2026, 10:55 AM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798559515360,
+  "updated_ts": 1798559716487,
   "articles": [
     {
       "title": "‘Avoid all travel' to Cuba, Canada urges after U.S. strikes",
@@ -788,11 +788,19 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [],
   "ticker": [
+    {
+      "time": "11:03 AM",
+      "title": "CP24 — Rents are rising in Ontario again. Here is what tenants need to know",
+      "url": "https://www.cp24.com/local/toronto/2026/12/29/rents-are-rising-in-ontario-again-here-is-what-tenants-need-to-know/",
+      "ts": 1798560235000,
+      "region": "ca",
+      "snippet": "Toronto’s rental market is showing signs of another shift and with rents beginning to climb again tenants are facing renewed financial pressure.",
+      "image": "https://www.cp24.com/resizer/v2/BN52DLAGGPCECE7IWC555B5MTM.jpg?auth=3f0a274df583ea62d96d8095656790ffd0fed6782d50745d519ebfe46b209e13&smart=true&width=1400&height=933"
+    },
     {
       "time": "10:59 AM",
       "title": "CP24 — Taiwan pushes back against Trump’s repeated suggestions the island is part of China",
@@ -801,6 +809,15 @@
       "region": "us",
       "snippet": "Taiwan pushed back against U.S. President Donald Trump’s repeated suggestions that the self-ruled island is part of China, calling his comments “wrongful remarks” that don’t help them maintain global leadership in…",
       "image": "https://www.cp24.com/resizer/v2/PDFP4M32NTVAZAUADAWAKR2SKY.jpg?auth=f82c2758ac2e3dcc9b10c6381fe46ec28a4e8f47eb3071cd02d094e96b7d447d&smart=true&width=1400&height=932"
+    },
+    {
+      "time": "10:54 AM",
+      "title": "CNBC — Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+      "ts": 1798559697000,
+      "region": "us",
+      "snippet": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080"
     },
     {
       "time": "10:44 AM",
@@ -881,24 +898,6 @@
       "region": "ca",
       "snippet": "Spain’s King Felipe VI on Tuesday nominated conservative Popular Party leader Alberto Núñez Feijóo as a candidate for prime minister following an election that ended more than eight years of Socialist rule under…",
       "image": "https://www.cp24.com/resizer/v2/35O6OTL77DF5EDZUCLZZGXQSYA.jpg?auth=1637acc134d118b6720e5e96a9a640937f8c03f26466d5ead65eb4a5bb4c63fa&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "10:24 AM",
-      "title": "Investing.com — Why is AST SpaceMobile stock climbing today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-ast-spacemobile-stock-climbing-today-93CH-5106198",
-      "ts": 1798557841000,
-      "region": "us",
-      "fin": true,
-      "image": "https://content-media.investing.com/news/LYNXNPEC180BO_M.jpg"
-    },
-    {
-      "time": "10:23 AM",
-      "title": "Investing.com — Infineon could hit 1 billion euro quantum security goal a year early: analyst",
-      "url": "https://www.investing.com/news/stock-market-news/infineon-could-hit-1-billion-euro-quantum-security-goal-a-year-early-analyst-5106197",
-      "ts": 1798557836000,
-      "region": "us",
-      "fin": true,
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEK460BA_L.jpg"
     }
   ]
 }
