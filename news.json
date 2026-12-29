@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 5:16 AM ET",
+  "generated_at": "Dec 29, 2026, 5:19 AM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798539404148,
+  "updated_ts": 1798539594404,
   "articles": [
     {
       "title": "Carney says U.S. must respect Cuba’s territorial independence after strikes",
@@ -33,7 +33,7 @@
       "snippet": "Driver of the vehicle, an 85-year-old man, was taken to hospital in critical condition and later died in hospital",
       "image": "https://www.theglobeandmail.com/resizer/v2/35T5G5ZOKJEMTL4APIH7EHRIUY.jpg?auth=acdda8a735f13287aea3db52da664a4d7b6c7c9a0668adf65558b6b2e1e39455&smart=true&width=4258&height=2817",
       "time": "Dec 28, 8:42 PM",
-      "coverage": 5,
+      "coverage": 6,
       "region": "ca",
       "ts": 1798508572000
     },
@@ -185,7 +185,7 @@
       "snippet": "Driver of the vehicle, an 85-year-old man, was taken to hospital in critical condition and later died in hospital",
       "image": "https://www.theglobeandmail.com/resizer/v2/35T5G5ZOKJEMTL4APIH7EHRIUY.jpg?auth=acdda8a735f13287aea3db52da664a4d7b6c7c9a0668adf65558b6b2e1e39455&smart=true&width=4258&height=2817",
       "time": "Dec 28, 8:42 PM",
-      "coverage": 5,
+      "coverage": 6,
       "region": "ca",
       "ts": 1798508572000
     },
@@ -779,8 +779,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc"
   ],
   "official": [
     {
@@ -804,6 +804,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "5:14 AM",
+      "title": "CP24 — Carly Rae Jepsen looks ahead to 'packed' 2027 with North American tour, Broadway show",
+      "url": "https://www.cp24.com/news/entertainment/2026/12/29/carly-rae-jepsen-looks-ahead-to-packed-2027-with-north-american-tour-broadway-show/",
+      "ts": 1798539262000,
+      "region": "ca",
+      "snippet": "The Canadian singer-songwriter released a 24-track double album, saw an old song reach new heights thanks to a popular video game, and she welcomed her first child.",
+      "image": "https://www.cp24.com/resizer/v2/CQTPP62LBT7DLX4YXZKDDW2SU4.jpg?auth=f435790b6cb44019696b4910a4ea0a4f041fbf67dae8dadbf0e13977a7cc04f1&smart=true&width=1400&height=933"
+    },
     {
       "time": "5:06 AM",
       "title": "CP24 — Porter pilots deal may strain airline’s finances as it looks to lock in growth",
@@ -902,15 +911,6 @@
       "region": "us",
       "snippet": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
       "image": "https://image.cnbcfm.com/api/v1/image/108577803-1798498280769-108577803-17984779362026-12-28t155437z_2091283468_rc23hpap1qwu_rtrmadp_0_usa-trump.jpg?v=1798498318&w=1920&h=1080"
-    },
-    {
-      "time": "4:45 AM",
-      "title": "Globe and Mail — Globe Advisor’s Best of 2026: AI was a disruptive presence in wealth management and just about everywhere else",
-      "url": "https://www.theglobeandmail.com/investing/globe-advisor/advisor-news/article-best-of-2026-ai-was-a-disruptive-presence-in-wealth-management-and/",
-      "ts": 1798537500000,
-      "region": "ca",
-      "snippet": "Our coverage ranged from new advisor tools to shrinking investment teams to how AI is affecting client behaviour",
-      "image": "https://www.theglobeandmail.com/resizer/v2/MDDEOOINGBA5TFUS6VYLED6LQM.jpg?auth=38eba9060aeb01d3ab2c41debd3275d79f1653383483529782ef4e881267ebd8&smart=true&width=1844&height=1625"
     }
   ]
 }
