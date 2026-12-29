@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 1:49 PM ET",
+  "generated_at": "Dec 29, 2026, 1:52 PM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798570192106,
+  "updated_ts": 1798570372326,
   "articles": [
     {
       "title": "‘Avoid all travel' to Cuba, Canada urges after U.S. strikes",
@@ -116,17 +116,6 @@
       "ts": 1798565160000
     },
     {
-      "title": "Lotto Max jackpot climbs to $90M for second time in history",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12208955/lottomax-jackpot-ontario/",
-      "snippet": "The jackpot for Tuesday night's Lotto Max draw has hit $90 million.",
-      "image": "https://globalnews.ca/wp-content/uploads/2022/06/OLG-LOGO-e1655925858590.png",
-      "time": "Dec 29, 11:27 AM",
-      "coverage": 3,
-      "region": "ca",
-      "ts": 1798561654000
-    },
-    {
       "title": "Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
@@ -161,6 +150,17 @@
       "coverage": 3,
       "region": "ca",
       "ts": 1798544173000
+    },
+    {
+      "title": "One Canadian dead, three other Canadians detained in Mexico: Global Affairs",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/canada/article/canadian-tourist-found-dead-and-three-canadians-arrested-in-mexico-global-affairs/",
+      "snippet": "Global Affairs Canada is extending its condolences to the family and loved ones of a Canadian found dead in Mexico.",
+      "image": "https://www.ctvnews.ca/resizer/v2/ZTIYECCXFRSLOH2CA5KW4RB4DU.jpg?auth=45a8db39b4743b7bcb6b59d53aaf67f2d23545119be85145b55421ba674e6fa2&smart=true&width=1400&height=971",
+      "time": "Dec 28, 8:21 PM",
+      "coverage": 4,
+      "region": "ca",
+      "ts": 1798507277000
     }
   ],
   "articles_ca": [
@@ -568,6 +568,18 @@
       "ts": 1798570155000
     },
     {
+      "title": "Nvidia’s grip on AI market loosens as Huang’s troubles persist",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/",
+      "snippet": "A month after Jensen Huang’s abrupt departure and return as Nvidia CEO, the chipmaker faces growing competition from some of its biggest customers as its longtime leader battles mounting political troubles in Washington.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/PTWSQ3PKIRD763CY6YJOCL7Z2E.jpg?auth=9d4422f0ae6199c09062307d9017128902e3a806d89fe6d2aa2627e1964e6964&smart=true&width=1400&height=933",
+      "time": "Dec 29, 1:49 PM",
+      "coverage": 2,
+      "region": "us",
+      "fin": true,
+      "ts": 1798570148000
+    },
+    {
       "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
@@ -635,18 +647,6 @@
       "region": "us",
       "fin": true,
       "ts": 1798567089000
-    },
-    {
-      "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january",
-      "snippet": "The Treasury market this week has seen strong demand for bets on a rally in 10-year note futures using options that expire next month, including one on Tuesday for about $9.4 million.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 29, 12:42 PM",
-      "region": "us",
-      "fin": true,
-      "ts": 1798566144000
     }
   ],
   "debates": [
@@ -799,8 +799,7 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [],
   "ticker": [
@@ -812,6 +811,15 @@
       "region": "ca",
       "snippet": "Police in Cape Breton say three teenagers are facing charges in connection with the death of a youth over the weekend.",
       "image": "https://www.cp24.com/resizer/v2/TAPQXRCQFNFDPH2AYHAQOSZTYM.jpeg?auth=dbcb3fd253fdb77d312c7707d4b7e46c945c008a001f5ab341e6342a94c0c5e1&smart=true&width=1920&height=1080"
+    },
+    {
+      "time": "1:51 PM",
+      "title": "CNBC — Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "ts": 1798570309000,
+      "region": "us",
+      "snippet": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080"
     },
     {
       "time": "1:49 PM",
@@ -901,14 +909,6 @@
       "region": "us",
       "snippet": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
       "image": "https://image.cnbcfm.com/api/v1/image/107419254-1716475369742-gettyimages-538829663-000058812866_XXXLarge.jpeg?v=1716475384&w=1920&h=1080"
-    },
-    {
-      "time": "1:25 PM",
-      "title": "Investing.com — Jefferies cuts ABUS price target to $4.75 after court ruling",
-      "url": "https://www.investing.com/news/stock-market-news/jefferies-cuts-abus-price-target-to-475-after-court-ruling-93CH-5106363",
-      "ts": 1798568759000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXMPEB59082_M.jpg"
     }
   ]
 }
