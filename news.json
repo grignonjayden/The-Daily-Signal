@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 6:19 PM ET",
+  "generated_at": "Dec 29, 2026, 6:22 PM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798586381973,
+  "updated_ts": 1798586561285,
   "articles": [
     {
       "title": "‘Avoid all travel' to Cuba, Canada urges after U.S. strikes",
@@ -814,7 +814,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc"
   ],
   "official": [
     {
@@ -829,6 +830,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "6:31 PM",
+      "title": "CTV News — Conservative MP's bill strengthens Canada's sanctions on those abusing human rights",
+      "url": "https://www.ctvnews.ca/politics/article/conservative-mps-bill-strengthens-canadas-sanctions-on-those-abusing-human-rights/",
+      "ts": 1798587105000,
+      "region": "ca",
+      "snippet": "A Conservative MP’s private member’s bill has strengthened Ottawa’s sanctions regime for people committing human rights abuses abroad, including those targeting diaspora groups in Canada.",
+      "image": "https://www.ctvnews.ca/resizer/v2/BTDE37E2T4ECFJXDQR74LRKWGA.jpg?auth=fd0e9d976e5840af39968643f16bc8712616e4280c54549d597aa3c7a0257e94&smart=true&width=1400&height=909"
+    },
     {
       "time": "6:18 PM",
       "title": "CP24 — Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar",
@@ -924,15 +934,6 @@
       "ts": 1798583975000,
       "region": "us",
       "image": "https://content-media.investing.com/news/moved_LYNXMPEM8O0Y3_L.jpg"
-    },
-    {
-      "time": "5:32 PM",
-      "title": "Globe and Mail — Woman fatally stabbed at Ottawa mental health hospital",
-      "url": "https://www.theglobeandmail.com/canada/toronto/article-woman-fatally-stabbed-at-ottawa-mental-health-hospital/",
-      "ts": 1798583538000,
-      "region": "ca",
-      "snippet": "One person has been taken into custody, police say",
-      "image": "https://www.theglobeandmail.com/resizer/v2/DDPAY7M6IVCSBPO2BI7YABJJYY.jpg?auth=1d04448e595f8c73405f1b67544b2ef20856381ec54c925c3200c2b63a11a165&smart=true&width=4842&height=3171"
     }
   ]
 }
