@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 6:28 PM ET",
+  "generated_at": "Dec 29, 2026, 6:32 PM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798586932298,
+  "updated_ts": 1798587141500,
   "articles": [
     {
       "title": "Canadian nuclear engineering student strangled to death in Mexico, 3 other Canadians detained",
@@ -538,6 +538,19 @@
       "ts": 1798580466000
     },
     {
+      "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+      "snippet": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561431-1796131269570-gettyimages-2307059170-AFP_D9373ZA.jpeg?v=1796131287&w=1920&h=1080",
+      "time": "Dec 29, 6:29 PM",
+      "coverage": 2,
+      "region": "us",
+      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
+      "fin": true,
+      "ts": 1798586964000
+    },
+    {
       "title": "Latest Oil Market News and Analysis for Dec. 30",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
@@ -549,19 +562,6 @@
       "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
       "fin": true,
       "ts": 1798585989000
-    },
-    {
-      "title": "S&P 500 futures dip as Santa rally wavers, traders brace for Fed minutes: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-      "snippet": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561431-1796131269570-gettyimages-2307059170-AFP_D9373ZA.jpeg?v=1796131287&w=1920&h=1080",
-      "time": "Dec 29, 6:08 PM",
-      "coverage": 2,
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "fin": true,
-      "ts": 1798585684000
     },
     {
       "title": "WSJ Dollar Index Rises 0.19% to 100.78",
@@ -808,14 +808,15 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
     {
