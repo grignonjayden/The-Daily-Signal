@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 10:54 PM ET",
+  "generated_at": "Dec 28, 2026, 10:57 PM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798516466888,
+  "updated_ts": 1798516656428,
   "articles": [
     {
       "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
@@ -49,6 +49,17 @@
       "ts": 1798473393000
     },
     {
+      "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/singapore-charges-megaspeed-over-alleged-nvidia-chip-smuggling-5105701",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/Vietnamstockmarket_800x533_L_1612466153.jpg",
+      "time": "Dec 28, 9:15 PM",
+      "coverage": 7,
+      "region": "us",
+      "ts": 1798510539000
+    },
+    {
       "title": "Three dead, including father and 1-year-old daughter, after vehicle crashes into Montreal park",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/canada/article-three-dead-vehicle-crashes-into-montreal-park/",
@@ -58,17 +69,6 @@
       "coverage": 6,
       "region": "ca",
       "ts": 1798508572000
-    },
-    {
-      "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/singapore-charges-megaspeed-over-alleged-nvidia-chip-smuggling-5105701",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/Vietnamstockmarket_800x533_L_1612466153.jpg",
-      "time": "Dec 28, 9:15 PM",
-      "coverage": 6,
-      "region": "us",
-      "ts": 1798510539000
     },
     {
       "title": "PM Carney says Canada is ‘deeply concerned’ by U.S. airstrikes on Cuba",
@@ -372,7 +372,7 @@
       "snippet": "",
       "image": "https://content-media.investing.com/news/Vietnamstockmarket_800x533_L_1612466153.jpg",
       "time": "Dec 28, 9:15 PM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "us",
       "ts": 1798510539000
     },
@@ -773,7 +773,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Statistics Canada: The operation was aborted due to timeout · https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom"
   ],
   "official": [
     {
@@ -814,6 +815,15 @@
       "region": "ca",
       "snippet": "Toronto Raptors star Scottie Barnes has stayed active on the bench while healing a hyperextended right knee.",
       "image": "https://www.cp24.com/resizer/v2/LD7DA42LFYFAERVA3OG23ZOFCQ.jpg?auth=faaec5c2f5804d627994efd31ee97c9ddaf16cb682696b83dd77827970d7963e&smart=true&width=1400&height=931"
+    },
+    {
+      "time": "10:55 PM",
+      "title": "CNBC — Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+      "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+      "ts": 1798516519000,
+      "region": "us",
+      "snippet": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108578019-1798508678174-gettyimages-2296772361-kbd20865_qkon9qxn.jpeg?v=1798508700&w=1920&h=1080"
     },
     {
       "time": "10:46 PM",
@@ -895,15 +905,6 @@
       "region": "world",
       "fin": true,
       "image": "https://content-media.investing.com/news/LYNXNPEC180BO_M.jpg"
-    },
-    {
-      "time": "9:47 PM",
-      "title": "CNBC — Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "ts": 1798512457000,
-      "region": "us",
-      "snippet": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577803-1798498280769-108577803-17984779362026-12-28t155437z_2091283468_rc23hpap1qwu_rtrmadp_0_usa-trump.jpg?v=1798498318&w=1920&h=1080"
     }
   ]
 }
