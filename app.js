@@ -1193,20 +1193,29 @@ function storyAgo(a) {
   if (a.ts) { const m = Math.round((Date.now() - a.ts) / 60e3); if (m >= 0 && m < 60) return m <= 1 ? 'just now' : m + ' min ago'; const h = Math.round(m / 60); if (h < 24) return h + 'h ago'; if (h < 24 * 7) return Math.round(h / 24) + 'd ago'; }
   return a.time || '';
 }
-function openStories(startAt) {
+// Every story belongs to exactly one category, so each circle plays only its own stories (Dec 29).
+// Company stories (tagged with a ticker) go under Markets.
+const storyCat = a => { const t = storyExplain(a).tag; return PF_ALIASES[t] ? 'Markets' : t; };
+// [category, stories] pairs: Canada first, then the biggest categories, official releases last.
+function storyCats(list) {
+  const m = new Map(); list.forEach(a => { const c = storyCat(a); if (!m.has(c)) m.set(c, []); m.get(c).push(a); });
+  const rank = c => c === 'Canada' ? 0 : c === 'Official' ? 2 : 1;
+  return [...m].sort((a, b) => rank(a[0]) - rank(b[0]) || b[1].length - a[1].length);
+}
+function openStories(cat) { // no category = every story
   // Instagram Reels-style viewer: full-screen photo per story, vertical snap scrolling, caption bottom-left,
   // Like / Read / Share on the right. Tap = next story (left edge = back), double-tap = like, swipe/scroll = move.
-  const list = storyList(); if (!list.length) return;
+  const list = storyList().filter(a => !cat || storyCat(a) === cat); if (!list.length) return;
   let liked = {}; try { liked = JSON.parse(localStorage.getItem('tds-liked') || '{}'); } catch (e) { /* storage blocked */ }
   const saveLiked = () => { try { localStorage.setItem('tds-liked', JSON.stringify(liked)); } catch (e) { /* storage blocked */ } };
   const svg = d => { const s = svgIcon(d); s.setAttribute('class', 'reel-ic'); return s; };
   const IC = { heart: 'M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.4h2c.7-1.2 2.2-2.4 4.3-2.4 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z',
     read: 'M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5', share: 'M4 12v7a1 1 0 001 1h14a1 1 0 001-1v-7M12 3v12M7 8l5-5 5 5' };
-  const ov = el('div', { className: 'reels-ov' }); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', 'News reels');
+  const ov = el('div', { className: 'reels-ov' }); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', cat ? cat + ' stories' : 'News reels');
   const frame = el('div', { className: 'reels-frame' }); ov.appendChild(frame);
   const prog = el('div', { className: 'reels-prog' }); const progFill = el('span'); prog.appendChild(progFill); frame.appendChild(prog);
   const top = el('div', { className: 'reels-top' });
-  top.appendChild(el('span', { className: 'reels-brand', text: 'Reels' }));
+  top.appendChild(el('span', { className: 'reels-brand', text: cat || 'Reels' }));
   const count = el('span', { className: 'reels-count' }); top.appendChild(count);
   const x = el('button', { className: 'reels-x', text: '×' }); x.type = 'button'; x.setAttribute('aria-label', 'Close'); top.appendChild(x);
   frame.appendChild(top);
@@ -1255,7 +1264,7 @@ function openStories(startAt) {
     who.appendChild(el('span', { className: 'reel-av', text: (SOURCE_BADGES[a.source] || (a.source || '?').slice(0, 2)).slice(0, 3).toUpperCase() }));
     who.appendChild(el('b', { text: a.source || 'News' }));
     const ago = storyAgo(a); if (ago) who.appendChild(el('span', { className: 'reel-ago', text: '· ' + ago }));
-    who.appendChild(el('span', { className: 'reel-tag', text: ex.tag }));
+    who.appendChild(el('span', { className: 'reel-tag', text: cat || storyCat(a) }));
     cap.appendChild(who);
     cap.appendChild(el('h2', { className: 'reel-title', text: title }));
     if (ex.what) { const p = el('p', { className: 'reel-line item-summary' }); p.appendChild(el('b', { text: 'What happened: ' })); p.appendChild(document.createTextNode(ex.what)); cap.appendChild(p); }
@@ -1268,7 +1277,7 @@ function openStories(startAt) {
   const endBox = el('div', { className: 'reel-endbox' });
   endBox.appendChild(el('div', { className: 'reel-end-ic', text: '✓' }));
   endBox.appendChild(el('h2', { className: 'reel-title', text: 'You’re all caught up' }));
-  endBox.appendChild(el('p', { className: 'reel-line', text: 'That’s every story in today’s dispatch. New headlines arrive every few minutes.' }));
+  endBox.appendChild(el('p', { className: 'reel-line', text: (cat ? 'That’s every ' + cat + ' story right now.' : 'That’s every story in today’s dispatch.') + ' New headlines arrive every few minutes.' }));
   const row = el('div', { className: 'reel-end-row' });
   const again = el('button', { className: 'reel-btn', text: 'Start over' }); again.type = 'button'; again.onclick = () => goTo(0, true);
   const back = el('button', { className: 'reel-btn ghost', text: 'Back to News' }); back.type = 'button'; back.onclick = () => close();
@@ -1313,12 +1322,11 @@ function openStories(startAt) {
   document.addEventListener('keydown', onKey);
   document.body.style.overflow = 'hidden';
   document.body.appendChild(ov);
-  if (startAt) goTo(startAt, false);
   update(); scroller.focus({ preventScroll: true });
 }
 function storyEntryWidget() {
   // Eye-catching entry card: live badge, headline, big play button, a fanned stack of story previews
-  // and an Instagram-style row of story bubbles (tap one to jump straight to that story).
+  // and an Instagram-style row of category circles (tap one to play only that category).
   const list = storyList(), n = list.length;
   const w = el('div', { className: 'widget w-span-12 story-entry story-hero' });
   w.appendChild(el('div', { className: 'sh-glow' }));
@@ -1339,7 +1347,7 @@ function storyEntryWidget() {
   txt.appendChild(el('p', { className: 'sh-sub', text: 'Flip through the day’s biggest stories like Reels, each with a quick plain-English take on what happened.' }));
   const play = el('button', { className: 'sh-play' }); play.type = 'button'; play.setAttribute('aria-label', 'Watch now: start story mode');
   const pi = el('span', { className: 'sh-play-ic' }); pi.appendChild(svgIcon('M8 5l11 7-11 7z')); play.appendChild(pi); play.appendChild(el('span', { text: 'Watch now' }));
-  play.onclick = () => openStories(0);
+  play.onclick = () => openStories();
   txt.appendChild(play);
   main.appendChild(txt);
   // Fanned stack of the first three stories (wider screens)
@@ -1350,19 +1358,20 @@ function storyEntryWidget() {
     c.appendChild(el('div', { className: 'sh-card-t', text: storyDec(a.title) }));
     stack.appendChild(c);
   });
-  stack.onclick = () => openStories(0);
+  stack.onclick = () => openStories();
   main.appendChild(stack);
   w.appendChild(main);
-  // Story bubbles
+  // One circle per category; tapping it plays only that category
   const bub = el('div', { className: 'sh-bubbles' });
-  list.slice(0, 12).forEach((a, j) => {
-    const b = el('button', { className: 'sh-bub' }); b.type = 'button'; b.title = storyDec(a.title);
-    const ring = el('span', { className: 'sh-ring' }); ring.appendChild(pic(a, 'sh-bub-pic')); b.appendChild(ring);
-    b.appendChild(el('span', { className: 'sh-bub-l', text: storyExplain(a).tag }));
-    b.onclick = () => openStories(j);
+  storyCats(list).forEach(([cat, items]) => {
+    const count = items.length + (items.length === 1 ? ' story' : ' stories');
+    const b = el('button', { className: 'sh-bub' }); b.type = 'button'; b.title = cat + ': ' + count;
+    const ring = el('span', { className: 'sh-ring' }); ring.appendChild(pic(items.find(a => a.image && !a.fallback_image) || items[0], 'sh-bub-pic')); b.appendChild(ring);
+    b.appendChild(el('span', { className: 'sh-bub-l', text: cat }));
+    b.appendChild(el('span', { className: 'sh-bub-n', text: count }));
+    b.onclick = () => openStories(cat);
     bub.appendChild(b);
   });
-  if (n > 12) { const more = el('button', { className: 'sh-bub sh-bub-more' }); more.type = 'button'; const r = el('span', { className: 'sh-ring' }); r.appendChild(el('span', { className: 'sh-bub-pic sh-more-n', text: '+' + (n - 12) })); more.appendChild(r); more.appendChild(el('span', { className: 'sh-bub-l', text: 'More' })); more.onclick = () => openStories(12); bub.appendChild(more); }
   w.appendChild(bub);
   return w;
 }
