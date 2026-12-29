@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 10:51 PM ET",
+  "generated_at": "Dec 28, 2026, 10:54 PM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798516287802,
+  "updated_ts": 1798516466888,
   "articles": [
     {
       "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
@@ -767,13 +767,12 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
@@ -798,6 +797,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "11:04 PM",
+      "title": "CP24 — Flight disruptions ripple across the Americas after U.S. attack on Cuba",
+      "url": "https://www.cp24.com/news/world/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
+      "ts": 1798517042000,
+      "region": "us",
+      "snippet": "The U.S. attack on Cuba Monday deepened flight disruptions across the Americas and the Caribbean as travellers navigated airspace closures and uncertainty over further military escalation.",
+      "image": "https://www.cp24.com/resizer/v2/4HA6QPX4HZPBVJJL264BJURB6Y.jpg?auth=19e46d82cad735ad86c6ce1308badc500cbe174a513787fff79843b4ef5f2a09&smart=true&width=1400&height=933"
+    },
     {
       "time": "10:56 PM",
       "title": "CP24 — Raptors star Barnes resumes on-court activities after suffering knee injury",
@@ -896,15 +904,6 @@
       "region": "us",
       "snippet": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
       "image": "https://image.cnbcfm.com/api/v1/image/108577803-1798498280769-108577803-17984779362026-12-28t155437z_2091283468_rc23hpap1qwu_rtrmadp_0_usa-trump.jpg?v=1798498318&w=1920&h=1080"
-    },
-    {
-      "time": "9:40 PM",
-      "title": "CP24 — ‘Violation of international law’: World leaders react to U.S. strikes on Cuba",
-      "url": "https://www.cp24.com/news/world/2026/12/28/violation-of-international-law-world-leaders-react-to-us-strikes-on-cuba-live-updates-here/",
-      "ts": 1798512008000,
-      "region": "us",
-      "snippet": "Donald Trump said the U.S. launched a series of airstrikes on a Cuban naval shipyard after months of threats and tightening an economic stranglehold on the island that has substantially worsened living conditions for…",
-      "image": "https://www.cp24.com/resizer/v2/GA56OXEZHJGIDMRUJGDVTPA4UU.jpg?auth=00a3649d8ba28aba7b1de99536a9272fce7c4949c396e649c198f09be0d6c724&smart=true&width=3000&height=1688"
     }
   ]
 }
