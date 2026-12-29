@@ -15,7 +15,9 @@ Designed and built by Jayden Grignon.
 - **Portfolio:** holdings, watchlist, net worth, and risk and reward explained simply. Everything stays in your browser.
 
 ## How it works
-- One static page (`index.html`), hosted on GitHub Pages. No framework, no tracking, no accounts.
+- One static page: `index.html` (layout and styles) and `app.js` (everything else), hosted on GitHub Pages. No framework, no tracking, no accounts.
+- After editing `app.js`, change the `?v=` number on its `<script>` tag in `index.html` so browsers pick up the new version.
+- Every data update goes through `scripts/check-data.mjs` (refuses broken files) and `scripts/commit-data.sh` (safe when several updates push at once). Three failures in a row open a GitHub issue.
 - GitHub Actions run small Node scripts (`scripts/`) that pull prices, headlines and official statistics into JSON files.
 - News and market prices refresh about every 3 minutes, portfolio prices about every 15, and Canadian statistics several times a day.
 - Written analysis is researched with Claude, an AI assistant, and follows `docs/editorial-guide.md`. If it gets out of date, the site hides it and shows live numbers only.
