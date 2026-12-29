@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 2:28 PM ET",
+  "generated_at": "Dec 29, 2026, 2:31 PM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798572524785,
+  "updated_ts": 1798572703748,
   "articles": [
     {
       "title": "‘Avoid all travel' to Cuba, Canada urges after U.S. strikes",
@@ -558,6 +558,17 @@
       "ts": 1798538400000
     },
     {
+      "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+      "snippet": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108554540-1795030907641-gettyimages-2305215715-TOMORROWX_SUMMIT.jpeg?v=1795030944&w=1920&h=1080",
+      "time": "Dec 29, 2:27 PM",
+      "region": "us",
+      "fin": true,
+      "ts": 1798572456000
+    },
+    {
       "title": "Wall Street opens mostly lower as declines in travel and tech stocks weigh on market",
       "source": "CP24",
       "url": "https://www.cp24.com/news/money/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/",
@@ -642,18 +653,6 @@
       "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
       "fin": true,
       "ts": 1798569780000
-    },
-    {
-      "title": "Moderna wins U.S. appeal, avoids $1.3 billion payment in Arbutus patent settlement",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
-      "snippet": "The U.S. Court of Appeals for the Federal Circuit overturned a Delaware federal court's decision that the law did not apply to Moderna",
-      "image": "https://image.cnbcfm.com/api/v1/image/108000893-1719932078896-gettyimages-2151784638-MODERNA_RSV_VACCINE.jpeg?v=1761166403&w=1920&h=1080",
-      "time": "Dec 29, 1:32 PM",
-      "coverage": 2,
-      "region": "us",
-      "fin": true,
-      "ts": 1798569166000
     }
   ],
   "debates": [
@@ -803,7 +802,9 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en"
   ],
   "official": [
     {
