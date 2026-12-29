@@ -16,19 +16,19 @@ const FEEDS = [
   { source: 'CNBC', url: 'https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114' },
   { source: 'MarketWatch', url: 'https://feeds.content.dowjones.io/public/rss/mw_topstories' },
   { source: 'Bloomberg', url: 'https://feeds.bloomberg.com/markets/news.rss' },
-  { source: 'Yahoo Finance', url: 'https://finance.yahoo.com/news/rssindex' },
+  // Yahoo Finance's feed (finance.yahoo.com/news/rssindex) removed Dec 28: it answered 404 on every update.
   { source: 'Investing.com', url: 'https://www.investing.com/rss/news_25.rss' },
   { source: 'Fox Business', url: 'https://moxie.foxbusiness.com/google-publisher/markets.xml' },
   { source: 'Globe and Mail', url: 'https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/' },
-  { source: 'Financial Post', url: 'https://financialpost.com/category/news/feed' },
+  { source: 'Financial Post', url: 'https://financialpost.com/category/news/feed', alt: 'https://financialpost.com/feed/atom' },
   { source: 'CBC Business', url: 'https://www.cbc.ca/webfeed/rss/rss-business', home: 'ca' },
   // Canadian national news (Dec 9, 2026). Most Canadian newsrooms run The Canadian Press wire (which also carries AP in Canada);
   // CP has no public feed, so its stories arrive through CP24, CityNews, CTV and BNN. Same outlets Apple News Canada carries.
-  { source: 'CBC News', home: 'ca', urls: ['https://www.cbc.ca/webfeed/rss/rss-topstories', 'https://www.cbc.ca/webfeed/rss/rss-canada', 'https://www.cbc.ca/webfeed/rss/rss-politics'] },
+  { source: 'CBC News', home: 'ca', alt: 'https://rss.cbc.ca/lineup/topstories.xml', urls: ['https://www.cbc.ca/webfeed/rss/rss-topstories', 'https://www.cbc.ca/webfeed/rss/rss-canada', 'https://www.cbc.ca/webfeed/rss/rss-politics'] },
   { source: 'CTV News', home: 'ca', urls: ['https://www.ctvnews.ca/arc/outboundfeeds/rss/category/canada/?outputType=xml', 'https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml'] },
   { source: 'Global News', home: 'ca', urls: ['https://globalnews.ca/canada/feed/', 'https://globalnews.ca/politics/feed/', 'https://globalnews.ca/money/feed/'] },
   { source: 'Globe and Mail', home: 'ca', urls: ['https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/', 'https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/politics/'] },
-  { source: 'National Post', home: 'ca', url: 'https://nationalpost.com/category/news/canada/feed' },
+  { source: 'National Post', home: 'ca', url: 'https://nationalpost.com/category/news/canada/feed', alt: 'https://nationalpost.com/feed' },
   { source: 'Toronto Star', home: 'ca', url: 'https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc' },
   { source: 'CP24', home: 'ca', url: 'https://www.cp24.com/arc/outboundfeeds/rss/?outputType=xml' },
   { source: 'CityNews', home: 'ca', url: 'https://toronto.citynews.ca/feed/' },
@@ -107,43 +107,82 @@ function parse(xml, source) {
   }).filter(i => i.title && /^https?:\/\//.test(i.url) && !isNaN(i.date));
 }
 
-const feedStatus = []; // written to news.json so failing feeds are easy to spot
-async function loadOne(feed, url) {
-  try {
-    const res = await fetch(url, {
-      headers: { 'User-Agent': 'TheDailySignal/1.0 (personal news digest; github.com/grignonjayden/the-daily-signal)', 'Accept': 'application/rss+xml, application/atom+xml, application/xml, text/xml' },
-      signal: AbortSignal.timeout(20000),
-    });
-    if (!res.ok) throw new Error('HTTP ' + res.status);
-    const xml = await res.text();
-    const items = parse(xml, feed.source).map(i => ({ ...i, official: !!feed.official, home: feed.home, signal: !!feed.signal }));
-    // Some Arc-built feeds (CP24, CTV, BNN) print UTC clock times with a "-0400" label, which puts stories hours in the future.
-    // Anything dated more than 10 minutes ahead is read as UTC instead.
-    items.forEach(i => {
-      if (i.date - Date.now() <= 6e5) return;
-      const asUtc = new Date((i._raw || '').replace(/\s*[+-]\d{2}:?\d{2}\s*$/, ' +0000'));
-      i.date = !isNaN(asUtc) && asUtc - Date.now() <= 6e5 ? asUtc : new Date();
-    });
-    if (feed.signal) items.forEach(i => { const m = i.title.match(/^(.*)\s+-\s+([^-]{2,60})$/); if (m) { i.title = m[1]; i.source = m[2].trim(); } });
-    const newest = items.reduce((m, i) => (i.date > m ? i.date : m), new Date(0));
-    console.log(`${feed.source}: ${items.length} items, newest ${newest.toISOString()} (${url})`);
-    feedStatus.push({ source: feed.source, url, ok: items.length > 0, items: items.length });
-    return items;
-  } catch (e) {
-    console.warn(`${feed.source}: skipped ${url} (${e.message})`);
-    feedStatus.push({ source: feed.source, url, ok: false, error: e.message });
-    return [];
+// ---------- Feed loading (Dec 28) ----------
+// .feed-state.json lives only on the machine running the update loop (it's in .gitignore). For each feed it remembers:
+//   - the last good stories, used while the feed is briefly down, so an outlet doesn't blink in and out of the lists
+//   - how many times in a row it failed. After 3, it is only retried every 30 minutes, so dead feeds can't slow every update.
+const STATE = '.feed-state.json', KEEP_MS = 6 * 36e5, REST_MS = 30 * 6e4, REST_AFTER = 3;
+let state = {};
+try { state = JSON.parse(readFileSync(STATE, 'utf8')) || {}; } catch (e) { /* first run on this machine */ }
+const feedStatus = []; // feeds that failed are listed in news.json (feeds_failed), so they are easy to spot
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+async function fetchFeed(url) {
+  for (let attempt = 1; ; attempt++) {
+    let retry = false;
+    try {
+      const res = await fetch(url, {
+        headers: { 'User-Agent': 'TheDailySignal/1.0 (personal news digest; github.com/grignonjayden/the-daily-signal)', 'Accept': 'application/rss+xml, application/atom+xml, application/xml, text/xml' },
+        signal: AbortSignal.timeout(12000),
+      });
+      if (res.ok) return await res.text();
+      retry = res.status >= 500; // a server hiccup. 404 = gone, 429 = asked to slow down: don't hammer either
+      throw new Error('HTTP ' + res.status);
+    } catch (e) {
+      if (e.name !== 'TimeoutError' && e.message === 'fetch failed') retry = true;
+      if (!retry || attempt >= 2) throw e;
+      await sleep(1500);
+    }
   }
 }
-async function load(feed) { return (await Promise.all((feed.urls || [feed.url]).map(u => loadOne(feed, u)))).flat(); }
+async function readFeed(feed, url) {
+  const items = parse(await fetchFeed(url), feed.source).map(i => ({ ...i, official: !!feed.official, home: feed.home, signal: !!feed.signal }));
+  // Some Arc-built feeds (CP24, CTV, BNN) print UTC clock times with a "-0400" label, which puts stories hours in the future.
+  // Anything dated more than 10 minutes ahead is read as UTC instead.
+  items.forEach(i => {
+    if (i.date - Date.now() <= 6e5) return;
+    const asUtc = new Date((i._raw || '').replace(/\s*[+-]\d{2}:?\d{2}\s*$/, ' +0000'));
+    i.date = !isNaN(asUtc) && asUtc - Date.now() <= 6e5 ? asUtc : new Date();
+  });
+  if (feed.signal) items.forEach(i => { const m = i.title.match(/^(.*)\s+-\s+([^-]{2,60})$/); if (m) { i.title = m[1]; i.source = m[2].trim(); } });
+  if (!items.length) throw new Error('no items');
+  return items;
+}
+async function loadOne(feed, url) {
+  const st = state[url] || (state[url] = { fails: 0 }), now = Date.now();
+  const saved = () => (now - (st.okAt || 0) < KEEP_MS ? (st.items || []).map(i => ({ ...i, date: new Date(i.date) })) : []);
+  if (st.fails >= REST_AFTER && now - st.triedAt < REST_MS) { // resting: skip the wait, keep reporting it
+    feedStatus.push({ source: feed.source, url, ok: false, error: st.error });
+    return saved();
+  }
+  st.triedAt = now;
+  try {
+    const items = await readFeed(feed, url);
+    console.log(`${feed.source}: ${items.length} items (${url})`);
+    state[url] = { fails: 0, okAt: now, triedAt: now, items: items.slice(0, 40) };
+    feedStatus.push({ source: feed.source, url, ok: true, items: items.length });
+    return items;
+  } catch (e) {
+    st.fails++; st.error = e.message;
+    const kept = saved();
+    console.warn(`${feed.source}: failed ${st.fails}x in a row, ${url} (${e.message}); using ${kept.length} saved stories`);
+    feedStatus.push({ source: feed.source, url, ok: false, error: e.message });
+    return kept;
+  }
+}
+async function load(feed) {
+  const items = (await Promise.all((feed.urls || [feed.url]).map(u => loadOne(feed, u)))).flat();
+  return items.length || !feed.alt ? items : loadOne(feed, feed.alt); // backup address when the main one gives nothing
+}
 
 const fmt = (d, opts) => d.toLocaleString('en-US', { timeZone: TZ, ...opts });
 
 const cutoff = Date.now() - MAX_AGE_DAYS * 864e5, officialCutoff = Date.now() - OFFICIAL_MAX_DAYS * 864e5;
 const results = await Promise.all(FEEDS.map(load));
+try { writeFileSync(STATE, JSON.stringify(state)); } catch (e) { console.warn('could not save feed state: ' + e.message); }
 const all = results.flat().filter(i => i.date.getTime() >= (i.official ? officialCutoff : cutoff)).sort((a, b) => b.date - a.date);
 
-if (!all.length) { console.error('No feeds returned anything; leaving news.json unchanged.'); process.exit(0); }
+if (!all.length || !feedStatus.some(f => f.ok)) { console.error('No feeds returned anything; leaving news.json unchanged.'); process.exit(1); }
 
 const seen = new Set();
 const unique = all.filter(i => !seen.has(i.url) && seen.add(i.url));

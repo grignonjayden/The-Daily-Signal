@@ -28,10 +28,6 @@ jobs:
           for round in 1 2 3 4 5 6 7; do
             git pull -q --rebase origin main || true
             node scripts/fetch-prices.mjs || echo "fetch failed this round"
-            git add prices.json
-            if git diff --cached --quiet; then echo "No changes"; else
-              git commit -q -m "Update prices $(date -u +'%Y-%m-%d %H:%M UTC')"
-              for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 7; done
-            fi
+            scripts/commit-data.sh "Update prices $(date -u +'%Y-%m-%d %H:%M UTC')" prices.json || echo "commit failed this round"
             [ "$round" = 7 ] || sleep 290
           done
