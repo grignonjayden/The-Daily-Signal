@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="app.js?v=8a7e44c6" defer></script>
+<script src="app.js?v=7caa4f2d" defer></script>
 <title>The Daily Signal: Canadian markets, crypto and news made easier</title>
 <meta name="description" content="A free daily briefing on markets, crypto and the news in plain language, made for Canadians who don’t work in finance. Built by Jayden Grignon.">
 <meta name="author" content="Jayden Grignon">
@@ -282,57 +282,50 @@
 
   /* ---------- News story mode ---------- */
   /* Story mode entry card */
-  .widget.story-hero { position: relative; overflow: hidden; color: #fff; padding: 22px 22px 18px; background: #10192E; border: none; box-shadow: 0 18px 40px rgba(16,25,46,.28); }
-  .story-hero:hover { transform: none; }
-  .sh-glow { position: absolute; inset: -60%; pointer-events: none; background: radial-gradient(closest-side at 28% 35%, rgba(47,99,214,.65), transparent), radial-gradient(closest-side at 72% 30%, rgba(217,114,44,.55), transparent), radial-gradient(closest-side at 55% 75%, rgba(123,79,184,.6), transparent); animation: heroSwirl 26s linear infinite; }
-  .story-hero > *:not(.sh-glow) { position: relative; }
-  .sh-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
-  .sh-live { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 800; letter-spacing: .08em; background: #C9303A; border-radius: 6px; padding: 4px 8px; }
-  .sh-live i { width: 6px; height: 6px; border-radius: 50%; background: #fff; animation: pfBlink 1.4s ease-in-out infinite; }
-  .sh-meta { font-size: 12.5px; font-weight: 700; opacity: .85; }
-  .sh-main { display: flex; align-items: center; gap: 22px; }
-  .sh-text { flex: 1; min-width: 0; }
-  .sh-kicker { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #FFC79E; margin-bottom: 6px; }
-  .sh-title { font-family: 'Manrope', sans-serif; font-size: clamp(24px, 3.2vw, 32px); line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; margin: 0 0 10px; color: #fff; }
-  .sh-sub { font-size: 14.5px; line-height: 1.5; color: rgba(255,255,255,.85); margin: 0 0 18px; font-weight: 500; max-width: 46ch; }
-  .sh-play { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #10192E; font-family: 'Manrope', sans-serif; font-size: 15px; font-weight: 800; border-radius: 999px; padding: 8px 20px 8px 8px; box-shadow: 0 8px 24px rgba(0,0,0,.25); transition: transform .16s var(--ease), box-shadow .16s var(--ease); -webkit-tap-highlight-color: transparent; }
-  .sh-play span:last-child { white-space: nowrap; }
-  @media (max-width: 360px) { .sh-stack { display: none; } }
-  .sh-play:hover { transform: translateY(-2px) scale(1.03); box-shadow: 0 12px 30px rgba(0,0,0,.32); }
-  .sh-play-ic { width: 34px; height: 34px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #D9722C, #7B4FB8 60%, #2F63D6); color: #fff; position: relative; }
-  .sh-play-ic svg { width: 16px; height: 16px; fill: #fff; stroke: none; margin-left: 2px; }
-  .sh-play-ic::after { content: ''; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid rgba(217,114,44,.7); animation: ping 2.2s var(--ease) infinite; }
-  .sh-stack { all: unset; cursor: pointer; position: relative; flex: none; width: 190px; height: 230px; margin-right: 18px; }
-  .sh-card { position: absolute; top: 0; width: 132px; height: 220px; border-radius: 16px; overflow: hidden; background: linear-gradient(160deg, #2F63D6, #7B4FB8 55%, #D9722C); box-shadow: 0 14px 30px rgba(0,0,0,.35); border: 2px solid rgba(255,255,255,.85); transition: transform .35s var(--ease); }
-  .sh-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .sh-card-0 { left: 50px; transform: rotate(4deg); z-index: 3; }
-  .sh-card-1 { left: 22px; transform: rotate(-5deg) translateY(6px); z-index: 2; opacity: .92; }
-  .sh-card-2 { left: 0; transform: rotate(-13deg) translateY(14px); z-index: 1; opacity: .8; }
-  .sh-stack:hover .sh-card-0 { transform: rotate(7deg) translate(12px, -4px); } .sh-stack:hover .sh-card-1 { transform: rotate(-3deg) translateY(0); } .sh-stack:hover .sh-card-2 { transform: rotate(-16deg) translate(-10px, 10px); }
-  .sh-card-shade { position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,.8)); }
-  .sh-card-t { position: absolute; left: 9px; right: 9px; bottom: 10px; font-size: 11.5px; line-height: 1.3; font-weight: 800; color: #fff; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-  .sh-ini { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: 13px; color: rgba(255,255,255,.75); }
-  .sh-bubbles { display: flex; gap: 14px; overflow-x: auto; margin: 18px -22px 0; padding: 4px 22px 2px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .sh-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+  .sh-title { font-family: 'Manrope', sans-serif; font-size: 18px; font-weight: 800; letter-spacing: -0.01em; margin: 0; color: var(--ink); display: inline; }
+  .sh-meta { font-size: 13px; font-weight: 500; color: var(--ink-soft); margin-left: 10px; }
+  .sh-play { all: unset; box-sizing: border-box; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 2px; font: 700 14px 'Manrope', sans-serif; color: var(--ink); white-space: nowrap; }
+  .sh-play svg { width: 15px; height: 15px; fill: var(--ring-dev); stroke: none; }
+  .sh-play svg * { fill: var(--ring-dev); stroke: none; }
+  .sh-play:hover span { text-decoration: underline; text-underline-offset: 3px; }
+  .sh-play:focus-visible, .sh-bub:focus-visible { outline: 2px solid var(--ring-conf); outline-offset: 2px; border-radius: 8px; }
+  .sh-bubbles { display: flex; gap: 12px; overflow-x: auto; padding: 2px 0 4px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
   .sh-bubbles::-webkit-scrollbar { display: none; }
-  .sh-bub { all: unset; cursor: pointer; flex: none; width: 66px; display: flex; flex-direction: column; align-items: center; gap: 6px; -webkit-tap-highlight-color: transparent; }
-  .sh-ring { width: 62px; height: 62px; border-radius: 50%; padding: 3px; box-sizing: border-box; background: conic-gradient(from 200deg, #D9722C, #E5484D, #7B4FB8, #2F63D6, #D9722C); transition: transform .16s var(--ease); }
-  .sh-bub:hover .sh-ring { transform: scale(1.07); }
-  .sh-bub-pic { position: relative; display: block; width: 100%; height: 100%; border-radius: 50%; overflow: hidden; border: 2.5px solid #10192E; box-sizing: border-box; background: linear-gradient(135deg, #2F63D6, #7B4FB8); }
+  .sh-bub { all: unset; cursor: pointer; flex: none; width: 66px; display: flex; flex-direction: column; align-items: center; gap: 5px; -webkit-tap-highlight-color: transparent; }
+  .sh-ring { width: 56px; height: 56px; border-radius: 50%; padding: 2px; box-sizing: border-box; border: 2px solid var(--ring-dev); }
+  .sh-bub-pic { position: relative; display: block; width: 100%; height: 100%; border-radius: 50%; overflow: hidden; background: #1C2E52; }
   .sh-bub-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .sh-bub-pic .sh-ini { font-size: 10px; }
-  .sh-bub-n { font-size: 10.5px; font-weight: 600; color: rgba(255,255,255,.75); margin-top: -4px; white-space: nowrap; }
-  .sh-bub-l { font-size: 11px; font-weight: 700; color: rgba(255,255,255,.9); max-width: 66px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  @media (max-width: 600px) {
-    .widget.story-hero { padding: 18px 16px 14px; }
-    .sh-main { gap: 12px; }
-    .sh-stack { width: 104px; height: 150px; margin-right: 4px; }
-    .sh-card { width: 82px; height: 138px; border-radius: 12px; }
-    .sh-card-0 { left: 24px; } .sh-card-1 { left: 10px; } .sh-card-2 { left: 0; }
-    .sh-card-t { font-size: 9.5px; left: 6px; right: 6px; bottom: 7px; }
-    .sh-sub { font-size: 13.5px; margin-bottom: 14px; }
-    .sh-bubbles { margin: 16px -16px 0; padding: 4px 16px 2px; gap: 12px; }
-  }
-  /* Reels viewer */
+  .sh-ini { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font: 800 10px 'Manrope', sans-serif; color: rgba(255,255,255,.8); }
+  .sh-bub-l { font-size: 12px; font-weight: 700; color: var(--ink); max-width: 66px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sh-bub-n { font-size: 11px; font-weight: 500; color: var(--ink-soft); margin-top: -4px; white-space: nowrap; }
+  /* News: one card with tabs. Each row is just a headline, its source and a small photo. */
+  .nb-panel[hidden] { display: none; }
+  .nb-head { font: 700 13px 'Manrope', sans-serif; color: var(--ink-soft); margin: 18px 0 2px; }
+  .news-board .gov-sub { margin: 12px 0 0; font-size: 13px; }
+  .news-board .news-region-switch { margin: 14px 0 2px; }
+  .news-board .news-list { gap: 0; }
+  .news-board .news-card, .news-board .news-card.has-video { display: flex; flex-direction: row-reverse; align-items: center; gap: 16px; padding: 13px 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+  .news-board .news-list > * + * { border-top: 1px solid color-mix(in srgb, var(--ink) 7%, transparent); }
+  .news-board .news-card:hover { background: none; transform: none; }
+  .news-board .news-card:hover .news-title { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .news-board .news-card[hidden] { display: none; }
+  .news-board .news-card-body { display: flex; flex-direction: column; gap: 4px; }
+  .news-board .news-title { order: -1; margin: 0; font-size: 15px; font-weight: 650; line-height: 1.4; }
+  .news-board .news-card-top.news-card-top { justify-content: flex-start; flex-wrap: wrap; gap: 0; margin: 0; }
+  .news-board .news-card-top > * + *::before { content: '\00b7'; margin: 0 6px; }
+  .news-board .news-source, .news-board .news-time.news-time, .news-board .debate-topic, .news-board .news-coverage { margin: 0; padding: 0; background: none; font-size: 12.5px !important; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--ink-soft); }
+  .news-board .news-card-top.news-card-top .news-time { margin-left: 0; }
+  .news-board .nb-head + .gov-sub, .news-board .debate-topic, .news-board .ticker-row[hidden] { display: none; }
+  .news-board .news-snippet, .news-board .news-region, .news-board .news-thumb-sm:not(:has(img)) { display: none; }
+  .news-board .news-thumb-sm { width: 56px; height: 56px; border-radius: 10px; }
+  .news-board .news-why { margin: 0; font-size: 13px; }
+  .news-board .news-also { margin: -8px 0 12px; }
+  .news-board .gov-more, .news-board .off-more { display: block; margin: 6px 0 0; }
+  .news-board .live-updated { margin-top: 14px; }
+  .news-board .ticker-list { padding: 8px 0 0; }
+  @media (max-width: 700px) { .news-board .pb-tabs { gap: 16px; } }
+  .title b { font-weight: inherit; color: var(--ring-dev); }
   .reels-ov { position: fixed; inset: 0; z-index: 990; background: #000; display: flex; justify-content: center; height: 100vh; height: 100dvh; color: #fff; }
   .reels-frame { position: relative; height: 100%; width: 100%; max-width: calc(100dvh * 9 / 16); overflow: hidden; background: #0F1116; }
   @media (min-width: 700px) { .reels-ov { background: radial-gradient(closest-side at 30% 40%, rgba(47,99,214,.25), transparent), radial-gradient(closest-side at 70% 60%, rgba(217,114,44,.18), transparent), #07080B; padding: 2dvh 0; }
@@ -1030,9 +1023,7 @@
   .widget:hover { box-shadow: var(--shadow-sm); }
   .tab-btn:hover, .gen-btn:hover { box-shadow: var(--shadow-sm); }
   .tab-btn.active:hover { box-shadow: var(--shadow-sm); }
-  .sh-play:hover { box-shadow: 0 8px 24px rgba(0,0,0,.25); }
   .pf-donut-btn:hover .pf-donut, .pf-donut-btn:focus-visible .pf-donut { filter: none; }
-  .sh-stack:hover .sh-card-0 { transform: rotate(4deg); } .sh-stack:hover .sh-card-1 { transform: rotate(-5deg) translateY(6px); } .sh-stack:hover .sh-card-2 { transform: rotate(-13deg) translateY(14px); }
   .gen-btn:hover { background: var(--ink); } :root[data-theme="dark"] .gen-btn:hover { background: var(--ink); }
   :root[data-theme="dark"] .chip:hover:not(.active) { background: var(--line); }
 
@@ -1158,11 +1149,11 @@
   /* ---------- Open look (Nov 28): no card boxes; sections sit on the moving background, split by hairlines ---------- */
   html.no-boxes { --surface-alt: rgba(255,255,255,.42); }
   html.no-boxes[data-theme="dark"] { --surface-alt: rgba(255,255,255,.055); }
-  html.no-boxes .widget:not(.story-hero), html.no-boxes[data-theme="dark"] .widget:not(.story-hero) {
+  html.no-boxes .widget, html.no-boxes[data-theme="dark"] .widget {
     background: none; border: none; box-shadow: none; border-radius: 0; padding: 22px 4px 24px;
     border-bottom: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
   }
-  html.no-boxes .widget:not(.story-hero):hover { box-shadow: none; }html.no-boxes .widget.is-collapsed { border-bottom-color: color-mix(in srgb, var(--ink) 10%, transparent); }
+  html.no-boxes .widget:hover { box-shadow: none; }html.no-boxes .widget.is-collapsed { border-bottom-color: color-mix(in srgb, var(--ink) 10%, transparent); }
   html.no-boxes .widget.is-collapsed { padding-top: 16px; padding-bottom: 16px; }
   html.no-boxes .widget-title h2 { font-size: 18px; }
   html.no-boxes .pulse-chip, html.no-boxes .pf-stat, html.no-boxes .pf-ind-card, html.no-boxes .pf-sugg-row, html.no-boxes .sector-tag:not([style*="--"]) { -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }html.no-boxes .pulse-chip { border: 1px solid color-mix(in srgb, var(--ink) 8%, transparent); }
@@ -1342,7 +1333,7 @@
     <div class="hero-row">
       <div>
         <p class="greeting"><span class="live-dot"></span><span>Market Dispatch · by <button class="by-link" id="byLink" type="button">Jayden Grignon</button></span><svg class="ca-flag" viewBox="0 0 9600 4800" role="img" aria-label="Canadian flag"><rect width="9600" height="4800" fill="#fff"/><rect width="2400" height="4800" fill="#D52B1E"/><rect x="7200" width="2400" height="4800" fill="#D52B1E"/><path fill="#D52B1E" d="m4890 4430-45-863a95 95 0 0 1 111-98l859 151-116-320a65 65 0 0 1 20-73l941-762-212-99a65 65 0 0 1-34-79l186-572-542 115a65 65 0 0 1-73-38l-105-247-423 454a65 65 0 0 1-111-57l204-1052-327 189a65 65 0 0 1-91-27l-332-652-332 652a65 65 0 0 1-91 27l-327-189 204 1052a65 65 0 0 1-111 57l-423-454-105 247a65 65 0 0 1-73 38l-542-115 186 572a65 65 0 0 1-34 79l-212 99 941 762a65 65 0 0 1 20 73l-116 320 859-151a95 95 0 0 1 111 98l-45 863z"/></svg></p>
-        <h1 class="title">The Daily Signal</h1>
+        <h1 class="title">The <b>D</b>aily <b>S</b>ignal</h1>
         <p class="dateline" id="dateline">Loading today's briefing…</p>
       </div>
       <div class="hero-actions">
