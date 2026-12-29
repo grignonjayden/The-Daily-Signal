@@ -1,136 +1,136 @@
 {
-  "generated_at": "Dec 29, 2026, 7:48 AM ET",
+  "generated_at": "Dec 29, 2026, 12:49 PM ET",
   "tldr": [
-    "Bitcoin was nearly flat over 24 hours at about C$69,400 on Tuesday morning, while the whole crypto market was down about 2.4%.",
-    "Demand looks soft, even though U.S. Bitcoin funds took in money for a third trading day in a row on Monday.",
+    "Bitcoin was down 1.1% over 24 hours at about C$69,200 as of 12:47 PM ET Tuesday, and the whole crypto market was down about 3.5%.",
+    "Bitcoin has struggled to hold its recent gains as U.S. borrowing costs rise, even though U.S. Bitcoin funds took in money for a third trading day.",
     "Notes from the U.S. Federal Reserve's December meeting come out Wednesday, and they may affect riskier investments such as crypto."
   ],
   "market_pulse": [
     {
       "index": "Bitcoin (BTC)",
-      "note": "Steady near C$69,400 at 7:47 AM ET Tuesday, after dropping to about C$68,600 early Monday following the U.S. strike on Cuba. Analysts point to weak buying demand holding it back (CoinGecko; Crypto Times; Investing.com).",
-      "detail": "Bitcoin is the largest cryptocurrency and often sets the tone for the rest. It trades day and night, so it reacts to news while stock markets are closed. It was down about 44% over the past year."
+      "note": "Slipped to about C$69,200 by 12:47 PM ET Tuesday as U.S. bond yields rose. Analysts also said the recent gains lacked strong buying of actual coins (CoinGecko; FinScans; Investing.com).",
+      "detail": "Bitcoin is the largest cryptocurrency and often sets the tone for the rest. When safer investments such as government bonds pay more, some people have less reason to hold riskier ones."
     },
     {
       "index": "Ethereum (ETH)",
-      "note": "Slightly higher over 24 hours, near C$2,220 at 7:47 AM ET Tuesday. It has recovered along with Bitcoin since Monday's low, with no separate cause reported (CoinGecko).",
-      "detail": "Ethereum is the second-largest cryptocurrency and runs many apps and other tokens. It usually moves in the same direction as Bitcoin. U.S. funds that hold it saw a small net withdrawal on Monday."
+      "note": "Near C$2,210 at 12:47 PM ET Tuesday, holding up slightly better than Bitcoin over 24 hours. The sources checked gave no separate cause (CoinGecko).",
+      "detail": "Ethereum is the second-largest cryptocurrency and runs many apps and other tokens. It usually moves in the same direction as Bitcoin, though not always by the same amount."
     },
     {
       "index": "Total Crypto Market Cap",
-      "note": "About C$2.5 trillion at 7:47 AM ET Tuesday, down about 2.4% over 24 hours. Investors remain cautious: a popular mood gauge read 12 out of 100, or \"extreme fear\" (CoinGecko; TechBullion).",
-      "detail": "This adds up the value of all the coins CoinGecko tracks. It can fall even when Bitcoin is steady, because it also includes thousands of smaller coins. The mood gauge describes how investors feel now and is not a forecast."
+      "note": "About C$2.6 trillion at 12:47 PM ET Tuesday, down about 3.5% over 24 hours. An early report described cautious, thin year-end trading with no single clear cause for the drop (CoinGecko; Business Upturn).",
+      "detail": "This adds up the value of all the coins CoinGecko tracks. It can fall more than Bitcoin does, because it also includes thousands of smaller coins. Fewer people trade in holiday weeks, which can make moves larger."
     },
     {
       "index": "Bitcoin Dominance",
-      "note": "Bitcoin made up about 55% of the crypto market at 7:47 AM ET Tuesday, and Ethereum about 11%. Bitcoin held steady over 24 hours while the total market shrank (CoinGecko).",
+      "note": "Bitcoin made up about 54% of the crypto market at 12:47 PM ET Tuesday, and Ethereum about 11%. Bitcoin fell less than the total market over 24 hours (CoinGecko).",
       "detail": "Dominance is Bitcoin's share of all crypto value. A higher share means more of the money is in the largest coin and less is spread across smaller ones."
     }
   ],
   "themes": [
     {
-      "title": "Bitcoin funds see three days of inflows",
-      "summary": "U.S. spot Bitcoin ETFs took in a net C$212 million on Monday, bringing the three-session total to about C$646 million. They are still on track for their first yearly outflow, at about C$10.5 billion for 2026 (GNcrypto; TechBullion).",
+      "title": "Brasil Bitcoin goes offline after a breach",
+      "summary": "The Brazilian exchange said Tuesday it found a security incident in its wallets and took its platform offline. Security firms' estimates range from about US$1.8 million to more than US$6.5 million (crypto.news).",
+      "confidence": "developing",
+      "detail": "The exchange has not said whether customer balances were affected or when access will return. Loss estimates often change in the first days. In Canada, CDIC deposit insurance does not cover crypto, so how a platform protects its systems matters."
+    },
+    {
+      "title": "Money returns to Bitcoin funds, for now",
+      "summary": "U.S. spot Bitcoin ETFs took in a net C$213 million on Monday, or about C$647 million over three sessions. They are still headed for their first yearly outflow, at about C$10.7 billion for 2026 (Cryptonomist).",
       "confidence": "confirmed",
-      "detail": "A spot Bitcoin ETF is a fund that holds bitcoin and trades like a stock. Money coming in is one sign of demand, but three days is a short stretch. Most of this year's withdrawals happened in November alone."
+      "detail": "A spot Bitcoin ETF is a fund that holds bitcoin and trades like a stock. Money coming in is one sign of demand. Three good days are a short stretch next to a full year of withdrawals."
     },
     {
-      "title": "No sign of a sale from Mt. Gox so far",
-      "summary": "About 34,358 bitcoin, worth roughly C$2.4 billion, left wallets tied to the failed Mt. Gox exchange late Sunday ET. None of it had been spent as of early Monday, and the trustee had not explained the move (Unchained).",
-      "confidence": "developing",
-      "detail": "Mt. Gox has been repaying former customers, so traders watch these coins in case they are sold. Moving coins between wallets is not proof of a sale. The deadline for repayments is Oct. 31, 2027."
-    },
-    {
-      "title": "Coinbase shares details of its holiday theft",
-      "summary": "Coinbase has passed details of a Christmas Day deposit bug to an industry security group. It says a small amount of company cash was stolen and customer assets were not affected, but it has not given a figure (PANews; Cointelegraph).",
-      "confidence": "developing",
-      "detail": "An outside analyst flagged about C$115 million in withdrawals that day, and Coinbase did not confirm a link. In Canada, CDIC deposit insurance does not cover crypto, so how a platform protects its systems matters."
-    },
-    {
-      "title": "Possible theft at a Brazilian exchange",
-      "summary": "Security firm Scam Sniffer said more than US$4 million in tokens left wallets at the exchange Brasil Bitcoin on Tuesday. A second firm, SlowMist, flagged a smaller amount. The exchange had not confirmed a theft (Cryptonomist).",
-      "confidence": "developing",
-      "detail": "Early estimates of crypto thefts often change, and here the two security firms do not agree on the size. This is a company-specific event, not a problem with Bitcoin itself. It is a reminder that exchanges can be targets."
-    },
-    {
-      "title": "Nomura to sell its crypto business",
-      "summary": "London-based Marex agreed to buy Laser Digital, the crypto arm of Japanese bank Nomura. The price was not disclosed. The deal needs approval from regulators and is expected to close in the first half of 2027 (TechBullion).",
+      "title": "Mixed signals on Bitcoin demand",
+      "summary": "Data firm Glassnode said buying of actual bitcoin picked up over the past week. But the number of active Bitcoin addresses fell to its lowest since at least 2020, according to a report early Tuesday (crypto.news).",
       "confidence": "confirmed",
-      "detail": "Laser Digital offers trading and asset management to professional clients. The deal shows one large financial group stepping back while another expands in crypto. It does not directly affect coins held by everyday investors."
+      "detail": "Active addresses are a rough count of how many wallets are being used. The two readings point in different directions, which is one reason analysts disagree about how solid the recent recovery is."
+    },
+    {
+      "title": "Zcash plans protection from quantum computers",
+      "summary": "Zcash developers announced a planned upgrade called Hinoki on Tuesday and are aiming for January. It is meant to keep private payments safe from future quantum computers. It is still being reviewed and is not active yet (CoinDesk; crypto.news).",
+      "confidence": "confirmed",
+      "detail": "Zcash is a coin built around private payments. Quantum computers are a new kind of machine that could one day break some of today's digital locks. Timelines for software upgrades like this can slip."
+    },
+    {
+      "title": "Small token soars after a Korean listing",
+      "summary": "Magma Finance was up about 213% over the 24 hours to 12:47 PM ET Tuesday after South Korea's Upbit exchange began trading it. Some observers warned the jump looked like a \"pump and dump\" (CoinGecko; Crypto Times).",
+      "confidence": "confirmed",
+      "detail": "In a pump and dump, a price is pushed up so that early holders can sell to newcomers. That claim has not been proven here. Prices of small tokens can fall as fast as they rise after a new listing."
     }
   ],
   "categories": [
     {
       "name": "Majors (BTC/ETH)",
-      "note": "Quiet over the 24 hours to 7:47 AM ET Tuesday: Bitcoin was flat and Ethereum rose about 0.8% (CoinGecko).",
-      "detail": "These two coins make up about two-thirds of the whole crypto market. When they are steady, big swings elsewhere usually come from smaller coins."
+      "note": "Bitcoin was down 1.1% and Ethereum down 0.4% over the 24 hours to 12:47 PM ET Tuesday (CoinGecko).",
+      "detail": "These two coins make up about two-thirds of the whole crypto market. When they move only a little, the bigger swings are usually in smaller coins."
     },
     {
       "name": "Large-cap altcoins",
-      "note": "Mixed over the 24 hours to 7:47 AM ET Tuesday: Solana rose about 1.1% and BNB 0.6%, while XRP fell about 1.6% (CoinGecko).",
+      "note": "Mixed over the 24 hours to 12:47 PM ET Tuesday: Solana was up 0.4%, BNB down 0.3% and XRP down 1.5% (CoinGecko).",
       "detail": "Altcoins are any cryptocurrencies other than Bitcoin. Even large ones can move in different directions on the same day, for reasons specific to each project."
     },
     {
       "name": "Trending on CoinGecko",
-      "note": "Magma Finance, Venice Token, Hyperliquid and Zcash were among the most-searched coins Tuesday morning ET (CoinGecko).",
-      "detail": "This list shows what people are looking up, not what is safe or worth owning. Smaller tokens can rise and fall very quickly, and it can be hard to sell them at a fair price."
+      "note": "Magma Finance, Venice Token, Sui and Zcash were among the most-searched coins early Tuesday afternoon ET (CoinGecko).",
+      "detail": "This list shows what people are looking up, not what is safe or worth owning. Coins often trend because their price has just moved a lot."
     },
     {
       "name": "Crypto stocks",
-      "note": "Coinbase closed down 3.6% and Strategy 3.5% on Monday. Strategy said it bought no bitcoin from Dec. 21 to 27 and still holds 855,000 (Yahoo Finance; SEC filing).",
-      "detail": "These are shares of companies tied to crypto, not coins. They often move more than bitcoin and carry the usual risks of a single company. They trade only when the stock market is open, so they can lag overnight news."
+      "note": "Coinbase was down 1.6% and Strategy down 1.6% in midday trading Tuesday, alongside a softer Bitcoin price (Yahoo Finance).",
+      "detail": "These are shares of companies tied to crypto, not coins. They carry the usual risks of a single company on top of crypto's ups and downs. They trade only when the stock market is open."
     }
   ],
   "watch_list": [
     {
       "topic": "Fed meeting notes on Wednesday",
-      "why": "The U.S. Federal Reserve releases minutes of its December meeting on Wednesday, Dec. 30 at 2:00 PM ET. It raised rates by a quarter point at that meeting (Invezz; Federal Reserve).",
+      "why": "The U.S. Federal Reserve releases minutes of its December meeting on Wednesday, Dec. 30. It raised its rate range to 4%–4.25% at that meeting (FinScans; Federal Reserve).",
       "confidence": "confirmed",
       "detail": "When interest rates rise, safer savings pay more, so some investors have less reason to hold riskier assets such as crypto. The notes may show how officials see 2027."
     },
     {
-      "topic": "Whether fund inflows continue",
-      "why": "Monday was the third trading day in a row that U.S. Bitcoin ETFs took in money, the first such streak since Dec. 7 to 9 (GNcrypto).",
-      "confidence": "confirmed",
-      "detail": "Daily fund flows can swing around in a holiday week, when fewer people trade. A few good days do not make a trend, and flows alone do not decide the price."
+      "topic": "When Brasil Bitcoin reopens",
+      "why": "The exchange suspended access Tuesday and says it is tracing the assets with industry partners and authorities. It has not given a date to reopen (crypto.news).",
+      "confidence": "developing",
+      "detail": "How an exchange handles a breach shows customers how well it is prepared. Official statements will be more reliable than early social media guesses."
     },
     {
-      "topic": "Answers on Mt. Gox and Brasil Bitcoin",
-      "why": "It is not known why the Mt. Gox coins moved, and Brasil Bitcoin had not commented on the suspected theft (Unchained; Cryptonomist).",
+      "topic": "Why the Mt. Gox coins moved",
+      "why": "About 34,358 bitcoin left wallets tied to the failed Mt. Gox exchange late Sunday ET. None had been spent as of early Monday, and no explanation had been found from the trustee (Unchained).",
       "confidence": "developing",
-      "detail": "Early reports about large transfers and thefts are often incomplete. Official statements from the companies involved will be more reliable than social media guesses."
+      "detail": "Mt. Gox has been repaying former customers, so traders watch these coins in case they are sold. Moving coins between wallets is not proof of a sale. The repayment deadline is Oct. 31, 2027."
     }
   ],
   "movers": [
     {
-      "name": "Venice Token (VVV)",
-      "pct": 17.05,
-      "note": "Up about 17% over the 24 hours to 7:47 AM ET Tuesday, after a record price. No single cause was identified (CoinGecko; DailyCoin)."
-    },
-    {
-      "name": "Canton (CC)",
-      "pct": 11.36,
-      "note": "Up about 11% over the 24 hours to 7:47 AM ET Tuesday (CoinGecko)."
-    },
-    {
-      "name": "Pump.fun (PUMP)",
-      "pct": 10.17,
-      "note": "Up about 10% over the 24 hours to 7:47 AM ET Tuesday (CoinGecko)."
-    },
-    {
-      "name": "JUST (JST)",
-      "pct": 5.92,
-      "note": "Up about 6% over the 24 hours to 7:47 AM ET Tuesday (CoinGecko)."
+      "name": "Magma Finance (MAGMA)",
+      "pct": 212.57,
+      "note": "Up about 213% over the 24 hours to 12:47 PM ET Tuesday, after its listing on South Korea's Upbit exchange. The price has swung sharply through the day (CoinGecko; Crypto Times)."
     },
     {
       "name": "Starknet (STRK)",
-      "pct": -3.29,
-      "note": "Down about 3% over the 24 hours to 7:47 AM ET Tuesday (CoinGecko)."
+      "pct": 12.15,
+      "note": "Up about 12% over the 24 hours to 12:47 PM ET Tuesday. The sources checked did not confirm a single cause (CoinGecko)."
     },
     {
-      "name": "Sky (SKY)",
-      "pct": -3.38,
-      "note": "Down about 3% over the 24 hours to 7:47 AM ET Tuesday (CoinGecko)."
+      "name": "Algorand (ALGO)",
+      "pct": 10.68,
+      "note": "Up about 11% over the 24 hours to 12:47 PM ET Tuesday (CoinGecko)."
+    },
+    {
+      "name": "Pump.fun (PUMP)",
+      "pct": 10.06,
+      "note": "Up about 10% over the 24 hours to 12:47 PM ET Tuesday (CoinGecko)."
+    },
+    {
+      "name": "Lighter (LIT)",
+      "pct": -6.43,
+      "note": "Down about 6% over the 24 hours to 12:47 PM ET Tuesday (CoinGecko)."
+    },
+    {
+      "name": "Rain (RAIN)",
+      "pct": -3.72,
+      "note": "Down about 4% over the 24 hours to 12:47 PM ET Tuesday (CoinGecko)."
     }
   ],
   "sources": [
@@ -155,30 +155,6 @@
       "url": "https://www.coingecko.com/en/coins/bnb"
     },
     {
-      "title": "CoinGecko — Venice Token",
-      "url": "https://www.coingecko.com/en/coins/venice-token"
-    },
-    {
-      "title": "CoinGecko — Canton",
-      "url": "https://www.coingecko.com/en/coins/canton-network"
-    },
-    {
-      "title": "CoinGecko — Pump.fun",
-      "url": "https://www.coingecko.com/en/coins/pump-fun"
-    },
-    {
-      "title": "CoinGecko — JUST",
-      "url": "https://www.coingecko.com/en/coins/just"
-    },
-    {
-      "title": "CoinGecko — Starknet",
-      "url": "https://www.coingecko.com/en/coins/starknet"
-    },
-    {
-      "title": "CoinGecko — Sky",
-      "url": "https://www.coingecko.com/en/coins/sky"
-    },
-    {
       "title": "CoinGecko — Global crypto market charts",
       "url": "https://www.coingecko.com/en/global-charts"
     },
@@ -187,56 +163,76 @@
       "url": "https://www.coingecko.com/en/highlights/trending-crypto"
     },
     {
-      "title": "Crypto Times — Bitcoin price today: BTC reclaims $49K after Cuba attack (Dec 29, 2026)",
-      "url": "https://www.cryptotimes.io/2026/12/29/bitcoin-price-today-btc-reclaims-49k-after-trumps-cuba-attack-futures-bets-hit-14-month-high/"
+      "title": "CoinGecko — Magma Finance",
+      "url": "https://www.coingecko.com/en/coins/magma-finance"
     },
     {
-      "title": "Investing.com — Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh (Dec 29, 2026)",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-above-49000-as-asia-stocks-rebound-but-spot-demand-lags-5105745"
+      "title": "CoinGecko — Starknet",
+      "url": "https://www.coingecko.com/en/coins/starknet"
     },
     {
-      "title": "GNcrypto — Bitcoin ETFs draw $449.3 million over three sessions (Dec 29, 2026)",
-      "url": "https://www.gncrypto.news/news/bitcoin-etfs-draw-449-3-million-over-three-sessions/"
+      "title": "CoinGecko — Algorand",
+      "url": "https://www.coingecko.com/en/coins/algorand"
     },
     {
-      "title": "TechBullion — Bitcoin ETFs head for their first year of net outflows; Marex to buy Laser Digital (Dec 29, 2026)",
-      "url": "https://techbullion.com/crypto-markets-today-bitcoin-etf-first-yearly-outflow-29-december-2026/"
+      "title": "CoinGecko — Pump.fun",
+      "url": "https://www.coingecko.com/en/coins/pump-fun"
     },
     {
-      "title": "Unchained — $1.66 billion bitcoin transfer tied to Mt. Gox shows no sign of a sale so far (Dec 28, 2026)",
-      "url": "https://unchainedcrypto.com/1-66-billion-bitcoin-transfer-tied-to-mt-gox-shows-no-sign-of-a-sale-so-far/"
+      "title": "CoinGecko — Lighter",
+      "url": "https://www.coingecko.com/en/coins/lighter"
     },
     {
-      "title": "PANews — Coinbase shares details of Christmas deposit vulnerability with Crypto-ISAC (Dec 29, 2026)",
-      "url": "https://www.panewslab.com/en/articles/01a2c1c1-bcf3-72ac-a30a-3a98bf801830"
+      "title": "CoinGecko — Rain",
+      "url": "https://www.coingecko.com/en/coins/rain"
     },
     {
-      "title": "Cointelegraph — Coinbase confirms exploit amid $80M withdrawal reports",
-      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+      "title": "crypto.news — Brasil Bitcoin suspends access over suspected $6.5M loss (Dec 29, 2026)",
+      "url": "https://crypto.news/brasil-bitcoin-suspends-access-6-5m-loss/"
     },
     {
-      "title": "Cryptonomist — Scam Sniffer flags suspected Brasil Bitcoin theft (Dec 29, 2026)",
-      "url": "https://en.cryptonomist.ch/2026/12/29/brasil-bitcoin-theft/"
+      "title": "Cryptonomist — Bitcoin ETF inflows reach $449.4 million over three straight sessions (Dec 29, 2026)",
+      "url": "https://en.cryptonomist.ch/2026/12/29/bitcoin-etf-inflows-4/"
     },
     {
-      "title": "DailyCoin — Venice Token hits a record: what's driving the rally? (Dec 29, 2026)",
-      "url": "https://dailycoin.com/why-is-venice-token-vvv-price-going-up-ath-rally"
+      "title": "crypto.news — Why is Bitcoin price recovering after falling below $48K? (Dec 29, 2026)",
+      "url": "https://crypto.news/why-is-bitcoin-price-up-today-spot-demand-etf-inflows/"
     },
     {
-      "title": "SEC — Strategy Inc. Form 8-K, Dec 28, 2026",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm"
+      "title": "Investing.com via Yahoo Finance — Bitcoin pinned below $49,000 as weak spot demand weighs (Dec 29, 2026)",
+      "url": "https://ca.finance.yahoo.com/news/bitcoin-slips-below-49-000-085610825.html"
     },
     {
-      "title": "Yahoo Finance — Coinbase (COIN) quote",
+      "title": "FinScans — Bitcoin and the U.S. 10-year Treasury yield (Dec 29, 2026)",
+      "url": "https://finscans.com/news/2026/12/29/bitcoin-risks-45k-slide-as-us-10-year-treasury-yield-hits"
+    },
+    {
+      "title": "Business Upturn — Crypto markets fall broadly in Tuesday morning session (Dec 29, 2026)",
+      "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-fall-broadly-in-tuesday-morning-session/"
+    },
+    {
+      "title": "CoinDesk — Zcash unveils 'Hinoki' upgrade (Dec 29, 2026)",
+      "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers"
+    },
+    {
+      "title": "crypto.news — Zcash NU9 to bring quantum-resistant proofs with Hinoki (Dec 29, 2026)",
+      "url": "https://crypto.news/zcash-nu9-hinoki-quantum-resistant-upgrade/"
+    },
+    {
+      "title": "Crypto Times — MAGMA surges following Upbit listing (Dec 29, 2026)",
+      "url": "https://www.cryptotimes.io/2026/12/29/magma-coin-surges-over-250-in-24-hours-following-upbit-listing/"
+    },
+    {
+      "title": "Unchained via Yahoo Finance — $1.66 billion bitcoin transfer tied to Mt. Gox shows no sign of a sale so far (Dec 28, 2026)",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/1-66-billion-bitcoin-transfer-115039878.html"
+    },
+    {
+      "title": "Yahoo Finance — Coinbase (COIN)",
       "url": "https://finance.yahoo.com/quote/COIN"
     },
     {
-      "title": "Yahoo Finance — Strategy (MSTR) quote",
+      "title": "Yahoo Finance — Strategy (MSTR)",
       "url": "https://finance.yahoo.com/quote/MSTR"
-    },
-    {
-      "title": "Invezz — Fed minutes timing (Dec 29, 2026)",
-      "url": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"
     },
     {
       "title": "Federal Reserve — FOMC statement, Dec 9, 2026",
