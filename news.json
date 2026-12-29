@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 4:44 PM ET",
+  "generated_at": "Dec 29, 2026, 4:47 PM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798580644467,
+  "updated_ts": 1798580824139,
   "articles": [
     {
       "title": "‘Avoid all travel' to Cuba, Canada urges after U.S. strikes",
@@ -491,16 +491,17 @@
   ],
   "finance": [
     {
-      "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.21%",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-021-5106591",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEB2N09U_M.jpg",
-      "time": "Dec 29, 4:30 PM",
+      "title": "S&P/TSX composite index edges slightly higher as U.S. markets lose ground",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/money/2026/12/29/sptsx-composite-index-edges-slightly-higher-as-us-markets-lose-ground/",
+      "snippet": "Canada’s main stock index edged higher on Tuesday, helped by gains in the energy sector, while U.S. markets lost ground.",
+      "image": "https://www.cp24.com/resizer/v2/ECVT2HEFZ2M3LLGDQLIA52T3BM.jpg?auth=fe1e1f36b4efabe6f0e64e18abd942cd36da86207b3cb338e3077da18a3c17a3&smart=true&width=1400&height=933",
+      "time": "Dec 29, 4:41 PM",
       "coverage": 3,
       "region": "ca",
+      "canus": true,
       "fin": true,
-      "ts": 1798579829000
+      "ts": 1798580466000
     },
     {
       "title": "Appeals court upholds ruling that federal government misled Mobilicity investors",
@@ -548,19 +549,6 @@
       "ts": 1798580100000
     },
     {
-      "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
-      "snippet": "Stocks on Wall Street closed lower Tuesday after another pullback in shares of big tech companies helped offset gains elsewhere in the market.",
-      "image": "https://www.cp24.com/resizer/v2/GFGQNBV2FWMMPGV2UFFUS5XNUA.jpg?auth=07cf8e97bb44b887f9e723a862c1d60641e27b65e9df668f28114f797d8d3c18&smart=true&width=1400&height=933",
-      "time": "Dec 29, 4:33 PM",
-      "coverage": 4,
-      "region": "us",
-      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "fin": true,
-      "ts": 1798580014000
-    },
-    {
       "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.05%",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-005-5106612",
@@ -571,6 +559,17 @@
       "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "fin": true,
       "ts": 1798579885000
+    },
+    {
+      "title": "Brazil stocks higher at close of trade; Bovespa up 0.74%",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-074-5106575",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEHB01VB_L.jpg",
+      "time": "Dec 29, 4:30 PM",
+      "region": "world",
+      "fin": true,
+      "ts": 1798579803000
     },
     {
       "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb",
@@ -813,7 +812,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en"
   ],
   "official": [
     {
@@ -836,6 +836,24 @@
       "region": "ca",
       "snippet": "Someone could take home a very nice belated Christmas present this week, with one of the largest-ever Lotto Max jackpots up for grabs tonight.",
       "image": "https://www.cp24.com/resizer/v2/PQYD23CESJCMBLCYT2MHHFOYBI.jpeg?auth=8ffeb509f0550e169dbfea6bbf176c7683227e8c687fbd245c52099739194a6f&smart=true&width=1920&height=1080"
+    },
+    {
+      "time": "4:41 PM",
+      "title": "NPR — Life goes on in Havana the day after",
+      "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+      "ts": 1798580484000,
+      "region": "us",
+      "snippet": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7979x5517+0+0/resize/7979x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F9e%2F8178fee74c82934d58e7a3847a20%2Fdsc8253-copy.jpg"
+    },
+    {
+      "time": "4:38 PM",
+      "title": "Toronto Star — Utilities work to restore power in Atlantic Canada ahead of forecasted snowfall",
+      "url": "https://www.thestar.com/news/canada/utilities-work-to-restore-power-in-atlantic-canada-ahead-of-forecasted-snowfall/article_890f437e-f3be-5945-8042-1d3699b8e452.html",
+      "ts": 1798580286000,
+      "region": "ca",
+      "snippet": "FREDERICTON - Utility repair crews in New Brunswick and Nova Scotia were working to restore power for thousands of customers Tuesday after Atlantic Canada was battered by strong winds and heavy rain.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/custom/image/f84403b8-7d76-11ee-9d02-a72a4951957f.png?resize=600%2C600"
     },
     {
       "time": "4:36 PM",
@@ -892,15 +910,6 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108578786-1798564279610-108578786-1798564227454-gettyimages-2309367371-US-MIAMI-CHINA-XI_JINPING-G20_SUMMIT.jpg?v=1798564291&w=1920&h=1080"
     },
     {
-      "time": "4:30 PM",
-      "title": "Investing.com — Brazil stocks higher at close of trade; Bovespa up 0.74%",
-      "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-074-5106575",
-      "ts": 1798579803000,
-      "region": "world",
-      "fin": true,
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEHB01VB_L.jpg"
-    },
-    {
       "time": "4:25 PM",
       "title": "Investing.com — Colombia stocks lower at close of trade; COLCAP down 0.37%",
       "url": "https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-down-037-5106569",
@@ -920,22 +929,13 @@
     },
     {
       "time": "4:19 PM",
-      "title": "CP24 — S&P/TSX composite index flat as trading resumes after holidays",
-      "url": "https://www.cp24.com/news/money/2026/12/29/sptsx-composite-index-flat-as-trading-resumes-after-holidays/",
+      "title": "BNN Bloomberg — S&P/TSX composite index flat as trading resumes after holidays",
+      "url": "https://www.bnnbloomberg.ca/markets/tsx/2026/12/29/sptsx-composite-index-flat-as-trading-resumes-after-holidays/",
       "ts": 1798579161000,
       "region": "ca",
       "fin": true,
       "snippet": "Canada’s main stock index was flat on Tuesday morning as trading resumed after the Christmas holidays.",
-      "image": "https://www.cp24.com/resizer/v2/ECVT2HEFZ2M3LLGDQLIA52T3BM.jpg?auth=fe1e1f36b4efabe6f0e64e18abd942cd36da86207b3cb338e3077da18a3c17a3&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "4:15 PM",
-      "title": "CP24 — Brush fire threatening homes and forcing evacuations on Hawaii's Big Island",
-      "url": "https://www.cp24.com/news/world/2026/12/29/brush-fire-threatening-homes-and-forcing-evacuations-on-hawaiis-big-island/",
-      "ts": 1798578920000,
-      "region": "ca",
-      "snippet": "An out-of-control brush fire that grew to more than 400 acres overnight on Hawaii’s Big Island threatened dozens of homes Tuesday, leading to mandatory evacuation orders.",
-      "image": "https://www.cp24.com/resizer/v2/QZHF3TNKBFH4PJISHKOJTHQ2CY.png?auth=80ca40d082999a5ae9ee476ecd916c568852959d11a506756e17570bc76578c5&smart=true&width=913&height=508"
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/ECVT2HEFZ2M3LLGDQLIA52T3BM.jpg?auth=fe1e1f36b4efabe6f0e64e18abd942cd36da86207b3cb338e3077da18a3c17a3&smart=true&width=1400&height=933"
     }
   ]
 }
