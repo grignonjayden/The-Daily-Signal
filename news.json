@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 5:54 AM ET",
+  "generated_at": "Dec 29, 2026, 5:56 AM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798541640553,
+  "updated_ts": 1798541819954,
   "articles": [
     {
       "title": "Carney says U.S. must respect Cuba’s territorial independence after strikes",
@@ -773,13 +773,14 @@
     "BBC"
   ],
   "feeds_failed": [
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en"
   ],
   "official": [
     {
@@ -803,6 +804,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "5:49 AM",
+      "title": "CP24 — Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
+      "url": "https://www.cp24.com/news/world/2026/12/29/habemus-canem-vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household/",
+      "ts": 1798541382000,
+      "region": "ca",
+      "snippet": "The Vatican confirmed Tuesday that Max, a fluffy, white chow chow puppy, was given to Leo as a gift and is being cared for by members of the papal household.",
+      "image": "https://www.cp24.com/resizer/v2/VALKYTKFFNON6QIYQMYH5URQHI.jpg?auth=757a18ad832dea68e80e624bdeaaf4ae9f2995f653228fc943462bc765797313&smart=true&width=1400&height=933"
+    },
     {
       "time": "5:45 AM",
       "title": "CP24 — North Korea stole virtual assets worth US$6.9 billion in 2026, Seoul says",
@@ -898,15 +908,6 @@
       "region": "ca",
       "snippet": "As Porter Airlines continues its ambitious growth plan, the carrier’s first-ever tentative contract with pilots could prove both a boon for employee retention and a drag on company finances.",
       "image": "https://www.cp24.com/resizer/v2/Y3TKGAVLBIWWMBQMJCKG4H3KJE.jpg?auth=effbfab3b9e02a30c4f91384a9d7f1771b04dbfff24b806bc9618d44d9ed10ec&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "5:06 AM",
-      "title": "Investing.com — US regulator expands Tesla door handle probe to 3.7 million vehicles",
-      "url": "https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
-      "ts": 1798538779000,
-      "region": "us",
-      "fin": true,
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBS0JI_L.jpg"
     }
   ]
 }
