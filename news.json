@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 5:49 PM ET",
+  "generated_at": "Dec 29, 2026, 5:52 PM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798584542438,
+  "updated_ts": 1798584721678,
   "articles": [
     {
       "title": "‘Avoid all travel' to Cuba, Canada urges after U.S. strikes",
@@ -817,7 +817,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc"
   ],
   "official": [
     {
@@ -832,6 +833,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "5:49 PM",
+      "title": "Global News — Paralyzed Ont. man one of 6 Canadians with Elon Musk's Neuralink brain chip",
+      "url": "https://globalnews.ca/news/12204945/paralyzed-ont-man-one-of-6-canadians-with-elon-musks-neuralink-brain-chip/",
+      "ts": 1798584563000,
+      "region": "ca",
+      "snippet": "After a horrific car crash left him paralyzed from the neck down, Jackson Harding has gained a new sense of autonomy, using a brain chip roughly the size of a quarter.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/20260901_215702446_iOS-rotated.jpg?quality=65&#038;strip=all"
+    },
     {
       "time": "5:49 PM",
       "title": "CP24 — Nvidia’s grip on AI market loosens as Huang’s troubles persist",
@@ -929,15 +939,6 @@
       "region": "ca",
       "snippet": "Catch up on the stories we’re following today",
       "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/qmi_albertasat2_51527054.jpg"
-    },
-    {
-      "time": "5:12 PM",
-      "title": "CP24 — Leaders of top AI companies are set to testify before U.S. Congress in February as security fears grow",
-      "url": "https://www.cp24.com/news/money/2026/12/29/leaders-of-top-ai-companies-are-set-to-testify-before-us-congress-in-february-as-security-fears-grow/",
-      "ts": 1798582358000,
-      "region": "us",
-      "snippet": "The chief executives of the leading U.S. artificial intelligence companies will testify before a Democratic-led congressional panel in February, according to the incoming chairman of the U.S. House Energy and…",
-      "image": "https://www.cp24.com/resizer/v2/5JD7KPEZRQS36NOAFVDM5PWC2A.jpg?auth=bf82e2624cbedfa2c084d04036e8ab4f38fdc9197bfd95ece9dedefbdaa70908&smart=true&width=1400&height=933"
     }
   ]
 }
