@@ -999,6 +999,45 @@
   .takeaway b { font-weight: 800; }
   .takeaway small { display: block; font-size: 13px; color: var(--ink-soft); margin-top: 2px; }
   .status-line { grid-column: 1 / -1; margin: 0; padding: 0 4px; font-size: 12.5px; line-height: 1.5; font-weight: 600; color: var(--ink-soft); }
+  .conf-strip { display: flex; align-items: center; gap: 14px; margin-left: auto; margin-right: 18px; }
+  .conf-txt { font-size: 13px; font-weight: 600; color: var(--ink-soft); white-space: nowrap; }
+  .conf-txt b { font-size: 18px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; }
+  .conf-bar { width: 160px; display: flex; gap: 3px; height: 8px; }
+  .conf-bar i { flex: 1; background: var(--ring-conf); } .conf-bar i.no { background: var(--ring-dev); }
+  .conf-bar i:first-child { border-radius: 4px 0 0 4px; } .conf-bar i:last-child { border-radius: 0 4px 4px 0; }
+  .conf-key { font-size: 12px; font-weight: 600; color: var(--ink-soft); white-space: nowrap; }
+  @media (max-width: 700px) {
+    .has-conf > .widget-head { flex-wrap: wrap; row-gap: 12px; }
+    .conf-strip { order: 3; flex: 1 0 100%; margin: 0; gap: 10px; } .conf-bar { flex: 1; width: auto; min-width: 40px; }
+  }
+  /* Price board: one tabbed list instead of rows of cards */
+  .pb-sum { font-size: 14px; line-height: 1.5; font-weight: 600; color: var(--ink); margin: 0 0 12px; }
+  .pb-tabs { display: flex; gap: 22px; border-bottom: 1px solid color-mix(in srgb, var(--ink) 12%, transparent); overflow-x: auto; scrollbar-width: none; }
+  .pb-tabs::-webkit-scrollbar { display: none; }
+  .pb-tab { flex: none; background: none; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 10px 0; min-height: 44px; font: 600 14px 'Manrope', sans-serif; color: var(--ink-soft); cursor: pointer; white-space: nowrap; }
+  .pb-tab:hover { color: var(--ink); }
+  .pb-tab[aria-selected="true"] { color: var(--ink); font-weight: 800; border-bottom-color: var(--ink); }
+  .pb-tab:focus-visible, .pb-row:focus-visible, .pb-more:focus-visible { outline: 2px solid var(--ring-conf); outline-offset: -2px; border-radius: 4px; }
+  .pb-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; padding-top: 4px; }
+  .pb-head { font-size: 12px; font-weight: 700; color: var(--ink-soft); padding: 12px 2px 4px; }
+  .pb-row { display: flex; align-items: center; gap: 14px; min-height: 46px; padding: 0 2px; color: var(--ink); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--ink) 7%, transparent); font-variant-numeric: tabular-nums; }
+  .pb-col .pb-row:last-child { border-bottom: 0; }
+  .pb-row:hover .pb-name { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .pb-name { flex: 1 1 0; min-width: 0; font-size: 14px; font-weight: 650; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pb-name small { font-size: 12px; font-weight: 500; color: var(--ink-soft); margin-left: 7px; }
+  .pb-spark { flex: 0 0 64px; } .pb-spark svg.spark { display: block; height: 22px; } .pb-spark path { stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+  .pb-price { flex: 0 0 88px; text-align: right; font-size: 14px; font-weight: 600; }
+  .pb-pct { flex: 0 0 64px; text-align: right; font-size: 13.5px; font-weight: 700; }
+  .pb-pct.up { color: var(--mint-deep); } .pb-pct.down { color: var(--pink-deep); } .pb-pct.flat { color: var(--ink-soft); }
+  .pb-bar { position: relative; flex: 0 0 38%; height: 8px; }
+  .pb-bar::before { content: ''; position: absolute; left: 50%; top: -5px; bottom: -5px; width: 1px; background: color-mix(in srgb, var(--ink) 22%, transparent); }
+  .pb-bar i { position: absolute; top: 0; bottom: 0; left: 50%; border-radius: 0 3px 3px 0; background: var(--mint); }
+  .pb-bar.down i { left: auto; right: 50%; border-radius: 3px 0 0 3px; background: var(--pink-deep); }
+  .pb-more { background: none; border: 0; padding: 0 2px; min-height: 44px; font: 700 13px 'Manrope', sans-serif; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  @media (max-width: 700px) {
+    .pb-grid { grid-template-columns: minmax(0, 1fr); } .pb-tabs { gap: 18px; }
+    .pb-row { gap: 10px; } .pb-spark { flex-basis: 48px; } .pb-price { flex-basis: 80px; } .pb-pct { flex-basis: 58px; }
+  }
   .pulse-now { font-size: 13.5px; line-height: 1.5; font-weight: 600; color: var(--ink); }
   .debate-topic { font-size: 12px; font-weight: 700; color: var(--pink-deep); }
   .news-also { font-size: 12.5px; color: var(--ink-soft); margin: -4px 4px 10px; line-height: 1.6; }
@@ -1701,46 +1740,119 @@ function pctPill(pct) {
   const cls = pct > 0.05 ? 'up' : pct < -0.05 ? 'down' : 'flat';
   return el('div', { className: 'delta-pill ' + cls, text: (pct > 0 ? '▲ +' : pct < 0 ? '▼ ' : '● ') + pct.toFixed(2) + '%' });
 }
-function priceChip(p, i) {
-  const chip = el('a', { className: 'pulse-chip', href: p.url || '#' });
-  chip.style.animationDelay = (i * 0.04) + 's';
-  const top = el('div', { className: 'pulse-chip-top' });
-  top.appendChild(el('div', { className: 'idx', text: p.name || '' }));
-  top.appendChild(pctPill(p.change_pct));
-  chip.appendChild(top);
-  chip.appendChild(el('div', { className: 'price', text: (p.prefix || '') + fmtNum(p.price) + (p.suffix || '') }));
-  return chip;
+// Dec 28 (Jayden): prices on this site are shown in Canadian dollars. In prices.json, '$' means U.S. dollars and 'C$' Canadian.
+function usdCad() { const m = PRICES && (PRICES.markets || []).find(x => x.symbol === 'CAD=X'); return m && m.price ? m.price : null; }
+function cadPrice(p) { // { price, prefix } in C$; falls back to a clearly labelled US$ price if there's no exchange rate
+  if (p.prefix !== '$' || typeof p.price !== 'number') return { price: p.price, prefix: p.prefix || '' };
+  const r = usdCad(); return r ? { price: p.price * r, prefix: 'C$' } : { price: p.price, prefix: 'US$' };
 }
-function buildLivePrices(title, items) {
+function boardPrice(p) {
+  if (typeof p.price !== 'number') return '—';
+  if (p.symbol === 'CAD=X') return 'C$' + p.price.toFixed(4);
+  const c = cadPrice(p), a = Math.abs(c.price), whole = a >= (c.prefix ? 10000 : 1000);
+  const n = a >= 1e9 || a < 1 ? fmtNum(c.price) : c.price.toLocaleString('en-CA', { minimumFractionDigits: whole ? 0 : 2, maximumFractionDigits: whole ? 0 : 2 });
+  return c.prefix + n + (p.suffix || '');
+}
+const shortCo = n => (n || '').replace(/,? (Inc|Ltd|Corp|Corporation|Limited|plc|N\.V|S\.A|Holdings|Co)\.?$/i, '').replace(/,$/, '');
+// "Bitcoin (BTC)" -> name + ticker
+function splitTicker(n) { const m = (n || '').match(/^(.*) \(([^)]+)\)$/); return m ? [m[1], m[2]] : [n || '', '']; }
+const BOARD_NAMES = { 'CAD=X': ['U.S. dollar', ''], 'CL=F': ['WTI crude', 'per barrel'], 'GC=F': ['Gold', 'per ounce'] };
+
+/* --- Price board: one tabbed list instead of rows of cards (Dec 28). Tab and "Show all" survive the 3-minute refresh. --- */
+const BOARD = {};
+function boardRow(r, max) {
+  const n = r.pct, cls = typeof n !== 'number' || Math.abs(n) < 0.005 ? 'flat' : n > 0 ? 'up' : 'down';
+  const row = el('a', { className: 'pb-row', href: r.url || '#' });
+  const name = el('span', { className: 'pb-name', text: r.name });
+  if (r.tag) name.appendChild(el('small', { text: r.tag }));
+  row.appendChild(name);
+  if (max) { // sectors: a bar either side of zero
+    const bar = el('span', { className: 'pb-bar ' + cls }), fill = el('i');
+    fill.style.width = (Math.abs(n || 0) / max * 50).toFixed(1) + '%'; bar.appendChild(fill); row.appendChild(bar);
+  } else {
+    if (r.spark) { const sp = el('span', { className: 'pb-spark' }); sp.appendChild(liveSpark(r.spark, cls === 'flat' ? null : cls === 'up')); row.appendChild(sp); }
+    row.appendChild(el('span', { className: 'pb-price', text: r.price }));
+  }
+  row.appendChild(el('span', { className: 'pb-pct ' + cls, text: typeof n === 'number' ? (cls === 'up' ? '+' : cls === 'down' ? '−' : '') + Math.abs(n).toFixed(2) + '%' : '—' }));
+  return row;
+}
+function buildPriceBoard(id, title, tabs, ts, summary) {
+  tabs = tabs.filter(t => t.rows.length);
+  const st = BOARD[id] || (BOARD[id] = { tab: '', all: false });
   const widget = widgetShell('w-span-12', 'pulse', 'var(--mint-soft)', 'var(--mint-deep)', title);
-  const scroll = el('div', { className: 'pulse-scroll' });
-  items.forEach((p, i) => scroll.appendChild(priceChip(p, i)));
-  widget.appendChild(scroll);
-  const note = el('p', { className: 'live-updated' });
-  const ts = items === PRICES.crypto_live_items ? (PRICES.crypto_ts || PRICES.updated_ts) : PRICES.updated_ts;
-  note.appendChild(document.createTextNode(freshness(ts, 'Live · updated ' + (PRICES.generated_at || '')) + ' · '));
-  (PRICES.sources || []).forEach((src, i) => {
+  widget.classList.add('price-board');
+  if (summary) widget.appendChild(el('p', { className: 'pb-sum', text: summary }));
+  const bar = el('div', { className: 'pb-tabs' }), body = el('div', { className: 'pb-body' });
+  bar.setAttribute('role', 'tablist');
+  const draw = () => {
+    const t = tabs.find(x => x.key === st.tab) || tabs[0];
+    [...bar.children].forEach((b, i) => { b.setAttribute('aria-selected', String(tabs[i] === t)); b.tabIndex = tabs[i] === t ? 0 : -1; });
+    body.innerHTML = '';
+    const phone = window.matchMedia('(max-width: 700px)').matches, limit = phone ? 6 : 10;
+    const max = t.bars ? Math.max(0.01, ...t.rows.map(r => Math.abs(r.pct || 0))) : 0;
+    let cols;
+    if (t.split) {
+      cols = [['Biggest gains', t.rows.filter(r => r.pct > 0)], ['Biggest drops', t.rows.filter(r => r.pct < 0)]].filter(c => c[1].length);
+    } else {
+      const rows = st.all ? t.rows : t.rows.slice(0, limit), half = Math.ceil(rows.length / 2);
+      cols = phone ? [['', rows]] : [['', rows.slice(0, half)], ['', rows.slice(half)]];
+    }
+    const grid = el('div', { className: 'pb-grid' });
+    cols.forEach(([head, rows]) => {
+      const c = el('div', { className: 'pb-col' });
+      if (head) c.appendChild(el('div', { className: 'pb-head', text: head }));
+      (t.split && !st.all ? rows.slice(0, phone ? 3 : 5) : rows).forEach(r => c.appendChild(boardRow(r, max)));
+      grid.appendChild(c);
+    });
+    body.appendChild(grid);
+    const hidden = t.split ? cols.some(c => c[1].length > (phone ? 3 : 5)) : t.rows.length > limit;
+    if (hidden) {
+      const more = el('button', { className: 'pb-more', text: st.all ? 'Show less' : 'Show all ' + t.rows.length });
+      more.type = 'button'; more.onclick = () => { st.all = !st.all; draw(); }; body.appendChild(more);
+    }
+    if (t.note) body.appendChild(el('p', { className: 'live-updated', text: t.note }));
+  };
+  tabs.forEach((t, i) => {
+    const b = el('button', { className: 'pb-tab', text: t.label }); b.type = 'button'; b.setAttribute('role', 'tab');
+    b.onclick = () => { st.tab = t.key; st.all = false; draw(); };
+    b.onkeydown = e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { const x = bar.children[(i + d + tabs.length) % tabs.length]; x.click(); x.focus(); } };
+    bar.appendChild(b);
+  });
+  widget.appendChild(bar); widget.appendChild(body); draw();
+  const note = el('p', { className: 'live-updated' }), r = usdCad();
+  note.appendChild(document.createTextNode(freshness(ts, 'Live · updated ' + (PRICES.generated_at || '')) + (r ? ' · Prices in Canadian dollars (US$1 = C$' + r.toFixed(2) + ')' : '') + ' · '));
+  (PRICES.sources || []).filter(src => id === 'crypto' ? /coingecko/i.test(src.title) : /yahoo/i.test(src.title)).forEach((src, i) => {
     if (i) note.appendChild(document.createTextNode(', '));
     note.appendChild(el('a', { href: src.url, text: src.title.split(' — ')[0] }));
   });
   widget.appendChild(note);
   return widget;
 }
-function buildLiveMoves(title, iconKey, rows) {
-  const widget = widgetShell('w-span-12', iconKey, 'var(--pink-soft)', 'var(--pink-deep)', title, rows.length);
-  const scroll = el('div', { className: 'pulse-scroll' });
-  rows.forEach((r, i) => {
-    const chip = el('a', { className: 'pulse-chip', href: r.url || '#' });
-    chip.style.animationDelay = (i * 0.04) + 's';
-    const top = el('div', { className: 'pulse-chip-top' });
-    top.appendChild(el('div', { className: 'idx', text: r.name }));
-    top.appendChild(pctPill(r.pct));
-    chip.appendChild(top);
-    if (r.sub) chip.appendChild(el('div', { className: 'note', text: r.sub }));
-    scroll.appendChild(chip);
-  });
-  widget.appendChild(scroll);
-  return widget;
+function marketsBoard() {
+  const quote = p => { const b = BOARD_NAMES[p.symbol]; return { name: b ? b[0] : p.name, tag: b ? b[1] : '', price: boardPrice(p), pct: p.change_pct, url: p.url, spark: p.spark }; };
+  return buildPriceBoard('markets', 'Live Markets', [
+    { key: 'indexes', label: 'Overview', rows: PRICES.markets.map(quote) },
+    { key: 'stocks', label: 'Big names', rows: (PRICES.stocks || []).map(p => ({ ...quote(p), tag: (p.symbol || '').replace(/\.TO$/, '') })) },
+    { key: 'sectors', label: 'Sectors', bars: true, note: 'U.S. sectors, measured by the ETF (a fund that trades like a stock) that tracks each one.',
+      rows: (PRICES.sectors || []).slice().sort((a, b) => (b.change_pct ?? 0) - (a.change_pct ?? 0)).map(s => ({ name: s.name, tag: s.symbol, pct: s.change_pct, url: s.url })) },
+    { key: 'movers', label: 'Biggest moves', split: true, note: 'U.S.-listed companies worth US$2 billion or more.',
+      rows: (PRICES.stock_movers || []).map(m => ({ name: shortCo(m.name), tag: m.symbol, price: boardPrice({ price: m.price, prefix: /\.TO$/.test(m.symbol || '') ? 'C$' : '$' }), pct: m.pct, url: m.url })) },
+  ], PRICES.updated_ts);
+}
+function cryptoBoard() {
+  const g = PRICES.crypto_global, coin = (c, pct) => { const [name, tag] = splitTicker(c.name); return { name, tag, price: boardPrice({ price: c.price, prefix: '$' }), pct, url: c.url, spark: c.spark }; };
+  const sum = g ? 'All crypto is worth ' + boardPrice({ price: g.market_cap_usd, prefix: '$' }).replace(/T$/, ' trillion').replace(/B$/, ' billion') + ', ' + (Math.abs(g.market_cap_change_pct) < 0.05 ? 'flat' : (g.market_cap_change_pct > 0 ? 'up ' : 'down ') + Math.abs(g.market_cap_change_pct).toFixed(2) + '%') + ' over 24 hours. Bitcoin makes up ' + g.btc_dominance.toFixed(1) + '% of it.' : '';
+  return buildPriceBoard('crypto', 'Live Crypto', [
+    { key: 'coins', label: 'Top coins', rows: PRICES.crypto.map(c => coin(c, c.change_pct)), note: 'Lines show the past 7 days. Percentages cover the past 24 hours.' },
+    { key: 'movers', label: 'Biggest moves', split: true, rows: (PRICES.crypto_movers || []).map(m => coin(m, m.pct)), note: 'Among the 100 largest coins, past 24 hours.' },
+  ], PRICES.crypto_ts || PRICES.updated_ts, sum);
+}
+// Crypto write-ups quote U.S. dollars with a bare "$"; label them so they can't be read as the C$ prices above. (C$ and US$ are left alone.)
+function labelUsd(v) {
+  if (typeof v === 'string') return v.replace(/(^|[^A-Za-z$])\$(?=\d)/g, '$1US$$');
+  if (Array.isArray(v)) return v.map(labelUsd);
+  if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, k === 'sources' ? x : labelUsd(x)]));
+  return v;
 }
 
 // Mood meter: turns a % move into a plain-language level (1 big drop … 5 strong day).
@@ -1759,7 +1871,8 @@ function pulseNow(p) {
   const h = name.includes('market cap') ? (g ? { price: g.market_cap_usd, prefix: '$', change_pct: g.market_cap_change_pct } : null) : pulseHit(p);
   if (!h || typeof h.change_pct !== 'number') return '';
   const n = h.change_pct, dir = Math.abs(n) < 0.05 ? 'Flat' : (n > 0 ? 'Up ' : 'Down ') + Math.abs(n).toFixed(2) + '%';
-  return dir + ' at ' + (h.prefix || '') + fmtNum(h.price) + (h.suffix || '') + (crypto ? ', over the past 24 hours.' : marketsOpenNow() ? ' so far today.' : ' in the latest session.');
+  const c = cadPrice(h);
+  return dir + ' at ' + c.prefix + fmtNum(c.price) + (h.suffix || '') + (crypto ? ', over the past 24 hours.' : marketsOpenNow() ? ' so far today.' : ' in the latest session.');
 }
 // Plain, undated background for a Pulse row's pop-up, used when there's no current write-up.
 const PULSE_ABOUT = {
@@ -1956,12 +2069,13 @@ function widgetShell(spanClass, iconKey, iconBg, iconColor, title, count) {
   return widget;
 }
 
-function buildFilterRow(container, onFilter) {
+function buildFilterRow(container, items, onFilter) {
+  const count = k => items.filter(x => (x.confidence === 'confirmed') === (k === 'confirmed')).length;
   const row = el('div', { className: 'filter-row' });
   const options = [
     { key: 'all', label: 'All' },
-    { key: 'confirmed', label: 'Confirmed', dot: 'var(--mint)' },
-    { key: 'developing', label: 'Developing', dot: 'var(--peach)' }
+    { key: 'confirmed', label: count('confirmed') + ' confirmed', dot: 'var(--ring-conf)' },
+    { key: 'developing', label: count('developing') + ' developing', dot: 'var(--ring-dev)' }
   ];
   options.forEach((opt, i) => {
     const chip = el('button', { className: 'chip' + (i === 0 ? ' active' : '') });
@@ -2029,30 +2143,19 @@ const SECTOR_PALETTE = [
   { bg: 'var(--sky-soft)', fg: 'var(--sky)' }
 ];
 
-function buildConfidenceRing(confirmedCount, developingCount) {
-  const total = confirmedCount + developingCount;
-  const pct = total ? Math.round((confirmedCount / total) * 100) : 0;
-  const widget = el('div', { className: 'widget w-span-4 ring-widget' });
-  const wrap = el('div', { className: 'ring-wrap' });
-  const ringSvg = buildRing(168, 14, pct, 'var(--ring-conf)', 'var(--ring-dev)'); // solid blue = confirmed, solid orange = developing
-  ringSvg.classList.add('ring-svg');
-  wrap.appendChild(ringSvg);
-
-  const center = el('div', { className: 'ring-center' });
-  center.appendChild(el('div', { className: 'ring-num', text: pct + '%' }));
-  center.appendChild(el('div', { className: 'ring-sub', text: 'confirmed today' }));
-  wrap.appendChild(center);
-  widget.appendChild(wrap);
-
-  const legend = el('div', { className: 'ring-legend' });
-  const l1 = el('span'); const d1 = el('span', { className: 'dot dot-conf' });
-  l1.appendChild(d1); l1.appendChild(document.createTextNode(confirmedCount + ' confirmed'));
-  const l2 = el('span'); const d2 = el('span', { className: 'dot dot-dev' });
-  l2.appendChild(d2); l2.appendChild(document.createTextNode(developingCount + ' developing'));
-  legend.appendChild(l1); legend.appendChild(l2);
-  widget.appendChild(legend);
-
-  return widget;
+// How much of today's themes is confirmed: a slim strip in the Themes header, one block per theme (replaced the big ring, Dec 28).
+function buildConfidenceStrip(items) {
+  const yes = items.filter(x => x.confidence === 'confirmed').length, no = items.length - yes;
+  const strip = el('div', { className: 'conf-strip' }), txt = el('div', { className: 'conf-txt' });
+  txt.appendChild(el('b', { text: Math.round(yes / items.length * 100) + '%' }));
+  txt.appendChild(document.createTextNode(' confirmed'));
+  strip.appendChild(txt);
+  const bar = el('div', { className: 'conf-bar' });
+  bar.setAttribute('role', 'img'); bar.setAttribute('aria-label', yes + ' confirmed, ' + no + ' developing');
+  for (let k = 0; k < items.length; k++) bar.appendChild(el('i', { className: k < yes ? 'yes' : 'no' }));
+  strip.appendChild(bar);
+  strip.appendChild(el('span', { className: 'conf-key', text: yes + ' confirmed, ' + no + ' developing' }));
+  return strip;
 }
 
 function buildSectorLeaderboard(sectors) {
@@ -2150,17 +2253,7 @@ function renderBriefing(data, dateKey) {
 
   // Live prices
   if (PRICES && Array.isArray(PRICES.markets) && PRICES.markets.length) {
-    const liveW = buildLivePrices('Live Markets', PRICES.markets); liveW.dataset.live = 'markets'; mainPanel.appendChild(liveW);
-    if (Array.isArray(PRICES.sectors) && PRICES.sectors.length) {
-      const rows = PRICES.sectors.slice().sort((a, b) => (b.change_pct ?? 0) - (a.change_pct ?? 0))
-        .map(s => ({ name: s.name, pct: s.change_pct, url: s.url, sub: s.symbol + ' sector ETF' }));
-      mainPanel.appendChild(buildLiveMoves('Sectors Today', 'sectors', rows));
-    }
-    if (Array.isArray(PRICES.stock_movers) && PRICES.stock_movers.length) {
-      const rows = PRICES.stock_movers.map(m => ({ name: m.name + (m.symbol ? ' (' + m.symbol + ')' : ''), pct: m.pct, url: m.url, sub: '$' + fmtNum(m.price) }));
-      mainPanel.appendChild(buildLiveMoves("Today's Biggest Stock Moves (US$2B+ companies)", 'trophy', rows));
-    }
-    if (Array.isArray(PRICES.stocks) && PRICES.stocks.length) { const bn = buildLivePrices('Big Names', PRICES.stocks); bn.dataset.live = 'bignames'; mainPanel.appendChild(bn); }
+    const liveW = marketsBoard(); liveW.dataset.live = 'markets'; mainPanel.appendChild(liveW);
   }
 
   // (Day/Crypto in 3 sentences removed, Nov 28)
@@ -2169,10 +2262,11 @@ function renderBriefing(data, dateKey) {
 
   // Themes
   if (Array.isArray(data.themes) && data.themes.length) {
-    const widget = widgetShell('w-span-12', 'themes', 'var(--lavender-soft)', 'var(--lavender)', "Today's Themes", data.themes.length);
+    const widget = widgetShell('w-span-12', 'themes', 'var(--lavender-soft)', 'var(--lavender)', "Today's Themes");
     widget.dataset.top = '2';
     const itemsWrap = el('div');
-    buildFilterRow(widget, (key) => {
+    widget.querySelector('.widget-head').appendChild(buildConfidenceStrip(data.themes)); widget.classList.add('has-conf');
+    buildFilterRow(widget, data.themes, (key) => {
       itemsWrap.querySelectorAll('.item').forEach(it => {
         it.classList.toggle('filtered-out', key !== 'all' && it.dataset.confidence !== key);
       });
@@ -2197,14 +2291,6 @@ function renderBriefing(data, dateKey) {
     });
     widget.appendChild(scroll);
     mainPanel.appendChild(widget);
-  }
-
-  // Confidence ring (Markets: themes only, since Worth Researching was removed)
-  const allConfItems = [].concat(data.themes || []);
-  if (allConfItems.length) {
-    const confirmedCount = allConfItems.filter(x => x.confidence === 'confirmed').length;
-    const developingCount = allConfItems.length - confirmedCount;
-    mainPanel.appendChild(buildConfidenceRing(confirmedCount, developingCount));
   }
 
   // Sectors
@@ -2243,15 +2329,12 @@ function renderBriefing(data, dateKey) {
   moveToTop();
   const lw = mainPanel.querySelector('[data-live="markets"]'), tw = mainPanel.querySelector('[data-top="2"]');
   if (lw && tw) tw.before(lw); // Live Markets sits right above Today's Themes
-  const bnw = mainPanel.querySelector('[data-live="bignames"]');
-  if (lw && bnw) lw.after(bnw); // Big Names right after Live Markets
-  ringAboveThemes();
+  motionAboveThemes();
   topLines(written, 'markets');
 }
 function topLines(written, kind) { mainPanel.prepend(statusLine(written, kind)); const t = takeaway(kind); if (t) mainPanel.prepend(t); }
-// The "confirmed today" ring sits right above Today's Themes (Markets and Crypto).
-// "In Motion" (sectors / crypto categories) sits right above the ring.
-function ringAboveThemes() { const r = mainPanel.querySelector('.ring-widget'), t = mainPanel.querySelector('[data-top="2"]'), m = mainPanel.querySelector('[data-motion="1"]'); if (r && t) t.before(r); if (m && r) r.before(m); }
+// "In Motion" (sectors / crypto categories) sits right above Today's Themes.
+function motionAboveThemes() { const t = mainPanel.querySelector('[data-top="2"]'), m = mainPanel.querySelector('[data-motion="1"]'); if (m && t) t.before(m); }
 
 function buildHistoryWidget() {
   const historyWidget = widgetShell('w-span-12', 'history', 'var(--surface-alt)', 'var(--ink-soft)', 'Past Dispatches');
@@ -2264,7 +2347,7 @@ function buildHistoryWidget() {
 function renderCrypto(data, dateKey) {
   dateline.textContent = 'Crypto dispatch for ' + fmtDateHuman(dateKey);
   mainPanel.innerHTML = '';
-  const written = data, cw = currentWriteup(data), fresh = cw.fresh; data = cw.data;
+  const written = data, cw = currentWriteup(data), fresh = cw.fresh; data = labelUsd(cw.data);
 
   const hasAny = [data.market_pulse, data.themes, data.categories, data.watch_list, data.movers, data.sources].some(a => Array.isArray(a) && a.length);
   if (!hasAny) {
@@ -2276,28 +2359,18 @@ function renderCrypto(data, dateKey) {
 
   // Live prices
   if (PRICES && Array.isArray(PRICES.crypto) && PRICES.crypto.length) {
-    const items = [];
-    const g = PRICES.crypto_global;
-    if (g) {
-      items.push({ name: 'Total market cap', price: g.market_cap_usd, prefix: '$', change_pct: g.market_cap_change_pct, url: g.url });
-      items.push({ name: 'BTC dominance', price: g.btc_dominance, suffix: '%', change_pct: null, url: g.url });
-    }
-    PRICES.crypto_live_items = items.concat(PRICES.crypto);
-    mainPanel.appendChild(buildLivePrices('Live Crypto', PRICES.crypto_live_items));
-    if (Array.isArray(PRICES.crypto_movers) && PRICES.crypto_movers.length) {
-      const rows = PRICES.crypto_movers.map(m => ({ name: m.name, pct: m.pct, url: m.url, sub: '$' + fmtNum(m.price) }));
-      mainPanel.appendChild(buildLiveMoves('Biggest 24h Moves (top 100)', 'trophy', rows));
-    }
+    mainPanel.appendChild(cryptoBoard());
   }
 
   // (Day/Crypto in 3 sentences removed, Nov 28)
 
   // Themes
   if (Array.isArray(data.themes) && data.themes.length) {
-    const widget = widgetShell('w-span-12', 'themes', 'var(--lavender-soft)', 'var(--lavender)', "Today's Crypto Themes", data.themes.length);
+    const widget = widgetShell('w-span-12', 'themes', 'var(--lavender-soft)', 'var(--lavender)', "Today's Crypto Themes");
     widget.dataset.top = '2';
     const itemsWrap = el('div');
-    buildFilterRow(widget, (key) => {
+    widget.querySelector('.widget-head').appendChild(buildConfidenceStrip(data.themes)); widget.classList.add('has-conf');
+    buildFilterRow(widget, data.themes, (key) => {
       itemsWrap.querySelectorAll('.item').forEach(it => it.classList.toggle('filtered-out', key !== 'all' && it.dataset.confidence !== key));
     });
     data.themes.forEach((t, i) => itemsWrap.appendChild(makeItem(t.title || '', t.summary || '', t.confidence, i, t.detail)));
@@ -2320,14 +2393,6 @@ function renderCrypto(data, dateKey) {
     });
     widget.appendChild(scroll);
     mainPanel.appendChild(widget);
-  }
-
-  // Confidence ring
-  const allConfItems = [].concat(data.themes || []); // themes only (Worth Researching removed)
-  if (allConfItems.length) {
-    const confirmedCount = allConfItems.filter(x => x.confidence === 'confirmed').length;
-    const developingCount = allConfItems.length - confirmedCount;
-    mainPanel.appendChild(buildConfidenceRing(confirmedCount, developingCount));
   }
 
   // Categories
@@ -2366,7 +2431,7 @@ function renderCrypto(data, dateKey) {
   }
 
   moveToTop();
-  ringAboveThemes();
+  motionAboveThemes();
   topLines(written, 'crypto');
 }
 

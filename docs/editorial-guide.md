@@ -40,5 +40,6 @@ Use the proper term once, then say what it means in everyday words. Common ones:
 ## 4. Plain-language style
 - Short sentences. One idea each. Lead with what happened, then why, then what it means for an everyday Canadian.
 - Canadian angle first when there is one: TSX, the loonie, Bank of Canada, Ottawa, gas and grocery prices.
-- Numbers: one or two per sentence, rounded sensibly ("about 2.5%", "$1.2 billion"), with the currency when it isn't obvious (US$ vs C$).
+- Numbers: one or two per sentence, rounded sensibly ("about 2.5%", "$1.2 billion"), with the currency.
+- Give every price in Canadian dollars, written C$. Convert U.S. prices (including crypto, oil and gold) at the current USD/CAD rate and round. If a U.S. figure has to stay as is, such as a quoted deal size, write US$. Never use a bare "$".
 - If you use a word from the table above, keep it. The site turns many of them into tap-to-define words, so readers can learn them as they go.
