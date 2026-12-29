@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 2:31 PM ET",
+  "generated_at": "Dec 29, 2026, 2:34 PM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798572703748,
+  "updated_ts": 1798572882717,
   "articles": [
     {
       "title": "‘Avoid all travel' to Cuba, Canada urges after U.S. strikes",
@@ -74,7 +74,7 @@
       "title": "AI executives to testify before Congress in February",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-ai-executives-called-to-testify-before-congress-in-february/",
-      "snippet": "U.S. House Energy and Commerce Committee hearing to feature CEOs of Alphabet, Meta, Anthropic, OpenAI and SpaceX",
+      "snippet": "U.S. House Energy and Commerce Committee hearing to feature Elon Musk, Sam Altman, Mark Zuckerberg and others",
       "image": "https://www.theglobeandmail.com/resizer/v2/MFVRGEPGBNHQRCW3WXT7QKGJVA.jpg?auth=ab59fe2f73666965607ca0d50f3917eee4c6cee1e56a3dd0942bf35759d71ead&smart=true&width=3766&height=2518",
       "time": "Dec 29, 11:35 AM",
       "coverage": 5,
@@ -361,7 +361,7 @@
       "title": "AI executives to testify before Congress in February",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-ai-executives-called-to-testify-before-congress-in-february/",
-      "snippet": "U.S. House Energy and Commerce Committee hearing to feature CEOs of Alphabet, Meta, Anthropic, OpenAI and SpaceX",
+      "snippet": "U.S. House Energy and Commerce Committee hearing to feature Elon Musk, Sam Altman, Mark Zuckerberg and others",
       "image": "https://www.theglobeandmail.com/resizer/v2/MFVRGEPGBNHQRCW3WXT7QKGJVA.jpg?auth=ab59fe2f73666965607ca0d50f3917eee4c6cee1e56a3dd0942bf35759d71ead&smart=true&width=3766&height=2518",
       "time": "Dec 29, 11:35 AM",
       "coverage": 5,
@@ -558,6 +558,19 @@
       "ts": 1798538400000
     },
     {
+      "title": "Wall Street losing ground as declines in big tech and travel stocks weigh on market",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/money/2026/12/29/wall-street-losing-ground-as-declines-in-big-tech-and-travel-stocks-weigh-on-market/",
+      "snippet": "U.S. stocks fell Tuesday as shares in big technology and travel-related companies weighed on the market for the second day in a row.",
+      "image": "https://www.cp24.com/resizer/v2/GFGQNBV2FWMMPGV2UFFUS5XNUA.jpg?auth=07cf8e97bb44b887f9e723a862c1d60641e27b65e9df668f28114f797d8d3c18&smart=true&width=1400&height=933",
+      "time": "Dec 29, 2:28 PM",
+      "coverage": 3,
+      "region": "us",
+      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "fin": true,
+      "ts": 1798572501000
+    },
+    {
       "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
       "source": "CNBC",
       "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
@@ -567,19 +580,6 @@
       "region": "us",
       "fin": true,
       "ts": 1798572456000
-    },
-    {
-      "title": "Wall Street opens mostly lower as declines in travel and tech stocks weigh on market",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/money/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/",
-      "snippet": "U.S. stocks were mostly lower early Tuesday as shares in technology and travel companies extended the market’s losses in the final, holiday-shortened week of trading in 2026.",
-      "image": "https://www.cp24.com/resizer/v2/GFGQNBV2FWMMPGV2UFFUS5XNUA.jpg?auth=07cf8e97bb44b887f9e723a862c1d60641e27b65e9df668f28114f797d8d3c18&smart=true&width=1400&height=933",
-      "time": "Dec 29, 2:25 PM",
-      "coverage": 3,
-      "region": "us",
-      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "fin": true,
-      "ts": 1798572352000
     },
     {
       "title": "U.S. Stocks Slip as Treasury Yields Climb",
@@ -802,9 +802,7 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
     {
@@ -819,6 +817,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "2:44 PM",
+      "title": "CP24 — New Harry Potter series weaves record ratings magic for HBO",
+      "url": "https://www.cp24.com/news/entertainment/2026/12/29/new-harry-potter-series-weaves-record-ratings-magic-for-hbo/",
+      "ts": 1798573450000,
+      "region": "us",
+      "snippet": "A new television adaptation of Harry Potter has broken streaming records for owner HBO, the U.S. company announced, with 46.8 million viewers watching worldwide in the first three days of its release.",
+      "image": "https://www.cp24.com/resizer/v2/OGCCFCERIRA2ZPNYWHWUTIQNWE.jpg?auth=164e6279d7f5670d2be7d4c0a4a6ece3d7570e66f26a9aefa425f686cadb15da&smart=true&width=4620&height=3080"
+    },
     {
       "time": "2:36 PM",
       "title": "CP24 — ISS astronauts conduct third spacewalk to replace failed cooling pump",
@@ -917,15 +924,6 @@
       "region": "us",
       "fin": true,
       "image": "https://content-media.investing.com/news/LYNXMPED502NE-ORUBS_M.jpg"
-    },
-    {
-      "time": "1:49 PM",
-      "title": "CP24 — Letterboxd goes mainstream as cinema force",
-      "url": "https://www.cp24.com/news/entertainment/2026/12/29/letterboxd-goes-mainstream-as-cinema-force/",
-      "ts": 1798570144000,
-      "region": "us",
-      "snippet": "Online cinema phenomenon Letterboxd came of age in 2026, demonstrating its outsized influence at the global box office and earning a bumper payout for its founders as it joined The New York Times media empire.",
-      "image": "https://www.cp24.com/resizer/v2/LYVQF5MBMRNCRPNI3Z5EAOLVC4.jpg?auth=d6c87b551ba961895e5aca0d26ec0b4add80645888bb31edf9c8c8f781fa2021&smart=true&width=1400&height=933"
     }
   ]
 }
