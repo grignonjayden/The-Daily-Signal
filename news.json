@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 6:38 PM ET",
+  "generated_at": "Dec 29, 2026, 6:41 PM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798587501507,
+  "updated_ts": 1798587683132,
   "articles": [
     {
       "title": "Canadian nuclear engineering student strangled to death in Mexico, 3 other Canadians detained",
@@ -459,6 +459,20 @@
       "ts": 1798575788000
     },
     {
+      "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+      "snippet": "Gold held a decline, after concerns over the fiscal and inflationary impact of US airstrikes against Cuba pushed Treasury yields higher.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 29, 6:32 PM",
+      "coverage": 2,
+      "region": "us",
+      "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
+      "fin": true,
+      "ts": 1798587152000
+    },
+    {
       "title": "U.S. Stocks Decline Slightly After Cuba Strike",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a?mod=rss_markets_main",
@@ -469,20 +483,6 @@
       "region": "us",
       "fin": true,
       "ts": 1798493940000
-    },
-    {
-      "title": "Gold Futures Fall As Market Awaits Fed Minutes",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
-      "snippet": "Gold futures posted back-to-back losses as the U.S. dollar strengthened and yields rose.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 29, 2:19 PM",
-      "coverage": 2,
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "fin": true,
-      "ts": 1798571940000
     }
   ],
   "finance": [
@@ -540,12 +540,26 @@
       "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
       "snippet": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
       "image": "https://image.cnbcfm.com/api/v1/image/108561431-1796131269570-gettyimages-2307059170-AFP_D9373ZA.jpeg?v=1796131287&w=1920&h=1080",
-      "time": "Dec 29, 6:29 PM",
+      "time": "Dec 29, 6:39 PM",
       "coverage": 2,
       "region": "us",
       "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
       "fin": true,
-      "ts": 1798586964000
+      "ts": 1798587568000
+    },
+    {
+      "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+      "snippet": "Gold held a decline, after concerns over the fiscal and inflationary impact of US airstrikes against Cuba pushed Treasury yields higher.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 29, 6:32 PM",
+      "coverage": 2,
+      "region": "us",
+      "affects": "The U.S. economy buys about three-quarters of Canada’s exports.",
+      "fin": true,
+      "ts": 1798587152000
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 30",
@@ -583,18 +597,6 @@
       "region": "us",
       "fin": true,
       "ts": 1798583945000
-    },
-    {
-      "title": "Asian Equities Poised to Drop, Treasuries Decline: Markets Wrap",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
-      "snippet": "Asian stocks were poised to fall as concerns over potential US curbs on artificial intelligence model developers to address cybersecurity risks stoked fresh doubts about the durability of one of the hottest trades of…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 29, 5:20 PM",
-      "region": "us",
-      "fin": true,
-      "ts": 1798582855000
     },
     {
       "title": "Lula names Rossano Maranhão as Banco do Brasil CEO amid farm loan crisis",
@@ -813,7 +815,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en"
   ],
   "official": [
     {
