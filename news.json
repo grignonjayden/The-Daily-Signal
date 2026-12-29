@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 6:55 AM ET",
+  "generated_at": "Dec 29, 2026, 6:58 AM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798545318992,
+  "updated_ts": 1798545499027,
   "articles": [
     {
       "title": "World shares advance despite losses in U.S. technology stocks after strikes on Cuba",
@@ -537,6 +537,19 @@
       "ts": 1798538400000
     },
     {
+      "title": "Holiday-Thinned Trade Could Exaggerate Dollar Moves",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main",
+      "snippet": "The DXY dollar index was steady at 106.408. XS.com said the currency was vulnerable to exaggerated moves in reaction to geopolitical headlines and year-end positioning adjustments during thin trade.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 29, 6:54 AM",
+      "region": "us",
+      "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
+      "fin": true,
+      "ts": 1798545240000
+    },
+    {
       "title": "Wall Street Puts Megacap Tech Stocks Back on Top",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/investing/wall-street-puts-megacap-tech-stocks-back-on-top-a7627eb4?mod=rss_markets_main",
@@ -547,18 +560,6 @@
       "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "fin": true,
       "ts": 1798545000000
-    },
-    {
-      "title": "U.S. Futures Fall as Treasury Yields Hit Four-Week High",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
-      "snippet": "U.S. futures fell as treasury yields rose on reduced demand for safe-haven government bonds and as higher oil prices raised inflation concerns.",
-      "image": "https://images.wsj.net/im-35885386",
-      "time": "Dec 29, 6:49 AM",
-      "region": "us",
-      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
-      "fin": true,
-      "ts": 1798544940000
     },
     {
       "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
@@ -782,13 +783,14 @@
     "BBC"
   ],
   "feeds_failed": [
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc"
   ],
   "official": [
     {
@@ -812,6 +814,16 @@
     }
   ],
   "ticker": [
+    {
+      "time": "6:49 AM",
+      "title": "WSJ Markets — U.S. Futures Fall as Treasury Yields Hit Four-Week High",
+      "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
+      "ts": 1798544940000,
+      "region": "us",
+      "fin": true,
+      "snippet": "U.S. futures fell as treasury yields rose on reduced demand for safe-haven government bonds and as higher oil prices raised inflation concerns.",
+      "image": "https://images.wsj.net/im-35885386"
+    },
     {
       "time": "6:42 AM",
       "title": "CP24 — Russia and Ukraine set to swap 700 PoWs as Kyiv braces for a major missile strike",
@@ -910,15 +922,6 @@
       "region": "us",
       "fin": true,
       "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
-    },
-    {
-      "time": "6:15 AM",
-      "title": "MarketWatch — We fear our 401(k)s will run out. So why do we treat our paychecks as infinite?",
-      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "ts": 1798542900000,
-      "region": "us",
-      "snippet": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-      "image": "https://images.mktw.net/im-88436405"
     }
   ]
 }
