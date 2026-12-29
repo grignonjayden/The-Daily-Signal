@@ -1,20 +1,8 @@
 {
-  "generated_at": "Dec 29, 2026, 10:20 AM ET",
+  "generated_at": "Dec 29, 2026, 10:24 AM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798557648243,
+  "updated_ts": 1798557848704,
   "articles": [
-    {
-      "title": "Travel, tech stocks poised to take a hit after U.S. strikes on Cuba",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12208857/stock-markets-cuba-strikes/",
-      "snippet": "The travel sector is again leading markets lower, with airlines, cruise ships and some travel sites under pressure after the U.S. struck a naval shipyard in Cuba’s capital.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177497984-e1798551297894.jpg?quality=65&#038;strip=all",
-      "time": "Dec 29, 8:39 AM",
-      "coverage": 11,
-      "region": "us",
-      "fin": true,
-      "ts": 1798551592000
-    },
     {
       "title": "Trump’s Military Attack on Cuba",
       "source": "WSJ Markets",
@@ -25,6 +13,18 @@
       "coverage": 13,
       "region": "us",
       "ts": 1798455660000
+    },
+    {
+      "title": "Travel, tech stocks poised to take a hit after U.S. strikes on Cuba",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12208857/stock-markets-cuba-strikes/",
+      "snippet": "The travel sector is again leading markets lower, with airlines, cruise ships and some travel sites under pressure after the U.S. struck a naval shipyard in Cuba’s capital.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177497984-e1798551297894.jpg?quality=65&#038;strip=all",
+      "time": "Dec 29, 8:39 AM",
+      "coverage": 10,
+      "region": "us",
+      "fin": true,
+      "ts": 1798551592000
     },
     {
       "title": "The U.S. strike on Cuba was almost certainly a violation of international law, experts say",
@@ -173,7 +173,7 @@
       "snippet": "The Canadian prime minister is urging the U.S. to “immediately begin meaningful discussions” after Trump administration launches military strikes on Cuba.",
       "image": "https://globalnews.ca/wp-content/uploads/2026/12/9189a49be6eb4db17d415a23c323b38c59c62d9fe480a9dd79972c32269f099f.jpg?quality=65&#038;strip=all",
       "time": "Dec 28, 10:23 AM",
-      "coverage": 10,
+      "coverage": 9,
       "region": "ca",
       "canus": true,
       "ts": 1798471401000
@@ -328,18 +328,6 @@
   ],
   "articles_us": [
     {
-      "title": "Travel, tech stocks poised to take a hit after U.S. strikes on Cuba",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12208857/stock-markets-cuba-strikes/",
-      "snippet": "The travel sector is again leading markets lower, with airlines, cruise ships and some travel sites under pressure after the U.S. struck a naval shipyard in Cuba’s capital.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177497984-e1798551297894.jpg?quality=65&#038;strip=all",
-      "time": "Dec 29, 8:39 AM",
-      "coverage": 11,
-      "region": "us",
-      "fin": true,
-      "ts": 1798551592000
-    },
-    {
       "title": "Trump’s Military Attack on Cuba",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main",
@@ -349,6 +337,18 @@
       "coverage": 13,
       "region": "us",
       "ts": 1798455660000
+    },
+    {
+      "title": "Travel, tech stocks poised to take a hit after U.S. strikes on Cuba",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12208857/stock-markets-cuba-strikes/",
+      "snippet": "The travel sector is again leading markets lower, with airlines, cruise ships and some travel sites under pressure after the U.S. struck a naval shipyard in Cuba’s capital.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177497984-e1798551297894.jpg?quality=65&#038;strip=all",
+      "time": "Dec 29, 8:39 AM",
+      "coverage": 10,
+      "region": "us",
+      "fin": true,
+      "ts": 1798551592000
     },
     {
       "title": "The U.S. strike on Cuba was almost certainly a violation of international law, experts say",
@@ -665,7 +665,7 @@
       "snippet": "Prime Minister calls for restraint and de-escalation after U.S. attacks Cuban naval shipyard",
       "image": "https://www.theglobeandmail.com/resizer/v2/5TWOFWPTDBFSNKHTXLTYVVDOCI.JPG?auth=8561a8b91deae0d0ba970c9b18cf5384237828964d68f47656fd939171d0dae8&smart=true&width=8640&height=5760",
       "time": "Dec 28, 10:01 AM",
-      "coverage": 10,
+      "coverage": 9,
       "region": "ca",
       "canus": true,
       "ts": 1798470115000,
@@ -788,7 +788,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc"
   ],
   "official": [],
   "ticker": [
