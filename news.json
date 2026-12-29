@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 4:22 AM ET",
+  "generated_at": "Dec 29, 2026, 4:24 AM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798536120058,
+  "updated_ts": 1798536299776,
   "articles": [
     {
       "title": "Carney says U.S. must respect Cuba’s territorial independence after strikes",
@@ -106,17 +106,6 @@
       "ts": 1798497255000
     },
     {
-      "title": "Several dead as powerful storm hits East Coast with rain and snow",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
-      "snippet": "At least three people were killed Monday in a powerful storm that barreled through the East Coast, knocking down trees and power lines. Meanwhile, the next potent storm system was forecast to arrive Tuesday in…",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1500+0+0/resize/2000x1500!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8d%2F12%2Fe5eca6834aa18a39820f3a0fbb05%2Fap26362652938690.jpg",
-      "time": "Dec 29, 1:16 AM",
-      "coverage": 4,
-      "region": "us",
-      "ts": 1798524979000
-    },
-    {
       "title": "Parents warned as Baby Toys Xylophone pulled from shelves",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/canada/article/parents-urged-to-check-holiday-gifts-after-childrens-musical-toy-recalled/",
@@ -163,6 +152,17 @@
       "region": "world",
       "affects": "Canada is a top supplier of this to the U.S.",
       "ts": 1798512408000
+    },
+    {
+      "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+      "snippet": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5177x3683+0+0/resize/5177x3683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdd%2F31%2F6996cf3a484893545bcf3f294d30%2Fap26362657595062.jpg",
+      "time": "Dec 29, 1:29 AM",
+      "coverage": 3,
+      "region": "world",
+      "ts": 1798525790000
     }
   ],
   "articles_ca": [
@@ -382,17 +382,6 @@
       "ts": 1798486258000
     },
     {
-      "title": "Several dead as powerful storm hits East Coast with rain and snow",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
-      "snippet": "At least three people were killed Monday in a powerful storm that barreled through the East Coast, knocking down trees and power lines. Meanwhile, the next potent storm system was forecast to arrive Tuesday in…",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1500+0+0/resize/2000x1500!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8d%2F12%2Fe5eca6834aa18a39820f3a0fbb05%2Fap26362652938690.jpg",
-      "time": "Dec 29, 1:16 AM",
-      "coverage": 4,
-      "region": "us",
-      "ts": 1798524979000
-    },
-    {
       "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
@@ -416,6 +405,17 @@
       "region": "world",
       "affects": "Canada is a top supplier of this to the U.S.",
       "ts": 1798512408000
+    },
+    {
+      "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+      "snippet": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5177x3683+0+0/resize/5177x3683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdd%2F31%2F6996cf3a484893545bcf3f294d30%2Fap26362657595062.jpg",
+      "time": "Dec 29, 1:29 AM",
+      "coverage": 3,
+      "region": "world",
+      "ts": 1798525790000
     },
     {
       "title": "Gold Rises on Weaker Dollar as Traders Look Past Cuba Strikes",
@@ -772,13 +772,14 @@
     "BBC"
   ],
   "feeds_failed": [
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc"
   ],
   "official": [
     {
