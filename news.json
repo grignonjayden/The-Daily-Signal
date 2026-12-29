@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 28, 2026, 11:00 PM ET",
+  "generated_at": "Dec 28, 2026, 11:03 PM ET",
   "date_key": "2026-12-28",
-  "updated_ts": 1798516834843,
+  "updated_ts": 1798517026425,
   "articles": [
     {
       "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
@@ -71,6 +71,17 @@
       "ts": 1798508572000
     },
     {
+      "title": "One Canadian dead, three other Canadians detained in Mexico: Global Affairs",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/canada/article/canadian-tourist-found-dead-and-three-canadians-arrested-in-mexico-global-affairs/",
+      "snippet": "Global Affairs Canada is extending its condolences to the family and loved ones of a Canadian found dead in Mexico.",
+      "image": "https://www.ctvnews.ca/resizer/v2/ZTIYECCXFRSLOH2CA5KW4RB4DU.jpg?auth=45a8db39b4743b7bcb6b59d53aaf67f2d23545119be85145b55421ba674e6fa2&smart=true&width=1400&height=971",
+      "time": "Dec 28, 8:21 PM",
+      "coverage": 6,
+      "region": "ca",
+      "ts": 1798507277000
+    },
+    {
       "title": "PM Carney says Canada is ‘deeply concerned’ by U.S. airstrikes on Cuba",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/canada/article/pm-carney-speaks-out-on-us-strikes-on-cuba/",
@@ -81,17 +92,6 @@
       "region": "ca",
       "canus": true,
       "ts": 1798510268000
-    },
-    {
-      "title": "One Canadian dead, three other Canadians detained in Mexico: Global Affairs",
-      "source": "CTV News",
-      "url": "https://www.ctvnews.ca/canada/article/canadian-tourist-found-dead-and-three-canadians-arrested-in-mexico-global-affairs/",
-      "snippet": "Global Affairs Canada is extending its condolences to the family and loved ones of a Canadian found dead in Mexico.",
-      "image": "https://www.ctvnews.ca/resizer/v2/ZTIYECCXFRSLOH2CA5KW4RB4DU.jpg?auth=45a8db39b4743b7bcb6b59d53aaf67f2d23545119be85145b55421ba674e6fa2&smart=true&width=1400&height=971",
-      "time": "Dec 28, 8:21 PM",
-      "coverage": 5,
-      "region": "ca",
-      "ts": 1798507277000
     },
     {
       "title": "Canadian Blood Services makes urgent appeal for donors amid cybersecurity incident",
@@ -195,7 +195,7 @@
       "snippet": "Global Affairs Canada is extending its condolences to the family and loved ones of a Canadian found dead in Mexico.",
       "image": "https://www.ctvnews.ca/resizer/v2/ZTIYECCXFRSLOH2CA5KW4RB4DU.jpg?auth=45a8db39b4743b7bcb6b59d53aaf67f2d23545119be85145b55421ba674e6fa2&smart=true&width=1400&height=971",
       "time": "Dec 28, 8:21 PM",
-      "coverage": 5,
+      "coverage": 6,
       "region": "ca",
       "ts": 1798507277000
     },
@@ -439,17 +439,6 @@
       "ts": 1798446563000
     },
     {
-      "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-      "snippet": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577762-1798473714329-Screenshot_2026-12-28_at_110139_AM.png?v=1798473822&w=1920&h=1080",
-      "time": "Dec 28, 8:13 PM",
-      "coverage": 3,
-      "region": "us",
-      "ts": 1798506805000
-    },
-    {
       "title": "Stocks making the biggest moves Monday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html",
@@ -485,6 +474,19 @@
       "region": "us",
       "fin": true,
       "ts": 1798473782000
+    },
+    {
+      "title": "U.S. Natural Gas Sinks as Weather Outlook Hits Expected Demand",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main",
+      "snippet": "U.S. natural gas futures posted their sharpest single-day drop since February as the market reacted to weekend weather forecasts showing even warmer weather going into January.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 28, 3:22 PM",
+      "coverage": 2,
+      "region": "us",
+      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
+      "ts": 1798489320000
     }
   ],
   "finance": [
@@ -773,7 +775,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc"
   ],
   "official": [
     {
@@ -814,6 +817,15 @@
       "region": "us",
       "snippet": "The U.S. attack on Cuba Monday deepened flight disruptions across the Americas and the Caribbean as travellers navigated airspace closures and uncertainty over further military escalation.",
       "image": "https://www.cp24.com/resizer/v2/4HA6QPX4HZPBVJJL264BJURB6Y.jpg?auth=19e46d82cad735ad86c6ce1308badc500cbe174a513787fff79843b4ef5f2a09&smart=true&width=1400&height=933"
+    },
+    {
+      "time": "10:59 PM",
+      "title": "CNBC — Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "ts": 1798516773000,
+      "region": "us",
+      "snippet": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108577794-1798476917876-gettyimages-2312017018-tkr13826_3eygli62.jpeg?v=1798476971&w=1920&h=1080"
     },
     {
       "time": "10:56 PM",
@@ -895,15 +907,6 @@
       "region": "ca",
       "snippet": "The organization said it experienced a cybersecurity incident on Dec. 21 that forced several systems offline, including those used to schedule donations.",
       "image": "https://www.cp24.com/resizer/v2/OI4EAGJCDRBH7MKCGHKJTVENWE.jpeg?auth=9c2cce8ea7bfbc03cedd15a49d40ebbeb7e2c65e43e89625528b7e98ad84bb21&smart=true&width=4032&height=3024"
-    },
-    {
-      "time": "9:54 PM",
-      "title": "CP24 — Man dies after California Sikh temple shooting. Police say no indication of anti-religious bias",
-      "url": "https://www.cp24.com/news/world/2026/12/28/man-dies-after-california-sikh-temple-shooting-police-say-no-indication-of-anti-religious-bias/",
-      "ts": 1798512885000,
-      "region": "us",
-      "snippet": "A weekend shooting wounded at least six people at a Sikh temple in Northern California, authorities said.",
-      "image": "https://www.cp24.com/resizer/v2/4Z2YJ452RNCLLFFQQDIDPXUOQU.jpg?auth=1644493f9c49f6933f90a5e8ac6d6d0a83a2cf178d14a6c98fe9a6feaff96c3c&smart=true&width=6770&height=4513"
     }
   ]
 }
