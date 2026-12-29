@@ -1,0 +1,36 @@
+name: Failure alert
+
+# Opens one GitHub issue when an update workflow fails 3 times in a row, and closes it once it works again.
+# (The news loop watches its own rounds; see update-news.yml.)
+on:
+  workflow_run:
+    workflows: ['Update news', 'Update Canada', 'Update portfolio quotes', 'Update prices']
+    types: [completed]
+
+permissions:
+  actions: read
+  contents: read
+  issues: write
+
+concurrency:
+  group: alert-${{ github.event.workflow_run.workflow_id }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.event.workflow_run.conclusion == 'failure' || github.event.workflow_run.conclusion == 'timed_out' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          NAME: ${{ github.event.workflow_run.name }}
+          ID: ${{ github.event.workflow_run.workflow_id }}
+          RESULT: ${{ github.event.workflow_run.conclusion }}
+          URL: ${{ github.event.workflow_run.html_url }}
+        run: |
+          title="$NAME keeps failing"
+          if [ "$RESULT" = success ]; then scripts/alert.sh close "$title"; exit; fi
+          bad=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/$ID/runs?status=completed&per_page=20" \
+            --jq '[.workflow_runs[] | select(.conclusion != "cancelled" and .conclusion != "skipped")][:3] | map(select(.conclusion == "failure" or .conclusion == "timed_out")) | length')
+          if [ "$bad" -ge 3 ]; then scripts/alert.sh open "$title" "The last 3 runs of **$NAME** failed. Latest: $URL"; fi

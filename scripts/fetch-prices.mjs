@@ -37,10 +37,15 @@ const STOCKS = [
 ];
 STOCKS.forEach(s => { s.prefix ||= '$'; });
 
-async function getJSON(url) {
-  const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(20000) });
-  if (!res.ok) throw new Error('HTTP ' + res.status);
-  return res.json();
+async function getJSON(url) { // one retry for server hiccups and dropped connections
+  for (let attempt = 1; ; attempt++) {
+    let res;
+    try { res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(12000) }); }
+    catch (e) { if (attempt >= 2 || e.name === 'TimeoutError') throw e; }
+    if (res && res.ok) return res.json();
+    if (res && (res.status < 500 || attempt >= 2)) throw new Error('HTTP ' + res.status);
+    await new Promise(r => setTimeout(r, 1000));
+  }
 }
 
 async function yahoo(item) {
@@ -149,5 +154,5 @@ for (const k of ['markets', 'sectors', 'stocks', 'stock_movers', 'crypto', 'cryp
 if (!out.crypto_global && old.crypto_global) out.crypto_global = old.crypto_global;
 
 console.log(`Markets: ${out.markets.length}, sectors: ${out.sectors.length}, crypto: ${out.crypto.length}`);
-if (!out.markets.length && !out.crypto.length) { console.error('Nothing fetched; leaving prices.json unchanged.'); process.exit(0); }
+if (!out.markets.length && !out.crypto.length) { console.error('Nothing fetched; leaving prices.json unchanged.'); process.exit(1); }
 writeFileSync('prices.json', JSON.stringify(out) + '\n');
