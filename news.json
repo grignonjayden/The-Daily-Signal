@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 4:03 AM ET",
+  "generated_at": "Dec 29, 2026, 4:06 AM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798535009839,
+  "updated_ts": 1798535188665,
   "articles": [
     {
       "title": "Carney says U.S. must respect Cuba’s territorial independence after strikes",
@@ -480,16 +480,15 @@
       "ts": 1798519362000
     },
     {
-      "title": "FTSE 100 today: Stocks rise after Christmas break as oil firms",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-after-christmas-break-as-oil-firms-5105794",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXNPED7G0IN_M.jpg",
-      "time": "Dec 29, 3:22 AM",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "snippet": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+      "time": "Dec 28, 3:29 AM",
+      "coverage": 4,
       "region": "us",
-      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
-      "fin": true,
-      "ts": 1798532529000
+      "ts": 1798446563000
     }
   ],
   "finance": [
@@ -503,6 +502,17 @@
       "region": "ca",
       "fin": true,
       "ts": 1798499520000
+    },
+    {
+      "title": "Why is Entain stock climbing today?",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-entain-stock-climbing-today-93CH-5105806",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/LYNXNPEBAG0BO_M.jpg",
+      "time": "Dec 29, 4:01 AM",
+      "region": "us",
+      "fin": true,
+      "ts": 1798534912000
     },
     {
       "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
@@ -552,17 +562,6 @@
       "region": "us",
       "fin": true,
       "ts": 1798533664000
-    },
-    {
-      "title": "Why is Jubilee Metals stock climbing today?",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-jubilee-metals-stock-climbing-today-93CH-5105800",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg",
-      "time": "Dec 29, 3:40 AM",
-      "region": "us",
-      "fin": true,
-      "ts": 1798533605000
     },
     {
       "title": "European Stock Markets Open Higher on Energy Sector Boost",
@@ -785,7 +784,8 @@
     "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc"
   ],
   "official": [
     {
@@ -809,6 +809,32 @@
     }
   ],
   "ticker": [
+    {
+      "time": "4:05 AM",
+      "title": "CNBC — Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "ts": 1798535136000,
+      "region": "us",
+      "snippet": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108577803-1798498280769-108577803-17984779362026-12-28t155437z_2091283468_rc23hpap1qwu_rtrmadp_0_usa-trump.jpg?v=1798498318&w=1920&h=1080"
+    },
+    {
+      "time": "3:50 AM",
+      "title": "Investing.com — Nissan recalls 196,617 vehicles over rearview camera software bug",
+      "url": "https://www.investing.com/news/stock-market-news/nissan-recalls-196617-vehicles-over-rearview-camera-software-bug-93CH-5105804",
+      "ts": 1798534236000,
+      "region": "us",
+      "image": "https://content-media.investing.com/news/LYNXMPEA6Q02T_M.jpg"
+    },
+    {
+      "time": "3:40 AM",
+      "title": "Investing.com — Why is Jubilee Metals stock climbing today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-jubilee-metals-stock-climbing-today-93CH-5105800",
+      "ts": 1798533605000,
+      "region": "us",
+      "fin": true,
+      "image": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg"
+    },
     {
       "time": "3:39 AM",
       "title": "Investing.com — Why is ACG Metals stock rallying today?",
@@ -837,15 +863,6 @@
       "image": "https://content-media.investing.com/news/LYNXMPED0C0KP_M.jpg"
     },
     {
-      "time": "3:38 AM",
-      "title": "CNBC — Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "ts": 1798533482000,
-      "region": "us",
-      "snippet": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577803-1798498280769-108577803-17984779362026-12-28t155437z_2091283468_rc23hpap1qwu_rtrmadp_0_usa-trump.jpg?v=1798498318&w=1920&h=1080"
-    },
-    {
       "time": "3:37 AM",
       "title": "Investing.com — Why is Nordex stock climbing today?",
       "url": "https://www.investing.com/news/stock-market-news/why-is-nordex-stock-climbing-today-93CH-5105796",
@@ -861,15 +878,6 @@
       "ts": 1798533036000,
       "region": "us",
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBS0ER_L.jpg"
-    },
-    {
-      "time": "3:19 AM",
-      "title": "Investing.com — European shares hover at 7-week highs amid tech caution, Fed cues",
-      "url": "https://www.investing.com/news/stock-market-news/european-shares-hover-at-7week-highs-amid--tech-caution-fed-cues-5105789",
-      "ts": 1798532356000,
-      "region": "us",
-      "fin": true,
-      "image": "https://content-media.investing.com/news/LYNXMPEA6G0CD_M.jpg"
     },
     {
       "time": "3:06 AM",
@@ -909,17 +917,6 @@
       "region": "us",
       "fin": true,
       "snippet": "Spot gold was higher and Comex gold futures retained their bullish bias, based on the daily chart, RHB Retail said.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "1:40 AM",
-      "title": "WSJ Markets — Oil Gains After Iran Rejects U.S. Offer for Direct Negotiations",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
-      "ts": 1798526400000,
-      "region": "us",
-      "fin": true,
-      "snippet": "Oil prices rose after Iran rejected direct talks with the U.S. to end the conflict.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     }
