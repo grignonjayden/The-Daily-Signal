@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 6:48 AM ET",
+  "generated_at": "Dec 29, 2026, 6:51 AM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798544923588,
+  "updated_ts": 1798545116584,
   "articles": [
     {
       "title": "World shares advance despite losses in U.S. technology stocks after strikes on Cuba",
@@ -314,14 +314,13 @@
       "ts": 1798500163000
     },
     {
-      "title": "Why the government’s plan to delay tax filing doesn’t solve the issue",
+      "title": "What’s next for Roman Shimonov after Stellantis bailout alters his plan to build a consumer vehicle for Canadians",
       "source": "Financial Post",
-      "url": "https://financialpost.com/personal-finance/taxes/why-the-governments-plan-to-delay-tax-filing-doesnt-solve-the-issue/",
-      "snippet": "Kim Moody: Tax slips are a chain and one link has been broken for decades: some slips arrive too late",
-      "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/taxes-gs1228.jpg",
+      "url": "https://financialpost.com/economy/defence/defence-entrepreneur-stellantis-bailout-consumer-vehicle-canadians/",
+      "snippet": "Stellantis bailout idles Roshel CEO's plan to build mass market vehicle for Canadian hockey moms and dads",
+      "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/1225-bc-shomonov.jpg",
       "time": "Dec 29, 6:00 AM",
       "region": "ca",
-      "fin": true,
       "ts": 1798542000000
     }
   ],
@@ -540,6 +539,18 @@
       "ts": 1798538400000
     },
     {
+      "title": "U.S. Futures Fall as Treasury Yields Hit Four-Week High",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
+      "snippet": "U.S. futures fell as treasury yields rose on reduced demand for safe-haven government bonds and as higher oil prices raised inflation concerns.",
+      "image": "https://images.wsj.net/im-35885386",
+      "time": "Dec 29, 6:49 AM",
+      "region": "us",
+      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
+      "fin": true,
+      "ts": 1798544940000
+    },
+    {
       "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
@@ -622,16 +633,17 @@
       "ts": 1798538460000
     },
     {
-      "title": "Stock Market Today: Treasury Yields Rise as Investors Shrug Off Cuba Strikes",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main",
-      "snippet": "High borrowing costs and uncertainty around the fate of the AI trade weigh on stocks",
-      "image": "https://images.wsj.net/im-925349",
-      "time": "Dec 29, 4:59 AM",
-      "coverage": 4,
+      "title": "Treasury yields rise as investors await Fed Minutes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "snippet": "",
+      "image": "https://image.cnbcfm.com/api/v1/image/108578084-1798535415527-gettyimages-2311013032-AFP_E3J88EQ.jpeg?v=1798535425&w=1920&h=1080",
+      "time": "Dec 29, 4:23 AM",
+      "coverage": 2,
       "region": "us",
+      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
       "fin": true,
-      "ts": 1798538359000
+      "ts": 1798536195000
     },
     {
       "title": "BoC's Macklem ‘more comfortable' with current rates as inflation cools",
@@ -643,18 +655,6 @@
       "region": "ca",
       "fin": true,
       "ts": 1798499520000
-    },
-    {
-      "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
-      "snippet": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556472-1795185975533-gettyimages-2305472104-US_STOCKS.jpeg?v=1795185995&w=1920&h=1080",
-      "time": "Dec 29, 1:20 AM",
-      "region": "us",
-      "affects": "Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.",
-      "fin": true,
-      "ts": 1798525247000
     }
   ],
   "debates": [
@@ -790,7 +790,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc"
   ],
   "official": [
     {
