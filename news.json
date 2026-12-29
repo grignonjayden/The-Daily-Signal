@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 12:51 AM ET",
+  "generated_at": "Dec 29, 2026, 12:54 AM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798523488954,
+  "updated_ts": 1798523690796,
   "articles": [
     {
       "title": "China’s Wang Yi opposes U.S. strikes on Cuba, cites international law",
@@ -503,11 +503,11 @@
       "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
       "snippet": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory.",
       "image": "https://image.cnbcfm.com/api/v1/image/108556533-1795189630976-gettyimages-2306070268-mms16298_cwclsmid.jpeg?v=1795189734&w=1920&h=1080",
-      "time": "Dec 29, 12:42 AM",
+      "time": "Dec 29, 12:54 AM",
       "region": "us",
       "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "fin": true,
-      "ts": 1798522957000
+      "ts": 1798523649000
     },
     {
       "title": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.57%",
@@ -616,22 +616,22 @@
       "ts": 1798491980000
     },
     {
-      "title": "The margin for investing error in 2027 has narrowed",
+      "title": "Tim Houston’s big bet on Nova Scotia’s economic future",
       "source": "Financial Post",
-      "url": "https://financialpost.com/investing/the-margin-for-investing-error-in-2027-has-narrowed/",
-      "snippet": "Martin Pelletier: Investors are facing one of the more challenging market environments in years, but there is also opportunity",
-      "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/trader-1224-ph.jpg",
+      "url": "https://financialpost.com/economy/tim-houstons-big-bet-on-nova-scotias-economic-future/",
+      "snippet": "With provincial debt mounting, the premier discusses his efforts to attract billions of dollars in private investment and which projects could move ahead in 2027",
+      "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/1225-bc-houston-.jpg",
       "time": "Dec 28, 6:00 AM",
       "region": "ca",
       "fin": true,
       "ts": 1798455600000
     },
     {
-      "title": "Tim Houston’s big bet on Nova Scotia’s economic future",
+      "title": "The margin for investing error in 2027 has narrowed",
       "source": "Financial Post",
-      "url": "https://financialpost.com/economy/tim-houstons-big-bet-on-nova-scotias-economic-future/",
-      "snippet": "With provincial debt mounting, the premier discusses his efforts to attract billions of dollars in private investment and which projects could move ahead in 2027",
-      "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/1225-bc-houston-.jpg",
+      "url": "https://financialpost.com/investing/the-margin-for-investing-error-in-2027-has-narrowed/",
+      "snippet": "Martin Pelletier: Investors are facing one of the more challenging market environments in years, but there is also opportunity",
+      "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/trader-1224-ph.jpg",
       "time": "Dec 28, 6:00 AM",
       "region": "ca",
       "fin": true,
@@ -766,12 +766,13 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
