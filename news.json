@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 12:20 AM ET",
+  "generated_at": "Dec 29, 2026, 12:24 AM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798521647930,
+  "updated_ts": 1798521850076,
   "articles": [
     {
       "title": "China’s Wang Yi opposes U.S. strikes on Cuba, cites international law",
@@ -140,6 +140,19 @@
       "ts": 1798478580000
     },
     {
+      "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+      "snippet": "Stocks pared morning losses, shrugging off concerns that a military strike on Cuba would kick off broader turmoil.",
+      "image": "https://images.wsj.net/im-34159542",
+      "time": "Dec 28, 2:49 PM",
+      "coverage": 4,
+      "region": "us",
+      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "fin": true,
+      "ts": 1798487340000
+    },
+    {
       "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
@@ -151,17 +164,6 @@
       "region": "world",
       "affects": "Canada is a top supplier of this to the U.S.",
       "ts": 1798512408000
-    },
-    {
-      "title": "Donnie Walsh, Downchild co-founder who inspired the Blues Brothers, dies at 79",
-      "source": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/28/donnie-walsh-downchild-co-founder-who-inspired-the-blues-brothers-dies-at-79/",
-      "snippet": "Donnie Walsh, the co-founder and longtime leader of the Downchild Blues Band, has died at 79, his publicist says.",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/a4b95a7cdfe4f62bb6e9017c869e8267e3342d557ae305c8e1e1b8bbdf5c7e1b.jpg",
-      "time": "Dec 28, 7:15 AM",
-      "coverage": 4,
-      "region": "ca",
-      "ts": 1798460150000
     }
   ],
   "articles_ca": [
@@ -390,6 +392,19 @@
       "ts": 1798519362000
     },
     {
+      "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+      "snippet": "Stocks pared morning losses, shrugging off concerns that a military strike on Cuba would kick off broader turmoil.",
+      "image": "https://images.wsj.net/im-34159542",
+      "time": "Dec 28, 2:49 PM",
+      "coverage": 4,
+      "region": "us",
+      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "fin": true,
+      "ts": 1798487340000
+    },
+    {
       "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
@@ -437,19 +452,6 @@
       "coverage": 5,
       "region": "us",
       "ts": 1798446563000
-    },
-    {
-      "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
-      "snippet": "Stocks pared morning losses, shrugging off concerns that a military strike on Cuba would kick off broader turmoil.",
-      "image": "https://images.wsj.net/im-34159542",
-      "time": "Dec 28, 2:49 PM",
-      "coverage": 3,
-      "region": "us",
-      "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "fin": true,
-      "ts": 1798487340000
     },
     {
       "title": "U.S. goods trade deficit hits a record on AI-led imports surge",
@@ -772,12 +774,13 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
