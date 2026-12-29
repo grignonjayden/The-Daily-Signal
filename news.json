@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 2:25 PM ET",
+  "generated_at": "Dec 29, 2026, 2:28 PM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798572345740,
+  "updated_ts": 1798572524785,
   "articles": [
     {
       "title": "‘Avoid all travel' to Cuba, Canada urges after U.S. strikes",
@@ -711,7 +711,7 @@
       "snippet": "Nearly two years after U.S. President Donald Trump announced tariffs on Canadian goods, prompting some Canadians to cancel their travel plans, trips south of the border are picking up again.",
       "image": "https://www.bnnbloomberg.ca/resizer/v2/AMSXJF5AW5DMVIMQPJNS337D34.JPG?auth=c8579469567cbed2614cc5a865eda16d900978c580c891d5964d2a0e74d054dc&smart=true&width=3565&height=2532",
       "time": "Dec 27, 10:50 PM",
-      "coverage": 3,
+      "coverage": 2,
       "region": "ca",
       "canus": true,
       "ts": 1798429807000,
@@ -796,13 +796,13 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
@@ -818,6 +818,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "2:36 PM",
+      "title": "CP24 — ISS astronauts conduct third spacewalk to replace failed cooling pump",
+      "url": "https://www.cp24.com/news/world/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump/",
+      "ts": 1798572972000,
+      "region": "ca",
+      "snippet": "Two astronauts undertook a third spacewalk Tuesday to complete repairs on a broken cooling system aboard the International Space Station, NASA said.",
+      "image": "https://www.cp24.com/resizer/v2/P4FG3KC6IJFFFN2VGVXZSEZ3Z4.jpeg?auth=a5395f5a9d3a6393b31ce19254d23246c15cc15f85a33af63a1ae7eff293fdb0&smart=true&width=1830&height=1030"
+    },
     {
       "time": "2:24 PM",
       "title": "CP24 — Spain’s king nominates Feijóo for prime minister after wrapping up political consultations",
@@ -916,15 +925,6 @@
       "region": "us",
       "snippet": "Online cinema phenomenon Letterboxd came of age in 2026, demonstrating its outsized influence at the global box office and earning a bumper payout for its founders as it joined The New York Times media empire.",
       "image": "https://www.cp24.com/resizer/v2/LYVQF5MBMRNCRPNI3Z5EAOLVC4.jpg?auth=d6c87b551ba961895e5aca0d26ec0b4add80645888bb31edf9c8c8f781fa2021&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "1:48 PM",
-      "title": "Investing.com — Why is Under Armour stock gaining today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-under-armour-stock-gaining-today-93CH-5106387",
-      "ts": 1798570098000,
-      "region": "us",
-      "fin": true,
-      "image": "https://content-media.investing.com/news/UnderArmour_800x533_L_1628136407.jpg"
     }
   ]
 }
