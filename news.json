@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 1:25 AM ET",
+  "generated_at": "Dec 29, 2026, 1:28 AM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798525527124,
+  "updated_ts": 1798525705842,
   "articles": [
     {
       "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
@@ -462,19 +462,6 @@
       "ts": 1798482119000
     },
     {
-      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-      "snippet": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to…",
-      "image": "https://images.mktw.net/im-02068231",
-      "time": "Dec 28, 3:59 PM",
-      "coverage": 2,
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "fin": true,
-      "ts": 1798491540000
-    },
-    {
       "title": "U.S. goods trade deficit hits record on surge in AI-related imports",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-us-goods-trade-deficit-november-206-ai-related-imports/",
@@ -485,6 +472,19 @@
       "region": "us",
       "fin": true,
       "ts": 1798473782000
+    },
+    {
+      "title": "Singapore Dollar Consolidates Amid Holiday-Thinned Trading",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main",
+      "snippet": "The Singapore dollar consolidated against its U.S. counterpart amid year-end-holiday-thinned trading.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 28, 10:28 PM",
+      "region": "us",
+      "affects": "The U.S. dollar sets the loonie’s value and the price of imports.",
+      "fin": true,
+      "ts": 1798514880000
     }
   ],
   "finance": [
@@ -634,7 +634,6 @@
       "snippet": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to…",
       "image": "https://images.mktw.net/im-02068231",
       "time": "Dec 28, 3:59 PM",
-      "coverage": 2,
       "region": "us",
       "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
       "fin": true,
@@ -766,12 +765,12 @@
     "BBC"
   ],
   "feeds_failed": [
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
