@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 11:14 AM ET",
+  "generated_at": "Dec 29, 2026, 11:17 AM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798560854405,
+  "updated_ts": 1798561034553,
   "articles": [
     {
       "title": "‘Avoid all travel' to Cuba, Canada urges after U.S. strikes",
@@ -793,10 +793,29 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en"
   ],
   "official": [],
   "ticker": [
+    {
+      "time": "11:12 AM",
+      "title": "CNBC — House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "ts": 1798560778000,
+      "region": "us",
+      "snippet": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108383342-1791581771772-Untitled-1.jpg?v=1791581785&w=1920&h=1080"
+    },
+    {
+      "time": "11:12 AM",
+      "title": "MarketWatch — Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+      "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "ts": 1798560720000,
+      "region": "us",
+      "snippet": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+      "image": "https://images.mktw.net/im-70958720"
+    },
     {
       "time": "11:07 AM",
       "title": "CP24 — Russia and Ukraine set to swap 700 PoWs as Kyiv braces for a major missile strike",
@@ -886,23 +905,6 @@
       "region": "us",
       "fin": true,
       "image": "https://content-media.investing.com/news/LYNXMPEE7G0MD_M.jpg"
-    },
-    {
-      "time": "10:55 AM",
-      "title": "Investing.com — Starbucks plans pizza bites and snack push to lift $6B food business",
-      "url": "https://www.investing.com/news/stock-market-news/starbucks-plans-pizza-bites-and-snack-push-to-lift-6b-food-business-5106236",
-      "ts": 1798559728000,
-      "region": "us",
-      "image": "https://content-media.investing.com/news/LYNXMPECB40Y1_M.jpg"
-    },
-    {
-      "time": "10:55 AM",
-      "title": "Investing.com — Israel stocks higher at close of trade; TA 35 up 0.13%",
-      "url": "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-013-5106234",
-      "ts": 1798559703000,
-      "region": "world",
-      "fin": true,
-      "image": "https://content-media.investing.com/news/TelAvivStockExchange_800x533_L_1636543746.jpg"
     }
   ]
 }
