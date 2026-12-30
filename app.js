@@ -1246,8 +1246,9 @@ function openStories(cat) { // no category = every story
     who.appendChild(el('span', { className: 'reel-tag', text: cat || storyCat(a) }));
     cap.appendChild(who);
     cap.appendChild(el('h2', { className: 'reel-title', text: title }));
-    const line = ex.what ? storyShort(storyDec(a.snippet)) : '';
-    if (line.length > 20) { const p = el('p', { className: 'reel-line item-summary' }); p.appendChild(el('b', { text: 'What happened: ' })); p.appendChild(document.createTextNode(line)); cap.appendChild(p); }
+    // Dec 30 (Jayden): reels say how the story can reach Canadians, instead of what happened. "What happened" is the fallback.
+    const line = ex.why ? storyShort(ex.why) : ex.what ? storyShort(storyDec(a.snippet)) : '';
+    if (line.length > 20) { const p = el('p', { className: 'reel-line item-summary' }); p.appendChild(el('b', { text: ex.why ? whyLabel(a) : 'What happened: ' })); p.appendChild(document.createTextNode(line)); cap.appendChild(p); }
     r.appendChild(cap);
     scroller.appendChild(r);
     applyGlossary(cap);
