@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 2:19 PM ET",
+  "generated_at": "Dec 30, 2026, 2:21 PM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798658356345,
+  "updated_ts": 1798658470131,
   "articles": [
     {
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -87,14 +87,14 @@
       "title": "Treasury yields inch lower as investors assess Fed minutes",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "snippet": "Investors assessed the minutes from the Federal Reserve's December meeting.",
+      "snippet": "Investors weighed the minutes from the Federal Reserve's December meeting.",
       "image": "https://image.cnbcfm.com/api/v1/image/108575470-1797865272963-gettyimages-2310363953-AFP_E36H9T6.jpeg?v=1797865326&w=1920&h=1080",
-      "time": "Dec 30, 2:04 PM",
+      "time": "Dec 30, 2:19 PM",
       "coverage": 2,
       "region": "us",
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
-      "ts": 1798657442000
+      "ts": 1798658369000
     },
     {
       "title": "Canadian LNG exports to non-U.S. countries increased 75%, says StatCan",
@@ -412,14 +412,14 @@
       "title": "Treasury yields inch lower as investors assess Fed minutes",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "snippet": "Investors assessed the minutes from the Federal Reserve's December meeting.",
+      "snippet": "Investors weighed the minutes from the Federal Reserve's December meeting.",
       "image": "https://image.cnbcfm.com/api/v1/image/108575470-1797865272963-gettyimages-2310363953-AFP_E36H9T6.jpeg?v=1797865326&w=1920&h=1080",
-      "time": "Dec 30, 2:04 PM",
+      "time": "Dec 30, 2:19 PM",
       "coverage": 2,
       "region": "us",
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
-      "ts": 1798657442000
+      "ts": 1798658369000
     },
     {
       "title": "Indonesia says it does not re-export Nvidia chips",
@@ -987,7 +987,7 @@
       "snippet": "The travel sector is again leading markets lower, with airlines, cruise ships and some travel sites under pressure after the U.S. struck a naval shipyard in Cuba’s capital.",
       "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177497984-e1798551297894.jpg?quality=65&#038;strip=all",
       "time": "Dec 29, 8:39 AM",
-      "coverage": 8,
+      "coverage": 9,
       "region": "us",
       "topic": "Markets",
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
@@ -1007,16 +1007,17 @@
       "ts": 1798638533000
     },
     {
-      "title": "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran",
+      "title": "Trump’s Strike on Cuba Has Made It Harder to Negotiate the Deal He Wants",
       "source": "WSJ Markets",
-      "url": "https://www.wsj.com/world/middle-east/iran-us-sanctions-oil-singapore-dc6047e3?mod=rss_worldnews",
-      "snippet": "Mansoor Gandhi’s business is servicing ships idled off the Singapore coast. For years, that has included tankers carrying Iranian oil.",
-      "image": "https://images.wsj.net/im-46960930",
-      "time": "Dec 29, 12:31 PM",
+      "url": "https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015?mod=rss_worldnews",
+      "snippet": "The U.S. attack is the latest and most significant challenge to unlocking a deal with the island’s communist leadership.",
+      "image": "https://images.wsj.net/im-06769762",
+      "time": "Dec 29, 9:00 PM",
+      "coverage": 3,
       "region": "us",
-      "topic": "Trade",
-      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
-      "ts": 1798565460000
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798596000000
     },
     {
       "title": "HOOPP settles tax case with Denmark, agrees to pay back $330-million",
@@ -1129,7 +1130,7 @@
       "https://www.cp24.com/news/world/2026/12/30/russia-knocks-out-power-and-water-supply-in-parts-of-ukraine-ahead-of-pow-swap-and-brief-truce/",
       "https://globalnews.ca/news/12208857/stock-markets-cuba-strikes/",
       "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-      "https://www.wsj.com/world/middle-east/iran-us-sanctions-oil-singapore-dc6047e3?mod=rss_worldnews"
+      "https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015?mod=rss_worldnews"
     ],
     "banks": [
       "https://www.theglobeandmail.com/business/article-demand-for-cash-surges-after-ottawas-cyberattack-warnings/",
@@ -1207,16 +1208,17 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en"
   ],
   "official": [
     {
