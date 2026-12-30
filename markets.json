@@ -1,181 +1,185 @@
 {
-  "generated_at": "Dec 30, 2026, 7:43 AM ET",
+  "generated_at": "Dec 30, 2026, 12:49 PM ET",
   "tldr": [
-    "At Tuesday's close, the S&P 500 was down 0.3% and Canada's TSX was up 0.2%. Both markets open again this morning.",
-    "Large technology and chip companies pulled U.S. stocks lower, while energy companies lifted the Canadian market.",
+    "At 12:49 PM ET Wednesday, the S&P 500 was down 0.8% and Canada's TSX was down 0.3% from Tuesday's close.",
+    "Large technology companies such as Nvidia and Meta pulled U.S. stocks lower, while cybersecurity companies rose.",
     "The U.S. Federal Reserve releases notes from its December meeting at 2 PM ET today, which may show how officials see interest rates in 2027."
   ],
   "market_pulse": [
     {
       "index": "S&P 500",
-      "note": "Fell 0.3% Tuesday, its second drop in a row, with big technology stocks among the heaviest drags. Futures, which trade before the market opens, were up about 0.1% early Wednesday (AP; CoinCodex).",
-      "detail": "The S&P 500 follows about 500 large U.S. companies and is held in many Canadian retirement and index funds. Futures give an early hint of the mood, but the day can turn out differently once trading starts."
+      "note": "Down 0.8% at 12:49 PM ET Wednesday and heading for a third daily drop in a row. About 88% of its stocks were lower around 12:15 PM ET. Large technology companies weighed on it the most as investors waited for notes from the Federal Reserve's December meeting (AP).",
+      "detail": "The S&P 500 follows about 500 large U.S. companies and sits inside many Canadian index funds. When most of its stocks fall together, the cause is usually market-wide and not one company's news. Trading is light this week because of the holidays, which can make moves look bigger."
     },
     {
       "index": "Nasdaq Composite",
-      "note": "Fell 0.6% Tuesday as chip makers and Alphabet declined. Futures on the related Nasdaq-100 were up about 0.2% early Wednesday (AP; CoinCodex).",
-      "detail": "The Nasdaq leans heavily on technology companies. Many are priced on profits expected years from now, so changes in interest rates can matter more to them."
+      "note": "It opened slightly higher Wednesday as cybersecurity stocks climbed, then turned lower. Nvidia and Meta were each down more than 2% around midday (AP; Yahoo Finance).",
+      "detail": "The Nasdaq leans heavily on technology companies. A few giants carry so much weight that their losses can outweigh gains at many smaller companies, which is what happened this morning."
     },
     {
       "index": "Dow Jones",
-      "note": "Slipped less than 0.1% Tuesday, holding up better because the selling was heaviest in technology and chip stocks. Its futures were little changed early Wednesday (AP; CoinCodex).",
-      "detail": "The Dow tracks just 30 large U.S. companies across many industries. Comparing it with the Nasdaq is a quick way to see whether a weak day is about technology or about the whole market."
+      "note": "Down along with the wider market at midday Wednesday. Banks added to the drop, with JPMorgan Chase down about 0.8% (AP; Yahoo Finance).",
+      "detail": "The Dow tracks just 30 large U.S. companies from many industries. On Tuesday it held up better than the technology-heavy Nasdaq. Today it is falling too, a sign that the selling has spread beyond technology."
     },
     {
       "index": "S&P/TSX (Canada)",
-      "note": "Rose 0.2% Tuesday, its third gain in a row, because energy stocks gained more than mining stocks lost. Mining shares fell along with the price of gold (Canada News Media; BNN Bloomberg).",
-      "detail": "The S&P/TSX Composite is the broad Canadian market, and many workplace pensions and RRSP funds own it. Banks, energy and mining make up much of it, so it often moves differently from U.S. markets."
+      "note": "Down 0.3% at 12:49 PM ET Wednesday. It rose in the first hour, then slipped as oil and gold prices fell. At about 12:40 PM ET, funds that track Canadian gold miners and energy companies were down 0.9% and 0.5% (Motley Fool Canada; Yahoo Finance).",
+      "detail": "The S&P/TSX Composite is the broad Canadian market, and many workplace pensions and RRSP funds own it. Energy and mining are a big part of it, so prices for oil and gold matter more here than in the U.S."
     }
   ],
   "themes": [
     {
-      "title": "Oil slips as U.S. supplies grow",
-      "summary": "U.S. crude oil was near C$111 a barrel at 7:40 AM ET Wednesday, down 2.7% from Tuesday's close. An industry report showed U.S. stockpiles rose by 8.5 million barrels last week (Yahoo Finance; Reuters).",
+      "title": "Oil falls as U.S. supplies grow by surprise",
+      "summary": "U.S. crude was about C$111 a barrel at 12:49 PM ET Wednesday, down 2.6% from Tuesday. Government data showed U.S. oil in storage rose by 5 million barrels last week, while analysts had expected a drop (BOE Report; Yahoo Finance).",
       "confidence": "confirmed",
-      "detail": "More oil in storage can mean supply is running ahead of demand. Reported attacks on Saudi energy sites pull the other way, because they raise worries about supply. Oil prices feed into what Canadians pay for gas, though not right away."
+      "detail": "More oil in storage can mean supply is running ahead of demand. Oil feeds into what Canadians pay at the pump, though not right away. Lower prices help drivers but can mean less income for producers in Alberta, Saskatchewan and Newfoundland."
     },
     {
-      "title": "Borrowing costs climb in Canada too",
-      "summary": "The yield on Canada's 10-year government bond rose to 3.74% Tuesday. The U.S. 10-year yield ended at 5.06% after briefly touching 5.10%, its highest in nearly four weeks (Hashtag Investing; AP).",
+      "title": "Cybersecurity stocks climb after Google theft",
+      "summary": "At about 12:40 PM ET Wednesday, Okta was up 7.8% and CrowdStrike 5.4%. Google said Tuesday that an attacker had copied code for two of its Gemini AI models (Invezz; Yahoo Finance).",
       "confidence": "confirmed",
-      "detail": "A yield is the return a bond pays at its current price, and prices fall when yields rise. This is a market-wide story. Canadian bond yields help set fixed mortgage rates, so it matters to people renewing."
+      "detail": "This is a sector story. Investors often turn to security companies after a high-profile break-in, expecting others to spend more on protection. Google said it found no sign that customer or user data was accessed."
     },
     {
-      "title": "New U.S. chip limits start Friday",
-      "summary": "A U.S. law restricting China's access to advanced chips and chip-making equipment takes effect Jan. 1. Micron fell 4.5% and Intel 1.6% Tuesday ahead of the start date (AP; 24/7 Wall St.).",
+      "title": "BlackBerry climbs with security stocks",
+      "summary": "BlackBerry's Toronto-listed shares were up 12.1% at about 12:40 PM ET Wednesday, at roughly C$21. They rose with other cybersecurity stocks, and no major company announcement could be confirmed (IBTimes; Yahoo Finance).",
       "confidence": "confirmed",
-      "detail": "This is a sector story, but chip makers are big enough to move whole indexes. The law aims to keep the most powerful AI chips out of China. It could also cost chip and equipment makers some sales."
+      "detail": "The Waterloo, Ontario company no longer makes phones. It sells secure communication tools and QNX, software used in cars. A stock that rises with its whole group, without news of its own, can also fall with that group."
     },
     {
-      "title": "Brookfield Renewable climbs after buyback news",
-      "summary": "The company's Toronto-listed Class A shares rose 9.7% Tuesday. The Toronto Stock Exchange approved its plan to buy back up to 35.9 million of them (Canada News Media; GuruFocus).",
-      "confidence": "confirmed",
-      "detail": "In a buyback, a company purchases its own shares, which leaves fewer in circulation. Approval lets the company buy but does not force it to use the full amount. This is a company-specific story, not a sign about the whole market."
-    },
-    {
-      "title": "Sherritt jumps on its first day back",
-      "summary": "Sherritt International closed up 75% at 35 Canadian cents Tuesday. The Canadian miner co-owns a nickel and cobalt mine in Cuba, where the U.S. struck military targets on Monday (Canada News Media; AP).",
+      "title": "SpaceX slips after a report on its AI",
+      "summary": "SpaceX shares were down 2.7% at about 12:40 PM ET Wednesday. The New York Times reported that its engineers quietly used Anthropic's AI to help train SpaceX's Grok chatbot. Neither company immediately responded to Reuters (Reuters; Bloomberg via Swissinfo).",
       "confidence": "developing",
-      "detail": "BNN Bloomberg linked the jump to hopes that U.S. sanctions on Cuba could ease, which has not happened. Very low-priced shares can move by large percentages on small changes. This is a company-specific story."
+      "detail": "This comes from one newspaper's reporting, which other outlets have repeated. It is a company-specific story, but SpaceX is large enough that its shares can affect the mood in technology stocks. The method described is training one AI on another's answers, which Anthropic's terms do not allow."
+    },
+    {
+      "title": "Traders expect another U.S. rate increase",
+      "summary": "As of Wednesday, trading in interest rate contracts pointed to an 85% chance that the Federal Reserve raises rates again in January, up from 63% a month ago. Its current range is 4% to 4.25% (AP; Federal Reserve).",
+      "confidence": "developing",
+      "detail": "These odds show what traders expect, and they change often. In Canada, the Bank of Canada raised its policy rate, its target for the overnight rate, to 2.75% on Dec. 9. Higher rates raise the cost of variable mortgages and lines of credit, and usually help savers."
     }
   ],
   "sectors": [
     {
       "name": "Technology",
-      "note": "A fund that tracks U.S. technology stocks fell 0.6% Tuesday. Security companies went the other way, with Okta up 5.0% and Palo Alto Networks up 1.5% (Yahoo Finance; AP).",
-      "momentum": 36,
-      "detail": "Technology is the largest slice of the U.S. market, so it shapes many index funds owned by Canadians. A falling sector can still contain companies that rose, as Tuesday showed."
+      "note": "A fund that tracks U.S. technology stocks was down 0.5% at 12:49 PM ET Wednesday. Losses at Nvidia and Apple outweighed gains at Cisco and security companies (AP; Yahoo Finance).",
+      "momentum": 42,
+      "detail": "Technology is the largest slice of the U.S. market, so it shapes many index funds that Canadians own. A small move for the group can hide big moves inside it, in both directions."
     },
     {
       "name": "Semiconductors",
-      "note": "Down 1.7% Tuesday, the weakest group this site follows. Chip-equipment makers fell too, including Lam Research, down 2.5%, before Friday's export limits begin (Yahoo Finance; AP).",
-      "momentum": 22,
-      "detail": "Semiconductors are the chips inside phones, cars and AI data centres. The new law covers the machines that make chips as well as the chips themselves, so it reaches more than one kind of company."
+      "note": "Down 1.4% at 12:49 PM ET Wednesday, with Nvidia off 2.4%. A U.S. law that further limits China's access to advanced chips and chip-making machines starts Friday (AP; Yahoo Finance).",
+      "momentum": 30,
+      "detail": "Semiconductors are the chips inside phones, cars and AI data centres. The new limits could cost some chip companies sales in China. The law aims to keep the most powerful chips out of China."
     },
     {
       "name": "Energy",
-      "note": "Up 1.3% Tuesday in the U.S., the strongest group this site follows. Toronto's energy group rose 1.9%, with Suncor up 2.5% and Canadian Natural up 1.9% (Yahoo Finance; Canada News Media).",
-      "momentum": 70,
-      "detail": "Energy stocks rose Tuesday even though oil itself fell, a reminder that the two do not always move together. The sector is a large part of the Canadian market and a major employer."
+      "note": "Down 0.7% in the U.S. at 12:49 PM ET Wednesday as oil fell, after leading the market on Tuesday. A fund of Canadian energy companies was down 0.5% (BOE Report; Yahoo Finance).",
+      "momentum": 38,
+      "detail": "Energy companies often earn less when oil gets cheaper, so their shares tend to follow it over time. The sector is a large part of the Canadian market and a major employer."
     },
     {
       "name": "Consumer discretionary",
-      "note": "Slipped 0.1% Tuesday, with Tesla down 0.4% and Amazon almost unchanged. Cruise and airline stocks also fell, a day after the U.S. strike on Cuba (Yahoo Finance; AP).",
-      "momentum": 47,
-      "detail": "This group covers spending people can put off, such as cars, trips and online shopping. Two giants, Amazon and Tesla, carry much of its weight, so smaller travel companies can fall without moving it much."
+      "note": "Down 0.7% at 12:49 PM ET Wednesday, in line with the wider market. Tesla was little changed and Amazon was down 0.5% (Yahoo Finance).",
+      "momentum": 40,
+      "detail": "This group covers spending people can put off, such as cars, trips and online shopping. It can be sensitive to interest rates, because higher borrowing costs leave some households with less to spend."
     }
   ],
   "watch_list": [
     {
       "topic": "Fed meeting notes at 2 PM ET today",
-      "why": "The U.S. Federal Reserve publishes the minutes of its Dec. 8–9 meeting. It raised its rate range to 4%–4.25% there and signalled more increases are possible in 2027 (Federal Reserve; AP).",
+      "why": "The U.S. Federal Reserve publishes the minutes of its Dec. 8–9 meeting. All 12 voters agreed to raise rates there, and officials signalled more increases could come (Federal Reserve; AP).",
       "confidence": "confirmed",
-      "detail": "Minutes are a written summary of what officials discussed. They describe a meeting three weeks ago, so newer data may have changed some views. U.S. rates can influence the loonie and Canadian bond yields."
+      "detail": "Minutes are a written summary of what officials discussed. They can show how much disagreement there was behind a united vote. U.S. rates can influence the loonie and Canadian bond yields, which help set fixed mortgage rates."
     },
     {
       "topic": "Canadian auto tariffs due Friday",
-      "why": "A threatened U.S. tariff of 50% on Canadian cars, trucks and parts is set for Jan. 1, but no order had been signed as of Wednesday morning. It could be delayed by weeks if a deal looks close, according to one trade expert (CP24).",
+      "why": "U.S. President Donald Trump has threatened to double tariffs on Canadian cars, trucks and parts to 50% on Jan. 1. No order had been signed as of Wednesday's reports, and a delay is possible (CP24).",
       "confidence": "developing",
-      "detail": "A tariff is a tax on imports. Canadian vehicles already face a 25% U.S. tariff on their non-U.S. content. Ontario, where most of the industry is based, has the most at stake."
+      "detail": "A tariff is a tax on imports. Ontario, where most of the industry is based, has the most at stake. Prime Minister Mark Carney has said he will not rush into a bad deal."
     },
     {
-      "topic": "U.S. jobless claims on Thursday",
-      "why": "The weekly count of Americans applying for jobless benefits comes out Thursday. U.S. employers cut 6,000 jobs in November (AP).",
+      "topic": "Jobs reports in both countries on Jan. 8",
+      "why": "Canada and the U.S. both publish December job numbers that day. In November, unemployment was 6.4% in Canada and 4.0% in the U.S. (Statistics Canada; U.S. Bureau of Labor Statistics).",
       "confidence": "confirmed",
-      "detail": "This is one of the fastest signs of whether layoffs are rising. The Fed weighs both jobs and inflation when setting rates. Holiday weeks can make the number less reliable."
+      "detail": "The unemployment rate is the share of people in the labour force who are looking for work. Central banks weigh jobs along with inflation. Both the Bank of Canada and the Federal Reserve announce their next rate decisions on Jan. 27."
     }
   ],
   "sources": [
     {
-      "title": "AP via Pittsburgh Post-Gazette — Stocks close lower on Wall Street as another pullback in big tech shares weighs on market (Dec 29, 2026)",
-      "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"
+      "title": "AP via KSTP — US stocks slide for third straight day as Wall Street rounds out final days of trading in 2026 (Dec 30, 2026)",
+      "url": "https://kstp.com/kstp-news/business-news/us-stocks-slide-for-third-straight-day-as-wall-street-rounds-out-final-days-of-trading-in-2026/"
     },
     {
-      "title": "CoinCodex — Dow, S&P 500 and Nasdaq futures rise ahead of Fed's December meeting minutes (Dec 30, 2026)",
-      "url": "https://coincodex.com/article/97709/stock-market-today-dow-sp-500-and-nasdaq-futures-rise-ahead-of-feds-december-meeting-minutes"
+      "title": "Bloomberg via Swissinfo — Stocks slide on weakness in technology shares (Dec 30, 2026)",
+      "url": "https://www.swissinfo.ch/eng/stocks-slide-on-weakness-in-technology-shares:-markets-wrap/92612489"
     },
     {
-      "title": "Canada News Media — TSX closes up 73 points as energy stocks climb (Dec 29, 2026)",
-      "url": "https://canadanewsmedia.ca/tsx-closes-up-73-points-energy-stocks-climb"
+      "title": "Yahoo Finance — Stock market today: Dow, S&P 500, Nasdaq with Fed minutes in focus (Dec 30, 2026)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
     },
     {
-      "title": "BNN Bloomberg — S&P/TSX composite index edges slightly higher as U.S. markets lose ground (Dec 29, 2026)",
-      "url": "https://www.bnnbloomberg.ca/markets/tsx/2026/12/29/sptsx-composite-index-edges-slightly-higher-as-us-markets-lose-ground/"
+      "title": "BNN Bloomberg / The Canadian Press — S&P/TSX composite index drops in morning trading (Dec 30, 2026)",
+      "url": "https://www.bnnbloomberg.ca/markets/tsx/2026/12/30/sptsx-composite-index-drops-in-morning-trading-us-markets-also-down/"
     },
     {
-      "title": "Reuters via Business Recorder — Oil falls more than 1% as US stockpiles rise (Dec 30, 2026)",
-      "url": "https://www.brecorder.com/news/40455979/oil-falls-more-than-1-as-us-stockpiles-rise"
+      "title": "Motley Fool Canada — TSX Today: BlackBerry rises as Canada's year-end rally continues (Dec 30, 2026)",
+      "url": "https://www.fool.ca/2026/12/30/tsx-today-blackberry-blasts-past-20-as-canadas-year-end-rally-gains-steam/"
     },
     {
-      "title": "Hashtag Investing — U.S. 10-year yield hits 5.1% as Canada's rises to 3.74% (Dec 29, 2026)",
-      "url": "https://www.hashtaginvesting.com/blog/u-s-governments-10-year-borrowing-yield-hits-5-1-for-first-time-in-over-three-weeks-as-canadas-rises-to-3-74"
+      "title": "BOE Report — US crude stocks and distillate inventories rise, EIA says (Dec 30, 2026)",
+      "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/"
     },
     {
-      "title": "24/7 Wall St. — Nvidia and the Jan. 1 China chip limits (Dec 29, 2026)",
-      "url": "https://247wallst.com/investing/2026/12/29/nvidia-already-took-a-4-5-billion-hit-from-china-restrictions-anyone-investing-in-the-stock-needs-to-watch-jan-1/"
+      "title": "Invezz — Cybersecurity stocks jump as FBI investigates Google AI model code theft (Dec 30, 2026)",
+      "url": "https://invezz.com/news/2026/12/30/cybersecurity-stocks-jump-as-fbi-investigates-google-ai-model-code-theft/"
     },
     {
-      "title": "GuruFocus — BEP renews TSX buyback programs for shares, preferreds (Dec 29, 2026)",
-      "url": "https://www.gurufocus.com/news/9274230/bep-renews-tsx-buyback-programs-for-shares-preferreds"
+      "title": "IBTimes — BlackBerry shares jump in cybersecurity rally (Dec 30, 2026)",
+      "url": "https://www.ibtimes.com.au/blackberry-shares-jump-cybersecurity-rally-qnx-growth-1882413"
+    },
+    {
+      "title": "Reuters via Yahoo Finance — SpaceX covertly used Anthropic AI to train Grok, New York Times reports (Dec 30, 2026)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
     },
     {
       "title": "CP24 — Ontario trade minister to spend most of January in U.S. for tariff talks (Dec 30, 2026)",
       "url": "https://cp24.com/politics/queens-park/2026/12/30/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks"
     },
     {
-      "title": "Quartz — Trump's 50% Canada auto tariff is days away with no order issued (Dec 28, 2026)",
-      "url": "https://qz.com/trump-canada-auto-tariff-50-percent-order-122826"
-    },
-    {
-      "title": "PreMarket Daily — Fed minutes due with 10-year yield above 5% (Dec 30, 2026)",
-      "url": "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/"
-    },
-    {
       "title": "Federal Reserve — FOMC statement, Dec 9, 2026",
       "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
-      "title": "Yahoo Finance — S&P 500 quote",
+      "title": "Bank of Canada — Policy rate raised to 2¾%, Dec 9, 2026",
+      "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+    },
+    {
+      "title": "Statistics Canada — Labour Force Survey, November 2026",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+    },
+    {
+      "title": "U.S. Bureau of Labor Statistics — Employment Situation, November 2026",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+      "title": "Yahoo Finance — S&P 500",
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
     {
-      "title": "Yahoo Finance — Dow Jones quote",
+      "title": "Yahoo Finance — Dow Jones",
       "url": "https://finance.yahoo.com/quote/%5EDJI"
     },
     {
-      "title": "Yahoo Finance — Nasdaq Composite quote",
+      "title": "Yahoo Finance — Nasdaq Composite",
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
     },
     {
-      "title": "Yahoo Finance — S&P/TSX Composite quote",
+      "title": "Yahoo Finance — S&P/TSX Composite",
       "url": "https://finance.yahoo.com/quote/%5EGSPTSE"
     },
     {
-      "title": "Yahoo Finance — U.S. 10-year yield",
-      "url": "https://finance.yahoo.com/quote/%5ETNX"
-    },
-    {
-      "title": "Yahoo Finance — WTI crude quote",
+      "title": "Yahoo Finance — WTI crude",
       "url": "https://finance.yahoo.com/quote/CL%3DF"
     },
     {
@@ -199,32 +203,48 @@
       "url": "https://finance.yahoo.com/quote/XLY"
     },
     {
-      "title": "Yahoo Finance — Micron (MU)",
-      "url": "https://finance.yahoo.com/quote/MU"
+      "title": "Yahoo Finance — Canadian energy fund (XEG)",
+      "url": "https://finance.yahoo.com/quote/XEG.TO"
     },
     {
-      "title": "Yahoo Finance — Intel (INTC)",
-      "url": "https://finance.yahoo.com/quote/INTC"
+      "title": "Yahoo Finance — Gold miners fund (XGD)",
+      "url": "https://finance.yahoo.com/quote/XGD.TO"
     },
     {
-      "title": "Yahoo Finance — Lam Research (LRCX)",
-      "url": "https://finance.yahoo.com/quote/LRCX"
+      "title": "Yahoo Finance — BlackBerry (BB, Toronto)",
+      "url": "https://finance.yahoo.com/quote/BB.TO"
+    },
+    {
+      "title": "Yahoo Finance — Nvidia (NVDA)",
+      "url": "https://finance.yahoo.com/quote/NVDA"
+    },
+    {
+      "title": "Yahoo Finance — Meta (META)",
+      "url": "https://finance.yahoo.com/quote/META"
+    },
+    {
+      "title": "Yahoo Finance — JPMorgan Chase (JPM)",
+      "url": "https://finance.yahoo.com/quote/JPM"
     },
     {
       "title": "Yahoo Finance — Okta (OKTA)",
       "url": "https://finance.yahoo.com/quote/OKTA"
     },
     {
-      "title": "Yahoo Finance — Palo Alto Networks (PANW)",
-      "url": "https://finance.yahoo.com/quote/PANW"
+      "title": "Yahoo Finance — CrowdStrike (CRWD)",
+      "url": "https://finance.yahoo.com/quote/CRWD"
     },
     {
-      "title": "Yahoo Finance — Amazon (AMZN)",
-      "url": "https://finance.yahoo.com/quote/AMZN"
+      "title": "Yahoo Finance — SpaceX (SPCX)",
+      "url": "https://finance.yahoo.com/quote/SPCX"
     },
     {
       "title": "Yahoo Finance — Tesla (TSLA)",
       "url": "https://finance.yahoo.com/quote/TSLA"
+    },
+    {
+      "title": "Yahoo Finance — Amazon (AMZN)",
+      "url": "https://finance.yahoo.com/quote/AMZN"
     }
   ]
 }

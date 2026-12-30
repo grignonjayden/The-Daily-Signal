@@ -1,136 +1,136 @@
 {
-  "generated_at": "Dec 30, 2026, 7:43 AM ET",
+  "generated_at": "Dec 30, 2026, 12:49 PM ET",
   "tldr": [
-    "Bitcoin was up about 0.6% over 24 hours at roughly C$70,200 as of 7:40 AM ET Wednesday, after dipping overnight.",
-    "The Bittensor network stopped working overnight after a suspected theft, and its coin was down about 11% over 24 hours.",
+    "Bitcoin was up 1.0% over 24 hours at about C$70,000 as of 12:49 PM ET Wednesday.",
+    "Security problems led the news: Coinbase explained a Christmas Day theft of its own money, and the Bittensor network stayed offline.",
     "Notes from the U.S. Federal Reserve's December meeting come out at 2 PM ET today and may affect riskier investments such as crypto."
   ],
   "market_pulse": [
     {
       "index": "Bitcoin (BTC)",
-      "note": "Near C$70,200 at 7:40 AM ET Wednesday, recovering after an overnight dip. CoinDesk tied that dip to worries that the U.S. strike on Cuba could push up government spending, inflation and bond yields (CoinGecko; CoinDesk).",
-      "detail": "Bitcoin pays no interest. When government bonds pay more, some investors have less reason to hold it. As the largest cryptocurrency, it often sets the direction for the rest."
+      "note": "Near C$70,000 at 12:49 PM ET Wednesday, after a quick 1.6% rise shortly after midnight ET. CryptoSlate found no confirmed cause for that move, and traders are waiting for the Federal Reserve's notes this afternoon (CoinGecko; CryptoSlate).",
+      "detail": "Bitcoin pays no interest, so talk of higher interest rates can make it less appealing next to savings and bonds. As the largest cryptocurrency, it often sets the direction for the rest."
     },
     {
       "index": "Ethereum (ETH)",
-      "note": "Near C$2,270 at 7:40 AM ET Wednesday, up about 1.8% over 24 hours. It fell overnight along with Bitcoin, then recovered. The sources checked gave no separate cause (CoinGecko; CoinDesk).",
-      "detail": "Ethereum is the second-largest cryptocurrency, and many apps and other tokens run on it. It usually moves in the same direction as Bitcoin, but often by a different amount."
+      "note": "Near C$2,260 at 12:49 PM ET Wednesday, rising along with Bitcoin over 24 hours. The sources checked did not give a separate cause (CoinGecko).",
+      "detail": "Ethereum is the second-largest cryptocurrency, and many apps and other tokens run on it. When it moves with Bitcoin, the cause is often something affecting the whole market."
     },
     {
       "index": "Total Crypto Market Cap",
-      "note": "About C$2.6 trillion at 7:40 AM ET Wednesday. CoinGecko showed it down about 3.6% over 24 hours even though Bitcoin and Ethereum rose, and the sources checked did not explain the gap (CoinGecko).",
-      "detail": "This figure adds up every coin CoinGecko tracks, including thousands of small ones. It can move differently from Bitcoin, so it helps to look at both before judging the day."
+      "note": "About C$2.6 trillion at 12:49 PM ET Wednesday. CoinGecko showed the total down 2.1% over 24 hours even though Bitcoin and Ethereum rose, and the sources checked did not explain the gap (CoinGecko).",
+      "detail": "Market cap is the price of every coin multiplied by how many exist. The total includes thousands of small coins, so it can move differently from Bitcoin. That is why it helps to look at both."
     },
     {
       "index": "Bitcoin Dominance",
-      "note": "Bitcoin made up about 55% of the crypto market at 7:40 AM ET Wednesday, and Ethereum about 11%. Bitcoin's share grows when it holds up better than the total market, as it did over the past 24 hours (CoinGecko).",
-      "detail": "Dominance is Bitcoin's share of all crypto value. A higher share means more of the money sits in the largest coin and less is spread across smaller ones."
+      "note": "Bitcoin made up about 54% of the crypto market at 12:49 PM ET Wednesday, and Ethereum about 11%. Bitcoin's share is large because it is worth far more than any other coin (CoinGecko).",
+      "detail": "Dominance is Bitcoin's share of all crypto value. When it is above half, as it is now, the total mostly reflects how Bitcoin is doing. It does not say whether prices are high or low."
     }
   ],
   "themes": [
     {
-      "title": "Bittensor network halts after suspected theft",
-      "summary": "The network stopped adding transactions at 1:22 AM ET Wednesday. One tracking firm estimates coins worth about C$56 million left five accounts, but it could not tell if the owners approved the transfers (Cointelegraph).",
+      "title": "Coinbase explains its Christmas Day theft",
+      "summary": "The exchange said a flaw in how it checked Solana deposits let an attacker take about C$126 million on Dec. 25. It said the money was the company's own and customer funds were not affected (CoinDesk).",
+      "confidence": "confirmed",
+      "detail": "The attacker sent fake deposits that Coinbase's system counted as real. The company says it has fixed the flaw and is working with police. Coinbase also serves Canadians, and crypto held on an exchange is not covered by CDIC deposit insurance."
+    },
+    {
+      "title": "Bittensor stays offline after an attack",
+      "summary": "About 230,000 coins were moved from large accounts before the network stopped early Wednesday. A co-founder said about 91,000 had been recovered and that the weakness was fixed, but a planned restart was pushed back (TokenPost; Crypto Times).",
       "confidence": "developing",
-      "detail": "Bittensor is a crypto project built around artificial intelligence. Its developers had not confirmed a theft in the reports checked. Two large South Korean exchanges paused deposits and withdrawals of the coin."
+      "detail": "Bittensor is a crypto project built around artificial intelligence. The co-founder said he would personally repay affected users over the coming weeks, which is a promise and not a guarantee. Coinbase paused trading in the coin."
     },
     {
-      "title": "South Korea blocks a major exchange takeover",
-      "summary": "Regulators stopped internet company Naver from buying the owner of Upbit, a large crypto exchange, in a deal valued at about C$16 billion. They said the combined firm would have too much market power (CoinDesk).",
+      "title": "21Shares to close three more crypto funds",
+      "summary": "The company will shut its U.S. Ethereum, Solana and Dogecoin funds, which held about C$23 million combined in late December. Trading ends Jan. 28, and remaining investors will be paid in cash (Crypto Times).",
       "confidence": "confirmed",
-      "detail": "The regulator said the pair would have handled about 70% of the country's crypto trading. The companies said they deeply regret the decision. They can still work together as partners."
+      "detail": "Fund closures are common when a fund stays small. Investors get the value of their share of the fund, but the timing is not their choice, and a sale can have tax effects. The coins themselves are not affected."
     },
     {
-      "title": "Bitcoin funds head for a first yearly outflow",
-      "summary": "Investors pulled a net C$10.6 billion from U.S. spot Bitcoin ETFs this year through Tuesday. That would be the first yearly outflow since the funds launched in 2024 (TokenPost).",
+      "title": "New York sets rules for stablecoins",
+      "summary": "New York's financial regulator adopted rules Wednesday for companies that issue stablecoins, to match a new U.S. law. They take effect Jan. 18, and licensed firms have one year to comply (Crypto Times).",
       "confidence": "confirmed",
-      "detail": "A spot Bitcoin ETF is a fund that holds bitcoin and trades like a stock. Outflows mean more money left than came in. The funds did take in money on some recent days, then lost a small amount on Tuesday."
+      "detail": "A stablecoin is a crypto token meant to hold a steady value, usually one U.S. dollar. The rules apply in New York, but the largest U.S. dollar stablecoins are used around the world, including in Canada."
     },
     {
-      "title": "India investigates the CoinSwitch exchange",
-      "summary": "A parliamentary report says investigators allege the exchange handled about C$7.2 billion in cross-border transactions over five years without following foreign exchange laws. CoinSwitch says it has complied with the law (CoinDesk).",
-      "confidence": "developing",
-      "detail": "No ruling has been made, and the total covers five years of activity. The case turns on whether India's foreign exchange rules apply to crypto at all, which the two sides dispute."
-    },
-    {
-      "title": "Zcash climbs on upgrade plans and fund buying",
-      "summary": "Zcash was up about 16% over 24 hours at 7:40 AM ET Wednesday. It followed a proposed security upgrade and money flowing into U.S. Zcash funds (CoinGecko; Crypto Times).",
+      "title": "Zcash rises as money enters its U.S. fund",
+      "summary": "Zcash was up 10.2% over the 24 hours to 12:49 PM ET Wednesday. A U.S. Zcash fund took in about C$37 million over Monday and Tuesday, and developers showed a planned security upgrade (CoinGecko; IG).",
       "confidence": "confirmed",
-      "detail": "Zcash is a coin focused on private payments. The upgrade aims to protect it from powerful future computers, but it is only a proposal for now. The coin has also had large drops this year."
+      "detail": "Zcash is a coin focused on private payments. The upgrade is meant to protect it from powerful future computers, but it is not live yet. IG also said traders closing bets against the coin added to the rise, and that kind of buying can fade quickly."
     }
   ],
   "categories": [
     {
       "name": "Majors (BTC/ETH)",
-      "note": "Bitcoin was up about 0.6% and Ethereum about 1.8% over the 24 hours to 7:40 AM ET Wednesday (CoinGecko).",
-      "detail": "These two coins make up about two-thirds of the whole crypto market. Because they are so large, they usually move less in a day than smaller coins do."
+      "note": "Bitcoin was up 1.0% and Ethereum 1.7% over the 24 hours to 12:49 PM ET Wednesday (CoinGecko).",
+      "detail": "These two coins make up about two-thirds of the whole crypto market. Their daily moves are usually smaller than those of little-known coins, but still larger than a typical day in the stock market."
     },
     {
       "name": "Large-cap altcoins",
-      "note": "Mostly small moves over the 24 hours to 7:40 AM ET Wednesday: Solana was up 1.3% and BNB up 0.3%, while XRP was flat (CoinGecko).",
-      "detail": "Altcoins are any cryptocurrencies other than Bitcoin. The large ones often follow Bitcoin, but each also reacts to news about its own project."
+      "note": "These lagged Bitcoin over the 24 hours to 12:49 PM ET Wednesday: XRP was down 0.6%, Solana was down 0.2% and BNB was down 0.1% (CoinGecko).",
+      "detail": "Altcoins are any cryptocurrencies other than Bitcoin. The large ones often follow Bitcoin, but not every day. Each also depends on interest in its own network."
     },
     {
       "name": "Trending on CoinGecko",
-      "note": "Bittensor, Magma Finance, Zcash and Venice Token were among the most-searched coins Wednesday morning (CoinGecko).",
-      "detail": "This list shows what people are looking up, and bad news can put a coin on it as easily as good news. It says nothing about whether a coin is safe."
+      "note": "Magma Finance, Bittensor, Starknet and Venice Token were among the most-searched coins around 12:35 PM ET Wednesday (CoinGecko).",
+      "detail": "This list shows what people are looking up, not what is safe or worth owning. Bittensor is on it because of an attack, which shows that bad news draws searches too."
     },
     {
       "name": "Crypto stocks",
-      "note": "At Tuesday's close, Galaxy Digital was down 6.3%, Robinhood 2.4% and Coinbase 1.7%. A U.S. judge that day paused stock-linked contracts at Coinbase and two other firms (Yahoo Finance; CryptoTicker).",
-      "detail": "These are shares in companies tied to crypto, not coins. They trade only when the stock market is open. The sources checked did not say the ruling caused the declines."
+      "note": "Down with the wider stock market at about 12:40 PM ET Wednesday: Galaxy Digital fell 4.9%, Coinbase 2.9% and Robinhood 2.1%, even as Bitcoin rose (Yahoo Finance).",
+      "detail": "These are shares in companies tied to crypto, not coins. They answer to both crypto prices and the stock market, so they can fall on a day when Bitcoin is up."
     }
   ],
   "watch_list": [
     {
       "topic": "Fed meeting notes at 2 PM ET today",
-      "why": "The U.S. Federal Reserve publishes the minutes of its December meeting, where it raised its rate range to 4%–4.25% (CoinDesk; Federal Reserve).",
+      "why": "The U.S. Federal Reserve publishes the minutes of its December meeting, where it raised its rate range to 4% to 4.25% (Federal Reserve; CryptoSlate).",
       "confidence": "confirmed",
-      "detail": "Higher interest rates make savings and bonds pay more, which can draw money away from riskier assets such as crypto. The notes may show how officials see rates in 2027."
+      "detail": "Higher interest rates make savings and bonds pay more, which can draw money away from riskier assets such as crypto. After earlier releases this year, Bitcoin's moves over the next two hours were mostly small."
     },
     {
       "topic": "When Bittensor restarts",
-      "why": "No restart had been announced in the reports checked, and the project had not explained the halt. Coins worth about C$16 million were stuck in one receiving wallet (Cointelegraph).",
+      "why": "A planned restart was postponed Wednesday without a stated reason, and no restart had been confirmed in the reports checked (TokenPost; TechFlow).",
       "confidence": "developing",
-      "detail": "While a network is stopped, people cannot move their coins on it. In Canada, CDIC deposit insurance does not cover crypto, so losses like this are not protected the way eligible bank deposits are."
+      "detail": "While a network is stopped, people cannot move their coins on it. Prices can change sharply once trading and transfers return to normal, in either direction."
     },
     {
-      "topic": "Ethereum's safety update on Jan. 7",
-      "why": "Ethereum will pause one automatic penalty for the computers that help run its network. Operators need to update their software before then (CryptoTicker).",
+      "topic": "Interest rate decisions on Jan. 27",
+      "why": "The Bank of Canada and the U.S. Federal Reserve both announce rate decisions that day. The Bank of Canada's policy rate, its target for the overnight rate, is 2.75% (Bank of Canada; BigGo Finance).",
       "confidence": "confirmed",
-      "detail": "People who simply hold Ethereum do not need to do anything. Those who earn rewards through an exchange or service can check that the provider has updated."
+      "detail": "Interest rates affect how willing people are to take risks with their money. They also reach households directly, through variable mortgages, lines of credit and savings accounts."
     }
   ],
   "movers": [
     {
       "name": "Magma Finance (MAGMA)",
-      "pct": 122.33,
-      "note": "Up about 122% over the 24 hours to 7:40 AM ET Wednesday, after South Korea's Upbit exchange listed it Tuesday. It has swung sharply, and some observers warned of a steep drop (CoinGecko; Crypto Times)."
+      "pct": 116.63,
+      "note": "More than doubled over the 24 hours to 12:49 PM ET Wednesday, a day after South Korea's Upbit exchange listed it. One report said the rally was driven more by speculation than by use of the project (CoinGecko; Kriptofoni)."
     },
     {
       "name": "Starknet (STRK)",
-      "pct": 23.76,
-      "note": "Up about 24% over the 24 hours to 7:40 AM ET Wednesday, after it announced plans to rely on its own new blockchain instead of Ethereum (CoinGecko; Crypto Times)."
+      "pct": 17.32,
+      "note": "Up about 17% over the 24 hours to 12:49 PM ET Wednesday. It announced plans Tuesday to rely on its own new blockchain instead of Ethereum (CoinGecko; Crypto Times)."
     },
     {
       "name": "Zcash (ZEC)",
-      "pct": 16.05,
-      "note": "Up about 16% over the 24 hours to 7:40 AM ET Wednesday, following a proposed security upgrade and money flowing into U.S. Zcash funds (CoinGecko; Crypto Times)."
+      "pct": 10.16,
+      "note": "Up 10.2% over the 24 hours to 12:49 PM ET Wednesday, alongside money flowing into a U.S. Zcash fund and a planned security upgrade (CoinGecko; IG)."
     },
     {
-      "name": "NEAR Protocol (NEAR)",
-      "pct": 9.47,
-      "note": "Up about 9% over the 24 hours to 7:40 AM ET Wednesday. The sources checked did not confirm a single cause (CoinGecko)."
+      "name": "MemeCore (M)",
+      "pct": 8.19,
+      "note": "Up 8.2% over the 24 hours to 12:49 PM ET Wednesday. The sources checked did not confirm a cause (CoinGecko)."
     },
     {
       "name": "Bittensor (TAO)",
-      "pct": -10.85,
-      "note": "Down about 11% over the 24 hours to 7:40 AM ET Wednesday, after its network stopped amid a suspected theft (CoinGecko; Cointelegraph)."
+      "pct": -10.8,
+      "note": "Down 10.8% over the 24 hours to 12:49 PM ET Wednesday, after an attack led the project to stop its network (CoinGecko; TokenPost)."
     },
     {
-      "name": "Lighter (LIT)",
-      "pct": -10.43,
-      "note": "Down about 10% over the 24 hours to 7:40 AM ET Wednesday. The sources checked did not confirm a single cause (CoinGecko)."
+      "name": "Pieverse (PIEVERSE)",
+      "pct": -8.49,
+      "note": "Down 8.5% over the 24 hours to 12:49 PM ET Wednesday. The sources checked did not confirm a cause (CoinGecko)."
     }
   ],
   "sources": [
@@ -167,16 +167,16 @@
       "url": "https://www.coingecko.com/en/coins/zcash"
     },
     {
-      "title": "CoinGecko — NEAR Protocol",
-      "url": "https://www.coingecko.com/en/coins/near"
+      "title": "CoinGecko — MemeCore",
+      "url": "https://www.coingecko.com/en/coins/memecore"
     },
     {
       "title": "CoinGecko — Bittensor",
       "url": "https://www.coingecko.com/en/coins/bittensor"
     },
     {
-      "title": "CoinGecko — Lighter",
-      "url": "https://www.coingecko.com/en/coins/lighter"
+      "title": "CoinGecko — Pieverse",
+      "url": "https://www.coingecko.com/en/coins/pieverse"
     },
     {
       "title": "CoinGecko — Global crypto market charts",
@@ -187,44 +187,60 @@
       "url": "https://www.coingecko.com/en/highlights/trending-crypto"
     },
     {
-      "title": "CoinDesk — Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7% (Dec 30, 2026)",
-      "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"
+      "title": "CryptoSlate — Bitcoin's 30-minute rally and past Fed minutes (Dec 30, 2026)",
+      "url": "https://cryptoslate.com/bitcoins-30-minute-rally-beat-every-two-hour-net-move-after-fed-minutes-this-year/"
     },
     {
-      "title": "Cointelegraph — Bittensor stops producing blocks amid suspected crypto exploit (Dec 30, 2026)",
-      "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit"
+      "title": "CoinDesk — Coinbase says Solana deposit bug behind hack of corporate funds (Dec 30, 2026)",
+      "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
     },
     {
-      "title": "Bitcoin Foundation — TAO falls 8% as Bittensor mainnet stalls (Dec 30, 2026)",
-      "url": "https://bitcoinfoundation.org/news/altcoins/bittensor-tao-falls-8-as-mainnet-stalls-amid-suspected-security-incident/"
+      "title": "TokenPost — Bittensor delays planned return to operation after attack (Dec 30, 2026)",
+      "url": "https://www.tokenpost.com/news/technology/84131"
     },
     {
-      "title": "CoinDesk — South Korea blocks Naver's takeover of crypto exchange Upbit's parent (Dec 30, 2026)",
-      "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent"
+      "title": "Crypto Times — Bittensor co-founder on the TAO exploit (Dec 30, 2026)",
+      "url": "https://www.cryptotimes.io/2026/12/30/bittensor-co-founder-warns-of-continued-ai-attacks-after-12m-tao-exploit/"
     },
     {
-      "title": "TokenPost — US spot Bitcoin ETFs head for first annual outflow (Dec 30, 2026)",
-      "url": "https://www.tokenpost.com/news/investing/84060"
+      "title": "TechFlow — Bittensor postpones block production again (Dec 30, 2026)",
+      "url": "https://www.techflowpost.com/en-US/newsletter/151761/bittensor-delays-block-production-resumption-again-to-december-31-1-30"
     },
     {
-      "title": "CoinDesk — India names CoinSwitch in crypto foreign exchange investigation (Dec 30, 2026)",
-      "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation"
+      "title": "FinanceFeeds — Bittensor halts blockchain as Coinbase suspends TAO trading (Dec 30, 2026)",
+      "url": "https://financefeeds.com/bittensor-halts-blockchain-amid-suspected-39-million-exploit-as-coinbase-suspends-tao-trading-and-staking/"
     },
     {
-      "title": "Crypto Times — Zcash jumps 16% on quantum upgrade, ETF inflows (Dec 30, 2026)",
-      "url": "https://www.cryptotimes.io/2026/12/30/zcash-zec-jumps-16-near-950-on-quantum-upgrade-etf-inflows/"
+      "title": "Crypto Times — 21Shares to close Ethereum, Solana and Dogecoin ETFs in 2027 (Dec 30, 2026)",
+      "url": "https://www.cryptotimes.io/2026/12/30/21shares-to-close-ethereum-solana-and-dogecoin-etfs-in-2027/"
     },
     {
-      "title": "Crypto Times — Starknet plans to move settlement off Ethereum (Dec 29, 2026)",
-      "url": "https://www.cryptotimes.io/2026/12/29/starknet-plans-to-move-settlement-off-ethereum-to-post-quantum-l1/"
+      "title": "Crypto Times — New York DFS adopts stablecoin rules (Dec 30, 2026)",
+      "url": "https://www.cryptotimes.io/2026/12/30/new-york-dfs-adopts-stablecoin-rules-to-align-with-federal-genius-act/"
     },
     {
-      "title": "Crypto Times — MAGMA surges following Upbit listing (Dec 29, 2026)",
-      "url": "https://www.cryptotimes.io/2026/12/29/magma-coin-surges-over-250-in-24-hours-following-upbit-listing/"
+      "title": "IG — Zcash price above $900 as ETF inflows grow (Dec 30, 2026)",
+      "url": "https://www.ig.com/uk/news/zcash-price-above-900-etf-inflows-261230"
     },
     {
-      "title": "CryptoTicker — Crypto market December 30: stock perps halted, slashing (Dec 30, 2026)",
-      "url": "https://cryptoticker.io/en/crypto-market-december-30-2026/"
+      "title": "Crypto Times — STRK rises as Starknet plans its own base chain (Dec 30, 2026)",
+      "url": "https://www.cryptotimes.io/2026/12/30/strk-price-rises-over-20-in-24hrs-as-starknet-migrates-to-its-own-l1/"
+    },
+    {
+      "title": "Kriptofoni — Why is Magma Finance up? (Dec 30, 2026)",
+      "url": "https://www.kriptofoni.com/en/why-is-magma-finance-magma-up/"
+    },
+    {
+      "title": "BigGo Finance — Bitcoin pushes past $49,000 as investors await Fed minutes (Dec 30, 2026)",
+      "url": "https://finance.biggo.com/news/62152903-d78c-4364-9c8a-5f6931629ec5"
+    },
+    {
+      "title": "Federal Reserve — FOMC statement, Dec 9, 2026",
+      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "title": "Bank of Canada — Policy rate raised to 2¾%, Dec 9, 2026",
+      "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
     },
     {
       "title": "Yahoo Finance — Coinbase (COIN)",
@@ -241,10 +257,6 @@
     {
       "title": "Yahoo Finance — U.S. dollar / Canadian dollar",
       "url": "https://finance.yahoo.com/quote/CAD%3DX"
-    },
-    {
-      "title": "Federal Reserve — FOMC statement, Dec 9, 2026",
-      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     }
   ]
 }
