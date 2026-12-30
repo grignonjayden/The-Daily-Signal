@@ -34,7 +34,7 @@ const FEEDS = [
   { source: 'Global News', home: 'ca', urls: ['https://globalnews.ca/canada/feed/', 'https://globalnews.ca/politics/feed/', 'https://globalnews.ca/money/feed/'] },
   { source: 'Globe and Mail', home: 'ca', urls: ['https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/', 'https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/politics/'] },
   { source: 'National Post', home: 'ca', url: 'https://nationalpost.com/category/news/canada/feed', alt: 'https://nationalpost.com/feed' },
-  { source: 'Toronto Star', home: 'ca', urls: ['https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc', 'https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc'] },
+  { source: 'Toronto Star', home: 'ca', url: 'https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc' }, // one address only: it answers 429 when asked too often,
   { source: 'CP24', home: 'ca', url: 'https://www.cp24.com/arc/outboundfeeds/rss/?outputType=xml' },
   { source: 'CityNews', home: 'ca', url: 'https://toronto.citynews.ca/feed/' },
   { source: 'BNN Bloomberg', home: 'ca', url: 'https://www.bnnbloomberg.ca/arc/outboundfeeds/rss/?outputType=xml' },
