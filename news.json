@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 11:28 PM ET",
+  "generated_at": "Dec 29, 2026, 11:32 PM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798604922923,
+  "updated_ts": 1798605125286,
   "articles": [
     {
       "title": "Trump’s Cuba strikes echo Bay of Pigs as U.S. faces UN criticism",
@@ -10,7 +10,7 @@
       "snippet": "Officials from both United States and Cuba took shots at one another at an emergency meeting at the UN Security Council Tuesday after the U.S. attacked a naval shipyard in Havana.",
       "image": "https://www.cp24.com/resizer/v2/PTQ5T2SOENH27MB3R4NIO2RTUE.jpg?auth=f8ebb5b15e55099eb30d9c000e5b704fe579d1915b9f1c338ef529b3d2e97d3b&smart=true&width=3000&height=1688",
       "time": "Dec 29, 9:17 PM",
-      "coverage": 9,
+      "coverage": 8,
       "region": "us",
       "ts": 1798597074000
     },
@@ -162,18 +162,6 @@
   ],
   "articles_ca": [
     {
-      "title": "‘Avoid all travel' to Cuba, Canada urges after U.S. strikes",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12208917/us-strikes-cuba-airspace-flights/",
-      "snippet": "There are currently 1,526 Canadians that are registered in Cuba, Aditee Kissoon, a spokesperson with Global Affairs Canada, told Global News on Tuesday.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/air-canada-flights.jpg?quality=65&#038;strip=all",
-      "time": "Dec 29, 10:50 AM",
-      "coverage": 8,
-      "region": "ca",
-      "canus": true,
-      "ts": 1798559406000
-    },
-    {
       "title": "Canadian nuclear engineering student strangled to death in Mexico, 3 other Canadians detained",
       "source": "National Post",
       "url": "https://nationalpost.com/news/crime-justice/canadian-nuclear-engineering-student-strangled-to-death-in-mexico-3-other-canadians-detained/",
@@ -194,6 +182,18 @@
       "coverage": 7,
       "region": "ca",
       "ts": 1798570856000
+    },
+    {
+      "title": "‘Avoid all travel' to Cuba, Canada urges after U.S. strikes",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12208917/us-strikes-cuba-airspace-flights/",
+      "snippet": "There are currently 1,526 Canadians that are registered in Cuba, Aditee Kissoon, a spokesperson with Global Affairs Canada, told Global News on Tuesday.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/air-canada-flights.jpg?quality=65&#038;strip=all",
+      "time": "Dec 29, 10:50 AM",
+      "coverage": 7,
+      "region": "ca",
+      "canus": true,
+      "ts": 1798559406000
     },
     {
       "title": "Trump’s Cuba strikes raise questions about Canada-U.S. military partnership",
@@ -328,7 +328,7 @@
       "snippet": "Officials from both United States and Cuba took shots at one another at an emergency meeting at the UN Security Council Tuesday after the U.S. attacked a naval shipyard in Havana.",
       "image": "https://www.cp24.com/resizer/v2/PTQ5T2SOENH27MB3R4NIO2RTUE.jpg?auth=f8ebb5b15e55099eb30d9c000e5b704fe579d1915b9f1c338ef529b3d2e97d3b&smart=true&width=3000&height=1688",
       "time": "Dec 29, 9:17 PM",
-      "coverage": 9,
+      "coverage": 8,
       "region": "us",
       "ts": 1798597074000
     },
@@ -812,13 +812,13 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
