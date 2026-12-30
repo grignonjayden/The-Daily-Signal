@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 11:12 AM ET",
+  "generated_at": "Dec 30, 2026, 11:14 AM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798647148599,
+  "updated_ts": 1798647264190,
   "articles": [
     {
       "title": "Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar",
@@ -37,7 +37,7 @@
       "snippet": "CEO Curtis Frank will oversee Grogan's responsibilities on an interim basis",
       "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/maple-leaf-foods.jpg",
       "time": "Dec 30, 9:53 AM",
-      "coverage": 8,
+      "coverage": 7,
       "region": "ca",
       "topic": "Companies",
       "why": "Company news like this can move the stock and the Canadian funds that hold it.",
@@ -208,7 +208,7 @@
       "snippet": "CEO Curtis Frank will oversee Grogan's responsibilities on an interim basis",
       "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/maple-leaf-foods.jpg",
       "time": "Dec 30, 9:53 AM",
-      "coverage": 8,
+      "coverage": 7,
       "region": "ca",
       "topic": "Companies",
       "why": "Company news like this can move the stock and the Canadian funds that hold it.",
@@ -474,6 +474,18 @@
       "ts": 1798640214000
     },
     {
+      "title": "U.S. Crude Oil Stockpiles Post Large Weekly Increase",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78?mod=rss_markets_main",
+      "snippet": "Commercial crude oil inventories rose by 5 million barrels, the EIA said. Crude inventories were expected to have fallen by 900,000 barrels, according to a Wall Street Journal survey of analysts.",
+      "image": "https://images.wsj.net/im-93356711",
+      "time": "Dec 30, 11:11 AM",
+      "region": "us",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "ts": 1798647060000
+    },
+    {
       "title": "Restaurant bankruptcies hit record high in 2026",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
@@ -497,19 +509,6 @@
       "topic": "AI & chips",
       "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
       "ts": 1798640220000
-    },
-    {
-      "title": "U.S. Natural Gas Futures Steady With February As Front Month",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-with-february-as-front-month-b9890fc1?mod=rss_markets_main",
-      "snippet": "U.S. natural gas futures were steady with the February contract moving to the front of the curve amid weather forecasts calling for a milder-than-usual start to the new year.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 9:30 AM",
-      "region": "us",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798641000000
     },
     {
       "title": "Travel, tech stocks under pressure after U.S. strikes on Cuba",
@@ -558,7 +557,7 @@
       "snippet": "Asian stocks were mixed in holiday-thinned trade as investors await the Federal Reserve’s latest meeting minutes for hints about its next move.",
       "image": "https://images.wsj.net/im-37878839",
       "time": "Dec 30, 1:09 AM",
-      "coverage": 7,
+      "coverage": 6,
       "region": "world",
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
@@ -935,16 +934,17 @@
       "ts": 1798560784000
     },
     {
-      "title": "Oil Prices Fall as Ample Supply Outweighs Shipping Risks, Houthi Strikes",
+      "title": "U.S. Natural Gas Futures Steady With February As Front Month",
       "source": "WSJ Markets",
-      "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-despite-fresh-houthi-strikes-43bb5f7e?mod=pls_whats_news_us_business_f",
-      "snippet": "Oil futures fell as an industry report showing a large build in U.S. inventories helped traders shrug off fresh strikes by Yemen’s Houthis on Saudi Arabian energy infrastructure.",
-      "image": "https://images.wsj.net/im-65515140",
-      "time": "Dec 30, 8:47 AM",
-      "region": "world",
+      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-with-february-as-front-month-b9890fc1?mod=rss_markets_main",
+      "snippet": "U.S. natural gas futures were steady with the February contract moving to the front of the curve amid weather forecasts calling for a milder-than-usual start to the new year.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 9:30 AM",
+      "region": "us",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798638420000
+      "ts": 1798641000000
     },
     {
       "title": "All the Reasons the Dollar Kept Its Crown in 2026",
@@ -1101,9 +1101,9 @@
     "commodities": [
       "https://www.cp24.com/local/toronto/2026/12/30/disgusting-thieves-steal-80-year-old-toronto-mans-gold-crucifix-from-around-his-neck/",
       "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main",
+      "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78?mod=rss_markets_main",
       "https://www.ctvnews.ca/business/article/canadas-new-stratus-energy-secures-majority-stakes-in-two-venezuela-oil-contracts/",
       "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-with-february-as-front-month-b9890fc1?mod=rss_markets_main",
-      "https://www.wsj.com/business/energy-oil/oil-prices-fall-despite-fresh-houthi-strikes-43bb5f7e?mod=pls_whats_news_us_business_f",
       "https://www.theglobeandmail.com/investing/article-china-could-rescue-oil-again-in-2027-opec-may-not-want-it-to/",
       "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
       "https://www.bloomberg.com/news/articles/2026-12-30/codelco-s-latest-output-drop-puts-reduced-copper-target-in-doubt",
@@ -1211,6 +1211,18 @@
   ],
   "official": [],
   "ticker": [
+    {
+      "time": "9:30 AM",
+      "title": "WSJ Markets — U.S. Natural Gas Futures Steady With February As Front Month",
+      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-with-february-as-front-month-b9890fc1?mod=rss_markets_main",
+      "ts": 1798641000000,
+      "region": "us",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "snippet": "U.S. natural gas futures were steady with the February contract moving to the front of the curve amid weather forecasts calling for a milder-than-usual start to the new year.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
     {
       "time": "9:21 AM",
       "title": "Bloomberg — CSN Unlocks $1.2 Billion Ahead of Cement Sale to China’s Huaxin",
@@ -1333,17 +1345,6 @@
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
       "snippet": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.",
       "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30db-questions-2027-trade-cgfq/30db-questions-2027-trade-cgfq-mediumSquareAt3X.jpg"
-    },
-    {
-      "time": "7:13 AM",
-      "title": "CP24 — Pope calls for urgent U.S.-Cuba talks after Trump strikes Havana",
-      "url": "https://www.cp24.com/news/world/2026/12/30/pope-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty/",
-      "ts": 1798632798000,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "snippet": "Pope Leo XIV called Wednesday for urgent talks between the United States and Cuba following U.S. military strikes on the island, demanding that the good of the Cuban people be central to any negotiations and that…",
-      "image": "https://www.cp24.com/resizer/v2/PPJERPZJLZE6VJBJDZ4L4RY72U.png?auth=441613fc7408cc37687ee20531b5d6570e07d091c64315a2bdee5944d980bc24&smart=true&width=1920&height=1080"
     }
   ]
 }
