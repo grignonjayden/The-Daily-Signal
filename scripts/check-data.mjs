@@ -20,6 +20,7 @@ const RULES = {
   'intraday.json': d => (Object.keys(d.s || {}).length >= 20 ? '' : 'fewer than 20 series'),
   'canada.json': d => (list(d.sections) ? '' : 'no sections'),
   'government.json': d => (list(d.items) ? '' : 'no items'),
+  'signal.json': d => (!list(d.items, 4) ? 'fewer than 4 measures' : !list(d.calendar, 200) ? 'calendar shorter than 200 days' : d.items.some(i => typeof i.move !== 'number' || !(i.limit > 0)) ? 'a measure has no move or limit' : ''),
   'markets.json': d => (list(d.themes) ? '' : 'no themes'),
   'crypto.json': d => (list(d.themes) ? '' : 'no themes'),
 };
