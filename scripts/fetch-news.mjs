@@ -23,7 +23,6 @@ const FEEDS = [
   { source: 'New York Times', home: 'us', urls: ['https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml', 'https://rss.nytimes.com/services/xml/rss/nyt/Business.xml'] },
   { source: 'Financial Times', home: 'world', url: 'https://www.ft.com/rss/home/international' },
   { source: 'The Guardian', home: 'world', url: 'https://www.theguardian.com/uk/business/rss' },
-  { source: 'Nikkei Asia', home: 'world', url: 'https://asia.nikkei.com/rss/feed/nar' },
   { source: 'DW', home: 'world', url: 'https://rss.dw.com/rdf/rss-en-bus' },
   { source: 'Globe and Mail', url: 'https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/' },
   { source: 'Financial Post', url: 'https://financialpost.com/category/news/feed', alt: 'https://financialpost.com/feed/atom' },
@@ -141,12 +140,14 @@ async function fetchFeed(url) {
     }
   }
 }
+const ARC_UTC = new Set(['CP24', 'CTV News', 'BNN Bloomberg']);
 async function readFeed(feed, url) {
   const items = parse(await fetchFeed(url), feed.source).map(i => ({ ...i, official: !!feed.official, home: feed.home, signal: !!feed.signal }));
   // Some Arc-built feeds (CP24, CTV, BNN) print UTC clock times with a "-0400" label, which puts stories hours in the future.
-  // Anything dated more than 10 minutes ahead is read as UTC instead.
+  // Those three are always read as UTC (Dec 30: before, only future-dated ones were fixed, so older stories looked 4 hours newer than they were).
+  // For any other feed, anything dated more than 10 minutes ahead is read as UTC instead.
   items.forEach(i => {
-    if (i.date - Date.now() <= 6e5) return;
+    if (i.date - Date.now() <= 6e5 && !(ARC_UTC.has(feed.source) && /-04:?00\s*$/.test(i._raw || ''))) return;
     const asUtc = new Date((i._raw || '').replace(/\s*[+-]\d{2}:?\d{2}\s*$/, ' +0000'));
     i.date = !isNaN(asUtc) && asUtc - Date.now() <= 6e5 ? asUtc : new Date();
   });
@@ -332,7 +333,6 @@ const SOURCE_PHOTO_PAGES = {
   'New York Times': ['Wall Street', 'New York Stock Exchange'],
   'Financial Times': ['City of London', 'London Stock Exchange'],
   'The Guardian': ['City of London', 'London Stock Exchange'],
-  'Nikkei Asia': ['Tokyo Stock Exchange', 'Marunouchi'],
   'DW': ['Frankfurt Stock Exchange', 'Frankfurt'],
   'European Central Bank': ['Seat of the European Central Bank', 'European Central Bank'],
   'Bank of England': ['Bank of England'],
