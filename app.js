@@ -596,14 +596,14 @@ function makeCollapsible(widget, body) {
   widget.querySelector('.widget-head').appendChild(btn);
 }
 
-function widgetShell(spanClass, iconKey, iconBg, iconColor, title, count) {
+function widgetShell(spanClass, iconKey, iconBg, iconColor, title) {
   const widget = el('div', { className: 'widget ' + spanClass });
   const head = el('div', { className: 'widget-head' });
   const titleWrap = el('div', { className: 'widget-title' });
   titleWrap.appendChild(widgetIcon(iconKey, iconBg, iconColor));
   titleWrap.appendChild(el('h2', { text: title }));
   head.appendChild(titleWrap);
-  if (count !== undefined) head.appendChild(el('span', { className: 'widget-count', text: String(count) }));
+  // (Item counts beside section titles removed, Dec 30)
   widget.appendChild(head);
   return widget;
 }
