@@ -1,20 +1,110 @@
-// Sorting rules for two News sections (Dec 28, 2026, Jayden): "Financial news" (strictly money stories)
-// and "Controversial in Canada" (Canadian stories people are arguing about). Used by fetch-news.mjs.
+// Sorting rules for the News tab: which stories can affect a portfolio or a money decision (Dec 30, 2026),
+// and which Canadian money stories people are arguing about ("Controversial in Canada", Dec 28). Used by fetch-news.mjs.
 
-// ---------- Financial news ----------
-const FINANCE_OUTLETS = new Set(['WSJ Markets', 'CNBC', 'MarketWatch', 'Bloomberg', 'Yahoo Finance', 'Investing.com', 'Fox Business', 'Financial Post', 'BNN Bloomberg', 'CBC Business']);
-// Clear money words: enough on their own, whoever published the story.
-const FIN_STRONG = /\b(stock ?markets?|stocks?|equities|tsx|s&p 500|nasdaq|dow jones|the dow|wall street|bay street|bond (yields?|markets?|prices?|sales?)|treasury yields?|interest rates?|rate (cuts?|hikes?|hold|decision)|mortgage rates?|mortgages?|bank of canada|federal reserve|the fed|inflation|cpi|gdp|recession|earnings|quarterly (results|profits?|loss)|dividends?|ipo|takeover|buyout|mergers?|acquisitions?|investors?|hedge funds?|etfs?|loonie|canadian dollar|u\.s\. dollar|oil prices?|crude|opec|gold prices?|bitcoin|crypto\w*|trade deficit|trade surplus|jobs report|unemployment|payrolls|layoffs?|home (sales|prices)|housing market|retail sales|consumer spending|bankruptcy|insolvency|creditor protection|tfsa|rrsp|fhsa|pension funds?|credit card (debt|rates?)|economy|economists?|gas prices|natural gas|energy patch|private equity|venture capital|market cap|short[- ]sellers?)(?!\w)/i;
-// Words that are about money in a business outlet but not always elsewhere ("shares a story", "gold medal", "signs a deal").
-const FIN_WEAK = /\b(shares?|markets?|economic|profits?|revenue|sales|(?<!big )deal|tariffs?|fed|bonds?|yields?|treasur(y|ies)|oil|gold|silver|copper|lumber|dollar|currency|banks?|lenders?|loans?|debt|deficit|budget|tax(es)?|exports?|imports?|prices?|costs?|fund|funds|funding|invest\w*|valuation|billion|million|trillion|chipmakers?|automakers?|retailers?|insurers?|ceo|cfo|companies|startup|rally|slump|forecast|guidance|commodit(y|ies)|futures|settlement)\b/i;
-const NOT_FIN = /\b(world juniors|olympic|playoffs?|goalie|hockey|nba|nfl|nhl|mlb|movie|film|album|concert|recipe|horoscope|obituary|dead at|killed|stabb\w*|shooting|homicide|murder|crash(es)? on highway|collision|smash-and-grab|arrested|snow|storm|weather|lottery)\b/i;
-// Stock-pick columns and data-feed stubs: TDS never tells anyone what to buy.
-const PICKS = /\b(investment case|stocks? to (buy|own|watch|sell)|should you buy|best stocks?|top (stock )?picks?|buy the dip|strategy does better|price target|market talk|time to buy|worth buying|analysts? (love|like))\b/i;
-export function isFinancial(i) {
-  const t = i.title || '';
-  if (NOT_FIN.test(t) || PICKS.test(t)) return false;
-  return FIN_STRONG.test(t) || (FINANCE_OUTLETS.has(i.source) && FIN_WEAK.test(t));
+// ---------- What counts as news on TDS (Dec 30, 2026, Jayden: "I don't want random news stories") ----------
+// A story is kept only if its headline is about something that can move a portfolio or a money decision.
+// marketTopic() returns { key, label, weight, why } or null. `why` is written for Canadians and depends on where the story is from.
+// Everything else (crime, sports, weather, celebrities, reader-advice columns, stock picks) is dropped from every News list.
+const JUNK = /\b(world juniors|olympic\w*|playoffs?|goalie|hockey|maple leafs|raptors|blue jays|nba|nfl|nhl|mlb|movies?|film|album|concert|singer|actor|actress|celebrit\w*|bungalow|mansion|holiday decor|recipes?|horoscope|obituary|dead at|dies at|stabb\w*|shooting|homicide|murder\w*|strangled|sexual assault|collision|smash-and-grab|arrest(ed|s)?|suspects?|snow\w*|blizzard|windstorm|lottery|lotto|jackpot|pok[ée]mon|santa's|santa claus is|spacewalk\w*|astronauts?|museum|podcast|odd lots|masters in business|perspective:|wedding|royal family|gift cards?|class[- ]action|tribute|restaurant in|penalty imposed|city of|stole|warship|soccer|epstein)\b/i;
+const COLUMN = /\b(investment case|stocks? to (buy|own|watch|sell)|should (you|i)\b|best stocks?|top (stock )?picks?|favorite stocks?|buy the dip|bull case|bear case|price target|market talk|time to buy|worth buying|analysts? (love|like|say)|this analyst|jefferies comments|upside across|comparison|daily chart|charts? of the (day|year)|why is .* stock|stocks making the biggest moves|close of trade|market call this week|news of the day|morning update|front page|best mortgage rates|best (gic|savings)|wild predictions|year in review|how data and graphics|ready to retire|closing bell|what time|what's open|open on christmas|jim cramer|jon erlichman|\d+ stocks|^is it\b|gifting|charitable|here's what to do|may cover|family member|strategy does better|dogs of the dow|hotel bill|stock movers|futures today:|dollar index|little changed\b(?!.*:)|here's (what|why) i\b)/i;
+const FIRST_PERSON = /(^|[^A-Za-z])(I|I'm|I've|I'll|I'd|My|my|we're|We're|we'll|We'll|We spent|we spent|our|Our)(?![A-Za-z.])/;
+const BIG_US = /\b(nvidia|apple|microsoft|amazon|alphabet|google|meta|tesla|broadcom|oracle|berkshire|jpmorgan|goldman|bank of america|citigroup|wells fargo|morgan stanley|walmart|costco|exxon\w*|chevron|eli lilly|unitedhealth|visa|mastercard|netflix|amd|intel|micron|openai|anthropic|spacex|boeing|big tech|megacap\w*|magnificent seven)\b/i;
+const BIG_CA = /\b(rbc|royal bank|td bank|scotiabank|bmo|cibc|national bank|desjardins|shopify|enbridge|suncor|cenovus|cnrl|canadian natural|imperial oil|tc energy|cn rail|cpkc|air canada|westjet|porter|bce|bell canada|rogers|telus|loblaw|metro inc|canadian tire|couche-tard|dollarama|brookfield|manulife|sun life|intact|nutrien|barrick|agnico|teck|cameco|sherritt|magna|bombardier|cae|hydro-qu[ée]bec|hydro one|canada post|via rail|maple leaf foods|constellation software|cohere|celestica|cpp investments|caisse|teachers' pension)\b/i;
+const MONEY = /\b(shares?|stocks?|market\w*|invest\w*|profits?|earnings|revenue|sales|deals?|bills?|borrow\w*|financ\w*|spending|spend|bet|billion|trillion|million|export\w*|curbs?|tariffs?|ipo|bonds?|debt|valuation|takeover|acqui\w*|merger|layoffs?|cuts?|jobs|prices?|slump\w*|rally|rallies|surge\w*|soar\w*|slide\w*|tumble\w*|fall|falls|rise|rises|strike vote|lockout|regulat\w*|cyber\w*|hack(ed|ers)?|data breach|outage|antitrust|forecast\w*|outlook|slowdown|risks?|demand|supply|plant|factory|trade|results|ceo|coo|president|costs?|fund\w*)\b|[$€£]\d/i;
+// Small overseas markets and local stories that don't reach Canadian wallets.
+const MINOR = /\b(singapore|malaysia\w*|colombia\w*|netherlands|dutch|dominican|ecuador|philippin\w*|thailand|vietnam|pakistan|nigeria|kenya|serbia|chile|peru|argentina|turkey|turkish|emkay|nifty|uk jobs|panda bond|property tycoon|youth sport)\b/i;
+const MAJOR = /\b(china|chinese|beijing|hong kong|japan\w*|nikkei|yen|asian?|europe\w*|euro|eurozone|eu|germany|german|france|french|u\.?k\.?|britain|british|ftse|london|india\w*|mexic\w*|opec\+?|saudi\w*|iran\w*|israel\w*|russia\w*|ukrain\w*|mideast|middle east|gulf|hormuz|red sea|taiwan\w*|south korea\w*|sk hynix|samsung|tsmc|australia\w*|brazil\w*|venezuela\w*|cuba\w*|world|global\w*|imf|oecd|g7|g20|nato|wto)(?![a-z])/i;
+
+const c = (key, label, weight, re, ca, us, world, need) => ({ key, label, weight, re, need, why: { ca, us: us || ca, world: world || us || ca } });
+const TOPICS = [
+  c('boc', 'Interest rates', 7, /\b(bank of canada('s)?|boc('s)?|macklem|overnight rate)\b/i,
+    'The Bank of Canada’s rate steers mortgages, lines of credit, GIC rates and bond prices.'),
+  c('fed', 'Interest rates', 7, { test: t => /\b(Fed|FOMC)\b/.test(t) || /\b(federal reserve|the fed|fomc|warsh|powell)\b/i.test(t) },
+    'Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.'),
+  c('cbank', 'Interest rates', 5, /\b(ecb|european central bank|bank of england|boe|bank of japan|boj|people's bank of china|pboc|banxico|central banks?|central bankers?)\b/i,
+    'Rate moves abroad can shift global bond yields, which feed into Canadian mortgage rates and bond funds.'),
+  c('markets', 'Markets', 4, /\b(stock ?markets?|stocks|equities|wall st(reet)?|bay street|tsx|s&p( 500)?|nasdaq|the dow|dow (jones|futures|falls?|rises?|and)|stock futures|bond (yields?|markets?|prices?|sales?|traders?)|treasury (yields?|bonds?)|treasuries|yields?|bonds|nikkei|ftse|hang seng|world shares|global markets|sell-?off|death cross(es)?|bull market|bear market|market crash|etfs?)\b/i,
+    'This is the direct read on Canadian stocks, index funds and most pensions.',
+    'U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.',
+    'Overseas markets often set the tone for the TSX open and move international funds.'),
+  c('crypto', 'Crypto', 2, /\b(bitcoin|crypto\w*|ethereum|ether|stablecoins?)\b/i,
+    'Crypto prices swing hard. This matters if you hold coins, crypto ETFs or crypto-linked stocks.'),
+  c('trade', 'Trade', 6, /\b(tariffs?|counter-?tariffs?|trade (war|deals?|talks?|truce|pact|deficit|surplus|agreement|minister|tensions?|negotiat\w*)|cusma|usmca|exports?|imports?|export (curbs?|controls?|bans?)|duties|sanctions?|rare earths?|supply chains?|soybeans|(output|production) (capacity|curbs?|cuts?)|chip (curbs?|bill|export\w*)|buy canadian)\b/i,
+    'Most Canadian exports go to the U.S., so trade rules affect jobs, prices and many TSX companies.',
+    'The U.S. buys most of Canada’s exports, so its trade rules can move TSX companies, jobs and the loonie.',
+    'Trade fights between big economies can raise prices here and move the global stocks in Canadian funds.'),
+  c('energy', 'Energy', 5, /\b(oil|crude|opec\+?|brent|wti|natural[- ]gas|lng|pipelines?|refiner(y|s|ies)|energy patch|oil ?patch|oil ?sands|gasoline|gas prices|diesel|electricity (prices|rates)|energy (prices|stocks|sector))\b/i,
+    'Energy is one of the biggest parts of the TSX, and it shows up in gas and heating bills.',
+    'Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.'),
+  c('inflation', 'Cost of living', 6, /\b(inflation|cpi|pce|consumer prices?|producer prices?|cost of living|affordability|(grocery|food|rent) (prices?|bills?|costs?)|price (hikes?|increases?))\b/i,
+    'Rising prices eat into savings and make it harder for the Bank of Canada to cut rates.',
+    'U.S. inflation steers the Fed, and that feeds into Canadian mortgage rates and stock prices.',
+    'Inflation abroad can raise import prices here and shift global interest rates.'),
+  c('housing', 'Housing', 5, /^(?!.*(diplomat|drone|missile)).*\b(mortgages?|housing|canada homes|home ?(sales|prices|buyers?|owners?|building|builders?)|real estate|condos?|rents?|renters?|landlords?)\b/i,
+    'Housing is most Canadians’ biggest cost, and mortgages are a large part of what the big banks earn.',
+    'U.S. housing is a clue to the wider economy and to demand for Canadian lumber.',
+    'Housing trouble in a big economy can spread to banks, metals prices and global growth.'),
+  c('metals', 'Metals & materials', 4, /\b(gold|silver|copper|alumin(i)?um|steel|lumber|softwood|potash|uranium|lithium|nickel|precious metals|critical minerals?|bullion|commodit(y|ies)|mining|miners?|mine|fertilizer|wheat|canola|crops?)\b(?! medal)/i,
+    'Miners and materials companies are a big part of the TSX, so these prices move Canadian index funds.'),
+  c('tax', 'Taxes & budgets', 5, /\b(tax(es)?|taxpayers?|budget|deficits?|cpp|old age security|oas|tfsas?|rrsps?|fhsas?|resps?|pensions?|pension funds?|debt ceiling|government shutdown|stimulus|subsid(y|ies)|bailouts?|national debt|spending cuts?)\b/i,
+    'Tax, benefit and spending decisions change take-home pay, retirement savings and which industries grow.',
+    'U.S. tax and spending plans move bond yields and the U.S. companies many Canadians hold in RRSPs and TFSAs.',
+    'Big spending changes abroad can move bond yields and growth, which reach Canadian funds.'),
+  c('jobs', 'Jobs', 5, /\b(jobs? (report|numbers|growth|cuts?|market)|jobs|unemployment|jobless|payrolls?|lay ?offs?|hiring|wages?|labou?r (market|shortage|force|dispute)|lockout|strike (vote|mandate|notice|deadline)|back-to-work|minimum wage)\b/i,
+    'Jobs and pay drive spending, loan defaults and the Bank of Canada’s next rate decision.',
+    'The U.S. job market steers the Fed and demand for what Canada sells there.'),
+  c('autos', 'Autos', 4, /\b(automakers?|auto (sector|industry|plants?|parts|sales)|car ?makers?|stellantis|general motors|ford motor|honda|toyota|nissan|evs?|electric vehicles?|magna)\b/i,
+    'Auto plants support thousands of Ontario jobs and are tied into U.S. supply chains.',
+    'Canadian auto plants and parts makers are built into U.S. supply chains.',
+    'Global carmakers run plants in Ontario, so their plans can affect jobs here.'),
+  c('currency', 'Currencies', 4, /\b(loonie|canadian dollar|u\.?s\.? dollar|(?<!-)dollar(?! (tree|general|store))|greenback|yen|yuan|euro|currenc(y|ies)|foreign exchange)\b/i,
+    'The loonie sets what imports and travel cost, and what your U.S. investments are worth in Canadian dollars.',
+    'A stronger U.S. dollar raises import prices here but lifts the Canadian-dollar value of U.S. holdings.',
+    'Big currency moves can shake global stocks and bonds, and change what international funds are worth here.'),
+  c('ai', 'AI & chips', 4, { test: t => /\bAI\b/.test(t) || /\b(chips?|chipmakers?|chipmaking|semiconductors?|data[- ]cent(er|re)s?|nvidia|openai|anthropic|broadcom|tsmc|sk hynix|samsung|cohere)\b/i.test(t) },
+    'AI spending is reshaping Canadian tech, power demand and big pension fund investments.',
+    'A few AI-linked giants make up a big slice of the S&P 500, which many Canadian RRSPs and TFSAs hold.',
+    'Asian chipmakers supply the AI boom, so this can move the tech stocks inside global and U.S. funds.', MONEY),
+  c('economy', 'Economy', 5, /\b(econom(y|ies|ic|ists?)|recession|gdp|retail sales|consumer (spending|confidence|sentiment)|manufacturing|productivity|factory (output|activity)|business investment|bankruptc(y|ies)|insolvenc(y|ies))\b/i,
+    'How fast the economy grows shapes jobs, company profits and interest rates.',
+    'When the U.S. economy speeds up or slows down, Canadian exports and stocks usually feel it.',
+    'Growth in big economies drives demand for Canadian oil, metals and grain.'),
+  c('banks', 'Banks', 4, /\b(?<!food |blood |west |power |student )(banks?|lenders?|insurers?|insurance|credit cards?|loans?|private credit|private equity|hedge funds?|cash (shortage|demand|withdrawals?)|demand for cash|low on cash|securities (commission|regulator)|osc)\b/i,
+    'The big banks are the largest group on the TSX, and this can touch everyday accounts and borrowing.',
+    'Trouble or strength at U.S. lenders often carries over to Canadian bank stocks.',
+    'Stress in banking abroad can spread quickly to bank stocks and credit everywhere.', /./),
+  c('company', 'Companies', 3, /\b(takeover|acquir(e|es|ed|ing)|acquisition|merger|buyout|earnings|quarterly|profits?|revenue|dividends?|ipo|creditor protection|shares|investors?|private placement|business investment)\b(?! (image|video|photo|story|tips|details))/i,
+    'Company news like this can move the stock and the Canadian funds that hold it.',
+    'This company is widely held, so news here can move U.S. index funds many Canadians own.',
+    'Deals this size can move international funds and signal where companies see growth.'),
+  c('bigco', 'Companies', 3, { test: t => BIG_US.test(t) || BIG_CA.test(t) },
+    'Company news like this can move the stock and the Canadian funds that hold it.',
+    'This company is widely held, so news here can move U.S. index funds many Canadians own.', '', MONEY),
+  c('spending', 'Public spending', 3, /\$ ?[\d.,]+ ?-?(b|bn|billion)\b/i,
+    'Spending this large can create work for Canadian companies and adds to what governments borrow.',
+    'Spending this large can move U.S. companies and bond yields that Canadian funds are tied to.'),
+  // Conflicts count only when several outlets are covering them (checked in fetch-news.mjs) and never fill a list.
+  c('conflict', 'Conflict', 3, { test: t => /\b(strikes?|airstrikes?|war|attack(s|ed)?|missiles?|invasion|ceasefire|truce|blockade|escalat\w*|nuclear)\b/i.test(t) && /\b(cuba\w*|iran\w*|israel\w*|russia\w*|ukrain\w*|china|taiwan|venezuela|saudi|mideast|middle east|hormuz|red sea|nato|north korea)\b/i.test(t) },
+    'Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.'),
+];
+const CONFLICT_LOCAL = /\b(killed|kills|soldier|rejoice|front ?line|poll|protest\w*|cruise passengers|what to know|live updates here)\b/i;
+const plain = s => (s || '').replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"');
+export function marketTopic(i) {
+  const t = plain(i.title), region = i.region === 'ca' ? 'ca' : i.region === 'us' ? 'us' : 'world';
+  if (JUNK.test(t) || COLUMN.test(t) || FIRST_PERSON.test(t.replace(/"[^"]*"|(^|\s)'[^']*'/g, ' '))) return null;
+  const hit = TOPICS.find(x => x.re.test(t) && (!x.need || x.need.test(t)));
+  if (!hit) return null;
+  if (hit.key === 'conflict' && (CONFLICT_LOCAL.test(t) || (region === 'ca' && !/\b(airlines?|flights?|oil|gas|exports?|prices?|markets?|sanctions?|econom\w*)\b/i.test(t)))) return null;
+  // One company's news only counts outside Canada when the company is widely held.
+  if (hit.key === 'company' && region !== 'ca' && !BIG_US.test(t)) return null;
+  // World stories must be about a big economy, or about something priced worldwide.
+  if (region !== 'ca' && MINOR.test(t)) return null;
+  if (region === 'world' && !MAJOR.test(t) && !['energy', 'metals', 'ai'].includes(hit.key)) return null;
+  return { key: hit.key, label: hit.label, weight: hit.weight, why: hit.why[region] };
 }
+// Official releases: only the ones people act on (rates, prices, jobs, growth, trade, housing, markets rules).
+const OFFICIAL_KEY = /\b(policy (interest )?rate|interest rate|fomc|minutes|monetary policy|financial stability|stress test|summary of deliberations|business outlook|consumer expectations|consumer price|price index|labour force|employment|job vacanc\w*|payroll|gross domestic product|gdp|retail trade|wholesale trade|manufacturing|merchandise trade|international trade|securities transactions|balance (of payments|sheets?)|building (permits|construction)|housing|new home|mortgage|household|income|budget|fiscal|tax\w*|tariffs?|remission|trade|debt|bonds?|inflation|crypto\w*|stablecoins?|energy|crude|natural gas|farm|bank(s|ing)?)\b/i;
+export const officialMatters = i => i.source === 'Bank of Canada' ? !/\b(museum|award|scholarship|fellowship|appoint\w*|holiday schedule)\b/i.test(i.title) : OFFICIAL_KEY.test(i.title) && !/\b(community reinvestment|enforcement action|termination of|charges?|approval of (application|proposal)|appoint\w*)\b/i.test(i.title);
 
 // ---------- Controversial in Canada ----------
 // Each topic has one neutral question, so readers see what the disagreement is about without TDS picking a side.

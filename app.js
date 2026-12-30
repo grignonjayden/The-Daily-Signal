@@ -577,13 +577,11 @@ function addInfoButton(widget, title, text) {
 }
 
 // Collapsed by default: a Show/Hide button in the header opens the list.
-const NEWS_UI = { offAll: false, open: {}, region: 'all', tab: 'money' };
+const NEWS_UI = { offAll: false, open: {}, tab: 'ca' };
 // Canada vs U.S. label for a story (tags come from scripts/fetch-news.mjs). Dec 9, 2026.
 function regionLabel(a) {
   if (!a || !a.region) return '';
-  if (a.region === 'ca') return a.canus ? 'Canada–U.S.' : 'Canada';
-  const base = a.region === 'us' ? 'U.S.' : 'World';
-  return a.affects ? base + ' · affects Canada' : base;
+  return a.region === 'ca' ? (a.canus ? 'Canada–U.S.' : 'Canada') : a.region === 'us' ? 'U.S.' : 'World';
 }
 function makeCollapsible(widget, body) {
   body.hidden = true;
@@ -752,7 +750,7 @@ function renderBriefing(data, dateKey) {
   const hasAny = [data.market_pulse, data.themes, data.sectors, data.watch_list, data.sources].some(a => Array.isArray(a) && a.length);
   if (!hasAny) {
     const w = el('div', { className: 'widget w-span-12' });
-    w.appendChild(el('div', { className: 'error-box', text: 'Today’s update couldn’t load. Check your connection; this page tries again every 3 minutes.' }));
+    w.appendChild(el('div', { className: 'error-box', text: 'Today’s update couldn’t load. Check your connection; this page tries again every 2 minutes.' }));
     mainPanel.appendChild(w);
     return;
   }
@@ -851,7 +849,7 @@ function renderCrypto(data, dateKey) {
   const hasAny = [data.market_pulse, data.themes, data.categories, data.watch_list, data.movers, data.sources].some(a => Array.isArray(a) && a.length);
   if (!hasAny) {
     const w = el('div', { className: 'widget w-span-12' });
-    w.appendChild(el('div', { className: 'error-box', text: 'Today’s update couldn’t load. Check your connection; this page tries again every 3 minutes.' }));
+    w.appendChild(el('div', { className: 'error-box', text: 'Today’s update couldn’t load. Check your connection; this page tries again every 2 minutes.' }));
     mainPanel.appendChild(w);
     return;
   }
@@ -950,82 +948,25 @@ function newsThumb(a, official) {
 }
 
 // News tab age limits: headlines 4 days; slower sections stay longer.
-const NEWS_DAYS = { headlines: 1.6, ticker: 0.6, finance: 2.6, debates: 3.1, official: 5, sector: 4, policy: 8 }; // tightened Dec 28 (same limits as scripts/fetch-news.mjs)
+const NEWS_DAYS = { headlines: 3.1, ticker: 0.6, debates: 3.1, official: 5, sector: 4, policy: 8 }; // tightened Dec 28 (same limits as scripts/fetch-news.mjs)
 function freshOnly(list, when, days) { return (list || []).filter(a => { const t = when(a); return !t || Date.now() - t < (days || NEWS_DAYS.headlines) * 864e5; }); }
 function renderNews(data, dateKey) {
-  data = { ...data, articles: freshOnly(data.articles, a => a.ts), articles_ca: data.articles_ca && freshOnly(data.articles_ca, a => a.ts), articles_us: data.articles_us && freshOnly(data.articles_us, a => a.ts), official: freshOnly(data.official, a => a.ts, NEWS_DAYS.official), ticker: freshOnly(data.ticker, a => a.ts, NEWS_DAYS.ticker), finance: freshOnly(data.finance, a => a.ts, NEWS_DAYS.finance), debates: freshOnly(data.debates, a => a.ts, NEWS_DAYS.debates) };
+  data = { ...data, articles: freshOnly(data.articles, a => a.ts), articles_ca: freshOnly(data.articles_ca, a => a.ts), articles_us: freshOnly(data.articles_us, a => a.ts), articles_world: freshOnly(data.articles_world, a => a.ts), official: freshOnly(data.official, a => a.ts, NEWS_DAYS.official), ticker: freshOnly(data.ticker, a => a.ts, NEWS_DAYS.ticker), debates: freshOnly(data.debates, a => a.ts, NEWS_DAYS.debates) };
   if (data.date_key) dateKey = data.date_key;
   dateline.textContent = 'News dispatch for ' + fmtDateHuman(dateKey) + ' · updated ' + (data.generated_at || '');
   mainPanel.innerHTML = '';
 
   if (!Array.isArray(data.articles) || !data.articles.length) {
     const w = el('div', { className: 'widget w-span-12' });
-    w.appendChild(el('div', { className: 'error-box', text: 'Today’s update couldn’t load. Check your connection; this page tries again every 3 minutes.' }));
+    w.appendChild(el('div', { className: 'error-box', text: 'Today’s update couldn’t load. Check your connection; this page tries again every 2 minutes.' }));
     mainPanel.appendChild(w);
     return;
   }
 
-  // Dec 28 (Jayden): strictly financial news, then the Canadian stories people are arguing about
-  if (data.finance && data.finance.length) mainPanel.appendChild(newsSection('Financial news', 'coin', '', data.finance, 5, data));
-  if (data.debates && data.debates.length) mainPanel.appendChild(newsSection('Controversial in Canada', 'maple', 'Stories Canadians disagree about. TDS doesn’t take a side.', data.debates, 5, data));
-
-  const REG = NEWS_UI.region;
-  const headList = REG === 'ca' && Array.isArray(data.articles_ca) && data.articles_ca.length ? data.articles_ca : REG === 'us' && Array.isArray(data.articles_us) && data.articles_us.length ? data.articles_us : data.articles;
-  const widget = widgetShell('w-span-12', 'newspaper', 'var(--mint-soft)', 'var(--mint-deep)', 'Latest headlines', headList.length);
-  if (Array.isArray(data.articles_ca)) {
-    const sw = el('div', { className: 'pf-seg2 news-region-switch' });
-    [['all', 'All'], ['ca', 'Canada'], ['us', 'U.S. & world']].forEach(([k, t]) => {
-      const b = el('button', { className: k === REG ? 'active' : '', text: t }); b.type = 'button';
-      b.onclick = () => { const y = window.scrollY; NEWS_UI.region = k; renderNews(data, dateKey); window.scrollTo(0, y); };
-      sw.appendChild(b);
-    });
-    widget.appendChild(sw);
-  }
-  const list = el('div', { className: 'news-list' });
-  headList.forEach((a, i) => {
-    const hasVideo = !!(a.video && a.video.url);
-    const card = el('a', { className: 'news-card' + (hasVideo ? ' has-video' : ' has-thumb'), href: (hasVideo ? a.video.url : a.url) || '#' });
-    card.style.animationDelay = Math.min(i * 0.03, 0.15) + 's';
-
-    if (hasVideo) {
-      const thumbWrap = el('div', { className: 'news-thumb-wrap' });
-      if (a.video.thumb) {
-        thumbWrap.appendChild(el('img', { className: 'news-thumb-img' }));
-        thumbWrap.lastChild.src = a.video.thumb;
-        thumbWrap.lastChild.alt = '';
-      }
-      thumbWrap.appendChild(el('span', { className: 'video-badge', text: '▶ Video' }));
-      const playOverlay = el('div', { className: 'news-play-btn' });
-      const playCircle = el('div', { className: 'news-play-circle' });
-      playCircle.appendChild(svgIcon('M8 5v14l11-7z'));
-      playOverlay.appendChild(playCircle);
-      thumbWrap.appendChild(playOverlay);
-      card.appendChild(thumbWrap);
-    }
-
-    if (!hasVideo) card.appendChild(newsThumb(a, false));
-    const body = el('div', { className: 'news-card-body' });
-    const top = el('div', { className: 'news-card-top' });
-    top.appendChild(el('span', { className: 'news-source', text: a.source || 'Yahoo Finance' }));
-    if (a.region) top.appendChild(el('span', { className: 'news-region' + (a.region === 'ca' ? ' ca' : ''), text: regionLabel(a) }));
-    if (a.coverage > 1) top.appendChild(el('span', { className: 'news-coverage', text: a.coverage + ' outlets covering it' }));
-    if (storyAgo(a)) top.appendChild(el('span', { className: 'news-time', text: storyAgo(a) }));
-    body.appendChild(top);
-    body.appendChild(el('p', { className: 'news-title', text: a.title || '' }));
-    body.appendChild(el('p', { className: 'news-snippet', text: a.snippet || '' }));
-    if (a.affects && a.region !== 'ca') { const w = el('p', { className: 'news-why' }); w.appendChild(el('b', { text: 'Why it matters here: ' })); w.appendChild(document.createTextNode(a.affects)); body.appendChild(w); }
-    card.appendChild(body);
-
-    list.appendChild(card);
-  });
-  widget.appendChild(list);
-  if (headList.length > 5) {
-    const more = el('button', { className: 'info-btn gov-more' }); more.type = 'button';
-    const set = () => { [...list.children].forEach((c, i) => { c.hidden = i >= 5 && !NEWS_UI.headAll; }); more.textContent = NEWS_UI.headAll ? 'Show fewer' : 'Show ' + (headList.length - 5) + ' more'; };
-    more.onclick = () => { NEWS_UI.headAll = !NEWS_UI.headAll; set(); }; set(); widget.appendChild(more);
-  }
-  widget.appendChild(el('p', { className: 'live-updated', text: freshness(data.updated_ts, 'Updated ' + (data.generated_at || '')) + ' · Ranked by how many outlets are covering a story (including Google News Canada’s top stories) and how recent it is, with Canadian stories first, at most 2 stories per outlet and opinion columns left out. Canada / U.S. tags come from what each story is about' + (Array.isArray(data.outlets) && data.outlets.length ? ' · Outlets: ' + data.outlets.join(', ') : '') }));
-  mainPanel.appendChild(widget);
+  // Dec 30 (Jayden): no random news. Only stories that can move a portfolio or a money decision, in three lists,
+  // each with a line on why it matters to Canadians (rules in scripts/news-topics.mjs).
+  NEWS_REGIONS.forEach(([key, , , title, sub]) => mainPanel.appendChild(newsSection(title, 'coin', sub, data[key], 6, data)));
+  if (data.debates && data.debates.length) mainPanel.appendChild(newsSection('Controversial in Canada', 'maple', 'Money and policy stories Canadians disagree about. TDS doesn’t take a side.', data.debates, 5, data));
 
   // Industry Moves from Ottawa + Canada's Economic Policy (formerly the Government Decisions tab)
   buildGovWidgets(TODAYS_GOV_LIVE()).forEach(w => mainPanel.appendChild(w));
@@ -1065,7 +1006,7 @@ function renderNews(data, dateKey) {
   if (Array.isArray(data.ticker) && data.ticker.length) {
     const tickerWidget = widgetShell('w-span-12', 'pulse', 'var(--pink-soft)', 'var(--pink-deep)', 'Throughout the Day', data.ticker.length);
     const tickerList = el('div', { className: 'ticker-list' });
-    const tickRows = REG === 'all' ? data.ticker : data.ticker.filter(t => !t.region || (REG === 'ca' ? t.region === 'ca' : t.region !== 'ca'));
+    const tickRows = data.ticker;
     tickRows.forEach((t, i) => {
       const row = el('a', { className: 'ticker-row', href: t.url || '#' });
       row.style.animationDelay = Math.min(i * 0.03, 0.15) + 's';
@@ -1095,23 +1036,31 @@ function renderNews(data, dateKey) {
   mainPanel.replaceChildren(board);
   if (storyList(data).length) mainPanel.prepend(storyEntryWidget()); // Story mode button at the top of News
 }
-// A short list of stories with "Show more" (Financial news, Controversial in Canada).
+// The three News lists: [news.json key, region, why label, section title, line under the tabs]
+const NEWS_REGIONS = [
+  ['articles_ca', 'ca', 'Why it matters: ', 'Canadian financial news', 'Canadian stories that can affect your investments, bills, taxes or borrowing.'],
+  ['articles_us', 'us', 'For Canadian portfolios: ', 'U.S. news for Canadian investors', 'U.S. stories, and how each one could affect Canadian portfolio holders.'],
+  ['articles_world', 'world', 'How it reaches Canada: ', 'World news that reaches Canada', 'Stories from other economies that can affect Canadians.'],
+];
+const whyLabel = a => (NEWS_REGIONS.find(r => r[1] === a.region) || NEWS_REGIONS[0])[2];
+// A short list of stories with "Show more" (Canada, U.S., World, Controversial in Canada).
 function newsSection(title, icon, sub, items, show, data) {
   const w = widgetShell('w-span-12', icon, 'var(--pink-soft)', 'var(--pink-deep)', title, items.length);
   if (sub) w.appendChild(el('p', { className: 'item-summary gov-sub', text: sub }));
   const list = el('div', { className: 'news-list' }), key = title + ':all', groups = [];
+  if (!items.length) list.appendChild(el('p', { className: 'item-summary', text: 'No stories here right now. New ones show up as soon as they’re reported.' }));
   items.forEach(a => {
     const g = el('div'), card = el('a', { className: 'news-card has-thumb', href: a.url || '#' });
     card.appendChild(newsThumb(a, false));
     const body = el('div', { className: 'news-card-body' }), top = el('div', { className: 'news-card-top' });
     top.appendChild(el('span', { className: 'news-source', text: a.source || '' }));
-    if (a.topic) top.appendChild(el('span', { className: 'debate-topic', text: a.topic }));
-    else if (a.region) top.appendChild(el('span', { className: 'news-region' + (a.region === 'ca' ? ' ca' : ''), text: regionLabel(a) }));
+    if (a.topic) top.appendChild(el('span', { className: a.question ? 'debate-topic' : 'news-coverage', text: a.topic }));
+    if (a.coverage > 1 && !a.question) top.appendChild(el('span', { className: 'news-coverage', text: a.coverage + ' outlets' }));
     top.appendChild(el('span', { className: 'news-time', text: storyAgo(a) }));
     body.appendChild(top);
     body.appendChild(el('p', { className: 'news-title', text: a.title || '' }));
     if (a.question) { const q = el('p', { className: 'news-why' }); q.appendChild(el('b', { text: 'The debate: ' })); q.appendChild(document.createTextNode(a.question)); body.appendChild(q); }
-    else if (a.snippet) body.appendChild(el('p', { className: 'news-snippet', text: a.snippet }));
+    else if (a.why) { const q = el('p', { className: 'news-why' }); q.appendChild(el('b', { text: whyLabel(a) })); q.appendChild(document.createTextNode(a.why)); body.appendChild(q); }
     card.appendChild(body); g.appendChild(card);
     if (a.also && a.also.length) {
       const p = el('p', { className: 'news-also', text: 'Also covered by ' });
@@ -1126,12 +1075,12 @@ function newsSection(title, icon, sub, items, show, data) {
     const set = () => { groups.forEach((g, i) => { g.hidden = i >= show && !NEWS_UI[key]; }); more.textContent = NEWS_UI[key] ? 'Show fewer' : 'Show ' + (items.length - show) + ' more'; };
     more.onclick = () => { NEWS_UI[key] = !NEWS_UI[key]; set(); }; set(); w.appendChild(more);
   }
-  w.appendChild(el('p', { className: 'live-updated', text: freshness(data.updated_ts, 'Updated ' + (data.generated_at || '')) + ' · checks for new stories every few minutes' }));
+  w.appendChild(el('p', { className: 'live-updated', text: freshness(data.updated_ts, 'Updated ' + (data.generated_at || '')) + ' · checks for new stories every few minutes' + (Array.isArray(data.outlets) && data.outlets.length ? ' · Sources: ' + data.outlets.join(', ') : '') }));
   return w;
 }
 // Dec 29: the News sections share one card with tabs, showing a few headlines at a time, instead of stacking down the page.
-const NEWS_TABS = [['money', 'Money', ['Financial news']], ['debates', 'Debates', ['Controversial in Canada']], ['headlines', 'Headlines', ['Latest headlines']],
-  ['ottawa', 'Ottawa', ['Industry Moves from Ottawa', 'Canada’s Economic Policy', 'Official releases']], ['timeline', 'Timeline', ['Throughout the Day']]];
+const NEWS_TABS = [['ca', 'Canada', ['Canadian financial news']], ['us', 'U.S.', ['U.S. news for Canadian investors']], ['world', 'World', ['World news that reaches Canada']],
+  ['ottawa', 'Ottawa', ['Industry Moves from Ottawa', 'Canada’s Economic Policy', 'Official releases']], ['debates', 'Debates', ['Controversial in Canada']], ['timeline', 'Timeline', ['Throughout the Day']]];
 function newsBoard(sections) {
   const titleOf = w => ((w.querySelector('.widget-head h2') || {}).textContent || '').trim();
   const tabs = NEWS_TABS.map(([key, label, names]) => ({ key, label, parts: sections.filter(w => names.includes(titleOf(w))) })).filter(t => t.parts.length);
@@ -1186,7 +1135,7 @@ function storyList(d) {
   d = d || (TAB_CONFIG.news && TAB_CONFIG.news.data) || {};
   const seen = new Set(), out = [];
   const push = (a, kind) => { const k = (a.url || a.title || '').split('?')[0]; if (!a.title || seen.has(k)) return; seen.add(k); out.push({ ...a, kind }); };
-  freshOnly(d.articles || [], a => a.ts).forEach(a => push(a, 'news'));
+  NEWS_REGIONS.forEach(([key]) => freshOnly(d[key], a => a.ts).forEach(a => push(a, 'news')));
   freshOnly(d.official || [], a => a.ts, NEWS_DAYS.official).forEach(a => push(a, 'official'));
   freshOnly(d.ticker || [], a => a.ts, NEWS_DAYS.ticker).forEach(t => { const m = /^(.+?) — (.+)$/.exec(t.title || ''); push({ ...t, source: m ? m[1] : (t.source || ''), title: m ? m[2] : t.title }, 'ticker'); });
   return out;
@@ -1208,25 +1157,20 @@ function storyExplain(a) {
   }
   let co = null;
   for (const [sym, al] of Object.entries(PF_ALIASES)) { try { if (new RegExp('\\b(' + al.trim() + ')\\b').test(title)) { co = { sym, name: al.split('|')[0].trim() }; break; } } catch (e) { /* skip */ } }
-  const why = th ? STORY_WHY[th.key]
+  const why = a.why ? a.why : th ? STORY_WHY[th.key]
     : co ? co.name + ' (' + co.sym + ') is one of the most widely held stocks, so news like this can move its shares and the funds that own them.'
     : a.kind === 'official' ? 'This comes straight from a government agency or regulator, the original source other news reports quote.'
-    : a.fin ? 'Stories like this shape how investors feel about the market. Tap “Read” for the details.' : '';
-  return { what, why, tag: th ? STORY_TAG[th.key] : co ? co.sym : a.kind === 'official' ? 'Official' : a.fin ? 'Markets' : a.region === 'ca' ? 'Canada' : a.region === 'us' ? 'U.S.' : 'World' };
+    : '';
+  return { what, why, tag: a.topic && a.kind !== 'official' ? a.topic : th ? STORY_TAG[th.key] : co ? co.sym : a.kind === 'official' ? 'Official' : a.region === 'ca' ? 'Canada' : a.region === 'us' ? 'U.S.' : 'World' };
 }
 function storyAgo(a) {
   if (a.ts) { const m = Math.round((Date.now() - a.ts) / 60e3); if (m >= 0 && m < 60) return m <= 1 ? 'just now' : m + ' min ago'; const h = Math.round(m / 60); if (h < 24) return h + 'h ago'; if (h < 24 * 7) return Math.round(h / 24) + 'd ago'; }
   return a.time || '';
 }
-// Every story belongs to exactly one category, so each circle plays only its own stories (Dec 29).
-// Company stories (tagged with a ticker) go under Markets.
-const storyCat = a => { const t = storyExplain(a).tag; return PF_ALIASES[t] ? 'Markets' : t; };
-// [category, stories] pairs: Canada first, then the biggest categories, official releases last.
-function storyCats(list) {
-  const m = new Map(); list.forEach(a => { const c = storyCat(a); if (!m.has(c)) m.set(c, []); m.get(c).push(a); });
-  const rank = c => c === 'Canada' ? 0 : c === 'Official' ? 2 : 1;
-  return [...m].sort((a, b) => rank(a[0]) - rank(b[0]) || b[1].length - a[1].length);
-}
+// Dec 30 (Jayden): one story circle each for Canada, the U.S. and the World, then Official releases.
+const STORY_CATS = ['Canada', 'U.S.', 'World', 'Official'];
+const storyCat = a => a.kind === 'official' ? 'Official' : a.region === 'ca' ? 'Canada' : a.region === 'us' ? 'U.S.' : 'World';
+function storyCats(list) { return STORY_CATS.map(c => [c, list.filter(a => storyCat(a) === c)]).filter(x => x[1].length); }
 function openStories(cat) { // no category = every story
   // Instagram Reels-style viewer: full-screen photo per story, vertical snap scrolling, caption bottom-left,
   // Like / Read / Share on the right. Tap = next story (left edge = back), double-tap = like, swipe/scroll = move.
@@ -3026,7 +2970,7 @@ function pfNameRe(h) {
 function pfStories() {
   const n = (TAB_CONFIG.news && TAB_CONFIG.news.data) || {}, g = (TAB_CONFIG.government && TAB_CONFIG.government.data) || {};
   const out = [];
-  (n.articles || []).forEach(a => out.push({ title: a.title, url: a.url, source: a.source, time: a.time, ts: a.ts || 0, image: a.image }));
+  [].concat(n.articles || [], n.articles_ca || [], n.articles_us || [], n.articles_world || []).forEach(a => out.push({ title: a.title, url: a.url, source: a.source, time: a.time, ts: a.ts || 0, image: a.image }));
   (n.ticker || []).forEach(a => { const m = (a.title || '').match(/^(.+?) — (.+)$/); out.push({ title: m ? m[2] : a.title, source: m ? m[1] : '', url: a.url, time: a.time, ts: a.ts || 0 }); });
   (n.official || []).forEach(a => out.push({ title: a.title, url: a.url, source: a.source, time: a.time, ts: a.ts || 0 }));
   (g.items || []).forEach(a => out.push({ title: a.title, url: a.url, source: a.source, time: a.time, ts: Date.parse(a.date || '') || 0 }));
@@ -3846,7 +3790,7 @@ function renderWhy() {
   rows(tabs, [
     ['Markets', 'How stocks did today, which sectors led, the biggest movers and the themes behind them.', '#1E9E5A'],
     ['Crypto', 'Bitcoin, Ethereum and the rest of the top 100, with live prices and the day’s biggest swings.', '#F2930F'],
-    ['News', 'The latest business headlines, Industry Moves from Ottawa (federal decisions that shake up one industry), Canada’s Economic Policy (interest rates, budgets and taxes) and official releases, each linked to the original story. Financial news holds only money stories, and Controversial in Canada covers what people are arguing about.', '#2F63D6'],
+    ['News', 'Only stories that can affect your investments or money decisions, from established newsrooms: Canadian financial news, U.S. news and what it could mean for Canadian portfolios, and world news that reaches Canada. Also Industry Moves from Ottawa (federal decisions that shake up one industry), Canada’s Economic Policy (interest rates, budgets and taxes) and official releases, each linked to the original story. Controversial in Canada covers the money and policy stories people are arguing about.', '#2F63D6'],
     ['Canada', 'Everyday Canadian numbers, like gas, interest rates and groceries, with their sources.', '#D52B1E'],
     ['Benefits', 'Answer a few questions to see which government benefits you may qualify for, plus the payment dates.', '#0F8B8D'],
     ['Portfolio', 'See what you own in plain numbers: what it’s worth, why it moved, how risky it is and which news could reach it. You can try it with a sample portfolio.', '#7B4FB8']
@@ -4157,7 +4101,7 @@ function setTheme(t, save) {
 setTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light', false);
 themeSwitch.addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark', true));
 
-// Live data: news.json refreshes every ~5 min (GitHub Action);
+// Live data: news.json refreshes every ~2 min (GitHub Action);
 // markets.json and crypto.json are rewritten by Claude each morning (scheduled task).
 const liveLoaded = { markets: false, crypto: false, news: false, canada: false, government: false };
 let tabSwitched = false;
@@ -4224,8 +4168,8 @@ async function loadCryptoDirect() {
 function loadAllLive() { return Promise.all(Object.keys(liveLoaded).map(loadLive).concat(loadPrices().then(loadCryptoDirect))); }
 let lastLoad = Date.now();
 const refreshAll = () => { lastLoad = Date.now(); return loadAllLive(); };
-setInterval(() => { if (!document.hidden) refreshAll(); }, 3 * 60 * 1000);
-document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - lastLoad > 3 * 60 * 1000) refreshAll(); });
+setInterval(() => { if (!document.hidden) refreshAll(); }, 2 * 60 * 1000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - lastLoad > 2 * 60 * 1000) refreshAll(); });
 // Re-draw the Key Times every minute so 'Now' / 'Next' stay current.
 setInterval(function () { if (['markets', 'crypto', 'government'].includes(activeTab) && document.querySelector('.key-times') && (generatedToday || tabSwitched)) { const w = document.querySelector('.key-times'); w.replaceWith(buildKeyTimes(activeTab)); } }, 60 * 1000);
 

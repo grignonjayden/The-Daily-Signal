@@ -6,7 +6,7 @@ const list = (v, min = 1) => Array.isArray(v) && v.length >= min;
 const RULES = {
   'news.json': d => {
     if (!list(d.articles, 3)) return 'fewer than 3 articles';
-    for (const k of ['articles', 'articles_ca', 'articles_us', 'finance', 'debates', 'official', 'ticker'])
+    for (const k of ['articles', 'articles_ca', 'articles_us', 'articles_world', 'debates', 'official', 'ticker'])
       for (const a of d[k] || []) if (!a.title || !/^https?:\/\//.test(a.url || '') || !(a.ts > 0)) return `${k}: a story is missing its title, link or time`;
   },
   'prices.json': d => {

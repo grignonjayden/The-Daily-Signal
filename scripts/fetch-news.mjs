@@ -1,7 +1,7 @@
 // Pulls the latest headlines from official and Wall Street news feeds and writes news.json.
 // Runs on a schedule in GitHub Actions (.github/workflows/update-news.yml). No dependencies.
 import { writeFileSync, existsSync, readFileSync } from 'node:fs';
-import { isFinancial, debateFor } from './news-topics.mjs';
+import { marketTopic, officialMatters, debateFor } from './news-topics.mjs';
 
 const FEEDS = [
   // Central banks, regulators and governments
@@ -9,56 +9,62 @@ const FEEDS = [
   { source: 'Bank of Canada', official: true, url: 'https://www.bankofcanada.ca/content_type/press-releases/feed/' },
   { source: 'Finance Canada', official: true, url: 'https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentfinance&sort=publishedDate&orderBy=desc&pick=20&format=atom' },
   { source: 'Statistics Canada', official: true, url: 'https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom' },
+  { source: 'European Central Bank', official: true, home: 'world', url: 'https://www.ecb.europa.eu/rss/press.html' },
+  { source: 'Bank of England', official: true, home: 'world', url: 'https://www.bankofengland.co.uk/rss/news' },
+  { source: 'U.S. BEA', official: true, home: 'us', url: 'https://apps.bea.gov/rss/rss.xml' },
   { source: 'U.S. SEC', official: true, url: 'https://www.sec.gov/news/pressreleases.rss' },
-  // Business news from a wide mix of outlets (U.S., Canadian, public broadcaster, wire-style and markets desks)
-  // so no single outlet or viewpoint dominates. Each outlet is capped at PER_SOURCE stories.
-  { source: 'WSJ Markets', url: 'https://feeds.content.dowjones.io/public/rss/RSSMarketsMain' },
-  { source: 'CNBC', url: 'https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114' },
+  // Dec 30, 2026 (Jayden: only reliable, trusted sources): established newsrooms with their own reporters and corrections policies.
+  // Investing.com (auto-written market stubs, stock-pick posts) and Fox Business were removed; world and economy desks were added.
+  // Each outlet is capped at PER_SOURCE stories per list, so no single outlet dominates.
+  { source: 'WSJ Markets', urls: ['https://feeds.content.dowjones.io/public/rss/RSSMarketsMain', 'https://feeds.content.dowjones.io/public/rss/RSSWorldNews', 'https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness'] },
+  { source: 'CNBC', urls: ['https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114', 'https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258', 'https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100727362'] },
   { source: 'MarketWatch', url: 'https://feeds.content.dowjones.io/public/rss/mw_topstories' },
-  { source: 'Bloomberg', url: 'https://feeds.bloomberg.com/markets/news.rss' },
-  // Yahoo Finance's feed (finance.yahoo.com/news/rssindex) removed Dec 28: it answered 404 on every update.
-  { source: 'Investing.com', url: 'https://www.investing.com/rss/news_25.rss' },
-  { source: 'Fox Business', url: 'https://moxie.foxbusiness.com/google-publisher/markets.xml' },
+  { source: 'Bloomberg', urls: ['https://feeds.bloomberg.com/markets/news.rss', 'https://feeds.bloomberg.com/economics/news.rss'] },
+  { source: 'New York Times', home: 'us', urls: ['https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml', 'https://rss.nytimes.com/services/xml/rss/nyt/Business.xml'] },
+  { source: 'Financial Times', home: 'world', url: 'https://www.ft.com/rss/home/international' },
+  { source: 'The Guardian', home: 'world', url: 'https://www.theguardian.com/uk/business/rss' },
+  { source: 'Nikkei Asia', home: 'world', url: 'https://asia.nikkei.com/rss/feed/nar' },
+  { source: 'DW', home: 'world', url: 'https://rss.dw.com/rdf/rss-en-bus' },
   { source: 'Globe and Mail', url: 'https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/' },
   { source: 'Financial Post', url: 'https://financialpost.com/category/news/feed', alt: 'https://financialpost.com/feed/atom' },
   { source: 'CBC Business', url: 'https://www.cbc.ca/webfeed/rss/rss-business', home: 'ca' },
   // Canadian national news (Dec 9, 2026). Most Canadian newsrooms run The Canadian Press wire (which also carries AP in Canada);
   // CP has no public feed, so its stories arrive through CP24, CityNews, CTV and BNN. Same outlets Apple News Canada carries.
   { source: 'CBC News', home: 'ca', alt: 'https://rss.cbc.ca/lineup/topstories.xml', urls: ['https://www.cbc.ca/webfeed/rss/rss-topstories', 'https://www.cbc.ca/webfeed/rss/rss-canada', 'https://www.cbc.ca/webfeed/rss/rss-politics'] },
-  { source: 'CTV News', home: 'ca', urls: ['https://www.ctvnews.ca/arc/outboundfeeds/rss/category/canada/?outputType=xml', 'https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml'] },
+  { source: 'CTV News', home: 'ca', urls: ['https://www.ctvnews.ca/arc/outboundfeeds/rss/category/canada/?outputType=xml', 'https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/?outputType=xml', 'https://www.ctvnews.ca/arc/outboundfeeds/rss/category/business/?outputType=xml'] },
   { source: 'Global News', home: 'ca', urls: ['https://globalnews.ca/canada/feed/', 'https://globalnews.ca/politics/feed/', 'https://globalnews.ca/money/feed/'] },
   { source: 'Globe and Mail', home: 'ca', urls: ['https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/', 'https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/politics/'] },
   { source: 'National Post', home: 'ca', url: 'https://nationalpost.com/category/news/canada/feed', alt: 'https://nationalpost.com/feed' },
-  { source: 'Toronto Star', home: 'ca', url: 'https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc' },
+  { source: 'Toronto Star', home: 'ca', urls: ['https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc', 'https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc'] },
   { source: 'CP24', home: 'ca', url: 'https://www.cp24.com/arc/outboundfeeds/rss/?outputType=xml' },
   { source: 'CityNews', home: 'ca', url: 'https://toronto.citynews.ca/feed/' },
   { source: 'BNN Bloomberg', home: 'ca', url: 'https://www.bnnbloomberg.ca/arc/outboundfeeds/rss/?outputType=xml' },
   // U.S. and world news from non-profit / public broadcasters
-  { source: 'NPR', home: 'us', url: 'https://feeds.npr.org/1001/rss.xml' },
-  { source: 'BBC', home: 'world', url: 'https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml' },
+  { source: 'NPR', home: 'us', urls: ['https://feeds.npr.org/1006/rss.xml', 'https://feeds.npr.org/1017/rss.xml'] }, // business, economy
+  { source: 'BBC', home: 'world', urls: ['https://feeds.bbci.co.uk/news/business/rss.xml', 'https://feeds.bbci.co.uk/news/world/rss.xml'] },
   // Ranking signal only (never shown or linked): Google News Canada's top stories, used like Apple News' editor picks —
   // a story that many outlets in that list are running counts as widely covered.
-  { source: 'Google News Canada', signal: true, urls: ['https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en', 'https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en', 'https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en'] },
+  { source: 'Google News Canada', signal: true, urls: ['https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en', 'https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en', 'https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en', 'https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en', 'https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en'] },
 ];
-const US_OUTLETS = new Set(['WSJ Markets', 'CNBC', 'MarketWatch', 'Bloomberg', 'Yahoo Finance', 'Investing.com', 'Fox Business']);
+const US_OUTLETS = new Set(['WSJ Markets', 'CNBC', 'MarketWatch', 'Bloomberg']);
 FEEDS.forEach(f => { if (!f.home) f.home = f.official ? (/Canada/.test(f.source) ? 'ca' : 'us') : US_OUTLETS.has(f.source) ? 'us' : 'ca'; });
 // Opinion columns and editorials are left out so the list sticks to reported news.
 const OPINION = /\/(opinion|opinions|commentary|editorials?|columnists?|perspectives?|op-?ed)\//i;
 const OPINION_TITLE = /^(opinion|commentary|editorial|analysis|column)\s*[:|\-]|\|\s*opinion\b/i;
 
-const MAX_ARTICLES = 14; // main "Latest headlines" list (news outlets only)
-const PER_SOURCE = 2;    // cap per outlet so one source can't take over the list
+const MAX_ARTICLES = 14; // stories in each News list (Canada, U.S., World)
+const PER_SOURCE = 3;    // cap per outlet so one source can't take over a list
+const PER_TOPIC = 4, MAX_CONFLICT = 2; // caps per topic, so one theme (or a war) can't fill a list
 const MAX_OFFICIAL = 8;  // "Official releases" card
 const OFFICIAL_PER_SOURCE = 2;
 const MAX_TICKER = 12;   // rows in "Throughout the Day"
 // Dec 28, 2026 (Jayden: "a lot of the news stories are out of date"): tighter age limits.
 const MAX_AGE_DAYS = 3;       // oldest story looked at (only the Controversial section reaches back this far, and only when it's thin)
-const HEADLINE_MAX_H = 36;    // Latest headlines
+const HEADLINE_MAX_H = 30;    // Canada, U.S. and World lists (stretched to 72 h only when a weekend or holiday leaves a list thin)
 const TICKER_MAX_H = 12;      // Throughout the Day
-const FINANCE_MAX_H = 24;     // Financial news (stretched to 60 h only when a weekend or holiday leaves it thin)
 const DEBATE_MAX_H = 48;      // Controversial in Canada
 const OFFICIAL_MAX_DAYS = 5;  // official releases come out less often
-const MAX_FINANCE = 14, FINANCE_PER_SOURCE = 2, MAX_DEBATE = 8, DEBATE_PER_SOURCE = 2;
+const MAX_DEBATE = 8, DEBATE_PER_SOURCE = 2;
 const TZ = 'America/Toronto';
 
 const decode = s => s
@@ -212,34 +218,21 @@ try {
 // Each story is tagged by what it is about (title + summary), not by who published it:
 //   ca    = Canadian story (people, places, institutions or companies in Canada)
 //   us    = U.S. story;  world = elsewhere
-// A U.S. or world story also gets `affects` (a short "why it matters in Canada" line) when it touches something
-// that is known to reach Canadians: trade and tariffs, the Fed, oil, the U.S. dollar, the border, autos, lumber, etc.
+// Every kept story also gets a topic and a `why` line for Canadians (marketTopic in news-topics.mjs).
 // If no keyword matches either way, the outlet's home country is used.
-const CA_RE = /\b(canada|canadian|canadians|ottawa|carney|poilievre|parliament hill|house of commons|bank of canada|macklem|tsx|loonie|cra|cpp|tfsa|rrsp|fhsa|osfi|cmhc|statcan|statistics canada|first nations|afn|m[ée]tis|inuit|premiers?|ontario|quebec|qu[ée]bec|alberta|british columbia|b\.c\.|saskatchewan|manitoba|nova scotia|new brunswick|newfoundland|labrador|p\.e\.i\.|prince edward island|yukon|nunavut|northwest territories|toronto|montreal|montr[ée]al|vancouver|calgary|edmonton|winnipeg|halifax|regina|saskatoon|hamilton|mississauga|brampton|scarborough|gta|doug ford|danielle smith|legault|eby|rbc|royal bank|td bank|scotiabank|bmo|cibc|national bank|desjardins|shopify|enbridge|suncor|cenovus|cnrl|canadian natural|tc energy|cn rail|cpkc|air canada|westjet|bce|bell canada|rogers|telus|loblaw|metro inc|canadian tire|couche-tard|brookfield|manulife|sun life|nutrien|barrick|teck|magna|bombardier|cae|hydro-qu[ée]bec|hydro one|canada post|via rail|rcmp|cbsa|cusma|canada strong)(?!\w)/i;
+const CA_RE = /\b(canada|canadian|canadians|ottawa|carney|poilievre|parliament hill|house of commons|bank of canada|macklem|tsx|loonie|cra|cpp|tfsa|rrsp|fhsa|osfi|cmhc|statcan|statistics canada|first nations|afn|m[ée]tis|inuit|premiers?|ontario|quebec|qu[ée]bec|alberta|british columbia|b\.c\.|saskatchewan|manitoba|nova scotia|new brunswick|newfoundland|labrador|p\.e\.i\.|prince edward island|yukon|nunavut|northwest territories|toronto|montreal|montr[ée]al|vancouver|calgary|edmonton|winnipeg|halifax|regina|saskatoon|hamilton|mississauga|brampton|scarborough|gta|doug ford|danielle smith|legault|eby|rbc|royal bank|td bank|scotiabank|bmo|cibc|national bank|desjardins|shopify|sherritt|cohere|porter|maple leaf foods|dollarama|cameco|agnico|enbridge|suncor|cenovus|cnrl|canadian natural|tc energy|cn rail|cpkc|air canada|westjet|bce|bell canada|rogers|telus|loblaw|metro inc|canadian tire|couche-tard|brookfield|manulife|sun life|nutrien|barrick|teck|magna|bombardier|cae|hydro-qu[ée]bec|hydro one|canada post|via rail|rcmp|cbsa|cusma|canada strong)(?!\w)/i;
 const US_RE = /\b(u\.s\.|u\.s|usa|america|american|americans|united states|washington|white house|trump|vance|congress|senate|senator|capitol|pentagon|federal reserve|fed|powell|warsh|wall street|s&p 500|dow|nasdaq|treasur(y|ies)|sec|irs|fbi|doj|supreme court|scotus|republicans?|democrats?|gop|new york|california|texas|florida|chicago|los angeles|nvidia|apple|microsoft|amazon|alphabet|google|meta|tesla|spacex|jpmorgan|goldman|berkshire|walmart|boeing|openai)(?!\w)/i;
 const WORLD_RE = /\b(china|chinese|beijing|europe|european|eu|u\.k\.|britain|british|london|ukraine|russia|moscow|israel|gaza|iran|india|japan|mexico|opec|nato|g7|g20|united nations|venezuela|germany|france|brazil|africa|australia)(?!\w)/i;
-const AFFECTS = [
-  [/\b(tariffs?|trade (deal|war|talks)|cusma|usmca|duties|import tax|buy american|federal contracts)\b/i, 'Trade rules decide what Canadian exporters can sell in the U.S., our biggest customer.'],
-  [/\b(fed|federal reserve|powell|warsh|interest rates?|rate (hike|cut))\b/i, 'Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.'],
-  [/\b(oil|crude|opec|gasoline|natural gas|lng|pipeline|keystone)\b/i, 'Energy prices drive Canada’s oil patch, the TSX and what we pay at the pump.'],
-  [/\b(dollar|currency|greenback)\b/i, 'The U.S. dollar sets the loonie’s value and the price of imports.'],
-  [/\b(border|deport\w*|asylum|immigration|visas?|travel ban)\b/i, 'U.S. border and immigration rules can change travel and migration into Canada.'],
-  [/\b(autos?|automakers?|car ?makers?|gm|ford motor|stellantis|ev|electric vehicles?)\b/i, 'Canada’s auto plants are built into U.S. supply chains.'],
-  [/\b(steel|aluminum|aluminium|lumber|softwood|potash|uranium|critical minerals)\b/i, 'Canada is a top supplier of this to the U.S.'],
-  [/\b(recession|inflation|cpi|jobs report|payrolls|unemployment|gdp|shutdown|debt ceiling)\b/i, 'The U.S. economy buys about three-quarters of Canada’s exports.'],
-  [/\b(s&p 500|dow jones|nasdaq|wall street)\b/i, 'U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.'],
-  [/\b(nato|defen[cs]e|arctic|norad)\b/i, 'Canada shares North American defence with the U.S. through NORAD and NATO.'],
-];
+const WORLD_MARKET_RE = /\b(nikkei|ftse|hang seng|asian?|world shares|global|opec\+?|oil|crude|brent|gold|silver|copper|aluminum|yen|yuan|euro|taiwan|south korea\w*|sk hynix|samsung|tsmc|saudi\w*|cuba\w*|mideast|middle east|ecb|bank of (england|japan)|hong kong|imf|oecd)(?!\w)/i;
+// The headline decides: Canada if it names anything Canadian, otherwise whichever of the U.S. or the world it names first
+// ("Asian stocks mixed ahead of Fed minutes" is World). The summary, then the outlet's home country, only break ties.
 function tagRegion(i) {
-  const text = i.title + ' ' + (i.snippet || '');
-  const ca = CA_RE.test(i.title) || CA_RE.test(text);
-  const us = US_RE.test(text), world = WORLD_RE.test(text);
-  i.region = ca ? 'ca' : us ? 'us' : world ? 'world' : (i.home || 'world');
-  if (i.region === 'ca') { if (us) i.canus = true; return; } // Canada–U.S. stories stay Canadian, flagged canus
-  const hit = AFFECTS.find(([re]) => re.test(text));
-  if (hit) i.affects = hit[1];
+  const at = (re, t) => { const m = re.exec(t); return m ? m.index : Infinity; };
+  const spot = t => { const us = Math.min(at(US_RE, t), at(/\b(US(?!\$)|Fed)\b/, t)), w = Math.min(at(WORLD_RE, t), at(WORLD_MARKET_RE, t)); return us === Infinity && w === Infinity ? '' : us <= w ? 'us' : 'world'; };
+  const all = i.title + ' ' + (i.snippet || '');
+  i.region = CA_RE.test(i.title) ? 'ca' : spot(i.title) || (CA_RE.test(all) ? 'ca' : '') || spot(all) || i.home || 'world';
+  if (i.region === 'ca' && spot(all) === 'us') i.canus = true;
 }
-const LOCAL_RE = /\b(police|charged|arrested|stabb\w*|shooting|homicide|murder|collision|crash|missing|fire crews?|cat|dog|humane society|lottery|obituary)\b/i;
 function rank(items) {
   items.forEach(tagRegion);
   const now = Date.now();
@@ -256,41 +249,35 @@ function rank(items) {
     const ageH = (now - i.date) / 36e5;
     const t = i.title.toLowerCase();
     const hotHit = hot.some(h => t.includes(h));
-    // Canadian lean (Dec 9): Canadian stories +3, U.S./world stories that reach Canada +1.5; one-outlet local crime/accident items -3.
-    const lean = i.region === 'ca' ? 3 : i.affects ? 1.5 : 0;
-    const local = i.coverage < 2 && LOCAL_RE.test(i.title) ? 3 : 0;
-    i._score = (i.coverage - 1) * 3 + (hotHit ? 4 : 0) + lean - local - ageH / 3;
+    i._topic = marketTopic(i); // null = can't affect a portfolio or a money decision, so it is dropped below
+    i._score = (i._topic ? i._topic.weight : 0) + Math.min(i.coverage - 1, 6) * (i._topic && i._topic.key === 'conflict' ? 0.5 : 1.5) + (hotHit ? 3 : 0) + (i.region === 'ca' ? 3 : 0) - ageH / 3;
   });
   return items.sort((a, b) => b._score - a._score);
 }
 const seenTitle = new Set();
-const news = rank(unique.filter(i => !i.official && !OPINION.test(i.url) && !OPINION_TITLE.test(i.title))).filter(i => !i.signal)
+const news = rank(unique.filter(i => !i.official && !OPINION.test(i.url) && !OPINION_TITLE.test(i.title))).filter(i => !i.signal && i._topic && (i._topic.key !== 'conflict' || i.coverage >= 3))
   // The same Canadian Press wire story often runs word-for-word on CP24, CTV, CityNews and BNN: keep the best-ranked copy.
   .filter((i, _, __, k = i.title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()) => !seenTitle.has(k) && seenTitle.add(k));
 const ageHrs = i => (Date.now() - i.date) / 36e5;
-const recent = news.filter(i => ageHrs(i) <= HEADLINE_MAX_H);
-const articles = pickStories(recent, PER_SOURCE, MAX_ARTICLES);
-// Lists behind the News tab's Canada and U.S. & world switch (same ranking, same per-outlet cap).
-const articlesCa = pickStories(recent.filter(i => i.region === 'ca'), PER_SOURCE, MAX_ARTICLES);
-const articlesUs = pickStories(recent.filter(i => i.region !== 'ca'), PER_SOURCE, MAX_ARTICLES);
 // Uses the widest window only when the normal one is thin (weekends, holidays).
 const within = (list, h, wide, min) => { const a = list.filter(i => ageHrs(i) <= h); return a.length >= min ? a : list.filter(i => ageHrs(i) <= wide); };
-// Financial news: strictly money stories, newest first, with Canadian ones counted as 10 hours newer (and kept up to 40 h) so they aren't crowded out.
-const finAge = i => ageHrs(i) - (i.region === 'ca' ? 10 : 0);
-const financeAll = news.filter(isFinancial);
-financeAll.forEach(i => { i.fin = true; });
-const finance = pickStories(within(financeAll, FINANCE_MAX_H, 60, 8).concat(financeAll.filter(i => i.region === 'ca' && ageHrs(i) > FINANCE_MAX_H && ageHrs(i) <= 40)).filter((x, k, a) => a.indexOf(x) === k).sort((a, b) => finAge(a) - finAge(b)), FINANCE_PER_SOURCE, MAX_FINANCE);
+// The best stories for one list: one headline per story, with caps per outlet and per topic.
+const pickList = (list, max) => { const n = {}; return pickStories(list, PER_SOURCE, 60).filter(i => (n[i._topic.key] = (n[i._topic.key] || 0) + 1) <= (i._topic.key === 'conflict' ? MAX_CONFLICT : PER_TOPIC)).slice(0, max); };
+// News tab lists (Dec 30): Canada, U.S. and World, each ranked by how much the topic matters, how many outlets cover it and how new it is.
+const inRegion = r => pickList(within(news.filter(i => i.region === r), HEADLINE_MAX_H, 72, 8), MAX_ARTICLES);
+const articlesCa = inRegion('ca'), articlesUs = inRegion('us'), articlesWorld = inRegion('world');
+const articles = pickList([...articlesCa, ...articlesUs, ...articlesWorld].sort((a, b) => b._score - a._score), MAX_ARTICLES); // mixed top list (Portfolio's My News)
 // Controversial in Canada: stories people are arguing about, with links to how other outlets covered them.
 const debateScore = i => (i._debate.strong ? 4 : 0) + (i.coverage - 1) * 2 - ageHrs(i) / 6;
 news.forEach(i => { i._debate = debateFor(i); });
-const debates = pickStories(within(news.filter(i => i._debate), DEBATE_MAX_H, 72, 4).sort((a, b) => debateScore(b) - debateScore(a)), DEBATE_PER_SOURCE, MAX_DEBATE);
+const debates = pickStories(within(news.filter(i => i._debate && i._topic.key !== 'conflict'), DEBATE_MAX_H, 72, 4).sort((a, b) => debateScore(b) - debateScore(a)), DEBATE_PER_SOURCE, MAX_DEBATE);
 debates.forEach(i => {
   const seenSrc = new Set([i.source]);
-  i.also = news.filter(o => o !== i && o.region === 'ca' && !o.fin && sameStory(o, i) && !seenSrc.has(o.source) && seenSrc.add(o.source)).slice(0, 3).map(o => ({ source: o.source, url: o.url }));
+  i.also = news.filter(o => o !== i && o.region === 'ca' && sameStory(o, i) && !seenSrc.has(o.source) && seenSrc.add(o.source)).slice(0, 3).map(o => ({ source: o.source, url: o.url }));
 });
-const used = new Set([...articles, ...articlesCa, ...articlesUs, ...finance, ...debates].map(a => a.url));
-const ticker = news.filter(i => !used.has(i.url) && ageHrs(i) <= TICKER_MAX_H && !(i.coverage < 2 && LOCAL_RE.test(i.title))).sort((a, b) => b.date - a.date).slice(0, MAX_TICKER);
-const official = capBy(unique.filter(i => i.official), OFFICIAL_PER_SOURCE, MAX_OFFICIAL);
+const used = new Set([...articles, ...articlesCa, ...articlesUs, ...articlesWorld, ...debates].map(a => a.url));
+const ticker = news.filter(i => !used.has(i.url) && ageHrs(i) <= TICKER_MAX_H).sort((a, b) => b.date - a.date).slice(0, MAX_TICKER);
+const official = capBy(unique.filter(i => i.official && officialMatters(i)), OFFICIAL_PER_SOURCE, MAX_OFFICIAL);
 
 // ---------- Better photos ----------
 // 1) reuse images already found on earlier runs, 2) read the article page's share image (og:image / twitter:image),
@@ -301,7 +288,7 @@ const prevImages = {};
 try {
   if (existsSync('news.json')) {
     const prev = JSON.parse(readFileSync('news.json', 'utf8'));
-    [].concat(prev.articles || [], prev.articles_ca || [], prev.articles_us || [], prev.finance || [], prev.debates || [], prev.official || [], prev.ticker || []).forEach(a => { if (a.url && a.image && !a.fallback_image) prevImages[a.url] = a.image; });
+    [].concat(prev.articles || [], prev.articles_ca || [], prev.articles_us || [], prev.articles_world || [], prev.debates || [], prev.official || [], prev.ticker || []).forEach(a => { if (a.url && a.image && !a.fallback_image) prevImages[a.url] = a.image; });
   }
 } catch (e) { /* first run */ }
 
@@ -342,9 +329,14 @@ const SOURCE_PHOTO_PAGES = {
   'CNBC': ['New York Stock Exchange', 'Wall Street'],
   'Globe and Mail': ['Toronto Stock Exchange', 'Bay Street', 'Financial District, Toronto'],
   'Bloomberg': ['New York Stock Exchange', 'Wall Street'],
-  'Yahoo Finance': ['Wall Street', 'New York Stock Exchange'],
-  'Investing.com': ['New York Stock Exchange', 'Wall Street'],
-  'Fox Business': ['Wall Street', 'New York Stock Exchange'],
+  'New York Times': ['Wall Street', 'New York Stock Exchange'],
+  'Financial Times': ['City of London', 'London Stock Exchange'],
+  'The Guardian': ['City of London', 'London Stock Exchange'],
+  'Nikkei Asia': ['Tokyo Stock Exchange', 'Marunouchi'],
+  'DW': ['Frankfurt Stock Exchange', 'Frankfurt'],
+  'European Central Bank': ['Seat of the European Central Bank', 'European Central Bank'],
+  'Bank of England': ['Bank of England'],
+  'U.S. BEA': ['United States Capitol'],
   'Financial Post': ['Bay Street', 'Toronto Stock Exchange'],
   'CBC Business': ['Bay Street', 'Financial District, Toronto'],
 };
@@ -378,15 +370,14 @@ async function fillImages(items) {
   const n = items.filter(i => i.image).length;
   console.log(`Images: ${n}/${items.length} (${items.filter(i => i.fallback_image).length} are source photos)`);
 }
-await fillImages([...new Set([...articles, ...articlesCa, ...articlesUs, ...finance, ...debates]), ...official, ...ticker]); // ticker images feed the News story mode (Reels)
+await fillImages([...new Set([...articles, ...articlesCa, ...articlesUs, ...articlesWorld, ...debates]), ...official, ...ticker]); // ticker images feed the News story mode (Reels)
 
 const now = new Date();
 const card = a => ({
   title: a.title, source: a.source, url: a.url, snippet: a.snippet, image: a.image || undefined, fallback_image: a.fallback_image || undefined,
   time: fmt(a.date, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }),
   coverage: a.coverage > 1 ? a.coverage : undefined,
-  region: a.region, canus: a.canus || undefined, affects: a.affects || undefined,
-  fin: a.fin || undefined, ts: a.date.getTime(),
+  region: a.region, canus: a.canus || undefined, topic: a._topic ? a._topic.label : undefined, why: a._topic ? a._topic.why : undefined, ts: a.date.getTime(),
 });
 const out = {
   generated_at: fmt(now, { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' ET',
@@ -395,17 +386,17 @@ const out = {
   articles: articles.map(card),
   articles_ca: articlesCa.map(card),
   articles_us: articlesUs.map(card),
-  finance: finance.map(card),
+  articles_world: articlesWorld.map(card),
   debates: debates.map(a => ({ ...card(a), topic: a._debate.topic, question: a._debate.question || undefined, also: a.also.length ? a.also : undefined })),
   outlets: [...new Set(results.flat().filter(i => !i.official && !i.signal).map(i => i.source))],
   feeds_failed: feedStatus.filter(f => !f.ok).map(f => f.source + ': ' + (f.error || 'no items') + ' · ' + f.url),
   official: official.map(card),
   ticker: ticker.map(t => {
     const sameDay = t.date.toLocaleDateString('en-CA', { timeZone: TZ }) === now.toLocaleDateString('en-CA', { timeZone: TZ });
-    return { time: fmt(t.date, sameDay ? { hour: 'numeric', minute: '2-digit' } : { month: 'short', day: 'numeric' }), title: t.source + ' — ' + t.title, url: t.url, ts: t.date.getTime(), region: t.region, fin: t.fin || undefined,
+    return { time: fmt(t.date, sameDay ? { hour: 'numeric', minute: '2-digit' } : { month: 'short', day: 'numeric' }), title: t.source + ' — ' + t.title, url: t.url, ts: t.date.getTime(), region: t.region, topic: t._topic.label, why: t._topic.why,
       snippet: t.snippet || undefined, image: t.image || undefined, fallback_image: t.fallback_image || undefined };
   }),
 };
 
 writeFileSync('news.json', JSON.stringify(out, null, 2) + '\n');
-console.log(`Wrote news.json: ${out.articles.length} articles, ${out.finance.length} finance, ${out.debates.length} debates, ${out.official.length} official, ${out.ticker.length} ticker rows.`);
+console.log(`Wrote news.json: ${out.articles.length} articles, ${out.articles_ca.length} Canada, ${out.articles_us.length} U.S., ${out.articles_world.length} world, ${out.debates.length} debates, ${out.official.length} official, ${out.ticker.length} ticker rows.`);

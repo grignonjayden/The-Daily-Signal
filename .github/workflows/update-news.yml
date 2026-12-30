@@ -26,10 +26,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      # Headlines and Markets/Crypto prices refresh every 3 minutes (prices moved here Dec 28: GitHub kept skipping their own schedule); Portfolio stock/ETF prices every ~15 minutes;
+      # Headlines and Markets/Crypto prices refresh about every 2 minutes (was 3 until Dec 30; prices moved here Dec 28: GitHub kept skipping their own schedule); Portfolio stock/ETF prices every ~15 minutes;
       # government stories (Industry Moves / Economic Policy) every ~30 minutes.
       # One run lasts about 5.5 hours, then hands off to a fresh run, so updates keep going around the clock.
-      - name: Refresh news every 3 minutes for ~5.5 hours
+      - name: Refresh news every 2 minutes for ~5.5 hours
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -45,17 +45,17 @@ jobs:
             node scripts/fetch-news.mjs || { echo "news fetch failed this round"; ok=0; }
             node scripts/fetch-prices.mjs || { echo "prices fetch failed this round"; ok=0; }
             files="news.json prices.json"
-            if [ $((round % 5)) = 1 ]; then
+            if [ $((round % 7)) = 1 ]; then
               node scripts/fetch-quotes.mjs || echo "portfolio quotes fetch failed this round"
               files="$files quotes.json"
               # 15-minute prices for the Portfolio 1D / 1W bars (Nov 30)
               node scripts/fetch-intraday.mjs && [ -f intraday.json ] && files="$files intraday.json" || echo "portfolio intraday fetch failed this round"
             fi
-            if [ $((round % 40)) = 2 ]; then
+            if [ $((round % 56)) = 2 ]; then
               node scripts/fetch-history.mjs || echo "portfolio history fetch failed this round"
               files="$files history.json"
             fi
-            if [ $((round % 10)) = 1 ]; then
+            if [ $((round % 14)) = 1 ]; then
               node scripts/fetch-canada.mjs || echo "government fetch failed this round"
               files="$files canada.json government.json"
             fi
@@ -68,7 +68,7 @@ jobs:
               bad=$((bad + 1)); echo "Round had a problem ($bad in a row)"
               if [ "$bad" = 3 ]; then scripts/alert.sh open "News and price updates keep failing" "Three updates in a row had a problem. Log: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" || true; fi
             fi
-            sleep 175
+            sleep 110
           done
       - name: Start the next run
         if: always()
