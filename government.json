@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 30, 2026, 10:03 AM ET",
+  "generated_at": "Dec 30, 2026, 10:32 AM ET",
   "date_key": "2026-12-30",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
@@ -25,18 +25,6 @@
       "sector": "General",
       "time": "Dec 29",
       "date": "2026-12-30T01:09:45.000Z",
-      "group": "sector"
-    },
-    {
-      "title": "Canadians claimed $460M in EV rebates through November, but EV sales still lag",
-      "url": "https://www.cbc.ca/news/politics/canadians-claim-ev-rebates-november-9.7474995?cmp=rss",
-      "image": "https://i.cbc.ca/ais/5b4e4f5f-4507-4d47-bb25-67bd93956b59,1798295274246/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C390%2C8325%2C4682%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
-      "analysis": false,
-      "sector": "Autos",
-      "time": "Dec 26",
-      "date": "2026-12-26T15:04:17.000Z",
       "group": "sector"
     },
     {
@@ -112,14 +100,14 @@
   ],
   "feed_status": [
     {
-      "source": "Bank of Canada",
-      "fetched": 20,
-      "kept": 1
-    },
-    {
       "source": "CBC News",
       "fetched": 40,
       "kept": 2
+    },
+    {
+      "source": "Bank of Canada",
+      "fetched": 20,
+      "kept": 1
     },
     {
       "source": "Finance Canada",
@@ -127,13 +115,13 @@
       "kept": 1
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 2
-    },
-    {
       "source": "CDEV",
       "fetched": 20,
+      "kept": 0
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 24,
       "kept": 0
     },
     {
@@ -142,9 +130,9 @@
       "kept": 0
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 0
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 2
     },
     {
       "source": "C.D. Howe Institute",
