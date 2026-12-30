@@ -1419,6 +1419,22 @@
     .info-btn::after, .why-top::after, .theme-switch::after, .by-link::after, .filter-row .chip::after, .pf-seg2 button::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 44px; transform: translateY(-50%); }
   }
   /* Hold space for text that arrives with the data, so the page doesn't jump while loading */
+  /* Dec 30 (Jayden, like Wealthsimple's premium pill): soft moving glow around News, Portfolio and Why TDS */
+  @property --glow-a { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+  .why-top, #tabBar .tab-btn[data-tab="news"], #tabBar .tab-btn[data-tab="portfolio"] {
+    --glow-fill: var(--surface); --gb: 74,124,214; --go: 232,132,63; border: 1.5px solid transparent;
+    background: linear-gradient(var(--glow-fill), var(--glow-fill)) padding-box,
+      conic-gradient(from var(--glow-a), rgb(var(--gb)), rgba(var(--gb),.25), rgb(var(--go)), rgba(var(--go),.25), rgb(var(--gb))) border-box;
+    animation: pillRing 7s linear infinite, pillGlow 7s ease-in-out infinite; }
+  .why-top.active, #tabBar .tab-btn[data-tab="news"].active, #tabBar .tab-btn[data-tab="portfolio"].active { --glow-fill: var(--ink); }
+  .why-top:hover, #tabBar .tab-btn[data-tab="news"]:hover, #tabBar .tab-btn[data-tab="portfolio"]:hover { border-color: transparent !important; }
+  :root[data-theme="dark"] .why-top, :root[data-theme="dark"] #tabBar .tab-btn { --gb: 143,176,236; --go: 240,150,85; }
+  @keyframes pillRing { to { --glow-a: 360deg; } }
+  @keyframes pillGlow {
+    0%, 100% { box-shadow: -4px 0 14px rgba(var(--gb),.42), 4px 0 14px rgba(var(--go),.42); }
+    50% { box-shadow: 4px 0 16px rgba(var(--gb),.5), -4px 0 16px rgba(var(--go),.5); } }
+  @media (prefers-reduced-motion: reduce) {
+    .why-top, #tabBar .tab-btn[data-tab="news"], #tabBar .tab-btn[data-tab="portfolio"] { animation: none; box-shadow: -4px 0 14px rgba(var(--gb),.42), 4px 0 14px rgba(var(--go),.42); } }
   #mainPanel { min-height: 70vh; } #tabBar { min-height: 57px; }
   @media (max-width: 700px) { p.dateline { min-height: 3.1em; } }
 </style>
