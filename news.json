@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 7:16 AM ET",
+  "generated_at": "Dec 30, 2026, 7:18 AM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798633013268,
+  "updated_ts": 1798633127272,
   "articles": [
     {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -736,12 +736,12 @@
       "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
       "snippet": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
       "image": "https://image.cnbcfm.com/api/v1/image/108561431-1796131269570-gettyimages-2307059170-AFP_D9373ZA.jpeg?v=1796131287&w=1920&h=1080",
-      "time": "Dec 30, 6:49 AM",
+      "time": "Dec 30, 7:17 AM",
       "coverage": 3,
       "region": "us",
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
-      "ts": 1798631372000
+      "ts": 1798633029000
     },
     {
       "title": "S&P/TSX composite index edges slightly higher as U.S. markets lose ground",
@@ -1196,15 +1196,26 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc"
   ],
   "official": [],
   "ticker": [
+    {
+      "time": "7:17 AM",
+      "title": "CNBC — Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+      "ts": 1798633029000,
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "snippet": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561431-1796131269570-gettyimages-2307059170-AFP_D9373ZA.jpeg?v=1796131287&w=1920&h=1080"
+    },
     {
       "time": "7:08 AM",
       "title": "Globe and Mail — Stellantis to sell stake in U.S. battery JV to Samsung SDI",
@@ -1215,17 +1226,6 @@
       "why": "Canadian auto plants and parts makers are built into U.S. supply chains.",
       "snippet": "Deal worth US$812-million follows automaker’s sale of Canadian battery venture NextStar Energy earlier this year",
       "image": "https://www.theglobeandmail.com/resizer/v2/24I5ISQ74RHEHJLTHDCM7LNEWI.jpg?auth=54906138f4b41b3433bec5d7ebcb2a59f4de0379edd829c46fa01b77da8e4ef9&smart=true&width=3885&height=2590"
-    },
-    {
-      "time": "6:49 AM",
-      "title": "CNBC — Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-      "ts": 1798631372000,
-      "region": "us",
-      "topic": "Interest rates",
-      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
-      "snippet": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561431-1796131269570-gettyimages-2307059170-AFP_D9373ZA.jpeg?v=1796131287&w=1920&h=1080"
     },
     {
       "time": "6:43 AM",
