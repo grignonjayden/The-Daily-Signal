@@ -927,12 +927,10 @@
   /* Daily Signal button and its pop-up (Dec 30) */
   .ds-btn { --gb: 74,124,214; --go: 232,132,63; display: inline-flex; align-items: center; gap: 12px; min-height: 46px; padding: 0 22px 0 18px; font: 800 15.5px/1 'Manrope', sans-serif; letter-spacing: -0.01em; color: #fff; cursor: pointer; border: 2px solid transparent; border-radius: 999px;
     background: linear-gradient(100deg, #14233F, #24406F) padding-box, conic-gradient(from var(--glow-a), rgb(var(--gb)), rgba(var(--gb),.25), rgb(var(--go)), rgba(var(--go),.25), rgb(var(--gb))) border-box;
-    box-shadow: 0 8px 22px rgba(28,46,82,.28); animation: pillRing 6s linear infinite; transition: transform .18s var(--ease), box-shadow .18s var(--ease); touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
-  @media (hover: hover) { .ds-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(232,132,63,.32); } }
-  .ds-btn:active { transform: scale(.97); } .ds-btn:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
-  .ds-bars { display: inline-flex; align-items: flex-end; gap: 3px; height: 20px; } .ds-bars i { width: 4px; height: 100%; border-radius: 2px; background: #F0934A; transform-origin: bottom; animation: dsBar 2.4s ease-in-out infinite; }
-  .ds-bars i:nth-child(1) { height: 35%; } .ds-bars i:nth-child(2) { height: 55%; animation-delay: .15s; } .ds-bars i:nth-child(3) { height: 78%; animation-delay: .3s; } .ds-bars i:nth-child(4) { animation-delay: .45s; }
-  @keyframes dsBar { 0%, 55%, 100% { transform: scaleY(1); } 25% { transform: scaleY(.45); } }
+    box-shadow: 0 8px 22px rgba(28,46,82,.28); touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+  .ds-btn:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
+  .ds-bars { display: inline-flex; align-items: flex-end; gap: 3px; height: 20px; } .ds-bars i { width: 4px; height: 100%; border-radius: 2px; background: #F0934A; }
+  .ds-bars i:nth-child(1) { height: 35%; } .ds-bars i:nth-child(2) { height: 55%; } .ds-bars i:nth-child(3) { height: 78%; }
   .ds-pop { animation: dsPop .28s var(--ease); } @keyframes dsPop { from { opacity: 0; transform: translateY(14px) scale(.96); } }
   .ds-top { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; font: 800 14px/1 'Manrope', sans-serif; color: var(--pink-deep); }
   .ds-top small { margin-left: auto; font: 600 13px/1 'Manrope', sans-serif; color: var(--ink-soft); }
@@ -942,7 +940,7 @@
   .info-box.ds-pop p { font-size: 15px; line-height: 1.5; margin: 0; } .info-box.ds-pop p + h3 { margin-top: 12px; } .ds-pop p a { color: var(--ink-soft); font-size: 13px; font-weight: 600; white-space: nowrap; }
   .info-box.ds-pop .ds-foot { font-size: 12.5px; color: var(--ink-soft); padding: 12px 0 16px; border-top: 1px solid var(--line); }
   @media (max-width: 700px) { .hero-actions .ds-btn { flex: 1 0 100%; justify-content: center; min-height: 50px; } }
-  @media (prefers-reduced-motion: reduce) { .ds-btn, .ds-bars i, .ds-pop { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .ds-pop { animation: none; } }
   .status-line { grid-column: 1 / -1; margin: 0; padding: 0 4px; font-size: 12.5px; line-height: 1.5; font-weight: 600; color: var(--ink-soft); }
   .conf-strip { display: flex; align-items: center; gap: 14px; margin-left: auto; margin-right: 18px; }
   .conf-txt { font-size: 13px; font-weight: 600; color: var(--ink-soft); white-space: nowrap; }
