@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="app.js?v=6d682bff" defer></script>
+<script src="app.js?v=dfe94c82" defer></script>
 <title>The Daily Signal: Canadian markets, crypto and news made easier</title>
 <meta name="description" content="A free daily briefing on markets, crypto and the news in plain language, made for Canadians who don’t work in finance. Built by Jayden Grignon.">
 <meta name="author" content="Jayden Grignon">
@@ -918,6 +918,34 @@
   @media (prefers-reduced-motion: reduce) {
     .splash-word span, .splash-sub { animation: splashFade 0.01s reverse forwards !important; opacity: 1; }
   }
+  /* Signal or Noise (Dec 30) */
+  .sig-head { position: relative; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .sig-head .info-btn { white-space: nowrap; flex: none; }
+  .sig-when { margin: 0; font-size: 13px; font-weight: 700; color: var(--ink-soft); }
+  .sig .sig-word { display: flex; align-items: center; gap: 12px; margin: 2px 0 4px; font-size: 40px; line-height: 1.1; font-weight: 800; letter-spacing: -0.03em; color: var(--ink); }
+  .sig-word i { width: 16px; height: 16px; border-radius: 50%; background: var(--ink-faint); flex: none; }
+  .sig.on .sig-word { color: var(--pink-deep); } .sig.on .sig-word i { background: var(--pink); box-shadow: 0 0 0 6px var(--pink-soft); margin: 0 4px 0 6px; }
+  .sig-line { margin: 0; font-size: 16px; line-height: 1.5; font-weight: 500; color: var(--ink); max-width: 700px; }
+  .sig-rows { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; margin: 16px 0 12px; }
+  .sig-row { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--line); }
+  .sig-name b { display: block; font-size: 14.5px; font-weight: 700; color: var(--ink); } .sig-name span { font-size: 12.5px; color: var(--ink-soft); }
+  .sig-move { font-size: 14.5px; font-weight: 700; color: var(--ink); text-align: right; font-variant-numeric: tabular-nums; }
+  .sig-bar { position: relative; height: 8px; border-radius: 4px; background: var(--surface-alt); align-self: center; }
+  .sig-bar i { position: absolute; inset: 0 auto 0 0; border-radius: 4px; background: var(--ink-faint); }
+  .sig-bar u { position: absolute; left: 80%; top: -3px; bottom: -3px; width: 2px; background: var(--pink); }
+  .sig-lim { font-size: 12px; color: var(--ink-soft); text-align: right; }
+  .sig-row.hit .sig-bar i { background: var(--pink); } .sig-row.hit .sig-move { color: var(--pink-deep); }
+  .sig-extra { margin: 0 0 14px; font-size: 13.5px; line-height: 1.6; color: var(--ink-soft); } .sig-extra b { color: var(--ink); }
+  .sig-toggle { font: inherit; width: 100%; min-height: 44px; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 14px; border: none; border-radius: 12px; background: var(--surface-alt); color: var(--ink); font-size: 14px; font-weight: 600; text-align: left; cursor: pointer; }
+  .sig-toggle b { font-weight: 700; color: var(--pink-deep); white-space: nowrap; }
+  .sig-toggle:focus-visible, .sig-grid button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sig-year { padding-top: 14px; } .sig-said { margin: 0 0 14px; font-size: 14.5px; font-weight: 600; line-height: 1.5; min-height: 1.5em; color: var(--ink); }
+  .sig-months { display: grid; grid-template-columns: repeat(7, 1fr); gap: 18px 20px; } .sig-month p { margin: 0 0 6px; font-size: 12px; font-weight: 700; color: var(--ink-soft); }
+  .sig-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px; } .sig-grid > * { aspect-ratio: 1; border-radius: 4px; padding: 0; border: none; }
+  .sig .n { background: color-mix(in srgb, var(--ink) 14%, transparent); } .sig .off { background: none; box-shadow: inset 0 0 0 1px var(--line); opacity: .45; } .sig .s { background: var(--pink); } .sig button.s { cursor: pointer; } .sig .s.cur { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--ink); }
+  .sig-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 16px 0 6px; font-size: 12.5px; color: var(--ink-soft); } .sig-key span { display: inline-flex; align-items: center; gap: 6px; } .sig-key i { width: 12px; height: 12px; border-radius: 3px; }
+  .sig-note { margin: 0; font-size: 12.5px; line-height: 1.5; color: var(--ink-soft); }
+  @media (max-width: 700px) { .sig-head { display: block; } .sig-head .info-btn { margin-top: 10px; } .sig-rows { grid-template-columns: 1fr; } .sig-months { grid-template-columns: repeat(3, 1fr); } .sig .sig-word { font-size: 34px; } .sig-line { font-size: 15px; } }
   /* Dec 28: builder credit, one-line takeaway, live line in Pulse rows, Controversial in Canada, sample portfolio */
   .by-link { all: unset; cursor: pointer; font-weight: 700; color: var(--ink); text-decoration: underline; text-decoration-color: var(--pink); text-underline-offset: 3px; }
   .by-link:focus-visible { outline: 2px solid var(--mint); outline-offset: 2px; border-radius: 4px; }

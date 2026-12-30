@@ -834,9 +834,137 @@ function renderBriefing(data, dateKey) {
   motionAboveThemes(); boardFirst();
   topLines(written, 'markets');
 }
+/* --- Signal or Noise (Dec 30, Jayden): was today unusual for Canadians' money, or an ordinary day? ---
+   signal.json (scripts/fetch-signal.mjs) holds each measure's latest move and its limit: the size that beats 98% of the past year's days.
+   Stock moves use the live price, so this card always agrees with the numbers below it. */
+let SIGNAL = null, SIG_OPEN = false, SIG_DAY = null;
+async function loadSignal() {
+  for (const u of ['https://raw.githubusercontent.com/grignonjayden/The-Daily-Signal/main/signal.json', 'signal.json']) {
+    try {
+      const res = await fetch(u + '?t=' + Date.now(), { cache: 'no-store' });
+      if (!res.ok) continue;
+      const d = await res.json(); if (!d || !Array.isArray(d.items) || !Array.isArray(d.calendar)) continue;
+      SIGNAL = d;
+      if (activeTab === 'markets') refreshOpenTab();
+      return;
+    } catch (e) { /* try the next source */ }
+  }
+}
+const SIG_WHY = {
+  tsx: 'Many workplace pensions, RRSPs and TFSAs hold Canadian stocks, so a very large move can show up in those balances.',
+  sp500: 'Many Canadian retirement funds hold U.S. stocks, and big U.S. moves often reach Canada the same day.',
+  loonie: 'A weaker loonie makes imports and U.S. trips cost more. A stronger one does the opposite.',
+  bond: 'Fixed mortgage rates tend to follow this yield. One day rarely changes a mortgage offer, but large moves can.',
+};
+const SIG_NAMES = { tsx: 'Canadian stocks', sp500: 'U.S. stocks', loonie: 'The loonie', bond: 'The 5-year bond yield', rate: 'The Bank of Canada' };
+const sigDate = (d, o) => new Date(d + 'T12:00:00').toLocaleDateString('en-CA', o || { month: 'short', day: 'numeric' });
+function sigMove(key, m) { // "fell 2.5%"
+  const n = Math.abs(m);
+  if (key === 'rate') return (m > 0 ? 'raised' : 'cut') + ' its rate by ' + n.toFixed(2) + ' points';
+  const size = key === 'bond' ? n.toFixed(2) + ' points' : n.toFixed(1) + '%';
+  return parseFloat(size) === 0 ? 'was flat' : (m > 0 ? 'rose ' : 'fell ') + size;
+}
+const sigSay = (key, m) => { const t = SIG_NAMES[key] + ' ' + sigMove(key, m); return /stocks/.test(SIG_NAMES[key]) ? t.replace(' was flat', ' were flat') : t; };
+function sigItems() {
+  const live = { tsx: '^GSPTSE', sp500: '^GSPC' };
+  return SIGNAL.items.map(i => {
+    const q = live[i.key] && PRICES && PRICES.updated_ts > SIGNAL.updated_ts - 3600e3 && (PRICES.markets || []).find(x => x.symbol === live[i.key]);
+    if (!q || typeof q.change_pct !== 'number') return i;
+    return { ...i, move: q.change_pct, value: q.price, signal: Math.abs(q.change_pct) > i.limit };
+  });
+}
+function sigPop(title, paras) { // small pop-up in the site's own style
+  const overlay = el('div', { className: 'info-overlay' }), box = el('div', { className: 'info-box card-pop' }), from = document.activeElement;
+  box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', title);
+  box.appendChild(el('h3', { text: title }));
+  paras.forEach(t => box.appendChild(el('p', { text: t })));
+  const close = el('button', { className: 'info-btn info-close', text: 'Got it' }); close.type = 'button';
+  const onKey = e => { if (e.key === 'Escape') shut(); };
+  const shut = () => { overlay.remove(); document.removeEventListener('keydown', onKey); if (from && from.isConnected) from.focus({ preventScroll: true }); };
+  close.addEventListener('click', shut); overlay.addEventListener('click', e => { if (e.target === overlay) shut(); });
+  document.addEventListener('keydown', onKey);
+  box.appendChild(close); overlay.appendChild(box); document.body.appendChild(overlay); close.focus();
+}
+function buildSignal() {
+  if (!SIGNAL || Date.now() - SIGNAL.updated_ts > 24 * 3600e3) return null; // never show an old verdict
+  const items = sigItems(), hits = items.filter(i => i.signal), on = hits.length > 0 || !!SIGNAL.rate_change;
+  const w = el('section', { className: 'widget w-span-12 sig' + (on ? ' on' : '') });
+  w.setAttribute('aria-label', 'Signal or Noise');
+  const isToday = SIGNAL.date === KT_ET().date;
+  const when = isToday ? (marketsOpenNow() ? 'Today so far' : 'Today') : 'Latest session, ' + sigDate(SIGNAL.date, { weekday: 'short', month: 'short', day: 'numeric' });
+  const head = el('div', { className: 'sig-head' }), words = el('div');
+  words.appendChild(el('p', { className: 'sig-when', text: 'Signal or Noise · ' + when }));
+  const h = el('h2', { className: 'sig-word' }); h.appendChild(el('i')); h.appendChild(document.createTextNode(on ? 'Signal' : 'Noise')); words.appendChild(h);
+  const reasons = (SIGNAL.rate_change ? [sigSay('rate', SIGNAL.rate_change)] : []).concat(hits.map(i => sigSay(i.key, i.move) + (i.date !== SIGNAL.date ? ' on ' + sigDate(i.date) : '')));
+  words.appendChild(el('p', { className: 'sig-line', text: on ? reasons.join('. ') + '. ' + (hits.length ? 'Moves this big are rare.' : 'Rate changes always count as a signal.') : 'No unusual moves in stocks, the loonie or the bond yield behind fixed mortgages.' }));
+  head.appendChild(words);
+  const how = el('button', { className: 'info-btn', text: 'How it’s decided' }); how.type = 'button';
+  how.onclick = () => sigPop('Signal or Noise', [
+    'Each measure’s latest daily move is compared with its own past year (250 readings). If it’s bigger than 98% of them, the day is a signal. A change in the Bank of Canada’s rate is always a signal. Everything else is noise.',
+    'A formula decides, not a person. It measures how unusual a move is. It doesn’t judge the news, predict what comes next or tell you what to do.',
+    'Stock moves update during the day, so the verdict can change before the close. The loonie and bond yield are published once a day, often a day later, so a past day can still become a signal.']);
+  head.appendChild(how); w.appendChild(head);
+
+  const rows = el('div', { className: 'sig-rows' });
+  items.forEach(i => {
+    const lim = i.key === 'bond' ? i.limit.toFixed(2) + ' points' : i.limit.toFixed(1) + '%';
+    const r = el('div', { className: 'sig-row' + (i.signal ? ' hit' : '') });
+    const t = el('div', { className: 'sig-name' }); t.appendChild(el('b', { text: i.name })); t.appendChild(el('span', { text: i.what + (i.date !== SIGNAL.date ? ' · ' + sigDate(i.date) : '') })); r.appendChild(t);
+    const m = sigMove(i.key, i.move);
+    r.appendChild(el('div', { className: 'sig-move', text: m === 'was flat' ? 'Flat' : m.replace(/^rose/, 'Up').replace(/^fell/, 'Down') }));
+    const bar = el('div', { className: 'sig-bar' }), fill = el('i'); fill.style.width = Math.max(3, Math.min(100, Math.abs(i.move) / i.limit * 80)).toFixed(0) + '%'; bar.appendChild(fill); bar.appendChild(el('u')); bar.setAttribute('aria-hidden', 'true'); r.appendChild(bar);
+    r.appendChild(el('div', { className: 'sig-lim', text: 'Signal above ' + lim }));
+    makePoppable(r, i.name, i.signal ? 'Signal' : 'Noise', i.what + ': ' + (m === 'was flat' ? 'flat' : m.replace(/^rose/, 'up').replace(/^fell/, 'down')) + ' (' + sigDate(i.date) + '). A move has to be bigger than ' + lim + ' to beat 98% of days in the past year. Source: ' + i.source + '.', SIG_WHY[i.key]);
+    rows.appendChild(r);
+  });
+  w.appendChild(rows);
+  const extra = el('p', { className: 'sig-extra' });
+  if (SIGNAL.gas) { extra.appendChild(el('b', { text: 'Gas: ' })); extra.appendChild(document.createTextNode(SIGNAL.gas.value + (SIGNAL.gas.delta ? (SIGNAL.gas.delta.dir === 'flat' ? ', no change' : ', ' + SIGNAL.gas.delta.dir + ' ' + SIGNAL.gas.delta.value) + ' ' + SIGNAL.gas.delta.label : '') + ' (shown for context, not scored). ')); }
+  if (SIGNAL.next) { extra.appendChild(el('b', { text: 'Next big date: ' })); extra.appendChild(document.createTextNode(SIGNAL.next.label + ', ' + SIGNAL.next.day + '.')); }
+  if (extra.childNodes.length) w.appendChild(extra);
+
+  // The record: every trading day of the past year. Today follows the live verdict above.
+  const cal = SIGNAL.calendar.map(c => c.d !== SIGNAL.date ? c : (() => {
+    const why = (SIGNAL.rate_change ? [['rate', SIGNAL.rate_change]] : []).concat(items.filter(i => i.signal && i.date === c.d).map(i => [i.key, i.move])); return { d: c.d, s: why.length ? 1 : 0, why }; })());
+  const n = cal.filter(c => c.s).length;
+  const btn = el('button', { className: 'sig-toggle' }); btn.type = 'button'; btn.setAttribute('aria-expanded', SIG_OPEN);
+  btn.appendChild(el('span', { text: 'Only ' + n + ' of the past ' + cal.length + ' trading days were signals' })); btn.appendChild(el('b', { text: SIG_OPEN ? 'Hide' : 'See the year' }));
+  w.appendChild(btn);
+  const box = el('div', { className: 'sig-year' }); box.hidden = !SIG_OPEN;
+  const said = el('p', { className: 'sig-said' }); said.setAttribute('aria-live', 'polite');
+  const months = el('div', { className: 'sig-months' }), by = {};
+  const tell = c => { said.textContent = sigDate(c.d, { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' }) + ': ' + c.why.map(x => sigSay(x[0], x[1])).join('. ') + '.'; };
+  cal.forEach(c => { (by[c.d.slice(0, 7)] = by[c.d.slice(0, 7)] || []).push(c); });
+  Object.keys(by).sort().forEach(k => {
+    const mo = el('div', { className: 'sig-month' }), grid = el('div', { className: 'sig-grid' });
+    mo.appendChild(el('p', { text: sigDate(k + '-15', { month: 'short', year: 'numeric' }) }));
+    const first = new Date(k + '-01T12:00:00').getDay(), lead = first === 0 || first === 6 ? 0 : first - 1;
+    const have = new Map(by[k].map(c => [c.d, c]));
+    for (let i = 0; i < lead; i++) grid.appendChild(el('span', { className: 'off' }));
+    const last = new Date(+k.slice(0, 4), +k.slice(5), 0).getDate();
+    for (let d = 1; d <= last; d++) {
+      const iso = k + '-' + String(d).padStart(2, '0'), dow = new Date(iso + 'T12:00:00').getDay(); if (dow === 0 || dow === 6) continue;
+      const c = have.get(iso);
+      if (!c) { grid.appendChild(el('span', { className: 'off' })); continue; }
+      if (!c.s) { grid.appendChild(el('span', { className: 'n' })); continue; }
+      const b = el('button', { className: 's' + (SIG_DAY === iso ? ' cur' : '') }); b.type = 'button'; b.setAttribute('aria-label', 'Signal on ' + sigDate(iso, { month: 'long', day: 'numeric', year: 'numeric' }));
+      b.onclick = () => { SIG_DAY = iso; grid.parentNode.parentNode.querySelectorAll('.cur').forEach(x => x.classList.remove('cur')); b.classList.add('cur'); tell(c); };
+      grid.appendChild(b);
+    }
+    mo.appendChild(grid); months.appendChild(mo);
+  });
+  const chosen = cal.find(c => c.s && c.d === SIG_DAY) || cal.filter(c => c.s).pop();
+  if (chosen) tell(chosen);
+  const key = el('p', { className: 'sig-key' }); [['s', 'Signal (tap for why)'], ['n', 'Noise'], ['off', 'Markets closed or outside the year']].forEach(([c, t]) => { const s = el('span'); s.appendChild(el('i', { className: c })); s.appendChild(document.createTextNode(t)); key.appendChild(s); });
+  box.appendChild(said); box.appendChild(months); box.appendChild(key);
+  box.appendChild(el('p', { className: 'sig-note', text: 'Days before Dec 30, 2026 were worked out afterwards with the same rule, using only what was known before each day.' }));
+  btn.onclick = () => { SIG_OPEN = !SIG_OPEN; box.hidden = !SIG_OPEN; btn.setAttribute('aria-expanded', SIG_OPEN); btn.lastChild.textContent = SIG_OPEN ? 'Hide' : 'See the year'; };
+  w.appendChild(box);
+  return w;
+}
 // Dec 30 (Jayden): Live Markets / Live Crypto is the first card on its tab.
 function boardFirst() { const b = mainPanel.querySelector('.price-board'); if (b) mainPanel.prepend(b); }
-function topLines(written, kind) { mainPanel.prepend(statusLine(written, kind)); const t = takeaway(kind); if (t) mainPanel.prepend(t); }
+function topLines(written, kind) { mainPanel.prepend(statusLine(written, kind)); const t = takeaway(kind); if (t) mainPanel.prepend(t); const sg = kind === 'crypto' ? null : buildSignal(); if (sg) mainPanel.prepend(sg); }
 // "In Motion" (sectors / crypto categories) sits right above Today's Themes.
 function motionAboveThemes() { const t = mainPanel.querySelector('[data-top="2"]'), m = mainPanel.querySelector('[data-motion="1"]'); if (m && t) t.before(m); }
 
@@ -4212,7 +4340,7 @@ async function generateBriefing() {
   const key = todayKey();
   // Draw as soon as the open tab's own data is here, then load the rest behind it.
   const prices = loadPrices();
-  await Promise.all([prices, activeTab in liveLoaded ? loadLive(activeTab) : null]);
+  await Promise.all([prices, loadSignal(), activeTab in liveLoaded ? loadLive(activeTab) : null]);
   generatedToday = true;
   TAB_CONFIG[activeTab].render(TAB_CONFIG[activeTab].data, key);
   await Promise.all([loadCryptoDirect(), ...Object.keys(liveLoaded).filter(t => !liveLoaded[t]).map(loadLive)]);
@@ -4294,7 +4422,7 @@ async function loadCryptoDirect() {
     if (activeTab === 'crypto') refreshOpenTab();
   } catch (e) { /* keep prices.json numbers */ }
 }
-function loadAllLive() { return Promise.all(Object.keys(liveLoaded).map(loadLive).concat(loadPrices().then(loadCryptoDirect))); }
+function loadAllLive() { return Promise.all(Object.keys(liveLoaded).map(loadLive).concat(loadPrices().then(loadCryptoDirect), loadSignal())); }
 let lastLoad = Date.now();
 const refreshAll = () => { lastLoad = Date.now(); return loadAllLive(); };
 setInterval(() => { if (!document.hidden) refreshAll(); }, 2 * 60 * 1000);
