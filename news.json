@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 11:20 AM ET",
+  "generated_at": "Dec 30, 2026, 11:22 AM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798647628033,
+  "updated_ts": 1798647767088,
   "articles": [
     {
       "title": "Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar",
@@ -306,18 +306,6 @@
       "ts": 1798628458000
     },
     {
-      "title": "Taxpayer takes the CRA to court after being punished for overcontributing to his TFSA",
-      "source": "Financial Post",
-      "url": "https://financialpost.com/personal-finance/taxes/taxpayer-takes-the-cra-to-court-after-being-punished-for-overcontributing-to-their-tfsa/",
-      "snippet": "After nearly 18 years of TFSA contributions and withdrawals, knowing your contribution limit going into 2027 is extremely important",
-      "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/1230-mg-tfsa.jpg",
-      "time": "Dec 30, 6:00 AM",
-      "region": "ca",
-      "topic": "Taxes & budgets",
-      "why": "Tax and benefit changes affect take-home pay and retirement savings.",
-      "ts": 1798628400000
-    },
-    {
       "title": "The best reverse mortgage rates in Canada right now",
       "source": "Financial Post",
       "url": "https://financialpost.com/real-estate/best-reverse-mortgage-rates-canada/",
@@ -327,6 +315,18 @@
       "region": "ca",
       "topic": "Housing",
       "why": "Housing is most Canadians’ biggest cost and a big part of what our banks earn.",
+      "ts": 1798628400000
+    },
+    {
+      "title": "Taxpayer takes the CRA to court after being punished for overcontributing to his TFSA",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/personal-finance/taxes/taxpayer-takes-the-cra-to-court-after-being-punished-for-overcontributing-to-their-tfsa/",
+      "snippet": "After nearly 18 years of TFSA contributions and withdrawals, knowing your contribution limit going into 2027 is extremely important",
+      "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/1230-mg-tfsa.jpg",
+      "time": "Dec 30, 6:00 AM",
+      "region": "ca",
+      "topic": "Taxes & budgets",
+      "why": "Tax and benefit changes affect take-home pay and retirement savings.",
       "ts": 1798628400000
     },
     {
@@ -1051,8 +1051,8 @@
     ],
     "economy": [
       "https://globalnews.ca/news/12209213/tax-moves-december-31/",
-      "https://financialpost.com/personal-finance/taxes/taxpayer-takes-the-cra-to-court-after-being-punished-for-overcontributing-to-their-tfsa/",
       "https://financialpost.com/real-estate/best-reverse-mortgage-rates-canada/",
+      "https://financialpost.com/personal-finance/taxes/taxpayer-takes-the-cra-to-court-after-being-punished-for-overcontributing-to-their-tfsa/",
       "https://www.bloomberg.com/news/articles/2026-12-30/ice-joins-race-with-kalshi-to-create-futures-tied-to-us-jobs-inflation-data",
       "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews",
       "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
@@ -1186,16 +1186,16 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [],
