@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 9:01 PM ET",
+  "generated_at": "Dec 29, 2026, 9:04 PM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798596080533,
+  "updated_ts": 1798596260040,
   "articles": [
     {
       "title": "Trump’s Cuba strikes echo Bay of Pigs as U.S. faces UN criticism. Live updates here.",
@@ -148,15 +148,15 @@
       "ts": 1798582731000
     },
     {
-      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-      "snippet": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108578786-1798564279610-108578786-1798564227454-gettyimages-2309367371-US-MIAMI-CHINA-XI_JINPING-G20_SUMMIT.jpg?v=1798564291&w=1920&h=1080",
-      "time": "Dec 29, 4:31 PM",
+      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "snippet": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108383342-1791581771772-Untitled-1.jpg?v=1791581785&w=1920&h=1080",
+      "time": "Dec 29, 4:53 PM",
       "coverage": 4,
       "region": "us",
-      "ts": 1798579907000
+      "ts": 1798581223000
     }
   ],
   "articles_ca": [
@@ -530,6 +530,7 @@
       "snippet": "Catch up on the stories we’re following today",
       "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/1225-bc-shomonov.jpg",
       "time": "Dec 29, 5:00 PM",
+      "coverage": 2,
       "region": "ca",
       "fin": true,
       "ts": 1798581613000
@@ -814,9 +815,7 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
     {
@@ -839,6 +838,15 @@
       "region": "ca",
       "snippet": "A bushy-tailed bandit has prompted a B.C. couple to rethink their holiday decorating choices.",
       "image": "https://www.cp24.com/resizer/v2/MVCXBBKEL5FQXKAVSADB22RKPE.jpeg?auth=174f022627196660cf881ebddd835f40a1894369268bb385ef7ddc9b527508d6&smart=true&width=1920&height=1080"
+    },
+    {
+      "time": "9:00 PM",
+      "title": "WSJ Markets — Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
+      "url": "https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?mod=rss_markets_main",
+      "ts": 1798596000000,
+      "region": "us",
+      "snippet": "As the startup soared, it quietly handed market-makers tools to avoid sharp bettors—and stretched the definition of its Wall Street clientele.",
+      "image": "https://images.wsj.net/im-44292767"
     },
     {
       "time": "8:58 PM",
@@ -923,25 +931,13 @@
       "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/06/642eaab2a6601f742108fe5720384713445a4004be3acce94752eaaf0c6a6426.jpg"
     },
     {
-      "time": "8:07 PM",
-      "title": "WSJ Markets — Nikkei Falls 0.2%, Dragged by Chip Stocks",
-      "url": "https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768?mod=rss_markets_main",
-      "ts": 1798592820000,
-      "region": "us",
-      "fin": true,
-      "snippet": "The Nikkei Stock Average was down 0.2% in early trade as declines in chip-related shares offset gains in auto stocks.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "8:00 PM",
-      "title": "Bloomberg — Modi’s Political Comeback Faces a Crucial Electoral Test in 2027",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/modi-s-political-comeback-faces-a-crucial-electoral-test-in-2027",
-      "ts": 1798592400000,
-      "region": "us",
-      "snippet": "Indian Prime Minister Narendra Modi is entering 2027 with a political resurgence that seemed unlikely just a few months ago.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
+      "time": "8:10 PM",
+      "title": "CP24 — Police release images of suspect wanted in downtown Toronto sexual assault",
+      "url": "https://www.cp24.com/local/toronto/2026/12/29/police-release-images-of-suspect-wanted-in-downtown-toronto-sexual-assault/",
+      "ts": 1798593008000,
+      "region": "ca",
+      "snippet": "Police are seeking help from the public after a victim was sexually assaulted by a stranger in downtown Toronto on Sunday.",
+      "image": "https://www.cp24.com/resizer/v2/6T5RTNBO4ZAE5HIXGNUFCDEQBU.jpg?auth=0a8f4b08c068fb1872a8662eb6dcdd346fc698c1b829f9239fe45362716a51a7&smart=true&width=1920&height=1080"
     }
   ]
 }
