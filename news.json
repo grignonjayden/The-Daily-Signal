@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 3:00 PM ET",
+  "generated_at": "Dec 30, 2026, 3:02 PM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798660815469,
+  "updated_ts": 1798660933307,
   "articles": [
     {
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -1012,7 +1012,7 @@
       "snippet": "Flight disruptions after the strike have resulted in Canadian airlines warning flyers of delays if travelling to Latin America and the Caribbean.",
       "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/74/3749f481-05ee-51f4-81a9-13f95b793fac/6b347c5e762bb.image.jpg?resize=300%2C200",
       "time": "Dec 29, 11:15 AM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "ca",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -1212,9 +1212,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en"
   ],
   "official": [
     {
@@ -1230,6 +1229,18 @@
   ],
   "ticker": [
     {
+      "time": "2:58 PM",
+      "title": "Bloomberg — Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video",
+      "ts": 1798660690000,
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "snippet": "Eric Rosengren, former president of the Federal Reserve Bank of Boston, says three Fed rate increases in 2027 is probably more likely due to persistent inflation during an interview on Bloomberg Television. (Source:…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "2:43 PM",
       "title": "CNBC — Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
       "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
@@ -1242,7 +1253,7 @@
     },
     {
       "time": "2:42 PM",
-      "title": "MarketWatch — Fed officials backed December rate hike, signaled support for future increases after inflation fight ‘stalled,’ minutes show",
+      "title": "MarketWatch — Fed officials backed more aggressive rate hikes after inflation fight ‘stalled,’ minutes show",
       "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
       "ts": 1798659720000,
       "region": "us",
@@ -1351,17 +1362,6 @@
       "why": "When the U.S. economy shifts, Canadian exports and stocks usually feel it.",
       "snippet": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
       "image": "https://image.cnbcfm.com/api/v1/image/108578868-1798577011766-gettyimages-1085852000-montana-greatfalls8415.jpeg?v=1798577041&w=1920&h=1080"
-    },
-    {
-      "time": "12:29 PM",
-      "title": "CityNews — Suspicious Polymarket bets hit big just before the US strike on Cuba",
-      "url": "https://toronto.citynews.ca/2026/12/30/suspicious-polymarket-bets-hit-big-just-before-the-us-strike-on-cuba/",
-      "ts": 1798651761000,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "snippet": "NEW YORK (AP) — A handful of Polymarket accounts made profitable bets days or minutes before the U.S. attack on Cuba, with one account earning at least $45,000 in profits, according to data compiled from the…",
-      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/84eb0cf5835ad655234719b0dfff298c5dc18c476b13cc1c671f4640e2b88939.jpg"
     }
   ]
 }
