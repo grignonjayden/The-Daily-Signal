@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 1:42 PM ET",
+  "generated_at": "Dec 30, 2026, 1:45 PM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798656175635,
+  "updated_ts": 1798656329808,
   "articles": [
     {
       "title": "Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar",
@@ -51,7 +51,7 @@
       "snippet": "CEO Curtis Frank will oversee Grogan's responsibilities on an interim basis",
       "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/maple-leaf-foods.jpg",
       "time": "Dec 30, 9:53 AM",
-      "coverage": 5,
+      "coverage": 6,
       "region": "ca",
       "topic": "Companies",
       "why": "Company news like this can move the stock and the Canadian funds that hold it.",
@@ -70,19 +70,6 @@
       "topic": "Metals & materials",
       "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
       "ts": 1798649880000
-    },
-    {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "snippet": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-      "time": "Dec 30, 5:47 AM",
-      "coverage": 6,
-      "region": "us",
-      "topic": "AI & chips",
-      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
-      "ts": 1798627655000
     },
     {
       "title": "Canadian LNG exports to non-U.S. countries increased 75%, says StatCan",
@@ -162,6 +149,19 @@
       "ts": 1798645320000
     },
     {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "snippet": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+      "time": "Dec 30, 5:47 AM",
+      "coverage": 5,
+      "region": "us",
+      "topic": "AI & chips",
+      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
+      "ts": 1798627655000
+    },
+    {
       "title": "Demand for cash surges after Ottawa’s cyberattack warnings",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-demand-for-cash-surges-after-ottawas-cyberattack-warnings/",
@@ -223,7 +223,7 @@
       "snippet": "CEO Curtis Frank will oversee Grogan's responsibilities on an interim basis",
       "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/maple-leaf-foods.jpg",
       "time": "Dec 30, 9:53 AM",
-      "coverage": 5,
+      "coverage": 6,
       "region": "ca",
       "topic": "Companies",
       "why": "Company news like this can move the stock and the Canadian funds that hold it.",
@@ -382,19 +382,6 @@
       "ts": 1798644618000
     },
     {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "snippet": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-      "time": "Dec 30, 5:47 AM",
-      "coverage": 6,
-      "region": "us",
-      "topic": "AI & chips",
-      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
-      "ts": 1798627655000
-    },
-    {
       "title": "Indonesia says it does not re-export Nvidia chips",
       "source": "CP24",
       "url": "https://www.cp24.com/news/world/2026/12/30/indonesia-says-it-does-not-re-export-nvidia-chips/",
@@ -420,6 +407,19 @@
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
       "ts": 1798645320000
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "snippet": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+      "time": "Dec 30, 5:47 AM",
+      "coverage": 5,
+      "region": "us",
+      "topic": "AI & chips",
+      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
+      "ts": 1798627655000
     },
     {
       "title": "Automaker Stellantis exits U.S. battery plant; sells stake to partner Samsung SDI",
@@ -1184,6 +1184,7 @@
   "feeds_failed": [
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
