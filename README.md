@@ -8,6 +8,7 @@ Financial news made easier: a free daily briefing for Canadians who don't work i
 Designed and built by Jayden Grignon.
 
 ## What's inside
+- **Daily Signal button** (header, every tab): the day in a few short blurbs: biggest story, markets, crypto, and Canada when a rate changes or something big happens. The story and Canada blurbs come from `daily_signal` in `markets.json`; rate changes come from `canada.json`.
 - **Markets and Crypto:** live prices, a plain-language mood for each index, sectors and the day's biggest moves.
 - **News:** only stories that can affect a portfolio or a money decision, in three lists: Canada, U.S. (with what it could mean for Canadian portfolios) and World (with how it reaches Canada). Also Controversial in Canada (money and policy debates, with a neutral question and other outlets' coverage), federal decisions and official releases.
 - **For you reel** (first circle in News story mode): how your own holdings moved, then the markets and crypto. Built on your device.

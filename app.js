@@ -836,47 +836,68 @@ function renderBriefing(data, dateKey) {
 }
 // Dec 30 (Jayden): Live Markets / Live Crypto is the first card on its tab.
 function boardFirst() { const b = mainPanel.querySelector('.price-board'); if (b) mainPanel.prepend(b); }
-// Dec 30 (Jayden): the second line of the Daily Signal says why the day looks the way it does, from the written update's own summary.
-// Skipped when that update was written before today's open, so yesterday's reason never sits beside today's prices.
-function marketWhy(written) {
-  const a = writeupAge(written && written.generated_at), line = written && Array.isArray(written.tldr) ? written.tldr[1] : '';
-  if (!line || !a || a.hours >= WRITEUP_MAX_H) return '';
-  const et = KT_ET(), tradingDay = !['Sat', 'Sun'].includes(et.dow) && US_MARKET_DAYS[et.date] !== 'closed';
-  if (!tradingDay || et.min < 570) return line;
-  const at = new Date(a.t).toLocaleTimeString('en-GB', { timeZone: 'America/Toronto', hour: '2-digit', minute: '2-digit' }), min = +at.slice(0, 2) * 60 + +at.slice(3);
-  if (new Date(a.t).toLocaleDateString('en-CA', { timeZone: 'America/Toronto' }) !== et.date || min < 570) return '';
-  return (min < (US_MARKET_DAYS[et.date] === 'early' ? 780 : 960) ? 'As of ' + a.time + ': ' : '') + line;
-}
 function topLines(written, kind) {
   mainPanel.prepend(statusLine(written, kind));
-  const t = takeaway(kind); if (!t) return;
-  mainPanel.prepend(kind === 'crypto' ? t : signalButton());
+  const t = kind === 'crypto' && takeaway(kind); if (t) mainPanel.prepend(t);
 }
-// Dec 30 (Jayden): the "Daily Signal" button. One tap opens today's market in two lines: what's happening, and why.
+/* --- Daily Signal button (Dec 30, Jayden): in the header, on every tab. One tap gives the whole day in a few short blurbs:
+   the biggest story, markets, crypto, and Canada only when something big happened. ---
+   The top story and Canada blurb come from markets.json "daily_signal" (written with each update). Rate changes are read
+   straight from canada.json, so they show up even if nobody has written about them yet. */
+const DS_RATE_DAYS = 3; // how long a rate change stays in the summary
 function signalBars() { const b = el('span', { className: 'ds-bars' }); b.setAttribute('aria-hidden', 'true'); for (let i = 0; i < 4; i++) b.appendChild(el('i')); return b; }
-function signalButton() {
-  const row = el('div', { className: 'ds-row' }), btn = el('button', { className: 'ds-btn' });
-  btn.type = 'button'; btn.setAttribute('aria-haspopup', 'dialog');
-  btn.appendChild(signalBars()); btn.appendChild(el('span', { text: 'Daily Signal' }));
-  btn.onclick = openSignal; row.appendChild(btn);
-  return row;
+function dsDaysAgo(text) { // days since the first "Dec 9, 2026" style date in a line
+  const m = String(text || '').match(/[A-Z][a-z]{2}\.? \d{1,2}, \d{4}/); if (!m) return Infinity;
+  const t = Date.parse(m[0].replace('.', '') + ' 12:00'); return isNaN(t) ? Infinity : Math.round((Date.parse(KT_ET().date + 'T12:00') - t) / 864e5);
+}
+function dsRates() {
+  const items = ((TAB_CONFIG.canada.data || {}).sections || []).flatMap(x => x.items || []), out = [];
+  const boc = items.find(i => /^Bank of Canada rate/.test(i.name)), prime = items.find(i => /^Prime rate/.test(i.name));
+  const ch = boc && String(boc.note).match(/(Raised|Cut) ([\d.]+) pts/);
+  if (ch) { const d = dsDaysAgo(boc.note.slice(boc.note.indexOf(ch[0]))); if (d >= 0 && d <= DS_RATE_DAYS) out.push({ title: 'Bank of Canada ' + (ch[1] === 'Cut' ? 'cut' : 'raised') + ' its rate to ' + boc.value, summary: 'That’s ' + (ch[1] === 'Cut' ? 'down ' : 'up ') + ch[2] + ' percentage points. Variable mortgages and lines of credit usually follow.', url: boc.url, source: 'Bank of Canada' }); }
+  if (prime && prime.delta && /up|down/.test(prime.delta.dir)) { const d = dsDaysAgo(prime.as_of); if (d >= 0 && d <= 7) out.push({ title: 'Prime rate is now ' + prime.value, summary: 'It went ' + prime.delta.dir + ' ' + prime.delta.value.replace('pts', 'percentage points') + ' in the latest weekly figures. Variable loans move with it.', url: prime.url, source: 'Bank of Canada' }); }
+  return out;
+}
+function dsParts() {
+  const m = TAB_CONFIG.markets.data || {}, age = writeupAge(m.generated_at), fresh = age && age.hours < WRITEUP_MAX_H;
+  const ds = fresh && m.daily_signal || {}, theme = fresh && (m.themes || [])[0], news = ((TAB_CONFIG.news.data || {}).articles || [])[0];
+  const ok = x => x && x.title ? x : null;
+  const story = ok(ds.story) || (theme ? { title: theme.title, summary: String(theme.summary).replace(/\s*\([^()]*\)\.?\s*$/, '.').replace(/\.\.$/, '.') } : news ? { title: news.title, summary: news.snippet || '', url: news.url, source: news.source } : null);
+  const line = kind => { const t = takeaway(kind); return t && { title: t.firstChild.textContent.trim().replace(/\.$/, ''), summary: t.childNodes[1].textContent.replace(/^the /, 'The ') }; };
+  const canada = dsRates().concat(ok(ds.canada) || []);
+  return { time: fresh ? age.label : '', groups: [['Biggest story', story ? [story] : [], 'top'], ['Canada', canada, 'ca'], ['Markets', [line('markets')].filter(Boolean)], ['Crypto', [line('crypto')].filter(Boolean)]].filter(g => g[1].length) };
 }
 function openSignal() {
-  const t = takeaway('markets'); if (!t) return; // read when tapped, so the numbers are the newest ones
-  const written = TAB_CONFIG.markets.data, why = marketWhy(written) || t.lastChild.textContent;
+  const { groups, time } = dsParts(), from = document.getElementById('dsBtn');
   const overlay = el('div', { className: 'info-overlay' }), box = el('div', { className: 'info-box ds-pop' });
   box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'Daily Signal');
-  const top = el('div', { className: 'ds-top' }); top.appendChild(signalBars()); top.appendChild(el('span', { text: 'Daily Signal' })); box.appendChild(top);
-  box.appendChild(el('h3', { text: t.firstChild.textContent.trim() }));
-  box.appendChild(el('p', { text: t.childNodes[1].textContent }));
-  box.appendChild(el('p', { className: 'ds-why', text: why }));
+  const top = el('div', { className: 'ds-top' }); top.appendChild(signalBars()); top.appendChild(el('span', { text: 'Daily Signal' }));
+  top.appendChild(el('small', { text: new Date().toLocaleDateString('en-CA', { timeZone: 'America/Toronto', weekday: 'short', month: 'short', day: 'numeric' }) })); box.appendChild(top);
+  if (!groups.length) box.appendChild(el('p', { text: 'Today’s summary is still loading. Try again in a moment.' }));
+  groups.forEach(([label, items, cls]) => {
+    const g = el('section', { className: 'ds-part ' + (cls || '') }), l = el('p', { className: 'ds-label' });
+    if (cls === 'ca') l.appendChild(svgIcon(ICONS.maple)); l.appendChild(document.createTextNode(label)); g.appendChild(l);
+    items.forEach(x => {
+      g.appendChild(el('h3', { text: x.title }));
+      const p = el('p', { text: x.summary || '' });
+      if (/^https:\/\//.test(x.url || '')) { p.appendChild(document.createTextNode(' ')); p.appendChild(el('a', { href: x.url, text: x.source || 'Source' })); }
+      g.appendChild(p);
+    });
+    box.appendChild(g);
+  });
+  if (time) box.appendChild(el('p', { className: 'ds-foot', text: 'Prices are live. Stories written ' + time + ' ET.' }));
   const close = el('button', { className: 'info-btn info-close', text: 'Got it' }); close.type = 'button';
-  const shut = () => { overlay.remove(); document.removeEventListener('keydown', onKey); const b = document.querySelector('.ds-btn'); if (b) b.focus({ preventScroll: true }); };
-  const onKey = e => { if (e.key === 'Escape') shut(); else if (e.key === 'Tab') { e.preventDefault(); close.focus(); } };
+  const shut = () => { overlay.remove(); document.removeEventListener('keydown', onKey); if (from) from.focus({ preventScroll: true }); };
+  const onKey = e => {
+    if (e.key === 'Escape') return shut();
+    if (e.key !== 'Tab') return;
+    const f = [...box.querySelectorAll('a, button')], a = f.indexOf(document.activeElement); e.preventDefault(); f[(a + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus();
+  };
   close.addEventListener('click', shut); overlay.addEventListener('click', e => { if (e.target === overlay) shut(); });
   document.addEventListener('keydown', onKey);
-  box.appendChild(close); overlay.appendChild(box); document.body.appendChild(overlay); close.focus();
+  box.appendChild(close); overlay.appendChild(box); document.body.appendChild(overlay); close.focus({ preventScroll: true }); box.scrollTop = 0;
 }
+(function () { const b = document.getElementById('dsBtn'); if (b) { b.prepend(signalBars()); b.onclick = openSignal; } })();
 // "In Motion" (sectors / crypto categories) sits right above Today's Themes.
 function motionAboveThemes() { const t = mainPanel.querySelector('[data-top="2"]'), m = mainPanel.querySelector('[data-motion="1"]'); if (m && t) t.before(m); }
 
