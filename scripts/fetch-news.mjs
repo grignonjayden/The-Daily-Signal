@@ -171,6 +171,7 @@ async function loadOne(feed, url) {
     return items;
   } catch (e) {
     st.fails++; st.error = e.message;
+    if (/HTTP 429/.test(e.message)) st.fails = Math.max(st.fails, REST_AFTER); // "too many requests": rest right away, keep showing its saved stories
     const kept = saved();
     console.warn(`${feed.source}: failed ${st.fails}x in a row, ${url} (${e.message}); using ${kept.length} saved stories`);
     feedStatus.push({ source: feed.source, url, ok: false, error: e.message });
