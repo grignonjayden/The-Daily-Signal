@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 4:51 AM ET",
+  "generated_at": "Dec 30, 2026, 4:53 AM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798624300891,
+  "updated_ts": 1798624415342,
   "articles": [
     {
       "title": "Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar",
@@ -18,19 +18,6 @@
       "ts": 1798571894000
     },
     {
-      "title": "Stock Futures Steady as Investors Look to Fed Minutes",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
-      "snippet": "U.S. stock futures were little moved and longer-dated Treasury yields rose ahead of the publication of minutes from the Fed’s December policy meeting later Wednesday.",
-      "image": "https://images.wsj.net/im-06354361",
-      "time": "Dec 30, 4:36 AM",
-      "coverage": 4,
-      "region": "us",
-      "topic": "Interest rates",
-      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
-      "ts": 1798623360000
-    },
-    {
       "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
@@ -42,6 +29,19 @@
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
       "ts": 1798616983000
+    },
+    {
+      "title": "Stock Futures Steady as Investors Look to Fed Minutes",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
+      "snippet": "U.S. stock futures were little moved and longer-dated Treasury yields rose ahead of the publication of minutes from the Fed’s December policy meeting later Wednesday.",
+      "image": "https://images.wsj.net/im-06354361",
+      "time": "Dec 30, 4:36 AM",
+      "coverage": 3,
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "ts": 1798623360000
     },
     {
       "title": "Maple Leaf Foods president and COO dies suddenly",
@@ -323,19 +323,6 @@
   ],
   "articles_us": [
     {
-      "title": "Stock Futures Steady as Investors Look to Fed Minutes",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
-      "snippet": "U.S. stock futures were little moved and longer-dated Treasury yields rose ahead of the publication of minutes from the Fed’s December policy meeting later Wednesday.",
-      "image": "https://images.wsj.net/im-06354361",
-      "time": "Dec 30, 4:36 AM",
-      "coverage": 4,
-      "region": "us",
-      "topic": "Interest rates",
-      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
-      "ts": 1798623360000
-    },
-    {
       "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
@@ -347,6 +334,19 @@
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
       "ts": 1798616983000
+    },
+    {
+      "title": "Stock Futures Steady as Investors Look to Fed Minutes",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
+      "snippet": "U.S. stock futures were little moved and longer-dated Treasury yields rose ahead of the publication of minutes from the Fed’s December policy meeting later Wednesday.",
+      "image": "https://images.wsj.net/im-06354361",
+      "time": "Dec 30, 4:36 AM",
+      "coverage": 3,
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "ts": 1798623360000
     },
     {
       "title": "How U.S. strikes on Cuba stoke more global economic uncertainty",
@@ -989,8 +989,8 @@
   ],
   "sections": {
     "stocks": [
-      "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
       "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
+      "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
       "https://www.ctvnews.ca/business/article/sptsx-composite-index-edges-slightly-higher-as-us-markets-lose-ground/",
       "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
       "https://www.ctvnews.ca/business/article/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
@@ -1013,8 +1013,8 @@
       "https://financialpost.com/economy/defence/defence-entrepreneur-stellantis-bailout-consumer-vehicle-canadians/"
     ],
     "rates": [
-      "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
-      "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+      "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main"
     ],
     "bonds": [
       "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
