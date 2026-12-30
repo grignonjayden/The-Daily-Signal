@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 29, 2026, 10:30 PM ET",
+  "generated_at": "Dec 29, 2026, 10:33 PM ET",
   "date_key": "2026-12-29",
-  "updated_ts": 1798601442156,
+  "updated_ts": 1798601622702,
   "articles": [
     {
       "title": "Trump’s Cuba strikes echo Bay of Pigs as U.S. faces UN criticism",
@@ -468,10 +468,10 @@
       "url": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260",
       "snippet": "",
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBS14K_L.jpg",
-      "time": "Dec 29, 10:06 PM",
+      "time": "Dec 29, 10:12 PM",
       "coverage": 2,
       "region": "us",
-      "ts": 1798599985000
+      "ts": 1798600361000
     },
     {
       "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters",
@@ -533,6 +533,17 @@
       "region": "ca",
       "fin": true,
       "ts": 1798581613000
+    },
+    {
+      "title": "Amazon’s low-price promise is about to go on trial",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/amazons-lowprice-promise-is-about-to-go-on-trial-5107078",
+      "snippet": "",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM6L1MW_1200_L.jpg",
+      "time": "Dec 29, 10:30 PM",
+      "region": "us",
+      "fin": true,
+      "ts": 1798601459000
     },
     {
       "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
@@ -617,18 +628,6 @@
       "affects": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "fin": true,
       "ts": 1798594380000
-    },
-    {
-      "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-      "snippet": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEM4D1J3_1200_L.jpg",
-      "time": "Dec 29, 7:05 PM",
-      "region": "us",
-      "affects": "Fed moves tend to push the loonie, Canadian bond yields and mortgage rates.",
-      "fin": true,
-      "ts": 1798589100000
     },
     {
       "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
@@ -812,11 +811,11 @@
   ],
   "feeds_failed": [
     "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
@@ -832,6 +831,15 @@
     }
   ],
   "ticker": [
+    {
+      "time": "10:41 PM",
+      "title": "CP24 — Monster storms take aim at California with huge amounts of rain and snow possible",
+      "url": "https://www.cp24.com/news/world/2026/12/29/monster-storms-take-aim-at-california-with-huge-amounts-of-rain-and-snow-possible/",
+      "ts": 1798602097000,
+      "region": "us",
+      "snippet": "A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on California on Tuesday while the East Coast continued to dig out from a nor’easter that left…",
+      "image": "https://www.cp24.com/resizer/v2/6UEDAGWIQZLBB3LNAP4POF5BVY.jpg?auth=55fc82d5a479834d72b1318cc2c6c0350926a7d39ee5c5edf72307dd48c6d5fe&smart=true&width=1400&height=933"
+    },
     {
       "time": "10:26 PM",
       "title": "CNBC — Claude Desktop privacy backlash tests Anthropic’s safety pitch",
@@ -928,16 +936,6 @@
       "ts": 1798598548000,
       "region": "world",
       "image": "https://content-media.investing.com/news/moved_LYNXNPEM9T1B5_L.jpg"
-    },
-    {
-      "time": "9:30 PM",
-      "title": "Bloomberg — Pharma Leads India’s 2026 Winners as IT Takes a Hit",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-30/pharma-leads-india-s-2026-winners-as-it-takes-a-hit",
-      "ts": 1798597858000,
-      "region": "world",
-      "snippet": "Reliance Industries is headed for its worst year since 2011, shedding more than 20%.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
