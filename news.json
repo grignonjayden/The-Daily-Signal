@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 5:14 AM ET",
+  "generated_at": "Dec 30, 2026, 5:16 AM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798625698147,
+  "updated_ts": 1798625812092,
   "articles": [
     {
       "title": "Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar",
@@ -18,6 +18,19 @@
       "ts": 1798571894000
     },
     {
+      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "snippet": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108575470-1797865272963-gettyimages-2310363953-AFP_E36H9T6.jpeg?v=1797865326&w=1920&h=1080",
+      "time": "Dec 30, 5:15 AM",
+      "coverage": 4,
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "ts": 1798625702000
+    },
+    {
       "title": "Stock Futures Steady as Investors Look to Fed Minutes",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
@@ -29,19 +42,6 @@
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
       "ts": 1798623360000
-    },
-    {
-      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "snippet": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108575470-1797865272963-gettyimages-2310363953-AFP_E36H9T6.jpeg?v=1797865326&w=1920&h=1080",
-      "time": "Dec 30, 2:49 AM",
-      "coverage": 4,
-      "region": "us",
-      "topic": "Interest rates",
-      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
-      "ts": 1798616983000
     },
     {
       "title": "Maple Leaf Foods president and COO dies suddenly",
@@ -63,7 +63,7 @@
       "snippet": "The U.S. strikes on Cuba are the latest point of geopolitical tension set to entrench uncertainty worldwide — including for Canada.",
       "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177517987-e1798563758112.jpg?quality=65&#038;strip=all",
       "time": "Dec 29, 1:08 PM",
-      "coverage": 9,
+      "coverage": 10,
       "region": "us",
       "topic": "Economy",
       "why": "When the U.S. economy shifts, Canadian exports and stocks usually feel it.",
@@ -289,7 +289,7 @@
       "snippet": "Flight times are expected to be longer as airlines adjust routes to avoid Cuban airspace",
       "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/airlines-1229-ph.jpg",
       "time": "Dec 29, 2:00 PM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "ca",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -322,6 +322,19 @@
   ],
   "articles_us": [
     {
+      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "snippet": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108575470-1797865272963-gettyimages-2310363953-AFP_E36H9T6.jpeg?v=1797865326&w=1920&h=1080",
+      "time": "Dec 30, 5:15 AM",
+      "coverage": 4,
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "ts": 1798625702000
+    },
+    {
       "title": "Stock Futures Steady as Investors Look to Fed Minutes",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
@@ -335,26 +348,13 @@
       "ts": 1798623360000
     },
     {
-      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "snippet": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108575470-1797865272963-gettyimages-2310363953-AFP_E36H9T6.jpeg?v=1797865326&w=1920&h=1080",
-      "time": "Dec 30, 2:49 AM",
-      "coverage": 4,
-      "region": "us",
-      "topic": "Interest rates",
-      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
-      "ts": 1798616983000
-    },
-    {
       "title": "How U.S. strikes on Cuba stoke more global economic uncertainty",
       "source": "Global News",
       "url": "https://globalnews.ca/news/12208867/cuba-strikes-economy-canada/",
       "snippet": "The U.S. strikes on Cuba are the latest point of geopolitical tension set to entrench uncertainty worldwide — including for Canada.",
       "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177517987-e1798563758112.jpg?quality=65&#038;strip=all",
       "time": "Dec 29, 1:08 PM",
-      "coverage": 9,
+      "coverage": 10,
       "region": "us",
       "topic": "Economy",
       "why": "When the U.S. economy shifts, Canadian exports and stocks usually feel it.",
@@ -1022,8 +1022,8 @@
       "https://financialpost.com/economy/defence/defence-entrepreneur-stellantis-bailout-consumer-vehicle-canadians/"
     ],
     "rates": [
-      "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
-      "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+      "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main"
     ],
     "bonds": [
       "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
