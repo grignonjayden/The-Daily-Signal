@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 5:58 AM ET",
+  "generated_at": "Dec 30, 2026, 6:00 AM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798628295195,
+  "updated_ts": 1798628409275,
   "articles": [
     {
       "title": "Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar",
@@ -109,19 +109,6 @@
       "ts": 1798567684000
     },
     {
-      "title": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews",
-      "snippet": "The secretive conglomerate that bankrolls Cuba’s armed forces is facing a cash squeeze.",
-      "image": "https://images.wsj.net/im-09851960",
-      "time": "Dec 29, 10:00 PM",
-      "coverage": 5,
-      "region": "world",
-      "topic": "Economy",
-      "why": "Growth in big economies drives demand for Canadian oil, metals and grain.",
-      "ts": 1798599600000
-    },
-    {
       "title": "Ontario’s top court sides with Mobilicity investors in spectrum resale suit against Ottawa",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-ontario-court-of-appeal-decision-mobility-investors-lawsuit-ottawa/",
@@ -159,6 +146,19 @@
       "topic": "AI & chips",
       "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
       "ts": 1798627655000
+    },
+    {
+      "title": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews",
+      "snippet": "The secretive conglomerate that bankrolls Cuba’s armed forces is facing a cash squeeze.",
+      "image": "https://images.wsj.net/im-09851960",
+      "time": "Dec 29, 10:00 PM",
+      "coverage": 4,
+      "region": "world",
+      "topic": "Economy",
+      "why": "Growth in big economies drives demand for Canadian oil, metals and grain.",
+      "ts": 1798599600000
     },
     {
       "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
@@ -535,7 +535,7 @@
       "snippet": "The secretive conglomerate that bankrolls Cuba’s armed forces is facing a cash squeeze.",
       "image": "https://images.wsj.net/im-09851960",
       "time": "Dec 29, 10:00 PM",
-      "coverage": 5,
+      "coverage": 4,
       "region": "world",
       "topic": "Economy",
       "why": "Growth in big economies drives demand for Canadian oil, metals and grain.",
@@ -1027,8 +1027,8 @@
       "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b?mod=rss_markets_main"
     ],
     "economy": [
-      "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews",
       "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
+      "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews",
       "https://www.bloomberg.com/news/articles/2026-12-30/spanish-inflation-slows-to-nine-month-low-in-final-take-of-2026",
       "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
       "https://www.bloomberg.com/news/articles/2026-12-30/japan-s-takaichi-touts-stock-gain-benefits-for-broader-economy",
@@ -1165,7 +1165,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en"
   ],
   "official": [],
   "ticker": [
