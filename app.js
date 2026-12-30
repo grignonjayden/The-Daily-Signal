@@ -836,7 +836,7 @@ function renderBriefing(data, dateKey) {
 }
 // Dec 30 (Jayden): Live Markets / Live Crypto is the first card on its tab.
 function boardFirst() { const b = mainPanel.querySelector('.price-board'); if (b) mainPanel.prepend(b); }
-// Dec 30 (Jayden): the second line at the top of Markets says why the day looks the way it does, from the written update's own summary.
+// Dec 30 (Jayden): the second line of the Daily Signal says why the day looks the way it does, from the written update's own summary.
 // Skipped when that update was written before today's open, so yesterday's reason never sits beside today's prices.
 function marketWhy(written) {
   const a = writeupAge(written && written.generated_at), line = written && Array.isArray(written.tldr) ? written.tldr[1] : '';
@@ -847,7 +847,36 @@ function marketWhy(written) {
   if (new Date(a.t).toLocaleDateString('en-CA', { timeZone: 'America/Toronto' }) !== et.date || min < 570) return '';
   return (min < (US_MARKET_DAYS[et.date] === 'early' ? 780 : 960) ? 'As of ' + a.time + ': ' : '') + line;
 }
-function topLines(written, kind) { mainPanel.prepend(statusLine(written, kind)); const t = takeaway(kind), why = t && kind !== 'crypto' && marketWhy(written); if (why) t.lastChild.replaceWith(el('small', { className: 'why', text: why })); if (t) mainPanel.prepend(t); }
+function topLines(written, kind) {
+  mainPanel.prepend(statusLine(written, kind));
+  const t = takeaway(kind); if (!t) return;
+  mainPanel.prepend(kind === 'crypto' ? t : signalButton());
+}
+// Dec 30 (Jayden): the "Daily Signal" button. One tap opens today's market in two lines: what's happening, and why.
+function signalBars() { const b = el('span', { className: 'ds-bars' }); b.setAttribute('aria-hidden', 'true'); for (let i = 0; i < 4; i++) b.appendChild(el('i')); return b; }
+function signalButton() {
+  const row = el('div', { className: 'ds-row' }), btn = el('button', { className: 'ds-btn' });
+  btn.type = 'button'; btn.setAttribute('aria-haspopup', 'dialog');
+  btn.appendChild(signalBars()); btn.appendChild(el('span', { text: 'Daily Signal' }));
+  btn.onclick = openSignal; row.appendChild(btn);
+  return row;
+}
+function openSignal() {
+  const t = takeaway('markets'); if (!t) return; // read when tapped, so the numbers are the newest ones
+  const written = TAB_CONFIG.markets.data, why = marketWhy(written) || t.lastChild.textContent;
+  const overlay = el('div', { className: 'info-overlay' }), box = el('div', { className: 'info-box ds-pop' });
+  box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'Daily Signal');
+  const top = el('div', { className: 'ds-top' }); top.appendChild(signalBars()); top.appendChild(el('span', { text: 'Daily Signal' })); box.appendChild(top);
+  box.appendChild(el('h3', { text: t.firstChild.textContent.trim() }));
+  box.appendChild(el('p', { text: t.childNodes[1].textContent }));
+  box.appendChild(el('p', { className: 'ds-why', text: why }));
+  const close = el('button', { className: 'info-btn info-close', text: 'Got it' }); close.type = 'button';
+  const shut = () => { overlay.remove(); document.removeEventListener('keydown', onKey); const b = document.querySelector('.ds-btn'); if (b) b.focus({ preventScroll: true }); };
+  const onKey = e => { if (e.key === 'Escape') shut(); else if (e.key === 'Tab') { e.preventDefault(); close.focus(); } };
+  close.addEventListener('click', shut); overlay.addEventListener('click', e => { if (e.target === overlay) shut(); });
+  document.addEventListener('keydown', onKey);
+  box.appendChild(close); overlay.appendChild(box); document.body.appendChild(overlay); close.focus();
+}
 // "In Motion" (sectors / crypto categories) sits right above Today's Themes.
 function motionAboveThemes() { const t = mainPanel.querySelector('[data-top="2"]'), m = mainPanel.querySelector('[data-motion="1"]'); if (m && t) t.before(m); }
 
