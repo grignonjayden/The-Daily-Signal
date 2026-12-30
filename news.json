@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 2:54 PM ET",
+  "generated_at": "Dec 30, 2026, 2:56 PM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798660471740,
+  "updated_ts": 1798660587149,
   "articles": [
     {
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -58,18 +58,17 @@
       "ts": 1798641357000
     },
     {
-      "title": "Gold Futures Lose Ground As U.S. Dollar Gains",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
-      "snippet": "Gold futures were lower as the U.S. dollar hit a fresh 21-month high, with the market awaiting the minutes of the Fed’s December meeting for more clues to the interest-rate outlook.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 11:58 AM",
-      "coverage": 5,
-      "region": "world",
-      "topic": "Metals & materials",
-      "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
-      "ts": 1798649880000
+      "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+      "snippet": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-fed-minutes-gljm/30dc-fed-minutes-gljm-mediumSquareAt3X.jpg",
+      "time": "Dec 30, 2:49 PM",
+      "coverage": 2,
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "ts": 1798660174000
     },
     {
       "title": "Automaker Stellantis exits U.S. battery plant; sells stake to partner Samsung SDI",
@@ -381,6 +380,19 @@
       "ts": 1798659821000
     },
     {
+      "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+      "snippet": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-fed-minutes-gljm/30dc-fed-minutes-gljm-mediumSquareAt3X.jpg",
+      "time": "Dec 30, 2:49 PM",
+      "coverage": 2,
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "ts": 1798660174000
+    },
+    {
       "title": "Automaker Stellantis exits U.S. battery plant; sells stake to partner Samsung SDI",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/business/article/automaker-stellantis-exits-us-battery-plant-sells-stake-to-partner-samsung-sdi/",
@@ -485,18 +497,6 @@
       "ts": 1798606813000
     },
     {
-      "title": "The Fed, A.I. and Other Big Questions for 2027",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
-      "snippet": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30db-questions-2027-trade-cgfq/30db-questions-2027-trade-cgfq-mediumSquareAt3X.jpg",
-      "time": "Dec 30, 7:16 AM",
-      "region": "us",
-      "topic": "Interest rates",
-      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
-      "ts": 1798633006000
-    },
-    {
       "title": "Cybersecurity Stocks Lift Tech After Google Gemini Hack",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/videos/2026-12-30/bloomberg-surveillance-12-30-2026-video",
@@ -550,20 +550,6 @@
   ],
   "articles_world": [
     {
-      "title": "Gold Futures Lose Ground As U.S. Dollar Gains",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
-      "snippet": "Gold futures were lower as the U.S. dollar hit a fresh 21-month high, with the market awaiting the minutes of the Fed’s December meeting for more clues to the interest-rate outlook.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 11:58 AM",
-      "coverage": 5,
-      "region": "world",
-      "topic": "Metals & materials",
-      "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
-      "ts": 1798649880000
-    },
-    {
       "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
@@ -612,6 +598,19 @@
       "topic": "AI & chips",
       "why": "Asian chipmakers supply the AI boom, so this can move tech stocks in global funds.",
       "ts": 1798638022000
+    },
+    {
+      "title": "Gold Futures Settle Lower as Dollar Gains",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
+      "snippet": "Gold futures lost ground as the U.S. dollar gained for a third consecutive session.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 2:53 PM",
+      "region": "world",
+      "topic": "Metals & materials",
+      "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
+      "ts": 1798660380000
     },
     {
       "title": "Covert Oil Transfers Shift South as Iran Raises Gulf Tanker Risk",
@@ -854,6 +853,18 @@
       "ts": 1798606824000
     },
     {
+      "title": "The Fed, A.I. and Other Big Questions for 2027",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+      "snippet": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30db-questions-2027-trade-cgfq/30db-questions-2027-trade-cgfq-mediumSquareAt3X.jpg",
+      "time": "Dec 30, 7:16 AM",
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "ts": 1798633006000
+    },
+    {
       "title": "Stocks Fall After Hawkish Fed Minutes: Markets Wrap",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
@@ -1084,6 +1095,7 @@
     ],
     "rates": [
       "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
       "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
       "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
@@ -1109,11 +1121,11 @@
       "https://financialpost.com/business-essentials/cybersecurity-and-ai-how-microsoft-meets-a-changing-tech-landscape/"
     ],
     "commodities": [
-      "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
       "https://www.wsj.com/business/energy-oil/oil-prices-fall-despite-fresh-houthi-strikes-43bb5f7e?mod=pls_whats_news_us_business_f",
       "https://www.cp24.com/local/toronto/2026/12/30/disgusting-thieves-steal-80-year-old-toronto-mans-gold-crucifix-from-around-his-neck/",
       "https://www.cp24.com/politics/queens-park/2026/12/30/what-are-the-new-lithium-ion-battery-rules-in-ontario/",
       "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+      "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
       "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78?mod=rss_markets_main",
       "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
       "https://www.theglobeandmail.com/investing/article-china-could-rescue-oil-again-in-2027-opec-may-not-want-it-to/",
