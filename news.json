@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 7:58 AM ET",
+  "generated_at": "Dec 30, 2026, 8:00 AM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798635500663,
+  "updated_ts": 1798635614616,
   "articles": [
     {
       "title": "Kering shares fall after CEO, Gucci boss say customers were milked ‘like cows,’ ‘ripped off’ in leaked video",
@@ -666,6 +666,19 @@
       "ts": 1798610413000
     },
     {
+      "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
+      "snippet": "China bought more than 700,000 metric tons of U.S. soybeans overnight, Reuters reported, bringing Beijing closer ​to fulfilling its annual ​commitment.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108231089-17640057132025-11-24t173240z_2143659960_rc243iayje2q_rtrmadp_0_usa-agriculture-deals.jpeg?v=1764005734&w=1920&h=1080",
+      "time": "Dec 29, 7:53 AM",
+      "coverage": 4,
+      "region": "world",
+      "topic": "Trade",
+      "why": "Trade fights can raise prices here and move the global stocks in Canadian funds.",
+      "ts": 1798548828000
+    },
+    {
       "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
@@ -713,19 +726,6 @@
       "topic": "Markets",
       "why": "Overseas markets often set the tone for the TSX open and move international funds.",
       "ts": 1798606287000
-    },
-    {
-      "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
-      "snippet": "China bought more than 700,000 metric tons of U.S. soybeans overnight, Reuters reported, bringing Beijing closer ​to fulfilling its annual ​commitment.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108231089-17640057132025-11-24t173240z_2143659960_rc243iayje2q_rtrmadp_0_usa-agriculture-deals.jpeg?v=1764005734&w=1920&h=1080",
-      "time": "Dec 29, 7:53 AM",
-      "coverage": 3,
-      "region": "world",
-      "topic": "Trade",
-      "why": "Trade fights can raise prices here and move the global stocks in Canadian funds.",
-      "ts": 1798548828000
     }
   ],
   "articles_more": [
@@ -1202,13 +1202,13 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [],
