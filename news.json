@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 4:42 PM ET",
+  "generated_at": "Dec 30, 2026, 4:44 PM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798666950373,
+  "updated_ts": 1798667074149,
   "articles": [
     {
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -23,26 +23,12 @@
       "snippet": "Canada’s main stock index fell more than 200 points on Wednesday, driven by weakness in basic materials stocks, while markets in the U.S. were also in the red.",
       "image": "https://www.ctvnews.ca/resizer/v2/MGKPEJLCGTWQ7CNWQPLHLCCC5Y.jpg?auth=0398586ef172f8eb768a4cdc78fd735386a721601366e550c8be77295938fa8a&smart=true&width=1400&height=933",
       "time": "Dec 30, 4:36 PM",
-      "coverage": 4,
+      "coverage": 5,
       "region": "ca",
       "canus": true,
       "topic": "Markets",
       "why": "This is the direct read on Canadian stocks, index funds and most pensions.",
       "ts": 1798666563000
-    },
-    {
-      "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
-      "snippet": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies,…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 4:20 PM",
-      "coverage": 6,
-      "region": "us",
-      "topic": "Markets",
-      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798665650000
     },
     {
       "title": "Maple Leaf Foods president and chief operating officer Adam Grogan dies",
@@ -70,6 +56,20 @@
       "topic": "Trade",
       "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
       "ts": 1798641357000
+    },
+    {
+      "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
+      "snippet": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies,…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 4:20 PM",
+      "coverage": 5,
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798665650000
     },
     {
       "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
@@ -195,7 +195,7 @@
       "snippet": "Canada’s main stock index fell more than 200 points on Wednesday, driven by weakness in basic materials stocks, while markets in the U.S. were also in the red.",
       "image": "https://www.ctvnews.ca/resizer/v2/MGKPEJLCGTWQ7CNWQPLHLCCC5Y.jpg?auth=0398586ef172f8eb768a4cdc78fd735386a721601366e550c8be77295938fa8a&smart=true&width=1400&height=933",
       "time": "Dec 30, 4:36 PM",
-      "coverage": 4,
+      "coverage": 5,
       "region": "ca",
       "canus": true,
       "topic": "Markets",
@@ -390,7 +390,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 30, 4:20 PM",
-      "coverage": 6,
+      "coverage": 5,
       "region": "us",
       "topic": "Markets",
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
@@ -1053,8 +1053,8 @@
   ],
   "sections": {
     "stocks": [
-      "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
       "https://www.ctvnews.ca/business/article/sptsx-composite-index-drops-in-wednesday-trading-us-markets-also-down/",
+      "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
       "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
       "https://www.ctvnews.ca/business/article/volatile-ai-stocks-should-cause-investors-to-check-their-exposure-experts-say/",
       "https://www.bloomberg.com/news/videos/2026-12-30/bloomberg-surveillance-12-30-2026-video",
@@ -1209,14 +1209,14 @@
   ],
   "ticker": [
     {
-      "time": "4:15 PM",
+      "time": "4:41 PM",
       "title": "CTV News — Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
       "url": "https://www.ctvnews.ca/business/article/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/",
-      "ts": 1798665312000,
+      "ts": 1798666893000,
       "region": "us",
       "topic": "Markets",
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "snippet": "U.S. stocks fell for the third day in a row, deepening Wall Street’s losses in the final stretch of 2026.",
+      "snippet": "U.S. stocks closed lower Wednesday for the third day in a row, deepening Wall Street’s losses in the final stretch of 2026.",
       "image": "https://www.ctvnews.ca/resizer/v2/ZHOZUJSEVOOQIN3VQ6ZLWQJDQA.jpg?auth=71dd5fb03352cca6d67f7d3a0ca079f478b12b278a6017a860eedd69435ced89&smart=true&width=1400&height=933"
     },
     {
