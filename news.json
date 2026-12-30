@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 3:34 AM ET",
+  "generated_at": "Dec 30, 2026, 3:37 AM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798619697102,
+  "updated_ts": 1798619824401,
   "articles": [
     {
       "title": "Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar",
@@ -111,6 +111,20 @@
       "ts": 1798593060000
     },
     {
+      "title": "Spanish Inflation Slows to Nine-Month Low in Final Take of 2026",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/spanish-inflation-slows-to-nine-month-low-in-final-take-of-2026",
+      "snippet": "Spanish inflation slowed more than anticipated to a nine-month low in the first glimpse of data from a eurozone economy as the year drew to a close.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 3:00 AM",
+      "coverage": 2,
+      "region": "us",
+      "topic": "Cost of living",
+      "why": "U.S. inflation steers the Fed, which feeds into Canadian mortgage rates and stocks.",
+      "ts": 1798617600000
+    },
+    {
       "title": "Ontario trade minister to spend most of January in U.S. for tariff talks",
       "source": "CP24",
       "url": "https://www.cp24.com/politics/queens-park/2026/12/30/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks/",
@@ -134,19 +148,6 @@
       "topic": "Cost of living",
       "why": "Inflation abroad can raise import prices here and shift global interest rates.",
       "ts": 1798618834000
-    },
-    {
-      "title": "Spanish Inflation Slows to Nine-Month Low in Final Take of 2026",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/spanish-inflation-slows-to-nine-month-low-in-final-take-of-2026",
-      "snippet": "Spanish inflation slowed more than anticipated to a nine-month low in the first glimpse of data from a eurozone economy as the year drew to a close.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 3:00 AM",
-      "region": "us",
-      "topic": "Cost of living",
-      "why": "U.S. inflation steers the Fed, which feeds into Canadian mortgage rates and stocks.",
-      "ts": 1798617600000
     },
     {
       "title": "Porter pilots deal may strain airline’s finances",
@@ -354,6 +355,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 30, 3:00 AM",
+      "coverage": 2,
       "region": "us",
       "topic": "Cost of living",
       "why": "U.S. inflation steers the Fed, which feeds into Canadian mortgage rates and stocks.",
@@ -1020,8 +1022,8 @@
     ],
     "economy": [
       "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews",
-      "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
       "https://www.bloomberg.com/news/articles/2026-12-30/spanish-inflation-slows-to-nine-month-low-in-final-take-of-2026",
+      "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
       "https://www.bloomberg.com/news/articles/2026-12-30/japan-s-takaichi-touts-stock-gain-benefits-for-broader-economy",
       "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
       "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
@@ -1155,10 +1157,10 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [],
   "ticker": [
