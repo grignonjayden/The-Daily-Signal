@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 6:02 AM ET",
+  "generated_at": "Dec 30, 2026, 6:04 AM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798628527613,
+  "updated_ts": 1798628642227,
   "articles": [
     {
       "title": "Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar",
@@ -68,6 +68,19 @@
       "topic": "Companies",
       "why": "Company news like this can move the stock and the Canadian funds that hold it.",
       "ts": 1798576275000
+    },
+    {
+      "title": "World shares are mixed after a pullback in major tech stocks drags Wall Street lower",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/world-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-street-lower/",
+      "snippet": "World shares were mixed Wednesday after another pullback in major technology stocks dragged Wall Street lower.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/KAGUPTRTCHXZKRJYXGIROXDXF4.jpg?auth=5e3b56fe1b76861d47ba90ecd4f9b68ba9303c734fc90e8b582ab332864061cd&smart=true&width=1400&height=933",
+      "time": "Dec 30, 6:01 AM",
+      "coverage": 4,
+      "region": "world",
+      "topic": "Markets",
+      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
+      "ts": 1798628483000
     },
     {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -171,19 +184,6 @@
       "topic": "Public spending",
       "why": "This can move U.S. companies and bond yields that Canadian funds are tied to.",
       "ts": 1798625825000
-    },
-    {
-      "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-      "snippet": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/29int-cuba-live-shipping/11int-Cuba-WTK-thml-mediumSquareAt3X.jpg",
-      "time": "Dec 29, 12:31 PM",
-      "coverage": 6,
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798565460000
     }
   ],
   "articles_ca": [
@@ -462,6 +462,19 @@
       "ts": 1798623600000
     },
     {
+      "title": "How Wealthy Investors Protect Their Money From Calls to Tax the Rich",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/features/2026-12-30/how-wealthy-investors-protect-their-money-from-calls-to-tax-the-rich",
+      "snippet": "In blue-wave America, from New York City Hall to Capitol Hill, a tax-the-rich politics is starting to take hold. As it happens, a rapidly growing Wall Street industry is ready for it.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 6:00 AM",
+      "region": "us",
+      "topic": "Taxes & budgets",
+      "why": "This can move bond yields and the U.S. stocks many RRSPs and TFSAs hold.",
+      "ts": 1798628428000
+    },
+    {
       "title": "Nvidia’s grip on AI market loosens as Huang’s troubles persist",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/business/article/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/",
@@ -512,21 +525,22 @@
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "ts": 1798616068000
-    },
-    {
-      "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-      "snippet": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
-      "image": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-mediumSquareAt3X.jpg",
-      "time": "Dec 30, 5:18 AM",
-      "region": "us",
-      "topic": "AI & chips",
-      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
-      "ts": 1798625907000
     }
   ],
   "articles_world": [
+    {
+      "title": "World shares are mixed after a pullback in major tech stocks drags Wall Street lower",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/world-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-street-lower/",
+      "snippet": "World shares were mixed Wednesday after another pullback in major technology stocks dragged Wall Street lower.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/KAGUPTRTCHXZKRJYXGIROXDXF4.jpg?auth=5e3b56fe1b76861d47ba90ecd4f9b68ba9303c734fc90e8b582ab332864061cd&smart=true&width=1400&height=933",
+      "time": "Dec 30, 6:01 AM",
+      "coverage": 4,
+      "region": "world",
+      "topic": "Markets",
+      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
+      "ts": 1798628483000
+    },
     {
       "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
       "source": "WSJ Markets",
@@ -605,6 +619,19 @@
       "ts": 1798618680000
     },
     {
+      "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal",
+      "snippet": "Sumitomo Mitsui Financial Group Inc. agreed to acquire a controlling stake in Yes Bank Ltd. in a $5.7 billion deal, marking a major expansion of the Japanese lender’s presence in India and the biggest foreign…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 5:00 AM",
+      "region": "world",
+      "topic": "Banks",
+      "why": "Stress in banking abroad can spread quickly to bank stocks and credit everywhere.",
+      "ts": 1798624832000
+    },
+    {
       "title": "Japan’s Takaichi Touts Stock Gain Benefits for Wider Economy",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/japan-s-takaichi-touts-stock-gain-benefits-for-broader-economy",
@@ -616,19 +643,6 @@
       "topic": "Economy",
       "why": "Growth in big economies drives demand for Canadian oil, metals and grain.",
       "ts": 1798613915000
-    },
-    {
-      "title": "Top India State Refiners Shift All Dollar Buying to Open Market",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/top-india-state-refiners-shift-all-dollar-buying-to-open-market",
-      "snippet": "India’s two biggest state-run refiners — Indian Oil Corp. and Bharat Petroleum Corp. — are now sourcing all the dollars they need for crude purchases from the open market, according to people familiar with the matter.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 1:28 AM",
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798612138000
     },
     {
       "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
@@ -680,29 +694,17 @@
       "ts": 1798614014000
     },
     {
-      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-      "snippet": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-      "image": "https://image.cnbcfm.com/api/v1/image/107382956-1709690614417-gettyimages-1825446408-cfoto-chinasto231205_npoPQ.jpeg?v=1710317374&w=1920&h=1080",
-      "time": "Dec 29, 11:51 PM",
+      "title": "New Stratus Energy secures majority stakes in two Venezuela oil contracts",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-new-stratus-energy-secures-majority-stakes-in-two-venezuela-oil/",
+      "snippet": "Canadian oil and gas producer also advanced efforts to close a delayed acquisition in Colombia",
+      "image": "https://www.theglobeandmail.com/resizer/v2/FGITNA76OVG2JAPDSPU2V5PY54.JPG?auth=6fc12bddcadb66d3ef9bbba970fb4f8054d7d2d8a00b2d6f8256a8ce501ba009&smart=true&width=6208&height=4142",
+      "time": "Dec 29, 7:28 AM",
+      "coverage": 4,
       "region": "world",
-      "topic": "Markets",
-      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
-      "ts": 1798606287000
-    },
-    {
-      "title": "5 global economic risks in 2027",
-      "source": "DW",
-      "url": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-bus-2091-rdf",
-      "snippet": "Major cracks in energy, trade, inflation, AI and government debt were exposed in 2026. Will the new year bring the turnaround the world needs, or will something finally give?",
-      "image": "https://static.dw.com/image/70262145_6.jpg",
-      "time": "Dec 29, 6:42 AM",
-      "coverage": 2,
-      "region": "world",
-      "topic": "Economy",
-      "why": "Growth in big economies drives demand for Canadian oil, metals and grain.",
-      "ts": 1798544520000
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "ts": 1798547298000
     }
   ],
   "articles_more": [
@@ -772,6 +774,18 @@
       "ts": 1798606813000
     },
     {
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "snippet": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "image": "https://image.cnbcfm.com/api/v1/image/107382956-1709690614417-gettyimages-1825446408-cfoto-chinasto231205_npoPQ.jpeg?v=1710317374&w=1920&h=1080",
+      "time": "Dec 29, 11:51 PM",
+      "region": "world",
+      "topic": "Markets",
+      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
+      "ts": 1798606287000
+    },
+    {
       "title": "Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won’t Escalate",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b?mod=rss_markets_main",
@@ -783,19 +797,6 @@
       "topic": "Markets",
       "why": "Overseas markets often set the tone for the TSX open and move international funds.",
       "ts": 1798522200000
-    },
-    {
-      "title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
-      "snippet": "China plans to scale back the range of goods covered by its flagship consumer subsidy program, underscoring the limits of the stimulus effort as its impact on economic growth wanes.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 12:12 AM",
-      "region": "world",
-      "topic": "Taxes & budgets",
-      "why": "Big spending changes abroad can move bond yields and growth, which reach Canadian funds.",
-      "ts": 1798607559000
     },
     {
       "title": "China Unveils Fresh Subsidies for Electric Vehicle Buyers",
@@ -876,6 +877,18 @@
       "ts": 1798571139000
     },
     {
+      "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+      "snippet": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
+      "image": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-mediumSquareAt3X.jpg",
+      "time": "Dec 30, 5:18 AM",
+      "region": "us",
+      "topic": "AI & chips",
+      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
+      "ts": 1798625907000
+    },
+    {
       "title": "Porter pilots deal may strain airline’s finances as it looks to lock in growth",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/business/article/porter-pilots-deal-may-strain-airlines-finances-as-it-looks-to-lock-in-growth/",
@@ -924,6 +937,19 @@
       "topic": "Energy",
       "why": "Energy is one of the biggest parts of the TSX, and it shows up in gas and heating bills.",
       "ts": 1798560784000
+    },
+    {
+      "title": "Top India State Refiners Shift All Dollar Buying to Open Market",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/top-india-state-refiners-shift-all-dollar-buying-to-open-market",
+      "snippet": "India’s two biggest state-run refiners — Indian Oil Corp. and Bharat Petroleum Corp. — are now sourcing all the dollars they need for crude purchases from the open market, according to people familiar with the matter.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 1:28 AM",
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "ts": 1798612138000
     },
     {
       "title": "Oil Markets Shift Focus to Supply Disruptions",
@@ -1028,9 +1054,9 @@
     "stocks": [
       "https://www.ctvnews.ca/business/article/volatile-ai-stocks-should-cause-investors-to-check-their-exposure-experts-say/",
       "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+      "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/world-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-street-lower/",
       "https://www.ctvnews.ca/business/article/sptsx-composite-index-edges-slightly-higher-as-us-markets-lose-ground/",
       "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-      "https://www.ctvnews.ca/business/article/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
       "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
       "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main",
       "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
@@ -1042,9 +1068,9 @@
       "https://globalnews.ca/news/12209213/tax-moves-december-31/",
       "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
       "https://www.bloomberg.com/news/articles/2026-12-30/spanish-inflation-slows-to-nine-month-low-in-final-take-of-2026",
+      "https://www.bloomberg.com/news/features/2026-12-30/how-wealthy-investors-protect-their-money-from-calls-to-tax-the-rich",
       "https://www.bloomberg.com/news/articles/2026-12-30/japan-s-takaichi-touts-stock-gain-benefits-for-broader-economy",
       "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-      "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
       "https://www.wsj.com/business/autos/china-unveils-fresh-subsidies-for-electric-vehicle-buyers-b6e8b14a?mod=pls_whats_news_us_business_f",
       "https://www.ctvnews.ca/toronto/article/rents-are-rising-in-ontario-again-here-is-what-tenants-need-to-know/",
       "https://financialpost.com/real-estate/canadian-housing-tale-of-two-markets-renters-gain-homeowners-lose/"
@@ -1099,6 +1125,7 @@
     "banks": [
       "https://www.cp24.com/news/world/2026/12/30/maltas-biggest-bank-keeps-online-services-suspended-for-third-day-over-cyber-fears/",
       "https://www.wsj.com/economy/global/new-bank-lending-to-eurozone-businesses-jumped-in-november-575ad6d8?mod=rss_worldnews",
+      "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal",
       "https://www.theglobeandmail.com/business/article-hoopp-healthcare-of-ontario-pension-plan-denmark-settlement/",
       "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
       "https://www.theglobeandmail.com/business/article-climate-lawsuit-cppib-ecojustice-oil-gas-sector/"
@@ -1177,8 +1204,8 @@
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en"
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [],
   "ticker": [
@@ -1192,6 +1219,17 @@
       "why": "This matters if you hold coins, crypto ETFs or crypto-linked stocks.",
       "snippet": "The biggest and oldest cryptocurrency is about to turn 18. It’s already in midlife crisis.",
       "image": "https://images.wsj.net/im-04523343"
+    },
+    {
+      "time": "5:18 AM",
+      "title": "New York Times — A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+      "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+      "ts": 1798625907000,
+      "region": "us",
+      "topic": "AI & chips",
+      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
+      "snippet": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
+      "image": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-mediumSquareAt3X.jpg"
     },
     {
       "time": "5:13 AM",
@@ -1273,6 +1311,18 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108373743-1791342277720-gettyimages-2296543585-img_3420.jpeg?v=1793320464&w=1920&h=1080"
     },
     {
+      "time": "1:28 AM",
+      "title": "Bloomberg — Top India State Refiners Shift All Dollar Buying to Open Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/top-india-state-refiners-shift-all-dollar-buying-to-open-market",
+      "ts": 1798612138000,
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "snippet": "India’s two biggest state-run refiners — Indian Oil Corp. and Bharat Petroleum Corp. — are now sourcing all the dollars they need for crude purchases from the open market, according to people familiar with the matter.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "1:23 AM",
       "title": "CNBC — Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
       "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
@@ -1284,18 +1334,6 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108203054-17586652402025-09-23t214856z_924257634_rc2vxgap561e_rtrmadp_0_tech-openai-texas.jpeg?v=1766510815&w=1920&h=1080"
     },
     {
-      "time": "1:00 AM",
-      "title": "Bloomberg — War, Extreme Weather Put Crops on Track for Best Year Since 2021",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/war-extreme-weather-put-crops-on-track-for-best-year-since-2021",
-      "ts": 1798610400000,
-      "region": "us",
-      "topic": "Metals & materials",
-      "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
-      "snippet": "Crop prices are set to end 2026 with their biggest annual rally in five years as geopolitical tensions and extreme weather disrupted supplies, raising the risk of faster food inflation in the new year.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
       "time": "12:37 AM",
       "title": "Bloomberg — Yen’s Sudden Spike Puts Traders on Alert for Intervention",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/yen-s-sudden-spike-puts-traders-on-alert-for-intervention",
@@ -1304,18 +1342,6 @@
       "topic": "Currencies",
       "why": "Big currency moves can shake global stocks and what international funds are worth.",
       "snippet": "A brief spike in the Japanese yen on Wednesday put markets on alert for intervention as the currency continues its broader weakening trend.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "12:12 AM",
-      "title": "Bloomberg — China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
-      "ts": 1798607559000,
-      "region": "world",
-      "topic": "Taxes & budgets",
-      "why": "Big spending changes abroad can move bond yields and growth, which reach Canadian funds.",
-      "snippet": "China plans to scale back the range of goods covered by its flagship consumer subsidy program, underscoring the limits of the stimulus effort as its impact on economic growth wanes.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     }
