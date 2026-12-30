@@ -577,7 +577,7 @@ function addInfoButton(widget, title, text) {
 }
 
 // Collapsed by default: a Show/Hide button in the header opens the list.
-const NEWS_UI = { offAll: false, open: {}, tab: 'topics', topic: 'stocks' };
+const NEWS_UI = { offAll: false, open: {}, tab: 'ca' };
 // Canada vs U.S. label for a story (tags come from scripts/fetch-news.mjs). Dec 9, 2026.
 function regionLabel(a) {
   if (!a || !a.region) return '';
@@ -965,7 +965,6 @@ function renderNews(data, dateKey) {
 
   // Dec 30 (Jayden): no random news. Only stories that can move a portfolio or a money decision, in three lists,
   // each with a line on why it matters to Canadians (rules in scripts/news-topics.mjs).
-  const topics = topicsSection(data); if (topics) mainPanel.appendChild(topics);
   NEWS_REGIONS.forEach(([key, , , title, sub]) => mainPanel.appendChild(newsSection(title, 'coin', sub, data[key], 6, data)));
   if (data.debates && data.debates.length) mainPanel.appendChild(newsSection('Controversial in Canada', 'maple', 'Money and policy stories Canadians disagree about. TDS doesn’t take a side.', data.debates, 5, data));
 
@@ -1043,34 +1042,6 @@ const NEWS_REGIONS = [
   ['articles_us', 'us', 'For Canadian portfolios: ', 'U.S. news for Canadian investors', 'U.S. stories, and how each one could affect Canadian portfolio holders.'],
   ['articles_world', 'world', 'How it reaches Canada: ', 'World news that reaches Canada', 'Stories from other economies that can affect Canadians.'],
 ];
-// Dec 30 (Jayden): the same stories sorted into eight topics, picked with the pills. [key, pill, line under the pills]; sorting rules in scripts/news-topics.mjs.
-const NEWS_TOPICS = [
-  ['stocks', 'Stock markets', 'Big moves in the TSX, S&P 500, Nasdaq and Dow.'],
-  ['economy', 'Economy', 'Inflation, jobs, growth, spending, housing and government budgets.'],
-  ['rates', 'Interest rates', 'The Bank of Canada, the Fed and what they may do next.'],
-  ['bonds', 'Bonds', 'Government and company debt, yields and credit risk.'],
-  ['companies', 'Companies', 'Earnings, deals, layoffs and other big company news.'],
-  ['commodities', 'Oil, gold & dollar', 'Oil, gas, metals, crops and the loonie.'],
-  ['world', 'Trade & conflict', 'Tariffs, sanctions, wars and what they do to the economy.'],
-  ['banks', 'Banks & funds', 'Big banks, pension funds, insurers and asset managers.'],
-];
-function topicsSection(data) {
-  if (!data.sections) return null; // news.json from before Dec 30
-  const byUrl = new Map();
-  ['articles_ca', 'articles_us', 'articles_world', 'articles_more'].forEach(k => freshOnly(data[k], a => a.ts).forEach(a => byUrl.set(a.url, a)));
-  const w = widgetShell('w-span-12', 'coin', 'var(--pink-soft)', 'var(--pink-deep)', 'News by topic');
-  const row = el('div', { className: 'nt-row' }), box = el('div'); row.setAttribute('role', 'group'); row.setAttribute('aria-label', 'Topics');
-  const show = key => {
-    const t = NEWS_TOPICS.find(x => x[0] === key) || NEWS_TOPICS[0]; NEWS_UI.topic = t[0];
-    [...row.children].forEach(b => { const on = b.dataset.topic === t[0]; b.classList.toggle('active', on); b.setAttribute('aria-pressed', String(on)); });
-    const items = (data.sections[t[0]] || []).map(u => byUrl.get(u)).filter(Boolean).map(a => ({ ...a, topic: a.region === 'ca' ? 'Canada' : a.region === 'us' ? 'U.S.' : 'World' }));
-    const sec = newsSection('Topic ' + t[0], 'coin', t[2], items, 6, data);
-    box.replaceChildren(...[...sec.childNodes].filter(n => !(n.classList && n.classList.contains('widget-head'))));
-  };
-  NEWS_TOPICS.forEach(([key, label]) => { const b = el('button', { className: 'chip', text: label }); b.type = 'button'; b.dataset.topic = key; b.onclick = () => { show(key); applyGlossary(box); }; row.appendChild(b); });
-  w.appendChild(row); w.appendChild(box); show(NEWS_UI.topic);
-  return w;
-}
 const whyLabel = a => (NEWS_REGIONS.find(r => r[1] === a.region) || NEWS_REGIONS[0])[2];
 // A short list of stories with "Show more" (Canada, U.S., World, Controversial in Canada).
 function newsSection(title, icon, sub, items, show, data) {
@@ -1108,7 +1079,7 @@ function newsSection(title, icon, sub, items, show, data) {
   return w;
 }
 // Dec 29: the News sections share one card with tabs, showing a few headlines at a time, instead of stacking down the page.
-const NEWS_TABS = [['topics', 'Topics', ['News by topic']], ['ca', 'Canada', ['Canadian financial news']], ['us', 'U.S.', ['U.S. news for Canadian investors']], ['world', 'World', ['World news that reaches Canada']],
+const NEWS_TABS = [['ca', 'Canada', ['Canadian financial news']], ['us', 'U.S.', ['U.S. news for Canadian investors']], ['world', 'World', ['World news that reaches Canada']],
   ['ottawa', 'Ottawa', ['Industry Moves from Ottawa', 'Canada’s Economic Policy', 'Official releases']], ['debates', 'Debates', ['Controversial in Canada']], ['timeline', 'Timeline', ['Throughout the Day']]];
 function newsBoard(sections) {
   const titleOf = w => ((w.querySelector('.widget-head h2') || {}).textContent || '').trim();
@@ -1209,11 +1180,20 @@ function storyAgo(a) {
 // Dec 30 (Jayden): one story circle each for Canada, the U.S. and the World, then Official releases.
 const STORY_CATS = ['Canada', 'U.S.', 'World', 'Official'];
 const storyCat = a => a.kind === 'official' ? 'Official' : a.region === 'ca' ? 'Canada' : a.region === 'us' ? 'U.S.' : 'World';
-function storyCats(list) { return STORY_CATS.map(c => [c, list.filter(a => storyCat(a) === c)]).filter(x => x[1].length); }
+// Dec 30 (Jayden): eight topic circles after those (no pills or Topics tab). [news.json `sections` key, circle label]; sorting rules in scripts/news-topics.mjs.
+const NEWS_TOPICS = [['stocks', 'Stocks'], ['economy', 'Economy'], ['rates', 'Rates'], ['bonds', 'Bonds'], ['companies', 'Companies'], ['commodities', 'Oil & gold'], ['world', 'Trade'], ['banks', 'Banks']];
+function topicStories(label) {
+  const d = (TAB_CONFIG.news && TAB_CONFIG.news.data) || {}, t = NEWS_TOPICS.find(x => x[1] === label);
+  if (!t || !d.sections) return [];
+  const byUrl = new Map();
+  ['articles_ca', 'articles_us', 'articles_world', 'articles_more'].forEach(k => freshOnly(d[k], a => a.ts).forEach(a => byUrl.set(a.url, a)));
+  return (d.sections[t[0]] || []).map(u => byUrl.get(u)).filter(Boolean);
+}
+function storyCats(list) { return STORY_CATS.map(c => [c, list.filter(a => storyCat(a) === c)]).concat(NEWS_TOPICS.map(t => [t[1], topicStories(t[1])])).filter(x => x[1].length); }
 function openStories(cat) { // no category = every story
   // Instagram Reels-style viewer: full-screen photo per story, vertical snap scrolling, caption bottom-left,
   // Like / Read / Share on the right. Tap = next story (left edge = back), double-tap = like, swipe/scroll = move.
-  const list = storyList().filter(a => !cat || storyCat(a) === cat); if (!list.length) return;
+  const list = NEWS_TOPICS.some(t => t[1] === cat) ? topicStories(cat) : storyList().filter(a => !cat || storyCat(a) === cat); if (!list.length) return;
   let liked = {}; try { liked = JSON.parse(localStorage.getItem('tds-liked') || '{}'); } catch (e) { /* storage blocked */ }
   const saveLiked = () => { try { localStorage.setItem('tds-liked', JSON.stringify(liked)); } catch (e) { /* storage blocked */ } };
   const svg = d => { const s = svgIcon(d); s.setAttribute('class', 'reel-ic'); return s; };
@@ -1353,11 +1333,11 @@ function storyEntryWidget() {
   play.onclick = () => openStories();
   top.appendChild(play); w.appendChild(top);
   // One circle per category; tapping it plays only that category
-  const bub = el('div', { className: 'sh-bubbles' });
+  const bub = el('div', { className: 'sh-bubbles' }), shown = new Set(); // each circle gets its own photo where it can
   storyCats(list).forEach(([cat, items]) => {
     const count = items.length + (items.length === 1 ? ' story' : ' stories');
     const b = el('button', { className: 'sh-bub' }); b.type = 'button'; b.title = cat + ': ' + count;
-    const ring = el('span', { className: 'sh-ring' }); ring.appendChild(pic(items.find(a => a.image && !a.fallback_image) || items[0], 'sh-bub-pic')); b.appendChild(ring);
+    const ring = el('span', { className: 'sh-ring' }); const real = items.filter(a => a.image && !a.fallback_image), face = real.find(a => !shown.has(a.image)) || real[0] || items[0]; shown.add(face.image); ring.appendChild(pic(face, 'sh-bub-pic')); b.appendChild(ring);
     b.appendChild(el('span', { className: 'sh-bub-l', text: cat }));
     b.appendChild(el('span', { className: 'sh-bub-n', text: count }));
     b.onclick = () => openStories(cat);
