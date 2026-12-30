@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="app.js?v=3ca7c23e" defer></script>
+<script src="app.js?v=73af2131" defer></script>
 <title>The Daily Signal: Canadian markets, crypto and news made easier</title>
 <meta name="description" content="A free daily briefing on markets, crypto and the news in plain language, made for Canadians who don’t work in finance. Built by Jayden Grignon.">
 <meta name="author" content="Jayden Grignon">
@@ -365,6 +365,18 @@
   .reel-line b { color: #fff; font-weight: 800; }
   .reel-line .gl-term { color: #fff; text-decoration-color: #FFB27A; }
   .reel-line .gl-term.on, .reel-line .gl-term:hover { color: #FFD3B0; }
+  /* Dec 30 (Jayden): "For you" reel: initials badge, Markets and Crypto symbols instead of photos */
+  .reel-hero { position: absolute; inset: 0 0 34%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; }
+  .reel-sym { width: 132px; height: 132px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font: 800 48px 'Manrope', sans-serif; box-shadow: 0 0 0 4px rgba(255,255,255,.9), 0 18px 50px rgba(0,0,0,.45); }
+  .reel-sym svg { width: 64px; height: 64px; }
+  .reel-big { font: 800 44px 'Manrope', sans-serif; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+  .reel-big.up { color: #A9C4F5; } .reel-big.down { color: #FFB07A; }
+  .reel-mine[data-kind="markets"] .reel-media { background: radial-gradient(closest-side at 50% 32%, rgba(30,158,90,.5), transparent), #0D1714; }
+  .reel-mine[data-kind="crypto"] .reel-media { background: radial-gradient(closest-side at 50% 32%, rgba(242,147,15,.45), transparent), #18120B; }
+  .reel-mine[data-kind="portfolio"] .reel-media { background: radial-gradient(closest-side at 50% 32%, rgba(74,124,214,.6), transparent), #0F1222; }
+  .reel-mine .reel-av { color: #fff; } .reel-mine .reel-av svg { width: 17px; height: 17px; }
+  .sh-you { display: flex; align-items: center; justify-content: center; color: #fff; font: 800 16px 'Manrope', sans-serif; }
+  .sh-you svg { width: 24px; height: 24px; } .sh-ring-you { border-color: var(--ring-conf); }
   .reels-prog { position: absolute; top: 0; left: 0; right: 0; height: 3px; background: rgba(255,255,255,.18); z-index: 4; }
   .reels-prog span { display: block; height: 100%; background: #fff; transition: width .3s var(--ease); }
   .reels-top { position: absolute; top: 0; left: 0; right: 0; z-index: 4; display: flex; align-items: center; gap: 10px; padding: max(12px, env(safe-area-inset-top)) 12px 0 16px; pointer-events: none; }

@@ -757,7 +757,7 @@ function renderBriefing(data, dateKey) {
 
   // Live prices
   if (PRICES && Array.isArray(PRICES.markets) && PRICES.markets.length) {
-    const liveW = marketsBoard(); liveW.dataset.live = 'markets'; mainPanel.appendChild(liveW);
+    mainPanel.appendChild(marketsBoard());
   }
 
   // (Day/Crypto in 3 sentences removed, Nov 28)
@@ -831,11 +831,11 @@ function renderBriefing(data, dateKey) {
 
   // History
   moveToTop();
-  const lw = mainPanel.querySelector('[data-live="markets"]'), tw = mainPanel.querySelector('[data-top="2"]');
-  if (lw && tw) tw.before(lw); // Live Markets sits right above Today's Themes
-  motionAboveThemes();
+  motionAboveThemes(); boardFirst();
   topLines(written, 'markets');
 }
+// Dec 30 (Jayden): Live Markets / Live Crypto is the first card on its tab.
+function boardFirst() { const b = mainPanel.querySelector('.price-board'); if (b) mainPanel.prepend(b); }
 function topLines(written, kind) { mainPanel.prepend(statusLine(written, kind)); const t = takeaway(kind); if (t) mainPanel.prepend(t); }
 // "In Motion" (sectors / crypto categories) sits right above Today's Themes.
 function motionAboveThemes() { const t = mainPanel.querySelector('[data-top="2"]'), m = mainPanel.querySelector('[data-motion="1"]'); if (m && t) t.before(m); }
@@ -928,7 +928,7 @@ function renderCrypto(data, dateKey) {
   }
 
   moveToTop();
-  motionAboveThemes();
+  motionAboveThemes(); boardFirst();
   topLines(written, 'crypto');
 }
 
@@ -1193,7 +1193,8 @@ function storyCats(list) { return STORY_CATS.map(c => [c, list.filter(a => story
 function openStories(cat) { // no category = every story
   // Instagram Reels-style viewer: full-screen photo per story, vertical snap scrolling, caption bottom-left,
   // Like / Read / Share on the right. Tap = next story (left edge = back), double-tap = like, swipe/scroll = move.
-  const list = NEWS_TOPICS.some(t => t[1] === cat) ? topicStories(cat) : storyList().filter(a => !cat || storyCat(a) === cat); if (!list.length) return;
+  const mine = cat === MY_REEL; // the personal reel: same viewer, symbols instead of photos
+  const list = mine ? myReel() : NEWS_TOPICS.some(t => t[1] === cat) ? topicStories(cat) : storyList().filter(a => !cat || storyCat(a) === cat); if (!list.length) return;
   let liked = {}; try { liked = JSON.parse(localStorage.getItem('tds-liked') || '{}'); } catch (e) { /* storage blocked */ }
   const saveLiked = () => { try { localStorage.setItem('tds-liked', JSON.stringify(liked)); } catch (e) { /* storage blocked */ } };
   const svg = d => { const s = svgIcon(d); s.setAttribute('class', 'reel-ic'); return s; };
@@ -1212,6 +1213,7 @@ function openStories(cat) { // no category = every story
   const say = t => { toast.textContent = t; toast.classList.add('on'); clearTimeout(say._t); say._t = setTimeout(() => toast.classList.remove('on'), 1600); };
 
   list.forEach((a, j) => {
+    if (a.mine) { scroller.appendChild(mySlide(a, j)); return; }
     const ex = storyExplain(a), title = storyDec(a.title);
     const r = el('section', { className: 'reel' }); r.dataset.tone = String(j % 4);
     const media = el('div', { className: 'reel-media' });
@@ -1262,19 +1264,45 @@ function openStories(cat) { // no category = every story
     scroller.appendChild(r);
     applyGlossary(cap);
   });
+  // One slide of the personal reel. No Like or Share here, so nobody's holdings get passed on by accident.
+  function mySlide(a, j) {
+    const r = el('section', { className: 'reel reel-mine' }); r.dataset.kind = a.kind;
+    const media = el('div', { className: 'reel-media' }), hero = el('div', { className: 'reel-hero' });
+    hero.appendChild(mySymbol(a.kind, 'reel-sym'));
+    if (a.big) hero.appendChild(el('div', { className: 'reel-big ' + (a.dir || ''), text: a.big }));
+    media.appendChild(hero); r.appendChild(media); r.appendChild(el('div', { className: 'reel-shade' }));
+    const rail = el('div', { className: 'reel-rail' });
+    if (a.url) {
+      const rd = el('a', { className: 'reel-act', href: a.url }); rd.setAttribute('aria-label', 'Read the full story');
+      rd.appendChild(svg(IC.read)); rd.appendChild(el('span', { text: 'Read' })); rail.appendChild(rd);
+    } else {
+      const op = el('button', { className: 'reel-act' }); op.type = 'button'; op.setAttribute('aria-label', 'Open ' + TAB_CONFIG[a.kind].label);
+      op.appendChild(svg(ICONS[TAB_CONFIG[a.kind].icon])); op.appendChild(el('span', { text: 'Open' }));
+      op.onclick = () => { close(); switchTab(a.kind); }; rail.appendChild(op);
+    }
+    r.appendChild(rail);
+    const cap = el('div', { className: 'reel-cap' }), who = el('div', { className: 'reel-who' });
+    who.appendChild(mySymbol(a.kind, 'reel-av')); who.appendChild(el('b', { text: a.who }));
+    if (a.when) who.appendChild(el('span', { className: 'reel-ago', text: '· ' + a.when }));
+    cap.appendChild(who);
+    cap.appendChild(el('h2', { className: 'reel-title', text: a.title }));
+    if (a.line) { const p = el('p', { className: 'reel-line item-summary' }); if (a.label) p.appendChild(el('b', { text: a.label })); p.appendChild(document.createTextNode(a.line)); cap.appendChild(p); }
+    r.appendChild(cap); applyGlossary(cap);
+    return r;
+  }
   // Last screen
   const end = el('section', { className: 'reel reel-end' }); end.dataset.tone = '2';
   const endBox = el('div', { className: 'reel-endbox' });
   endBox.appendChild(el('div', { className: 'reel-end-ic', text: '✓' }));
   endBox.appendChild(el('h2', { className: 'reel-title', text: 'You’re all caught up' }));
-  endBox.appendChild(el('p', { className: 'reel-line', text: (cat ? 'That’s every ' + cat + ' story right now.' : 'That’s every story in today’s dispatch.') + ' New headlines arrive every few minutes.' }));
+  endBox.appendChild(el('p', { className: 'reel-line', text: mine ? 'That’s your portfolio, the markets and crypto. Numbers refresh each time you open this. Information only, not investment advice.' : (cat ? 'That’s every ' + cat + ' story right now.' : 'That’s every story in today’s dispatch.') + ' New headlines arrive every few minutes.' }));
   const row = el('div', { className: 'reel-end-row' });
   const again = el('button', { className: 'reel-btn', text: 'Start over' }); again.type = 'button'; again.onclick = () => goTo(0, true);
   const back = el('button', { className: 'reel-btn ghost', text: 'Back to News' }); back.type = 'button'; back.onclick = () => close();
   row.appendChild(again); row.appendChild(back); endBox.appendChild(row); end.appendChild(endBox);
   scroller.appendChild(end);
   if (!list.length) return;
-  const hint = el('div', { className: 'reels-hint', text: 'Swipe up or tap for the next story' }); frame.appendChild(hint);
+  const hint = el('div', { className: 'reels-hint', text: mine ? 'Swipe up or tap for the next one' : 'Swipe up or tap for the next story' }); frame.appendChild(hint);
 
   const total = list.length + 1;
   let cur = 0, want = null; // want = where a smooth scroll is heading, so quick taps add up
@@ -1314,6 +1342,72 @@ function openStories(cat) { // no category = every story
   document.body.appendChild(ov);
   update(); scroller.focus({ preventScroll: true });
 }
+// ---------- "For you" reel (Dec 30, Jayden): your own holdings first, then the markets, then crypto ----------
+// Built in the browser from live prices and the holdings saved on this device. Nothing is sent anywhere.
+const MY_REEL = 'For you';
+function mySymbol(kind, cls) { // the person's initials badge, the Markets symbol or the Crypto symbol
+  const n = el('span', { className: cls });
+  if (kind === 'portfolio') { prFillAvatar(n, prLoad()); return n; }
+  n.style.background = TAB_CONFIG[kind].color; n.appendChild(svgIcon(ICONS[TAB_CONFIG[kind].icon])); return n;
+}
+async function openMyReel() {
+  if (openMyReel.busy) return; openMyReel.busy = true;
+  try { // don't keep people waiting on a slow price source; the reel says what's missing
+    await Promise.race([Promise.all([pfLoadQuotes(), pfLoadCoins(), PRICES ? null : loadPrices(), liveLoaded.government ? null : loadLive('government')]), new Promise(ok => setTimeout(ok, 6000))]);
+  } finally { openMyReel.busy = false; }
+  if (activeTab === 'news' && !document.querySelector('.reels-ov')) openStories(MY_REEL);
+}
+function myReel() {
+  const out = [], pct = v => (Math.abs(v) < 0.005 ? '' : v > 0 ? '+' : '−') + Math.abs(v).toFixed(2) + '%', dir = v => Math.abs(v) < 0.005 ? '' : v > 0 ? 'up' : 'down';
+  const moved = v => Math.abs(v) < 0.005 ? 'flat' : (v > 0 ? 'up ' : 'down ') + Math.abs(v).toFixed(2) + '%';
+  const add = (kind, who, o) => out.push({ mine: true, kind, who, ...o });
+  const stockWhen = marketsOpenNow() ? 'so far today' : 'latest session';
+
+  // 1) Your portfolio
+  const vals = pfLoad().map(h => ({ h, v: pfValue(h, pfFx()) })), me = (o) => add('portfolio', 'Your portfolio', o);
+  if (!vals.length) me({ title: 'Your own moves go here', line: 'Add what you own on the Portfolio page and this reel opens with how it did. It stays on this device.' });
+  else {
+    const total = vals.reduce((s, x) => s + x.v.value, 0), day = vals.reduce((s, x) => s + x.v.day, 0), base = total - day, p = base > 0 ? day / base * 100 : 0;
+    const invested = vals.filter(x => x.h.type !== 'cash'), noPrice = invested.filter(x => !x.v.live).length;
+    const when = invested.length && invested.every(x => x.h.type === 'crypto') ? 'past 24 hours' : stockWhen;
+    if (!invested.length) me({ title: 'You have ' + pfMoney(total) + ' in cash and GICs', line: 'Cash doesn’t move with the markets, so there’s no daily change to show.' });
+    else if (noPrice === invested.length) me({ title: 'No live prices for your holdings right now', line: 'Close this and try again in a few minutes.' });
+    else {
+      const flat = Math.abs(day) < 0.005;
+      me({ when, big: pct(p), dir: dir(p), title: flat ? 'Your portfolio is flat' : 'Your portfolio is ' + (day > 0 ? 'up ' : 'down ') + pfMoney(Math.abs(day)),
+        line: 'It’s worth ' + pfMoney(total) + ' in Canadian dollars.' + (noPrice ? ' ' + noPrice + (noPrice === 1 ? ' holding has' : ' holdings have') + ' no current price, so today’s move may be incomplete.' : '') });
+      const live = invested.filter(x => x.v.live && Math.abs(x.v.day) >= 0.005).sort((a, b) => b.v.day - a.v.day);
+      const one = (x, up) => me({ when: x.h.type === 'crypto' ? 'past 24 hours' : stockWhen, big: typeof x.v.pct === 'number' ? pct(x.v.pct) : '', dir: up ? 'up' : 'down',
+        title: pfLabel(x.h) + (up ? ' helped you most' : ' held you back most'), line: 'It ' + (up ? 'added ' : 'took off ') + pfMoney(Math.abs(x.v.day)) + '. It makes up ' + (total > 0 ? Math.max(1, Math.round(Math.abs(x.v.value) / total * 100)) : 0) + '% of what you own.' });
+      if (live.length && live[0].v.day > 0) one(live[0], true);
+      if (live.length && live[live.length - 1].v.day < 0) one(live[live.length - 1], false);
+    }
+    // News: a story that names a holding comes first, then one that could reach it indirectly
+    const names = vals.map(x => [x, pfNameRe(x.h)]).filter(x => x[1]), used = new Set();
+    const hit = pfStories().filter(st => st.ts && Date.now() - st.ts < NEWS_DAYS.headlines * 864e5).map(st => [st, names.find(n => n[1].test(st.title))]).find(x => x[1]);
+    if (hit) { used.add(hit[0].url); me({ when: storyAgo(hit[0]), title: storyDec(hit[0].title), label: 'You own ' + pfLabel(hit[1][0].h) + '. ', line: 'This headline names it.', url: hit[0].url }); }
+    const near = pfIndirect(vals, total).find(x => !used.has(x.st.url));
+    if (near) me({ when: storyAgo(near.st), title: storyDec(near.st.title), label: 'How it could reach you: ', line: near.groups[0].why, url: near.st.url });
+  }
+
+  // 2) The markets, 3) crypto
+  if (!PRICES) return out;
+  const lead = (kind, who, when, move) => { const t = takeaway(kind); if (t && typeof move === 'number') add(kind, who, { when, big: pct(move), dir: dir(move), title: t.children[0].textContent.trim().replace(/\.$/, ''), line: t.childNodes[1].textContent.replace(/^the /, 'The ') }); };
+  const ends = (list, key) => { const l = (list || []).filter(x => typeof x[key] === 'number').sort((a, b) => b[key] - a[key]); return l.length > 1 ? [l[0], l[l.length - 1]] : null; };
+  const quote = s => (PRICES.markets || []).find(x => x.symbol === s && typeof x.change_pct === 'number');
+  const tsx = quote('^GSPTSE'); lead('markets', 'Markets · TSX', stockWhen, tsx && tsx.change_pct);
+  const big = ends(PRICES.stocks, 'change_pct');
+  if (big) add('markets', 'Markets · Big names', { when: stockWhen, big: pct(big[0].change_pct), dir: dir(big[0].change_pct), title: big[0].name + ' leads the big names', line: big[1].name + ' is at the bottom, ' + moved(big[1].change_pct) + '.' });
+  const oil = quote('CL=F'), gold = quote('GC=F'), usd = quote('CAD=X');
+  if (oil && gold && usd) add('markets', 'Markets · Oil', { when: 'latest price', big: pct(oil.change_pct), dir: dir(oil.change_pct), title: 'Oil is ' + moved(oil.change_pct) + ' at ' + boardPrice(oil) + ' a barrel', line: 'Gold is ' + moved(gold.change_pct) + ', and one U.S. dollar costs C$' + usd.price.toFixed(2) + '.' });
+  const g = PRICES.crypto_global, btc = (PRICES.crypto || []).find(x => /^bitcoin/i.test(x.name || '')), eth = (PRICES.crypto || []).find(x => /^ethereum/i.test(x.name || '')), cw = 'past 24 hours';
+  lead('crypto', 'Crypto · Whole market', cw, g && g.market_cap_change_pct);
+  const coinAt = c => boardPrice({ price: c.price, prefix: '$' });
+  if (btc && typeof btc.change_pct === 'number') add('crypto', 'Crypto · Bitcoin', { when: cw, big: pct(btc.change_pct), dir: dir(btc.change_pct), title: 'Bitcoin is at ' + coinAt(btc), line: eth && typeof eth.change_pct === 'number' ? 'Ethereum is ' + moved(eth.change_pct) + ' at ' + coinAt(eth) + '.' : '' });
+  const cm = ends(PRICES.crypto_movers, 'pct');
+  if (cm && cm[0].pct > 0) add('crypto', 'Crypto · Biggest moves', { when: cw, big: pct(cm[0].pct), dir: 'up', title: splitTicker(cm[0].name)[0] + ' is the biggest gainer', line: (cm[1].pct < 0 ? splitTicker(cm[1].name)[0] + ' fell the most, ' + moved(cm[1].pct) + '. ' : '') + 'This covers the 100 largest coins.' });
+  return out;
+}
 function storyEntryWidget() {
   // A slim strip: title, Watch all, and an Instagram-style row of category circles (tap one to play only that category).
   const list = storyList(), n = list.length;
@@ -1334,6 +1428,10 @@ function storyEntryWidget() {
   top.appendChild(play); w.appendChild(top);
   // One circle per category; tapping it plays only that category
   const bub = el('div', { className: 'sh-bubbles' }), shown = new Set(); // each circle gets its own photo where it can
+  const mb = el('button', { className: 'sh-bub' }), mr = el('span', { className: 'sh-ring sh-ring-you' }); mb.type = 'button'; mb.title = 'For you: your portfolio, the markets and crypto';
+  mr.appendChild(mySymbol('portfolio', 'sh-bub-pic sh-you')); mb.appendChild(mr);
+  mb.appendChild(el('span', { className: 'sh-bub-l', text: MY_REEL })); mb.appendChild(el('span', { className: 'sh-bub-n', text: 'Your update' }));
+  mb.onclick = openMyReel; bub.appendChild(mb);
   storyCats(list).forEach(([cat, items]) => {
     const count = items.length + (items.length === 1 ? ' story' : ' stories');
     const b = el('button', { className: 'sh-bub' }); b.type = 'button'; b.title = cat + ': ' + count;
@@ -1520,7 +1618,8 @@ function renderCanada(data, dateKey) {
   }
   const looks = { car: ['var(--pink-soft)', 'var(--pink-deep)'], bank: ['var(--mint-soft)', 'var(--mint-deep)'], cart: ['var(--lavender-soft)', 'var(--lavender)'], building: ['var(--sky-soft)', 'var(--sky)'] };
   const secs = data.sections.filter(sec => sec.key !== 'living' && !/cost of living/i.test(sec.title || '')); // Cost of Living & Jobs removed (Nov 28)
-  secs.sort((a, b) => (b.key === 'daily') - (a.key === 'daily')); // Today in Canada first
+  const rank = sec => { const i = ['daily', 'rates'].indexOf(sec.key); return i < 0 ? 9 : i; };
+  secs.sort((a, b) => rank(a) - rank(b)); // Today in Canada first, Borrowing & Saving second (Dec 30, Jayden)
   secs.forEach(sec => {
     const c = looks[sec.icon] || looks.bank;
     const widget = widgetShell('w-span-12', ICONS[sec.icon] ? sec.icon : 'maple', c[0], c[1], sec.title, (sec.items || []).length);
