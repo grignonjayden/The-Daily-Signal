@@ -1163,6 +1163,16 @@ function storyExplain(a) {
     : '';
   return { what, why, tag: a.topic && a.kind !== 'official' ? a.topic : th ? STORY_TAG[th.key] : co ? co.sym : a.kind === 'official' ? 'Official' : a.region === 'ca' ? 'Canada' : a.region === 'us' ? 'U.S.' : 'World' };
 }
+// Dec 30 (Jayden): reels show one very short line, cut at a natural break where there is one.
+const REEL_MAX = 90;
+function storyShort(t) {
+  t = (t || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim(); if (t.length <= REEL_MAX) return t;
+  let s = t, e; const ends = /[.!?]["”’)]?(?=\s+["“‘(]?[A-Z]|$)/g; // first full sentence, not stopping at "U.S." or "Inc."
+  while ((e = ends.exec(t))) { const upTo = t.slice(0, e.index + e[0].length); if (!/(\b[A-Z]|\b(Inc|Corp|Co|Ltd|Mr|Mrs|Ms|Dr|St|No|vs|Gov|Sen|Jan|Feb|Mar|Apr|Aug|Sept?|Oct|Nov|Dec))\.$/.test(upTo)) { s = upTo; break; } } if (s.length <= REEL_MAX && s.length >= 30) return s;
+  let cut = -1; const re = /(,|;|:| —| –| -) /g; let m;
+  while ((m = re.exec(s)) && m.index <= REEL_MAX) if (m.index >= 45) cut = m.index;
+  return (cut > 0 ? s.slice(0, cut) : s.slice(0, REEL_MAX - 1).replace(/\s+\S*$/, '').replace(/(\s+(a|an|the|of|to|in|on|at|for|and|or|as|by|with|from|that|its|his|her|their|is|are|was|were|has|have|had|will|after|before))+$/i, '').replace(/[,;:]$/, '')) + '…';
+}
 function storyAgo(a) {
   if (a.ts) { const m = Math.round((Date.now() - a.ts) / 60e3); if (m >= 0 && m < 60) return m <= 1 ? 'just now' : m + ' min ago'; const h = Math.round(m / 60); if (h < 24) return h + 'h ago'; if (h < 24 * 7) return Math.round(h / 24) + 'd ago'; }
   return a.time || '';
@@ -1236,7 +1246,8 @@ function openStories(cat) { // no category = every story
     who.appendChild(el('span', { className: 'reel-tag', text: cat || storyCat(a) }));
     cap.appendChild(who);
     cap.appendChild(el('h2', { className: 'reel-title', text: title }));
-    if (ex.what) { const p = el('p', { className: 'reel-line item-summary' }); p.appendChild(el('b', { text: 'What happened: ' })); p.appendChild(document.createTextNode(ex.what)); cap.appendChild(p); }
+    const line = ex.what ? storyShort(storyDec(a.snippet)) : '';
+    if (line.length > 20) { const p = el('p', { className: 'reel-line item-summary' }); p.appendChild(el('b', { text: 'What happened: ' })); p.appendChild(document.createTextNode(line)); cap.appendChild(p); }
     r.appendChild(cap);
     scroller.appendChild(r);
     applyGlossary(cap);
