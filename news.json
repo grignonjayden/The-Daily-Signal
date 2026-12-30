@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 1:24 AM ET",
+  "generated_at": "Dec 30, 2026, 1:27 AM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798611843615,
+  "updated_ts": 1798612059087,
   "articles": [
     {
       "title": "Trump’s Cuba strikes echo Bay of Pigs as U.S. faces UN criticism",
@@ -423,15 +423,16 @@
       "ts": 1798600500000
     },
     {
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-      "snippet": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
-      "time": "Dec 29, 4:08 PM",
-      "coverage": 3,
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "snippet": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108203054-17586652402025-09-23t214856z_924257634_rc2vxgap561e_rtrmadp_0_tech-openai-texas.jpeg?v=1766510815&w=1920&h=1080",
+      "time": "Dec 30, 1:23 AM",
+      "coverage": 2,
       "region": "us",
-      "ts": 1798578526000
+      "fin": true,
+      "ts": 1798611791000
     },
     {
       "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
@@ -540,6 +541,18 @@
       "ts": 1798581613000
     },
     {
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "snippet": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108203054-17586652402025-09-23t214856z_924257634_rc2vxgap561e_rtrmadp_0_tech-openai-texas.jpeg?v=1766510815&w=1920&h=1080",
+      "time": "Dec 30, 1:23 AM",
+      "coverage": 2,
+      "region": "us",
+      "fin": true,
+      "ts": 1798611791000
+    },
+    {
       "title": "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080",
@@ -585,17 +598,6 @@
       "region": "us",
       "fin": true,
       "ts": 1798610404000
-    },
-    {
-      "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
-      "snippet": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108571348-1797372257155-gettyimages-914514540-AFP_YU2BA.jpeg?v=1797372393&w=1920&h=1080",
-      "time": "Dec 30, 1:00 AM",
-      "region": "us",
-      "fin": true,
-      "ts": 1798610401000
     },
     {
       "title": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters",
@@ -802,7 +804,6 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
@@ -835,6 +836,16 @@
     },
     {
       "time": "1:00 AM",
+      "title": "CNBC — From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+      "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+      "ts": 1798610401000,
+      "region": "us",
+      "fin": true,
+      "snippet": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108571348-1797372257155-gettyimages-914514540-AFP_YU2BA.jpeg?v=1797372393&w=1920&h=1080"
+    },
+    {
+      "time": "1:00 AM",
       "title": "Bloomberg — War, Extreme Weather Put Crops on Track for Best Year Since 2021",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/war-extreme-weather-put-crops-on-track-for-best-year-since-2021",
       "ts": 1798610400000,
@@ -864,7 +875,7 @@
     },
     {
       "time": "12:37 AM",
-      "title": "Bloomberg — Yen’s Spike Puts Traders on Alert for Intervention",
+      "title": "Bloomberg — Yen’s Sudden Spike Puts Traders on Alert for Intervention",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/yen-s-sudden-spike-puts-traders-on-alert-for-intervention",
       "ts": 1798609039000,
       "region": "us",
@@ -926,16 +937,6 @@
       "region": "ca",
       "snippet": "Even as he has earned another impressive accolade, humility is still at Shai Gilgeous-Alexander’s core.",
       "image": "https://www.cp24.com/resizer/v2/4VBKEK2MT2GJWQ7ZA2DZSNQCLI.jpg?auth=d35819db163d677429352bb01369c10ff7e33b8e095ffff278abc45d32468ea7&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "12:12 AM",
-      "title": "Bloomberg — China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
-      "ts": 1798607559000,
-      "region": "world",
-      "snippet": "China plans to scale back the range of goods covered by its flagship consumer subsidy program, underscoring the limits of the stimulus effort as its impact on economic growth wanes.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
