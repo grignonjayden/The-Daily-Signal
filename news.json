@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 12:35 PM ET",
+  "generated_at": "Dec 30, 2026, 12:37 PM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798652115618,
+  "updated_ts": 1798652231337,
   "articles": [
     {
       "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
@@ -137,20 +137,6 @@
       "ts": 1798640350000
     },
     {
-      "title": "Fed Hike Expectations Hold U.S. Dollar Near 22-Month High",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
-      "snippet": "Expectations for more interest rate hikes from the Federal Reserve are the main support for the U.S. dollar’s recent buoyancy as it hovers near a 22-month high, ICM MENA said.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 10:42 AM",
-      "coverage": 2,
-      "region": "us",
-      "topic": "Interest rates",
-      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
-      "ts": 1798645320000
-    },
-    {
       "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
@@ -189,6 +175,19 @@
       "topic": "Metals & materials",
       "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
       "ts": 1798636575000
+    },
+    {
+      "title": "Fed Hike Expectations Hold U.S. Dollar Near 22-Month High",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
+      "snippet": "Expectations for more interest rate hikes from the Federal Reserve are the main support for the U.S. dollar’s recent buoyancy as it hovers near a 22-month high, ICM MENA said.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 10:42 AM",
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "ts": 1798645320000
     }
   ],
   "articles_ca": [
@@ -447,7 +446,6 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 30, 10:42 AM",
-      "coverage": 2,
       "region": "us",
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
@@ -1199,7 +1197,8 @@
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en"
   ],
   "official": [],
   "ticker": [
