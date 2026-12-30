@@ -836,7 +836,18 @@ function renderBriefing(data, dateKey) {
 }
 // Dec 30 (Jayden): Live Markets / Live Crypto is the first card on its tab.
 function boardFirst() { const b = mainPanel.querySelector('.price-board'); if (b) mainPanel.prepend(b); }
-function topLines(written, kind) { mainPanel.prepend(statusLine(written, kind)); const t = takeaway(kind); if (t) mainPanel.prepend(t); }
+// Dec 30 (Jayden): the second line at the top of Markets says why the day looks the way it does, from the written update's own summary.
+// Skipped when that update was written before today's open, so yesterday's reason never sits beside today's prices.
+function marketWhy(written) {
+  const a = writeupAge(written && written.generated_at), line = written && Array.isArray(written.tldr) ? written.tldr[1] : '';
+  if (!line || !a || a.hours >= WRITEUP_MAX_H) return '';
+  const et = KT_ET(), tradingDay = !['Sat', 'Sun'].includes(et.dow) && US_MARKET_DAYS[et.date] !== 'closed';
+  if (!tradingDay || et.min < 570) return line;
+  const at = new Date(a.t).toLocaleTimeString('en-GB', { timeZone: 'America/Toronto', hour: '2-digit', minute: '2-digit' }), min = +at.slice(0, 2) * 60 + +at.slice(3);
+  if (new Date(a.t).toLocaleDateString('en-CA', { timeZone: 'America/Toronto' }) !== et.date || min < 570) return '';
+  return (min < (US_MARKET_DAYS[et.date] === 'early' ? 780 : 960) ? 'As of ' + a.time + ': ' : '') + line;
+}
+function topLines(written, kind) { mainPanel.prepend(statusLine(written, kind)); const t = takeaway(kind), why = t && kind !== 'crypto' && marketWhy(written); if (why) t.lastChild.replaceWith(el('small', { className: 'why', text: why })); if (t) mainPanel.prepend(t); }
 // "In Motion" (sectors / crypto categories) sits right above Today's Themes.
 function motionAboveThemes() { const t = mainPanel.querySelector('[data-top="2"]'), m = mainPanel.querySelector('[data-motion="1"]'); if (m && t) t.before(m); }
 
