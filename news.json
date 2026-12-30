@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 12:05 PM ET",
+  "generated_at": "Dec 30, 2026, 12:07 PM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798650308976,
+  "updated_ts": 1798650424381,
   "articles": [
     {
       "title": "Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar",
@@ -31,6 +31,19 @@
       "ts": 1798644618000
     },
     {
+      "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+      "snippet": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561431-1796131269570-gettyimages-2307059170-AFP_D9373ZA.jpeg?v=1796131287&w=1920&h=1080",
+      "time": "Dec 30, 12:05 PM",
+      "coverage": 6,
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "ts": 1798650346000
+    },
+    {
       "title": "Maple Leaf Foods president and chief operating officer Adam Grogan dies",
       "source": "Financial Post",
       "url": "https://financialpost.com/news/maple-leaf-foods-president-adam-grogan-dies/",
@@ -44,26 +57,13 @@
       "ts": 1798642428000
     },
     {
-      "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-      "snippet": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561431-1796131269570-gettyimages-2307059170-AFP_D9373ZA.jpeg?v=1796131287&w=1920&h=1080",
-      "time": "Dec 30, 12:04 PM",
-      "coverage": 5,
-      "region": "us",
-      "topic": "Interest rates",
-      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
-      "ts": 1798650246000
-    },
-    {
       "title": "S&P/TSX composite index drops in morning trading, U.S. markets also down",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/business/article/sptsx-composite-index-drops-in-morning-trading-us-markets-also-down/",
       "snippet": "Canada’s main stock index traded lower late Wednesday morning, while markets in the U.S. were also in the red.",
       "image": "https://www.ctvnews.ca/resizer/v2/MGKPEJLCGTWQ7CNWQPLHLCCC5Y.jpg?auth=0398586ef172f8eb768a4cdc78fd735386a721601366e550c8be77295938fa8a&smart=true&width=1400&height=933",
       "time": "Dec 30, 11:28 AM",
-      "coverage": 5,
+      "coverage": 4,
       "region": "ca",
       "canus": true,
       "topic": "Markets",
@@ -78,7 +78,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 30, 11:58 AM",
-      "coverage": 6,
+      "coverage": 5,
       "region": "world",
       "topic": "Metals & materials",
       "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
@@ -225,7 +225,7 @@
       "snippet": "Canada’s main stock index traded lower late Wednesday morning, while markets in the U.S. were also in the red.",
       "image": "https://www.ctvnews.ca/resizer/v2/MGKPEJLCGTWQ7CNWQPLHLCCC5Y.jpg?auth=0398586ef172f8eb768a4cdc78fd735386a721601366e550c8be77295938fa8a&smart=true&width=1400&height=933",
       "time": "Dec 30, 11:28 AM",
-      "coverage": 5,
+      "coverage": 4,
       "region": "ca",
       "canus": true,
       "topic": "Markets",
@@ -392,12 +392,12 @@
       "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
       "snippet": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
       "image": "https://image.cnbcfm.com/api/v1/image/108561431-1796131269570-gettyimages-2307059170-AFP_D9373ZA.jpeg?v=1796131287&w=1920&h=1080",
-      "time": "Dec 30, 12:04 PM",
-      "coverage": 5,
+      "time": "Dec 30, 12:05 PM",
+      "coverage": 6,
       "region": "us",
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
-      "ts": 1798650246000
+      "ts": 1798650346000
     },
     {
       "title": "Indonesia says it does not re-export Nvidia chips",
@@ -556,20 +556,6 @@
   ],
   "articles_world": [
     {
-      "title": "Gold Futures Lose Ground As U.S. Dollar Gains",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
-      "snippet": "Gold futures were lower as the U.S. dollar hit a fresh 21-month high, with the market awaiting the minutes of the Fed’s December meeting for more clues to the interest-rate outlook.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 11:58 AM",
-      "coverage": 6,
-      "region": "world",
-      "topic": "Metals & materials",
-      "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
-      "ts": 1798649880000
-    },
-    {
       "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
@@ -581,6 +567,20 @@
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
       "ts": 1798610940000
+    },
+    {
+      "title": "Gold Futures Lose Ground As U.S. Dollar Gains",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
+      "snippet": "Gold futures were lower as the U.S. dollar hit a fresh 21-month high, with the market awaiting the minutes of the Fed’s December meeting for more clues to the interest-rate outlook.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 11:58 AM",
+      "coverage": 5,
+      "region": "world",
+      "topic": "Metals & materials",
+      "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
+      "ts": 1798649880000
     },
     {
       "title": "Oil Futures Fall on Reported Build in U.S. Inventories",
