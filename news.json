@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 9:01 AM ET",
+  "generated_at": "Dec 30, 2026, 9:03 AM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798639288090,
+  "updated_ts": 1798639403651,
   "articles": [
     {
       "title": "U.S. futures point higher ahead of the release of Fed minutes; Treasury yields advance",
@@ -572,6 +572,19 @@
       "ts": 1798599600000
     },
     {
+      "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+      "snippet": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/29int-cuba-live-shipping/11int-Cuba-WTK-thml-mediumSquareAt3X.jpg",
+      "time": "Dec 29, 12:31 PM",
+      "coverage": 6,
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "ts": 1798565460000
+    },
+    {
       "title": "Oil Prices Fall as Ample Supply Outweighs Shipping Risks, Houthi Strikes",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-despite-fresh-houthi-strikes-43bb5f7e?mod=pls_whats_news_us_business_f",
@@ -594,19 +607,6 @@
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
       "ts": 1798636786000
-    },
-    {
-      "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-      "snippet": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/29int-cuba-live-shipping/11int-Cuba-WTK-thml-mediumSquareAt3X.jpg",
-      "time": "Dec 29, 12:31 PM",
-      "coverage": 5,
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798565460000
     },
     {
       "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
@@ -1067,11 +1067,11 @@
     ],
     "commodities": [
       "https://www.cp24.com/local/toronto/2026/12/30/disgusting-thieves-steal-80-year-old-toronto-mans-gold-crucifix-from-around-his-neck/",
+      "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
       "https://www.ctvnews.ca/business/article/canadas-new-stratus-energy-secures-majority-stakes-in-two-venezuela-oil-contracts/",
       "https://www.wsj.com/business/energy-oil/oil-prices-fall-despite-fresh-houthi-strikes-43bb5f7e?mod=pls_whats_news_us_business_f",
       "https://www.theglobeandmail.com/investing/article-china-could-rescue-oil-again-in-2027-opec-may-not-want-it-to/",
       "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
-      "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
       "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
       "https://www.bloomberg.com/news/articles/2026-12-30/rupee-eyes-worst-run-in-25-years-as-refiners-resume-dollar-buys",
       "https://www.bloomberg.com/news/newsletters/2026-12-30/all-the-reasons-the-dollar-kept-its-crown-in-2026",
@@ -1143,12 +1143,11 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
     "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [],
   "ticker": [
