@@ -1606,6 +1606,15 @@ function renderBenefits() {
   mainPanel.appendChild(rw);
   setPageNotes(el('p', { text: 'Likely and Maybe are rough estimates from simple rules, not a decision from the government. Rules, income limits and amounts change; check each program on canada.ca or with the CRA. Your answers stay in this browser and are never sent anywhere.' }));
 }
+// Dec 30 (Jayden): fourth card in Today in Canada, from the same live price as the Markets tab.
+function tsxCard() {
+  const m = PRICES && (PRICES.markets || []).find(x => x.symbol === '^GSPTSE'); if (!m || typeof m.price !== 'number') return [];
+  const n = m.change_pct, flat = Math.abs(n) < 0.005;
+  return [{ name: 'Canadian stocks (S&P/TSX)', value: boardPrice(m), url: m.url,
+    delta: typeof n === 'number' ? { value: flat ? 'No change' : Math.abs(n).toFixed(2) + '%', label: marketsOpenNow() ? 'so far today' : 'latest session', dir: flat ? 'flat' : n > 0 ? 'up' : 'down' } : null,
+    note: 'Canada’s main stock index, led by banks, energy and mining.',
+    as_of: 'Yahoo Finance · ' + (PRICES.generated_at || '').replace(/, \d{4}/, '') }];
+}
 function renderCanada(data, dateKey) {
   dateline.textContent = 'Canada for ' + fmtDateHuman(data.date_key || dateKey) + (data.generated_at ? ' · updated ' + data.generated_at : '');
   mainPanel.innerHTML = '';
@@ -1624,7 +1633,7 @@ function renderCanada(data, dateKey) {
     const c = looks[sec.icon] || looks.bank;
     const widget = widgetShell('w-span-12', ICONS[sec.icon] ? sec.icon : 'maple', c[0], c[1], sec.title, (sec.items || []).length);
     const scroll = el('div', { className: 'pulse-scroll' + ((sec.key || '').startsWith('invest') ? ' ca-fit' : '') }); // investing rows fit the screen
-    (sec.items || []).forEach((it, i) => {
+    (sec.items || []).concat(sec.key === 'daily' ? tsxCard() : []).forEach((it, i) => {
       const chip = el('a', { className: 'pulse-chip', href: it.url || '#' });
       chip.style.animationDelay = Math.min(i * 0.03, 0.15) + 's';
       const top = el('div', { className: 'pulse-chip-top' });
