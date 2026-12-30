@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 11:52 AM ET",
+  "generated_at": "Dec 30, 2026, 11:54 AM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798649543448,
+  "updated_ts": 1798649681270,
   "articles": [
     {
       "title": "Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar",
@@ -516,6 +516,19 @@
       "ts": 1798640220000
     },
     {
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "snippet": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108203054-17586652402025-09-23t214856z_924257634_rc2vxgap561e_rtrmadp_0_tech-openai-texas.jpeg?v=1766510815&w=1920&h=1080",
+      "time": "Dec 30, 8:33 AM",
+      "coverage": 2,
+      "region": "us",
+      "topic": "AI & chips",
+      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
+      "ts": 1798637611000
+    },
+    {
       "title": "Travel, tech stocks under pressure after U.S. strikes on Cuba",
       "source": "Global News",
       "url": "https://globalnews.ca/news/12208857/stock-markets-cuba-strikes/",
@@ -540,18 +553,6 @@
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
       "ts": 1798636350000
-    },
-    {
-      "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
-      "snippet": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
-      "image": "https://images.mktw.net/im-44727230",
-      "time": "Dec 30, 10:33 AM",
-      "region": "us",
-      "topic": "Markets",
-      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798644780000
     }
   ],
   "articles_world": [
@@ -748,6 +749,18 @@
       "ts": 1798648140000
     },
     {
+      "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+      "snippet": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
+      "image": "https://images.mktw.net/im-44727230",
+      "time": "Dec 30, 10:33 AM",
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798644780000
+    },
+    {
       "title": "Stocks Extend Losses as Tech Drops on Mounting AI-Related Worry",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
@@ -910,18 +923,6 @@
       "topic": "Companies",
       "why": "Company news like this can move the stock and the Canadian funds that hold it.",
       "ts": 1798582192000
-    },
-    {
-      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-      "snippet": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108203054-17586652402025-09-23t214856z_924257634_rc2vxgap561e_rtrmadp_0_tech-openai-texas.jpeg?v=1766510815&w=1920&h=1080",
-      "time": "Dec 30, 8:33 AM",
-      "region": "us",
-      "topic": "AI & chips",
-      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
-      "ts": 1798637611000
     },
     {
       "title": "Nvidia’s grip on AI market loosens as Huang’s troubles persist",
@@ -1096,8 +1097,8 @@
       "https://financialpost.com/transportation/electric-vehicles/chinese-brand-evs-have-barely-entered-canada-but-thats-about-to-change/",
       "https://www.theglobeandmail.com/business/technology/article-ai-driven-cyberattacks-security-aging-tech/",
       "https://www.wsj.com/business/energy-oil/nrg-energy-plans-3-2-billion-gas-plant-for-hyperscaler-data-center-1b0070d2?mod=pls_whats_news_us_business_f",
-      "https://www.theglobeandmail.com/business/article-ontario-court-of-appeal-decision-mobility-investors-lawsuit-ottawa/",
       "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "https://www.theglobeandmail.com/business/article-ontario-court-of-appeal-decision-mobility-investors-lawsuit-ottawa/",
       "https://www.ctvnews.ca/business/article/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/"
     ],
     "commodities": [
@@ -1201,15 +1202,15 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [],
   "ticker": [
@@ -1256,6 +1257,17 @@
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
       "snippet": "Fundstrat’s Tom Lee sees fading tariff and oil pressures giving the Fed room to soften its stance. He targets 8,900 for the S&P 500 by year-end 2027.",
       "image": "https://image.cnbcfm.com/api/v1/image/107326325-1721918184249-107326325-1698772881166-IMG_8216.jpg?v=1733937889&w=1920&h=1080"
+    },
+    {
+      "time": "10:33 AM",
+      "title": "MarketWatch — The secret to value stocks’ blowout success in 2026 came from an unlikely source",
+      "url": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+      "ts": 1798644780000,
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "snippet": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
+      "image": "https://images.mktw.net/im-44727230"
     },
     {
       "time": "9:30 AM",
@@ -1335,17 +1347,6 @@
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
       "snippet": "Oil futures fell as an industry report showing a large build in U.S. inventories helped traders shrug off fresh strikes by Yemen’s Houthis on Saudi Arabian energy infrastructure.",
       "image": "https://images.wsj.net/im-65515140"
-    },
-    {
-      "time": "8:33 AM",
-      "title": "CNBC — Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-      "ts": 1798637611000,
-      "region": "us",
-      "topic": "AI & chips",
-      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
-      "snippet": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108203054-17586652402025-09-23t214856z_924257634_rc2vxgap561e_rtrmadp_0_tech-openai-texas.jpeg?v=1766510815&w=1920&h=1080"
     }
   ]
 }
