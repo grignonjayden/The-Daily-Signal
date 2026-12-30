@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 6:55 AM ET",
+  "generated_at": "Dec 30, 2026, 6:57 AM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798631728052,
+  "updated_ts": 1798631845372,
   "articles": [
     {
       "title": "Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar",
@@ -570,7 +570,7 @@
       "snippet": "Asian stocks were mixed in holiday-thinned trade as investors await the Federal Reserve’s latest meeting minutes for hints about its next move.",
       "image": "https://images.wsj.net/im-37878839",
       "time": "Dec 30, 1:09 AM",
-      "coverage": 3,
+      "coverage": 2,
       "region": "world",
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
@@ -668,6 +668,19 @@
       "ts": 1798622179000
     },
     {
+      "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
+      "snippet": "China bought more than 700,000 metric tons of U.S. soybeans overnight, Reuters reported, bringing Beijing closer ​to fulfilling its annual ​commitment.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108231089-17640057132025-11-24t173240z_2143659960_rc243iayje2q_rtrmadp_0_usa-agriculture-deals.jpeg?v=1764005734&w=1920&h=1080",
+      "time": "Dec 29, 7:53 AM",
+      "coverage": 4,
+      "region": "world",
+      "topic": "Trade",
+      "why": "Trade fights can raise prices here and move the global stocks in Canadian funds.",
+      "ts": 1798548828000
+    },
+    {
       "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
@@ -715,19 +728,6 @@
       "topic": "Markets",
       "why": "Overseas markets often set the tone for the TSX open and move international funds.",
       "ts": 1798606287000
-    },
-    {
-      "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
-      "snippet": "China bought more than 700,000 metric tons of U.S. soybeans overnight, Reuters reported, bringing Beijing closer ​to fulfilling its annual ​commitment.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108231089-17640057132025-11-24t173240z_2143659960_rc243iayje2q_rtrmadp_0_usa-agriculture-deals.jpeg?v=1764005734&w=1920&h=1080",
-      "time": "Dec 29, 7:53 AM",
-      "coverage": 3,
-      "region": "world",
-      "topic": "Trade",
-      "why": "Trade fights can raise prices here and move the global stocks in Canadian funds.",
-      "ts": 1798548828000
     }
   ],
   "articles_more": [
@@ -1042,8 +1042,8 @@
       "https://www.ctvnews.ca/business/article/volatile-ai-stocks-should-cause-investors-to-check-their-exposure-experts-say/",
       "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
       "https://www.ctvnews.ca/business/article/world-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-street-lower/",
-      "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
       "https://www.ctvnews.ca/business/article/sptsx-composite-index-edges-slightly-higher-as-us-markets-lose-ground/",
+      "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
       "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
       "https://www.wsj.com/finance/investing/the-wall-street-again-faces-trillions-of-dollars-in-new-issues-61a7bce6?mod=rss_markets_main",
       "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
@@ -1193,14 +1193,14 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [],
