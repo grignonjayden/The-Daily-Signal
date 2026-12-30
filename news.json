@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 5:27 AM ET",
+  "generated_at": "Dec 30, 2026, 5:28 AM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798626421675,
+  "updated_ts": 1798626535637,
   "articles": [
     {
       "title": "Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar",
@@ -681,6 +681,19 @@
   ],
   "articles_more": [
     {
+      "title": "Stock Market Today: Nasdaq Futures Edge Up Ahead of Fed Minutes",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+      "snippet": "Investors await clues on interest-rate trajectory next year",
+      "image": "https://images.wsj.net/im-925351",
+      "time": "Dec 30, 5:08 AM",
+      "coverage": 4,
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "ts": 1798625336000
+    },
+    {
       "title": "S&P/TSX composite index edges slightly higher as U.S. markets lose ground",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/business/article/sptsx-composite-index-edges-slightly-higher-as-us-markets-lose-ground/",
@@ -718,6 +731,19 @@
       "topic": "Markets",
       "why": "Overseas markets often set the tone for the TSX open and move international funds.",
       "ts": 1798522200000
+    },
+    {
+      "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main",
+      "snippet": "U.S. stocks declined as Treasury yields rose and trading remained light in the final week of the year.",
+      "image": "https://images.wsj.net/im-61436485",
+      "time": "Dec 29, 4:35 PM",
+      "coverage": 2,
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798580100000
     },
     {
       "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
@@ -996,8 +1022,7 @@
   ],
   "sections": {
     "stocks": [
-      "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
-      "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
+      "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
       "https://www.ctvnews.ca/business/article/volatile-ai-stocks-should-cause-investors-to-check-their-exposure-experts-say/",
       "https://www.ctvnews.ca/business/article/sptsx-composite-index-edges-slightly-higher-as-us-markets-lose-ground/",
       "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
@@ -1005,6 +1030,7 @@
       "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
       "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
       "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b?mod=rss_markets_main",
+      "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main",
       "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
     ],
     "economy": [
@@ -1164,6 +1190,17 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108561431-1796131269570-gettyimages-2307059170-AFP_D9373ZA.jpeg?v=1796131287&w=1920&h=1080"
     },
     {
+      "time": "5:08 AM",
+      "title": "WSJ Markets — Stock Market Today: Nasdaq Futures Edge Up Ahead of Fed Minutes",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+      "ts": 1798625336000,
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "snippet": "Investors await clues on interest-rate trajectory next year",
+      "image": "https://images.wsj.net/im-925351"
+    },
+    {
       "time": "5:06 AM",
       "title": "WSJ Markets — New Bank Lending to Eurozone Businesses Jumped in November",
       "url": "https://www.wsj.com/economy/global/new-bank-lending-to-eurozone-businesses-jumped-in-november-575ad6d8?mod=rss_worldnews",
@@ -1276,18 +1313,6 @@
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "snippet": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F833a9e78-0959-44a8-bd31-17226c7cfc92.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
-    },
-    {
-      "time": "Dec 29",
-      "title": "WSJ Markets — Oil Markets Shift Focus to Supply Disruptions",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main",
-      "ts": 1798602960000,
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "snippet": "Oil prices were lower in Asia. Oil markets were shifting their attention to actual supply disruptions from political rhetoric, Phillip Nova said.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
