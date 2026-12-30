@@ -1,7 +1,7 @@
 // Pulls the latest headlines from official and Wall Street news feeds and writes news.json.
 // Runs on a schedule in GitHub Actions (.github/workflows/update-news.yml). No dependencies.
 import { writeFileSync, existsSync, readFileSync } from 'node:fs';
-import { marketTopic, officialMatters, debateFor } from './news-topics.mjs';
+import { marketTopic, sectionsFor, officialMatters, debateFor } from './news-topics.mjs';
 
 const FEEDS = [
   // Central banks, regulators and governments
@@ -269,6 +269,11 @@ const pickList = (list, max) => { const n = {}; return pickStories(list, PER_SOU
 const inRegion = r => pickList(within(news.filter(i => i.region === r), HEADLINE_MAX_H, 72, 8), MAX_ARTICLES);
 const articlesCa = inRegion('ca'), articlesUs = inRegion('us'), articlesWorld = inRegion('world');
 const articles = pickList([...articlesCa, ...articlesUs, ...articlesWorld].sort((a, b) => b._score - a._score), MAX_ARTICLES); // mixed top list (Portfolio's My News)
+// The same stories sorted into eight topics (Dec 30), from every region. Topics with few fresh stories reach back up to 72 h.
+const SECTION_KEYS = ['stocks', 'economy', 'rates', 'bonds', 'companies', 'commodities', 'world', 'banks'], MAX_SECTION = 10;
+const bySection = Object.fromEntries(SECTION_KEYS.map(k => [k, pickStories(within(news.filter(i => sectionsFor(i.title, i._topic.key).includes(k)), HEADLINE_MAX_H, 72, 5), PER_SOURCE, MAX_SECTION)]));
+const inLists = new Set([...articlesCa, ...articlesUs, ...articlesWorld]);
+const articlesMore = [...new Set(Object.values(bySection).flat())].filter(i => !inLists.has(i)); // topic stories that aren't in the three lists above
 // Controversial in Canada: stories people are arguing about, with links to how other outlets covered them.
 const debateScore = i => (i._debate.strong ? 4 : 0) + (i.coverage - 1) * 2 - ageHrs(i) / 6;
 news.forEach(i => { i._debate = debateFor(i); });
@@ -290,7 +295,7 @@ const prevImages = {};
 try {
   if (existsSync('news.json')) {
     const prev = JSON.parse(readFileSync('news.json', 'utf8'));
-    [].concat(prev.articles || [], prev.articles_ca || [], prev.articles_us || [], prev.articles_world || [], prev.debates || [], prev.official || [], prev.ticker || []).forEach(a => { if (a.url && a.image && !a.fallback_image) prevImages[a.url] = a.image; });
+    [].concat(prev.articles || [], prev.articles_ca || [], prev.articles_us || [], prev.articles_world || [], prev.articles_more || [], prev.debates || [], prev.official || [], prev.ticker || []).forEach(a => { if (a.url && a.image && !a.fallback_image) prevImages[a.url] = a.image; });
   }
 } catch (e) { /* first run */ }
 
@@ -371,7 +376,7 @@ async function fillImages(items) {
   const n = items.filter(i => i.image).length;
   console.log(`Images: ${n}/${items.length} (${items.filter(i => i.fallback_image).length} are source photos)`);
 }
-await fillImages([...new Set([...articles, ...articlesCa, ...articlesUs, ...articlesWorld, ...debates]), ...official, ...ticker]); // ticker images feed the News story mode (Reels)
+await fillImages([...new Set([...articles, ...articlesCa, ...articlesUs, ...articlesWorld, ...articlesMore, ...debates]), ...official, ...ticker]); // ticker images feed the News story mode (Reels)
 
 const now = new Date();
 const card = a => ({
@@ -388,6 +393,8 @@ const out = {
   articles_ca: articlesCa.map(card),
   articles_us: articlesUs.map(card),
   articles_world: articlesWorld.map(card),
+  articles_more: articlesMore.map(card),
+  sections: Object.fromEntries(Object.entries(bySection).map(([k, v]) => [k, v.map(i => i.url)])), // links into the lists above
   debates: debates.map(a => ({ ...card(a), topic: a._debate.topic, question: a._debate.question || undefined, also: a.also.length ? a.also : undefined })),
   outlets: [...new Set(results.flat().filter(i => !i.official && !i.signal).map(i => i.source))],
   feeds_failed: feedStatus.filter(f => !f.ok).map(f => f.source + ': ' + (f.error || 'no items') + ' · ' + f.url),

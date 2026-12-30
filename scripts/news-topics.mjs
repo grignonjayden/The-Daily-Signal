@@ -102,6 +102,29 @@ export function marketTopic(i) {
   if (region === 'world' && !MAJOR.test(t) && !['energy', 'metals', 'ai'].includes(hit.key)) return null;
   return { key: hit.key, label: hit.label, weight: hit.weight, why: hit.why[region] };
 }
+// ---------- News by topic (Dec 30, Jayden): the eight sections on the News tab ----------
+// The headline decides the main section, then the topic found by marketTopic(). A headline that also names a central bank or bonds shows there too.
+const SEC_BY_TOPIC = { boc: 'rates', fed: 'rates', cbank: 'rates', markets: 'stocks', inflation: 'economy', jobs: 'economy', economy: 'economy', housing: 'economy', tax: 'economy', spending: 'economy',
+  company: 'companies', bigco: 'companies', ai: 'companies', autos: 'companies', energy: 'commodities', metals: 'commodities', currency: 'commodities', trade: 'world', conflict: 'world', banks: 'banks' };
+const SEC_RULES = [
+  ['', /\b(copper (network|wires?|lines?)|landlines?)\b/i],
+  ['commodities', /^(spot )?(gold|silver|oil|crude|brent|natural gas|copper|alumin(i)?um|loonie|canadian dollar|dollar|yen)\b(?! (tree|general))/i],
+  ['banks', /\b(pension (funds?|plans?)|hoopp|cpp investments|cppib|teachers'? pension|omers|caisse|cdpq|optrust|blackrock|vanguard|asset managers?|hedge funds?|private equity|investment bank\w*|goldman|jpmorgan|morgan stanley|citigroup|wells fargo|bank of america|rbc|royal bank|td bank|scotiabank|bmo|cibc|national bank|manulife|sun life|osfi)\b/i],
+  ['stocks', /(^|: )((asian?|european|u\.?s\.?|canadian|chinese|japan\w*|global|world) )?(stocks?|shares|stock futures|equities)\b|\b(tsx|s&p 500|nasdaq|the dow|dow jones|wall street|nikkei|ftse|stock markets?|stock futures|death cross(es)?)\b/i],
+  ['bonds', /\b(bonds?|treasur(y|ies) (yields?|notes?|bonds?|auctions?|market)|treasuries|yields?|yield curve|credit (spreads?|ratings?|markets?|risk)|junk debt|high-yield|private credit|gilts?|debt (sales?|market))\b/i],
+  ['world', /\b(sanctions?|tariffs?|air ?strikes?|strikes? on|ceasefire|blockade|hormuz)\b/i],
+];
+const secRule = k => SEC_RULES.find(x => x[0] === k)[1];
+export function sectionsFor(title, topicKey) {
+  const t = plain(title), r = SEC_RULES.find(x => x[1].test(t));
+  if (r && !r[0]) return [];
+  const rates = SEC_BY_TOPIC[topicKey] === 'rates', out = new Set();
+  const main = rates && !secRule('stocks').test(t) ? 'rates' : r ? r[0] : SEC_BY_TOPIC[topicKey];
+  if (main) out.add(main);
+  if (rates) out.add('rates');
+  if (secRule('bonds').test(t)) out.add('bonds');
+  return [...out];
+}
 // Official releases: only the ones people act on (rates, prices, jobs, growth, trade, housing, markets rules).
 const OFFICIAL_KEY = /\b(policy (interest )?rate|interest rate|fomc|minutes|monetary policy|financial stability|stress test|summary of deliberations|business outlook|consumer expectations|consumer price|price index|labour force|employment|job vacanc\w*|payroll|gross domestic product|gdp|retail trade|wholesale trade|manufacturing|merchandise trade|international trade|securities transactions|balance (of payments|sheets?)|building (permits|construction)|housing|new home|mortgage|household|income|budget|fiscal|tax\w*|tariffs?|remission|trade|debt|bonds?|inflation|crypto\w*|stablecoins?|energy|crude|natural gas|farm|bank(s|ing)?)\b/i;
 export const officialMatters = i => i.source === 'Bank of Canada' ? !/\b(museum|award|scholarship|standards advisory|fellowship|appoint\w*|holiday schedule)\b/i.test(i.title) : OFFICIAL_KEY.test(i.title) && !/\b(community reinvestment|standards advisory|enforcement action|termination of|charges?|approval of (application|proposal)|appoint\w*)\b/i.test(i.title);
