@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 7:13 PM ET",
+  "generated_at": "Dec 30, 2026, 7:16 PM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798676014470,
+  "updated_ts": 1798676171427,
   "articles": [
     {
       "title": "US stocks slip after Fed minutes hint at further rate rises",
@@ -569,7 +569,7 @@
       "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes",
-      "snippet": "South Korea’s inflation accelerated in December, underscoring the challenge of bringing price pressures under control after three interest-rate hikes this year.",
+      "snippet": "South Korea’s inflation accelerated more than expected in December, underscoring persistent price pressures despite three interest-rate hikes this year and keeping the prospect of further monetary tightening alive.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 30, 6:00 PM",
@@ -1184,8 +1184,9 @@
     "BBC"
   ],
   "feeds_failed": [
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
