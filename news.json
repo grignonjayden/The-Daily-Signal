@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 6:56 PM ET",
+  "generated_at": "Dec 31, 2026, 6:58 PM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798761376934,
+  "updated_ts": 1798761525524,
   "articles": [
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -1171,12 +1171,12 @@
       "question": "How hard should Canada push back against U.S. pressure, and what is it worth giving up for a deal?",
       "also": [
         {
-          "source": "CP24",
-          "url": "https://www.cp24.com/news/canada/2026/12/31/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts/"
-        },
-        {
           "source": "Financial Times",
           "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
+        },
+        {
+          "source": "CP24",
+          "url": "https://www.cp24.com/news/canada/2026/12/31/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts/"
         },
         {
           "source": "New York Times",
@@ -1236,15 +1236,15 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
@@ -1260,6 +1260,17 @@
     }
   ],
   "ticker": [
+    {
+      "time": "6:41 PM",
+      "title": "Financial Times — Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+      "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+      "ts": 1798760506000,
+      "region": "ca",
+      "topic": "Trade",
+      "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
+      "snippet": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F84b33b09-1057-4b50-9e0f-afcd32fc0da0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+    },
     {
       "time": "6:27 PM",
       "title": "CP24 — Trump to hit Canada with 35 per cent tariff on vehicles, auto parts",
@@ -1292,17 +1303,6 @@
       "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
       "snippet": "The move, while a step back from earlier threats, nevertheless risks major disruption for the sector and price increases for consumers.",
       "image": "https://images.wsj.net/im-27823021"
-    },
-    {
-      "time": "6:05 PM",
-      "title": "Financial Times — Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-      "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-      "ts": 1798758322000,
-      "region": "ca",
-      "topic": "Trade",
-      "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
-      "snippet": "President’s decision to increase import taxes on autos and parts will heap fresh pressure on supply chains",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F84b33b09-1057-4b50-9e0f-afcd32fc0da0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
     },
     {
       "time": "6:03 PM",
