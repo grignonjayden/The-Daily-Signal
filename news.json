@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 3:27 PM ET",
+  "generated_at": "Dec 31, 2026, 3:29 PM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798748838369,
+  "updated_ts": 1798748954121,
   "articles": [
     {
       "title": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan. 1",
@@ -15,6 +15,20 @@
       "topic": "Trade",
       "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
       "ts": 1798744631000
+    },
+    {
+      "title": "Canada faces looming Trump tariff deadline",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+      "snippet": "New levies on the country’s auto industry are due to go into effect as the new year is rung in",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F84b33b09-1057-4b50-9e0f-afcd32fc0da0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "time": "Dec 31, 1:05 PM",
+      "coverage": 5,
+      "region": "ca",
+      "canus": true,
+      "topic": "Trade",
+      "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
+      "ts": 1798740318000
     },
     {
       "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
@@ -68,20 +82,6 @@
       "topic": "Markets",
       "why": "Overseas markets often set the tone for the TSX open and move international funds.",
       "ts": 1798747740000
-    },
-    {
-      "title": "Canada faces looming Trump tariff deadline",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-      "snippet": "New levies on the country’s auto industry are due to go into effect as the new year is rung in",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F84b33b09-1057-4b50-9e0f-afcd32fc0da0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "time": "Dec 31, 1:05 PM",
-      "coverage": 4,
-      "region": "ca",
-      "canus": true,
-      "topic": "Trade",
-      "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
-      "ts": 1798740318000
     },
     {
       "title": "S&P/TSX composite index down 140 points, U.S. markets also down",
@@ -193,6 +193,20 @@
   ],
   "articles_ca": [
     {
+      "title": "Canada faces looming Trump tariff deadline",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+      "snippet": "New levies on the country’s auto industry are due to go into effect as the new year is rung in",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F84b33b09-1057-4b50-9e0f-afcd32fc0da0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "time": "Dec 31, 1:05 PM",
+      "coverage": 5,
+      "region": "ca",
+      "canus": true,
+      "topic": "Trade",
+      "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
+      "ts": 1798740318000
+    },
+    {
       "title": "U.S. tariff uncertainty looms over Canadian auto, steel sectors",
       "source": "Global News",
       "url": "https://globalnews.ca/news/12210975/us-tariffs-canada-jan-1/",
@@ -218,20 +232,6 @@
       "topic": "Jobs",
       "why": "Jobs and pay drive spending, loan defaults and the Bank of Canada’s next rate decision.",
       "ts": 1798745726000
-    },
-    {
-      "title": "Canada faces looming Trump tariff deadline",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-      "snippet": "New levies on the country’s auto industry are due to go into effect as the new year is rung in",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F84b33b09-1057-4b50-9e0f-afcd32fc0da0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "time": "Dec 31, 1:05 PM",
-      "coverage": 4,
-      "region": "ca",
-      "canus": true,
-      "topic": "Trade",
-      "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
-      "ts": 1798740318000
     },
     {
       "title": "S&P/TSX composite index down 140 points, U.S. markets also down",
@@ -1090,8 +1090,8 @@
     ],
     "world": [
       "https://www.ctvnews.ca/business/article/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
-      "https://globalnews.ca/news/12210975/us-tariffs-canada-jan-1/",
       "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+      "https://globalnews.ca/news/12210975/us-tariffs-canada-jan-1/",
       "https://globalnews.ca/news/12211243/us-strikes-cuba-canada-flights/",
       "https://www.theglobeandmail.com/business/article-charts-to-watch-2027-tariffs-and-trade/",
       "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
@@ -1116,7 +1116,7 @@
       "snippet": "There is cautious optimism that Canada will avoid Donald Trump’s threatened tariff increase on Canadian vehicles and auto parts on Jan. 1, but the automotive industry is still bracing for what would amount to a…",
       "image": "https://www.ctvnews.ca/resizer/v2/J65DDOTVUFDRBND25CUJ2FWRDY.jpg?auth=1c1f8b80a9d9987f6a5017f33159278117e0f0a69ad3917ed3046bda0c883cfa&smart=true&width=1920&height=1080",
       "time": "Dec 31, 5:00 AM",
-      "coverage": 5,
+      "coverage": 6,
       "region": "ca",
       "canus": true,
       "topic": "Trade with the U.S.",
@@ -1125,12 +1125,12 @@
       "question": "How hard should Canada push back against U.S. pressure, and what is it worth giving up for a deal?",
       "also": [
         {
-          "source": "Global News",
-          "url": "https://globalnews.ca/news/12210975/us-tariffs-canada-jan-1/"
-        },
-        {
           "source": "Financial Times",
           "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Global News",
+          "url": "https://globalnews.ca/news/12210975/us-tariffs-canada-jan-1/"
         },
         {
           "source": "Globe and Mail",
