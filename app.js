@@ -4180,6 +4180,79 @@ function refreshOpenTab() {
   mainPanel.classList.add('no-enter');
   quietRefresh = true; try { TAB_CONFIG[activeTab].render(); } finally { quietRefresh = false; }
 }
+// ---------- Calculator (Dec 31, Jayden): savings, loan and mortgage maths. Third page beside Net worth and Activity. Nothing typed here is saved. ----------
+const CALC = { mode: 'save', save: { start: 1000, add: 200, rate: 4, years: 10, grow: 0 }, loan: { amount: 20000, rate: 7, years: 5, extra: 0 }, mort: { amount: 400000, rate: 5, years: 25, extra: 0 } };
+const CALC_INFLATION = 0.02; // the Bank of Canada's inflation target
+// Savings: money goes in at the end of each month; the yearly rate is what you'd actually earn over a year.
+function calcSave({ start, add, rate, years, grow }) {
+  const i = Math.pow(1 + rate / 100, 1 / 12) - 1; let bal = start, put = start;
+  for (let m = 0; m < Math.round(years * 12); m++) { const a = add * Math.pow(1 + grow / 100, Math.floor(m / 12)); bal = bal * (1 + i) + a; put += a; }
+  return { end: bal, put, earned: bal - put, today: bal / Math.pow(1 + CALC_INFLATION, years) };
+}
+// Loans compound monthly; Canadian fixed-rate mortgages compound twice a year.
+function calcLoan({ amount, rate, years, extra }, mortgage) {
+  const r = rate / 100, i = mortgage ? Math.pow(1 + r / 2, 1 / 6) - 1 : r / 12, n = Math.round(years * 12);
+  const pay = i ? amount * i / (1 - Math.pow(1 + i, -n)) : amount / n;
+  const run = p => { let b = amount, cost = 0, m = 0; while (b > 0.005 && m < n) { const c = b * i; cost += c; b = b + c - p; m++; } return { cost, months: m }; };
+  const base = run(pay), fast = extra > 0 ? run(pay + extra) : null;
+  return { i, n, pay, interest: base.cost, fast, saved: fast ? base.cost - fast.cost : 0, sooner: fast ? n - fast.months : 0 };
+}
+function renderCalculator() {
+  dateline.textContent = 'Calculator · what saving or borrowing adds up to';
+  mainPanel.innerHTML = '';
+  const card = widgetShell('w-span-12', 'coin', 'var(--mint-soft)', 'var(--mint-deep)', 'Calculator');
+  const chips = el('div', { className: 'pg-chips' }), form = el('div', { className: 'pf-add pf-form' }), out = el('div', { className: 'calc-out' });
+  out.setAttribute('aria-live', 'polite'); form.style.margin = '14px 0 22px'; form.style.gridTemplateColumns = 'repeat(auto-fit, minmax(140px, 1fr))';
+  const FIELDS = {
+    save: [['start', 'Starting amount (C$)', 1e9], ['add', 'Added each month (C$)', 1e7], ['rate', 'Yearly return (%)', 30], ['years', 'Years', 60], ['grow', 'Yearly raise to monthly (%)', 30]],
+    loan: [['amount', 'Amount borrowed (C$)', 1e9], ['rate', 'Yearly rate (%)', 60], ['years', 'Years to pay it off', 40], ['extra', 'Extra each month (C$)', 1e7]]
+  };
+  FIELDS.mort = FIELDS.loan;
+  const yrs = m => { const y = Math.floor(m / 12), r = m % 12; return [y ? y + (y === 1 ? ' year' : ' years') : '', r ? r + (r === 1 ? ' month' : ' months') : ''].filter(Boolean).join(' ') || '0 months'; };
+  let mathOpen = false;
+  const draw = () => {
+    out.innerHTML = '';
+    const mode = CALC.mode, v = CALC[mode];
+    const bad = FIELDS[mode].find(([k, , max]) => !isFinite(v[k]) || v[k] < 0 || v[k] > max || (k === 'years' && v[k] < 1));
+    if (bad) { out.appendChild(el('p', { className: 'pg-empty', text: bad[1].replace(/ \(.*\)/, '') + ' should be ' + (bad[0] === 'years' ? 'from 1 to ' : 'between 0 and ') + bad[2].toLocaleString('en-CA') + '.' })); return; }
+    const big = (t, s) => { out.appendChild(el('div', { className: 'pg-big', text: t })); out.appendChild(el('div', { className: 'pg-sub', text: s })); };
+    const bars = parts => { const b = el('div', { className: 'nw-bar' }); b.style.margin = '18px 0 6px'; b.setAttribute('aria-hidden', 'true'); parts.filter(p => p[1] > 0).forEach(p => { const s = el('span'); s.style.flex = String(p[1]); s.style.background = p[2]; b.appendChild(s); }); if (b.firstChild) out.appendChild(b); };
+    const rows = list => { const t = el('div', { className: 'pg-table' }); list.forEach(([a, b, col]) => { const r = el('div', { className: 'pg-row' }); if (col) { const d = el('span', { className: 'pf-dot' }); d.style.background = col; r.appendChild(d); } const m = el('div', { className: 'pg-main' }); m.appendChild(el('div', { className: 'pg-t', text: a })); r.appendChild(m); const x = el('div', { className: 'pg-r' }); x.appendChild(el('div', { className: 'pg-v', text: b })); r.appendChild(x); t.appendChild(r); }); out.appendChild(t); };
+    const BLUE = '#2F63D6', ORANGE = '#D9722C'; let math;
+    if (mode === 'save') {
+      const r = calcSave(v);
+      big(pfMoney(r.end), 'after ' + yrs(Math.round(v.years * 12)));
+      bars([['', r.put, BLUE], ['', r.earned, ORANGE]]);
+      rows([['You put in', pfMoney(r.put), BLUE], ['Growth', pfMoney(r.earned), ORANGE], ['Worth in today’s money', 'about ' + pfMoney(r.today)]]);
+      math = ['Each month: balance × (1 + yearly return)^(1/12) + what you add', 'Money goes in at the end of each month. Today’s money = final amount ÷ 1.02^years, using the Bank of Canada’s 2% inflation target. Taxes and fees aren’t included, and real returns move around from year to year.'];
+    } else {
+      const mt = mode === 'mort', r = calcLoan(v, mt);
+      big(pfMoney(r.pay), 'a month for ' + yrs(r.n));
+      bars([['', v.amount, BLUE], ['', r.interest, ORANGE]]);
+      const list = [['You borrow', pfMoney(v.amount), BLUE], ['Interest', pfMoney(r.interest), ORANGE], ['Total paid back', pfMoney(v.amount + r.interest)]];
+      if (r.fast) list.push(['Paid off sooner with the extra', yrs(r.sooner)], ['Interest saved', pfMoney(r.saved)]);
+      rows(list);
+      math = ['Payment = amount × i ÷ (1 − (1 + i)^−n)', 'i = the monthly rate (' + (r.i * 100).toFixed(4) + '%), n = the number of payments (' + r.n + '). ' + (mt ? 'Fixed-rate mortgages in Canada compound twice a year, so i = (1 + rate ÷ 2)^(1/6) − 1. This keeps one rate the whole way; yours can change when you renew.' : 'This assumes a fixed rate that compounds monthly.') + ' Fees and insurance aren’t included.'];
+    }
+    const more = el('div', { className: 'pf-more' }), btn = el('button', { className: 'info-btn' }), body = el('div');
+    btn.type = 'button'; body.appendChild(el('p', { className: 'pf-formula', text: math[0] })); body.appendChild(el('p', { className: 'item-summary', text: math[1] }));
+    const sync = () => { body.hidden = !mathOpen; btn.textContent = mathOpen ? 'Hide the math' : 'Show the math'; btn.setAttribute('aria-expanded', String(mathOpen)); };
+    btn.onclick = () => { mathOpen = !mathOpen; sync(); }; sync(); more.appendChild(btn); more.appendChild(body); out.appendChild(more);
+  };
+  const setup = () => {
+    chips.innerHTML = ''; form.innerHTML = '';
+    [['save', 'Savings'], ['loan', 'Loan'], ['mort', 'Mortgage']].forEach(([k, t]) => { const c = el('button', { className: 'chip' + (CALC.mode === k ? ' active' : ''), text: t }); c.type = 'button'; c.setAttribute('aria-pressed', String(CALC.mode === k)); c.onclick = () => { CALC.mode = k; setup(); }; chips.appendChild(c); });
+    FIELDS[CALC.mode].forEach(([k, t, max]) => {
+      const f = el('label', { className: 'pf-field', text: t }), n = el('input'); n.type = 'number'; n.inputMode = 'decimal'; n.min = k === 'years' ? '1' : '0'; n.max = String(max); n.step = 'any'; n.value = CALC[CALC.mode][k];
+      n.oninput = () => { CALC[CALC.mode][k] = n.value === '' ? (n.validity.badInput ? NaN : 0) : +n.value; draw(); }; f.appendChild(n); form.appendChild(f);
+    });
+    draw();
+  };
+  setup();
+  card.appendChild(chips); card.appendChild(form); card.appendChild(out); mainPanel.appendChild(card);
+  const foot = el('div', { className: 'pf-foot' }); foot.appendChild(el('p', { text: 'The Calculator shows estimates from the numbers you type, to help you learn. The starting numbers are examples, not current rates or advice. Nothing you type there is saved or sent anywhere.' })); setPageNotes(foot);
+}
+
 const TAB_CONFIG = {
   markets: { label: 'Markets', icon: 'pulse', color: '#1E9E5A', data: TODAYS_BRIEFING, ...drawn(renderBriefing) },
   crypto: { label: 'Crypto', icon: 'bitcoin', color: '#F2930F', data: TODAYS_CRYPTO, ...drawn(renderCrypto) },
@@ -4191,6 +4264,7 @@ const TAB_CONFIG = {
   watchlist: { label: 'Watchlist', icon: 'star', color: '#D9722C', data: {}, render: renderWatchlist, isStatic: true },
   activity: { label: 'Activity', icon: 'history', color: '#5A5D68', data: {}, render: renderActivity, isStatic: true },
   networth: { label: 'Net worth', icon: 'wallet', color: '#1C2E52', data: {}, render: renderNetWorth, isStatic: true },
+  calculator: { label: 'Calculator', icon: 'coin', color: '#1C2E52', data: {}, render: renderCalculator, isStatic: true }, // Dec 31
   analysis: { label: 'Analysis', icon: 'shield', color: '#7B4FB8', data: {}, render: renderAnalysis, isStatic: true },
   insights: { hidden: true, label: 'Insights', icon: 'shield', color: '#7B4FB8', data: {}, render: renderInsights, isStatic: true },
   mynews: { hidden: true, label: 'My News', icon: 'newspaper', color: '#2F63D6', data: {}, render: renderMyNews, isStatic: true },
@@ -4227,7 +4301,7 @@ function renderTabBar() {
 }
 // Portfolio section (Nov 30, v3): Portfolio is a dashboard home; Watchlist, Money (Net worth + Activity) and Analysis
 // (Insights + My News) open as full pages with a "‹ Portfolio" bar on top.
-const PF_PAGES = ['portfolio', 'watchlist', 'networth', 'activity', 'analysis'];
+const PF_PAGES = ['portfolio', 'watchlist', 'networth', 'activity', 'calculator', 'analysis'];
 function renderPfNav() {
   const nav = document.getElementById('pfNav'), on = PF_PAGES.includes(activeTab) && activeTab !== 'portfolio';
   document.querySelector('.wrap').classList.toggle('pf-mode', on);
@@ -4238,7 +4312,7 @@ function renderPfNav() {
   back.onclick = () => switchTab('portfolio'); nav.appendChild(back);
   const seg = (pairs) => { const g = el('div', { className: 'pf-seg2' }); pairs.forEach(([k, t]) => { const b = el('button', { className: k === activeTab ? 'active' : '', text: t }); b.type = 'button'; if (k === activeTab) b.setAttribute('aria-current', 'page'); b.onclick = () => switchTab(k); g.appendChild(b); }); nav.appendChild(g); };
   if (activeTab === 'watchlist') seg([['portfolio', 'Holdings'], ['watchlist', 'Watchlist']]);
-  if (activeTab === 'networth' || activeTab === 'activity') seg([['networth', 'Net worth'], ['activity', 'Activity']]);
+  if (['networth', 'activity', 'calculator'].includes(activeTab)) seg([['networth', 'Net worth'], ['activity', 'Activity'], ['calculator', 'Calculator']]);
   if (activeTab === 'analysis') { const g = el('div', { className: 'pf-seg2' }); [['pf-a-risk', 'Risk & reward'], ['pf-a-news', 'My News']].forEach(([id, t]) => { const b = el('button', { text: t }); b.type = 'button'; b.onclick = () => { const n = document.getElementById(id); if (n) n.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; g.appendChild(b); }); nav.appendChild(g); }
 }
 
@@ -4437,7 +4511,7 @@ document.addEventListener('click', e => {
   const dock = document.getElementById('dock'), bubble = document.getElementById('dockBubble'), row = dock.querySelector('.dock-row');
   const btns = [...dock.querySelectorAll('.dock-btn')], sheet = document.getElementById('dockSheet'), scrim = document.getElementById('dockScrim');
   const TARGET = { home: 'markets', watchlist: 'watchlist', profile: 'portfolio', news: 'news' };
-  const dockFor = t => t === 'watchlist' ? 'watchlist' : t === 'news' ? 'news' : ['portfolio', 'networth', 'activity', 'analysis'].includes(t) ? 'profile' : 'home';
+  const dockFor = t => t === 'watchlist' ? 'watchlist' : t === 'news' ? 'news' : ['portfolio', 'networth', 'activity', 'calculator', 'analysis'].includes(t) ? 'profile' : 'home';
   let current = 'home';
   const idx = k => btns.findIndex(b => b.dataset.dock === k);
   function place(i, stretchFrom) {
