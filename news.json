@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 3:33 PM ET",
+  "generated_at": "Dec 31, 2026, 3:35 PM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798749234932,
+  "updated_ts": 1798749351016,
   "articles": [
     {
       "title": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan. 1",
@@ -499,16 +499,16 @@
       "ts": 1798739964000
     },
     {
-      "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
+      "title": "Dow tumbles nearly 500 points during final session, S&P 500's 2026 gain cut to less than 7%: Live updates",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
       "snippet": "Wall Street set to wrap up a winning 2026 despite heading for a four-day losing streak in the final week of the year.",
       "image": "https://image.cnbcfm.com/api/v1/image/108575663-1797878587893-gettyimages-2310393675-ANTHROPIC_NASDAQ_100.jpeg?v=1797878709&w=1920&h=1080",
-      "time": "Dec 31, 2:57 PM",
+      "time": "Dec 31, 3:35 PM",
       "region": "us",
       "topic": "Markets",
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798747060000
+      "ts": 1798749329000
     },
     {
       "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
@@ -1079,8 +1079,8 @@
     ],
     "companies": [
       "https://toronto.citynews.ca/2026/12/31/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years-handing-a-win-to-us-automakers/",
-      "https://www.theglobeandmail.com/business/technology/article-montreal-company-vention-ai-powered-robots-manufacturing/",
       "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=pls_whats_news_us_business_f",
+      "https://www.theglobeandmail.com/business/technology/article-montreal-company-vention-ai-powered-robots-manufacturing/",
       "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
       "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
       "https://www.bnnbloomberg.ca/business/real-estate/2026/12/30/halifax-entrepreneurs-bet-on-ai-to-take-the-guesswork-out-of-home-renovations/",
@@ -1188,15 +1188,14 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
