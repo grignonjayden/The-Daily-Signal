@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 3:21 PM ET",
+  "generated_at": "Dec 31, 2026, 3:23 PM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798748494285,
+  "updated_ts": 1798748608503,
   "articles": [
     {
       "title": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan. 1",
@@ -841,6 +841,20 @@
       "ts": 1798714841000
     },
     {
+      "title": "U.S. 10-Year Treasury Yield Ends Year Above 5%",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+      "snippet": "U.S. Treasury yields jumped after news that President Donald Trump was weighing a fresh round of strikes on Iran.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 31, 3:19 PM",
+      "coverage": 2,
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798748340000
+    },
+    {
       "title": "Best High-Yield Savings Accounts of December 2026: Up to 5.00%",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/buyside/personal-finance/banking/best-high-yield-savings-account?mod=rss_worldnews",
@@ -1046,6 +1060,7 @@
     ],
     "bonds": [
       "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
+      "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
       "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
       "https://www.wsj.com/buyside/personal-finance/banking/best-high-yield-savings-account?mod=rss_worldnews"
     ],
@@ -1168,9 +1183,9 @@
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
     {
@@ -1185,6 +1200,18 @@
     }
   ],
   "ticker": [
+    {
+      "time": "3:19 PM",
+      "title": "WSJ Markets — U.S. 10-Year Treasury Yield Ends Year Above 5%",
+      "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+      "ts": 1798748340000,
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "snippet": "U.S. Treasury yields jumped after news that President Donald Trump was weighing a fresh round of strikes on Iran.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
     {
       "time": "2:38 PM",
       "title": "Financial Times — Oil and Treasury yields jump as Trump weighs new strikes on Iran",
@@ -1306,17 +1333,6 @@
       "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
       "snippet": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F34103861-1fea-459d-9d82-aa47d0b9f7a4.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
-    },
-    {
-      "time": "12:05 PM",
-      "title": "The Guardian — Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-      "ts": 1798736715000,
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "snippet": "<p>Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides</p><p>Donald Trump has caused a jump in global oil prices after reportedly meeting with US…",
-      "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=140&quality=85&auto=format&fit=max&s=6654824e05f32405c0c52a6e1db5121f"
     }
   ]
 }
