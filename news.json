@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 11:57 PM ET",
+  "generated_at": "Dec 30, 2026, 11:59 PM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798693075151,
+  "updated_ts": 1798693190749,
   "articles": [
     {
       "title": "U.S. Fed officials lean toward more rate hikes, December meeting minutes show",
@@ -45,6 +45,20 @@
       "ts": 1798666563000
     },
     {
+      "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+      "snippet": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1, capping a turbulent 18 months for the metal that has seen massive quantities drawn to the US at the expense of supplies…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 9:57 PM",
+      "coverage": 3,
+      "region": "us",
+      "topic": "Trade",
+      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
+      "ts": 1798685864000
+    },
+    {
       "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
@@ -82,20 +96,6 @@
       "topic": "Companies",
       "why": "Company news like this can move the stock and the Canadian funds that hold it.",
       "ts": 1798642428000
-    },
-    {
-      "title": "US to Impose 15% Tariff on Refined Copper Imports in January",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
-      "snippet": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1, capping a turbulent year for the metal that has seen huge quantities drawn to the US at the expense of supplies elsewhere.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 9:57 PM",
-      "coverage": 2,
-      "region": "us",
-      "topic": "Trade",
-      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
-      "ts": 1798685864000
     },
     {
       "title": "Oil rises on fears of fresh Iran attack",
@@ -383,6 +383,20 @@
       "ts": 1798631381000
     },
     {
+      "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+      "snippet": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1, capping a turbulent 18 months for the metal that has seen massive quantities drawn to the US at the expense of supplies…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 9:57 PM",
+      "coverage": 3,
+      "region": "us",
+      "topic": "Trade",
+      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
+      "ts": 1798685864000
+    },
+    {
       "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
@@ -394,20 +408,6 @@
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
       "ts": 1798687848000
-    },
-    {
-      "title": "US to Impose 15% Tariff on Refined Copper Imports in January",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
-      "snippet": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1, capping a turbulent year for the metal that has seen huge quantities drawn to the US at the expense of supplies elsewhere.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 9:57 PM",
-      "coverage": 2,
-      "region": "us",
-      "topic": "Trade",
-      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
-      "ts": 1798685864000
     },
     {
       "title": "Hawkish Fed, Haven Demand Lift Dollar Into Year-End",
@@ -1067,8 +1067,8 @@
     "economy": [
       "https://globalnews.ca/news/12210028/home-repair-younger-homeowners/",
       "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-      "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes",
       "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main",
+      "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes",
       "https://globalnews.ca/news/12209213/tax-moves-december-31/",
       "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
       "https://www.bloomberg.com/news/articles/2026-12-30/chicago-s-band-aid-budget-dares-rating-firms-to-cut-credit",
@@ -1116,8 +1116,8 @@
     ],
     "world": [
       "https://www.ctvnews.ca/business/article/sherritt-chief-hopes-us-will-lift-sanctions-on-cuba-mine-soon-shares-soar/",
-      "https://www.theglobeandmail.com/business/article-canadian-furniture-makers-brace-higher-us-tariffs-january-1/",
       "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+      "https://www.theglobeandmail.com/business/article-canadian-furniture-makers-brace-higher-us-tariffs-january-1/",
       "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
       "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_worldnews",
       "https://www.cp24.com/news/world/2026/12/30/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/",
