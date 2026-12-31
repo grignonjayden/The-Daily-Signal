@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 11:55 AM ET",
+  "generated_at": "Dec 31, 2026, 11:57 AM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798736152056,
+  "updated_ts": 1798736266348,
   "articles": [
     {
       "title": "Trump Announces 15% Tariff on Refined Copper",
@@ -45,20 +45,6 @@
       "ts": 1798735974000
     },
     {
-      "title": "S&P/TSX composite index down 140 points, U.S. markets also down",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/business/s-p-tsx-composite-index-down-140-points-u-s-markets-also-down/article_8dd4a051-45bc-5485-962b-0b35f403749d.html",
-      "snippet": "TORONTO - Markets in Toronto and New York are off to a weak start on a light trading day as investors prepare to wrap up the year on Thursday.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/97/897c7211-1d83-5f24-86d2-6603eb80313b/679cfce3601fb.image.jpg?resize=300%2C200",
-      "time": "Dec 31, 11:26 AM",
-      "coverage": 5,
-      "region": "ca",
-      "canus": true,
-      "topic": "Markets",
-      "why": "This is the direct read on Canadian stocks, index funds and most pensions.",
-      "ts": 1798734393000
-    },
-    {
       "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/31/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years-handing-a-win-to-us-automakers/",
@@ -70,6 +56,20 @@
       "topic": "Autos",
       "why": "Canadian auto plants and parts makers are built into U.S. supply chains.",
       "ts": 1798723266000
+    },
+    {
+      "title": "S&P/TSX composite index down 140 points, U.S. markets also down",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/business/s-p-tsx-composite-index-down-140-points-u-s-markets-also-down/article_8dd4a051-45bc-5485-962b-0b35f403749d.html",
+      "snippet": "TORONTO - Markets in Toronto and New York are off to a weak start on a light trading day as investors prepare to wrap up the year on Thursday.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/97/897c7211-1d83-5f24-86d2-6603eb80313b/679cfce3601fb.image.jpg?resize=300%2C200",
+      "time": "Dec 31, 11:26 AM",
+      "coverage": 4,
+      "region": "ca",
+      "canus": true,
+      "topic": "Markets",
+      "why": "This is the direct read on Canadian stocks, index funds and most pensions.",
+      "ts": 1798734393000
     },
     {
       "title": "Housing, markets and a possible telecom merger: Business trends to watch in 2027",
@@ -85,20 +85,6 @@
       "ts": 1798718395000
     },
     {
-      "title": "U.S. Treasury Yields Rise as Oil Climbs",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
-      "snippet": "U.S. Treasury yields rose sharply as Brent crude futures jumped on news that President Trump is weighing new strikes against Iran.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 31, 9:09 AM",
-      "coverage": 6,
-      "region": "us",
-      "topic": "Markets",
-      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798726140000
-    },
-    {
       "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
@@ -110,6 +96,20 @@
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
       "ts": 1798665602000
+    },
+    {
+      "title": "U.S. Treasury Yields Rise as Oil Climbs",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+      "snippet": "U.S. Treasury yields rose sharply as Brent crude futures jumped on news that President Trump is weighing new strikes against Iran.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 31, 9:09 AM",
+      "coverage": 5,
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798726140000
     },
     {
       "title": "Facing property damage? What to know about navigating an insurance claim",
@@ -209,7 +209,7 @@
       "snippet": "TORONTO - Markets in Toronto and New York are off to a weak start on a light trading day as investors prepare to wrap up the year on Thursday.",
       "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/97/897c7211-1d83-5f24-86d2-6603eb80313b/679cfce3601fb.image.jpg?resize=300%2C200",
       "time": "Dec 31, 11:26 AM",
-      "coverage": 5,
+      "coverage": 4,
       "region": "ca",
       "canus": true,
       "topic": "Markets",
@@ -398,20 +398,6 @@
       "ts": 1798723266000
     },
     {
-      "title": "U.S. Treasury Yields Rise as Oil Climbs",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
-      "snippet": "U.S. Treasury yields rose sharply as Brent crude futures jumped on news that President Trump is weighing new strikes against Iran.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 31, 9:09 AM",
-      "coverage": 6,
-      "region": "us",
-      "topic": "Markets",
-      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798726140000
-    },
-    {
       "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
@@ -423,6 +409,20 @@
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
       "ts": 1798665602000
+    },
+    {
+      "title": "U.S. Treasury Yields Rise as Oil Climbs",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+      "snippet": "U.S. Treasury yields rose sharply as Brent crude futures jumped on news that President Trump is weighing new strikes against Iran.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 31, 9:09 AM",
+      "coverage": 5,
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798726140000
     },
     {
       "title": "Trump Drives Markets With Oil and Copper Jump",
@@ -449,19 +449,6 @@
       "topic": "Trade",
       "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
       "ts": 1798718450000
-    },
-    {
-      "title": "Dow tumbles 500 points during final session, S&P 500 2026 gain cut to less than 6%: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-      "snippet": "Wall Street set to wrap up a winning 2026 despite heading for a four-day losing streak in the final week of the year.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108575663-1797878587893-gettyimages-2310393675-ANTHROPIC_NASDAQ_100.jpeg?v=1797878709&w=1920&h=1080",
-      "time": "Dec 31, 11:43 AM",
-      "coverage": 2,
-      "region": "us",
-      "topic": "Markets",
-      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798735415000
     },
     {
       "title": "Markets Could Be Fighting the Fed in Early 2027, NewEdge Wealth’s Dawson Says",
@@ -550,6 +537,18 @@
       "topic": "Cost of living",
       "why": "U.S. inflation steers the Fed, which feeds into Canadian mortgage rates and stocks.",
       "ts": 1798714800000
+    },
+    {
+      "title": "Dow tumbles 500 points during final session, S&P 500 2026 gain cut to less than 6%: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "snippet": "Wall Street set to wrap up a winning 2026 despite heading for a four-day losing streak in the final week of the year.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108575663-1797878587893-gettyimages-2310393675-ANTHROPIC_NASDAQ_100.jpeg?v=1797878709&w=1920&h=1080",
+      "time": "Dec 31, 11:43 AM",
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798735415000
     }
   ],
   "articles_world": [
@@ -598,12 +597,12 @@
       "url": "https://www.cp24.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-and-swap-hundreds-more-prisoners/",
       "snippet": "Russia and Ukraine began a 48-hour ceasefire Thursday to mark the New Year and swapped 700 more prisoners of war as part of the largest exchange since Moscow’s all-out invasion of its neighbour almost five years ago.",
       "image": "https://www.cp24.com/resizer/v2/NLYCVESFC3G3W3FLDKPDWRZTXE.jpg?auth=d6b4fc27ab4791b9a5a6de167c2a1ad1cede74104f02e6e8978017b9b6530eeb&smart=true&width=1400&height=1049",
-      "time": "Dec 31, 11:07 AM",
+      "time": "Dec 31, 11:55 AM",
       "coverage": 5,
       "region": "world",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798733232000
+      "ts": 1798736100000
     },
     {
       "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
@@ -629,19 +628,6 @@
       "topic": "Interest rates",
       "why": "Rate moves abroad can shift bond yields, which feed into Canadian mortgage rates.",
       "ts": 1798722300000
-    },
-    {
-      "title": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
-      "snippet": "Asian equities were mixed in the final trading session of 2026, while oil prices jumped on reports that the U.S. is considering further strikes against Iran.",
-      "image": "https://images.wsj.net/im-84295368",
-      "time": "Dec 31, 1:47 AM",
-      "coverage": 3,
-      "region": "world",
-      "topic": "Markets",
-      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
-      "ts": 1798699620000
     },
     {
       "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
@@ -679,6 +665,19 @@
       "topic": "Metals & materials",
       "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
       "ts": 1798728548000
+    },
+    {
+      "title": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
+      "snippet": "Asian equities were mixed in the final trading session of 2026, while oil prices jumped on reports that the U.S. is considering further strikes against Iran.",
+      "image": "https://images.wsj.net/im-84295368",
+      "time": "Dec 31, 1:47 AM",
+      "coverage": 2,
+      "region": "world",
+      "topic": "Markets",
+      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
+      "ts": 1798699620000
     },
     {
       "title": "India’s Central Bank Flags Concerns Over Rising Household Debt",
@@ -738,7 +737,7 @@
       "snippet": "Copper jumps on tariff announcement; stocks retreat in final session of year",
       "image": "https://images.wsj.net/im-925351",
       "time": "Dec 31, 5:06 AM",
-      "coverage": 9,
+      "coverage": 8,
       "region": "world",
       "topic": "Markets",
       "why": "Overseas markets often set the tone for the TSX open and move international funds.",
@@ -825,7 +824,6 @@
       "snippet": "Investors weighed the minutes from the Federal Reserve's December meeting.",
       "image": "https://image.cnbcfm.com/api/v1/image/108575470-1797865272963-gettyimages-2310363953-AFP_E36H9T6.jpeg?v=1797865326&w=1920&h=1080",
       "time": "Dec 30, 4:17 PM",
-      "coverage": 2,
       "region": "us",
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
@@ -850,7 +848,7 @@
       "snippet": "US short-term borrowing costs hit highest level in more than two years as rising crude prices bolster Fed rate rise bets",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3537038f-0188-4e52-82f5-fb3ec713397b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "time": "Dec 31, 11:30 AM",
-      "coverage": 12,
+      "coverage": 11,
       "region": "world",
       "topic": "Markets",
       "why": "Overseas markets often set the tone for the TSX open and move international funds.",
@@ -1118,11 +1116,11 @@
       "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
       "https://www.marketwatch.com/story/servicenow-stands-out-on-this-list-of-beaten-down-stocks-expected-to-recover-in-2027-000ed415?mod=mw_rss_topstories",
       "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
-      "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
       "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
       "https://www.bloomberg.com/news/videos/2026-12-31/s-p-500-heads-for-4th-quarter-with-no-winning-month-video",
       "https://www.wsj.com/finance/investing/democrats-taking-control-of-congress-to-put-critical-focus-on-wall-street-5d2343ff?mod=rss_markets_main",
-      "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+      "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
+      "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main"
     ],
     "economy": [
       "https://www.ctvnews.ca/business/article/housing-markets-and-a-possible-telecom-merger-business-trends-to-watch-in-2027/",
@@ -1140,8 +1138,8 @@
       "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
       "https://www.bloomberg.com/news/videos/2026-12-31/markets-could-be-fighting-the-fed-in-early-2027-dawson-video",
       "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
-      "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "https://www.bloomberg.com/news/articles/2026-12-31/india-s-central-bank-flags-concerns-over-rising-household-debt",
+      "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html"
     ],
     "bonds": [
@@ -1265,9 +1263,9 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
     {
