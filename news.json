@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 1:54 PM ET",
+  "generated_at": "Dec 31, 2026, 1:56 PM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798743266743,
+  "updated_ts": 1798743380870,
   "articles": [
     {
       "title": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan. 1",
@@ -31,17 +31,17 @@
       "ts": 1798735318000
     },
     {
-      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "snippet": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080",
-      "time": "Dec 31, 11:52 AM",
+      "title": "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f",
+      "snippet": "Oil prices rallied following reports that President Trump is considering new strikes against Iran, adding risk premium to prices that have been declining on expectations of a global oversupply.",
+      "image": "https://images.wsj.net/im-22261270",
+      "time": "Dec 31, 1:52 PM",
       "coverage": 7,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798735974000
+      "ts": 1798743120000
     },
     {
       "title": "S&P/TSX composite index down 140 points, U.S. markets also down",
@@ -56,6 +56,19 @@
       "topic": "Markets",
       "why": "This is the direct read on Canadian stocks, index funds and most pensions.",
       "ts": 1798739965000
+    },
+    {
+      "title": "Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
+      "snippet": "U.S. stocks were in the red on the last day of the year, but the main action is in commodities, where President Trump is driving some big moves.",
+      "image": "https://images.wsj.net/im-75888539",
+      "time": "Dec 31, 12:57 PM",
+      "coverage": 7,
+      "region": "world",
+      "topic": "Markets",
+      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
+      "ts": 1798739820000
     },
     {
       "title": "After announcing cuts, Parks Canada will tell 800 employees that their jobs are safe",
@@ -174,19 +187,6 @@
       "topic": "Energy",
       "why": "Energy is one of the biggest parts of the TSX, and it shows up in gas and heating bills.",
       "ts": 1798724745000
-    },
-    {
-      "title": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video",
-      "snippet": "President Donald Trump is imposing a 15% tariff on refined copper imports starting Jan. 1. Ivanhoe Electric Executive Chairman Robert Friedland discusses what the tariffs mean for the mining industry. (Source: Bloomberg)",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 31, 12:22 PM",
-      "region": "us",
-      "topic": "Trade",
-      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
-      "ts": 1798737721000
     }
   ],
   "articles_ca": [
@@ -522,7 +522,7 @@
       "snippet": "The president and his advisers discussed the move after weeks of frustration over lack of diplomatic progress and continued Iranian attacks in the Strait of Hormuz.",
       "image": "https://images.wsj.net/im-92690326",
       "time": "Dec 31, 7:47 AM",
-      "coverage": 12,
+      "coverage": 13,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -555,17 +555,30 @@
   ],
   "articles_world": [
     {
-      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "snippet": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080",
-      "time": "Dec 31, 11:52 AM",
+      "title": "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f",
+      "snippet": "Oil prices rallied following reports that President Trump is considering new strikes against Iran, adding risk premium to prices that have been declining on expectations of a global oversupply.",
+      "image": "https://images.wsj.net/im-22261270",
+      "time": "Dec 31, 1:52 PM",
       "coverage": 7,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798735974000
+      "ts": 1798743120000
+    },
+    {
+      "title": "Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
+      "snippet": "U.S. stocks were in the red on the last day of the year, but the main action is in commodities, where President Trump is driving some big moves.",
+      "image": "https://images.wsj.net/im-75888539",
+      "time": "Dec 31, 12:57 PM",
+      "coverage": 7,
+      "region": "world",
+      "topic": "Markets",
+      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
+      "ts": 1798739820000
     },
     {
       "title": "Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners",
@@ -594,6 +607,20 @@
       "ts": 1798738994000
     },
     {
+      "title": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video",
+      "snippet": "The Middle East is facing the risk of renewed war, with the US reported to be weighing fresh strikes on Iran, Israel convening its top security officials and Tehran vowing to retaliate against any new attack. Israeli…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 31, 12:52 PM",
+      "coverage": 4,
+      "region": "world",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798739552000
+    },
+    {
       "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
@@ -619,33 +646,6 @@
       "ts": 1798730883000
     },
     {
-      "title": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video",
-      "snippet": "The Middle East is facing the risk of renewed war, with the US reported to be weighing fresh strikes on Iran, Israel convening its top security officials and Tehran vowing to retaliate against any new attack. Israeli…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 31, 12:52 PM",
-      "coverage": 3,
-      "region": "world",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798739552000
-    },
-    {
-      "title": "Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
-      "snippet": "The dollar was flat versus the yen at 162.47. The Japanese currency remained subdued, and XM said it was fueling traders’ expectations that the BOJ could possibly intervene in the currency markets.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 31, 8:05 AM",
-      "region": "world",
-      "topic": "Interest rates",
-      "why": "Rate moves abroad can shift bond yields, which feed into Canadian mortgage rates.",
-      "ts": 1798722300000
-    },
-    {
       "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
@@ -668,19 +668,6 @@
       "topic": "Housing",
       "why": "Housing trouble in a big economy can spread to banks, metals prices and global growth.",
       "ts": 1798707646000
-    },
-    {
-      "title": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
-      "snippet": "Asian equities were mixed in the final trading session of 2026, while oil prices jumped on reports that the U.S. is considering further strikes against Iran.",
-      "image": "https://images.wsj.net/im-84295368",
-      "time": "Dec 31, 1:47 AM",
-      "coverage": 2,
-      "region": "world",
-      "topic": "Markets",
-      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
-      "ts": 1798699620000
     },
     {
       "title": "China's factory activity contracts for a third straight month",
@@ -730,6 +717,18 @@
       "topic": "Metals & materials",
       "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
       "ts": 1798676653000
+    },
+    {
+      "title": "Asia, Europe banks tighten cyber defences following wave of attacks",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/international/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/",
+      "snippet": "Banks in Asia and Europe are tightening cybersecurity after a wave of attacks disrupted financial services during the year-end holidays.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/2LPM53HXGKQWGCY24GHPKDB3GI.jpg?auth=2a47b1f88e90668540142562832e448260ba09403674f809cc53bc190471ed76&smart=true&width=1400&height=933",
+      "time": "Dec 30, 11:47 AM",
+      "region": "world",
+      "topic": "Banks",
+      "why": "Stress in banking abroad can spread quickly to bank stocks and credit everywhere.",
+      "ts": 1798649261000
     }
   ],
   "articles_more": [
@@ -797,6 +796,19 @@
       "ts": 1798721058000
     },
     {
+      "title": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
+      "snippet": "Asian equities were mixed in the final trading session of 2026, while oil prices jumped on reports that the U.S. is considering further strikes against Iran.",
+      "image": "https://images.wsj.net/im-84295368",
+      "time": "Dec 31, 1:47 AM",
+      "coverage": 2,
+      "region": "world",
+      "topic": "Markets",
+      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
+      "ts": 1798699620000
+    },
+    {
       "title": "New year in Manitoba means new rules on rent control and electric scooters",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/winnipeg/article/new-year-in-manitoba-means-new-rules-on-rent-control-and-electric-scooters/",
@@ -819,6 +831,19 @@
       "topic": "Housing",
       "why": "Housing is most Canadians’ biggest cost and a big part of what our banks earn.",
       "ts": 1798725600000
+    },
+    {
+      "title": "Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
+      "snippet": "The dollar was flat versus the yen at 162.47. The Japanese currency remained subdued, and XM said it was fueling traders’ expectations that the BOJ could possibly intervene in the currency markets.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 31, 8:05 AM",
+      "region": "world",
+      "topic": "Interest rates",
+      "why": "Rate moves abroad can shift bond yields, which feed into Canadian mortgage rates.",
+      "ts": 1798722300000
     },
     {
       "title": "India’s Central Bank Flags Concerns Over Rising Household Debt",
@@ -852,7 +877,7 @@
       "snippet": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3537038f-0188-4e52-82f5-fb3ec713397b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "time": "Dec 31, 1:08 PM",
-      "coverage": 10,
+      "coverage": 11,
       "region": "world",
       "topic": "Markets",
       "why": "Overseas markets often set the tone for the TSX open and move international funds.",
@@ -983,17 +1008,17 @@
       "ts": 1798655055000
     },
     {
-      "title": "Gold Futures Rise As Middle East Risk Lifts Oil",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
-      "snippet": "Gold futures were higher after reports that the U.S. is weighing renewed attacks on Iran lifted oil prices.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 31, 9:55 AM",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "snippet": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
+      "time": "Dec 31, 7:33 AM",
+      "coverage": 8,
       "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798728900000
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798720397000
     },
     {
       "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
@@ -1020,19 +1045,6 @@
       "topic": "Trade",
       "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
       "ts": 1798641357000
-    },
-    {
-      "title": "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_worldnews",
-      "snippet": "Secretary of State Marco Rubio has been in the spotlight over the strike. Vice President JD Vance has avoided it.",
-      "image": "https://images.wsj.net/im-02181704",
-      "time": "Dec 30, 10:03 PM",
-      "coverage": 6,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798686180000
     },
     {
       "title": "Facing property damage? What to know about navigating an insurance claim",
@@ -1070,18 +1082,6 @@
       "topic": "Banks",
       "why": "Banks are the largest group on the TSX, and this can touch accounts and borrowing.",
       "ts": 1798627169000
-    },
-    {
-      "title": "Asia, Europe banks tighten cyber defences following wave of attacks",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/international/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/",
-      "snippet": "Banks in Asia and Europe are tightening cybersecurity after a wave of attacks disrupted financial services during the year-end holidays.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/2LPM53HXGKQWGCY24GHPKDB3GI.jpg?auth=2a47b1f88e90668540142562832e448260ba09403674f809cc53bc190471ed76&smart=true&width=1400&height=933",
-      "time": "Dec 30, 11:47 AM",
-      "region": "world",
-      "topic": "Banks",
-      "why": "Stress in banking abroad can spread quickly to bank stocks and credit everywhere.",
-      "ts": 1798649261000
     },
     {
       "title": "HOOPP settles tax case with Denmark, agrees to pay back $330-million",
@@ -1196,14 +1196,14 @@
       "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
     ],
     "commodities": [
-      "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f",
+      "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
       "https://financialpost.com/economy/the-canadian-dollar-terrible-year-2027-rebound/",
       "https://toronto.citynews.ca/2026/12/31/toronto-gta-gas-prices-2026-recap-2027-forecast/",
       "https://www.bloomberg.com/news/articles/2026-12-31/exxon-said-to-pick-oil-veteran-tucker-to-lead-gas-power-trading",
       "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main",
       "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
       "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west",
-      "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
       "https://www.bloomberg.com/news/articles/2026-12-31/snb-refrained-from-currency-interventions-in-third-quarter",
       "https://www.cp24.com/politics/queens-park/2026/12/30/what-are-the-new-lithium-ion-battery-rules-in-ontario/"
     ],
@@ -1214,10 +1214,10 @@
       "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video",
       "https://www.cp24.com/news/world/2026/12/31/cuba-vows-it-will-never-kneel-to-us-after-airstrike/",
       "https://www.cp24.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-and-swap-hundreds-more-prisoners/",
-      "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews",
+      "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video",
+      "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
       "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-      "https://www.ctvnews.ca/business/article/sherritt-chief-hopes-us-will-lift-sanctions-on-cuba-mine-soon-shares-soar/",
-      "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_worldnews"
+      "https://www.ctvnews.ca/business/article/sherritt-chief-hopes-us-will-lift-sanctions-on-cuba-mine-soon-shares-soar/"
     ],
     "banks": [
       "https://www.ctvnews.ca/business/article/facing-property-damage-what-to-know-about-navigating-an-insurance-claim/",
@@ -1301,10 +1301,10 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
     {
@@ -1319,17 +1319,6 @@
     }
   ],
   "ticker": [
-    {
-      "time": "1:52 PM",
-      "title": "WSJ Markets — Oil Prices Rebound As Trump Weighs Renewed Iran Strikes",
-      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f",
-      "ts": 1798743120000,
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "snippet": "Oil prices rallied following reports that President Trump is considering new strikes against Iran, adding risk premium to prices that have been declining on expectations of a global oversupply.",
-      "image": "https://images.wsj.net/im-22261270"
-    },
     {
       "time": "1:43 PM",
       "title": "CNBC — Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
@@ -1362,17 +1351,6 @@
       "why": "Overseas markets often set the tone for the TSX open and move international funds.",
       "snippet": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3537038f-0188-4e52-82f5-fb3ec713397b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
-    },
-    {
-      "time": "12:57 PM",
-      "title": "WSJ Markets — Oil, Treasury Yields Jump on Prospect of Attack on Iran",
-      "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
-      "ts": 1798739820000,
-      "region": "world",
-      "topic": "Markets",
-      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
-      "snippet": "U.S. stocks were in the red on the last day of the year, but the main action is in commodities, where President Trump is driving some big moves.",
-      "image": "https://images.wsj.net/im-75888539"
     },
     {
       "time": "12:56 PM",
@@ -1419,6 +1397,17 @@
       "image": "https://www.ctvnews.ca/resizer/v2/QHP57R73SRRFQTXWIFU6VMVRFU.jpg?auth=4307337838b78c2bfe1f788538cf2c6284bd8adc366834055d624f7a0e44c892&smart=true&width=1400&height=865"
     },
     {
+      "time": "11:52 AM",
+      "title": "CNBC — Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "ts": 1798735974000,
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "snippet": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080"
+    },
+    {
       "time": "11:43 AM",
       "title": "Bloomberg — Trump Announces 15% Tariff on Refined Copper",
       "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-announces-15-tariff-on-refined-copper-video",
@@ -1452,6 +1441,17 @@
       "snippet": "The drop in stocks Thursday has the S&P 500 approaching a large options position that expires at the end of the session, potentially adding volatility to an already thin year-end session.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
+    },
+    {
+      "time": "10:02 AM",
+      "title": "WSJ Markets — Inside the $19 Billion Overhaul of New York’s JFK International",
+      "url": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0?mod=rss_markets_main",
+      "ts": 1798729320000,
+      "region": "us",
+      "topic": "Public spending",
+      "why": "This can move U.S. companies and bond yields that Canadian funds are tied to.",
+      "snippet": "Watch WSJ’s exclusive look inside how New York is overhauling America’s busiest international gateway with private money for new Terminals 1 and 6.",
+      "image": "https://images.wsj.net/im-20257930"
     }
   ]
 }
