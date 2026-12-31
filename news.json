@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 4:37 PM ET",
+  "generated_at": "Dec 31, 2026, 4:39 PM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798753032140,
+  "updated_ts": 1798753146214,
   "articles": [
     {
       "title": "U.S. tariff uncertainty looms over Canadian auto, steel sectors",
@@ -118,7 +118,7 @@
       "snippet": "Law passed with bipartisan support in December expands on a Biden-era rule and also applies to vehicles linked to Russia, Iran and North Korea",
       "image": "https://www.theglobeandmail.com/resizer/v2/KMW4QEEXOZBLRK6KISLBRGLEMY.jpg?auth=9e11de3accca6b61fcad0894f00aa52afaa01c211b4dfbb109cd3e67a1be382d&smart=true&width=4000&height=2607",
       "time": "Dec 31, 12:01 AM",
-      "coverage": 9,
+      "coverage": 8,
       "region": "us",
       "topic": "Autos",
       "why": "Canadian auto plants and parts makers are built into U.S. supply chains.",
@@ -420,7 +420,7 @@
       "snippet": "Law passed with bipartisan support in December expands on a Biden-era rule and also applies to vehicles linked to Russia, Iran and North Korea",
       "image": "https://www.theglobeandmail.com/resizer/v2/KMW4QEEXOZBLRK6KISLBRGLEMY.jpg?auth=9e11de3accca6b61fcad0894f00aa52afaa01c211b4dfbb109cd3e67a1be382d&smart=true&width=4000&height=2607",
       "time": "Dec 31, 12:01 AM",
-      "coverage": 9,
+      "coverage": 8,
       "region": "us",
       "topic": "Autos",
       "why": "Canadian auto plants and parts makers are built into U.S. supply chains.",
@@ -897,18 +897,6 @@
       "ts": 1798749300000
     },
     {
-      "title": "FAA Inks Deal for Stake in AI Technology Contractor",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=pls_whats_news_us_business_f",
-      "snippet": "The agreement allows the U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool.",
-      "image": "https://images.wsj.net/im-33621176",
-      "time": "Dec 31, 2:00 PM",
-      "region": "us",
-      "topic": "AI & chips",
-      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
-      "ts": 1798743600000
-    },
-    {
       "title": "This Montreal company is bringing AI-powered robots to the factory floor",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/technology/article-montreal-company-vention-ai-powered-robots-manufacturing/",
@@ -919,6 +907,18 @@
       "topic": "AI & chips",
       "why": "AI spending is reshaping Canadian tech, power demand and big pension fund investments.",
       "ts": 1798711200000
+    },
+    {
+      "title": "FAA Inks Deal for Stake in AI Technology Contractor",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=pls_whats_news_us_business_f",
+      "snippet": "The agreement allows the U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool.",
+      "image": "https://images.wsj.net/im-33621176",
+      "time": "Dec 31, 2:00 PM",
+      "region": "us",
+      "topic": "AI & chips",
+      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
+      "ts": 1798743600000
     },
     {
       "title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
@@ -1084,8 +1084,8 @@
       "https://www.theglobeandmail.com/business/article-trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/",
       "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
       "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-      "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=pls_whats_news_us_business_f",
       "https://www.theglobeandmail.com/business/technology/article-montreal-company-vention-ai-powered-robots-manufacturing/",
+      "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=pls_whats_news_us_business_f",
       "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
       "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
       "https://www.bnnbloomberg.ca/business/real-estate/2026/12/30/halifax-entrepreneurs-bet-on-ai-to-take-the-guesswork-out-of-home-renovations/",
@@ -1191,16 +1191,16 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
