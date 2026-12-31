@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 1:06 AM ET",
+  "generated_at": "Dec 31, 2026, 1:08 AM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798697210461,
+  "updated_ts": 1798697325582,
   "articles": [
     {
       "title": "S&P/TSX composite index drops in Wednesday trading, U.S. markets also down",
@@ -43,6 +43,20 @@
       "topic": "Trade",
       "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
       "ts": 1798641357000
+    },
+    {
+      "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+      "snippet": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1, capping a turbulent 18 months for the metal that has seen massive quantities drawn to the US at the expense of supplies…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 9:57 PM",
+      "coverage": 3,
+      "region": "us",
+      "topic": "Trade",
+      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
+      "ts": 1798685864000
     },
     {
       "title": "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
@@ -108,20 +122,6 @@
       "topic": "Markets",
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "ts": 1798693260000
-    },
-    {
-      "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
-      "snippet": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1, capping a turbulent 18 months for the metal that has seen massive quantities drawn to the US at the expense of supplies…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 9:57 PM",
-      "coverage": 2,
-      "region": "us",
-      "topic": "Trade",
-      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
-      "ts": 1798685864000
     },
     {
       "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
@@ -370,6 +370,20 @@
   ],
   "articles_us": [
     {
+      "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+      "snippet": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1, capping a turbulent 18 months for the metal that has seen massive quantities drawn to the US at the expense of supplies…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 9:57 PM",
+      "coverage": 3,
+      "region": "us",
+      "topic": "Trade",
+      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
+      "ts": 1798685864000
+    },
+    {
       "title": "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/business/article/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/",
@@ -407,20 +421,6 @@
       "topic": "Markets",
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "ts": 1798693260000
-    },
-    {
-      "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
-      "snippet": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1, capping a turbulent 18 months for the metal that has seen massive quantities drawn to the US at the expense of supplies…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 9:57 PM",
-      "coverage": 2,
-      "region": "us",
-      "topic": "Trade",
-      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
-      "ts": 1798685864000
     },
     {
       "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
@@ -1016,17 +1016,17 @@
       "ts": 1798672645000
     },
     {
-      "title": "Indonesia says it does not re-export Nvidia chips",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/30/indonesia-says-it-does-not-re-export-nvidia-chips/",
-      "snippet": "Indonesia’s use of Nvidia chips in its data centres is to meet its domestic operational demands and they are not re-exported to other countries, the country’s chief economic minister said on Wednesday.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/IS43MJCQNSE3HD7G5YCTIXK2KU.jpg?auth=2742f544ec9f6adfe47de2252a5789a2909d8eb4d6b8f6606a97744aeb4cd76a&smart=true&width=1400&height=933",
-      "time": "Dec 30, 5:55 AM",
+      "title": "U.S. Attack Threatens the Fragile Lifeline From America to Cuba",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/world/americas/u-s-attack-threatens-the-fragile-lifeline-from-america-to-cuba-649bc797?mod=rss_worldnews",
+      "snippet": "As flights pause and Havana vows to cut ties, fears grow over the cash, medicine and travel flowing from Miami.",
+      "image": "https://images.wsj.net/im-34601312",
+      "time": "Dec 30, 6:00 PM",
       "coverage": 3,
       "region": "us",
-      "topic": "Trade",
-      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
-      "ts": 1798628102000
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798671600000
     },
     {
       "title": "Malta’s biggest bank keeps online services suspended for third day over cyber fears",
@@ -1081,8 +1081,8 @@
     "economy": [
       "https://globalnews.ca/news/12210028/home-repair-younger-homeowners/",
       "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-      "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main",
       "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes",
+      "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main",
       "https://globalnews.ca/news/12209213/tax-moves-december-31/",
       "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
       "https://www.bloomberg.com/news/articles/2026-12-30/chicago-s-band-aid-budget-dares-rating-firms-to-cut-credit",
@@ -1131,14 +1131,14 @@
     "world": [
       "https://www.bloomberg.com/news/articles/2026-12-31/china-extends-tariff-relief-on-canada-under-deal-with-carney",
       "https://www.ctvnews.ca/business/article/sherritt-chief-hopes-us-will-lift-sanctions-on-cuba-mine-soon-shares-soar/",
-      "https://www.theglobeandmail.com/business/article-canadian-furniture-makers-brace-higher-us-tariffs-january-1/",
       "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+      "https://www.theglobeandmail.com/business/article-canadian-furniture-makers-brace-higher-us-tariffs-january-1/",
       "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
       "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
       "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_worldnews",
       "https://www.cp24.com/news/world/2026/12/30/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/",
-      "https://www.bnnbloomberg.ca/business/company-news/2026/12/30/indonesia-says-it-does-not-re-export-nvidia-chips/",
-      "https://www.thestar.com/business/canadian-carmakers-cautiously-optimistic-that-trump-will-hold-off-on-threatened-jan-1-hike-to-50-tariffs/article_014b8948-4610-4d41-9945-7eb4d6555580.html"
+      "https://www.thestar.com/business/canadian-carmakers-cautiously-optimistic-that-trump-will-hold-off-on-threatened-jan-1-hike-to-50-tariffs/article_014b8948-4610-4d41-9945-7eb4d6555580.html",
+      "https://www.wsj.com/world/americas/u-s-attack-threatens-the-fragile-lifeline-from-america-to-cuba-649bc797?mod=rss_worldnews"
     ],
     "banks": [
       "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
