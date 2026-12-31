@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 9:56 PM ET",
+  "generated_at": "Dec 30, 2026, 9:58 PM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798685808994,
+  "updated_ts": 1798685924845,
   "articles": [
     {
       "title": "Fed Minutes Show All Officials Supported December Rate Hike",
@@ -461,6 +461,19 @@
       "ts": 1798684983000
     },
     {
+      "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/30/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/",
+      "snippet": "U.S. President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana “consistent with my responsibility to protect Americans and the United…",
+      "image": "https://www.cp24.com/resizer/v2/3N7URZ5GI4MDZNBBTKQFXVF73I.jpg?auth=f8ae933616676026987e44053e55069ebff987405238e8658a28eebdbf71dbe4&smart=true&width=1400&height=933",
+      "time": "Dec 30, 6:17 PM",
+      "coverage": 7,
+      "region": "us",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798672645000
+    },
+    {
       "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main",
@@ -509,19 +522,6 @@
       "topic": "Markets",
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "ts": 1798685195000
-    },
-    {
-      "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2026/12/30/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/",
-      "snippet": "U.S. President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana “consistent with my responsibility to protect Americans and the United…",
-      "image": "https://www.cp24.com/resizer/v2/3N7URZ5GI4MDZNBBTKQFXVF73I.jpg?auth=f8ae933616676026987e44053e55069ebff987405238e8658a28eebdbf71dbe4&smart=true&width=1400&height=933",
-      "time": "Dec 30, 6:17 PM",
-      "coverage": 5,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798672645000
     },
     {
       "title": "Indonesia says it does not re-export Nvidia chips",
@@ -650,7 +650,7 @@
       "snippet": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/619ddbc0-048a-11f2-83aa-1be806eb3ef7.jpg",
       "time": "Dec 30, 2:59 PM",
-      "coverage": 9,
+      "coverage": 10,
       "region": "world",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -1143,8 +1143,8 @@
       "https://www.ctvnews.ca/business/article/sherritt-chief-hopes-us-will-lift-sanctions-on-cuba-mine-soon-shares-soar/",
       "https://www.theglobeandmail.com/business/article-canadian-furniture-makers-brace-higher-us-tariffs-january-1/",
       "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
-      "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_worldnews",
       "https://www.cp24.com/news/world/2026/12/30/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/",
+      "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_worldnews",
       "https://www.bnnbloomberg.ca/business/company-news/2026/12/30/indonesia-says-it-does-not-re-export-nvidia-chips/",
       "https://www.thestar.com/business/canadian-carmakers-cautiously-optimistic-that-trump-will-hold-off-on-threatened-jan-1-hike-to-50-tariffs/article_014b8948-4610-4d41-9945-7eb4d6555580.html",
       "https://www.wsj.com/world/americas/u-s-attack-threatens-the-fragile-lifeline-from-america-to-cuba-649bc797?mod=rss_worldnews",
@@ -1199,15 +1199,14 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
