@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 7:28 AM ET",
+  "generated_at": "Dec 31, 2026, 7:29 AM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798720085456,
+  "updated_ts": 1798720199377,
   "articles": [
     {
       "title": "Canada’s auto industry cautiously optimistic as Trump’s tariff increase looms",
@@ -1187,13 +1187,12 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
     {
@@ -1209,6 +1208,17 @@
   ],
   "ticker": [
     {
+      "time": "7:29 AM",
+      "title": "CNBC — Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+      "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html",
+      "ts": 1798720146000,
+      "region": "world",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "snippet": "Iran said on Thursday that it was ready for a return to open warfare after President Donald Trump reportedly met top security officials to discuss next steps.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108162376-17506787742025-06-23t112756z_591287938_rc2b8faivlth_rtrmadp_0_iran-nuclear-putin-araqchi.jpeg?v=1750678810&w=1920&h=1080"
+    },
+    {
       "time": "7:27 AM",
       "title": "CNBC — Bombshell court ruling takes down one of crypto’s hottest trades",
       "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
@@ -1218,17 +1228,6 @@
       "why": "This matters if you hold coins, crypto ETFs or crypto-linked stocks.",
       "snippet": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
       "image": "https://image.cnbcfm.com/api/v1/image/108579095-1798636289263-gettyimages-2293925202-TSCHNEIDER_72430_Hyperliquid_P8900885.jpeg?v=1798636332&w=1920&h=1080"
-    },
-    {
-      "time": "7:26 AM",
-      "title": "CNBC — Iran warns it is ready for return to war as Trump said to mull resuming strikes",
-      "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html",
-      "ts": 1798719963000,
-      "region": "world",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "snippet": "Iran said on Thursday that it was ready for a return to open warfare after President Donald Trump reportedly met top security officials to discuss next steps.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108162376-17506787742025-06-23t112756z_591287938_rc2b8faivlth_rtrmadp_0_iran-nuclear-putin-araqchi.jpeg?v=1750678810&w=1920&h=1080"
     },
     {
       "time": "7:14 AM",
