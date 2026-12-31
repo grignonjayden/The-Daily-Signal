@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 3:07 PM ET",
+  "generated_at": "Dec 31, 2026, 3:09 PM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798747675096,
+  "updated_ts": 1798747790484,
   "articles": [
     {
       "title": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan. 1",
@@ -15,6 +15,19 @@
       "topic": "Trade",
       "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
       "ts": 1798744631000
+    },
+    {
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "snippet": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108369309-1790685904761-gettyimages-2297099853-US_DIESEL.jpeg?v=1790685980&w=1920&h=1080",
+      "time": "Dec 31, 3:07 PM",
+      "coverage": 8,
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "ts": 1798747676000
     },
     {
       "title": "U.S. tariff uncertainty looms over Canadian auto, steel sectors",
@@ -42,19 +55,6 @@
       "topic": "Jobs",
       "why": "Jobs and pay drive spending, loan defaults and the Bank of Canada’s next rate decision.",
       "ts": 1798745726000
-    },
-    {
-      "title": "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f",
-      "snippet": "Oil prices rallied following reports that President Trump is considering new strikes against Iran, adding risk premium to prices that have been declining on expectations of a global oversupply.",
-      "image": "https://images.wsj.net/im-22261270",
-      "time": "Dec 31, 1:52 PM",
-      "coverage": 7,
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798743120000
     },
     {
       "title": "Canada faces looming Trump tariff deadline",
@@ -562,17 +562,17 @@
   ],
   "articles_world": [
     {
-      "title": "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f",
-      "snippet": "Oil prices rallied following reports that President Trump is considering new strikes against Iran, adding risk premium to prices that have been declining on expectations of a global oversupply.",
-      "image": "https://images.wsj.net/im-22261270",
-      "time": "Dec 31, 1:52 PM",
-      "coverage": 7,
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "snippet": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108369309-1790685904761-gettyimages-2297099853-US_DIESEL.jpeg?v=1790685980&w=1920&h=1080",
+      "time": "Dec 31, 3:07 PM",
+      "coverage": 8,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798743120000
+      "ts": 1798747676000
     },
     {
       "title": "Oil, Treasury Yields Jump on Prospect of Attack on Iran",
@@ -654,6 +654,19 @@
       "ts": 1798739552000
     },
     {
+      "title": "Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
+      "snippet": "The dollar was flat versus the yen at 162.47. The Japanese currency remained subdued, and XM said it was fueling traders’ expectations that the BOJ could possibly intervene in the currency markets.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 31, 8:05 AM",
+      "region": "world",
+      "topic": "Interest rates",
+      "why": "Rate moves abroad can shift bond yields, which feed into Canadian mortgage rates.",
+      "ts": 1798722300000
+    },
+    {
       "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
@@ -725,19 +738,6 @@
       "topic": "AI & chips",
       "why": "Asian chipmakers supply the AI boom, so this can move tech stocks in global funds.",
       "ts": 1798693209000
-    },
-    {
-      "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
-      "snippet": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108578719-1798555015579-gettyimages-2275842405-roy-notitle260428_nplj5.jpeg?v=1798555058&w=1920&h=1080",
-      "time": "Dec 30, 7:24 PM",
-      "coverage": 2,
-      "region": "world",
-      "topic": "Metals & materials",
-      "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
-      "ts": 1798676653000
     }
   ],
   "articles_more": [
@@ -854,19 +854,6 @@
       "ts": 1798714841000
     },
     {
-      "title": "Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
-      "snippet": "The dollar was flat versus the yen at 162.47. The Japanese currency remained subdued, and XM said it was fueling traders’ expectations that the BOJ could possibly intervene in the currency markets.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 31, 8:05 AM",
-      "region": "world",
-      "topic": "Interest rates",
-      "why": "Rate moves abroad can shift bond yields, which feed into Canadian mortgage rates.",
-      "ts": 1798722300000
-    },
-    {
       "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
       "source": "Financial Times",
       "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
@@ -979,17 +966,17 @@
       "ts": 1798680950000
     },
     {
-      "title": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
-      "snippet": "Oil is closing out 2026 with another jolt as prices were lifted on the last day of trading by a report that the US may resume attacks on Iran, leaving the market bracing for more geopolitical tumult even as…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 6:01 PM",
+      "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+      "snippet": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108578719-1798555015579-gettyimages-2275842405-roy-notitle260428_nplj5.jpeg?v=1798555058&w=1920&h=1080",
+      "time": "Dec 30, 7:24 PM",
+      "coverage": 2,
       "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798671719000
+      "topic": "Metals & materials",
+      "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
+      "ts": 1798676653000
     },
     {
       "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
@@ -1089,16 +1076,16 @@
       "https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline"
     ],
     "commodities": [
-      "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f",
+      "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
       "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
       "https://financialpost.com/economy/the-canadian-dollar-terrible-year-2027-rebound/",
       "https://toronto.citynews.ca/2026/12/31/toronto-gta-gas-prices-2026-recap-2027-forecast/",
       "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
       "https://www.bloomberg.com/news/articles/2026-12-31/exxon-said-to-pick-oil-veteran-tucker-to-lead-gas-power-trading",
+      "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main",
       "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
       "https://www.bloomberg.com/news/articles/2026-12-31/snb-refrained-from-currency-interventions-in-third-quarter",
-      "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
-      "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises"
+      "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html"
     ],
     "world": [
       "https://www.ctvnews.ca/business/article/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
@@ -1246,6 +1233,17 @@
       "fallback_image": true
     },
     {
+      "time": "1:52 PM",
+      "title": "WSJ Markets — Oil Prices Rebound As Trump Weighs Renewed Iran Strikes",
+      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f",
+      "ts": 1798743120000,
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "snippet": "Oil prices rallied following reports that President Trump is considering new strikes against Iran, adding risk premium to prices that have been declining on expectations of a global oversupply.",
+      "image": "https://images.wsj.net/im-22261270"
+    },
+    {
       "time": "1:48 PM",
       "title": "CNBC — Investor Dan Niles likes these four stocks in 2027 — and cash. Here's why",
       "url": "https://www.cnbc.com/2026/12/31/investor-dan-niles-likes-these-stocks-in-2027-and-cash-heres-why.html",
@@ -1332,17 +1330,6 @@
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
       "snippet": "<p>Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides</p><p>Donald Trump has caused a jump in global oil prices after reportedly meeting with US…",
       "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=140&quality=85&auto=format&fit=max&s=6654824e05f32405c0c52a6e1db5121f"
-    },
-    {
-      "time": "11:56 AM",
-      "title": "CTV News — New year in Manitoba means new rules on rent control and electric scooters",
-      "url": "https://www.ctvnews.ca/winnipeg/article/new-year-in-manitoba-means-new-rules-on-rent-control-and-electric-scooters/",
-      "ts": 1798736175000,
-      "region": "ca",
-      "topic": "Housing",
-      "why": "Housing is most Canadians’ biggest cost and a big part of what our banks earn.",
-      "snippet": "The ringing in of the new year on Friday brings expanded rent control and new safety and age requirements for riders of electric scooters in Manitoba.",
-      "image": "https://www.ctvnews.ca/resizer/v2/QHP57R73SRRFQTXWIFU6VMVRFU.jpg?auth=4307337838b78c2bfe1f788538cf2c6284bd8adc366834055d624f7a0e44c892&smart=true&width=1400&height=865"
     }
   ]
 }
