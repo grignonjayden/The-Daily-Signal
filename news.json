@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 3:24 AM ET",
+  "generated_at": "Dec 31, 2026, 3:26 AM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798705477947,
+  "updated_ts": 1798705615049,
   "articles": [
     {
       "title": "Dollar Stays Firm After Fed Minutes Point to Further Rate Hikes",
@@ -478,6 +478,18 @@
       "ts": 1798665467000
     },
     {
+      "title": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main",
+      "snippet": "The bellwether cryptocurrency was 6% higher, rising above $51,000 after signs of increased consensus among developers on quantum-proofing the technology emerged.",
+      "image": "https://images.wsj.net/im-75927976",
+      "time": "Dec 31, 2:17 AM",
+      "region": "us",
+      "topic": "Crypto",
+      "why": "This matters if you hold coins, crypto ETFs or crypto-linked stocks.",
+      "ts": 1798701420000
+    },
+    {
       "title": "Automaker Stellantis exits U.S. battery plant; sells stake to partner Samsung SDI",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/business/article/automaker-stellantis-exits-us-battery-plant-sells-stake-to-partner-samsung-sdi/",
@@ -515,18 +527,6 @@
       "topic": "AI & chips",
       "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
       "ts": 1798684983000
-    },
-    {
-      "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main",
-      "snippet": "Former partners at the once-venerable law firm are lawyering up, concerned that not everyone will get paid what they are owed.",
-      "image": "https://images.wsj.net/im-04935493",
-      "time": "Dec 30, 9:00 PM",
-      "region": "us",
-      "topic": "Economy",
-      "why": "When the U.S. economy shifts, Canadian exports and stocks usually feel it.",
-      "ts": 1798682400000
     },
     {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -761,6 +761,18 @@
       "topic": "Markets",
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "ts": 1798696801000
+    },
+    {
+      "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main",
+      "snippet": "Former partners at the once-venerable law firm are lawyering up, concerned that not everyone will get paid what they are owed.",
+      "image": "https://images.wsj.net/im-04935493",
+      "time": "Dec 30, 9:00 PM",
+      "region": "us",
+      "topic": "Economy",
+      "why": "When the U.S. economy shifts, Canadian exports and stocks usually feel it.",
+      "ts": 1798682400000
     },
     {
       "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
@@ -1191,15 +1203,15 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
@@ -1215,17 +1227,6 @@
     }
   ],
   "ticker": [
-    {
-      "time": "2:17 AM",
-      "title": "WSJ Markets — Bitcoin Stages Year-End Rally on Quantum Consensus Hopes",
-      "url": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main",
-      "ts": 1798701420000,
-      "region": "us",
-      "topic": "Crypto",
-      "why": "This matters if you hold coins, crypto ETFs or crypto-linked stocks.",
-      "snippet": "The bellwether cryptocurrency was 6% higher, rising above $51,000 after signs of increased consensus among developers on quantum-proofing the technology emerged.",
-      "image": "https://images.wsj.net/im-75927976"
-    },
     {
       "time": "2:00 AM",
       "title": "Bloomberg — West African Stocks Seen Cooling in 2027 After 19-Year Record",
@@ -1318,6 +1319,17 @@
       "snippet": "Despite the recent slide, the rupee remains Asia’s best-performing currency this quarter.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
+    },
+    {
+      "time": "Dec 30",
+      "title": "WSJ Markets — Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
+      "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main",
+      "ts": 1798682400000,
+      "region": "us",
+      "topic": "Economy",
+      "why": "When the U.S. economy shifts, Canadian exports and stocks usually feel it.",
+      "snippet": "Former partners at the once-venerable law firm are lawyering up, concerned that not everyone will get paid what they are owed.",
+      "image": "https://images.wsj.net/im-04935493"
     },
     {
       "time": "Dec 30",
