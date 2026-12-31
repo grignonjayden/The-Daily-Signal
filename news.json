@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 7:01 PM ET",
+  "generated_at": "Dec 30, 2026, 7:03 PM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798675269912,
+  "updated_ts": 1798675395950,
   "articles": [
     {
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -56,6 +56,19 @@
       "topic": "Trade",
       "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
       "ts": 1798641357000
+    },
+    {
+      "title": "Canadian furniture makers brace for higher U.S. tariffs as deadline looms",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-canadian-furniture-makers-brace-higher-us-tariffs-january-1/",
+      "snippet": "Some business owners hope Trump will delay increases again, which are set to be imposed on Jan. 1",
+      "image": "https://www.theglobeandmail.com/resizer/v2/MV4RETPWQZAUTAWRW2SP5YRIUM.JPG?auth=2b718ed78c959533c4e548e4cbdf889d6d1e3b4bdabefcb7d26c542dcb95c4e0&smart=true&width=5565&height=3710",
+      "time": "Dec 30, 6:58 PM",
+      "region": "ca",
+      "canus": true,
+      "topic": "Trade",
+      "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
+      "ts": 1798675109000
     },
     {
       "title": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap",
@@ -172,19 +185,6 @@
       "topic": "Cost of living",
       "why": "Inflation abroad can raise import prices here and shift global interest rates.",
       "ts": 1798671600000
-    },
-    {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "snippet": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-      "time": "Dec 30, 5:47 AM",
-      "coverage": 5,
-      "region": "us",
-      "topic": "AI & chips",
-      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
-      "ts": 1798627655000
     }
   ],
   "articles_ca": [
@@ -228,6 +228,19 @@
       "topic": "Trade",
       "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
       "ts": 1798641357000
+    },
+    {
+      "title": "Canadian furniture makers brace for higher U.S. tariffs as deadline looms",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-canadian-furniture-makers-brace-higher-us-tariffs-january-1/",
+      "snippet": "Some business owners hope Trump will delay increases again, which are set to be imposed on Jan. 1",
+      "image": "https://www.theglobeandmail.com/resizer/v2/MV4RETPWQZAUTAWRW2SP5YRIUM.JPG?auth=2b718ed78c959533c4e548e4cbdf889d6d1e3b4bdabefcb7d26c542dcb95c4e0&smart=true&width=5565&height=3710",
+      "time": "Dec 30, 6:58 PM",
+      "region": "ca",
+      "canus": true,
+      "topic": "Trade",
+      "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
+      "ts": 1798675109000
     },
     {
       "title": "Volatile AI stocks should cause investors to check their exposure, experts say",
@@ -352,18 +365,6 @@
       "topic": "Metals & materials",
       "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
       "ts": 1798636575000
-    },
-    {
-      "title": "Chinese-brand EVs have barely entered Canada, but that’s about to change",
-      "source": "Financial Post",
-      "url": "https://financialpost.com/transportation/electric-vehicles/chinese-brand-evs-have-barely-entered-canada-but-thats-about-to-change/",
-      "snippet": "Many dealers say they expect somewhere around 80,000 Chinese-brand EVs to enter Canada in the next 12 months",
-      "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/1229-mg-geely.jpg",
-      "time": "Dec 30, 6:00 AM",
-      "region": "ca",
-      "topic": "Autos",
-      "why": "Auto plants support thousands of Ontario jobs and are tied into U.S. supply chains.",
-      "ts": 1798628400000
     }
   ],
   "articles_us": [
@@ -866,6 +867,18 @@
       "ts": 1798580100000
     },
     {
+      "title": "Chinese-brand EVs have barely entered Canada, but that’s about to change",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/transportation/electric-vehicles/chinese-brand-evs-have-barely-entered-canada-but-thats-about-to-change/",
+      "snippet": "Many dealers say they expect somewhere around 80,000 Chinese-brand EVs to enter Canada in the next 12 months",
+      "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/1229-mg-geely.jpg",
+      "time": "Dec 30, 6:00 AM",
+      "region": "ca",
+      "topic": "Autos",
+      "why": "Auto plants support thousands of Ontario jobs and are tied into U.S. supply chains.",
+      "ts": 1798628400000
+    },
+    {
       "title": "Google says the Gemini hack was material. It hasn’t said why",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
@@ -1096,6 +1109,7 @@
     ],
     "world": [
       "https://www.ctvnews.ca/business/article/sherritt-chief-hopes-us-will-lift-sanctions-on-cuba-mine-soon-shares-soar/",
+      "https://www.theglobeandmail.com/business/article-canadian-furniture-makers-brace-higher-us-tariffs-january-1/",
       "https://www.cp24.com/news/world/2026/12/30/indonesia-says-it-does-not-re-export-nvidia-chips/",
       "https://globalnews.ca/news/12209885/canada-lng-exports-october/",
       "https://www.cp24.com/news/world/2026/12/30/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/",
@@ -1167,18 +1181,18 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
+    "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
+    "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
+    "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Google News Canada: HTTP 503 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "Google News Canada: HTTP 503 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
-    "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
-    "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
-    "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
