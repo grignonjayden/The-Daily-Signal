@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 7:07 PM ET",
+  "generated_at": "Dec 30, 2026, 7:08 PM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798675625005,
+  "updated_ts": 1798675739124,
   "articles": [
     {
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -61,7 +61,7 @@
       "title": "Canadian furniture makers brace for higher U.S. tariffs as deadline looms",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-canadian-furniture-makers-brace-higher-us-tariffs-january-1/",
-      "snippet": "Some business owners hope Trump will delay increases again, which are set to be imposed on Jan. 1",
+      "snippet": "Some business owners hope Trump will again delay increases, which are set to be imposed on Jan. 1",
       "image": "https://www.theglobeandmail.com/resizer/v2/MV4RETPWQZAUTAWRW2SP5YRIUM.JPG?auth=2b718ed78c959533c4e548e4cbdf889d6d1e3b4bdabefcb7d26c542dcb95c4e0&smart=true&width=5565&height=3710",
       "time": "Dec 30, 6:58 PM",
       "region": "ca",
@@ -233,7 +233,7 @@
       "title": "Canadian furniture makers brace for higher U.S. tariffs as deadline looms",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-canadian-furniture-makers-brace-higher-us-tariffs-january-1/",
-      "snippet": "Some business owners hope Trump will delay increases again, which are set to be imposed on Jan. 1",
+      "snippet": "Some business owners hope Trump will again delay increases, which are set to be imposed on Jan. 1",
       "image": "https://www.theglobeandmail.com/resizer/v2/MV4RETPWQZAUTAWRW2SP5YRIUM.JPG?auth=2b718ed78c959533c4e548e4cbdf889d6d1e3b4bdabefcb7d26c542dcb95c4e0&smart=true&width=5565&height=3710",
       "time": "Dec 30, 6:58 PM",
       "region": "ca",
@@ -743,6 +743,19 @@
       "ts": 1798665253000
     },
     {
+      "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
+      "snippet": "Chinese stocks are ending the year on a dour note, as early optimism fueled by AI-driven gains gave way to pressure from a sluggish economy, geopolitical concerns, and stiff competition from other Asian markets.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 7:00 PM",
+      "region": "world",
+      "topic": "Markets",
+      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
+      "ts": 1798675200000
+    },
+    {
       "title": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
@@ -1053,10 +1066,10 @@
       "https://www.ctvnews.ca/business/article/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/",
       "https://www.ctvnews.ca/business/article/volatile-ai-stocks-should-cause-investors-to-check-their-exposure-experts-say/",
       "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
+      "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
       "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
       "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
-      "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-      "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main"
+      "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories"
     ],
     "economy": [
       "https://globalnews.ca/news/12210028/home-repair-younger-homeowners/",
@@ -1209,6 +1222,18 @@
   ],
   "ticker": [
     {
+      "time": "7:00 PM",
+      "title": "Bloomberg — Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
+      "ts": 1798675200000,
+      "region": "world",
+      "topic": "Markets",
+      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
+      "snippet": "Chinese stocks are ending the year on a dour note, as early optimism fueled by AI-driven gains gave way to pressure from a sluggish economy, geopolitical concerns, and stiff competition from other Asian markets.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "6:59 PM",
       "title": "CNBC — Stock futures are flat as traders limp into final trading day of 2026: Live updates",
       "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
@@ -1332,17 +1357,6 @@
       "snippet": "All Federal Reserve officials supported raising interest rates at their most recent policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks, according to minutes…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "1:46 PM",
-      "title": "Global News — Google's Gemini AI code stolen in hack experts say is ‘chilling'",
-      "url": "https://globalnews.ca/news/12210062/googles-ai-code-gemini-hack/",
-      "ts": 1798656418000,
-      "region": "us",
-      "topic": "AI & chips",
-      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
-      "snippet": "In a blog post, the company said a rogue actor 'exploited a vulnerability involving an employee credential' to access copies of code for Gemini 4 Hydrogen and Gemini 4 Carbon.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Gemini-e1798651066766.jpg?quality=65&#038;strip=all"
     }
   ]
 }
