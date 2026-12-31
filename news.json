@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 7:19 AM ET",
+  "generated_at": "Dec 31, 2026, 7:21 AM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798719589987,
+  "updated_ts": 1798719707702,
   "articles": [
     {
       "title": "Canada’s auto industry cautiously optimistic as Trump’s tariff increase looms",
@@ -24,7 +24,7 @@
       "snippet": "US president is weighing military action but has yet to make a final decision",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3537038f-0188-4e52-82f5-fb3ec713397b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "time": "Dec 31, 7:02 AM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
@@ -558,7 +558,7 @@
       "snippet": "US president is weighing military action but has yet to make a final decision",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3537038f-0188-4e52-82f5-fb3ec713397b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "time": "Dec 31, 7:02 AM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
@@ -576,6 +576,20 @@
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "ts": 1798711387000
+    },
+    {
+      "title": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
+      "snippet": "Oil prices rose in early Asia trade, bouncing back after declining on reports of a bigger-than-expected U.S. crude-stocks build.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 8:31 PM",
+      "coverage": 3,
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "ts": 1798680660000
     },
     {
       "title": "Europe Is Importing LNG at Record Levels to Ease Supply Concerns",
@@ -627,20 +641,6 @@
       "topic": "Currencies",
       "why": "Big currency moves can shake global stocks and what international funds are worth.",
       "ts": 1798711800000
-    },
-    {
-      "title": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
-      "snippet": "Oil prices rose in early Asia trade, bouncing back after declining on reports of a bigger-than-expected U.S. crude-stocks build.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 8:31 PM",
-      "coverage": 2,
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798680660000
     },
     {
       "title": "UK Stocks Gain, French Shares Slide in Reduced European Trading",
@@ -1102,9 +1102,9 @@
     "commodities": [
       "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
       "https://www.bloomberg.com/news/articles/2026-12-31/snb-refrained-from-currency-interventions-in-third-quarter",
+      "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
       "https://www.bloomberg.com/news/articles/2026-12-31/europe-is-importing-lng-at-record-levels-to-ease-supply-concerns",
       "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
-      "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
       "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
       "https://www.cp24.com/politics/queens-park/2026/12/30/what-are-the-new-lithium-ion-battery-rules-in-ontario/",
       "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
@@ -1209,6 +1209,17 @@
     }
   ],
   "ticker": [
+    {
+      "time": "7:14 AM",
+      "title": "Globe and Mail — Oil prices up 6% after report that U.S. is weighing new Iran strikes",
+      "url": "https://www.theglobeandmail.com/investing/article-global-oil-prices-brent-crude-trump-weighing-new-iran-strikes/",
+      "ts": 1798719284000,
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "snippet": "Houthi missile threat against Saudi Arabia adds to supply fears, fuelling year-end oil rally",
+      "image": "https://www.theglobeandmail.com/resizer/v2/EPJLWDWPANFUXCIIUOFQN4P464.JPG?auth=4cff1caa52119901c1dccc9c933c4fe082738e179e107f44ff2faccb4afa8bf6&smart=true&width=4032&height=2688"
+    },
     {
       "time": "7:08 AM",
       "title": "New York Times — Oil Prices Jump on Prospect of U.S. Strikes on Iran",
@@ -1331,17 +1342,6 @@
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "snippet": "The release of the Federal Reserve's December meeting minutes highlighted the hawkish stance of policymakers.",
       "image": "https://image.cnbcfm.com/api/v1/image/108567656-1796846618515-gettyimages-2309056831-6k4a3864_x79iafwd.jpeg?v=1796846669&w=1920&h=1080"
-    },
-    {
-      "time": "5:34 AM",
-      "title": "CNBC — Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "ts": 1798713264000,
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "snippet": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080"
     }
   ]
 }
