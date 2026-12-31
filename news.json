@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 4:43 AM ET",
+  "generated_at": "Dec 31, 2026, 4:45 AM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798710208370,
+  "updated_ts": 1798710322622,
   "articles": [
     {
       "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
@@ -23,7 +23,7 @@
       "snippet": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
       "image": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080",
       "time": "Dec 31, 3:40 AM",
-      "coverage": 5,
+      "coverage": 4,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
@@ -395,20 +395,6 @@
       "ts": 1798685864000
     },
     {
-      "title": "US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again",
-      "snippet": "Treasuries retreated across the curve as a report that President Donald Trump was weighing renewed military strikes on Iran lifted oil prices and reignited inflation concerns.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 31, 2:50 AM",
-      "coverage": 4,
-      "region": "us",
-      "topic": "Markets",
-      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798703416000
-    },
-    {
       "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/what-legendary-fed-watcher-lou-crandall-learned-in-his-44-year-career",
@@ -420,6 +406,32 @@
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
       "ts": 1798707622000
+    },
+    {
+      "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "snippet": "The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108578084-1798535415527-gettyimages-2311013032-AFP_E3J88EQ.jpeg?v=1798535425&w=1920&h=1080",
+      "time": "Dec 31, 3:59 AM",
+      "coverage": 3,
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798707545000
+    },
+    {
+      "title": "Zambia Inflation Quickens on Weaker Kwacha, Return of Fuel VAT",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/zambia-inflation-quickens-on-weaker-kwacha-return-of-fuel-vat",
+      "snippet": "Zambia’s annual inflation rate rose for a third consecutive month in December, as a weaker kwacha and the re-instatement of value-added tax on petroleum products fanned price growth.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 31, 4:19 AM",
+      "region": "us",
+      "topic": "Cost of living",
+      "why": "U.S. inflation steers the Fed, which feeds into Canadian mortgage rates and stocks.",
+      "ts": 1798708760000
     },
     {
       "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
@@ -512,19 +524,6 @@
       "ts": 1798643359000
     },
     {
-      "title": "Treasury, Gilt Yields Jump in Shortened Trading Day",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
-      "snippet": "Treasury yields rose sharply in holiday-thinned trade as higher oil prices added to inflationary pressures.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 31, 3:39 AM",
-      "region": "us",
-      "topic": "Markets",
-      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798706340000
-    },
-    {
       "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
@@ -559,7 +558,7 @@
       "snippet": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
       "image": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080",
       "time": "Dec 31, 3:40 AM",
-      "coverage": 5,
+      "coverage": 4,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
@@ -770,19 +769,6 @@
       "topic": "Markets",
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "ts": 1798696801000
-    },
-    {
-      "title": "Zambia Inflation Quickens on Weaker Kwacha, Return of Fuel VAT",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/zambia-inflation-quickens-on-weaker-kwacha-return-of-fuel-vat",
-      "snippet": "Zambia’s annual inflation rate rose for a third consecutive month in December, as a weaker kwacha and the re-instatement of value-added tax on petroleum products fanned price growth.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 31, 4:19 AM",
-      "region": "us",
-      "topic": "Cost of living",
-      "why": "U.S. inflation steers the Fed, which feeds into Canadian mortgage rates and stocks.",
-      "ts": 1798708760000
     },
     {
       "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
@@ -1071,9 +1057,8 @@
       "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html"
     ],
     "bonds": [
-      "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again",
-      "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "https://www.wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main"
+      "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
     ],
     "companies": [
       "https://financialpost.com/news/maple-leaf-foods-president-adam-grogan-dies/",
@@ -1174,7 +1159,8 @@
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc"
   ],
   "official": [
     {
@@ -1201,29 +1187,6 @@
       "image": "https://i.guim.co.uk/img/media/f9db688bf307c8446a540457441a0a7d69cf286c/0_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=f48194cf5d8c5a1e0c09fc31f7fa069d"
     },
     {
-      "time": "4:19 AM",
-      "title": "Bloomberg — Zambia Inflation Quickens on Weaker Kwacha, Return of Fuel VAT",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/zambia-inflation-quickens-on-weaker-kwacha-return-of-fuel-vat",
-      "ts": 1798708760000,
-      "region": "us",
-      "topic": "Cost of living",
-      "why": "U.S. inflation steers the Fed, which feeds into Canadian mortgage rates and stocks.",
-      "snippet": "Zambia’s annual inflation rate rose for a third consecutive month in December, as a weaker kwacha and the re-instatement of value-added tax on petroleum products fanned price growth.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "3:59 AM",
-      "title": "CNBC — 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-      "ts": 1798707545000,
-      "region": "us",
-      "topic": "Markets",
-      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "snippet": "The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108578084-1798535415527-gettyimages-2311013032-AFP_E3J88EQ.jpeg?v=1798535425&w=1920&h=1080"
-    },
-    {
       "time": "3:45 AM",
       "title": "Financial Times — Oil rises as Trump considers new strikes on Iran",
       "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
@@ -1244,6 +1207,18 @@
       "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
       "snippet": "Malawi plans to buy 230,000 tons of corn from Zambia for $90 million to curb food shortages, National Food Reserve Agency Chief Executive Officer Bruce Munthali said.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
+      "time": "3:39 AM",
+      "title": "WSJ Markets — Treasury, Gilt Yields Jump in Shortened Trading Day",
+      "url": "https://www.wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+      "ts": 1798706340000,
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "snippet": "Treasury yields rose sharply in holiday-thinned trade as higher oil prices added to inflationary pressures.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     },
     {
@@ -1268,6 +1243,18 @@
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
       "snippet": "Oil prices rallied after The Wall Street Journal reported that President Trump is considering new strikes against Iran, citing U.S. officials.",
       "image": "https://images.wsj.net/im-22261270"
+    },
+    {
+      "time": "2:50 AM",
+      "title": "Bloomberg — Treasuries Drop as Oil Jumps on Report US May Strike Iran",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again",
+      "ts": 1798703416000,
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "snippet": "US Treasuries fell as a report that President Donald Trump was weighing renewed military strikes on Iran lifted oil prices and reignited inflation concerns.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "2:17 AM",
