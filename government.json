@@ -1,20 +1,8 @@
 {
-  "generated_at": "Dec 30, 2026, 8:37 PM ET",
+  "generated_at": "Dec 30, 2026, 9:05 PM ET",
   "date_key": "2026-12-30",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
-    {
-      "title": "Trump’s Cuba strikes raise questions about Canada-U.S. military partnership",
-      "url": "https://www.cp24.com/news/canada/2026/12/29/ex-trudeau-adviser-says-canada-should-review-defence-ties-with-us-southern-command/",
-      "image": "https://www.cp24.com/resizer/v2/GNR44AOOHZCUTKUYQDGRONY4CM.jpg?auth=c16e3d369e8c8d47a073a78d90b06e9145b710d1125f74da97e1a6cd58e632e4&smart=true&width=1920&height=1080",
-      "source": "CP24",
-      "badge": "CP24",
-      "analysis": false,
-      "sector": "Defence",
-      "time": "Dec 29",
-      "date": "2026-12-30T02:56:31.000Z",
-      "group": "sector"
-    },
     {
       "title": "Economy rebounds in October but Q4 is tracking below Bank of Canada's forecast",
       "url": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883?cmp=rss",
@@ -76,18 +64,28 @@
   ],
   "feed_status": [
     {
-      "source": "Bank of Canada",
-      "fetched": 20,
-      "kept": 1
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 0
     },
     {
+      "source": "Bank of Canada",
+      "fetched": 20,
+      "kept": 1
+    },
+    {
       "source": "CDEV",
       "fetched": 20,
+      "kept": 0
+    },
+    {
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 0
+    },
+    {
+      "source": "Canada Media Fund",
+      "fetched": 24,
       "kept": 0
     },
     {
@@ -96,19 +94,9 @@
       "kept": 2
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 0
-    },
-    {
       "source": "ISED",
       "fetched": 20,
       "kept": 0
-    },
-    {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 1
     },
     {
       "source": "C.D. Howe Institute",
