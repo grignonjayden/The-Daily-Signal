@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 12:44 AM ET",
+  "generated_at": "Dec 31, 2026, 12:46 AM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798695863226,
+  "updated_ts": 1798696017578,
   "articles": [
     {
       "title": "S&P/TSX composite index drops in Wednesday trading, U.S. markets also down",
@@ -1082,8 +1082,8 @@
     "economy": [
       "https://globalnews.ca/news/12210028/home-repair-younger-homeowners/",
       "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-      "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes",
       "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main",
+      "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes",
       "https://globalnews.ca/news/12209213/tax-moves-december-31/",
       "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
       "https://www.bloomberg.com/news/articles/2026-12-30/chicago-s-band-aid-budget-dares-rating-firms-to-cut-credit",
@@ -1189,8 +1189,9 @@
     "BBC"
   ],
   "feeds_failed": [
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -1210,6 +1211,18 @@
     }
   ],
   "ticker": [
+    {
+      "time": "12:40 AM",
+      "title": "Bloomberg — US to Impose 15% Tariff on Refined Copper Imports",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video",
+      "ts": 1798695629000,
+      "region": "us",
+      "topic": "Trade",
+      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
+      "snippet": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1. The tariff, which includes copper alloys, is set to rise to 30% a year later on Jan. 1, 2028, the White House said in a fact…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
     {
       "time": "12:30 AM",
       "title": "Bloomberg — India Stocks Head for First Annual Loss Since 2015 After Decade of Gains",
@@ -1336,18 +1349,6 @@
       "topic": "Markets",
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "snippet": "The US Treasury market’s benchmark yield is set to end the year above 5% for the first time since 2001, capping a yearly increase driven by inflationary angst and higher interest rates.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
-      "time": "Dec 30",
-      "title": "Bloomberg — Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
-      "ts": 1798676531000,
-      "region": "world",
-      "topic": "Metals & materials",
-      "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
-      "snippet": "Gold was heading for its biggest annual loss since 2013, capping a tumultuous year in which the US-Iran war, the unraveling of artificial intelligence bets and a global shift toward tighter monetary policy fueled an…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
     }
