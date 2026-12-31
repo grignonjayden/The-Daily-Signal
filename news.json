@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 2:59 PM ET",
+  "generated_at": "Dec 31, 2026, 3:01 PM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798747174232,
+  "updated_ts": 1798747311154,
   "articles": [
     {
       "title": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan. 1",
@@ -407,6 +407,19 @@
       "ts": 1798723266000
     },
     {
+      "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "snippet": "The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108578084-1798535415527-gettyimages-2311013032-AFP_E3J88EQ.jpeg?v=1798535425&w=1920&h=1080",
+      "time": "Dec 31, 3:00 PM",
+      "coverage": 4,
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798747223000
+    },
+    {
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
@@ -418,19 +431,6 @@
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
       "ts": 1798659821000
-    },
-    {
-      "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-      "snippet": "The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108578084-1798535415527-gettyimages-2311013032-AFP_E3J88EQ.jpeg?v=1798535425&w=1920&h=1080",
-      "time": "Dec 31, 12:19 PM",
-      "coverage": 4,
-      "region": "us",
-      "topic": "Markets",
-      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798737571000
     },
     {
       "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
@@ -1092,8 +1092,8 @@
     ],
     "companies": [
       "https://toronto.citynews.ca/2026/12/31/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years-handing-a-win-to-us-automakers/",
-      "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=pls_whats_news_us_business_f",
       "https://www.theglobeandmail.com/business/technology/article-montreal-company-vention-ai-powered-robots-manufacturing/",
+      "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=pls_whats_news_us_business_f",
       "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
       "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
       "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
@@ -1201,13 +1201,15 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
