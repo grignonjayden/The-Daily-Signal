@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 11:38 AM ET",
+  "generated_at": "Dec 31, 2026, 11:40 AM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798735123348,
+  "updated_ts": 1798735237292,
   "articles": [
     {
       "title": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan. 1",
@@ -23,11 +23,38 @@
       "snippet": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
       "image": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080",
       "time": "Dec 31, 10:12 AM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
       "ts": 1798729959000
+    },
+    {
+      "title": "S&P/TSX composite index down 140 points, U.S. markets also down",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/business/s-p-tsx-composite-index-down-140-points-u-s-markets-also-down/article_8dd4a051-45bc-5485-962b-0b35f403749d.html",
+      "snippet": "TORONTO - Markets in Toronto and New York are off to a weak start on a light trading day as investors prepare to wrap up the year on Thursday.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/97/897c7211-1d83-5f24-86d2-6603eb80313b/679cfce3601fb.image.jpg?resize=300%2C200",
+      "time": "Dec 31, 11:26 AM",
+      "coverage": 5,
+      "region": "ca",
+      "canus": true,
+      "topic": "Markets",
+      "why": "This is the direct read on Canadian stocks, index funds and most pensions.",
+      "ts": 1798734393000
+    },
+    {
+      "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+      "snippet": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
+      "image": "https://images.mktw.net/im-59909071",
+      "time": "Dec 31, 9:27 AM",
+      "coverage": 7,
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798727220000
     },
     {
       "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
@@ -68,19 +95,6 @@
       "topic": "Housing",
       "why": "Housing is most Canadians’ biggest cost and a big part of what our banks earn.",
       "ts": 1798718395000
-    },
-    {
-      "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-      "snippet": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
-      "image": "https://images.mktw.net/im-59909071",
-      "time": "Dec 31, 9:27 AM",
-      "coverage": 6,
-      "region": "us",
-      "topic": "Markets",
-      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798727220000
     },
     {
       "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
@@ -171,21 +185,23 @@
       "topic": "Economy",
       "why": "How fast the economy grows shapes jobs, company profits and interest rates.",
       "ts": 1798725600000
-    },
-    {
-      "title": "Will the housing market break out of its slump in 2027? Here are 10 charts to watch",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-charts-to-watch-2027-housing-and-households/",
-      "snippet": "Experts are keeping an eye on mortgage delinquencies, rental construction, property prices and more in the coming year",
-      "image": "https://www.theglobeandmail.com/resizer/v2/5PHIG7S7HBFKJPOP55ULQ3WEEU.jpg?auth=d077b61c43b79f7c37c0c06b061f60f0012cf0f8937eaf4bd29e813887bf660d&smart=true&width=2634&height=1976",
-      "time": "Dec 31, 9:00 AM",
-      "region": "ca",
-      "topic": "Housing",
-      "why": "Housing is most Canadians’ biggest cost and a big part of what our banks earn.",
-      "ts": 1798725600000
     }
   ],
   "articles_ca": [
+    {
+      "title": "S&P/TSX composite index down 140 points, U.S. markets also down",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/business/s-p-tsx-composite-index-down-140-points-u-s-markets-also-down/article_8dd4a051-45bc-5485-962b-0b35f403749d.html",
+      "snippet": "TORONTO - Markets in Toronto and New York are off to a weak start on a light trading day as investors prepare to wrap up the year on Thursday.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/97/897c7211-1d83-5f24-86d2-6603eb80313b/679cfce3601fb.image.jpg?resize=300%2C200",
+      "time": "Dec 31, 11:26 AM",
+      "coverage": 5,
+      "region": "ca",
+      "canus": true,
+      "topic": "Markets",
+      "why": "This is the direct read on Canadian stocks, index funds and most pensions.",
+      "ts": 1798734393000
+    },
     {
       "title": "’Nobody can pay that bill’: Trump’s tariff deadline looms over Canada’s auto industry",
       "source": "CTV News",
@@ -351,18 +367,6 @@
       "topic": "Metals & materials",
       "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
       "ts": 1798647851000
-    },
-    {
-      "title": "Halifax entrepreneurs bet on AI to take the guesswork out of home renovations",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/real-estate/2026/12/30/halifax-entrepreneurs-bet-on-ai-to-take-the-guesswork-out-of-home-renovations/",
-      "snippet": "Two Saint Mary's University graduate students came up with a business idea for an entrepreneurship program involving AI and home renovations.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/LRIJ4IGW3JBYPHHSGHUZ5Q7FOQ.jpg?auth=df7e0526f6cadaee61a11249145717fa6b7d74a3152f91397b4256c0acddad22&smart=true&width=1376&height=774",
-      "time": "Dec 30, 3:34 PM",
-      "region": "ca",
-      "topic": "AI & chips",
-      "why": "AI spending is reshaping Canadian tech, power demand and big pension fund investments.",
-      "ts": 1798662899000
     }
   ],
   "articles_us": [
@@ -380,6 +384,19 @@
       "ts": 1798732505000
     },
     {
+      "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+      "snippet": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
+      "image": "https://images.mktw.net/im-59909071",
+      "time": "Dec 31, 9:27 AM",
+      "coverage": 7,
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798727220000
+    },
+    {
       "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
       "source": "CityNews",
       "url": "https://toronto.citynews.ca/2026/12/31/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years-handing-a-win-to-us-automakers/",
@@ -391,19 +408,6 @@
       "topic": "Autos",
       "why": "Canadian auto plants and parts makers are built into U.S. supply chains.",
       "ts": 1798723266000
-    },
-    {
-      "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-      "snippet": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
-      "image": "https://images.mktw.net/im-59909071",
-      "time": "Dec 31, 9:27 AM",
-      "coverage": 6,
-      "region": "us",
-      "topic": "Markets",
-      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798727220000
     },
     {
       "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
@@ -444,6 +448,19 @@
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
       "ts": 1798729260000
+    },
+    {
+      "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+      "snippet": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-airlines/30xp-airlines-mediumSquareAt3X.jpg",
+      "time": "Dec 31, 7:00 AM",
+      "coverage": 2,
+      "region": "us",
+      "topic": "Trade",
+      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
+      "ts": 1798718450000
     },
     {
       "title": "Markets Could Be Fighting the Fed in Early 2027, NewEdge Wealth’s Dawson Says",
@@ -509,18 +526,6 @@
       "ts": 1798730844000
     },
     {
-      "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-      "snippet": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-airlines/30xp-airlines-mediumSquareAt3X.jpg",
-      "time": "Dec 31, 7:00 AM",
-      "region": "us",
-      "topic": "Trade",
-      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
-      "ts": 1798718450000
-    },
-    {
       "title": "How the US Economy, Job Market and Inflation Look Heading Into 2027",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/how-the-us-economy-job-market-and-inflation-look-heading-into-2027",
@@ -555,7 +560,7 @@
       "snippet": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
       "image": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080",
       "time": "Dec 31, 10:12 AM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
@@ -572,6 +577,20 @@
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
       "ts": 1798734046000
+    },
+    {
+      "title": "Gold Futures Rise As Middle East Risk Lifts Oil",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
+      "snippet": "Gold futures were higher after reports that the U.S. is weighing renewed attacks on Iran lifted oil prices.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 31, 9:55 AM",
+      "coverage": 2,
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "ts": 1798728900000
     },
     {
       "title": "Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners",
@@ -597,19 +616,6 @@
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
       "ts": 1798731486000
-    },
-    {
-      "title": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west",
-      "snippet": "BP Plc and ConocoPhillips are set to rejoin a major oil lobbying group in the US West, where the industry faces some of the stiffest anti-fossil fuel policies in the nation.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 31, 10:28 AM",
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798730883000
     },
     {
       "title": "Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive",
@@ -732,25 +738,11 @@
       "snippet": "Copper jumps on tariff announcement; stocks retreat in final session of year",
       "image": "https://images.wsj.net/im-925351",
       "time": "Dec 31, 5:06 AM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "world",
       "topic": "Markets",
       "why": "Overseas markets often set the tone for the TSX open and move international funds.",
       "ts": 1798711596000
-    },
-    {
-      "title": "S&P/TSX composite index drops in Wednesday trading, U.S. markets also down",
-      "source": "CTV News",
-      "url": "https://www.ctvnews.ca/business/article/sptsx-composite-index-drops-in-wednesday-trading-us-markets-also-down/",
-      "snippet": "Canada’s main stock index fell more than 200 points on Wednesday, driven by weakness in basic materials stocks, while markets in the U.S. were also in the red.",
-      "image": "https://www.ctvnews.ca/resizer/v2/MGKPEJLCGTWQ7CNWQPLHLCCC5Y.jpg?auth=0398586ef172f8eb768a4cdc78fd735386a721601366e550c8be77295938fa8a&smart=true&width=1400&height=933",
-      "time": "Dec 30, 4:36 PM",
-      "coverage": 5,
-      "region": "ca",
-      "canus": true,
-      "topic": "Markets",
-      "why": "This is the direct read on Canadian stocks, index funds and most pensions.",
-      "ts": 1798666563000
     },
     {
       "title": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
@@ -858,7 +850,7 @@
       "snippet": "US short-term borrowing costs hit highest level in more than two years as rising crude prices bolster Fed rate rise bets",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3537038f-0188-4e52-82f5-fb3ec713397b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "time": "Dec 31, 11:30 AM",
-      "coverage": 10,
+      "coverage": 11,
       "region": "world",
       "topic": "Markets",
       "why": "Overseas markets often set the tone for the TSX open and move international funds.",
@@ -928,6 +920,18 @@
       "ts": 1798684983000
     },
     {
+      "title": "Halifax entrepreneurs bet on AI to take the guesswork out of home renovations",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/real-estate/2026/12/30/halifax-entrepreneurs-bet-on-ai-to-take-the-guesswork-out-of-home-renovations/",
+      "snippet": "Two Saint Mary's University graduate students came up with a business idea for an entrepreneurship program involving AI and home renovations.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/LRIJ4IGW3JBYPHHSGHUZ5Q7FOQ.jpg?auth=df7e0526f6cadaee61a11249145717fa6b7d74a3152f91397b4256c0acddad22&smart=true&width=1376&height=774",
+      "time": "Dec 30, 3:34 PM",
+      "region": "ca",
+      "topic": "AI & chips",
+      "why": "AI spending is reshaping Canadian tech, power demand and big pension fund investments.",
+      "ts": 1798662899000
+    },
+    {
       "title": "Automaker Stellantis exits U.S. battery plant; sells stake to partner Samsung SDI",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/business/article/automaker-stellantis-exits-us-battery-plant-sells-stake-to-partner-samsung-sdi/",
@@ -967,17 +971,31 @@
       "ts": 1798627655000
     },
     {
-      "title": "Gold Futures Rise As Middle East Risk Lifts Oil",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
-      "snippet": "Gold futures were higher after reports that the U.S. is weighing renewed attacks on Iran lifted oil prices.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "title": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west",
+      "snippet": "BP Plc and ConocoPhillips are set to rejoin a major oil lobbying group in the US West, where the industry faces some of the stiffest anti-fossil fuel policies in the nation.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
-      "time": "Dec 31, 9:55 AM",
+      "time": "Dec 31, 10:28 AM",
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798728900000
+      "ts": 1798730883000
+    },
+    {
+      "title": "Oil Market Braces for Surplus as Year Ends With Fresh Iran Risk",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+      "snippet": "Oil is closing out 2026 with a jolt, as prices were lifted on the last day of trading by a report that the US may resume attacks on Iran, leaving the market to brace for a new year that promises both tumult and…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 6:01 PM",
+      "coverage": 2,
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "ts": 1798671719000
     },
     {
       "title": "Trump Is Considering New Strikes on Iran",
@@ -1058,18 +1076,6 @@
       "ts": 1798653758000
     },
     {
-      "title": "Malta’s biggest bank keeps online services suspended for third day over cyber fears",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/30/maltas-biggest-bank-keeps-online-services-suspended-for-third-day-over-cyber-fears/",
-      "snippet": "Malta’s biggest bank said on Wednesday its online services remained suspended for a third consecutive day after a suspected cyberattack exposed some customer data and disrupted payments.",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/5AZSDVX3OQRCACVYJO6QJVDTLQ.jpg?auth=08e2c5fcb60349f1a800e6b10890e8a50d3b7953af0391564fa10a5907ea2cf1&smart=true&width=1020&height=574",
-      "time": "Dec 30, 5:39 AM",
-      "region": "ca",
-      "topic": "Banks",
-      "why": "Banks are the largest group on the TSX, and this can touch accounts and borrowing.",
-      "ts": 1798627169000
-    },
-    {
       "title": "Asia, Europe banks tighten cyber defences following wave of attacks",
       "source": "BNN Bloomberg",
       "url": "https://www.bnnbloomberg.ca/business/international/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/",
@@ -1096,9 +1102,9 @@
   ],
   "sections": {
     "stocks": [
-      "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
+      "https://www.thestar.com/business/s-p-tsx-composite-index-down-140-points-u-s-markets-also-down/article_8dd4a051-45bc-5485-962b-0b35f403749d.html",
       "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-      "https://www.ctvnews.ca/business/article/sptsx-composite-index-drops-in-wednesday-trading-us-markets-also-down/",
+      "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
       "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
       "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
       "https://www.bloomberg.com/news/videos/2026-12-31/s-p-500-heads-for-4th-quarter-with-no-winning-month-video",
@@ -1149,23 +1155,23 @@
       "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
       "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
       "https://toronto.citynews.ca/2026/12/31/toronto-gta-gas-prices-2026-recap-2027-forecast/",
+      "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
       "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main",
       "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
       "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west",
-      "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
       "https://www.bloomberg.com/news/articles/2026-12-31/snb-refrained-from-currency-interventions-in-third-quarter",
       "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
-      "https://www.cp24.com/politics/queens-park/2026/12/30/what-are-the-new-lithium-ion-battery-rules-in-ontario/"
+      "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises"
     ],
     "world": [
       "https://www.ctvnews.ca/business/article/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
       "https://www.ctvnews.ca/world/trumps-tariffs/article/nobody-can-pay-that-bill-trumps-tariff-deadline-looms-over-canadas-auto-industry/",
       "https://toronto.citynews.ca/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/",
       "https://www.theglobeandmail.com/business/article-charts-to-watch-2027-tariffs-and-trade/",
+      "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
       "https://www.cp24.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-and-swap-hundreds-more-prisoners/",
       "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews",
       "https://globalnews.ca/news/12210943/us-airstrikes-cuba-canada-reaction/",
-      "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
       "https://www.ctvnews.ca/business/article/sherritt-chief-hopes-us-will-lift-sanctions-on-cuba-mine-soon-shares-soar/",
       "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_worldnews"
     ],
@@ -1174,7 +1180,6 @@
       "https://www.bloomberg.com/news/articles/2026-12-31/clash-of-the-etf-titans-blackrock-and-vanguard",
       "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
       "https://www.theglobeandmail.com/business/article-demand-for-cash-surges-after-ottawas-cyberattack-warnings/",
-      "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/30/maltas-biggest-bank-keeps-online-services-suspended-for-third-day-over-cyber-fears/",
       "https://www.bnnbloomberg.ca/business/international/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/",
       "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main"
     ]
@@ -1244,9 +1249,7 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
@@ -1287,6 +1290,18 @@
       "fallback_image": true
     },
     {
+      "time": "10:28 AM",
+      "title": "Bloomberg — BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west",
+      "ts": 1798730883000,
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "snippet": "BP Plc and ConocoPhillips are set to rejoin a major oil lobbying group in the US West, where the industry faces some of the stiffest anti-fossil fuel policies in the nation.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
+    {
       "time": "10:02 AM",
       "title": "WSJ Markets — Inside the $19 Billion Overhaul of New York’s JFK International",
       "url": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0?mod=rss_markets_main",
@@ -1307,18 +1322,6 @@
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "snippet": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
-    },
-    {
-      "time": "9:55 AM",
-      "title": "WSJ Markets — Gold Futures Rise As Middle East Risk Lifts Oil",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
-      "ts": 1798728900000,
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "snippet": "Gold futures were higher after reports that the U.S. is weighing renewed attacks on Iran lifted oil prices.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     },
     {
       "time": "9:52 AM",
