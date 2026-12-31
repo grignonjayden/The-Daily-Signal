@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 30, 2026, 8:31 PM ET",
+  "generated_at": "Dec 30, 2026, 8:33 PM ET",
   "date_key": "2026-12-30",
-  "updated_ts": 1798680696335,
+  "updated_ts": 1798680810895,
   "articles": [
     {
       "title": "US stocks slip after Fed minutes hint at further rate rises",
@@ -590,6 +590,19 @@
       "ts": 1798610940000
     },
     {
+      "title": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
+      "snippet": "Oil prices rose in early Asia trade, bouncing back after declining on reports of a bigger-than-expected U.S. crude-stocks build.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 8:31 PM",
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "ts": 1798680660000
+    },
+    {
       "title": "Oil Futures Fall Further On Large Build in U.S. Inventories",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main",
@@ -667,19 +680,6 @@
       "topic": "Banks",
       "why": "Stress in banking abroad can spread quickly to bank stocks and credit everywhere.",
       "ts": 1798649261000
-    },
-    {
-      "title": "Gold Futures Settle Lower as Dollar Gains",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
-      "snippet": "Gold futures lost ground as the U.S. dollar gained for a third consecutive session.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 2:53 PM",
-      "region": "world",
-      "topic": "Metals & materials",
-      "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
-      "ts": 1798660380000
     },
     {
       "title": "China could rescue oil again in 2027. OPEC+ may not want it to",
@@ -1075,6 +1075,7 @@
     ],
     "commodities": [
       "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+      "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
       "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main",
       "https://www.cp24.com/local/toronto/2026/12/30/disgusting-thieves-steal-80-year-old-toronto-mans-gold-crucifix-from-around-his-neck/",
       "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
@@ -1082,7 +1083,6 @@
       "https://www.bloomberg.com/news/articles/2026-12-31/copper-to-cap-turbulent-year-with-first-annual-drop-since-2022",
       "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-with-february-as-front-month-b9890fc1?mod=rss_markets_main",
       "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
-      "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
       "https://www.theglobeandmail.com/investing/article-china-could-rescue-oil-again-in-2027-opec-may-not-want-it-to/"
     ],
     "world": [
@@ -1151,10 +1151,10 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
     "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
     {
