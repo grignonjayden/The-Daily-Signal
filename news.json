@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 10:31 AM ET",
+  "generated_at": "Dec 31, 2026, 10:33 AM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798731075254,
+  "updated_ts": 1798731212370,
   "articles": [
     {
       "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
@@ -36,7 +36,7 @@
       "snippet": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
       "image": "https://images.mktw.net/im-59909071",
       "time": "Dec 31, 9:27 AM",
-      "coverage": 9,
+      "coverage": 8,
       "region": "us",
       "topic": "Markets",
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
@@ -386,7 +386,7 @@
       "snippet": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
       "image": "https://images.mktw.net/im-59909071",
       "time": "Dec 31, 9:27 AM",
-      "coverage": 9,
+      "coverage": 8,
       "region": "us",
       "topic": "Markets",
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
@@ -472,19 +472,6 @@
       "ts": 1798718509000
     },
     {
-      "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "snippet": "Investors weighed the minutes from the Federal Reserve's December meeting.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108575470-1797865272963-gettyimages-2310363953-AFP_E36H9T6.jpeg?v=1797865326&w=1920&h=1080",
-      "time": "Dec 30, 4:17 PM",
-      "coverage": 4,
-      "region": "us",
-      "topic": "Interest rates",
-      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
-      "ts": 1798665467000
-    },
-    {
       "title": "Trump Is Considering New Strikes on Iran",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews",
@@ -504,7 +491,7 @@
       "snippet": "Canada's foreign affairs minister says she spoke with the United States' top diplomat Wednesday and reiterated Ottawa's position on Cuba and the American airstrikes on Havana.",
       "image": "https://globalnews.ca/wp-content/uploads/2026/12/adee2520995d5602a7c76c4948f5cf11a2bfb01e5a0a644aa52f3f45ec0ea679.jpg?quality=65&#038;strip=all",
       "time": "Dec 31, 7:31 AM",
-      "coverage": 8,
+      "coverage": 9,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -547,6 +534,19 @@
       "topic": "Jobs",
       "why": "The U.S. job market steers the Fed and demand for what Canada sells there.",
       "ts": 1798723986000
+    },
+    {
+      "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "snippet": "Investors weighed the minutes from the Federal Reserve's December meeting.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108575470-1797865272963-gettyimages-2310363953-AFP_E36H9T6.jpeg?v=1797865326&w=1920&h=1080",
+      "time": "Dec 30, 4:17 PM",
+      "coverage": 3,
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "ts": 1798665467000
     }
   ],
   "articles_world": [
@@ -721,7 +721,7 @@
       "snippet": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/619ddbc0-048a-11f2-83aa-1be806eb3ef7.jpg",
       "time": "Dec 30, 2:59 PM",
-      "coverage": 8,
+      "coverage": 9,
       "region": "world",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -1138,8 +1138,8 @@
     "rates": [
       "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
       "https://www.bloomberg.com/news/videos/2026-12-31/markets-could-be-fighting-the-fed-in-early-2027-dawson-video",
-      "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
+      "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "https://www.bloomberg.com/news/articles/2026-12-31/india-s-central-bank-flags-concerns-over-rising-household-debt",
       "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html"
     ],
@@ -1265,18 +1265,17 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
     {
