@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 8:24 AM ET",
+  "generated_at": "Dec 31, 2026, 8:27 AM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798723489438,
+  "updated_ts": 1798723626718,
   "articles": [
     {
       "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
@@ -733,12 +733,12 @@
       "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
       "snippet": "<p>London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026</p><p>Today’s jump means the price of Brent crude has gained around 46% so far this year.</p><p>That would be…",
       "image": "https://i.guim.co.uk/img/media/f9db688bf307c8446a540457441a0a7d69cf286c/0_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=f48194cf5d8c5a1e0c09fc31f7fa069d",
-      "time": "Dec 31, 8:17 AM",
+      "time": "Dec 31, 7:49 AM",
       "coverage": 7,
       "region": "world",
       "topic": "Markets",
       "why": "Overseas markets often set the tone for the TSX open and move international funds.",
-      "ts": 1798723078000
+      "ts": 1798721348000
     },
     {
       "title": "S&P/TSX composite index drops in Wednesday trading, U.S. markets also down",
@@ -1274,15 +1274,15 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
@@ -1299,17 +1299,6 @@
   ],
   "ticker": [
     {
-      "time": "8:17 AM",
-      "title": "The Guardian — FTSE 100 equals its best annual streak ever; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
-      "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
-      "ts": 1798723078000,
-      "region": "world",
-      "topic": "Markets",
-      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
-      "snippet": "<p>London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026</p><p>Today’s jump means the price of Brent crude has gained around 46% so far this year.</p><p>That would be…",
-      "image": "https://i.guim.co.uk/img/media/f9db688bf307c8446a540457441a0a7d69cf286c/0_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=f48194cf5d8c5a1e0c09fc31f7fa069d"
-    },
-    {
       "time": "8:01 AM",
       "title": "WSJ Markets — Gilt, U.S. Treasury Yields Climb on High Rate-Rise Expectations",
       "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
@@ -1320,6 +1309,17 @@
       "snippet": "Treasury yields accelerated due to hightened expectations of Fed interest-rate rises in 2027.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
+    },
+    {
+      "time": "7:49 AM",
+      "title": "The Guardian — FTSE 100 equals its best annual streak ever; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+      "ts": 1798721348000,
+      "region": "world",
+      "topic": "Markets",
+      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
+      "snippet": "<p>London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026</p><p>Today’s jump means the price of Brent crude has gained around 46% so far this year.</p><p>That would be…",
+      "image": "https://i.guim.co.uk/img/media/f9db688bf307c8446a540457441a0a7d69cf286c/0_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=f48194cf5d8c5a1e0c09fc31f7fa069d"
     },
     {
       "time": "7:48 AM",
