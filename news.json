@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 8:29 AM ET",
+  "generated_at": "Dec 31, 2026, 8:30 AM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798723740729,
+  "updated_ts": 1798723855281,
   "articles": [
     {
       "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
@@ -733,12 +733,12 @@
       "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
       "snippet": "<p>London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026</p><p>Today’s jump means the price of Brent crude has gained around 46% so far this year.</p><p>That would be…",
       "image": "https://i.guim.co.uk/img/media/f9db688bf307c8446a540457441a0a7d69cf286c/0_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=f48194cf5d8c5a1e0c09fc31f7fa069d",
-      "time": "Dec 31, 8:17 AM",
+      "time": "Dec 31, 7:49 AM",
       "coverage": 7,
       "region": "world",
       "topic": "Markets",
       "why": "Overseas markets often set the tone for the TSX open and move international funds.",
-      "ts": 1798723078000
+      "ts": 1798721348000
     },
     {
       "title": "S&P/TSX composite index drops in Wednesday trading, U.S. markets also down",
@@ -753,6 +753,18 @@
       "topic": "Markets",
       "why": "This is the direct read on Canadian stocks, index funds and most pensions.",
       "ts": 1798666563000
+    },
+    {
+      "title": "The S&P 500 is on track for its longest losing streak since 2011",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/business/article/the-sp-500-is-on-track-for-its-longest-losing-streak-since-2011/",
+      "snippet": "U.S. markets are pointing to more losses before the opening bell Thursday, with the S&P 500 heading for its fourth straight monthly drop in what would be its longest losing streak since 2011.",
+      "image": "https://www.ctvnews.ca/resizer/v2/27YNVVIURBDTQXX64M46YCXOJE.jpg?auth=c6b0caa12b7fe9f92a80794f646208955edd428ee50164ac5530d577bdc2801a&smart=true&width=1400&height=933",
+      "time": "Dec 31, 8:29 AM",
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798723782000
     },
     {
       "title": "The unlikely driver of value stocks’ dramatic outperformance this year",
@@ -1124,12 +1136,12 @@
       "https://www.ctvnews.ca/business/article/sptsx-composite-index-drops-in-wednesday-trading-us-markets-also-down/",
       "https://www.wsj.com/finance/investing/democrats-taking-control-of-congress-to-put-critical-focus-on-wall-street-5d2343ff?mod=rss_markets_main",
       "https://www.ctvnews.ca/business/article/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/",
+      "https://www.ctvnews.ca/business/article/the-sp-500-is-on-track-for-its-longest-losing-streak-since-2011/",
       "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
       "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
       "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
       "https://www.cnbc.com/2026/12/31/us-stocks-outperformed-in-2026-will-they-dominate-in-2027-.html",
-      "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
-      "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main"
+      "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
     ],
     "economy": [
       "https://www.ctvnews.ca/business/article/housing-markets-and-a-possible-telecom-merger-business-trends-to-watch-in-2027/",
@@ -1283,7 +1295,8 @@
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en"
   ],
   "official": [
     {
@@ -1299,15 +1312,15 @@
   ],
   "ticker": [
     {
-      "time": "8:17 AM",
-      "title": "The Guardian — FTSE 100 equals its best annual streak ever; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
-      "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
-      "ts": 1798723078000,
-      "region": "world",
+      "time": "8:29 AM",
+      "title": "CTV News — The S&P 500 is on track for its longest losing streak since 2011",
+      "url": "https://www.ctvnews.ca/business/article/the-sp-500-is-on-track-for-its-longest-losing-streak-since-2011/",
+      "ts": 1798723782000,
+      "region": "us",
       "topic": "Markets",
-      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
-      "snippet": "<p>London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026</p><p>Today’s jump means the price of Brent crude has gained around 46% so far this year.</p><p>That would be…",
-      "image": "https://i.guim.co.uk/img/media/f9db688bf307c8446a540457441a0a7d69cf286c/0_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=f48194cf5d8c5a1e0c09fc31f7fa069d"
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "snippet": "U.S. markets are pointing to more losses before the opening bell Thursday, with the S&P 500 heading for its fourth straight monthly drop in what would be its longest losing streak since 2011.",
+      "image": "https://www.ctvnews.ca/resizer/v2/27YNVVIURBDTQXX64M46YCXOJE.jpg?auth=c6b0caa12b7fe9f92a80794f646208955edd428ee50164ac5530d577bdc2801a&smart=true&width=1400&height=933"
     },
     {
       "time": "8:01 AM",
@@ -1320,6 +1333,17 @@
       "snippet": "Treasury yields accelerated due to hightened expectations of Fed interest-rate rises in 2027.",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
+    },
+    {
+      "time": "7:49 AM",
+      "title": "The Guardian — FTSE 100 equals its best annual streak ever; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+      "ts": 1798721348000,
+      "region": "world",
+      "topic": "Markets",
+      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
+      "snippet": "<p>London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026</p><p>Today’s jump means the price of Brent crude has gained around 46% so far this year.</p><p>That would be…",
+      "image": "https://i.guim.co.uk/img/media/f9db688bf307c8446a540457441a0a7d69cf286c/0_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=f48194cf5d8c5a1e0c09fc31f7fa069d"
     },
     {
       "time": "7:48 AM",
@@ -1420,18 +1444,6 @@
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
       "snippet": "Houthi missile threat against Saudi Arabia adds to supply fears, fuelling year-end oil rally",
       "image": "https://www.theglobeandmail.com/resizer/v2/EPJLWDWPANFUXCIIUOFQN4P464.JPG?auth=4cff1caa52119901c1dccc9c933c4fe082738e179e107f44ff2faccb4afa8bf6&smart=true&width=4032&height=2688"
-    },
-    {
-      "time": "7:12 AM",
-      "title": "Bloomberg — Petronet Renews Force Majeure as Qatar LNG Supplies Uncertain",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/petronet-renews-force-majeure-as-qatar-lng-supplies-uncertain",
-      "ts": 1798719132000,
-      "region": "us",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "snippet": "Petronet LNG Ltd. has issued a fresh force majeure notice to QatarEnergy after it did not receive any communication on the resumption of liquefied natural gas supplies from the Middle Eastern producer.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
