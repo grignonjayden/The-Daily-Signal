@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 6:52 AM ET",
+  "generated_at": "Dec 31, 2026, 6:54 AM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798717950740,
+  "updated_ts": 1798718066827,
   "articles": [
     {
       "title": "Canada’s auto industry cautiously optimistic as Trump’s tariff increase looms",
@@ -18,19 +18,6 @@
       "ts": 1798711200000
     },
     {
-      "title": "Trump hits refined copper imports with 15% tariff starting Jan. 1",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/international-business/us-business/article-trump-hits-refined-copper-imports-with-15-tariff-starting-jan-1/",
-      "snippet": "Chile accounts for 46% of U.S. refined copper imports, followed by Canada, Congo, Peru and Mexico",
-      "image": "https://www.theglobeandmail.com/resizer/v2/REU76L2DF5DOPKWT6AFUFOCFYA.jpg?auth=694c90ecde112397cc225665480ee3e88066c1f42ad8961bdc26bbc127fefa26&smart=true&width=5729&height=3820",
-      "time": "Dec 31, 5:35 AM",
-      "coverage": 6,
-      "region": "us",
-      "topic": "Trade",
-      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
-      "ts": 1798713333000
-    },
-    {
       "title": "Here’s what you can expect in the mortgage market in 2027",
       "source": "Financial Post",
       "url": "https://financialpost.com/real-estate/mortgages/heres-what-you-can-expect-in-the-mortgage-market-in-2027/",
@@ -42,6 +29,19 @@
       "topic": "Housing",
       "why": "Housing is most Canadians’ biggest cost and a big part of what our banks earn.",
       "ts": 1798714800000
+    },
+    {
+      "title": "Trump hits refined copper imports with 15% tariff starting Jan. 1",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/international-business/us-business/article-trump-hits-refined-copper-imports-with-15-tariff-starting-jan-1/",
+      "snippet": "Chile accounts for 46% of U.S. refined copper imports, followed by Canada, Congo, Peru and Mexico",
+      "image": "https://www.theglobeandmail.com/resizer/v2/REU76L2DF5DOPKWT6AFUFOCFYA.jpg?auth=694c90ecde112397cc225665480ee3e88066c1f42ad8961bdc26bbc127fefa26&smart=true&width=5729&height=3820",
+      "time": "Dec 31, 5:35 AM",
+      "coverage": 5,
+      "region": "us",
+      "topic": "Trade",
+      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
+      "ts": 1798713333000
     },
     {
       "title": "FTSE 100 heads for 10% gain in 2026; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
@@ -374,7 +374,7 @@
       "snippet": "Chile accounts for 46% of U.S. refined copper imports, followed by Canada, Congo, Peru and Mexico",
       "image": "https://www.theglobeandmail.com/resizer/v2/REU76L2DF5DOPKWT6AFUFOCFYA.jpg?auth=694c90ecde112397cc225665480ee3e88066c1f42ad8961bdc26bbc127fefa26&smart=true&width=5729&height=3820",
       "time": "Dec 31, 5:35 AM",
-      "coverage": 6,
+      "coverage": 5,
       "region": "us",
       "topic": "Trade",
       "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
@@ -499,19 +499,6 @@
       "ts": 1798708760000
     },
     {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "snippet": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-      "time": "Dec 30, 5:47 AM",
-      "coverage": 7,
-      "region": "us",
-      "topic": "AI & chips",
-      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
-      "ts": 1798627655000
-    },
-    {
       "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
@@ -535,6 +522,19 @@
       "topic": "Crypto",
       "why": "This matters if you hold coins, crypto ETFs or crypto-linked stocks.",
       "ts": 1798716480000
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "snippet": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+      "time": "Dec 30, 5:47 AM",
+      "coverage": 6,
+      "region": "us",
+      "topic": "AI & chips",
+      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
+      "ts": 1798627655000
     },
     {
       "title": "Automaker Stellantis exits U.S. battery plant; sells stake to partner Samsung SDI",
@@ -858,16 +858,17 @@
       "ts": 1798680950000
     },
     {
-      "title": "How AI-driven cyberattacks could force businesses to finally update aging tech",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/technology/article-ai-driven-cyberattacks-security-aging-tech/",
-      "snippet": "Cyber Centre has urged Canadian governments and organizations to treat technical debt as a security risk",
-      "image": "https://www.theglobeandmail.com/resizer/v2/FMUXTBN3JNEZ7DXOY66P2LN4AY.JPG?auth=b69936b0fa1a4a0f98420b1ebd2f55de816bc735f68e200944fecf89a01db69a&smart=true&width=8192&height=5464",
-      "time": "Dec 30, 5:00 AM",
-      "region": "ca",
-      "topic": "AI & chips",
-      "why": "AI spending is reshaping Canadian tech, power demand and big pension fund investments.",
-      "ts": 1798624800000
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "snippet": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108338700-1784743358981-gettyimages-2276601971-GOOGLE_IO.jpeg?v=1784743385&w=1920&h=1080",
+      "time": "Dec 30, 1:24 PM",
+      "coverage": 2,
+      "region": "us",
+      "topic": "Companies",
+      "why": "This company is widely held, so news here can move U.S. index funds many Canadians own.",
+      "ts": 1798655055000
     },
     {
       "title": "Oil Prices Rise More Than 6% as Trump Weighs Iran Strikes",
@@ -949,10 +950,10 @@
       "title": "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_worldnews",
-      "snippet": "Rubio has been in the spotlight over the strike. Vance has avoided it.",
+      "snippet": "Secretary of State Marco Rubio has been in the spotlight over the strike. Vice President JD Vance has avoided it.",
       "image": "https://images.wsj.net/im-02181704",
       "time": "Dec 30, 10:03 PM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -1104,7 +1105,7 @@
       "https://www.bnnbloomberg.ca/business/real-estate/2026/12/30/halifax-entrepreneurs-bet-on-ai-to-take-the-guesswork-out-of-home-renovations/",
       "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
       "https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline",
-      "https://www.theglobeandmail.com/business/technology/article-ai-driven-cyberattacks-security-aging-tech/"
+      "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
     ],
     "commodities": [
       "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f",
@@ -1190,14 +1191,13 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
