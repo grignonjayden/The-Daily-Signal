@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 11:42 AM ET",
+  "generated_at": "Dec 31, 2026, 11:44 AM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798735352234,
+  "updated_ts": 1798735468181,
   "articles": [
     {
       "title": "U.S. tariff uncertainty looms over Canadian auto, steel sectors",
@@ -164,18 +164,6 @@
       "ts": 1798725600000
     },
     {
-      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-      "snippet": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108338459-1784723158512-gettyimages-2269014014-ed_602084.jpeg?v=1784723187&w=1920&h=1080",
-      "time": "Dec 31, 11:41 AM",
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798735318000
-    },
-    {
       "title": "Here’s what you can expect in the mortgage market in 2027",
       "source": "Financial Post",
       "url": "https://financialpost.com/real-estate/mortgages/heres-what-you-can-expect-in-the-mortgage-market-in-2027/",
@@ -187,6 +175,18 @@
       "topic": "Housing",
       "why": "Housing is most Canadians’ biggest cost and a big part of what our banks earn.",
       "ts": 1798714800000
+    },
+    {
+      "title": "Will Canada see a business investment boom in 2027? Nine charts to watch",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-charts-to-watch-2027-business-and-energy/",
+      "snippet": "Canada lags its peers in business investment per worker, but spending on major projects could drive growth in the new year",
+      "image": "https://www.theglobeandmail.com/resizer/v2/LNUM75FLQJFC5ML5GEVHT5BNHU.jpg?auth=54007a51c3eeb54b2dbd86af6132a8a7c72cebdfde857e09864e06bd362f6716&smart=true&width=2635&height=1976",
+      "time": "Dec 31, 9:00 AM",
+      "region": "ca",
+      "topic": "Economy",
+      "why": "How fast the economy grows shapes jobs, company profits and interest rates.",
+      "ts": 1798725600000
     }
   ],
   "articles_ca": [
@@ -570,18 +570,6 @@
       "ts": 1798729959000
     },
     {
-      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-      "snippet": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108338459-1784723158512-gettyimages-2269014014-ed_602084.jpeg?v=1784723187&w=1920&h=1080",
-      "time": "Dec 31, 11:41 AM",
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798735318000
-    },
-    {
       "title": "Gold Futures Rise As Middle East Risk Lifts Oil",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
@@ -607,6 +595,18 @@
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "ts": 1798733232000
+    },
+    {
+      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+      "snippet": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108338459-1784723158512-gettyimages-2269014014-ed_602084.jpeg?v=1784723187&w=1920&h=1080",
+      "time": "Dec 31, 11:41 AM",
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "ts": 1798735318000
     },
     {
       "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
@@ -1143,9 +1143,9 @@
     ],
     "commodities": [
       "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
       "https://toronto.citynews.ca/2026/12/31/toronto-gta-gas-prices-2026-recap-2027-forecast/",
       "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
+      "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
       "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main",
       "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
       "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west",
