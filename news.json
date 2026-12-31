@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 4:35 AM ET",
+  "generated_at": "Dec 31, 2026, 4:37 AM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798709742121,
+  "updated_ts": 1798709856379,
   "articles": [
     {
       "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
@@ -30,20 +30,6 @@
       "ts": 1798706401000
     },
     {
-      "title": "Canadian auto sector hopes for off-ramp from Trump’s 50% tariff",
-      "source": "National Post",
-      "url": "https://nationalpost.com/news/canada/canadian-auto-sector-hopes-for-off-ramp-from-trumps-50-tariff/",
-      "snippet": "‘This is all very self-defeating,’ says the president of the Canadian Vehicle Manufacturers' Association, who is confident ‘a mutually beneficial trade deal’ could be reached",
-      "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/car-tariffs-1.jpg",
-      "time": "Dec 31, 4:00 AM",
-      "coverage": 2,
-      "region": "ca",
-      "canus": true,
-      "topic": "Trade",
-      "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
-      "ts": 1798707600000
-    },
-    {
       "title": "S&P/TSX composite index drops in Wednesday trading, U.S. markets also down",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/business/article/sptsx-composite-index-drops-in-wednesday-trading-us-markets-also-down/",
@@ -56,6 +42,19 @@
       "topic": "Markets",
       "why": "This is the direct read on Canadian stocks, index funds and most pensions.",
       "ts": 1798666563000
+    },
+    {
+      "title": "Canadian auto sector hopes for off-ramp from Trump’s 50% tariff",
+      "source": "National Post",
+      "url": "https://nationalpost.com/news/canada/canadian-auto-sector-hopes-for-off-ramp-from-trumps-50-tariff/",
+      "snippet": "‘This is all very self-defeating,’ says the president of the Canadian Vehicle Manufacturers' Association, who is confident ‘a mutually beneficial trade deal’ could be reached",
+      "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/car-tariffs-1.jpg",
+      "time": "Dec 31, 4:00 AM",
+      "region": "ca",
+      "canus": true,
+      "topic": "Trade",
+      "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
+      "ts": 1798707600000
     },
     {
       "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
@@ -190,20 +189,6 @@
   ],
   "articles_ca": [
     {
-      "title": "Canadian auto sector hopes for off-ramp from Trump’s 50% tariff",
-      "source": "National Post",
-      "url": "https://nationalpost.com/news/canada/canadian-auto-sector-hopes-for-off-ramp-from-trumps-50-tariff/",
-      "snippet": "‘This is all very self-defeating,’ says the president of the Canadian Vehicle Manufacturers' Association, who is confident ‘a mutually beneficial trade deal’ could be reached",
-      "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/car-tariffs-1.jpg",
-      "time": "Dec 31, 4:00 AM",
-      "coverage": 2,
-      "region": "ca",
-      "canus": true,
-      "topic": "Trade",
-      "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
-      "ts": 1798707600000
-    },
-    {
       "title": "S&P/TSX composite index drops in Wednesday trading, U.S. markets also down",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/business/article/sptsx-composite-index-drops-in-wednesday-trading-us-markets-also-down/",
@@ -216,6 +201,19 @@
       "topic": "Markets",
       "why": "This is the direct read on Canadian stocks, index funds and most pensions.",
       "ts": 1798666563000
+    },
+    {
+      "title": "Canadian auto sector hopes for off-ramp from Trump’s 50% tariff",
+      "source": "National Post",
+      "url": "https://nationalpost.com/news/canada/canadian-auto-sector-hopes-for-off-ramp-from-trumps-50-tariff/",
+      "snippet": "‘This is all very self-defeating,’ says the president of the Canadian Vehicle Manufacturers' Association, who is confident ‘a mutually beneficial trade deal’ could be reached",
+      "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/car-tariffs-1.jpg",
+      "time": "Dec 31, 4:00 AM",
+      "region": "ca",
+      "canus": true,
+      "topic": "Trade",
+      "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
+      "ts": 1798707600000
     },
     {
       "title": "Steep home-price declines leave more Canadians underwater on their mortgages",
@@ -1177,10 +1175,9 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Federal Reserve: HTTP 404 · https://www.federalreserve.gov/feeds/press_all.xml"
   ],
   "official": [
     {
