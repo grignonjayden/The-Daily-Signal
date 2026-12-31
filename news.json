@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 6:16 AM ET",
+  "generated_at": "Dec 31, 2026, 6:18 AM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798715778740,
+  "updated_ts": 1798715930363,
   "articles": [
     {
       "title": "Canada’s auto industry cautiously optimistic as Trump’s tariff increase looms",
@@ -768,19 +768,6 @@
       "ts": 1798625928000
     },
     {
-      "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes",
-      "snippet": "South Korea’s inflation accelerated more than expected in December, underscoring persistent price pressures despite three interest-rate hikes this year and keeping the prospect of further monetary tightening alive.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 6:00 PM",
-      "region": "world",
-      "topic": "Cost of living",
-      "why": "Inflation abroad can raise import prices here and shift global interest rates.",
-      "ts": 1798671600000
-    },
-    {
       "title": "India’s Central Bank Flags Concerns Over Rising Household Debt",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/india-s-central-bank-flags-concerns-over-rising-household-debt",
@@ -857,17 +844,17 @@
       "ts": 1798655055000
     },
     {
-      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "snippet": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080",
-      "time": "Dec 31, 5:34 AM",
+      "title": "Oil rises as Trump considers new strikes on Iran",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+      "snippet": "US president is weighing major military strikes but has yet to make a final decision",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3537038f-0188-4e52-82f5-fb3ec713397b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "time": "Dec 31, 6:04 AM",
       "coverage": 4,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798713264000
+      "ts": 1798715077000
     },
     {
       "title": "Oil Braces for 2027 Surplus as Year Ends With Renewed Iran Risk",
@@ -1082,7 +1069,7 @@
       "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates",
       "https://globalnews.ca/news/12210028/home-repair-younger-homeowners/",
       "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-      "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes"
+      "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main"
     ],
     "rates": [
       "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
@@ -1108,7 +1095,7 @@
       "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
     ],
     "commodities": [
-      "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
       "https://www.bloomberg.com/news/articles/2026-12-31/snb-refrained-from-currency-interventions-in-third-quarter",
       "https://www.bloomberg.com/news/articles/2026-12-31/europe-is-importing-lng-at-record-levels-to-ease-supply-concerns",
       "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
@@ -1191,9 +1178,9 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -1213,6 +1200,17 @@
     }
   ],
   "ticker": [
+    {
+      "time": "6:04 AM",
+      "title": "Financial Times — Oil rises as Trump considers new strikes on Iran",
+      "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+      "ts": 1798715077000,
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "snippet": "US president is weighing major military strikes but has yet to make a final decision",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3537038f-0188-4e52-82f5-fb3ec713397b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+    },
     {
       "time": "5:34 AM",
       "title": "CNBC — Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
@@ -1268,17 +1266,6 @@
       "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
       "snippet": "‘This is all very self-defeating,’ says the president of the Canadian Vehicle Manufacturers' Association, who is confident ‘a mutually beneficial trade deal’ could be reached",
       "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/car-tariffs-1.jpg"
-    },
-    {
-      "time": "3:45 AM",
-      "title": "Financial Times — Oil rises as Trump considers new strikes on Iran",
-      "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
-      "ts": 1798706751000,
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "snippet": "US president is weighing major military strikes but has yet to make a final decision",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3537038f-0188-4e52-82f5-fb3ec713397b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
     },
     {
       "time": "3:45 AM",
