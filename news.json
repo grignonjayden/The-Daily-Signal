@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 12:02 AM ET",
+  "generated_at": "Jan 1, 2027, 12:04 AM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798779761699,
+  "updated_ts": 1798779875439,
   "articles": [
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -153,6 +153,18 @@
       "ts": 1798693288000
     },
     {
+      "title": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
+      "snippet": "Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/Biz-Oz-Economy-01-jkpv/Biz-Oz-Economy-01-jkpv-mediumSquareAt3X.jpg",
+      "time": "Jan 1, 12:00 AM",
+      "region": "world",
+      "topic": "Economy",
+      "why": "Growth in big economies drives demand for Canadian oil, metals and grain.",
+      "ts": 1798779625000
+    },
+    {
       "title": "The Canadian dollar had a terrible year. Here’s what needs to go right for a 2027 rebound",
       "source": "Financial Post",
       "url": "https://financialpost.com/economy/the-canadian-dollar-terrible-year-2027-rebound/",
@@ -178,19 +190,6 @@
       "topic": "AI & chips",
       "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
       "ts": 1798751893000
-    },
-    {
-      "title": "Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/japan-takaichi-economy-fiscal-policy-investment-corporate-growth-rising-wages",
-      "snippet": "Japan’s Prime Minister Sanae Takaichi pledged Friday to spur economic growth through proactive fiscal spending, seeking to create a virtuous cycle of stronger investment, corporate growth and rising wages.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 31, 9:53 PM",
-      "region": "world",
-      "topic": "Economy",
-      "why": "Growth in big economies drives demand for Canadian oil, metals and grain.",
-      "ts": 1798771997000
     }
   ],
   "articles_ca": [
@@ -601,6 +600,18 @@
       "topic": "Trade",
       "why": "Trade fights can raise prices here and move the global stocks in Canadian funds.",
       "ts": 1798768500000
+    },
+    {
+      "title": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
+      "snippet": "Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/Biz-Oz-Economy-01-jkpv/Biz-Oz-Economy-01-jkpv-mediumSquareAt3X.jpg",
+      "time": "Jan 1, 12:00 AM",
+      "region": "world",
+      "topic": "Economy",
+      "why": "Growth in big economies drives demand for Canadian oil, metals and grain.",
+      "ts": 1798779625000
     },
     {
       "title": "Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy",
@@ -1100,14 +1111,14 @@
     "economy": [
       "https://www.theglobeandmail.com/canada/article-parks-canada-to-spares-jobs-after-budget-boost/",
       "https://www.ctvnews.ca/business/article/housing-markets-and-a-possible-telecom-merger-business-trends-to-watch-in-2027/",
+      "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
       "https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85?mod=rss_worldnews",
       "https://www.bloomberg.com/news/articles/2027-01-01/japan-takaichi-economy-fiscal-policy-investment-corporate-growth-rising-wages",
       "https://www.ctvnews.ca/winnipeg/article/new-year-in-manitoba-means-new-rules-on-rent-control-and-electric-scooters/",
       "https://financialpost.com/real-estate/mortgages/heres-what-you-can-expect-in-the-mortgage-market-in-2027/",
       "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
       "https://www.theglobeandmail.com/business/article-charts-to-watch-2027-housing-and-households/",
-      "https://www.theglobeandmail.com/business/article-charts-to-watch-2027-business-and-energy/",
-      "https://www.wsj.com/world/asia/when-it-comes-to-the-economy-2026-wasnt-as-bad-as-you-think-67158dd4?mod=rss_worldnews"
+      "https://www.theglobeandmail.com/business/article-charts-to-watch-2027-business-and-energy/"
     ],
     "rates": [
       "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
@@ -1254,8 +1265,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc"
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
     {
