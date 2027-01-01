@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 6:28 PM ET",
+  "generated_at": "Jan 1, 2027, 6:30 PM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798846118843,
+  "updated_ts": 1798846256130,
   "articles": [
     {
       "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe",
@@ -98,18 +98,17 @@
       "ts": 1798764349000
     },
     {
-      "title": "US Launches Missile and Drone Strikes in Iran, Trump Says",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
-      "snippet": "The US launched missile and drone strikes against multiple targets in Iran in an attack “the likes of which has rarely been seen in the Modern Day Military Era,” President Donald Trump said Friday. Israel said it…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Jan 1, 5:49 PM",
+      "title": "US launches new strikes on Iran",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+      "snippet": "Donald Trump says Washington has launched missile, aerial and drone attacks",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdcbd4c28-51fb-437c-abf0-f3bac2a7cf0c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "time": "Jan 1, 6:14 PM",
       "coverage": 9,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798843776000
+      "ts": 1798845286000
     },
     {
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
@@ -348,18 +347,17 @@
   ],
   "articles_us": [
     {
-      "title": "US Launches Missile and Drone Strikes in Iran, Trump Says",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
-      "snippet": "The US launched missile and drone strikes against multiple targets in Iran in an attack “the likes of which has rarely been seen in the Modern Day Military Era,” President Donald Trump said Friday. Israel said it…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Jan 1, 5:49 PM",
+      "title": "US launches new strikes on Iran",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+      "snippet": "Donald Trump says Washington has launched missile, aerial and drone attacks",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdcbd4c28-51fb-437c-abf0-f3bac2a7cf0c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "time": "Jan 1, 6:14 PM",
       "coverage": 9,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798843776000
+      "ts": 1798845286000
     },
     {
       "title": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan. 1",
@@ -827,7 +825,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 31, 3:58 PM",
-      "coverage": 8,
+      "coverage": 9,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
@@ -999,7 +997,7 @@
       "https://www.thestar.com/business/canada-braces-for-a-new-year-s-wave-of-trump-tariffs-on-copper-and-wood-product-exports/article_10c45ff6-a358-426d-ac22-6cb83d08664b.html",
       "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=pls_whats_news_us_business_f",
       "https://www.ctvnews.ca/toronto/politics/queens-park/article/canada-needs-to-fight-back-doug-ford-responds-to-us-raising-tariff-on-canadian-passenger-vehicles/",
-      "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+      "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
       "https://www.cp24.com/news/world/2027/01/01/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news/",
       "https://www.cp24.com/news/world/2027/01/01/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran/",
       "https://www.cp24.com/news/world/2027/01/01/us-intel-agencies-brief-congress-but-provide-no-evidence-cuba-was-planning-an-imminent-drone-attack/",
@@ -1098,15 +1096,14 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Federal Reserve: HTTP 404 · https://www.federalreserve.gov/feeds/press_all.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
     {
@@ -1131,6 +1128,18 @@
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "snippet": "Iranian state media reported explosions in Tehran, the holy city of Mashdad and Isfahan province, home to the Natanz nuclear site.",
       "image": "https://images.wsj.net/im-93914533"
+    },
+    {
+      "time": "5:49 PM",
+      "title": "Bloomberg — US Launches Missile and Drone Strikes in Iran, Trump Says",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+      "ts": 1798843776000,
+      "region": "us",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "snippet": "The US launched missile and drone strikes against multiple targets in Iran in an attack “the likes of which has rarely been seen in the Modern Day Military Era,” President Donald Trump said Friday. Israel said it…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     },
     {
       "time": "5:20 PM",
@@ -1175,17 +1184,6 @@
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "snippet": "United States intelligence agencies on Friday told Congress that Cuba has been developing drones since at least 2023 and with more urgency over the past year to protect against potential U.S. military action.",
       "image": "https://www.cp24.com/resizer/v2/PU4DTONSJBCBVG36QGPOZIU5MA.jpg?auth=d50f1785af8eaac7d5841ef831c240235771a80bffa4600ae01701f88d62460d&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "1:47 PM",
-      "title": "Financial Times — UK withdraws diplomats from Iran as fears rise of new US military strikes",
-      "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
-      "ts": 1798829239000,
-      "region": "world",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "snippet": "Donald Trump has been weighing renewed attacks against the Islamic republic",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff4897bbe-b0d2-4ef1-b58a-a6946f467e11.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
     },
     {
       "time": "12:02 PM",
