@@ -1,102 +1,102 @@
 {
-  "generated_at": "Jan 1, 2027, 12:49 PM ET",
+  "generated_at": "Jan 1, 2027, 4:49 PM ET",
   "tldr": [
-    "Bitcoin was little changed over 24 hours, near C$71,200, at 12:49 PM ET Friday. It had jumped to about C$74,300 on Thursday, then fallen back.",
-    "Worries about Iran, higher oil prices and higher U.S. interest rates came alongside the drop. Stock markets are closed Friday, so trading is quiet.",
-    "Canada's new crypto reporting rules start Friday. Exchanges must collect customers' tax details for the Canada Revenue Agency."
+    "Bitcoin fell about 3.6% over 24 hours to near C$68,900 at 4:49 PM ET Friday, with most of the drop coming in the afternoon.",
+    "No single cause was confirmed for the afternoon drop. Worries about Iran and higher U.S. interest rates were already weighing on crypto.",
+    "Canada's new crypto reporting rules started Friday. Exchanges must collect customers' tax details for the Canada Revenue Agency."
   ],
   "market_pulse": [
     {
       "index": "Bitcoin (BTC)",
-      "note": "Near C$71,200 at 12:49 PM ET Friday, close to where it was a day earlier. Thursday's jump to about C$74,300 faded as oil and interest rates rose, and the stock market holiday has kept trading calm (crypto.news; The Company Chronicle).",
-      "detail": "Bitcoin trades every day, including holidays, so it can react to news before stock markets do. It often sets the direction for other coins. Swings of a few percent in a day are common."
+      "note": "Near C$68,900 at 4:49 PM ET Friday, after slipping through the afternoon. Reports earlier in the day tied its weakness to Iran tensions, higher oil and expected U.S. rate increases, but no specific trigger for the later drop was confirmed (CoinGecko; Altcoin Buzz).",
+      "detail": "Bitcoin trades every day, even on holidays, so it can react to news before stock markets reopen. It often sets the direction for other coins. Moves of a few percent in a day are common."
     },
     {
       "index": "Ethereum (ETH)",
-      "note": "Near C$2,340 at 12:49 PM ET Friday, up about 2.4% over 24 hours. It did better than Bitcoin over that time, and the sources checked gave no separate reason (CoinGecko).",
-      "detail": "Ethereum is the second-largest cryptocurrency, and many apps and other tokens run on it. It often moves with Bitcoin, but not always by the same amount. One day's gap between them is not a trend."
+      "note": "Near C$2,260 at 4:49 PM ET Friday. It fell alongside Bitcoin in the afternoon, though by less over 24 hours, and the sources checked gave no separate reason (CoinGecko).",
+      "detail": "Ethereum is the second-largest cryptocurrency, and many apps and other tokens run on it. It often moves with Bitcoin, but not by the same amount. A one-day gap between the two is not a trend."
     },
     {
       "index": "Total Crypto Market Cap",
-      "note": "About C$2.6 trillion at 12:49 PM ET Friday. CoinGecko showed a 24-hour drop of about 2%, even though the biggest coins were flat or higher, and the sources checked did not explain the gap (CoinGecko).",
-      "detail": "Market cap is the price of every coin multiplied by how many exist. The total includes thousands of small coins, and some have unreliable prices. That is why it helps to check it against the biggest coins."
+      "note": "About C$2.6 trillion at 4:49 PM ET Friday. Most of the largest coins fell over 24 hours, and Bitcoin, which makes up more than half the total, fell more than Ethereum (CoinGecko).",
+      "detail": "Market cap is the price of every coin multiplied by how many exist. The total includes thousands of small coins whose prices can be unreliable. It gives a rough picture of size, not money that could all be cashed out."
     },
     {
       "index": "Bitcoin Dominance",
-      "note": "Bitcoin made up about 54% of the crypto market at 12:49 PM ET Friday, and Ethereum about 11%. Ethereum and several other large coins rose more than Bitcoin over 24 hours (CoinGecko).",
+      "note": "Bitcoin made up about 54% of the crypto market at 4:49 PM ET Friday, and Ethereum about 11%. Bitcoin fell more than several other large coins over the day, including Ethereum and Solana (CoinGecko).",
       "detail": "Dominance is Bitcoin's share of all crypto value. When it is above half, the total mostly reflects how Bitcoin is doing. It does not say whether prices are high or low."
     }
   ],
   "themes": [
     {
-      "title": "Relay starts reopening after suspected theft",
-      "summary": "Relay, which moves coins between blockchains, had 45 of its 67 affected networks back by 12:19 PM ET Friday. An independent investigator estimated about C$16 million was taken. Relay has not confirmed a loss or a cause (Unchained via Yahoo Finance).",
+      "title": "Relay reopens in stages after suspected theft",
+      "summary": "Relay, which moves coins between blockchains, had 45 of its 67 affected networks running again by 12:19 PM ET Friday. An independent investigator estimated about C$16 million was taken, and Relay has published no loss figure (Unchained).",
       "confidence": "developing",
-      "detail": "Services like this are called bridges, and the large sums they handle make them a target. Ethereum, Solana and Bitcoin were still offline on Relay at that time. Early estimates of losses often change."
+      "detail": "Services like this are called bridges, and the large sums they hold make them a target. Ethereum, Solana and Bitcoin were still offline on Relay at that time. Early estimates of losses often change."
     },
     {
-      "title": "Bitcoin has its worst year since 2022",
-      "summary": "Bitcoin fell 43.7% in 2026, measured in U.S. dollars, including 17.2% in December. It was a second losing year in a row, and ended far below its October 2025 record (Cryptonews).",
+      "title": "Crypto thefts hit a record in 2026",
+      "summary": "Hackers stole nearly C$13 billion in crypto in 2026, about triple the year before, according to TRM Labs. About 70% of it came from one theft at the exchange Binance in October (Forbes).",
       "confidence": "confirmed",
-      "detail": "Rising U.S. interest rates were one pressure on it. When savings pay more, some people are less willing to hold assets that pay none. Crypto is not covered by CDIC, which insures eligible bank deposits."
+      "detail": "Binance pledged to cover its customers' losses. Attacks on small projects also became more common. In Canada, CDIC insurance covers eligible bank deposits, not crypto."
     },
     {
-      "title": "Bitcoin funds lose money for the first year",
-      "summary": "Investors took about C$10.5 billion more out of U.S. Bitcoin funds than they put in during 2026, the first yearly outflow since the funds began in 2024. About C$9 billion of that left in November alone (Cointelegraph via TradingView).",
+      "title": "Bitcoin ends 2026 with a second yearly loss",
+      "summary": "Bitcoin fell 43.6% in 2026, measured in U.S. dollars, after losing about 6.3% in 2025. CoinGlass records going back to 2010 show no earlier back-to-back yearly losses (Coin Insider).",
       "confidence": "confirmed",
-      "detail": "These are exchange-traded funds (ETFs), which let people own Bitcoin through a regular investment account. The last week of the year saw money come back in. Canada has its own Bitcoin ETFs, which are not counted here."
+      "detail": "Rising U.S. interest rates were one pressure. When savings pay more, some people are less willing to hold assets that pay no interest. Past losing years were followed by gains, but that does not mean the next one will be."
     },
     {
-      "title": "Bitcoin mining shrinks for the first time",
-      "summary": "Mining difficulty, a measure of how much computer power competes to run Bitcoin, fell 14.6% in 2026. It was the first yearly drop on record, as lower prices cut income and some companies moved to AI (Cointelegraph).",
+      "title": "U.S. Bitcoin funds see first yearly outflow",
+      "summary": "Investors took about C$10.6 billion more out of U.S. Bitcoin funds than they put in during 2026, counted to Dec. 30. It is the first negative year since the funds began in January 2024 (HedgeCo).",
       "confidence": "confirmed",
-      "detail": "Miners are companies that run the computers behind Bitcoin and earn new coins for it. Lower difficulty makes the work easier for those who stay. One industry executive warned that sites switched to AI would be costly to switch back."
+      "detail": "These are exchange-traded funds (ETFs), which let people own Bitcoin through a regular investment account. Over their full history, more money has still gone in than out. Canada has its own Bitcoin ETFs, which are not counted here."
     },
     {
-      "title": "Canadian crypto users face new reporting",
-      "summary": "From Friday, exchanges, brokers and crypto ATM operators must collect customers' tax residence and tax number. They will report yearly totals to the Canada Revenue Agency, starting with 2027 activity (BSC News; Osler).",
+      "title": "Canada's crypto reporting rules begin",
+      "summary": "From Friday, exchanges, brokers and crypto ATM operators must collect customers' tax residence and tax number. They will send yearly totals to the Canada Revenue Agency, starting with 2027 activity (Forex Quebec; BSC News).",
       "confidence": "confirmed",
-      "detail": "This is not a new tax. It gives the tax agency information from companies, much like the slips it gets from banks. Customers may be asked for more details when they log in."
+      "detail": "This is not a new tax. It gives the tax agency information directly from companies, much like the slips it gets from banks. Customers may be asked for more details when they log in."
     }
   ],
   "categories": [
     {
       "name": "Majors (BTC/ETH)",
-      "note": "Mixed over the 24 hours to 12:49 PM ET Friday. Bitcoin was nearly flat, while Ethereum was up about 2.4% (CoinGecko).",
-      "detail": "These two coins make up about two-thirds of the whole crypto market. Their daily moves are usually smaller than those of little-known coins. They are still often larger than a typical day for stocks."
+      "note": "Lower over the 24 hours to 4:49 PM ET Friday. Bitcoin was down about 3.6% and Ethereum about 2.0% (CoinGecko).",
+      "detail": "These two coins make up well over half of the whole crypto market. Their daily moves are usually smaller than those of little-known coins. They are still often larger than a typical day for stocks."
     },
     {
       "name": "Large-cap altcoins",
-      "note": "Higher over the 24 hours to 12:49 PM ET Friday. Solana was up about 3.0%, XRP up about 2.7% and BNB up about 0.9% (CoinGecko).",
-      "detail": "Altcoins are any cryptocurrencies other than Bitcoin. The large ones often follow Bitcoin, but on some days they move more. Each also depends on interest in its own network."
+      "note": "Lower over the 24 hours to 4:49 PM ET Friday, but by less than Bitcoin. BNB was down about 2.1%, Solana about 1.4% and XRP about 0.9% (CoinGecko).",
+      "detail": "Altcoins are any cryptocurrencies other than Bitcoin. The large ones often follow Bitcoin, but on some days they hold up better or worse. Each also depends on interest in its own network."
     },
     {
       "name": "Privacy coins",
-      "note": "Higher over the 24 hours to 12:49 PM ET Friday. Zcash was up about 2.6%, and Monero and Dash also gained. Zcash has risen about 30% over seven days (CoinGecko).",
+      "note": "Lower over the 24 hours to 4:49 PM ET Friday. Zcash was down about 3.1%, and Monero and Dash also slipped. Zcash was still up roughly 25% over seven days (CoinGecko).",
       "detail": "Privacy coins are built to hide who is sending and receiving money. Some exchanges limit or refuse them because of anti-money-laundering rules. Their prices tend to swing more than Bitcoin's."
     },
     {
       "name": "Crypto stocks",
-      "note": "Higher at Thursday's close, even as the wider market fell. Strategy rose about 2.7%, and Coinbase and Circle about 1.2% each. They do not trade again until Monday (Yahoo Finance).",
-      "detail": "These are shares in companies tied to crypto, not coins. They trade only when stock markets are open. Any crypto news over the long weekend would show up in them on Monday."
+      "note": "Higher at Thursday's close, before Friday's drop in Bitcoin. Strategy rose about 2.7%, and Coinbase and Circle about 1.2% each. They do not trade again until Monday (Yahoo Finance).",
+      "detail": "These are shares in companies tied to crypto, not coins. They trade only when stock markets are open. Any crypto moves over the long weekend would show up in them on Monday."
     }
   ],
   "watch_list": [
     {
       "topic": "Requests for your details from crypto exchanges",
-      "why": "Canada's reporting rules started Friday. The first reports, covering 2027, are due by May 2, 2028, and a customer who does not provide a required tax number can face a C$500 penalty (BSC News; Osler).",
+      "why": "Canada's reporting rules started Friday. The first reports, covering 2027, are due by May 2, 2028, and a customer who does not provide a required tax number can face a C$500 penalty (Forex Quebec).",
       "confidence": "confirmed",
-      "detail": "Scammers may copy these requests. Going to a company through its own app or website is safer than using a link in a message. The rules apply to companies in many countries, not only Canada."
+      "detail": "Scammers may copy these requests. Going to a company through its own app or website is safer than using a link in a message. Similar rules are being adopted in many other countries."
     },
     {
-      "topic": "Relay's explanation, and the rest of its networks",
-      "why": "Relay was restoring service in stages Friday, with 22 networks still offline at 12:19 PM ET. It told users not to send funds to their old Relay deposit addresses (Unchained via Yahoo Finance).",
+      "topic": "Service problems at Relay and Polymarket",
+      "why": "Relay told users not to send money to old deposit addresses. Separately, prediction site Polymarket said some deposits were paused Friday and asked users not to resend funds (Crypto Reporter; crypto.news).",
       "confidence": "developing",
-      "detail": "Other apps plug into Relay, so one pause can spread. A review by Revoke.cash found no user wallets were drained. Relay has not published its own full account yet."
+      "detail": "Polymarket has not named the outside provider behind its problem, and no link between the two was confirmed. Crypto payments usually cannot be reversed. Sending twice can make a delay harder to sort out."
     },
     {
       "topic": "U.S. jobs Jan. 8, rate decision Jan. 27",
-      "why": "The U.S. reports December jobs on Friday, Jan. 8. The Federal Reserve then meets Jan. 26 and 27. Its rate is now 4% to 4.25% (U.S. Bureau of Labor Statistics; crypto.news; Federal Reserve).",
+      "why": "The U.S. reports December jobs on Friday, Jan. 8. The Federal Reserve then meets Jan. 26 and 27, and its rate is now 4% to 4.25% (U.S. Bureau of Labor Statistics; crypto.news; Federal Reserve).",
       "confidence": "confirmed",
       "detail": "Interest rates affect how willing people are to take risks with their money, including in crypto. They also reach households through loans and savings. The Bank of Canada announces its own decision on Jan. 27 too."
     }
@@ -104,33 +104,33 @@
   "movers": [
     {
       "name": "Magma Finance (MAGMA)",
-      "pct": 42.62,
-      "note": "Up about 43% over the 24 hours to 12:49 PM ET Friday, the largest gain among the 100 biggest coins. It has had very large swings all week, and more of its coins were due to start being released Friday (CoinGecko; MEXC)."
+      "pct": 25.9,
+      "note": "Up about 26% over the 24 hours to 4:49 PM ET Friday. It has had very large swings in both directions this week, and the sources checked did not confirm a cause (CoinGecko)."
+    },
+    {
+      "name": "Quant (QNT)",
+      "pct": 9.03,
+      "note": "Up about 9.0% over the 24 hours to 4:49 PM ET Friday. Its technology was chosen in September for a U.S. bank payments project, but there was no new announcement to explain Friday's move (CoinGecko; Crypto News Flash)."
     },
     {
       "name": "Venice Token (VVV)",
-      "pct": 11.92,
-      "note": "Up about 12% over the 24 hours to 12:49 PM ET Friday. It is the token of an AI service that uses some of its sales to buy back coins. No specific cause for Friday's rise was confirmed (CoinGecko; Crypto Economy)."
-    },
-    {
-      "name": "Lighter (LIT)",
-      "pct": 8.67,
-      "note": "Up about 9% over the 24 hours to 12:49 PM ET Friday. The sources checked did not confirm a cause (CoinGecko)."
-    },
-    {
-      "name": "Pearl (PEARL)",
-      "pct": -4.14,
-      "note": "Down about 4% over the 24 hours to 12:49 PM ET Friday. The sources checked did not confirm a cause (CoinGecko)."
-    },
-    {
-      "name": "Beldex (BDX)",
-      "pct": -1.19,
-      "note": "Down about 1.2% over the 24 hours to 12:49 PM ET Friday. The sources checked did not confirm a cause (CoinGecko)."
+      "pct": 7.06,
+      "note": "Up about 7.1% over the 24 hours to 4:49 PM ET Friday. The sources checked did not confirm a cause (CoinGecko)."
     },
     {
       "name": "Bittensor (TAO)",
-      "pct": -0.89,
-      "note": "Down about 0.9% over the 24 hours to 12:49 PM ET Friday. The sources checked did not confirm a cause (CoinGecko)."
+      "pct": -6.94,
+      "note": "Down about 6.9% over the 24 hours to 4:49 PM ET Friday. It fell alongside the wider market, and no separate cause was confirmed (CoinGecko)."
+    },
+    {
+      "name": "Pepe (PEPE)",
+      "pct": -5.22,
+      "note": "Down about 5.2% over the 24 hours to 4:49 PM ET Friday. This is a meme coin, a token based on an internet joke, and no specific cause was confirmed (CoinGecko)."
+    },
+    {
+      "name": "Arbitrum (ARB)",
+      "pct": -4.69,
+      "note": "Down about 4.7% over the 24 hours to 4:49 PM ET Friday. It fell alongside the wider market, and no separate cause was confirmed (CoinGecko)."
     }
   ],
   "sources": [
@@ -171,80 +171,84 @@
       "url": "https://www.coingecko.com/en/coins/magma-finance"
     },
     {
+      "title": "CoinGecko — Quant",
+      "url": "https://www.coingecko.com/en/coins/quant"
+    },
+    {
       "title": "CoinGecko — Venice Token",
       "url": "https://www.coingecko.com/en/coins/venice-token"
-    },
-    {
-      "title": "CoinGecko — Lighter",
-      "url": "https://www.coingecko.com/en/coins/lighter"
-    },
-    {
-      "title": "CoinGecko — Pearl",
-      "url": "https://www.coingecko.com/en/coins/pearl-2"
-    },
-    {
-      "title": "CoinGecko — Beldex",
-      "url": "https://www.coingecko.com/en/coins/beldex"
     },
     {
       "title": "CoinGecko — Bittensor",
       "url": "https://www.coingecko.com/en/coins/bittensor"
     },
     {
+      "title": "CoinGecko — Pepe",
+      "url": "https://www.coingecko.com/en/coins/pepe"
+    },
+    {
+      "title": "CoinGecko — Arbitrum",
+      "url": "https://www.coingecko.com/en/coins/arbitrum"
+    },
+    {
       "title": "CoinGecko — Global crypto market charts",
       "url": "https://www.coingecko.com/en/global-charts"
+    },
+    {
+      "title": "Altcoin Buzz — Why is crypto down today? (Jan 1, 2027)",
+      "url": "https://www.altcoinbuzz.io/why-is-crypto-down-today-bitcoin-fed"
     },
     {
       "title": "crypto.news — Why Bitcoin is down today (Jan 1, 2027)",
       "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
     },
     {
-      "title": "The Company Chronicle — Crypto prices today (Jan 1, 2027)",
-      "url": "https://thecompanychronicle.com/story/crypto-prices-today-january-1-2027"
+      "title": "Unchained — Relay starts restoring swaps in stages (Jan 1, 2027)",
+      "url": "https://unchainedcrypto.com/relay-starts-restoring-cross-chain-swaps-in-stages-after-new-years-day-shutdown/"
     },
     {
-      "title": "Unchained via Yahoo Finance — Relay starts restoring swaps in stages (Jan 1, 2027)",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/relay-starts-restoring-cross-chain-173100761.html"
+      "title": "Crypto Reporter — Relay warns against reusing deposit addresses (Jan 1, 2027)",
+      "url": "https://www.crypto-reporter.com/news/relay-begins-restoring-swaps-and-bridges-warns-users-against-reusing-deposit-addresses-135017/"
     },
     {
-      "title": "Cryptonews — Bitcoin ends 2026 down 43.7% (Jan 1, 2027)",
-      "url": "https://cryptonews.com/news/bitcoin-ends-2026-down-43-percent-worst-year-since-2022/"
+      "title": "crypto.news — Polymarket warns users as deposits stall (Jan 1, 2027)",
+      "url": "https://crypto.news/polymarket-deposit-withdrawal-disruption-solana-tron/"
     },
     {
-      "title": "Cointelegraph via TradingView — U.S. Bitcoin ETFs post first annual outflows (Jan 1, 2027)",
-      "url": "https://www.tradingview.com/news/cointelegraph:f64151c24094b:0-us-bitcoin-etfs-post-first-annual-net-outflows-as-investors-pull-7-3b/"
+      "title": "Forbes — Crypto hacks hit record $9 billion (Jan 1, 2027)",
+      "url": "https://www.forbes.com/sites/murtuza-merchant/2027/01/01/crypto-hacks-hit-9-billion-as-ai-makes-small-projects-prey/"
     },
     {
-      "title": "Cointelegraph — Bitcoin mining difficulty posts first annual decline (Jan 1, 2027)",
-      "url": "https://cointelegraph.com/news/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry"
+      "title": "Coin Insider — Bitcoin closes 2026 down 43.6% (Jan 1, 2027)",
+      "url": "https://www.coininsider.org/news/bitcoin-2026-annual-loss-second-consecutive-decline/"
+    },
+    {
+      "title": "HedgeCo — U.S. Bitcoin ETFs close 2026 with first yearly outflow (Jan 1, 2027)",
+      "url": "https://hedgeco.net/news/us-spot-bitcoin-etfs-close-2026-with-first-year-of-net-outflows-after-about-7-3-billion-in-withdrawals"
+    },
+    {
+      "title": "Forex Quebec — Canada's crypto reporting law in force January 1, 2027",
+      "url": "https://forex.quebec/en/carf-crypto-reporting-canada-january-2027/"
     },
     {
       "title": "BSC News — Canada crypto tax reporting starts (Jan 1, 2027)",
       "url": "https://bsc.news/news/canada-crypto-tax-reporting-carf-starts"
     },
     {
-      "title": "MEXC — MAGMA token release (Dec 30, 2026)",
-      "url": "https://www.mexc.com/crypto-pulse/article/magma-token-unlock-jan-1-206126"
-    },
-    {
-      "title": "Crypto Economy — Venice Token climbs in December",
-      "url": "https://crypto-economy.com/venice-token-climbs-nearly-60-in-december/"
-    },
-    {
-      "title": "Osler — Canada's crypto reporting rules take effect January 1, 2027",
-      "url": "https://www.osler.com/en/insights/updates/bill-c-31-receives-royal-assent-canadas-cryptoasset-reporting-framework-and-expanded-common-reporting-standard-take-effect-january-1-2027/"
+      "title": "Crypto News Flash — Quant leads gainers on day one of 2027 (Jan 1, 2027)",
+      "url": "https://www.crypto-news-flash.com/qnt-price-jumps-gainers-day-one-2027/"
     },
     {
       "title": "Federal Reserve — Rate decision, Dec 9, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
-      "title": "Bank of Canada — 2027 rate announcement dates",
-      "url": "https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications/"
+      "title": "Bank of Canada — Policy rate raised to 2¾%, Dec 9, 2026",
+      "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
     },
     {
       "title": "U.S. Bureau of Labor Statistics — Jobs report, November 2026",
-      "url": "https://www.bls.gov/news.release/empsit.htm"
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
     },
     {
       "title": "Yahoo Finance — Strategy",
