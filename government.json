@@ -1,19 +1,19 @@
 {
-  "generated_at": "Dec 31, 2026, 9:02 AM ET",
-  "date_key": "2026-12-31",
+  "generated_at": "Jan 1, 2027, 3:50 PM ET",
+  "date_key": "2027-01-01",
   "caption": "Federal decisions and Canadian economic policy from CBC, CP24, ISED, Finance Canada, the Bank of Canada, CDEV, the Canada Media Fund and the C.D. Howe Institute · updates a few times a day",
   "items": [
     {
-      "title": "Economy rebounds in October but Q4 is tracking below Bank of Canada's forecast",
-      "url": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883?cmp=rss",
-      "image": "https://i.cbc.ca/ais/738a31b9-a709-40fe-9970-d60ba15b7318,1798052803528/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B",
-      "source": "CBC News",
-      "badge": "CBC",
+      "title": "‘Not in Canada’s interest’: LeBlanc says Ottawa resilient against Trump ‘tactic’",
+      "url": "https://www.cp24.com/news/canada/2027/01/01/not-in-canadas-interest-leblanc-says-ottawa-resilient-against-trump-tactic/",
+      "image": "https://www.cp24.com/resizer/v2/YMPBLBPIPRH6RJCOV5PXZAL43E.jpg?auth=7953fbb0c940b2e756f62ea5f1abff0d2e254813bb132106ab349e8e8e12bfda&smart=true&width=1804&height=1015",
+      "source": "CP24",
+      "badge": "CP24",
       "analysis": false,
-      "sector": "Monetary",
-      "time": "Dec 23",
-      "date": "2026-12-23T14:10:23.000Z",
-      "group": "policy"
+      "sector": "Trade",
+      "time": "Jan 1",
+      "date": "2027-01-01T20:42:39.000Z",
+      "group": "sector"
     }
   ],
   "sources": [
@@ -57,14 +57,14 @@
       "kept": 0
     },
     {
-      "source": "CBC News",
-      "fetched": 40,
-      "kept": 2
-    },
-    {
       "source": "Finance Canada",
       "fetched": 20,
       "kept": 0
+    },
+    {
+      "source": "CBC News",
+      "fetched": 40,
+      "kept": 1
     },
     {
       "source": "CDEV",
@@ -72,9 +72,9 @@
       "kept": 0
     },
     {
-      "source": "CP24",
-      "fetched": 200,
-      "kept": 1
+      "source": "Canada Media Fund",
+      "fetched": 24,
+      "kept": 0
     },
     {
       "source": "ISED",
@@ -82,9 +82,9 @@
       "kept": 0
     },
     {
-      "source": "Canada Media Fund",
-      "fetched": 24,
-      "kept": 0
+      "source": "CP24",
+      "fetched": 200,
+      "kept": 1
     },
     {
       "source": "C.D. Howe Institute",
