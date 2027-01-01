@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 12:47 PM ET",
+  "generated_at": "Jan 1, 2027, 12:49 PM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798825652649,
+  "updated_ts": 1798825768498,
   "articles": [
     {
       "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
@@ -125,6 +125,20 @@
       "ts": 1798801200000
     },
     {
+      "title": "Oil Futures Bounce as Trump Said Mulling New Strikes on Iran",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
+      "snippet": "Oil futures settled sharply higher on reports that President Trump is considering a renewal of strikes against Iran.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 31, 3:58 PM",
+      "coverage": 7,
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "ts": 1798750680000
+    },
+    {
       "title": "Can you open an FHSA if you have owned a home, but not for 6 years?",
       "source": "Financial Post",
       "url": "https://financialpost.com/personal-finance/can-you-open-an-fhsa-if-you-have-owned-a-home-but-not-for-6-years/",
@@ -135,20 +149,6 @@
       "topic": "Taxes & budgets",
       "why": "Tax and benefit changes affect take-home pay and retirement savings.",
       "ts": 1798801200000
-    },
-    {
-      "title": "Oil Futures Bounce as Trump Said Mulling New Strikes on Iran",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
-      "snippet": "Oil futures settled sharply higher on reports that President Trump is considering a renewal of strikes against Iran.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 31, 3:58 PM",
-      "coverage": 6,
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798750680000
     },
     {
       "title": "How the Discovery Channel mega hit \"Dirty Jobs\" launched the careers of two Montrealers",
@@ -566,7 +566,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Dec 31, 3:58 PM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
@@ -1224,6 +1224,17 @@
     }
   ],
   "ticker": [
+    {
+      "time": "11:22 AM",
+      "title": "BBC — Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "ts": 1798820565000,
+      "region": "world",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "snippet": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+    },
     {
       "time": "7:39 AM",
       "title": "Globe and Mail — Kyiv residents pessimistic about 48-hour ceasefire between Russia and Ukraine",
