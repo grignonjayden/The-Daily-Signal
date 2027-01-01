@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 1:30 PM ET",
+  "generated_at": "Jan 1, 2027, 1:32 PM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798828231676,
+  "updated_ts": 1798828346251,
   "articles": [
     {
       "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe",
@@ -941,17 +941,18 @@
       "ts": 1798750380000
     },
     {
-      "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2027/01/01/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/",
-      "snippet": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year holiday, Ukraine’s General Staff said Friday.",
-      "image": "https://www.cp24.com/resizer/v2/CXKOXGA3XNJMHEBQ3AFHQQUENU.jpg?auth=b8e3b1e30b5a7d6556c317843043415ab38bc9c27a035e7912cac2ef4102eebd&smart=true&width=1400&height=933",
-      "time": "Jan 1, 12:02 PM",
+      "title": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-double-kitchen-cabinet-bathroom-vanities-tariffs",
+      "snippet": "Import duties on kitchen cabinets and bathroom vanities were set to double to 50% on Jan. 1, one year after the higher rate was initially scheduled to take effect.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Jan 1, 12:04 AM",
       "coverage": 3,
-      "region": "world",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798822926000
+      "region": "us",
+      "topic": "Trade",
+      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
+      "ts": 1798779882000
     },
     {
       "title": "Facing property damage? What to know about navigating an insurance claim",
@@ -1076,9 +1077,9 @@
       "https://www.theglobeandmail.com/business/article-us-ai-china-chip-export-crackdown-bill/",
       "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/",
       "https://www.cp24.com/news/world/2027/01/01/us-intel-agencies-brief-congress-but-provide-no-evidence-cuba-was-planning-an-imminent-drone-attack/",
+      "https://www.bloomberg.com/news/articles/2027-01-01/trump-double-kitchen-cabinet-bathroom-vanities-tariffs",
       "https://www.cp24.com/news/world/2027/01/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14/",
-      "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
-      "https://www.cp24.com/news/world/2027/01/01/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/"
+      "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1"
     ],
     "banks": [
       "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
@@ -1180,7 +1181,6 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
