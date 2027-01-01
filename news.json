@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 6:05 AM ET",
+  "generated_at": "Jan 1, 2027, 6:07 AM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798801549347,
+  "updated_ts": 1798801664412,
   "articles": [
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -84,6 +84,19 @@
       "topic": "Jobs",
       "why": "Jobs and pay drive spending, loan defaults and the Bank of Canada’s next rate decision.",
       "ts": 1798797600000
+    },
+    {
+      "title": "Rogers Sugar is in a sweet spot despite trade, war and weather disruptions",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-rogers-sugar-ceo-mike-walton-qa-trade-weather/",
+      "snippet": "A Q&A with CEO Mike Walton on how the company prepares for the unexpected",
+      "image": "https://www.theglobeandmail.com/resizer/v2/PUPEJWSMZBAUZEUWK3ZXLS5EIE.JPG?auth=9667894361b4714fedf6d5075ffc55aad25fd11d74b3607bac597dfdb6dd651d&smart=true&width=6048&height=4024",
+      "time": "Jan 1, 6:00 AM",
+      "coverage": 2,
+      "region": "ca",
+      "topic": "Companies",
+      "why": "Company news like this can move the stock and the Canadian funds that hold it.",
+      "ts": 1798801200000
     },
     {
       "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
@@ -175,19 +188,6 @@
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "ts": 1798743444000
-    },
-    {
-      "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
-      "snippet": "<p>The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy</p><p>The coming year will bring steady global growth, disinflation…",
-      "image": "https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=140&quality=85&auto=format&fit=max&s=e761fe937f13686e827a5437b11d5314",
-      "time": "Jan 1, 12:00 AM",
-      "coverage": 2,
-      "region": "us",
-      "topic": "Markets",
-      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798779610000
     }
   ],
   "articles_ca": [
@@ -258,6 +258,19 @@
       "topic": "Jobs",
       "why": "Jobs and pay drive spending, loan defaults and the Bank of Canada’s next rate decision.",
       "ts": 1798797600000
+    },
+    {
+      "title": "Rogers Sugar is in a sweet spot despite trade, war and weather disruptions",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-rogers-sugar-ceo-mike-walton-qa-trade-weather/",
+      "snippet": "A Q&A with CEO Mike Walton on how the company prepares for the unexpected",
+      "image": "https://www.theglobeandmail.com/resizer/v2/PUPEJWSMZBAUZEUWK3ZXLS5EIE.JPG?auth=9667894361b4714fedf6d5075ffc55aad25fd11d74b3607bac597dfdb6dd651d&smart=true&width=6048&height=4024",
+      "time": "Jan 1, 6:00 AM",
+      "coverage": 2,
+      "region": "ca",
+      "topic": "Companies",
+      "why": "Company news like this can move the stock and the Canadian funds that hold it.",
+      "ts": 1798801200000
     },
     {
       "title": "S&P/TSX composite index down 140 points, U.S. markets also down",
@@ -361,18 +374,6 @@
       "region": "ca",
       "topic": "Housing",
       "why": "Housing is most Canadians’ biggest cost and a big part of what our banks earn.",
-      "ts": 1798725600000
-    },
-    {
-      "title": "Twelve charts analyzing Canada’s jobs market in 2027",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-charts-to-watch-2027-jobs-and-growth/",
-      "snippet": "Trends to watch, from the ‘teen-cession’ to labour market tightness",
-      "image": "https://www.theglobeandmail.com/resizer/v2/UNUCKFENERGULJWTOBH5CUN3G4.jpg?auth=9fd83169151178baaba3bca28f214e7f6675f00a5ca35457a3eb5c6b26aa3707&smart=true&width=2635&height=1976",
-      "time": "Dec 31, 9:00 AM",
-      "region": "ca",
-      "topic": "Jobs",
-      "why": "Jobs and pay drive spending, loan defaults and the Bank of Canada’s next rate decision.",
       "ts": 1798725600000
     }
   ],
@@ -1072,6 +1073,7 @@
       "https://www.wsj.com/buyside/personal-finance/banking/best-high-yield-savings-account?mod=rss_worldnews"
     ],
     "companies": [
+      "https://www.theglobeandmail.com/business/article-rogers-sugar-ceo-mike-walton-qa-trade-weather/",
       "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
       "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
       "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
@@ -1200,10 +1202,10 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
     {
