@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 4:10 AM ET",
+  "generated_at": "Jan 1, 2027, 4:12 AM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798794627428,
+  "updated_ts": 1798794741411,
   "articles": [
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -416,19 +416,6 @@
       "ts": 1798779661000
     },
     {
-      "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-      "snippet": "The key benchmark for U.S. loans ended the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108578084-1798535415527-gettyimages-2311013032-AFP_E3J88EQ.jpeg?v=1798535425&w=1920&h=1080",
-      "time": "Dec 31, 4:09 PM",
-      "coverage": 4,
-      "region": "us",
-      "topic": "Markets",
-      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798751398000
-    },
-    {
       "title": "Trump signs bill banning Chinese cars for at least 15 years in win for U.S. automakers",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/",
@@ -466,6 +453,19 @@
       "topic": "Markets",
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "ts": 1798784100000
+    },
+    {
+      "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "snippet": "The key benchmark for U.S. loans ended the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108578084-1798535415527-gettyimages-2311013032-AFP_E3J88EQ.jpeg?v=1798535425&w=1920&h=1080",
+      "time": "Dec 31, 4:09 PM",
+      "coverage": 3,
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798751398000
     },
     {
       "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
@@ -1236,12 +1236,11 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
     {
