@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 3:11 PM ET",
+  "generated_at": "Jan 1, 2027, 3:13 PM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798834300850,
+  "updated_ts": 1798834414607,
   "articles": [
     {
       "title": "Canada will ‘act in good faith despite these tactics on the other side’: LeBlanc on Trump trade war",
@@ -103,7 +103,7 @@
       "snippet": "Oil prices rallied following reports that President Trump is considering new strikes against Iran, adding risk premium to prices that have been declining on expectations of a global oversupply.",
       "image": "https://images.wsj.net/im-22261270",
       "time": "Dec 31, 3:42 PM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
@@ -404,7 +404,7 @@
       "snippet": "Mike Waltz wasn’t U.S. President Donald Trump’s official spokesperson yet, but there he was at the microphone, cameras rolling, fiercely defending the administration.",
       "image": "https://www.cp24.com/resizer/v2/ISOUX4LQUDYQ67EQIMF2QNHODM.jpg?auth=ce2112885e6813d5a970c0ee1b60fb49d1b41a6dc0e1be3e57d7699cfea9d524&smart=true&width=1400&height=933",
       "time": "Jan 1, 2:24 PM",
-      "coverage": 8,
+      "coverage": 9,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -543,7 +543,7 @@
       "snippet": "Oil prices rallied following reports that President Trump is considering new strikes against Iran, adding risk premium to prices that have been declining on expectations of a global oversupply.",
       "image": "https://images.wsj.net/im-22261270",
       "time": "Dec 31, 3:42 PM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
@@ -561,6 +561,19 @@
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "ts": 1798834167000
+    },
+    {
+      "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2027/01/01/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/",
+      "snippet": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year holiday, Ukraine’s General Staff said Friday.",
+      "image": "https://www.cp24.com/resizer/v2/CXKOXGA3XNJMHEBQ3AFHQQUENU.jpg?auth=b8e3b1e30b5a7d6556c317843043415ab38bc9c27a035e7912cac2ef4102eebd&smart=true&width=1400&height=933",
+      "time": "Jan 1, 12:02 PM",
+      "coverage": 5,
+      "region": "world",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798822926000
     },
     {
       "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
@@ -587,19 +600,6 @@
       "topic": "Taxes & budgets",
       "why": "Big spending changes abroad can move bond yields and growth, which reach Canadian funds.",
       "ts": 1798797617000
-    },
-    {
-      "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2027/01/01/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/",
-      "snippet": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year holiday, Ukraine’s General Staff said Friday.",
-      "image": "https://www.cp24.com/resizer/v2/CXKOXGA3XNJMHEBQ3AFHQQUENU.jpg?auth=b8e3b1e30b5a7d6556c317843043415ab38bc9c27a035e7912cac2ef4102eebd&smart=true&width=1400&height=933",
-      "time": "Jan 1, 12:02 PM",
-      "coverage": 3,
-      "region": "world",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798822926000
     },
     {
       "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
@@ -1178,15 +1178,15 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
