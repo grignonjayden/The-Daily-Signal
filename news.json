@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 1:17 PM ET",
+  "generated_at": "Jan 1, 2027, 1:18 PM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798827422273,
+  "updated_ts": 1798827535887,
   "articles": [
     {
       "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe",
@@ -529,19 +529,6 @@
       "ts": 1798784100000
     },
     {
-      "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-      "snippet": "The key benchmark for U.S. loans ended the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108578084-1798535415527-gettyimages-2311013032-AFP_E3J88EQ.jpeg?v=1798535425&w=1920&h=1080",
-      "time": "Dec 31, 4:09 PM",
-      "coverage": 4,
-      "region": "us",
-      "topic": "Markets",
-      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798751398000
-    },
-    {
       "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
@@ -552,6 +539,19 @@
       "topic": "Banks",
       "why": "Trouble or strength at U.S. lenders often carries over to Canadian bank stocks.",
       "ts": 1798799400000
+    },
+    {
+      "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "snippet": "The key benchmark for U.S. loans ended the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108578084-1798535415527-gettyimages-2311013032-AFP_E3J88EQ.jpeg?v=1798535425&w=1920&h=1080",
+      "time": "Dec 31, 4:09 PM",
+      "coverage": 3,
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798751398000
     }
   ],
   "articles_world": [
@@ -813,19 +813,6 @@
       "ts": 1798687848000
     },
     {
-      "title": "U.S. Fed officials lean toward more rate hikes, December meeting minutes show",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/",
-      "snippet": "Central bank unanimously approved quarter-point policy rate increase to 4.00-4.25% range at last session",
-      "image": "https://www.theglobeandmail.com/resizer/v2/Z6B7EHGVHRFF5AQMJROWKOKAJE.JPG?auth=cdf089f9f6f7d607f240eeea3e8ae4c1a5c55e4493f86c1e1b665c357434244b&smart=true&width=2516&height=1677",
-      "time": "Dec 30, 6:49 AM",
-      "coverage": 2,
-      "region": "us",
-      "topic": "Interest rates",
-      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
-      "ts": 1798631381000
-    },
-    {
       "title": "The Fed, A.I. and Other Big Questions for 2027",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
@@ -836,6 +823,18 @@
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
       "ts": 1798633006000
+    },
+    {
+      "title": "U.S. Fed officials lean toward more rate hikes, December meeting minutes show",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/",
+      "snippet": "Central bank unanimously approved quarter-point policy rate increase to 4.00-4.25% range at last session",
+      "image": "https://www.theglobeandmail.com/resizer/v2/Z6B7EHGVHRFF5AQMJROWKOKAJE.JPG?auth=cdf089f9f6f7d607f240eeea3e8ae4c1a5c55e4493f86c1e1b665c357434244b&smart=true&width=2516&height=1677",
+      "time": "Dec 30, 6:49 AM",
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "ts": 1798631381000
     },
     {
       "title": "U.S. 10-Year Treasury Yield Ends Year Above 5%",
@@ -1041,8 +1040,8 @@
     ],
     "rates": [
       "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
-      "https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/",
-      "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html"
+      "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+      "https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/"
     ],
     "bonds": [
       "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
