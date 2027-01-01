@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 1:09 PM ET",
+  "generated_at": "Jan 1, 2027, 1:11 PM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798826964286,
+  "updated_ts": 1798827078197,
   "articles": [
     {
       "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
@@ -1183,7 +1183,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc"
   ],
   "official": [
     {
@@ -1198,6 +1199,17 @@
     }
   ],
   "ticker": [
+    {
+      "time": "11:22 AM",
+      "title": "BBC — Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "ts": 1798820565000,
+      "region": "world",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "snippet": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+    },
     {
       "time": "7:39 AM",
       "title": "Globe and Mail — Kyiv residents pessimistic about 48-hour ceasefire between Russia and Ukraine",
