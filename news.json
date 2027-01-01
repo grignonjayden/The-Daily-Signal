@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 5:59 AM ET",
+  "generated_at": "Jan 1, 2027, 6:01 AM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798801187217,
+  "updated_ts": 1798801316728,
   "articles": [
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -467,19 +467,6 @@
       "ts": 1798779610000
     },
     {
-      "title": "Trump signs bill banning Chinese cars for at least 15 years in win for U.S. automakers",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/",
-      "snippet": "Law passed with bipartisan support in December expands on a Biden-era rule and also applies to vehicles linked to Russia, Iran and North Korea",
-      "image": "https://www.theglobeandmail.com/resizer/v2/KMW4QEEXOZBLRK6KISLBRGLEMY.jpg?auth=9e11de3accca6b61fcad0894f00aa52afaa01c211b4dfbb109cd3e67a1be382d&smart=true&width=4000&height=2607",
-      "time": "Dec 31, 12:01 AM",
-      "coverage": 7,
-      "region": "us",
-      "topic": "Autos",
-      "why": "Canadian auto plants and parts makers are built into U.S. supply chains.",
-      "ts": 1798693288000
-    },
-    {
       "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
@@ -556,6 +543,19 @@
       "topic": "Economy",
       "why": "When the U.S. economy shifts, Canadian exports and stocks usually feel it.",
       "ts": 1798750500000
+    },
+    {
+      "title": "U.S. Natural Gas Ends Year Lower as Mild Winter Crimps Demand",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main",
+      "snippet": "U.S. natural-gas futures settled lower to close out the year with a 27% loss as a mild start to the winter has kept a lid on heating demand, limiting typical seasonal withdrawals from storage.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 31, 3:53 PM",
+      "region": "us",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "ts": 1798750380000
     }
   ],
   "articles_world": [
@@ -912,19 +912,6 @@
       "ts": 1798751170000
     },
     {
-      "title": "U.S. Natural Gas Ends Year Lower as Mild Winter Crimps Demand",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main",
-      "snippet": "U.S. natural-gas futures settled lower to close out the year with a 27% loss as a mild start to the winter has kept a lid on heating demand, limiting typical seasonal withdrawals from storage.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 31, 3:53 PM",
-      "region": "us",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798750380000
-    },
-    {
       "title": "U.S. hits refined copper imports with 15% tariff starting Jan. 1",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/international-business/us-business/article-trump-hits-refined-copper-imports-with-15-tariff-starting-jan-1/",
@@ -1085,7 +1072,6 @@
       "https://www.wsj.com/buyside/personal-finance/banking/best-high-yield-savings-account?mod=rss_worldnews"
     ],
     "companies": [
-      "https://www.theglobeandmail.com/business/article-trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/",
       "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
       "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
       "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
@@ -1215,9 +1201,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en"
   ],
   "official": [
     {
@@ -1353,18 +1338,6 @@
       "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
       "snippet": "The move, while a step back from earlier threats, nevertheless risks major disruption for the sector and price increases for consumers.",
       "image": "https://images.wsj.net/im-27823021"
-    },
-    {
-      "time": "Dec 31",
-      "title": "Bloomberg — How the Stock Market Crash in ’87 Led to a Marriage Proposal",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
-      "ts": 1798758005000,
-      "region": "us",
-      "topic": "Markets",
-      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "snippet": "Chief economist Lou Crandall recalls the day he saw the stock market crash in 1987 and how that led him to propose to his wife. Listen to his full conversation on this episode of Odd Lots with Tracy Alloway and Joe…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
