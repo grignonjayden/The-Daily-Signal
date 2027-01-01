@@ -1,7 +1,7 @@
 {
-  "generated_at": "Dec 31, 2026, 11:23 PM ET",
+  "generated_at": "Dec 31, 2026, 11:25 PM ET",
   "date_key": "2026-12-31",
-  "updated_ts": 1798777392233,
+  "updated_ts": 1798777529204,
   "articles": [
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -689,19 +689,6 @@
       "ts": 1798707646000
     },
     {
-      "title": "India’s Central Bank Flags Concerns Over Rising Household Debt",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/india-s-central-bank-flags-concerns-over-rising-household-debt",
-      "snippet": "Indians are increasingly borrowing to meet consumption, raising concerns about their ability to repay loans, the country’s central bank said.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 11:22 PM",
-      "region": "world",
-      "topic": "Interest rates",
-      "why": "Rate moves abroad can shift bond yields, which feed into Canadian mortgage rates.",
-      "ts": 1798690951000
-    },
-    {
       "title": "China's factory activity contracts for a third straight month",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
@@ -712,6 +699,19 @@
       "topic": "Economy",
       "why": "Growth in big economies drives demand for Canadian oil, metals and grain.",
       "ts": 1798684973000
+    },
+    {
+      "title": "China Factory Activity Ends 2026 in Contraction as AI Boom Cools",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline",
+      "snippet": "A slowdown in China’s high-tech manufacturing weighed on factory activity in December, dimming the outlook for an economy increasingly reliant on the global artificial intelligence trade.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 30, 8:35 PM",
+      "region": "world",
+      "topic": "AI & chips",
+      "why": "Asian chipmakers supply the AI boom, so this can move tech stocks in global funds.",
+      "ts": 1798680950000
     },
     {
       "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
@@ -948,19 +948,6 @@
       "ts": 1798684983000
     },
     {
-      "title": "China Factory Activity Ends 2026 in Contraction as AI Boom Cools",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline",
-      "snippet": "A slowdown in China’s high-tech manufacturing weighed on factory activity in December, dimming the outlook for an economy increasingly reliant on the global artificial intelligence trade.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Dec 30, 8:35 PM",
-      "region": "world",
-      "topic": "AI & chips",
-      "why": "Asian chipmakers supply the AI boom, so this can move tech stocks in global funds.",
-      "ts": 1798680950000
-    },
-    {
       "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
@@ -1161,7 +1148,6 @@
     ],
     "rates": [
       "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-      "https://www.bloomberg.com/news/articles/2026-12-31/india-s-central-bank-flags-concerns-over-rising-household-debt",
       "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html"
     ],
     "bonds": [
@@ -1300,14 +1286,14 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
