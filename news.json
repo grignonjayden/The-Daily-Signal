@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 6:24 PM ET",
+  "generated_at": "Jan 1, 2027, 6:26 PM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798845858963,
+  "updated_ts": 1798845974915,
   "articles": [
     {
       "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe",
@@ -98,26 +98,13 @@
       "ts": 1798764349000
     },
     {
-      "title": "U.S. and Israel Launch Airstrikes Against Iran",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
-      "snippet": "Iranian state media reported explosions in Tehran, the holy city of Mashdad and Isfahan province, home to the Natanz nuclear site.",
-      "image": "https://images.wsj.net/im-93914533",
-      "time": "Jan 1, 6:17 PM",
-      "coverage": 6,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798845420000
-    },
-    {
       "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
       "snippet": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
       "image": "https://image.cnbcfm.com/api/v1/image/108371248-17908780972026-07-14t014008z_1532514817_rc2adma8mkdn_rtrmadp_0_usa-rimpac.jpeg?v=1790878118&w=1920&h=1080",
       "time": "Jan 1, 4:01 PM",
-      "coverage": 9,
+      "coverage": 10,
       "region": "world",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -134,6 +121,19 @@
       "topic": "AI & chips",
       "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
       "ts": 1798824130000
+    },
+    {
+      "title": "U.S. and Israel Launch Airstrikes Against Iran",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
+      "snippet": "Iranian state media reported explosions in Tehran, the holy city of Mashdad and Isfahan province, home to the Natanz nuclear site.",
+      "image": "https://images.wsj.net/im-93914533",
+      "time": "Jan 1, 6:17 PM",
+      "coverage": 5,
+      "region": "us",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798845420000
     },
     {
       "title": "Homebuilder sentiment about the housing market has reached a 15-year low",
@@ -374,19 +374,6 @@
       "ts": 1798744631000
     },
     {
-      "title": "U.S. and Israel Launch Airstrikes Against Iran",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
-      "snippet": "Iranian state media reported explosions in Tehran, the holy city of Mashdad and Isfahan province, home to the Natanz nuclear site.",
-      "image": "https://images.wsj.net/im-93914533",
-      "time": "Jan 1, 6:17 PM",
-      "coverage": 6,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798845420000
-    },
-    {
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
@@ -397,6 +384,19 @@
       "topic": "AI & chips",
       "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
       "ts": 1798824130000
+    },
+    {
+      "title": "U.S. and Israel Launch Airstrikes Against Iran",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
+      "snippet": "Iranian state media reported explosions in Tehran, the holy city of Mashdad and Isfahan province, home to the Natanz nuclear site.",
+      "image": "https://images.wsj.net/im-93914533",
+      "time": "Jan 1, 6:17 PM",
+      "coverage": 5,
+      "region": "us",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798845420000
     },
     {
       "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
@@ -544,7 +544,7 @@
       "snippet": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
       "image": "https://image.cnbcfm.com/api/v1/image/108371248-17908780972026-07-14t014008z_1532514817_rc2adma8mkdn_rtrmadp_0_usa-rimpac.jpeg?v=1790878118&w=1920&h=1080",
       "time": "Jan 1, 4:01 PM",
-      "coverage": 9,
+      "coverage": 10,
       "region": "world",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -832,17 +832,18 @@
       "ts": 1798751893000
     },
     {
-      "title": "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes",
+      "title": "Oil Futures Bounce as Trump Said Mulling New Strikes on Iran",
       "source": "WSJ Markets",
-      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f",
-      "snippet": "Oil prices rallied following reports that President Trump is considering new strikes against Iran, adding risk premium to prices that have been declining on expectations of a global oversupply.",
-      "image": "https://images.wsj.net/im-22261270",
-      "time": "Dec 31, 3:42 PM",
-      "coverage": 8,
+      "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
+      "snippet": "Oil futures settled sharply higher on reports that President Trump is considering a renewal of strikes against Iran.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/330px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Dec 31, 3:58 PM",
+      "coverage": 7,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798749720000
+      "ts": 1798750680000
     },
     {
       "title": "How the Global Economy Powered Right Through a Historic Oil Shock",
@@ -896,17 +897,17 @@
       "ts": 1798838913000
     },
     {
-      "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2027/01/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14/",
-      "snippet": "Israeli strikes killed more than a dozen people across Gaza on Friday, including seven members of the same family, health officials said.",
-      "image": "https://www.cp24.com/resizer/v2/SHFRWNJK7JFG3L3FWOMTV4MQNU.jpg?auth=95e506717bef7844867a4e974a579baa74a14ced2c5678fb8cf9a61636a9cfc6&smart=true&width=1400&height=933",
-      "time": "Jan 1, 5:12 PM",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "snippet": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+      "time": "Jan 1, 5:20 PM",
       "coverage": 3,
       "region": "world",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798841562000
+      "ts": 1798842053000
     },
     {
       "title": "Facing property damage? What to know about navigating an insurance claim",
@@ -998,7 +999,7 @@
     ],
     "commodities": [
       "https://financialpost.com/energy/oil-gas/executives-bet-own-money-on-oilpatch-spinoff/",
-      "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f",
+      "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
       "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
       "https://financialpost.com/economy/the-canadian-dollar-terrible-year-2027-rebound/",
       "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=rss_markets_main",
@@ -1011,11 +1012,11 @@
       "https://www.thestar.com/business/canada-braces-for-a-new-year-s-wave-of-trump-tariffs-on-copper-and-wood-product-exports/article_10c45ff6-a358-426d-ac22-6cb83d08664b.html",
       "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=pls_whats_news_us_business_f",
       "https://www.ctvnews.ca/toronto/politics/queens-park/article/canada-needs-to-fight-back-doug-ford-responds-to-us-raising-tariff-on-canadian-passenger-vehicles/",
-      "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
       "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
       "https://www.cp24.com/news/world/2027/01/01/us-intel-agencies-brief-congress-but-provide-no-evidence-cuba-was-planning-an-imminent-drone-attack/",
       "https://www.theglobeandmail.com/business/article-us-ai-china-chip-export-crackdown-bill/",
-      "https://www.cp24.com/news/world/2027/01/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14/",
+      "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
       "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/"
     ],
     "banks": [
@@ -1143,6 +1144,17 @@
       "snippet": "The US and Israel launched strikes against multiple targets in Iran, Axios reported Friday, plunging the US back into a conflict that has failed to force the government in Tehran to capitulate after nearly a year and…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
+    },
+    {
+      "time": "5:20 PM",
+      "title": "BBC — Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "ts": 1798842053000,
+      "region": "world",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "snippet": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
     },
     {
       "time": "5:12 PM",
