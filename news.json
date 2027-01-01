@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 6:02 PM ET",
+  "generated_at": "Jan 1, 2027, 6:04 PM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798844551372,
+  "updated_ts": 1798844668411,
   "articles": [
     {
       "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe",
@@ -897,6 +897,20 @@
       "ts": 1798838913000
     },
     {
+      "title": "US, Israel Launch Fresh Air Strikes in Iran, Axios Reports",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+      "snippet": "The US and Israel launched strikes against multiple targets in Iran, Axios reported Friday, plunging the US back into a conflict that has failed to force the government in Tehran to capitulate after nearly a year and…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Jan 1, 5:49 PM",
+      "coverage": 3,
+      "region": "us",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798843776000
+    },
+    {
       "title": "Facing property damage? What to know about navigating an insurance claim",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/business/article/facing-property-damage-what-to-know-about-navigating-an-insurance-claim/",
@@ -1004,7 +1018,7 @@
       "https://www.cp24.com/news/world/2027/01/01/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news/",
       "https://www.theglobeandmail.com/business/article-us-ai-china-chip-export-crackdown-bill/",
       "https://www.cp24.com/news/world/2027/01/01/us-intel-agencies-brief-congress-but-provide-no-evidence-cuba-was-planning-an-imminent-drone-attack/",
-      "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/"
+      "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios"
     ],
     "banks": [
       "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
@@ -1119,6 +1133,18 @@
     }
   ],
   "ticker": [
+    {
+      "time": "5:49 PM",
+      "title": "Bloomberg — US, Israel Launch Fresh Air Strikes in Iran, Axios Reports",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+      "ts": 1798843776000,
+      "region": "us",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "snippet": "The US and Israel launched strikes against multiple targets in Iran, Axios reported Friday, plunging the US back into a conflict that has failed to force the government in Tehran to capitulate after nearly a year and…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
     {
       "time": "5:12 PM",
       "title": "CP24 — A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
