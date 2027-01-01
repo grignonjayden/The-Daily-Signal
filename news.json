@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 3:56 PM ET",
+  "generated_at": "Jan 1, 2027, 3:59 PM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798837006795,
+  "updated_ts": 1798837144594,
   "articles": [
     {
       "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe",
@@ -160,19 +160,6 @@
       "ts": 1798797600000
     },
     {
-      "title": "U.S. intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2027/01/01/us-intel-agencies-brief-congress-but-provide-no-evidence-cuba-was-planning-an-imminent-drone-attack/",
-      "snippet": "United States intelligence agencies on Friday told Congress that Cuba has been developing drones since at least 2023 and with more urgency over the past year to protect against potential U.S. military action.",
-      "image": "https://www.cp24.com/resizer/v2/PU4DTONSJBCBVG36QGPOZIU5MA.jpg?auth=d50f1785af8eaac7d5841ef831c240235771a80bffa4600ae01701f88d62460d&smart=true&width=1400&height=933",
-      "time": "Jan 1, 1:36 PM",
-      "coverage": 5,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798828605000
-    },
-    {
       "title": "Rogers Sugar is in a sweet spot despite trade, war and weather disruptions",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-rogers-sugar-ceo-mike-walton-qa-trade-weather/",
@@ -184,6 +171,19 @@
       "topic": "Companies",
       "why": "Company news like this can move the stock and the Canadian funds that hold it.",
       "ts": 1798801200000
+    },
+    {
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "snippet": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+      "time": "Jan 1, 3:09 PM",
+      "coverage": 3,
+      "region": "world",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798834167000
     }
   ],
   "articles_ca": [
@@ -431,7 +431,7 @@
       "snippet": "Mike Waltz wasn’t U.S. President Donald Trump’s official spokesperson yet, but there he was at the microphone, cameras rolling, fiercely defending the administration.",
       "image": "https://www.cp24.com/resizer/v2/ISOUX4LQUDYQ67EQIMF2QNHODM.jpg?auth=ce2112885e6813d5a970c0ee1b60fb49d1b41a6dc0e1be3e57d7699cfea9d524&smart=true&width=1400&height=933",
       "time": "Jan 1, 2:24 PM",
-      "coverage": 9,
+      "coverage": 8,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -456,7 +456,7 @@
       "snippet": "United States intelligence agencies on Friday told Congress that Cuba has been developing drones since at least 2023 and with more urgency over the past year to protect against potential U.S. military action.",
       "image": "https://www.cp24.com/resizer/v2/PU4DTONSJBCBVG36QGPOZIU5MA.jpg?auth=d50f1785af8eaac7d5841ef831c240235771a80bffa4600ae01701f88d62460d&smart=true&width=1400&height=933",
       "time": "Jan 1, 1:36 PM",
-      "coverage": 5,
+      "coverage": 4,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -1057,8 +1057,8 @@
       "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/",
       "https://www.cp24.com/news/world/2027/01/01/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran/",
       "https://www.theglobeandmail.com/business/article-us-ai-china-chip-export-crackdown-bill/",
-      "https://www.cp24.com/news/world/2027/01/01/us-intel-agencies-brief-congress-but-provide-no-evidence-cuba-was-planning-an-imminent-drone-attack/",
       "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "https://www.cp24.com/news/world/2027/01/01/us-intel-agencies-brief-congress-but-provide-no-evidence-cuba-was-planning-an-imminent-drone-attack/",
       "https://www.bloomberg.com/news/articles/2027-01-01/trump-double-kitchen-cabinet-bathroom-vanities-tariffs"
     ],
     "banks": [
@@ -1154,13 +1154,13 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
