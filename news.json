@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 10:51 AM ET",
+  "generated_at": "Jan 1, 2027, 10:53 AM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798818668057,
+  "updated_ts": 1798818783158,
   "articles": [
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -822,17 +822,29 @@
       "ts": 1798716120000
     },
     {
-      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-      "snippet": "<p>‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises</p><p>Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the…",
-      "image": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=140&quality=85&auto=format&fit=max&s=30ff10adf49a21c8831703fb778c637c",
-      "time": "Dec 30, 4:20 PM",
-      "coverage": 4,
+      "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+      "snippet": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-fed-minutes-gljm/30dc-fed-minutes-gljm-mediumSquareAt3X.jpg",
+      "time": "Dec 30, 10:30 PM",
       "region": "us",
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
-      "ts": 1798665602000
+      "ts": 1798687848000
+    },
+    {
+      "title": "U.S. Fed officials lean toward more rate hikes, December meeting minutes show",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/",
+      "snippet": "Central bank unanimously approved quarter-point policy rate increase to 4.00-4.25% range at last session",
+      "image": "https://www.theglobeandmail.com/resizer/v2/Z6B7EHGVHRFF5AQMJROWKOKAJE.JPG?auth=cdf089f9f6f7d607f240eeea3e8ae4c1a5c55e4493f86c1e1b665c357434244b&smart=true&width=2516&height=1677",
+      "time": "Dec 30, 6:49 AM",
+      "coverage": 3,
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "ts": 1798631381000
     },
     {
       "title": "The Fed, A.I. and Other Big Questions for 2027",
@@ -1109,7 +1121,8 @@
       "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway"
     ],
     "rates": [
-      "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+      "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+      "https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/",
       "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html"
     ],
     "bonds": [
@@ -1252,12 +1265,11 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc"
   ],
   "official": [
     {
