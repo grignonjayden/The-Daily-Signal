@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 10:59 AM ET",
+  "generated_at": "Jan 1, 2027, 11:01 AM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798819151158,
+  "updated_ts": 1798819265317,
   "articles": [
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -429,7 +429,7 @@
       "source": "New York Times",
       "url": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
       "snippet": "The groups are to distribute money to families to help pay for expenses like tuition and tutoring. But a lawsuit claims that private schools will benefit at the expense of public schools.",
-      "image": "https://static01.nyt.com/images/2027/01/01/business/01biz-adviser/01biz-adviser-mediumSquareAt3X.jpg",
+      "image": "https://static01.nyt.com/images/2027/01/02/business/01biz-adviser/01biz-adviser-mediumSquareAt3X.jpg",
       "time": "Jan 1, 9:00 AM",
       "region": "us",
       "topic": "Taxes & budgets",
@@ -935,18 +935,6 @@
       "ts": 1798749300000
     },
     {
-      "title": "This Montreal company is bringing AI-powered robots to the factory floor",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/technology/article-montreal-company-vention-ai-powered-robots-manufacturing/",
-      "snippet": "Manufacturers can use Vention’s platform to create and design equipment, including honing AI models for specific jobs",
-      "image": "https://www.theglobeandmail.com/resizer/v2/PPORZCLZEFAALBJAESURLMN3XY.JPG?auth=3a5fa410ccb35fe55dfff8566a963daa0e5d26313b05cf14cfddf6ab3b6a5ef7&smart=true&width=5739&height=4099",
-      "time": "Dec 31, 5:00 AM",
-      "region": "ca",
-      "topic": "AI & chips",
-      "why": "AI spending is reshaping Canadian tech, power demand and big pension fund investments.",
-      "ts": 1798711200000
-    },
-    {
       "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
@@ -1140,7 +1128,6 @@
       "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
       "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
       "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-      "https://www.theglobeandmail.com/business/technology/article-montreal-company-vention-ai-powered-robots-manufacturing/",
       "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
     ],
     "commodities": [
@@ -1231,15 +1218,15 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
