@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 6:40 AM ET",
+  "generated_at": "Jan 1, 2027, 6:42 AM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798803609864,
+  "updated_ts": 1798803728482,
   "articles": [
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -377,6 +377,19 @@
   ],
   "articles_us": [
     {
+      "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+      "snippet": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbc398c8a-0c0e-4bf5-b2f4-45757de9dae1.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "time": "Jan 1, 6:00 AM",
+      "coverage": 8,
+      "region": "us",
+      "topic": "Trade",
+      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
+      "ts": 1798801209000
+    },
+    {
       "title": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan. 1",
       "source": "CTV News",
       "url": "https://www.ctvnews.ca/business/article/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
@@ -388,19 +401,6 @@
       "topic": "Trade",
       "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
       "ts": 1798744631000
-    },
-    {
-      "title": "Trump increases tariffs on cars, auto parts to 35%, omits steel, trucks",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12210975/us-tariffs-canada-jan-1/",
-      "snippet": "Trump is increasing tariffs on passenger vehicles from 25 per cent to 35 per cent, according to value, with auto parts also sitting at 35 per cent.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Auto-tariffs.jpg?quality=65&#038;strip=all",
-      "time": "Dec 31, 11:41 AM",
-      "coverage": 11,
-      "region": "us",
-      "topic": "Trade",
-      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
-      "ts": 1798735318000
     },
     {
       "title": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%",
@@ -1136,7 +1136,7 @@
       "snippet": "There is cautious optimism that Canada will avoid Donald Trump’s threatened tariff increase on Canadian vehicles and auto parts on Jan. 1, but the automotive industry is still bracing for what would amount to a…",
       "image": "https://www.ctvnews.ca/resizer/v2/J65DDOTVUFDRBND25CUJ2FWRDY.jpg?auth=1c1f8b80a9d9987f6a5017f33159278117e0f0a69ad3917ed3046bda0c883cfa&smart=true&width=1920&height=1080",
       "time": "Dec 31, 5:00 AM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "ca",
       "canus": true,
       "topic": "Trade with the U.S.",
@@ -1191,7 +1191,8 @@
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en"
   ],
   "official": [
     {
