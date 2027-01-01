@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 7:55 AM ET",
+  "generated_at": "Jan 1, 2027, 7:58 AM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798808151474,
+  "updated_ts": 1798808289262,
   "articles": [
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -323,20 +323,6 @@
       "ts": 1798739965000
     },
     {
-      "title": "The Canadian dollar had a terrible year. Here’s what needs to go right for a 2027 rebound",
-      "source": "Financial Post",
-      "url": "https://financialpost.com/economy/the-canadian-dollar-terrible-year-2027-rebound/",
-      "snippet": "Resolution to the trade war and less hawkish U.S. Federal Reserve could give loonie some breathing room, analysts say",
-      "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/0101-mg-loonie.jpg",
-      "time": "Dec 31, 12:26 PM",
-      "coverage": 3,
-      "region": "ca",
-      "canus": true,
-      "topic": "Currencies",
-      "why": "The loonie affects import and travel costs, and what your U.S. investments are worth.",
-      "ts": 1798738012000
-    },
-    {
       "title": "Ottawa not offering flights for Canadians in Cuba after U.S. strikes",
       "source": "Global News",
       "url": "https://globalnews.ca/news/12211243/us-strikes-cuba-canada-flights/",
@@ -360,6 +346,20 @@
       "topic": "Banks",
       "why": "Banks are the largest group on the TSX, and this can touch accounts and borrowing.",
       "ts": 1798755240000
+    },
+    {
+      "title": "The Canadian dollar had a terrible year. Here’s what needs to go right for a 2027 rebound",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/economy/the-canadian-dollar-terrible-year-2027-rebound/",
+      "snippet": "Resolution to the trade war and less hawkish U.S. Federal Reserve could give loonie some breathing room, analysts say",
+      "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/0101-mg-loonie.jpg",
+      "time": "Dec 31, 12:26 PM",
+      "coverage": 2,
+      "region": "ca",
+      "canus": true,
+      "topic": "Currencies",
+      "why": "The loonie affects import and travel costs, and what your U.S. investments are worth.",
+      "ts": 1798738012000
     },
     {
       "title": "Key tax changes Canadians can expect in 2027",
@@ -1182,14 +1182,14 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
