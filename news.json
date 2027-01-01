@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 3:43 AM ET",
+  "generated_at": "Jan 1, 2027, 3:44 AM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798792982811,
+  "updated_ts": 1798793096563,
   "articles": [
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -897,18 +897,6 @@
       "ts": 1798718449000
     },
     {
-      "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-      "snippet": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
-      "image": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-mediumSquareAt3X.jpg",
-      "time": "Dec 30, 9:43 PM",
-      "region": "us",
-      "topic": "AI & chips",
-      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
-      "ts": 1798684983000
-    },
-    {
       "title": "How the Global Economy Powered Right Through a Historic Oil Shock",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=rss_markets_main",
@@ -945,6 +933,19 @@
       "topic": "Trade",
       "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
       "ts": 1798713333000
+    },
+    {
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "snippet": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+      "time": "Jan 1, 1:13 AM",
+      "coverage": 10,
+      "region": "world",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798784023000
     },
     {
       "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
@@ -1110,8 +1111,7 @@
       "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
       "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
       "https://www.theglobeandmail.com/business/technology/article-montreal-company-vention-ai-powered-robots-manufacturing/",
-      "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html"
+      "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
     ],
     "commodities": [
       "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
@@ -1129,8 +1129,8 @@
       "https://www.ctvnews.ca/toronto/politics/queens-park/article/canada-needs-to-fight-back-doug-ford-responds-to-us-raising-tariff-on-canadian-passenger-vehicles/",
       "https://www.theglobeandmail.com/business/international-business/us-business/article-trump-hits-refined-copper-imports-with-15-tariff-starting-jan-1/",
       "https://www.wsj.com/economy/trade/south-koreas-exports-hit-record-in-2026-on-chip-boom-30e92ca0?mod=rss_worldnews",
+      "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
       "https://globalnews.ca/news/12211243/us-strikes-cuba-canada-flights/",
-      "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
       "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "https://www.cp24.com/news/world/2026/12/31/cuba-vows-it-will-never-kneel-to-us-after-airstrike/",
       "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html"
@@ -1255,6 +1255,17 @@
   ],
   "ticker": [
     {
+      "time": "1:13 AM",
+      "title": "BBC — 'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "ts": 1798784023000,
+      "region": "world",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "snippet": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg"
+    },
+    {
       "time": "Dec 31",
       "title": "Financial Times — Trump to hit Canadian cars with 35% tariff in escalation of trade war",
       "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
@@ -1376,17 +1387,6 @@
       "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
       "snippet": "What the latest tariffs on Canadian imports will mean for the American car industry.",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg"
-    },
-    {
-      "time": "Dec 31",
-      "title": "Toronto Star — Trump to increase tariff on Canadian autos to 35 per cent, backs down from 50 per cent hike",
-      "url": "https://www.thestar.com/business/trump-to-increase-tariff-on-canadian-autos-to-35-per-cent-backs-down-from-50-per-cent-hike/article_88bba2d1-11a4-458d-b38a-27312999f581.html",
-      "ts": 1798756500000,
-      "region": "ca",
-      "topic": "Trade",
-      "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
-      "snippet": "U.S. President Donald Trump signed an executive order Thursday hiking tariffs from 25 per cent to 35 per cent on Canadian passenger vehicles and core auto parts.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/c2/bc278b25-b8af-5a73-9597-2c77327e3acf/6b36cd926cae4.image.jpg?resize=300%2C200"
     }
   ]
 }
