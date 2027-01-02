@@ -1,14 +1,14 @@
 {
-  "generated_at": "Jan 2, 2027, 8:12 AM ET",
+  "generated_at": "Jan 2, 2027, 8:14 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798895527321,
+  "updated_ts": 1798895642304,
   "articles": [
     {
       "title": "LeBlanc says Canada won’t accept bad trade deal despite new U.S. tariff threat",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/canada/2027/01/02/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat/",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat/",
       "snippet": "Dominic LeBlanc, the Minister responsible for Canada-U.S. trade, says the latest tariff threat from Washington will not pressure his government into signing a trade deal that is detrimental to the country.",
-      "image": "https://www.cp24.com/resizer/v2/YMPBLBPIPRH6RJCOV5PXZAL43E.jpg?auth=7953fbb0c940b2e756f62ea5f1abff0d2e254813bb132106ab349e8e8e12bfda&smart=true&width=1804&height=1015",
+      "image": "https://www.ctvnews.ca/resizer/v2/YMPBLBPIPRH6RJCOV5PXZAL43E.jpg?auth=7953fbb0c940b2e756f62ea5f1abff0d2e254813bb132106ab349e8e8e12bfda&smart=true&width=1804&height=1015",
       "time": "Jan 2, 8:05 AM",
       "coverage": 5,
       "region": "ca",
@@ -46,6 +46,19 @@
       "ts": 1798821007000
     },
     {
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "snippet": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+      "image": "https://images.mktw.net/im-46905603",
+      "time": "Jan 1, 9:26 PM",
+      "coverage": 12,
+      "region": "world",
+      "topic": "Crypto",
+      "why": "This matters if you hold coins, crypto ETFs or crypto-linked stocks.",
+      "ts": 1798856760000
+    },
+    {
       "title": "Canadian miners brace for rising costs at home and abroad this year",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-canadian-miners-inflation-rising-labour-fuel-prices/",
@@ -71,19 +84,6 @@
       "topic": "Trade",
       "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
       "ts": 1798851246000
-    },
-    {
-      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-      "snippet": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
-      "image": "https://images.mktw.net/im-46905603",
-      "time": "Jan 1, 9:26 PM",
-      "coverage": 12,
-      "region": "world",
-      "topic": "Crypto",
-      "why": "This matters if you hold coins, crypto ETFs or crypto-linked stocks.",
-      "ts": 1798856760000
     },
     {
       "title": "Canada's housing market slump leaves buyers, sellers ‘frozen'",
@@ -190,10 +190,10 @@
   "articles_ca": [
     {
       "title": "LeBlanc says Canada won’t accept bad trade deal despite new U.S. tariff threat",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/canada/2027/01/02/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat/",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat/",
       "snippet": "Dominic LeBlanc, the Minister responsible for Canada-U.S. trade, says the latest tariff threat from Washington will not pressure his government into signing a trade deal that is detrimental to the country.",
-      "image": "https://www.cp24.com/resizer/v2/YMPBLBPIPRH6RJCOV5PXZAL43E.jpg?auth=7953fbb0c940b2e756f62ea5f1abff0d2e254813bb132106ab349e8e8e12bfda&smart=true&width=1804&height=1015",
+      "image": "https://www.ctvnews.ca/resizer/v2/YMPBLBPIPRH6RJCOV5PXZAL43E.jpg?auth=7953fbb0c940b2e756f62ea5f1abff0d2e254813bb132106ab349e8e8e12bfda&smart=true&width=1804&height=1015",
       "time": "Jan 2, 8:05 AM",
       "coverage": 5,
       "region": "ca",
@@ -1024,8 +1024,8 @@
     ],
     "commodities": [
       "https://www.theglobeandmail.com/business/article-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/",
-      "https://www.theglobeandmail.com/business/article-canadian-miners-inflation-rising-labour-fuel-prices/",
       "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "https://www.theglobeandmail.com/business/article-canadian-miners-inflation-rising-labour-fuel-prices/",
       "https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html",
       "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
       "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks",
@@ -1033,7 +1033,7 @@
       "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html"
     ],
     "world": [
-      "https://www.cp24.com/news/canada/2027/01/02/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat/",
+      "https://www.ctvnews.ca/world/trumps-tariffs/article/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat/",
       "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
       "https://www.theglobeandmail.com/business/article-tariffs-auto-industry-furniture-makers-reaction/",
       "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
@@ -1154,11 +1154,11 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en"
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
     {
