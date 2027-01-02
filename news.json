@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 2, 2027, 11:37 AM ET",
+  "generated_at": "Jan 2, 2027, 11:38 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798907820475,
+  "updated_ts": 1798907936476,
   "articles": [
     {
       "title": "Oil Prices Expected to Jump When Trading Resumes After Latest Iran Strikes",
@@ -416,6 +416,18 @@
       "ts": 1798891249000
     },
     {
+      "title": "Tesla Sales Rise as E.V.s Gain Popularity Outside the U.S.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2027/01/02/business/tesla-sales-elon-musk.html",
+      "snippet": "Higher fuel prices have led to increased sales of electric vehicles in Europe and many other regions, offsetting weak sales in the United States.",
+      "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02biz-tesla-sales-2-klfq/02biz-tesla-sales-2-klfq-mediumSquareAt3X.jpg",
+      "time": "Jan 2, 11:34 AM",
+      "region": "us",
+      "topic": "Companies",
+      "why": "This company is widely held, so news here can move U.S. index funds many Canadians own.",
+      "ts": 1798907673000
+    },
+    {
       "title": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
@@ -652,6 +664,7 @@
       "snippet": "<p>The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy</p><p>The coming year will bring steady global growth, disinflation…",
       "image": "https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=140&quality=85&auto=format&fit=max&s=e761fe937f13686e827a5437b11d5314",
       "time": "Jan 1, 12:00 AM",
+      "coverage": 2,
       "region": "us",
       "topic": "Markets",
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
@@ -879,6 +892,7 @@
     ],
     "companies": [
       "https://www.ft.com/content/1aff7b05-fdfb-4e57-bd17-b3e7ee918444?syn-25a6b1a6=1",
+      "https://www.nytimes.com/2027/01/02/business/tesla-sales-elon-musk.html",
       "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
       "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
       "https://www.theglobeandmail.com/business/article-rogers-sugar-ceo-mike-walton-qa-trade-weather/"
@@ -986,7 +1000,6 @@
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
