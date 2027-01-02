@@ -1,5 +1,5 @@
 {
-  "generated_at": "Jan 2, 2027, 4:44 AM ET",
+  "generated_at": "Jan 2, 2027, 5:12 AM ET",
   "date_key": "2027-01-02",
   "sections": [
     {
@@ -106,13 +106,13 @@
       "items": [
         {
           "name": "Gas (regular, national avg.)",
-          "value": "137.5¢/L",
+          "value": "137.6¢/L",
           "delta": {
-            "value": "1.5¢",
+            "value": "0.1¢",
             "label": "vs yesterday",
-            "dir": "down"
+            "dir": "up"
           },
-          "note": "Week ago 141.0¢ · month ago 140.4¢ · year ago 121.1¢",
+          "note": "Week ago 140.6¢ · month ago 141.6¢ · year ago 120.5¢",
           "as_of": "CAA · January 02 2027 at 4:00am",
           "url": "https://www.caa.ca/gas-prices/"
         },
@@ -214,7 +214,8 @@
           },
           "note": "How much prices overall rose over the past 12 months. The Bank of Canada aims for 2%.",
           "as_of": "Statistics Canada · November 2026",
-          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401"
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
+          "stale": true
         },
         {
           "name": "Food prices",
@@ -226,7 +227,8 @@
           },
           "note": "How much food prices rose over the past 12 months.",
           "as_of": "Statistics Canada · November 2026",
-          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401"
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
+          "stale": true
         },
         {
           "name": "Unemployment rate",
@@ -238,7 +240,8 @@
           },
           "note": "Share of people looking for work who can’t find a job.",
           "as_of": "Statistics Canada · November 2026",
-          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028701"
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028701",
+          "stale": true
         }
       ]
     }
