@@ -2114,7 +2114,7 @@ function pfDemoBar() {
   const b = el('button', { className: 'info-btn', text: 'Exit sample' }); b.type = 'button'; b.onclick = pfDemoEnd; d.appendChild(b); return d;
 }
 function pfLoad() { if (PF.demo) return PF.demo; try { const d = JSON.parse(localStorage.getItem(PF_KEY) || '{}'); return Array.isArray(d.holdings) ? d.holdings : []; } catch (e) { return []; } }
-function pfSave(h) { if (PF.demo) { PF.demo = h.length ? h : null; return; } try { localStorage.setItem(PF_KEY, JSON.stringify({ holdings: h })); } catch (e) { /* storage blocked */ } }
+function pfSave(h) { if (PF.demo) { PF.demo = h.length ? h : null; return; } try { localStorage.setItem(PF_KEY, JSON.stringify({ holdings: h })); } catch (e) { /* storage blocked */ } syncSoon(); }
 const pfMoney = (v, cur) => (cur === 'USD' ? 'US$' : '$') + (Math.abs(v) >= 1000 ? Math.round(v).toLocaleString('en-CA') : v.toLocaleString('en-CA', { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
 const pfSigned = v => (v >= 0 ? '+' : '−') + pfMoney(Math.abs(v));
 const pfPct = v => (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(2) + '%';
@@ -2272,7 +2272,8 @@ function pfDraw() {
   const sum = widgetShell('w-span-12 pf-root', 'pie', 'var(--mint-soft)', 'var(--mint-deep)', 'Your portfolio', holdings.length || undefined);
   if (!holdings.length) {
     sum.appendChild(el('p', { className: 'item-summary why-p', text: 'Add what you own, like shares of a Canadian bank, an ETF in your TFSA, some Bitcoin or a GIC, and see it all in one place: what it’s worth today in Canadian dollars, how much it moved, and how it’s split up.' }));
-    sum.appendChild(el('p', { className: 'pf-private', text: 'Saved only in this browser on this device. Nothing is sent anywhere.' }));
+    sum.appendChild(el('p', { className: 'pf-private', text: syncWhere() }));
+    const sy = el('button', { className: 'info-btn', text: 'Sync my devices' }); sy.type = 'button'; sy.onclick = syncModal; sy.style.marginRight = '8px'; if (!syncState()) sum.appendChild(sy);
     sum.appendChild(pfDemoTry());
   } else {
     const day = vals.reduce((s, x) => s + x.v.day, 0), dayBase = total - day;
@@ -2370,7 +2371,7 @@ function pfDraw() {
 
   const foot = el('div', { className: 'pf-foot' });
   const notes = el('div');
-  notes.appendChild(el('p', { text: 'For your own tracking only, not investment advice. Your holdings are saved only in this browser on this device; nothing is sent anywhere.' }));
+  notes.appendChild(el('p', { text: 'For your own tracking only, not investment advice. ' + syncWhere() }));
   notes.appendChild(el('p', { className: 'item-summary pf-protect', text: 'Good to know: investments at a CIRO member firm are protected by CIPF (up to $1 million per account group) if the firm goes bankrupt, but not against market losses. Bank deposits and GICs are insured by CDIC up to $100,000 per category at each member bank.' }));
   setPageNotes(notes);
   if (holdings.length) {
@@ -2378,6 +2379,7 @@ function pfDraw() {
     clr.onclick = () => { if (clr.dataset.sure) { actLog('portfolio', 'remove', 'Cleared portfolio', holdings.length + ' holding' + (holdings.length === 1 ? '' : 's') + ' removed'); pfSave([]); pfDraw(); } else { clr.dataset.sure = '1'; clr.textContent = 'Tap again to delete everything'; } };
     foot.appendChild(clr);
   }
+  if (holdings.length || syncState()) { const sy = el('button', { className: 'info-btn sync-btn', text: syncLabel() }); sy.type = 'button'; sy.onclick = syncModal; sy.style.marginRight = '8px'; foot.prepend(sy); }
   mainPanel.appendChild(foot);
   // Layout (Nov 30): the four preview cards sit in a right-hand sidebar on wide screens; on phones they come right after "Why your portfolio moved".
   const dash = mainPanel.querySelector('.pf-dash');
@@ -2447,7 +2449,7 @@ function pfActSub(h) {
 
 // ----- Watchlist -----
 const wlLoad = () => lsGet(WL_KEY, []);
-const wlSave = l => lsSet(WL_KEY, l);
+const wlSave = l => { lsSet(WL_KEY, l); syncSoon(); };
 const WL_POPULAR = [['RY', 'TSX'], ['TD', 'TSX'], ['SHOP', 'TSX'], ['ENB', 'TSX'], ['XEQT', 'TSX'], ['VFV', 'TSX'], ['AAPL', 'US'], ['NVDA', 'US'], ['c:bitcoin'], ['c:ethereum']];
 function wlInfo(it) { // live price for one watchlist item
   if (it.kind === 'c') { const c = PF.coins && PF.coins.find(x => x.id === it.cgId); return c ? { p: c.current_price, cur: 'CAD', pct: c.price_change_percentage_24h || 0, live: true } : null; }
@@ -2558,7 +2560,7 @@ function wlDraw() {
   }
   mainPanel.appendChild(card);
   const foot = el('div', { className: 'pf-foot' });
-  foot.appendChild(el('p', { text: 'Your watchlist is saved only in this browser on this device. Watching something is not a recommendation to buy it.' }));
+  foot.appendChild(el('p', { text: syncWhere() + ' Watching something is not a recommendation to buy it.' }));
   setPageNotes(foot);
 }
 
@@ -2616,7 +2618,7 @@ const NW_TYPES = {
 };
 const NW_COLORS = { asset: ['#1C2E52', '#2F63D6', '#5A86E0', '#8FB0EC', '#0F8B8D', '#4B2E6B'], debt: ['#D9722C', '#A6591F', '#F2A766', '#C0392B', '#E8B38A', '#8E909A'] };
 const nwLoad = () => { const d = lsGet(NW_KEY, {}); return { items: Array.isArray(d.items) ? d.items : [], snaps: d.snaps && typeof d.snaps === 'object' ? d.snaps : {} }; };
-const nwSave = d => lsSet(NW_KEY, d);
+const nwSave = d => { lsSet(NW_KEY, d); syncSoon(); };
 const nwTypeName = (side, k) => ((NW_TYPES[side].find(t => t[0] === k) || [])[1]) || (side === 'asset' ? 'Asset' : 'Debt');
 async function renderNetWorth() {
   dateline.textContent = 'Net worth · what you own minus what you owe';
@@ -2634,7 +2636,7 @@ function nwDraw() {
   const assets = d.items.filter(i => i.side === 'asset'), debts = d.items.filter(i => i.side === 'debt');
   const aTot = assets.reduce((s, i) => s + i.amount, 0) + Math.max(0, pfTotal), dTot = debts.reduce((s, i) => s + i.amount, 0);
   const net = aTot - dTot, today = todayKey();
-  if (holdings.length || d.items.length) { d.snaps[today] = Math.round(net * 100) / 100; const ks = Object.keys(d.snaps).sort(); ks.slice(0, Math.max(0, ks.length - 400)).forEach(k => delete d.snaps[k]); nwSave(d); }
+  if (holdings.length || d.items.length) { d.snaps[today] = Math.round(net * 100) / 100; const ks = Object.keys(d.snaps).sort(); ks.slice(0, Math.max(0, ks.length - 400)).forEach(k => delete d.snaps[k]); lsSet(NW_KEY, d); }
 
   const card = widgetShell('w-span-12', 'wallet', 'var(--mint-soft)', 'var(--mint-deep)', 'Net worth');
   const top = el('div', { className: 'pg-top' });
@@ -2713,22 +2715,22 @@ function nwDraw() {
   if (!holdings.length) { const go = el('button', { className: 'info-btn', text: 'Add investments on Portfolio' }); go.type = 'button'; go.style.marginTop = '14px'; go.onclick = () => switchTab('portfolio'); card.appendChild(go); }
   mainPanel.appendChild(card);
   const foot = el('div', { className: 'pf-foot' });
-  foot.appendChild(el('p', { text: 'Net worth = everything you own minus everything you owe. Amounts other than your TDS portfolio are what you type in; update them now and then. Saved only in this browser on this device.' }));
+  foot.appendChild(el('p', { text: 'Net worth = everything you own minus everything you owe. Amounts other than your TDS portfolio are what you type in; update them now and then. ' + syncWhere() }));
   setPageNotes(foot);
 }
-function nwModal(side, item) {
+function nwModal(side, item, pre) { // pre: starting values from the Calculator { type, name, amount, done }
   const old = document.querySelector('.nw-overlay'); if (old) old.remove();
   const overlay = el('div', { className: 'info-overlay nw-overlay' });
   const box = el('div', { className: 'info-box card-pop pf-add-pop pf-add nw-pop' });
   box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true');
   const x = el('button', { className: 'pf-pop-x', text: '×' }); x.type = 'button'; x.setAttribute('aria-label', 'Close'); box.appendChild(x);
   box.appendChild(el('h2', { text: (item ? 'Edit ' : 'Add ') + (side === 'asset' ? 'an asset' : 'a debt') }));
-  let type = item ? item.type : NW_TYPES[side][0][0];
+  let type = item ? item.type : pre ? pre.type : NW_TYPES[side][0][0];
   const pills = el('div', { className: 'pg-chips pf-pills' });
   const drawPills = () => { pills.innerHTML = ''; NW_TYPES[side].forEach(([k, t]) => { const c = el('button', { className: 'chip' + (type === k ? ' active' : ''), text: t }); c.type = 'button'; c.onclick = () => { const auto = !name.value || name.value === nwTypeName(side, type); type = k; if (auto) name.value = t; drawPills(); }; pills.appendChild(c); }); };
   const form = el('div', { className: 'pf-form' });
   const f1 = el('label', { className: 'pf-field', text: 'Name' }); const name = el('input'); name.value = item ? item.name : nwTypeName(side, type); name.maxLength = 40; f1.appendChild(name);
-  const f2 = el('label', { className: 'pf-field', text: side === 'asset' ? 'What it’s worth (C$)' : 'What you owe (C$)' }); const amt = el('input'); amt.type = 'number'; amt.inputMode = 'decimal'; amt.min = '0'; amt.step = '0.01'; amt.placeholder = '0.00'; if (item) amt.value = item.amount; f2.appendChild(amt);
+  const f2 = el('label', { className: 'pf-field', text: side === 'asset' ? 'What it’s worth (C$)' : 'What you owe (C$)' }); const amt = el('input'); amt.type = 'number'; amt.inputMode = 'decimal'; amt.min = '0'; amt.step = '0.01'; amt.placeholder = '0.00'; if (item || pre) amt.value = (item || pre).amount; f2.appendChild(amt);
   form.appendChild(f1); form.appendChild(f2);
   drawPills(); box.appendChild(pills); box.appendChild(form);
   const msg = el('p', { className: 'pf-msg' }); box.appendChild(msg);
@@ -2743,7 +2745,7 @@ function nwModal(side, item) {
     const nm = name.value.trim() || nwTypeName(side, type), d = nwLoad();
     if (item) { const it = d.items.find(i => i.id === item.id); if (it) { const was = it.amount; Object.assign(it, { name: nm, type, amount: a }); actLog('networth', 'edit', 'Updated ' + nm, was !== a ? pfMoney(was) + ' → ' + pfMoney(a) : nwTypeName(side, type), a); } }
     else { d.items.push({ id: Date.now() + '', side, type, name: nm, amount: a }); actLog('networth', 'add', 'Added ' + nm, (side === 'debt' ? 'Debt · ' : 'Asset · ') + nwTypeName(side, type), a); }
-    nwSave(d); shut(); nwDraw();
+    nwSave(d); shut(); if (pre) pre.done(nm); else nwDraw();
   };
   overlay.appendChild(box); document.body.appendChild(overlay);
   const onKey = e => { if (e.key === 'Escape') shut(); else if (e.key === 'Enter' && e.target.tagName === 'INPUT') save.click(); };
@@ -2752,6 +2754,152 @@ function nwModal(side, item) {
   document.addEventListener('keydown', onKey);
   if (matchMedia('(hover: hover)').matches) (item ? amt : amt).focus();
 }
+
+// ---------- Sync my devices (Jan 2, Jayden): the same holdings, watchlist and net worth items on phone and computer ----------
+// Off until turned on. The lists are encrypted with the sync code, then kept in an unlisted gist in the person's own GitHub account.
+// Each device remembers the last version it agreed on (base), so adds, edits and removals from both sides are merged, not overwritten.
+const SYNC_KEY = 'tds-sync', SYNC_FILE = 'tds-sync.json', SYNC_LISTS = ['holdings', 'watch', 'worth'];
+const SYNC = { busy: false, again: false, timer: null, err: '' };
+const syncState = () => lsGet(SYNC_KEY, null);
+const syncWhere = () => syncState() ? 'Synced across your devices: encrypted, then kept in your own GitHub account.' : 'Saved only in this browser on this device.';
+function syncLabel() { const st = syncState(); return !st ? 'Sync my devices' : SYNC.err ? 'Sync needs attention' : '✓ Devices synced'; }
+function syncLocal() { // null = nothing stored here (e.g. the browser cleared it), which is not the same as "removed everything"
+  const p = lsGet(PF_KEY, null), w = lsGet(WL_KEY, null), n = lsGet(NW_KEY, null);
+  return { holdings: p && Array.isArray(p.holdings) ? p.holdings : null, watch: Array.isArray(w) ? w : null, worth: n && Array.isArray(n.items) ? n.items : null };
+}
+function syncWrite(l) { lsSet(PF_KEY, { holdings: l.holdings }); lsSet(WL_KEY, l.watch); const n = nwLoad(); n.items = l.worth; lsSet(NW_KEY, n); }
+const syncSame = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+function syncMerge(base, loc, rem) {
+  const map = l => new Map(l.map(i => [i.id, i])), B = map(base), L = map(loc), R = map(rem), out = [];
+  rem.forEach(r => { const l = L.get(r.id), b = B.get(r.id); if (l) out.push(b && syncSame(l, b) ? r : l); else if (!b) out.push(r); });
+  loc.forEach(l => { if (R.has(l.id)) return; const b = B.get(l.id); if (!b || !syncSame(l, b)) out.push(l); });
+  return out;
+}
+async function syncCipher(token) { return crypto.subtle.importKey('raw', await crypto.subtle.digest('SHA-256', new TextEncoder().encode('tds-sync:' + token)), 'AES-GCM', false, ['encrypt', 'decrypt']); }
+async function syncLock(token, data) {
+  const iv = crypto.getRandomValues(new Uint8Array(12)), c = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, await syncCipher(token), new TextEncoder().encode(JSON.stringify(data))));
+  const b64 = u => { let t = ''; u.forEach(x => { t += String.fromCharCode(x); }); return btoa(t); };
+  return JSON.stringify({ v: 1, iv: b64(iv), data: b64(c) });
+}
+async function syncOpen(token, text) {
+  const un = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
+  try { const j = JSON.parse(text); return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: un(j.iv) }, await syncCipher(token), un(j.data)))); } catch (e) { throw new Error('key'); }
+}
+async function syncApi(token, path, method, body) {
+  let r; try { r = await fetch('https://api.github.com' + path, { method: method || 'GET', cache: 'no-store', headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' }, body: body ? JSON.stringify(body) : undefined }); } catch (e) { throw new Error('net'); }
+  if (r.status === 401) throw new Error('auth');
+  if (r.status === 404 && !method) return null;
+  if (!r.ok) throw new Error(method && (r.status === 403 || r.status === 404) ? 'scope' : 'net');
+  return r.json();
+}
+async function syncRead(token, gist) {
+  const g = await syncApi(token, '/gists/' + gist), f = g && g.files && g.files[SYNC_FILE];
+  return !f ? null : syncOpen(token, f.content);
+}
+async function syncPush(token, gist, data) {
+  const files = { [SYNC_FILE]: { content: await syncLock(token, data) } };
+  const g = gist ? await syncApi(token, '/gists/' + gist, 'PATCH', { files }) : await syncApi(token, '/gists', 'POST', { description: 'The Daily Signal: my devices (encrypted)', public: false, files });
+  return g.id;
+}
+const SYNC_MSG = { auth: 'GitHub didn’t accept your sync code. It may have expired.', scope: 'This code can’t save. Make a new one with “gist” ticked.', key: 'Your other device used a different code. Paste that same code here.', net: 'Couldn’t reach GitHub. It will try again on its own.' };
+function syncSoon() { if (!syncState()) return; clearTimeout(SYNC.timer); SYNC.timer = setTimeout(syncRun, 700); }
+async function syncRun() {
+  const st = syncState(); if (!st) return;
+  if (SYNC.busy) { SYNC.again = true; return; }
+  SYNC.busy = true; const was = SYNC.err; let changed = false;
+  const mine = () => { const s = syncState(); return s && s.token === st.token; }; // turned off or changed while waiting
+  try {
+    const rem = await syncRead(st.token, st.gist);
+    if (!mine()) return;
+    if (rem && rem.rev < st.rev) { SYNC.timer = setTimeout(syncRun, 5000); return; } // GitHub handed back an older copy: never let it undo newer changes
+    // Every save carries a tag. If ours is missing, another device saved over it at the same moment: compare from before our save, so our change goes back in.
+    const lost = rem && st.tag && !(rem.seen || []).includes(st.tag), base = lost ? st.prev : st.base;
+    const loc = syncLocal(), out = {};
+    SYNC_LISTS.forEach(k => { out[k] = !rem ? loc[k] || st.base[k] : loc[k] ? syncMerge(base[k], loc[k], rem[k]) : rem[k]; });
+    if (SYNC_LISTS.some(k => !syncSame(out[k], loc[k] || []))) { syncWrite(out); changed = true; }
+    const next = await syncSave(st.token, st.gist, rem, out, st.rev);
+    if (mine()) lsSet(SYNC_KEY, next);
+    if (next.tag) { clearTimeout(SYNC.timer); SYNC.timer = setTimeout(syncRun, 4000); } // look again to make sure it stuck
+    SYNC.err = '';
+  } catch (e) { SYNC.err = SYNC_MSG[e.message] || SYNC_MSG.net; } finally {
+    SYNC.busy = false;
+    if (SYNC.again) { SYNC.again = false; syncSoon(); }
+    if (changed) refreshOpenTab();
+    if (changed || was !== SYNC.err) document.querySelectorAll('.sync-btn').forEach(b => { b.textContent = syncLabel(); });
+  }
+}
+async function syncSave(token, gist, rem, out, rev) { // saves only when something differs; returns what this device should remember
+  rev = rem ? rem.rev : rev; let tag;
+  if (!rem || SYNC_LISTS.some(k => !syncSame(out[k], rem[k]))) {
+    tag = Math.random().toString(36).slice(2, 10);
+    gist = await syncPush(token, rem ? gist : null, { rev: ++rev, seen: ((rem && rem.seen) || []).concat(tag).slice(-200), ...out });
+  }
+  const prev = {}; SYNC_LISTS.forEach(k => { prev[k] = rem ? rem[k] : []; });
+  return { token, gist, rev, base: out, at: Date.now(), ...(tag ? { tag, prev } : {}) };
+}
+// First time on a device. ask(here, there) is called only when both sides already hold different things; it answers 'there', 'here' or 'both'.
+async function syncLink(token, ask) {
+  const all = await syncApi(token, '/gists?per_page=100'), hit = (all || []).filter(g => g.files && g.files[SYNC_FILE]).sort((a, b) => a.created_at < b.created_at ? -1 : 1)[0];
+  const rem = hit ? await syncRead(token, hit.id) : null, l0 = syncLocal(), loc = {}; SYNC_LISTS.forEach(k => { loc[k] = l0[k] || []; });
+  let out = loc;
+  if (rem) {
+    const clash = SYNC_LISTS.some(k => loc[k].length && rem[k].length && !syncSame(loc[k], rem[k]));
+    const pick = clash ? await ask(loc.holdings.length, rem.holdings.length) : 'both'; out = {};
+    SYNC_LISTS.forEach(k => { const a = pick === 'here' ? loc[k] : rem[k], b = pick === 'here' ? rem[k] : loc[k]; out[k] = pick === 'both' ? syncMerge([], loc[k], rem[k]) : a.length ? a : b; });
+  }
+  const next = await syncSave(token, hit && hit.id, rem, out, 0);
+  syncWrite(out); lsSet(SYNC_KEY, next); SYNC.err = '';
+}
+function syncModal() {
+  const overlay = el('div', { className: 'info-overlay' }), box = el('div', { className: 'info-box card-pop pf-add-pop pf-add nw-pop' });
+  box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'Sync my devices');
+  const x = el('button', { className: 'pf-pop-x', text: '×' }); x.type = 'button'; x.setAttribute('aria-label', 'Close'); box.appendChild(x);
+  box.appendChild(el('h2', { text: 'Sync my devices' }));
+  const body = el('div'), msg = el('p', { className: 'pf-msg' }); msg.setAttribute('aria-live', 'polite'); box.appendChild(body); box.appendChild(msg);
+  const p = t => body.appendChild(el('p', { className: 'item-summary', text: t }));
+  const btn = (t, alt, fn, to) => { const b = el('button', { className: 'gen-btn' + (alt ? ' pg-btn-alt' : ''), text: t }); b.type = 'button'; b.onclick = fn; to.appendChild(b); return b; };
+  const redraw = () => { if (['portfolio', 'watchlist', 'networth', 'analysis'].includes(activeTab)) TAB_CONFIG[activeTab].render(); };
+  const draw = () => {
+    body.innerHTML = ''; const st = syncState(), row = el('div', { className: 'pg-btns' }); row.style.marginTop = '14px';
+    if (st) {
+      p(SYNC.err || 'On. Last checked ' + new Date(st.at).toLocaleTimeString('en-CA', { hour: 'numeric', minute: '2-digit' }) + '.');
+      p('To add another device, open TDS there, go to Sync my devices and paste this same code. Treat the code like a password.');
+      btn('Sync now', false, async () => { msg.textContent = 'Checking…'; await syncRun(); msg.textContent = ''; draw(); }, row);
+      btn('Copy my code', true, async () => { try { await navigator.clipboard.writeText(st.token); msg.textContent = 'Copied.'; } catch (e) { msg.textContent = 'Your browser blocked copying.'; } }, row);
+      btn('Turn off here', true, () => { try { localStorage.removeItem(SYNC_KEY); } catch (e) { /* ignore */ } SYNC.err = ''; msg.textContent = 'Off. Everything stays on this device.'; draw(); redraw(); }, row);
+      body.appendChild(row); return;
+    }
+    p('Keeps your holdings, watchlist and net worth the same on your phone and computer. They’re encrypted, then kept in your own GitHub account.');
+    const s1 = p('1. '); const a = el('a', { text: 'Make a sync code on GitHub' }); a.href = 'https://github.com/settings/tokens/new?scopes=gist&description=The%20Daily%20Signal%20sync'; a.target = '_blank'; a.rel = 'noopener'; s1.appendChild(a); s1.appendChild(document.createTextNode('. Leave only “gist” ticked, pick how long it lasts, then press Generate token.'));
+    p('2. Paste the same code here on each device.');
+    const f = el('label', { className: 'pf-field', text: 'Sync code' }), inp = el('input'); inp.type = 'password'; inp.autocomplete = 'off'; inp.spellcheck = false; f.appendChild(inp); body.appendChild(f);
+    const go = btn('Turn on sync', false, async () => {
+      const t = inp.value.trim(); if (!/^\w{20,}$/.test(t)) { msg.textContent = 'Paste the whole code. It starts with ghp_ or github_pat_.'; return; }
+      go.disabled = true; msg.textContent = 'Connecting…';
+      try {
+        await syncLink(t, (here, there) => new Promise(ok => {
+          const n = k => k + ' holding' + (k === 1 ? '' : 's'); msg.textContent = ''; body.innerHTML = '';
+          p('This device and your synced copy are different. Which one is right?');
+          const c = el('div', { className: 'pg-btns' }); c.style.marginTop = '14px';
+          btn('Synced copy (' + n(there) + ')', false, () => ok('there'), c); btn('This device (' + n(here) + ')', true, () => ok('here'), c); btn('Combine both', true, () => ok('both'), c);
+          body.appendChild(c); p('The one you don’t pick is replaced. Combining can list the same investment twice.');
+        }));
+        msg.textContent = '✓ Sync is on.'; draw(); redraw();
+      } catch (e) { draw(); msg.textContent = e.message === 'net' ? 'Couldn’t reach GitHub. Check your connection and try again.' : SYNC_MSG[e.message] || 'Something went wrong. Try again.'; }
+    }, row);
+    body.appendChild(row);
+  };
+  draw();
+  const onKey = e => { if (e.key === 'Escape') shut(); };
+  const shut = () => { overlay.remove(); document.removeEventListener('keydown', onKey); };
+  x.onclick = shut; overlay.addEventListener('click', e => { if (e.target === overlay) shut(); }); document.addEventListener('keydown', onKey);
+  overlay.appendChild(box); document.body.appendChild(overlay);
+}
+// Check when TDS opens, when you come back to it, when you leave with unsaved changes, and every 30 s while it's on screen.
+setTimeout(syncRun, 1500);
+setInterval(() => { if (!document.hidden) syncRun(); }, 30e3);
+document.addEventListener('visibilitychange', syncRun);
+addEventListener('online', syncRun);
 
 // ---------- Portfolio home: preview cards that open the other pages (Nov 30) ----------
 function pfDashCards(vals, total) {
@@ -2842,7 +2990,7 @@ async function renderAnalysis() {
   const risk = pfRiskWidget(vals, total); risk.id = 'pf-a-risk'; mainPanel.appendChild(risk);
   const news = pfIndirectWidget(vals, total, true); news.id = 'pf-a-news'; mainPanel.appendChild(news);
   const foot = el('div', { className: 'pf-foot' });
-  foot.appendChild(el('p', { text: 'Built from the holdings on your Portfolio page, saved only in this browser, and today’s TDS headlines. Suggestions come from past data, not personal investment advice.' }));
+  foot.appendChild(el('p', { text: 'Built from the holdings on your Portfolio page and today’s TDS headlines. Suggestions come from past data, not personal investment advice.' }));
   setPageNotes(foot);
 }
 // ---------- Insights tab: risk & reward + news that could reach your portfolio (same holdings, own tab) ----------
@@ -2867,7 +3015,7 @@ function pfDrawInsights() {
   const total = vals.reduce((s, x) => s + x.v.value, 0);
   mainPanel.appendChild(pfRiskWidget(vals, total));
   const foot = el('div', { className: 'pf-foot' });
-  foot.appendChild(el('p', { text: 'Built from the holdings on your Portfolio tab, saved only in this browser. Suggestions come from past data, not personal investment advice.' }));
+  foot.appendChild(el('p', { text: 'Built from the holdings on your Portfolio tab. Suggestions come from past data, not personal investment advice.' }));
   setPageNotes(foot);
 }
 // ---------- My News tab: news that could reach your portfolio (its own tab since Nov 28) ----------
@@ -2889,7 +3037,7 @@ async function renderMyNews() {
   const total = vals.reduce((s, x) => s + x.v.value, 0);
   mainPanel.appendChild(pfIndirectWidget(vals, total, true));
   const foot = el('div', { className: 'pf-foot' });
-  foot.appendChild(el('p', { text: 'Built from the holdings on your Portfolio tab, saved only in this browser, and today’s TDS headlines. Not investment advice.' }));
+  foot.appendChild(el('p', { text: 'Built from the holdings on your Portfolio tab and today’s TDS headlines. Not investment advice.' }));
   setPageNotes(foot);
 }
 // Page-end notes live inside the collapsed "Disclaimer & notes" footer (Nov 29).
@@ -4180,7 +4328,7 @@ function refreshOpenTab() {
   mainPanel.classList.add('no-enter');
   quietRefresh = true; try { TAB_CONFIG[activeTab].render(); } finally { quietRefresh = false; }
 }
-// ---------- Calculator (Dec 31, Jayden): savings, loan and mortgage maths. Third page beside Net worth and Activity. Nothing typed here is saved. ----------
+// ---------- Calculator (Dec 31, Jayden): savings, loan and mortgage maths. Its own tab and phone-bar button since Jan 2. Nothing typed here is saved unless you add it to your portfolio. ----------
 const CALC = { mode: 'save', save: { start: 1000, add: 200, rate: 4, years: 10, grow: 0 }, loan: { amount: 20000, rate: 7, years: 5, extra: 0 }, mort: { amount: 400000, rate: 5, years: 25, extra: 0 } };
 const CALC_INFLATION = 0.02; // the Bank of Canada's inflation target
 // Savings: money goes in at the end of each month; the yearly rate is what you'd actually earn over a year.
@@ -4196,6 +4344,30 @@ function calcLoan({ amount, rate, years, extra }, mortgage) {
   const run = p => { let b = amount, cost = 0, m = 0; while (b > 0.005 && m < n) { const c = b * i; cost += c; b = b + c - p; m++; } return { cost, months: m }; };
   const base = run(pay), fast = extra > 0 ? run(pay + extra) : null;
   return { i, n, pay, interest: base.cost, fast, saved: fast ? base.cost - fast.cost : 0, sooner: fast ? n - fast.months : 0 };
+}
+// Savings → Portfolio: adds what you have today (the starting amount), never the projected total.
+function calcAddCash(v, done) {
+  const overlay = el('div', { className: 'info-overlay' }), box = el('div', { className: 'info-box card-pop pf-add-pop pf-add nw-pop' });
+  box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'Add to my portfolio');
+  const x = el('button', { className: 'pf-pop-x', text: '×' }); x.type = 'button'; x.setAttribute('aria-label', 'Close'); box.appendChild(x);
+  box.appendChild(el('h2', { text: 'Add to my portfolio' }));
+  box.appendChild(el('p', { className: 'item-summary', text: 'This adds the money you have now, not the future total.' }));
+  const form = el('div', { className: 'pf-form' }), field = (t, n) => { const f = el('label', { className: 'pf-field', text: t }); f.appendChild(n); form.appendChild(f); return n; };
+  const name = field('Name', el('input')); name.value = 'Savings'; name.maxLength = 40;
+  const amt = field('Amount now (C$)', el('input')); amt.type = 'number'; amt.inputMode = 'decimal'; amt.min = '0'; amt.step = 'any'; amt.value = v.start;
+  const rate = field('Yearly interest (%)', el('input')); rate.type = 'number'; rate.inputMode = 'decimal'; rate.min = '0'; rate.step = 'any'; rate.value = v.rate;
+  const acct = field('Account (optional)', el('select')); ['', 'TFSA', 'RRSP', 'FHSA', 'RESP', 'RRIF', 'LIRA', 'Non-registered', 'Other'].forEach(a => { const o = el('option', { text: a || 'None' }); o.value = a; acct.appendChild(o); });
+  box.appendChild(form); const msg = el('p', { className: 'pf-msg' }); box.appendChild(msg);
+  const save = el('button', { className: 'gen-btn', text: 'Add' }); save.type = 'button'; box.appendChild(save);
+  const onKey = e => { if (e.key === 'Escape') shut(); else if (e.key === 'Enter' && e.target.tagName === 'INPUT') save.click(); };
+  const shut = () => { overlay.remove(); document.removeEventListener('keydown', onKey); };
+  save.onclick = () => {
+    const a = parseFloat(amt.value); if (!(a > 0)) { msg.textContent = 'Enter an amount above 0.'; amt.focus(); return; }
+    const h = { id: Date.now() + '', type: 'cash', name: name.value.trim() || 'Savings', amount: a, rate: Math.max(0, parseFloat(rate.value) || 0), acct: acct.value || undefined };
+    pfSave(pfLoad().concat(h)); actLog('portfolio', 'add', 'Added ' + pfLabel(h), pfActSub(h), a); shut(); done(h.name);
+  };
+  x.onclick = shut; overlay.addEventListener('click', e => { if (e.target === overlay) shut(); }); document.addEventListener('keydown', onKey);
+  overlay.appendChild(box); document.body.appendChild(overlay);
 }
 function renderCalculator() {
   dateline.textContent = 'Calculator · what saving or borrowing adds up to';
@@ -4237,7 +4409,12 @@ function renderCalculator() {
     const more = el('div', { className: 'pf-more' }), btn = el('button', { className: 'info-btn' }), body = el('div');
     btn.type = 'button'; body.appendChild(el('p', { className: 'pf-formula', text: math[0] })); body.appendChild(el('p', { className: 'item-summary', text: math[1] }));
     const sync = () => { body.hidden = !mathOpen; btn.textContent = mathOpen ? 'Hide the math' : 'Show the math'; btn.setAttribute('aria-expanded', String(mathOpen)); };
-    btn.onclick = () => { mathOpen = !mathOpen; sync(); }; sync(); more.appendChild(btn); more.appendChild(body); out.appendChild(more);
+    btn.onclick = () => { mathOpen = !mathOpen; sync(); }; sync(); more.appendChild(btn); more.appendChild(body);
+    const add = el('button', { className: 'gen-btn', text: mode === 'save' ? 'Add to my portfolio' : 'Add to my net worth' }), said = el('p', { className: 'pf-msg' }); add.type = 'button'; add.style.marginTop = '18px';
+    const done = (nm, page, t) => { said.textContent = '✓ Added ' + nm + '. '; const go = el('button', { className: 'info-btn', text: t }); go.type = 'button'; go.onclick = () => switchTab(page); said.appendChild(go); };
+    add.onclick = () => mode === 'save' ? calcAddCash(v, nm => done(nm, 'portfolio', 'See portfolio'))
+      : nwModal('debt', null, { type: mode === 'mort' ? 'mortgage' : 'otherD', amount: v.amount, done: nm => done(nm, 'networth', 'See net worth') });
+    out.appendChild(add); out.appendChild(said); out.appendChild(more);
   };
   const setup = () => {
     chips.innerHTML = ''; form.innerHTML = '';
@@ -4250,7 +4427,7 @@ function renderCalculator() {
   };
   setup();
   card.appendChild(chips); card.appendChild(form); card.appendChild(out); mainPanel.appendChild(card);
-  const foot = el('div', { className: 'pf-foot' }); foot.appendChild(el('p', { text: 'The Calculator shows estimates from the numbers you type, to help you learn. The starting numbers are examples, not current rates or advice. Nothing you type there is saved or sent anywhere.' })); setPageNotes(foot);
+  const foot = el('div', { className: 'pf-foot' }); foot.appendChild(el('p', { text: 'The Calculator shows estimates from the numbers you type, to help you learn. The starting numbers are examples, not current rates or advice. Nothing you type there is saved unless you add it to your portfolio.' })); setPageNotes(foot);
 }
 
 const TAB_CONFIG = {
@@ -4264,7 +4441,7 @@ const TAB_CONFIG = {
   watchlist: { label: 'Watchlist', icon: 'star', color: '#D9722C', data: {}, render: renderWatchlist, isStatic: true },
   activity: { label: 'Activity', icon: 'history', color: '#5A5D68', data: {}, render: renderActivity, isStatic: true },
   networth: { label: 'Net worth', icon: 'wallet', color: '#1C2E52', data: {}, render: renderNetWorth, isStatic: true },
-  calculator: { label: 'Calculator', icon: 'coin', color: '#1C2E52', data: {}, render: renderCalculator, isStatic: true }, // Dec 31
+  calculator: { label: 'Calculator', icon: 'coin', color: '#0F8B8D', data: {}, render: renderCalculator, isStatic: true }, // its own tab (Jan 2)
   analysis: { label: 'Analysis', icon: 'shield', color: '#7B4FB8', data: {}, render: renderAnalysis, isStatic: true },
   insights: { hidden: true, label: 'Insights', icon: 'shield', color: '#7B4FB8', data: {}, render: renderInsights, isStatic: true },
   mynews: { hidden: true, label: 'My News', icon: 'newspaper', color: '#2F63D6', data: {}, render: renderMyNews, isStatic: true },
@@ -4301,7 +4478,7 @@ function renderTabBar() {
 }
 // Portfolio section (Nov 30, v3): Portfolio is a dashboard home; Watchlist, Money (Net worth + Activity) and Analysis
 // (Insights + My News) open as full pages with a "‹ Portfolio" bar on top.
-const PF_PAGES = ['portfolio', 'watchlist', 'networth', 'activity', 'calculator', 'analysis'];
+const PF_PAGES = ['portfolio', 'watchlist', 'networth', 'activity', 'analysis'];
 function renderPfNav() {
   const nav = document.getElementById('pfNav'), on = PF_PAGES.includes(activeTab) && activeTab !== 'portfolio';
   document.querySelector('.wrap').classList.toggle('pf-mode', on);
@@ -4312,7 +4489,7 @@ function renderPfNav() {
   back.onclick = () => switchTab('portfolio'); nav.appendChild(back);
   const seg = (pairs) => { const g = el('div', { className: 'pf-seg2' }); pairs.forEach(([k, t]) => { const b = el('button', { className: k === activeTab ? 'active' : '', text: t }); b.type = 'button'; if (k === activeTab) b.setAttribute('aria-current', 'page'); b.onclick = () => switchTab(k); g.appendChild(b); }); nav.appendChild(g); };
   if (activeTab === 'watchlist') seg([['portfolio', 'Holdings'], ['watchlist', 'Watchlist']]);
-  if (['networth', 'activity', 'calculator'].includes(activeTab)) seg([['networth', 'Net worth'], ['activity', 'Activity'], ['calculator', 'Calculator']]);
+  if (['networth', 'activity'].includes(activeTab)) seg([['networth', 'Net worth'], ['activity', 'Activity']]);
   if (activeTab === 'analysis') { const g = el('div', { className: 'pf-seg2' }); [['pf-a-risk', 'Risk & reward'], ['pf-a-news', 'My News']].forEach(([id, t]) => { const b = el('button', { text: t }); b.type = 'button'; b.onclick = () => { const n = document.getElementById(id); if (n) n.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; g.appendChild(b); }); nav.appendChild(g); }
 }
 
@@ -4510,8 +4687,8 @@ document.addEventListener('click', e => {
 (function () {
   const dock = document.getElementById('dock'), bubble = document.getElementById('dockBubble'), row = dock.querySelector('.dock-row');
   const btns = [...dock.querySelectorAll('.dock-btn')], sheet = document.getElementById('dockSheet'), scrim = document.getElementById('dockScrim');
-  const TARGET = { home: 'markets', watchlist: 'watchlist', profile: 'portfolio', news: 'news' };
-  const dockFor = t => t === 'watchlist' ? 'watchlist' : t === 'news' ? 'news' : ['portfolio', 'networth', 'activity', 'calculator', 'analysis'].includes(t) ? 'profile' : 'home';
+  const TARGET = { home: 'markets', calculator: 'calculator', profile: 'portfolio', news: 'news' };
+  const dockFor = t => t === 'calculator' ? 'calculator' : t === 'news' ? 'news' : ['portfolio', 'watchlist', 'networth', 'activity', 'analysis'].includes(t) ? 'profile' : 'home';
   let current = 'home';
   const idx = k => btns.findIndex(b => b.dataset.dock === k);
   function place(i, stretchFrom) {
@@ -4531,7 +4708,8 @@ document.addEventListener('click', e => {
   function sync() { document.getElementById('tabBar').classList.toggle('dock-away', dockFor(activeTab) !== 'home'); if (!sheet.classList.contains('open')) mark(dockFor(activeTab), true); }
   const _rtb = renderTabBar; renderTabBar = function () { _rtb.apply(this, arguments); sync(); };
   function themeSeg() { const d = document.documentElement.dataset.theme === 'dark'; document.querySelectorAll('#dsTheme button').forEach(b => b.classList.toggle('on', (b.dataset.t === 'dark') === d)); }
-  function openSheet() { themeSeg(); mark('settings', true); sheet.classList.add('open'); scrim.classList.add('open'); sheet.setAttribute('aria-hidden', 'false'); sheet.inert = false; }
+  let openedAt = 0;
+  function openSheet() { openedAt = Date.now(); themeSeg(); mark('settings', true); sheet.classList.add('open'); scrim.classList.add('open'); sheet.setAttribute('aria-hidden', 'false'); sheet.inert = false; }
   function closeSheet() { sheet.classList.remove('open'); scrim.classList.remove('open'); sheet.setAttribute('aria-hidden', 'true'); sheet.inert = true; mark(dockFor(activeTab), true); }
   function go(k) {
     if (k === 'settings') return sheet.classList.contains('open') ? closeSheet() : openSheet();
@@ -4553,9 +4731,11 @@ document.addEventListener('click', e => {
   row.addEventListener('pointerup', end);
   row.addEventListener('pointercancel', () => { if (!drag) return; drag = null; dock.classList.remove('drag'); mark(current, true); });
   btns.forEach(b => b.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(b.dataset.dock); } }));
-  scrim.onclick = closeSheet; document.getElementById('dsDone').onclick = closeSheet;
+  scrim.onclick = () => { if (Date.now() - openedAt > 400) closeSheet(); }; // the tap that opened it can land here too
+  document.getElementById('dsDone').onclick = closeSheet;
   document.querySelectorAll('#dsTheme button').forEach(b => b.onclick = () => { setTheme(b.dataset.t, true); themeSeg(); });
   document.getElementById('dsProfile').onclick = () => { closeSheet(); switchTab('profile'); };
+  document.getElementById('dsSync').onclick = () => { closeSheet(); syncModal(); };
   document.getElementById('dsWhy').onclick = () => { closeSheet(); switchTab('why'); };
   document.getElementById('dsNotes').onclick = () => { closeSheet(); const f = document.getElementById('pageFoot'); f.open = true; setTimeout(() => f.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); };
   addEventListener('resize', () => place(idx(current)));

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="app.js?v=6b97ee81" defer></script>
+<script src="app.js?v=16595db6" defer></script>
 <title>The Daily Signal: Canadian markets, crypto and news made easier</title>
 <meta name="description" content="A free daily briefing on markets, crypto and the news in plain language, made for Canadians who don’t work in finance. Built by Jayden Grignon.">
 <meta name="author" content="Jayden Grignon">
@@ -1394,7 +1394,7 @@
 
 </div>
 
-<!-- Phone tab bar (Dec 9, Jayden): liquid-glass bottom bar, ≤700px only. Home · Watchlist · Profile · News · Settings -->
+<!-- Phone tab bar (Dec 9, Jayden): liquid-glass bottom bar, ≤700px only. Home · Calculator · Portfolio · News · Settings -->
 <style>
   .dock, .dock-sheet, .dock-scrim { display: none; }
   @media (max-width: 700px) {
@@ -1440,7 +1440,7 @@
     :root[data-theme="dark"] .dock-sheet .ds-done { color: #14161D; }
   }
   /* Dec 14 (Jayden): phones navigate with the dock; the top row keeps only Home's sub-tabs and shows only on Home pages */
-  @media (max-width: 700px) { #tabBar .tab-btn[data-tab="news"], #tabBar .tab-btn[data-tab="portfolio"], #tabBar.dock-away { display: none; } }
+  @media (max-width: 700px) { #tabBar .tab-btn[data-tab="news"], #tabBar .tab-btn[data-tab="portfolio"], #tabBar .tab-btn[data-tab="calculator"], #tabBar.dock-away { display: none; } }
   @media (max-width: 700px) and (prefers-reduced-motion: reduce) { .dock-bubble, .dock-btn svg, .dock-sheet { transition: none; } }
   /* Small buttons keep their size but get a 44px touch area */
   @media (pointer: coarse) {
@@ -1471,7 +1471,7 @@
   <div class="dock-row">
     <span class="dock-bubble" id="dockBubble"></span>
     <button class="dock-btn" data-dock="home" type="button"><svg viewBox="0 0 24 24"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9v10.5h4.5v-6h4v6h4.5V9"/></svg>Home</button>
-    <button class="dock-btn" data-dock="watchlist" type="button"><svg viewBox="0 0 24 24"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg>Watchlist</button>
+    <button class="dock-btn" data-dock="calculator" type="button"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16.5h.01M12 16.5h.01M15.5 16.5h.01"/></svg>Calculator</button>
     <button class="dock-btn" data-dock="profile" type="button"><svg viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5H12z"/><path d="M15.5 3.9a8.5 8.5 0 0 1 4.6 4.6h-4.6z"/></svg>Portfolio</button>
     <button class="dock-btn" data-dock="news" type="button"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="13" height="15" rx="2"/><path d="M16.5 8.5h3a1 1 0 0 1 1 1v8a2 2 0 0 1-2 2h-2M7 8.5h6M7 12h6M7 15.5h4"/></svg>News</button>
     <button class="dock-btn" data-dock="settings" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings</button>
@@ -1483,6 +1483,7 @@
   <h3>Settings</h3>
   <div class="ds-row" style="cursor:default">Appearance <span class="ds-seg" id="dsTheme"><button type="button" data-t="light">Light</button><button type="button" data-t="dark">Dark</button></span></div>
   <button class="ds-row" type="button" id="dsProfile">Your profile <small>›</small></button>
+  <button class="ds-row" type="button" id="dsSync">Sync my devices <small>›</small></button>
   <button class="ds-row" type="button" id="dsWhy">Why TDS <small>›</small></button>
   <button class="ds-row" type="button" id="dsNotes">Disclaimer &amp; notes <small>›</small></button>
   <button class="ds-done" type="button" id="dsDone">Done</button>
