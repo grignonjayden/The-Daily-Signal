@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 2, 2027, 5:08 AM ET",
+  "generated_at": "Jan 2, 2027, 5:10 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798884486910,
+  "updated_ts": 1798884601837,
   "articles": [
     {
       "title": "LeBlanc says Canada won’t accept bad trade deal despite new U.S. tariff threat",
@@ -150,6 +150,19 @@
       "ts": 1798804434000
     },
     {
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "snippet": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
+      "time": "Jan 1, 12:22 PM",
+      "coverage": 2,
+      "region": "us",
+      "topic": "AI & chips",
+      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
+      "ts": 1798824130000
+    },
+    {
       "title": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/world/russia-wants-to-crush-ukraines-economy-businesses-are-putting-up-a-fight-ec5de204?mod=rss_worldnews",
@@ -172,19 +185,6 @@
       "topic": "AI & chips",
       "why": "Asian chipmakers supply the AI boom, so this can move tech stocks in global funds.",
       "ts": 1798866020000
-    },
-    {
-      "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
-      "snippet": "Asian stocks are expected to face a selloff when they open on Monday after the latest US-Israel attack on Iran, and the impact of the strike on the oil market is likely to determine the duration and intensity of the…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Jan 1, 11:07 PM",
-      "region": "world",
-      "topic": "Markets",
-      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
-      "ts": 1798862830000
     }
   ],
   "articles_ca": [
@@ -367,6 +367,7 @@
       "snippet": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
       "image": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
       "time": "Jan 1, 12:22 PM",
+      "coverage": 2,
       "region": "us",
       "topic": "AI & chips",
       "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
@@ -939,8 +940,8 @@
       "https://www.wsj.com/buyside/personal-finance/banking/best-high-yield-savings-account?mod=rss_worldnews"
     ],
     "companies": [
-      "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
       "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
       "https://www.theglobeandmail.com/business/article-rogers-sugar-ceo-mike-walton-qa-trade-weather/",
       "https://www.thestar.com/news/world/asia/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law/article_d4bf142c-100d-5572-8dcf-e7ca37bc257d.html",
       "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning"
