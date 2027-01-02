@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 8:05 PM ET",
+  "generated_at": "Jan 1, 2027, 8:08 PM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798851949376,
+  "updated_ts": 1798852089178,
   "articles": [
     {
       "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe",
@@ -767,19 +767,6 @@
       "ts": 1798735380000
     },
     {
-      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-      "snippet": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108551470-17946086502026-11-13t221602z_198840201_rc24noan3kug_rtrmadp_0_usa-faa-ground-stop.jpeg?v=1794608746&w=1920&h=1080",
-      "time": "Dec 31, 4:18 PM",
-      "coverage": 3,
-      "region": "us",
-      "topic": "AI & chips",
-      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
-      "ts": 1798751893000
-    },
-    {
       "title": "Trump signs bill banning Chinese cars for at least 15 years in win for U.S. automakers",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/business/article-trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/",
@@ -791,6 +778,19 @@
       "topic": "Autos",
       "why": "Canadian auto plants and parts makers are built into U.S. supply chains.",
       "ts": 1798693288000
+    },
+    {
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "snippet": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108551470-17946086502026-11-13t221602z_198840201_rc24noan3kug_rtrmadp_0_usa-faa-ground-stop.jpeg?v=1794608746&w=1920&h=1080",
+      "time": "Dec 31, 4:18 PM",
+      "coverage": 2,
+      "region": "us",
+      "topic": "AI & chips",
+      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
+      "ts": 1798751893000
     },
     {
       "title": "This Montreal company is bringing AI-powered robots to the factory floor",
@@ -1000,9 +1000,9 @@
     "companies": [
       "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
       "https://www.theglobeandmail.com/business/article-rogers-sugar-ceo-mike-walton-qa-trade-weather/",
-      "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
       "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
       "https://www.theglobeandmail.com/business/article-trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/",
+      "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
       "https://www.theglobeandmail.com/business/technology/article-montreal-company-vention-ai-powered-robots-manufacturing/",
       "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
       "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
@@ -1130,7 +1130,8 @@
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en"
   ],
   "official": [
     {
