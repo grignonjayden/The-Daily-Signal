@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 2, 2027, 6:36 AM ET",
+  "generated_at": "Jan 2, 2027, 6:38 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798889788671,
+  "updated_ts": 1798889923237,
   "articles": [
     {
       "title": "LeBlanc says Canada won’t accept bad trade deal despite new U.S. tariff threat",
@@ -136,6 +136,19 @@
       "ts": 1798847940000
     },
     {
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "snippet": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108343444-1785534847210-260729-N-QP244-1122.jpeg?v=1785535017&w=1920&h=1080",
+      "time": "Jan 2, 6:37 AM",
+      "coverage": 4,
+      "region": "us",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798889876000
+    },
+    {
       "title": "Charting the Global Economy: Cuba Pressure Campaign Crests",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2027-01-02/charting-the-global-economy-cuba-pressure-campaign-crests",
@@ -147,19 +160,6 @@
       "topic": "Economy",
       "why": "Growth in big economies drives demand for Canadian oil, metals and grain.",
       "ts": 1798884000000
-    },
-    {
-      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "snippet": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108343444-1785534847210-260729-N-QP244-1122.jpeg?v=1785535017&w=1920&h=1080",
-      "time": "Jan 2, 6:23 AM",
-      "coverage": 4,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798889036000
     },
     {
       "title": "After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions",
@@ -353,12 +353,12 @@
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "snippet": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
       "image": "https://image.cnbcfm.com/api/v1/image/108343444-1785534847210-260729-N-QP244-1122.jpeg?v=1785535017&w=1920&h=1080",
-      "time": "Jan 2, 6:23 AM",
+      "time": "Jan 2, 6:37 AM",
       "coverage": 4,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798889036000
+      "ts": 1798889876000
     },
     {
       "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
@@ -379,7 +379,6 @@
       "snippet": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
       "image": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
       "time": "Jan 1, 12:22 PM",
-      "coverage": 2,
       "region": "us",
       "topic": "AI & chips",
       "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
@@ -781,19 +780,6 @@
       "ts": 1798687848000
     },
     {
-      "title": "U.S. Fed officials lean toward more rate hikes, December meeting minutes show",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/",
-      "snippet": "Central bank unanimously approved quarter-point policy rate increase to 4.00-4.25% range at last session",
-      "image": "https://www.theglobeandmail.com/resizer/v2/Z6B7EHGVHRFF5AQMJROWKOKAJE.JPG?auth=cdf089f9f6f7d607f240eeea3e8ae4c1a5c55e4493f86c1e1b665c357434244b&smart=true&width=2516&height=1677",
-      "time": "Dec 30, 6:49 AM",
-      "coverage": 2,
-      "region": "us",
-      "topic": "Interest rates",
-      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
-      "ts": 1798631381000
-    },
-    {
       "title": "The Fed, A.I. and Other Big Questions for 2027",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
@@ -804,6 +790,18 @@
       "topic": "Interest rates",
       "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
       "ts": 1798633006000
+    },
+    {
+      "title": "U.S. Fed officials lean toward more rate hikes, December meeting minutes show",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/",
+      "snippet": "Central bank unanimously approved quarter-point policy rate increase to 4.00-4.25% range at last session",
+      "image": "https://www.theglobeandmail.com/resizer/v2/Z6B7EHGVHRFF5AQMJROWKOKAJE.JPG?auth=cdf089f9f6f7d607f240eeea3e8ae4c1a5c55e4493f86c1e1b665c357434244b&smart=true&width=2516&height=1677",
+      "time": "Dec 30, 6:49 AM",
+      "region": "us",
+      "topic": "Interest rates",
+      "why": "Fed moves tend to push Canadian bond yields, fixed mortgage rates and the loonie.",
+      "ts": 1798631381000
     },
     {
       "title": "U.S. 10-Year Treasury Yield Ends Year Above 5%",
@@ -919,8 +917,8 @@
     ],
     "rates": [
       "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
-      "https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/",
-      "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html"
+      "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+      "https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/"
     ],
     "bonds": [
       "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
@@ -928,8 +926,8 @@
       "https://www.wsj.com/buyside/personal-finance/banking/best-high-yield-savings-account?mod=rss_worldnews"
     ],
     "companies": [
-      "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
       "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
+      "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
       "https://www.theglobeandmail.com/business/article-rogers-sugar-ceo-mike-walton-qa-trade-weather/",
       "https://www.thestar.com/news/world/asia/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law/article_d4bf142c-100d-5572-8dcf-e7ca37bc257d.html",
       "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning"
@@ -1058,14 +1056,14 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
