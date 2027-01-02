@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 2, 2027, 10:35 AM ET",
+  "generated_at": "Jan 2, 2027, 10:37 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798904112706,
+  "updated_ts": 1798904249832,
   "articles": [
     {
       "title": "Surge in heating oil prices after strikes on Iran",
@@ -562,6 +562,19 @@
       "ts": 1798903328000
     },
     {
+      "title": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+      "snippet": "\"We will keep going until all military objectives are completed,\" Trump said at a press conference at his Florida home Mar-a-Lago.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108579898-1798902011267-2027-01-02T145634Z_431367588_RC2EKPAWIFH6_RTRMADP_3_IRAN-CRISIS.JPG?v=1798902843&w=1920&h=1080",
+      "time": "Jan 2, 10:36 AM",
+      "coverage": 6,
+      "region": "world",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798904198000
+    },
+    {
       "title": "Escalation in Iran Puts 20% of Global Oil Supply at Risk",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/videos/2027-01-02/escalation-in-iran-puts-20-of-global-oil-supply-at-risk-video",
@@ -647,31 +660,6 @@
       "topic": "AI & chips",
       "why": "Asian chipmakers supply the AI boom, so this can move tech stocks in global funds.",
       "ts": 1798866020000
-    },
-    {
-      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-      "snippet": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108371248-17908780972026-07-14t014008z_1532514817_rc2adma8mkdn_rtrmadp_0_usa-rimpac.jpeg?v=1790878118&w=1920&h=1080",
-      "time": "Jan 1, 4:01 PM",
-      "coverage": 7,
-      "region": "world",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798837308000
-    },
-    {
-      "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
-      "snippet": "The precious metal could recover in the back half of next year if some of the current pressures abate.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564070-1796333370604-gettyimages-2300825446-SINGAPORE_VAULT.jpeg?v=1798640474&w=1920&h=1080",
-      "time": "Jan 1, 9:12 AM",
-      "region": "world",
-      "topic": "Metals & materials",
-      "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
-      "ts": 1798812729000
     }
   ],
   "articles_more": [
@@ -824,6 +812,18 @@
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
       "ts": 1798896812000
+    },
+    {
+      "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+      "snippet": "The precious metal could recover in the back half of next year if some of the current pressures abate.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564070-1796333370604-gettyimages-2300825446-SINGAPORE_VAULT.jpeg?v=1798640474&w=1920&h=1080",
+      "time": "Jan 1, 9:12 AM",
+      "region": "world",
+      "topic": "Metals & materials",
+      "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
+      "ts": 1798812729000
     },
     {
       "title": "US Drops ‘Mother of All Bombs’ as Iran War Escalates",
@@ -1040,14 +1040,14 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
@@ -1063,17 +1063,6 @@
     }
   ],
   "ticker": [
-    {
-      "time": "10:34 AM",
-      "title": "CNBC — Trump says Iran war will continue until U.S. has ‘total victory’",
-      "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
-      "ts": 1798904095000,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "snippet": "\"We will keep going until all military objectives are completed,\" Trump said at a press conference at his Florida home Mar-a-Lago.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108579898-1798902011267-2027-01-02T145634Z_431367588_RC2EKPAWIFH6_RTRMADP_3_IRAN-CRISIS.JPG?v=1798902843&w=1920&h=1080"
-    },
     {
       "time": "10:23 AM",
       "title": "Financial Times — Trump’s Iran strikes deepen rift with western allies",
@@ -1198,6 +1187,18 @@
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
       "snippet": "The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.",
       "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02biz-iran-shipping-oil-qvhz/02biz-iran-shipping-oil-qvhz-mediumSquareAt3X-v2.jpg"
+    },
+    {
+      "time": "12:25 AM",
+      "title": "Bloomberg — Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
+      "ts": 1798867512000,
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "snippet": "Iran said it was banning oil tankers from loading in and around the Persian Gulf and would target ports that violate the directive, escalating the risk for shipping in the region following fresh airstrikes that…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
     }
   ]
 }
