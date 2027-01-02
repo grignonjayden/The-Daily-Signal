@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 2, 2027, 5:32 AM ET",
+  "generated_at": "Jan 2, 2027, 5:34 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798885929281,
+  "updated_ts": 1798886066850,
   "articles": [
     {
       "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe",
@@ -822,20 +822,6 @@
       "ts": 1798783213000
     },
     {
-      "title": "US Suspends Hormuz Transit Support as Iran Strikes Resume",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
-      "snippet": "The US military has suspended security support for vessels seeking to cross the Strait of Hormuz in the aftermath of Washington’s latest airstrikes on Iran, raising the risk of fresh disruption to oil and gas flows…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Jan 2, 2:44 AM",
-      "coverage": 3,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798875877000
-    },
-    {
       "title": "Trump pins legacy on revival of Iran war",
       "source": "Financial Times",
       "url": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
@@ -847,6 +833,19 @@
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "ts": 1798862893000
+    },
+    {
+      "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
+      "source": "CP24",
+      "url": "https://www.cp24.com/news/world/2027/01/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14/",
+      "snippet": "Israeli strikes killed more than a dozen people across Gaza on Friday, including seven members of the same family, health officials said.",
+      "image": "https://www.cp24.com/resizer/v2/SHFRWNJK7JFG3L3FWOMTV4MQNU.jpg?auth=95e506717bef7844867a4e974a579baa74a14ced2c5678fb8cf9a61636a9cfc6&smart=true&width=1400&height=933",
+      "time": "Jan 1, 5:12 PM",
+      "coverage": 3,
+      "region": "world",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798841562000
     },
     {
       "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
@@ -956,10 +955,10 @@
       "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
       "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html",
-      "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
       "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
       "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-      "https://www.theglobeandmail.com/business/article-us-ai-china-chip-export-crackdown-bill/"
+      "https://www.theglobeandmail.com/business/article-us-ai-china-chip-export-crackdown-bill/",
+      "https://www.cp24.com/news/world/2027/01/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14/"
     ],
     "banks": [
       "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
@@ -1065,14 +1064,14 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
@@ -1121,18 +1120,6 @@
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "snippet": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
       "image": "https://image.cnbcfm.com/api/v1/image/107078067-1655725789748-gettyimages-1241064424-TPRUDENCIO_220601_AVION_DELT_LLOB-28.jpeg?v=1744113888&w=1920&h=1080"
-    },
-    {
-      "time": "2:44 AM",
-      "title": "Bloomberg — US Suspends Hormuz Transit Support as Iran Strikes Resume",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
-      "ts": 1798875877000,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "snippet": "The US military has suspended security support for vessels seeking to cross the Strait of Hormuz in the aftermath of Washington’s latest airstrikes on Iran, raising the risk of fresh disruption to oil and gas flows…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     },
     {
       "time": "1:35 AM",
