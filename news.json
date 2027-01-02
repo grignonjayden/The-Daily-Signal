@@ -1,22 +1,8 @@
 {
-  "generated_at": "Jan 2, 2027, 10:31 AM ET",
+  "generated_at": "Jan 2, 2027, 10:33 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798903883115,
+  "updated_ts": 1798903998373,
   "articles": [
-    {
-      "title": "LeBlanc says Canada won’t accept bad trade deal despite new U.S. tariff threat",
-      "source": "CTV News",
-      "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat/",
-      "snippet": "Dominic LeBlanc, the Minister responsible for Canada-U.S. trade, says the latest tariff threat from Washington will not pressure his government into signing a trade deal that is detrimental to the country.",
-      "image": "https://www.ctvnews.ca/resizer/v2/YMPBLBPIPRH6RJCOV5PXZAL43E.jpg?auth=7953fbb0c940b2e756f62ea5f1abff0d2e254813bb132106ab349e8e8e12bfda&smart=true&width=1804&height=1015",
-      "time": "Jan 2, 8:05 AM",
-      "coverage": 5,
-      "region": "ca",
-      "canus": true,
-      "topic": "Trade",
-      "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
-      "ts": 1798895135000
-    },
     {
       "title": "Surge in heating oil prices after strikes on Iran",
       "source": "BBC",
@@ -29,6 +15,20 @@
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
       "ts": 1798900758000
+    },
+    {
+      "title": "LeBlanc says Canada won’t accept bad trade deal despite new U.S. tariff threat",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat/",
+      "snippet": "Dominic LeBlanc, the Minister responsible for Canada-U.S. trade, says the latest tariff threat from Washington will not pressure his government into signing a trade deal that is detrimental to the country.",
+      "image": "https://www.ctvnews.ca/resizer/v2/YMPBLBPIPRH6RJCOV5PXZAL43E.jpg?auth=7953fbb0c940b2e756f62ea5f1abff0d2e254813bb132106ab349e8e8e12bfda&smart=true&width=1804&height=1015",
+      "time": "Jan 2, 8:05 AM",
+      "coverage": 4,
+      "region": "ca",
+      "canus": true,
+      "topic": "Trade",
+      "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
+      "ts": 1798895135000
     },
     {
       "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
@@ -51,7 +51,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Jan 1, 11:30 AM",
-      "coverage": 9,
+      "coverage": 8,
       "region": "ca",
       "canus": true,
       "topic": "Trade",
@@ -129,7 +129,7 @@
       "snippet": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
       "image": "https://image.cnbcfm.com/api/v1/image/107078067-1655725789748-gettyimages-1241064424-TPRUDENCIO_220601_AVION_DELT_LLOB-28.jpeg?v=1744113888&w=1920&h=1080",
       "time": "Jan 2, 10:22 AM",
-      "coverage": 12,
+      "coverage": 13,
       "region": "world",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -142,7 +142,7 @@
       "snippet": "Tehran has retaliated with strikes against Israel and Gulf after supreme leader targeted",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8787414c-ecf2-4918-8bbc-da455a68b5e3.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "time": "Jan 2, 10:01 AM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -195,7 +195,7 @@
       "snippet": "Dominic LeBlanc, the Minister responsible for Canada-U.S. trade, says the latest tariff threat from Washington will not pressure his government into signing a trade deal that is detrimental to the country.",
       "image": "https://www.ctvnews.ca/resizer/v2/YMPBLBPIPRH6RJCOV5PXZAL43E.jpg?auth=7953fbb0c940b2e756f62ea5f1abff0d2e254813bb132106ab349e8e8e12bfda&smart=true&width=1804&height=1015",
       "time": "Jan 2, 8:05 AM",
-      "coverage": 5,
+      "coverage": 4,
       "region": "ca",
       "canus": true,
       "topic": "Trade",
@@ -210,7 +210,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Jan 1, 11:30 AM",
-      "coverage": 9,
+      "coverage": 8,
       "region": "ca",
       "canus": true,
       "topic": "Trade",
@@ -366,11 +366,24 @@
       "snippet": "Tehran has retaliated with strikes against Israel and Gulf after supreme leader targeted",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8787414c-ecf2-4918-8bbc-da455a68b5e3.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "time": "Jan 2, 10:01 AM",
-      "coverage": 7,
+      "coverage": 8,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "ts": 1798902100000
+    },
+    {
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "snippet": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+      "time": "Jan 2, 9:05 AM",
+      "coverage": 6,
+      "region": "us",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798898709000
     },
     {
       "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
@@ -384,19 +397,6 @@
       "topic": "Markets",
       "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
       "ts": 1798896252000
-    },
-    {
-      "title": "What we know about US and Israel's latest strikes on Iran",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "snippet": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
-      "time": "Jan 2, 9:05 AM",
-      "coverage": 5,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798898709000
     },
     {
       "title": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
@@ -459,18 +459,6 @@
       "ts": 1798866021000
     },
     {
-      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-      "snippet": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
-      "time": "Jan 1, 12:22 PM",
-      "region": "us",
-      "topic": "AI & chips",
-      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
-      "ts": 1798824130000
-    },
-    {
       "title": "Homebuilder sentiment about the housing market has reached a 15-year low",
       "source": "NPR",
       "url": "https://www.npr.org/2027/01/01/nx-s1-6082812/homebuilder-sentiment-about-the-housing-market-has-reached-a-15-year-low",
@@ -517,6 +505,18 @@
       "topic": "Taxes & budgets",
       "why": "This can move bond yields and the U.S. stocks many RRSPs and TFSAs hold.",
       "ts": 1798812005000
+    },
+    {
+      "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
+      "snippet": "Once coveted for its celebrity-like status, the top job at many regional and community banks is losing candidates to more glamorous areas of finance.",
+      "image": "https://images.wsj.net/im-16984517",
+      "time": "Jan 1, 5:30 AM",
+      "region": "us",
+      "topic": "Banks",
+      "why": "Trouble or strength at U.S. lenders often carries over to Canadian bank stocks.",
+      "ts": 1798799400000
     }
   ],
   "articles_world": [
@@ -553,7 +553,7 @@
       "snippet": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
       "image": "https://image.cnbcfm.com/api/v1/image/107078067-1655725789748-gettyimages-1241064424-TPRUDENCIO_220601_AVION_DELT_LLOB-28.jpeg?v=1744113888&w=1920&h=1080",
       "time": "Jan 2, 10:22 AM",
-      "coverage": 12,
+      "coverage": 13,
       "region": "world",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -658,19 +658,6 @@
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "ts": 1798837308000
-    },
-    {
-      "title": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/money/2027/jan/01/energy-bills-shock-savings-tax-changes-uk-households-2027",
-      "snippet": "<p>The year gets off to a punishing start with a 26% rise in the energy price cap, with higher taxes on unearned income due in April</p><p>Confidently predicting the biggest factors in planning household finances for…",
-      "image": "https://i.guim.co.uk/img/media/5e04a958709c0b359bc451916c593e51dc9814b4/744_123_4238_3390/master/4238.jpg?width=140&quality=85&auto=format&fit=max&s=0180cb12793e808e350c8059e772717b",
-      "time": "Jan 1, 5:00 AM",
-      "coverage": 2,
-      "region": "world",
-      "topic": "Taxes & budgets",
-      "why": "Big spending changes abroad can move bond yields and growth, which reach Canadian funds.",
-      "ts": 1798797617000
     },
     {
       "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
@@ -812,6 +799,18 @@
       "ts": 1798735380000
     },
     {
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "snippet": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
+      "time": "Jan 1, 12:22 PM",
+      "region": "us",
+      "topic": "AI & chips",
+      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
+      "ts": 1798824130000
+    },
+    {
       "title": "Oil Prices Expected to Jump When Trading Resumes After Latest Iran Strikes",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html",
@@ -839,29 +838,17 @@
       "ts": 1798894310000
     },
     {
-      "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2027/01/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14/",
-      "snippet": "Israeli strikes killed more than a dozen people across Gaza on Friday, including seven members of the same family, health officials said.",
-      "image": "https://www.cp24.com/resizer/v2/SHFRWNJK7JFG3L3FWOMTV4MQNU.jpg?auth=95e506717bef7844867a4e974a579baa74a14ced2c5678fb8cf9a61636a9cfc6&smart=true&width=1400&height=933",
-      "time": "Jan 1, 5:12 PM",
-      "coverage": 4,
-      "region": "world",
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "snippet": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108579892-1798902783303-108579892-1798881991294-gettyimages-2311944604-AA_02012027_3106826.jpg?v=1798902800&w=1920&h=1080",
+      "time": "Jan 2, 8:49 AM",
+      "coverage": 3,
+      "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798841562000
-    },
-    {
-      "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
-      "snippet": "Once coveted for its celebrity-like status, the top job at many regional and community banks is losing candidates to more glamorous areas of finance.",
-      "image": "https://images.wsj.net/im-16984517",
-      "time": "Jan 1, 5:30 AM",
-      "region": "us",
-      "topic": "Banks",
-      "why": "Trouble or strength at U.S. lenders often carries over to Canadian bank stocks.",
-      "ts": 1798799400000
+      "ts": 1798897750000
     },
     {
       "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
@@ -939,16 +926,16 @@
       "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html"
     ],
     "world": [
-      "https://www.ctvnews.ca/world/trumps-tariffs/article/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat/",
       "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
+      "https://www.ctvnews.ca/world/trumps-tariffs/article/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat/",
       "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
       "https://www.theglobeandmail.com/business/article-tariffs-auto-industry-furniture-makers-reaction/",
       "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
       "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
       "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=pls_whats_news_us_business_f",
       "https://www.bloomberg.com/news/videos/2027-01-02/us-drops-mother-of-all-bombs-as-iran-war-escalates-video",
-      "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
-      "https://www.cp24.com/news/world/2027/01/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14/"
+      "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1"
     ],
     "banks": [
       "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
@@ -993,7 +980,7 @@
       "snippet": "The move ends CUSMA carve-outs for auto parts, while new levies on copper and wood products threaten more industries.",
       "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/ba/bba7e29a-9759-5966-bc6e-793acd268879/6b36df6c339d8.image.jpg?resize=300%2C200",
       "time": "Dec 31, 4:00 PM",
-      "coverage": 6,
+      "coverage": 5,
       "region": "ca",
       "canus": true,
       "topic": "Trade with the U.S.",
@@ -1058,10 +1045,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en"
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
     {
@@ -1077,6 +1062,17 @@
   ],
   "ticker": [
     {
+      "time": "10:23 AM",
+      "title": "Financial Times — Trump’s Iran strikes deepen rift with western allies",
+      "url": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
+      "ts": 1798903388000,
+      "region": "us",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "snippet": "European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8e23e252-1009-4114-bb6c-533187d34ff6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+    },
+    {
       "time": "9:27 AM",
       "title": "WSJ Markets — Tesla Reports Annual Sales Record, Reversing Years of Declines",
       "url": "https://www.wsj.com/business/autos/tesla-reports-annual-sales-record-reversing-years-of-declines-1f32f16d?mod=pls_whats_news_us_business_f",
@@ -1086,6 +1082,17 @@
       "why": "This company is widely held, so news here can move U.S. index funds many Canadians own.",
       "snippet": "The automaker is still finding new ways to grow its customer base, even as its EV lineup shrinks.",
       "image": "https://images.wsj.net/im-63925480"
+    },
+    {
+      "time": "8:49 AM",
+      "title": "CNBC — Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "ts": 1798897750000,
+      "region": "us",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "snippet": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108579892-1798902783303-108579892-1798881991294-gettyimages-2311944604-AA_02012027_3106826.jpg?v=1798902800&w=1920&h=1080"
     },
     {
       "time": "8:33 AM",
@@ -1133,17 +1140,6 @@
       "snippet": "US forces dropped a GBU-43/B MOAB bomb on a tiny Iranian island as part of its renewed campaign against Iran, resorting to one of just a few of the aging weapons left in the US arsenal that military experts say…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "7:15 AM",
-      "title": "Financial Times — Trump’s Iran strikes deepen rift with western allies",
-      "url": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
-      "ts": 1798892103000,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "snippet": "European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8e23e252-1009-4114-bb6c-533187d34ff6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
     },
     {
       "time": "6:38 AM",
@@ -1201,18 +1197,6 @@
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
       "snippet": "The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.",
       "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02biz-iran-shipping-oil-qvhz/02biz-iran-shipping-oil-qvhz-mediumSquareAt3X-v2.jpg"
-    },
-    {
-      "time": "12:25 AM",
-      "title": "Bloomberg — Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
-      "ts": 1798867512000,
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "snippet": "Iran said it was banning oil tankers from loading in and around the Persian Gulf and would target ports that violate the directive, escalating the risk for shipping in the region following fresh airstrikes that…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
