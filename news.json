@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 2, 2027, 4:36 AM ET",
+  "generated_at": "Jan 2, 2027, 4:38 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798882570860,
+  "updated_ts": 1798882685981,
   "articles": [
     {
       "title": "LeBlanc says Canada won’t accept bad trade deal despite new U.S. tariff threat",
@@ -91,12 +91,12 @@
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "snippet": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
       "image": "https://image.cnbcfm.com/api/v1/image/108343444-1785534847210-260729-N-QP244-1122.jpeg?v=1785535017&w=1920&h=1080",
-      "time": "Jan 2, 4:28 AM",
+      "time": "Jan 2, 4:37 AM",
       "coverage": 4,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798882100000
+      "ts": 1798882675000
     },
     {
       "title": "After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions",
@@ -325,6 +325,19 @@
       "ts": 1798882412000
     },
     {
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "snippet": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108343444-1785534847210-260729-N-QP244-1122.jpeg?v=1785535017&w=1920&h=1080",
+      "time": "Jan 2, 4:37 AM",
+      "coverage": 4,
+      "region": "us",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798882675000
+    },
+    {
       "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
       "source": "Financial Times",
       "url": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
@@ -335,19 +348,6 @@
       "topic": "Trade",
       "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
       "ts": 1798866021000
-    },
-    {
-      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "snippet": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108343444-1785534847210-260729-N-QP244-1122.jpeg?v=1785535017&w=1920&h=1080",
-      "time": "Jan 2, 4:28 AM",
-      "coverage": 4,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798882100000
     },
     {
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
@@ -947,8 +947,8 @@
       "https://www.theglobeandmail.com/business/article-tariffs-auto-industry-furniture-makers-reaction/",
       "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=pls_whats_news_us_business_f",
       "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
-      "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
       "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
       "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
       "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
       "https://www.theglobeandmail.com/business/article-us-ai-china-chip-export-crackdown-bill/"
@@ -1067,6 +1067,18 @@
     }
   ],
   "ticker": [
+    {
+      "time": "4:28 AM",
+      "title": "Bloomberg — Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/oil-perpetual-futures-soar-on-crypto-platform-after-iran-strikes",
+      "ts": 1798882091000,
+      "region": "world",
+      "topic": "Crypto",
+      "why": "This matters if you hold coins, crypto ETFs or crypto-linked stocks.",
+      "snippet": "Oil-linked contracts surged on crypto derivatives platform Hyperliquid on Saturday after the US and Israel launched fresh strikes on Iran, offering an early indication of how energy markets could react when…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true
+    },
     {
       "time": "3:56 AM",
       "title": "CNBC — Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
