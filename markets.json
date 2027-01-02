@@ -1,118 +1,123 @@
 {
-  "generated_at": "Jan 1, 2027, 4:49 PM ET",
+  "generated_at": "Jan 2, 2027, 7:48 AM ET",
   "tldr": [
-    "Stock markets were closed Friday for New Year's Day. On Thursday, Canada's TSX fell 0.4% and the S&P 500 fell 0.9%.",
-    "The main story is a planned U.S. tariff increase on Canadian-made cars, to 35% from 25%. It has no start date, and talks continue this weekend.",
-    "Oil trading resumes Sunday at 6 PM ET, as Iran tensions stay high. The Toronto and New York stock markets reopen Monday, Jan. 4."
+    "Stock markets are closed until Monday. In Thursday's session, the last one, Canada's TSX fell 0.4% and the S&P 500 fell 0.9%.",
+    "The U.S. and Israel launched new strikes on Iran on Friday evening, and Iran fired back. Oil rose in limited weekend trading.",
+    "Regular oil trading reopens Sunday at 6 PM ET, and stock markets reopen Monday. Those will be the first full reactions to the strikes."
   ],
   "market_pulse": [
     {
       "index": "S&P 500",
-      "note": "Down 0.9% at Thursday's close, its fourth daily drop in a row. About 88% of its stocks fell after a report that the U.S. was weighing major strikes on Iran pushed up oil and interest rates (Associated Press via KOB 4).",
-      "detail": "This index tracks about 500 large U.S. companies, and many Canadian index funds hold it. When nearly everything falls together, the cause is usually market-wide. Owning more companies does not remove that kind of risk."
+      "note": "Down 0.9% at Thursday's close, its fourth daily drop in a row, as a report of possible U.S. strikes on Iran pushed up oil and interest rates. The strikes came Friday evening, so this price does not reflect them (CNBC; Associated Press via WPTF).",
+      "detail": "This index tracks about 500 large U.S. companies and sits inside many Canadian index funds. Wars and oil shocks are market-wide risks, so they can touch most companies at once. The first regular trading since the strikes is Monday."
     },
     {
       "index": "Nasdaq Composite",
-      "note": "Down about 1.0% at Thursday's close. Chip makers weighed on it ahead of a new U.S. law limiting China's access to advanced chips, and interest rates rose sharply (Associated Press via KOB 4).",
-      "detail": "The Nasdaq leans heavily on technology companies, so chip and interest rate news tends to move it more. It still gained 5.4% in 2026. Many Canadians own these companies through broad U.S. funds."
+      "note": "Down about 1.0% at Thursday's close. Technology and AI companies were the biggest drag on the market, on a day when U.S. bond yields jumped (Associated Press via WPTF).",
+      "detail": "The Nasdaq leans heavily on technology, so it is often more sensitive to interest rates. A stricter U.S. law on chip sales to China also took effect this weekend. Stock markets have not yet traded on that news."
     },
     {
       "index": "Dow Jones",
-      "note": "Down about 0.9% at Thursday's close. Higher oil prices and higher interest rates weighed on most large companies, and the report did not single out one stock (Associated Press via KOB 4).",
-      "detail": "The Dow follows just 30 large U.S. companies, so it gives a narrower picture than the S&P 500. It rose 3% in 2026, the least of the three main U.S. indexes. It trades again Monday."
+      "note": "Down about 0.9% at Thursday's close, in line with the S&P 500. Higher oil and higher bond yields weighed on most large companies (Associated Press via WPTF).",
+      "detail": "The Dow follows only 30 large U.S. companies, so it is a narrower picture than the S&P 500. It is still the number many news reports lead with. It trades again Monday."
     },
     {
       "index": "S&P/TSX (Canada)",
-      "note": "Down 0.4% at Thursday's close. Bank and technology shares slipped, which outweighed a 5.9% jump in base metals miners after the U.S. ordered a copper tariff (Canada News Media).",
-      "detail": "The S&P/TSX Composite is the broad Canadian market, held by many pensions and RRSP funds. Banks are a large part of it, so their weak days matter more than a small group's strong ones. It gained 10.9% in 2026."
+      "note": "Down 0.4% at Thursday's close. Bank and technology shares slipped, while energy rose 0.9% and base metals miners rose 5.9% after the U.S. ordered a copper tariff (Canada News Media).",
+      "detail": "The S&P/TSX Composite is the broad Canadian market, held by many pensions and RRSP funds. It has more energy companies than U.S. indexes do. That is one reason it can react differently when oil moves."
     }
   ],
   "themes": [
     {
-      "title": "U.S. car tariff: talks continue this weekend",
-      "summary": "The U.S. plans to raise its tariff on Canadian-made cars and core parts to 35% from 25%. Trade Minister Dominic LeBlanc said Friday it may start \"in a couple of weeks, if, in fact, it does\" (Canada News Media).",
+      "title": "New strikes on Iran push oil higher",
+      "summary": "U.S. oil rose nearly 8% on one weekend trading platform after the U.S. and Israel struck Iran. It had already gained 5.9% Thursday, to about C$117 a barrel (Reuters via Yahoo Finance).",
       "confidence": "developing",
-      "detail": "A tariff is a tax paid by the company bringing goods into the U.S. Cars that qualify under the CUSMA trade deal pay it only on their non-U.S. content. The autoworkers' union Unifor says it moves the industry in the wrong direction."
+      "detail": "Weekend trading is thin, so these prices can change once regular trading reopens Sunday at 6 PM ET. Oil feeds into gas, heating and shipping costs. Higher oil can also bring in more money for Canadian producers."
     },
     {
-      "title": "UK pulls embassy staff from Iran",
-      "summary": "Britain temporarily withdrew its Tehran embassy staff Friday over security concerns. U.S. President Trump has said \"nothing imminent\" is planned against Iran, and regional ministers are expected in Tehran on Sunday (Al Jazeera; Iran International; The National).",
+      "title": "Gulf energy shipping is disrupted",
+      "summary": "Iran's Revolutionary Guards said oil tankers may not dock at Gulf terminals from 8:30 AM ET Saturday. QatarEnergy suspended all port operations and told ships to leave two ports (Al Jazeera; Business Recorder).",
       "confidence": "developing",
-      "detail": "U.S. crude oil rose about 6% Thursday to roughly C$117 a barrel. Oil feeds into gas prices, and CityNews reported Toronto gas was expected to jump 7 cents Saturday. Higher oil can also help Canadian producers."
+      "detail": "Before the war, about a fifth of the world's oil passed through the nearby Strait of Hormuz. How long the disruption lasts matters more than any one day's price. Canada produces its own oil, but pump prices here still follow world prices."
     },
     {
-      "title": "U.S. copper tariff starts with no Canadian exemption",
-      "summary": "A 15% U.S. tariff on refined copper took effect Friday and is set to double to 30% in 2028. More than 99% of Canada's refined copper exports went to the U.S. in 2024 (Business Examiner).",
-      "confidence": "confirmed",
-      "detail": "Quebec is the most exposed, because it has Canada's only integrated copper smelting and refining operation. Ottawa says it is reviewing the measure. Copper goes into wiring, homes and cars, so U.S. buyers could also face higher costs."
+      "title": "Canada still faces a higher U.S. car tariff",
+      "summary": "The U.S. plans to raise its tariff on Canadian-made vehicles and parts to 35% from 25%, with no start date announced. Talks are due to continue this weekend (CTV News via AM800).",
+      "confidence": "developing",
+      "detail": "A tariff is a tax paid by the company bringing the goods in. Cars that qualify under the CUSMA trade deal would pay it only on their non-U.S. parts. Prime Minister Mark Carney called the increase \"entirely unjustified\"."
     },
     {
-      "title": "2027 tax and savings limits are now in place",
-      "summary": "The yearly TFSA limit rose to C$7,500 from C$7,000 on Friday. The employee rate for the base Canada Pension Plan fell to 5.75% from 5.95%, and federal tax brackets rose 2.6% (Business Examiner).",
+      "title": "U.S. limits on chips for China become law",
+      "summary": "A law tightening limits on advanced chips and chipmaking equipment for China took effect Saturday without President Trump's signature. Beijing has warned it will respond with countermeasures (Reuters via Business Recorder).",
       "confidence": "confirmed",
-      "detail": "Unused TFSA room carries forward, so nobody loses it by waiting. Higher brackets mean a raise that only matches inflation is less likely to be taxed at a higher rate. These are tax rules, known as fiscal policy, and are separate from interest rates."
+      "detail": "Reuters has reported that China was considering new limits on rare earths, metals used in cars and electronics. That step is not confirmed. Chip makers are a large part of many U.S. funds that Canadians own."
     },
     {
-      "title": "Interest rates on bonds end the year higher",
-      "summary": "The yield on 10-year U.S. government bonds, the return investors earn, rose to about 5.2% Thursday from 5.06% a day earlier. Canada's 5-year yield rose to 3.52% (Associated Press via KOB 4; Bank of Canada).",
-      "confidence": "confirmed",
-      "detail": "Bond prices fall when yields rise. Fixed mortgage rates here tend to follow Canada's 5-year yield, though not day by day. The Bank of Canada's policy rate, now 2.75%, has a more direct effect on variable mortgages."
+      "title": "Costlier energy could complicate interest rates",
+      "summary": "Economist Mohamed El-Erian said continued attacks would raise energy costs, mortgage rates and inflation, and could tip the world closer to recession. That is one economist's view, not a settled outcome (BBC News).",
+      "confidence": "developing",
+      "detail": "Canada's inflation rate was 2.4% in November and the Bank of Canada's policy rate is 2.75%. U.S. inflation was 3.7%. El-Erian also described a better case, where growth stays strong even if inflation is high."
     }
   ],
   "sectors": [
     {
       "name": "Technology",
-      "note": "Lower at Thursday's close. A fund of U.S. technology stocks fell about 1.4%, with Microsoft down 1.1%, and Toronto's technology shares fell 1.1% as interest rates rose (Yahoo Finance; Canada News Media).",
+      "note": "Lower in Thursday's session, the last one. A fund of U.S. technology stocks fell about 1.4%, and Toronto's technology shares fell 1.1%, as bond yields jumped (Yahoo Finance; Canada News Media).",
       "momentum": 31,
-      "detail": "Technology is the largest part of the U.S. market, so it shapes many funds Canadians own. Higher interest rates can weigh on these shares. More of their expected profit is years away."
+      "detail": "Technology is the largest part of the U.S. market, so its bad days show up in many Canadian portfolios. Higher interest rates can weigh on these shares, because more of their expected profit is years away."
     },
     {
       "name": "Semiconductors",
-      "note": "A fund of chip makers fell 1.4% Thursday. A U.S. law limiting advanced chip sales to China was set to become law Friday without the president's signature, and Beijing has warned of countermeasures (Yahoo Finance; Reuters via Yahoo Finance).",
+      "note": "A fund of chip makers fell 1.4% Thursday, and Nvidia fell 1.3%. The new U.S. law limiting chip sales to China took effect Saturday, after that session (Yahoo Finance; Reuters via Business Recorder).",
       "momentum": 29,
-      "detail": "Semiconductors are the chips inside phones, cars and AI data centres. China is a big customer, so new limits could reduce sales for some companies. Supporters say the law protects U.S. security."
+      "detail": "Semiconductors are the chips inside phones, cars and AI data centres. New limits could reduce some companies' sales to China. Supporters say the law closes smuggling routes."
     },
     {
       "name": "Energy",
-      "note": "Canadian energy shares rose 0.9% Thursday as oil climbed on the Iran report, with Cenovus up 1.4%. A fund of U.S. energy companies was up only about 0.1% (Canada News Media; Yahoo Finance).",
-      "momentum": 56,
-      "detail": "Energy is a big part of the Canadian market, one reason Toronto and New York can have different days. Energy shares often follow oil, but not by the same amount. Oil can also fall back if tensions ease."
+      "note": "Toronto's energy shares rose 0.9% Thursday as oil jumped, with Canadian Natural Resources up 0.9%. A fund of U.S. energy companies gained about 0.1%. Both closed before the strikes on Iran (Canada News Media; Yahoo Finance).",
+      "momentum": 57,
+      "detail": "Energy is a big part of the Canadian market. Energy shares often move with oil, but not by the same amount. Oil can also fall quickly if tensions ease."
     },
     {
       "name": "Financials",
       "note": "Toronto's financial shares fell 1.2% Thursday, with Royal Bank down 1.1% and National Bank down 1.4%. A fund of U.S. financial companies fell about 1.0%. No bank-specific cause was reported (Canada News Media; Yahoo Finance).",
       "momentum": 36,
-      "detail": "Canada's big banks sit in many dividend funds and pension plans. Their results depend on loans, interest rates and the health of the economy. One day's move says little about any of those."
+      "detail": "Canada's big banks are held in many dividend funds and pension plans. Their results depend on loans, interest rates and the health of the economy. One day's move says little about those."
     }
   ],
   "watch_list": [
     {
-      "topic": "The notice that would start the car tariff",
-      "why": "The 35% rate needs a notice in the U.S. Federal Register before it applies. Ottawa gave the U.S. a detailed proposal Thursday, and LeBlanc said the two sides will keep talking this weekend (Canada News Media).",
-      "confidence": "developing",
-      "detail": "Prime Minister Mark Carney has said Canada would respond if the tariff takes effect, but not how. Ontario Premier Doug Ford wants a matching tariff on U.S. vehicles. That could protect jobs here, but could also raise some car prices."
+      "topic": "Oil reopens Sunday, stocks on Monday",
+      "why": "Regular oil trading resumes Sunday at 6 PM ET, and the Toronto and New York stock markets reopen Monday, Jan. 4. These are the first full sessions since the strikes (StockAnalysis; Canada News Media).",
+      "confidence": "confirmed",
+      "detail": "First moves after a long weekend can be larger than usual, and they sometimes reverse. U.S. House Democrats, who take control this weekend, say they will also advance a bill to end the war early next week."
     },
     {
-      "topic": "Iran meeting Sunday, markets reopen Monday",
-      "why": "Regional foreign ministers are expected in Tehran on Sunday. Oil trading resumes that day at 6 PM ET, and the TSX reopens Monday, Jan. 4 at 9:30 AM ET (Global Oil Shock; BBN Times).",
+      "topic": "A start date for the U.S. car tariff",
+      "why": "The 35% rate would take effect within a week of being posted in the U.S. Federal Register, the government's official notice board. No date has been given (Al Jazeera; CTV News via AM800).",
       "confidence": "developing",
-      "detail": "News can break while markets are closed, and prices adjust once trading restarts. That can make the first moves larger than usual. Oil matters to Canadians through fuel and shipping costs."
+      "detail": "Trade Minister Dominic LeBlanc says Canada will not accept a deal against its long-term interest, and that a good deal is still possible. Tariffs can affect jobs at Ontario plants as well as car prices."
     },
     {
       "topic": "Jobs reports Jan. 8, rate decisions Jan. 27",
-      "why": "Canada and the U.S. both report December jobs on Friday, Jan. 8. November unemployment was 6.4% here and 4.0% there. The Bank of Canada and the U.S. Federal Reserve both announce rates on Wednesday, Jan. 27 (Statistics Canada; U.S. Bureau of Labor Statistics; Bank of Canada; crypto.news).",
+      "why": "Canada and the U.S. both report December jobs on Friday, Jan. 8. November unemployment was 6.4% here. The Bank of Canada and the U.S. Federal Reserve both announce rates on Wednesday, Jan. 27 (Statistics Canada; U.S. Bureau of Labor Statistics; Bank of Canada; Federal Reserve).",
       "confidence": "confirmed",
-      "detail": "The unemployment rate is the share of people in the labour force who are looking for work. Central banks weigh it alongside inflation when they set rates. Their choices reach households through mortgages, loans and savings accounts."
+      "detail": "Central banks weigh jobs and inflation when they set rates. Higher oil prices can make that harder by pushing inflation up while slowing spending. Their choices reach households through mortgages, loans and savings accounts."
     }
   ],
   "daily_signal": {
     "story": {
-      "title": "Canada, U.S. keep talking as car tariff looms",
-      "summary": "The U.S. plans to raise its tariff on Canadian-made cars and core parts to 35% from 25%. No start date is set. Trade Minister Dominic LeBlanc said Friday that talks would continue this weekend.",
-      "url": "https://canadanewsmedia.ca/leblanc-us-trade-talks-weekend-auto-tariff",
-      "source": "Canada News Media"
+      "title": "New strikes on Iran put oil prices in focus",
+      "summary": "The U.S. and Israel launched new strikes on Iran, and Iran fired missiles in response. Oil had already jumped about 7% on Thursday. Higher oil can raise gas and shipping costs for Canadians.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+      "source": "Al Jazeera"
     },
-    "canada": null
+    "canada": {
+      "title": "U.S. plans 35% tariff on Canadian cars",
+      "summary": "The U.S. ordered its tariff on Canadian-made vehicles and parts raised to 35% from 25%. No start date has been announced, and trade talks are due to continue this weekend.",
+      "url": "https://www.am800cklw.com/news/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat/",
+      "source": "CTV News via AM800"
+    }
   },
   "week_review": {
     "title": "Week in review · Dec 28–Jan 1",
@@ -142,44 +147,68 @@
   },
   "sources": [
     {
+      "title": "Al Jazeera — U.S. and Israel attack Iran again: what we know so far (Jan 2, 2027)",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    },
+    {
+      "title": "Reuters via Yahoo Finance — Renewed attacks on Iran put upward pressure on oil (Jan 2, 2027)",
+      "url": "https://finance.yahoo.com/energy/articles/renewed-attacks-iran-put-fresh-042517201.html"
+    },
+    {
+      "title": "StockAnalysis — U.S. and Israel resume war on Iran, oil jumps in weekend trading (Jan 2, 2027)",
+      "url": "https://stockanalysis.com/news/us-israel-resume-iran-war-oil-jumps/"
+    },
+    {
+      "title": "Business Recorder — QatarEnergy suspends all port operations (Jan 2, 2027)",
+      "url": "https://brecorder.com/news/40456471/qatarenergy-suspends-all-port-operations-until-further-notice"
+    },
+    {
+      "title": "BBC News — Middle East conflict could tip world closer to recession, economist warns (Jan 2, 2027)",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o"
+    },
+    {
+      "title": "CTV News via AM800 — LeBlanc says Canada won't accept bad trade deal (Jan 1, 2027)",
+      "url": "https://www.am800cklw.com/news/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat/"
+    },
+    {
+      "title": "Al Jazeera — U.S. raises tariffs on Canadian autos to 35% (Jan 1, 2027)",
+      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+    },
+    {
+      "title": "Reuters via Business Recorder — U.S. restricts China's access to AI chips (Jan 2, 2027)",
+      "url": "https://www.brecorder.com/news/40456447/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal"
+    },
+    {
+      "title": "Associated Press via WPTF — Markets slide to close out 2026 (Dec 31, 2026)",
+      "url": "https://www.wptf.com/2026/12/31/20344/"
+    },
+    {
+      "title": "CNBC — Stocks end 2026 on four-day losing streak (Dec 31, 2026)",
+      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Statistics Canada — Consumer Price Index, November 2026",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401"
+    },
+    {
+      "title": "U.S. Bureau of Labor Statistics — Consumer prices, November 2026",
+      "url": "https://www.bls.gov/opub/ted/2026/consumer-prices-up-3-7-percent-over-the-year-ended-november-2026.htm"
+    },
+    {
+      "title": "U.S. Bureau of Labor Statistics — January 2027 release schedule",
+      "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    },
+    {
+      "title": "Federal Reserve — Minutes of the Dec. 8–9, 2026 meeting",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    },
+    {
       "title": "Canada News Media — LeBlanc says U.S. trade talks continue this weekend (Jan 1, 2027)",
       "url": "https://canadanewsmedia.ca/leblanc-us-trade-talks-weekend-auto-tariff"
     },
     {
-      "title": "Global News — U.S. tariff hike moves auto sector in 'wrong direction,' union says (Jan 1, 2027)",
-      "url": "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/"
-    },
-    {
-      "title": "Bernama — Carney calls U.S. auto tariff increase unjustified (Jan 1, 2027)",
-      "url": "https://www.bernama.com/en/world/news.php?id=2653895"
-    },
-    {
-      "title": "Al Jazeera — Iran war live: Tehran to host regional talks; UK withdraws embassy staff (Jan 1, 2027)",
-      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
-    },
-    {
-      "title": "Iran International — UK withdraws embassy staff from Iran (Jan 1, 2027)",
-      "url": "https://www.iranintl.com/en/202701010593"
-    },
-    {
-      "title": "The National — Trump on Iran strikes: 'nothing imminent' (Jan 1, 2027)",
-      "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
-    },
-    {
-      "title": "Global Oil Shock — Brent last close and when trading resumes (Jan 1, 2027)",
-      "url": "https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/"
-    },
-    {
-      "title": "CityNews — Toronto gas prices to jump 7 cents Saturday (Jan 1, 2027)",
-      "url": "https://toronto.citynews.ca/2027/01/01/toronto-gta-gas-prices-2027-spike/"
-    },
-    {
       "title": "Business Examiner — 15% U.S. copper tariff starts Friday (Jan 1, 2027)",
       "url": "https://businessexaminer.ca/bc-news/item/15-u-s-copper-tariff-starts-friday-teck-says-it/"
-    },
-    {
-      "title": "Business Examiner — 2027 tax brackets, TFSA limit, CPP and EI",
-      "url": "https://businessexaminer.ca/january-1-money-changes/"
     },
     {
       "title": "Associated Press via KOB 4 — Markets slide to close out 2026 (Dec 31, 2026)",
@@ -198,24 +227,8 @@
       "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
     },
     {
-      "title": "Reuters via Yahoo Finance — U.S. chip curbs on China set to become law (Jan 1, 2027)",
-      "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html"
-    },
-    {
-      "title": "Bank of Canada — Benchmark bond yields",
-      "url": "https://www.bankofcanada.ca/rates/interest-rates/bond-yields/benchmark-bond-yields/"
-    },
-    {
       "title": "Bank of Canada — Policy rate raised to 2¾%, Dec 9, 2026",
       "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
-    },
-    {
-      "title": "Federal Reserve — Rate decision, Dec 9, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-    },
-    {
-      "title": "U.S. Bureau of Labor Statistics — Jobs report, November 2026",
-      "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
     },
     {
       "title": "Statistics Canada — Unemployment rate, November 2026",
@@ -250,14 +263,6 @@
       "url": "https://finance.yahoo.com/quote/%5EGSPTSE"
     },
     {
-      "title": "Yahoo Finance — U.S. 10-year yield",
-      "url": "https://finance.yahoo.com/quote/%5ETNX"
-    },
-    {
-      "title": "Yahoo Finance — WTI crude",
-      "url": "https://finance.yahoo.com/quote/CL%3DF"
-    },
-    {
       "title": "Yahoo Finance — U.S. dollar / Canadian dollar",
       "url": "https://finance.yahoo.com/quote/CAD%3DX"
     },
@@ -276,6 +281,10 @@
     {
       "title": "Yahoo Finance — Financial sector fund (XLF)",
       "url": "https://finance.yahoo.com/quote/XLF"
+    },
+    {
+      "title": "Yahoo Finance — Nvidia",
+      "url": "https://finance.yahoo.com/quote/NVDA"
     }
   ]
 }
