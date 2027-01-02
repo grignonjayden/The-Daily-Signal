@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 2, 2027, 8:08 AM ET",
+  "generated_at": "Jan 2, 2027, 8:09 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798895280107,
+  "updated_ts": 1798895394702,
   "articles": [
     {
       "title": "LeBlanc says Canada won’t accept bad trade deal despite new U.S. tariff threat",
@@ -137,6 +137,18 @@
       "ts": 1798889917000
     },
     {
+      "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+      "snippet": "<p>Four ex-policymakers voice concerns over UK’s record on tackling inflation amid forecasts it could reach 5% next year</p><ul><li><p><a…",
+      "image": "https://i.guim.co.uk/img/media/1de633a37f63706bfa1bf28ef313ee24ceddf3a2/279_0_4874_3900/master/4874.jpg?width=140&quality=85&auto=format&fit=max&s=72861cb753cdd5acef17fb4b5cb05d41",
+      "time": "Jan 2, 8:00 AM",
+      "region": "world",
+      "topic": "Interest rates",
+      "why": "Rate moves abroad can shift bond yields, which feed into Canadian mortgage rates.",
+      "ts": 1798894848000
+    },
+    {
       "title": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
@@ -173,18 +185,6 @@
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "ts": 1798892103000
-    },
-    {
-      "title": "Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy",
-      "snippet": "<p>Entrepreneurs are taking their chances, spending on rent, machines and ingredients, and it’s paying off</p><p>It’s been a hard few years for US small businesses. High <a…",
-      "image": "https://i.guim.co.uk/img/media/0cba5d3fd8c9f8230198d400722404b806670698/1094_556_6184_4948/master/6184.jpg?width=140&quality=85&auto=format&fit=max&s=e690f50a25b253613b376d02bbbed9bd",
-      "time": "Jan 2, 7:00 AM",
-      "region": "us",
-      "topic": "Economy",
-      "why": "When the U.S. economy shifts, Canadian exports and stocks usually feel it.",
-      "ts": 1798891249000
     }
   ],
   "articles_ca": [
@@ -561,6 +561,18 @@
       "ts": 1798889917000
     },
     {
+      "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+      "snippet": "<p>Four ex-policymakers voice concerns over UK’s record on tackling inflation amid forecasts it could reach 5% next year</p><ul><li><p><a…",
+      "image": "https://i.guim.co.uk/img/media/1de633a37f63706bfa1bf28ef313ee24ceddf3a2/279_0_4874_3900/master/4874.jpg?width=140&quality=85&auto=format&fit=max&s=72861cb753cdd5acef17fb4b5cb05d41",
+      "time": "Jan 2, 8:00 AM",
+      "region": "world",
+      "topic": "Interest rates",
+      "why": "Rate moves abroad can shift bond yields, which feed into Canadian mortgage rates.",
+      "ts": 1798894848000
+    },
+    {
       "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
@@ -907,12 +919,12 @@
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "snippet": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
       "image": "https://image.cnbcfm.com/api/v1/image/108343444-1785534847210-260729-N-QP244-1122.jpeg?v=1785535017&w=1920&h=1080",
-      "time": "Jan 2, 7:38 AM",
+      "time": "Jan 2, 8:09 AM",
       "coverage": 3,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798893505000
+      "ts": 1798895380000
     },
     {
       "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
@@ -990,6 +1002,7 @@
       "https://www.thestar.com/business/how-the-discovery-channel-mega-hit-dirty-jobs-launched-the-careers-of-two-montrealers/article_82f366dd-774e-4b41-af3c-c78ac6333c7f.html"
     ],
     "rates": [
+      "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
       "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html"
     ],
     "bonds": [
@@ -1141,8 +1154,8 @@
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
     "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en"
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
     {
@@ -1158,10 +1171,10 @@
   ],
   "ticker": [
     {
-      "time": "7:38 AM",
+      "time": "8:09 AM",
       "title": "CNBC — Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "ts": 1798893505000,
+      "ts": 1798895380000,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
