@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 2, 2027, 10:57 AM ET",
+  "generated_at": "Jan 2, 2027, 10:59 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798905423572,
+  "updated_ts": 1798905564311,
   "articles": [
     {
       "title": "Surge in heating oil prices after strikes on Iran",
@@ -649,18 +649,6 @@
       "ts": 1798858800000
     },
     {
-      "title": "Penguin Random House owner targets AI earnings boost",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
-      "snippet": "Bertelsmann’s outgoing CEO Thomas Rabe expects the technology to deliver huge cost savings",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4a376358-e2d8-4d87-931c-9c8a72f04f2b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "time": "Jan 2, 12:00 AM",
-      "region": "world",
-      "topic": "AI & chips",
-      "why": "Asian chipmakers supply the AI boom, so this can move tech stocks in global funds.",
-      "ts": 1798866020000
-    },
-    {
       "title": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/money/2027/jan/01/energy-bills-shock-savings-tax-changes-uk-households-2027",
@@ -912,7 +900,6 @@
     "companies": [
       "https://www.ft.com/content/1aff7b05-fdfb-4e57-bd17-b3e7ee918444?syn-25a6b1a6=1",
       "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
-      "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
       "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
       "https://www.theglobeandmail.com/business/article-rogers-sugar-ceo-mike-walton-qa-trade-weather/"
     ],
@@ -1065,6 +1052,17 @@
   ],
   "ticker": [
     {
+      "time": "10:56 AM",
+      "title": "New York Times — After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions",
+      "url": "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html",
+      "ts": 1798905377000,
+      "region": "world",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "snippet": "The resumption of fighting in the region, home to some of the world’s busiest airports, threatened to set back aviation and tourism businesses that had started to recover.",
+      "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-airlines-mcjq/01iran-blog-airlines-mcjq-mediumSquareAt3X.jpg"
+    },
+    {
       "time": "10:34 AM",
       "title": "Financial Times — Trump pins legacy on revival of Iran war",
       "url": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
@@ -1188,17 +1186,6 @@
       "snippet": "Oil-linked contracts surged on crypto derivatives platform Hyperliquid on Saturday after the US and Israel launched fresh strikes on Iran, offering an early indication of how energy markets could react when…",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true
-    },
-    {
-      "time": "2:55 AM",
-      "title": "New York Times — After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions",
-      "url": "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html",
-      "ts": 1798876513000,
-      "region": "world",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "snippet": "The resumption of fighting in the region, home to some of the world’s busiest airports, threatened to set back aviation and tourism businesses starting to recover.",
-      "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-airlines-mcjq/01iran-blog-airlines-mcjq-mediumSquareAt3X.jpg"
     }
   ]
 }
