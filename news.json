@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 2, 2027, 3:45 AM ET",
+  "generated_at": "Jan 2, 2027, 3:47 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798879544738,
+  "updated_ts": 1798879659761,
   "articles": [
     {
       "title": "LeBlanc says Canada won’t accept bad trade deal despite new U.S. tariff threat",
@@ -24,7 +24,7 @@
       "snippet": "Markets watch for strikes on energy sites after latest U.S., Israeli strikes on Iran",
       "image": "https://www.theglobeandmail.com/resizer/v2/LVUH6UPPI5DY3P2PSZ5KY2SEMA.JPG?auth=e949be9714c5057ba0dab5d0835214cb318b6bd1e17bf337ddf774ec0ff6ff9d&smart=true&width=2595&height=1730",
       "time": "Jan 1, 11:31 PM",
-      "coverage": 9,
+      "coverage": 8,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
@@ -138,6 +138,19 @@
       "ts": 1798876512000
     },
     {
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "snippet": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
+      "time": "Jan 1, 12:22 PM",
+      "coverage": 2,
+      "region": "us",
+      "topic": "AI & chips",
+      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
+      "ts": 1798824130000
+    },
+    {
       "title": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/world/russia-wants-to-crush-ukraines-economy-businesses-are-putting-up-a-fight-ec5de204?mod=rss_worldnews",
@@ -173,19 +186,6 @@
       "topic": "Markets",
       "why": "Overseas markets often set the tone for the TSX open and move international funds.",
       "ts": 1798862830000
-    },
-    {
-      "title": "This 37-year-old leads the oilpatch’s latest spinoff. And he’s betting his own money on the venture",
-      "source": "Financial Post",
-      "url": "https://financialpost.com/energy/oil-gas/executives-bet-own-money-on-oilpatch-spinoff/",
-      "snippet": "'If you lose money, we're losing money alongside you,' says Brendan Paton",
-      "image": "https://financialpost.com/wp-content/uploads/sites/3/2027/01/logan-1230-ph.jpg",
-      "time": "Jan 1, 6:00 AM",
-      "coverage": 2,
-      "region": "ca",
-      "topic": "Energy",
-      "why": "Energy is one of the biggest parts of the TSX, and it shows up in gas and heating bills.",
-      "ts": 1798801200000
     }
   ],
   "articles_ca": [
@@ -356,6 +356,7 @@
       "snippet": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
       "image": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
       "time": "Jan 1, 12:22 PM",
+      "coverage": 2,
       "region": "us",
       "topic": "AI & chips",
       "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
@@ -493,7 +494,7 @@
       "snippet": "Markets watch for strikes on energy sites after latest U.S., Israeli strikes on Iran",
       "image": "https://www.theglobeandmail.com/resizer/v2/LVUH6UPPI5DY3P2PSZ5KY2SEMA.JPG?auth=e949be9714c5057ba0dab5d0835214cb318b6bd1e17bf337ddf774ec0ff6ff9d&smart=true&width=2595&height=1730",
       "time": "Jan 1, 11:31 PM",
-      "coverage": 9,
+      "coverage": 8,
       "region": "world",
       "topic": "Energy",
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
@@ -941,8 +942,8 @@
       "https://www.wsj.com/buyside/personal-finance/banking/best-high-yield-savings-account?mod=rss_worldnews"
     ],
     "companies": [
-      "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
       "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
       "https://www.theglobeandmail.com/business/article-rogers-sugar-ceo-mike-walton-qa-trade-weather/",
       "https://www.thestar.com/news/world/asia/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law/article_d4bf142c-100d-5572-8dcf-e7ca37bc257d.html",
       "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning"
@@ -1127,13 +1128,13 @@
     },
     {
       "time": "Jan 1",
-      "title": "Financial Times — US and Israel launch strikes against Iran as Middle East war reignites",
+      "title": "Financial Times — US and Israel launch strikes on Iran as Middle East war reignites",
       "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
       "ts": 1798845286000,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "snippet": "Tehran vows to retaliate after Supreme Leader Mojtaba Khamenei is targeted in attacks",
+      "snippet": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9acb193a-d5d4-4c9a-b096-efcbbbfb4181.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
     },
     {
