@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 2, 2027, 8:57 AM ET",
+  "generated_at": "Jan 2, 2027, 8:59 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798898253699,
+  "updated_ts": 1798898369079,
   "articles": [
     {
       "title": "LeBlanc says Canada won’t accept bad trade deal despite new U.S. tariff threat",
@@ -397,6 +397,18 @@
       "ts": 1798891249000
     },
     {
+      "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+      "snippet": "In Greg Abel's first year as CEO, Berkshire Hathaway's Class A shares outperformed the S&P 500 index, with dividends included, by 9.1 percentage points.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108140490-1746283733049-BUFFETT_3.jpg?v=1747341825&w=1920&h=1080",
+      "time": "Jan 2, 8:24 AM",
+      "region": "us",
+      "topic": "Markets",
+      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
+      "ts": 1798896252000
+    },
+    {
       "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
       "source": "Financial Times",
       "url": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
@@ -765,18 +777,6 @@
       "ts": 1798751029000
     },
     {
-      "title": "Wall Street's last test of 2026",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
-      "snippet": "The release of the Federal Reserve's December meeting minutes highlighted the hawkish stance of policymakers.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108567656-1796846618515-gettyimages-2309056831-6k4a3864_x79iafwd.jpeg?v=1796846669&w=1920&h=1080",
-      "time": "Dec 31, 6:22 AM",
-      "region": "us",
-      "topic": "Markets",
-      "why": "U.S. stocks are a large part of most Canadian RRSPs, TFSAs and pensions.",
-      "ts": 1798716120000
-    },
-    {
       "title": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
@@ -993,6 +993,7 @@
   ],
   "sections": {
     "stocks": [
+      "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
       "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
       "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
       "https://www.ctvnews.ca/business/article/sptsx-composite-index-down-140-points-us-markets-also-down/",
@@ -1000,7 +1001,6 @@
       "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
       "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main",
       "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
-      "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
       "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main"
     ],
     "economy": [
