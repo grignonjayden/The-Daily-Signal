@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 6:58 PM ET",
+  "generated_at": "Jan 1, 2027, 7:01 PM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798847931358,
+  "updated_ts": 1798848068626,
   "articles": [
     {
       "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe",
@@ -669,20 +669,6 @@
   ],
   "articles_more": [
     {
-      "title": "S&P/TSX composite index down 140 points, U.S. markets also down",
-      "source": "CTV News",
-      "url": "https://www.ctvnews.ca/business/article/sptsx-composite-index-down-140-points-us-markets-also-down/",
-      "snippet": "Markets in Toronto and New York are off to a weak start on a light trading day as investors prepare to wrap up the year on Thursday.",
-      "image": "https://www.ctvnews.ca/resizer/v2/ZAKEVR2UWNNH5W4BFEBUG2HXVY.jpg?auth=55c19dfd02853b56da93668b441def6095c0b341db3dfc2a4eb7e284498cc892&smart=true&width=1400&height=933",
-      "time": "Dec 31, 12:59 PM",
-      "coverage": 3,
-      "region": "ca",
-      "canus": true,
-      "topic": "Markets",
-      "why": "This is the direct read on Canadian stocks, index funds and most pensions.",
-      "ts": 1798739965000
-    },
-    {
       "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
       "source": "WSJ Markets",
       "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main",
@@ -938,7 +924,6 @@
     "stocks": [
       "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
       "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
-      "https://www.ctvnews.ca/business/article/sptsx-composite-index-down-140-points-us-markets-also-down/",
       "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
       "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main",
       "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
@@ -1084,13 +1069,13 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
@@ -1128,18 +1113,6 @@
       "image": "https://images.wsj.net/im-93914533"
     },
     {
-      "time": "5:49 PM",
-      "title": "Bloomberg — US Launches Missile and Drone Strikes in Iran, Trump Says",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
-      "ts": 1798843776000,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "snippet": "The US launched missile and drone strikes against multiple targets in Iran in an attack “the likes of which has rarely been seen in the Modern Day Military Era,” President Donald Trump said Friday. Israel said it…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
-    },
-    {
       "time": "5:12 PM",
       "title": "CP24 — A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
       "url": "https://www.cp24.com/news/world/2027/01/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14/",
@@ -1149,17 +1122,6 @@
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "snippet": "Israeli strikes killed more than a dozen people across Gaza on Friday, including seven members of the same family, health officials said.",
       "image": "https://www.cp24.com/resizer/v2/SHFRWNJK7JFG3L3FWOMTV4MQNU.jpg?auth=95e506717bef7844867a4e974a579baa74a14ced2c5678fb8cf9a61636a9cfc6&smart=true&width=1400&height=933"
-    },
-    {
-      "time": "4:57 PM",
-      "title": "Financial Times — US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
-      "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
-      "ts": 1798840665000,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "snippet": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8fc64e70-9daf-479b-9af3-7786753b41c1.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
     },
     {
       "time": "4:28 PM",
