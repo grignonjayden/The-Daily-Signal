@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 2, 2027, 1:09 AM ET",
+  "generated_at": "Jan 2, 2027, 1:11 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798870194316,
+  "updated_ts": 1798870309203,
   "articles": [
     {
       "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe",
@@ -55,6 +55,20 @@
       "topic": "Trade",
       "why": "Most Canadian exports go to the U.S., so this can affect jobs, prices and TSX companies.",
       "ts": 1798847940000
+    },
+    {
+      "title": "Iran Says Will Target Gulf Oil Terminals If Ships Dock After 5pm",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
+      "snippet": "Iran said it was banning oil tankers from docking at terminals in the Persian Gulf and nearby ports from later on Saturday, and would target ports that violate the order, escalating the risk for shipping in the…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Jan 2, 12:25 AM",
+      "coverage": 2,
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "ts": 1798867512000
     },
     {
       "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
@@ -171,18 +185,6 @@
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "ts": 1798862893000
-    },
-    {
-      "title": "Penguin Random House owner targets AI earnings boost",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
-      "snippet": "Bertelsmann’s outgoing CEO Thomas Rabe expects the technology to deliver huge cost savings",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4a376358-e2d8-4d87-931c-9c8a72f04f2b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "time": "Jan 2, 12:00 AM",
-      "region": "world",
-      "topic": "AI & chips",
-      "why": "Asian chipmakers supply the AI boom, so this can move tech stocks in global funds.",
-      "ts": 1798866020000
     }
   ],
   "articles_ca": [
@@ -509,6 +511,20 @@
       "ts": 1798856760000
     },
     {
+      "title": "Iran Says Will Target Gulf Oil Terminals If Ships Dock After 5pm",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
+      "snippet": "Iran said it was banning oil tankers from docking at terminals in the Persian Gulf and nearby ports from later on Saturday, and would target ports that violate the order, escalating the risk for shipping in the…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Jan 2, 12:25 AM",
+      "coverage": 2,
+      "region": "world",
+      "topic": "Energy",
+      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
+      "ts": 1798867512000
+    },
+    {
       "title": "Indonesia’s Prabowo to Visit Ambani’s Refinery for Fuel Talks",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks",
@@ -634,19 +650,6 @@
       "topic": "AI & chips",
       "why": "Asian chipmakers supply the AI boom, so this can move tech stocks in global funds.",
       "ts": 1798787040000
-    },
-    {
-      "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
-      "snippet": "Ghana awarded contracts to China Railway No. 5 Engineering Group Co. to build a $3 billion expressway linking its two largest cities, as the West African nation steps up investment in infrastructure to spur economic…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Jan 1, 8:44 AM",
-      "region": "world",
-      "topic": "Public spending",
-      "why": "This can move U.S. companies and bond yields that Canadian funds are tied to.",
-      "ts": 1798811050000
     },
     {
       "title": "South Korea’s Exports Hit Record in 2026 on Chip Boom",
@@ -958,6 +961,7 @@
     "commodities": [
       "https://www.theglobeandmail.com/business/article-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/",
       "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
       "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks",
       "https://financialpost.com/energy/oil-gas/executives-bet-own-money-on-oilpatch-spinoff/",
       "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
@@ -1067,17 +1071,17 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/NATION?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
