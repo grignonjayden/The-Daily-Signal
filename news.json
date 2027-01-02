@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 2, 2027, 5:52 AM ET",
+  "generated_at": "Jan 2, 2027, 5:54 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798887131803,
+  "updated_ts": 1798887246804,
   "articles": [
     {
       "title": "LeBlanc says Canada won’t accept bad trade deal despite new U.S. tariff threat",
@@ -25,7 +25,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Jan 1, 11:30 AM",
-      "coverage": 11,
+      "coverage": 10,
       "region": "ca",
       "canus": true,
       "topic": "Trade",
@@ -177,17 +177,16 @@
       "ts": 1798804434000
     },
     {
-      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-      "snippet": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
-      "time": "Jan 1, 12:22 PM",
-      "coverage": 2,
-      "region": "us",
-      "topic": "AI & chips",
-      "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
-      "ts": 1798824130000
+      "title": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/world/russia-wants-to-crush-ukraines-economy-businesses-are-putting-up-a-fight-ec5de204?mod=rss_worldnews",
+      "snippet": "Supermarkets and shopping centers represent a new first line of defense against the Kremlin’s efforts to break Ukrainian morale.",
+      "image": "https://images.wsj.net/im-89710908",
+      "time": "Jan 1, 10:00 PM",
+      "region": "world",
+      "topic": "Economy",
+      "why": "Growth in big economies drives demand for Canadian oil, metals and grain.",
+      "ts": 1798858800000
     }
   ],
   "articles_ca": [
@@ -213,7 +212,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "fallback_image": true,
       "time": "Jan 1, 11:30 AM",
-      "coverage": 11,
+      "coverage": 10,
       "region": "ca",
       "canus": true,
       "topic": "Trade",
@@ -317,7 +316,6 @@
       "snippet": "A Q&A with CEO Mike Walton on how the company prepares for the unexpected",
       "image": "https://www.theglobeandmail.com/resizer/v2/PUPEJWSMZBAUZEUWK3ZXLS5EIE.JPG?auth=9667894361b4714fedf6d5075ffc55aad25fd11d74b3607bac597dfdb6dd651d&smart=true&width=6048&height=4024",
       "time": "Jan 1, 6:00 AM",
-      "coverage": 2,
       "region": "ca",
       "topic": "Companies",
       "why": "Company news like this can move the stock and the Canadian funds that hold it.",
@@ -370,7 +368,6 @@
       "snippet": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
       "image": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
       "time": "Jan 1, 12:22 PM",
-      "coverage": 2,
       "region": "us",
       "topic": "AI & chips",
       "why": "AI giants are a big slice of the S&P 500, which many RRSPs and TFSAs hold.",
@@ -656,6 +653,18 @@
       "ts": 1798812729000
     },
     {
+      "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+      "snippet": "<p>Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steel</p><p>High-carbon goods imported into the UK are to face financial penalties for the first time, based on their impact on…",
+      "image": "https://i.guim.co.uk/img/media/990c6efcbd756384530aa2d46fdff72bd1edc1b7/960_0_4566_3656/master/4566.jpg?width=140&quality=85&auto=format&fit=max&s=67544d45da4d09bf2b736b95b7c69be9",
+      "time": "Jan 1, 3:00 AM",
+      "region": "world",
+      "topic": "Trade",
+      "why": "Trade fights can raise prices here and move the global stocks in Canadian funds.",
+      "ts": 1798790413000
+    },
+    {
       "title": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
@@ -667,19 +676,6 @@
       "topic": "Economy",
       "why": "Growth in big economies drives demand for Canadian oil, metals and grain.",
       "ts": 1798779626000
-    },
-    {
-      "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
-      "source": "Toronto Star",
-      "url": "https://www.thestar.com/news/world/asia/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law/article_d4bf142c-100d-5572-8dcf-e7ca37bc257d.html",
-      "snippet": "BEIJING (AP) — China released a draft proposal Friday for a new comprehensive law addressing the use of artificial intelligence that sets legal and financial penalties for AI providers and requires them to control…",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/a6/7a6aa1bf-c78a-5648-a9ce-85774867f6e3/6a8bbe3f5708c.image.jpg?resize=300%2C200",
-      "time": "Jan 1, 2:04 AM",
-      "coverage": 2,
-      "region": "world",
-      "topic": "AI & chips",
-      "why": "Asian chipmakers supply the AI boom, so this can move tech stocks in global funds.",
-      "ts": 1798787040000
     }
   ],
   "articles_more": [
@@ -847,6 +843,19 @@
       "ts": 1798735380000
     },
     {
+      "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/world/asia/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law/article_d4bf142c-100d-5572-8dcf-e7ca37bc257d.html",
+      "snippet": "BEIJING (AP) — China released a draft proposal Friday for a new comprehensive law addressing the use of artificial intelligence that sets legal and financial penalties for AI providers and requires them to control…",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/a6/7a6aa1bf-c78a-5648-a9ce-85774867f6e3/6a8bbe3f5708c.image.jpg?resize=300%2C200",
+      "time": "Jan 1, 2:04 AM",
+      "coverage": 2,
+      "region": "world",
+      "topic": "AI & chips",
+      "why": "Asian chipmakers supply the AI boom, so this can move tech stocks in global funds.",
+      "ts": 1798787040000
+    },
+    {
       "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
@@ -956,8 +965,8 @@
       "https://www.wsj.com/buyside/personal-finance/banking/best-high-yield-savings-account?mod=rss_worldnews"
     ],
     "companies": [
-      "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
       "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
+      "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
       "https://www.theglobeandmail.com/business/article-rogers-sugar-ceo-mike-walton-qa-trade-weather/",
       "https://www.thestar.com/news/world/asia/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law/article_d4bf142c-100d-5572-8dcf-e7ca37bc257d.html",
       "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning"
@@ -1029,7 +1038,7 @@
       "snippet": "The move ends CUSMA carve-outs for auto parts, while new levies on copper and wood products threaten more industries.",
       "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/ba/bba7e29a-9759-5966-bc6e-793acd268879/6b36df6c339d8.image.jpg?resize=300%2C200",
       "time": "Dec 31, 4:00 PM",
-      "coverage": 7,
+      "coverage": 6,
       "region": "ca",
       "canus": true,
       "topic": "Trade with the U.S.",
@@ -1046,8 +1055,8 @@
           "url": "https://www.cp24.com/news/canada/2026/12/31/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts/"
         },
         {
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
         }
       ]
     },
