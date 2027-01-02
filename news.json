@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 2, 2027, 2:57 AM ET",
+  "generated_at": "Jan 2, 2027, 3:00 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798876676284,
+  "updated_ts": 1798876813853,
   "articles": [
     {
       "title": "LeBlanc says Canada won’t accept bad trade deal despite new U.S. tariff threat",
@@ -830,18 +830,6 @@
       "ts": 1798735380000
     },
     {
-      "title": "How the Global Economy Powered Right Through a Historic Oil Shock",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=rss_markets_main",
-      "snippet": "Decades of efficiency gains have cushioned companies and consumers from history’s biggest oil shock.",
-      "image": "https://images.wsj.net/im-39763773",
-      "time": "Dec 31, 9:00 PM",
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "ts": 1798768800000
-    },
-    {
       "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
@@ -965,8 +953,7 @@
       "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
       "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks",
       "https://financialpost.com/energy/oil-gas/executives-bet-own-money-on-oilpatch-spinoff/",
-      "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
-      "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=rss_markets_main"
+      "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html"
     ],
     "world": [
       "https://www.ctvnews.ca/world/trumps-tariffs/article/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat/",
@@ -1071,13 +1058,13 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
