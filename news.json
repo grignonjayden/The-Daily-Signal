@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 11:36 PM ET",
+  "generated_at": "Jan 1, 2027, 11:38 PM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798864585128,
+  "updated_ts": 1798864700175,
   "articles": [
     {
       "title": "LeBlanc says Canada won’t accept bad trade deal despite new U.S. tariff threat",
@@ -553,17 +553,17 @@
       "ts": 1798846966000
     },
     {
-      "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
-      "source": "CP24",
-      "url": "https://www.cp24.com/news/world/2027/01/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14/",
-      "snippet": "Israeli strikes killed more than a dozen people across Gaza on Friday, including seven members of the same family, health officials said.",
-      "image": "https://www.cp24.com/resizer/v2/SHFRWNJK7JFG3L3FWOMTV4MQNU.jpg?auth=95e506717bef7844867a4e974a579baa74a14ced2c5678fb8cf9a61636a9cfc6&smart=true&width=1400&height=933",
-      "time": "Jan 1, 5:12 PM",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "snippet": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+      "time": "Jan 1, 5:20 PM",
       "coverage": 3,
       "region": "world",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798841562000
+      "ts": 1798842053000
     },
     {
       "title": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
@@ -1164,14 +1164,14 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc"
   ],
   "official": [
     {
@@ -1196,6 +1196,17 @@
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "snippet": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9acb193a-d5d4-4c9a-b096-efcbbbfb4181.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+    },
+    {
+      "time": "5:12 PM",
+      "title": "CP24 — A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
+      "url": "https://www.cp24.com/news/world/2027/01/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14/",
+      "ts": 1798841562000,
+      "region": "world",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "snippet": "Israeli strikes killed more than a dozen people across Gaza on Friday, including seven members of the same family, health officials said.",
+      "image": "https://www.cp24.com/resizer/v2/SHFRWNJK7JFG3L3FWOMTV4MQNU.jpg?auth=95e506717bef7844867a4e974a579baa74a14ced2c5678fb8cf9a61636a9cfc6&smart=true&width=1400&height=933"
     },
     {
       "time": "5:05 PM",
