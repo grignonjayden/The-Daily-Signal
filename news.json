@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 2, 2027, 12:05 AM ET",
+  "generated_at": "Jan 2, 2027, 12:08 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798866347004,
+  "updated_ts": 1798866483980,
   "articles": [
     {
       "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe",
@@ -408,20 +408,6 @@
       "ts": 1798812005000
     },
     {
-      "title": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-double-kitchen-cabinet-bathroom-vanities-tariffs",
-      "snippet": "Import duties on kitchen cabinets and bathroom vanities were set to double to 50% on Jan. 1, one year after the higher rate was initially scheduled to take effect.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true,
-      "time": "Jan 1, 12:04 AM",
-      "coverage": 2,
-      "region": "us",
-      "topic": "Trade",
-      "why": "The U.S. buys most of our exports, so this can move TSX companies and the loonie.",
-      "ts": 1798779882000
-    },
-    {
       "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
@@ -496,6 +482,19 @@
       "topic": "Banks",
       "why": "Trouble or strength at U.S. lenders often carries over to Canadian bank stocks.",
       "ts": 1798799400000
+    },
+    {
+      "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+      "snippet": "Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility that reduced hedging costs on their overseas borrowings, helping fuel a record surge in…",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fallback_image": true,
+      "time": "Jan 1, 7:04 AM",
+      "region": "us",
+      "topic": "Public spending",
+      "why": "This can move U.S. companies and bond yields that Canadian funds are tied to.",
+      "ts": 1798805096000
     }
   ],
   "articles_world": [
@@ -1161,14 +1160,14 @@
     "BBC"
   ],
   "feeds_failed": [
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
