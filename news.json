@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 2, 2027, 10:37 AM ET",
+  "generated_at": "Jan 2, 2027, 10:39 AM ET",
   "date_key": "2027-01-02",
-  "updated_ts": 1798904249832,
+  "updated_ts": 1798904365580,
   "articles": [
     {
       "title": "Surge in heating oil prices after strikes on Iran",
@@ -567,12 +567,12 @@
       "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
       "snippet": "\"We will keep going until all military objectives are completed,\" Trump said at a press conference at his Florida home Mar-a-Lago.",
       "image": "https://image.cnbcfm.com/api/v1/image/108579898-1798902011267-2027-01-02T145634Z_431367588_RC2EKPAWIFH6_RTRMADP_3_IRAN-CRISIS.JPG?v=1798902843&w=1920&h=1080",
-      "time": "Jan 2, 10:36 AM",
+      "time": "Jan 2, 10:38 AM",
       "coverage": 6,
       "region": "world",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798904198000
+      "ts": 1798904317000
     },
     {
       "title": "Escalation in Iran Puts 20% of Global Oil Supply at Risk",
@@ -826,6 +826,19 @@
       "ts": 1798812729000
     },
     {
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "snippet": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108579892-1798902783303-108579892-1798881991294-gettyimages-2311944604-AA_02012027_3106826.jpg?v=1798902800&w=1920&h=1080",
+      "time": "Jan 2, 8:49 AM",
+      "coverage": 4,
+      "region": "us",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "ts": 1798897750000
+    },
+    {
       "title": "US Drops ‘Mother of All Bombs’ as Iran War Escalates",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-drops-mother-of-all-bombs-as-iran-war-escalates-video",
@@ -838,19 +851,6 @@
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "ts": 1798894310000
-    },
-    {
-      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "snippet": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108579892-1798902783303-108579892-1798881991294-gettyimages-2311944604-AA_02012027_3106826.jpg?v=1798902800&w=1920&h=1080",
-      "time": "Jan 2, 8:49 AM",
-      "coverage": 3,
-      "region": "us",
-      "topic": "Conflict",
-      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
-      "ts": 1798897750000
     },
     {
       "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
@@ -934,9 +934,9 @@
       "https://www.theglobeandmail.com/business/article-tariffs-auto-industry-furniture-makers-reaction/",
       "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
       "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+      "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=pls_whats_news_us_business_f",
       "https://www.bloomberg.com/news/videos/2027-01-02/us-drops-mother-of-all-bombs-as-iran-war-escalates-video",
-      "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1"
     ],
     "banks": [
@@ -1040,14 +1040,14 @@
     "BBC"
   ],
   "feeds_failed": [
-    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
-    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "Financial Post: no items · https://financialpost.com/category/news/feed",
-    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
     "CBC Business: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-business",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-topstories",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-canada",
     "CBC News: The operation was aborted due to timeout · https://www.cbc.ca/webfeed/rss/rss-politics",
+    "National Post: no items · https://nationalpost.com/category/news/canada/feed",
+    "Toronto Star: HTTP 429 · https://www.thestar.com/search/?f=rss&t=article&c=business*&l=50&s=start_time&sd=desc",
+    "Google News Canada: HTTP 429 · https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-CA&gl=CA&ceid=CA:en",
     "CBC News: The operation was aborted due to timeout · https://rss.cbc.ca/lineup/topstories.xml"
   ],
   "official": [
@@ -1073,6 +1073,17 @@
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "snippet": "European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8e23e252-1009-4114-bb6c-533187d34ff6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+    },
+    {
+      "time": "10:06 AM",
+      "title": "BBC — Tehran retaliates after new US-Israeli strikes on Iran",
+      "url": "https://www.bbc.co.uk/sounds/play/p0px27bn?at_medium=RSS&at_campaign=rss",
+      "ts": 1798902360000,
+      "region": "us",
+      "topic": "Conflict",
+      "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
+      "snippet": "Iran says more than 90 people have been killed as the US and Israel hit nuclear sites",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0px27ng.jpg"
     },
     {
       "time": "9:27 AM",
@@ -1187,18 +1198,6 @@
       "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
       "snippet": "The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.",
       "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02biz-iran-shipping-oil-qvhz/02biz-iran-shipping-oil-qvhz-mediumSquareAt3X-v2.jpg"
-    },
-    {
-      "time": "12:25 AM",
-      "title": "Bloomberg — Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
-      "ts": 1798867512000,
-      "region": "world",
-      "topic": "Energy",
-      "why": "Energy prices move Canadian producers on the TSX, the loonie and what we pay at the pump.",
-      "snippet": "Iran said it was banning oil tankers from loading in and around the Persian Gulf and would target ports that violate the directive, escalating the risk for shipping in the region following fresh airstrikes that…",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/330px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "fallback_image": true
     }
   ]
 }
