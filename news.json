@@ -1,7 +1,7 @@
 {
-  "generated_at": "Jan 1, 2027, 8:42 PM ET",
+  "generated_at": "Jan 1, 2027, 8:44 PM ET",
   "date_key": "2027-01-01",
-  "updated_ts": 1798854127704,
+  "updated_ts": 1798854243212,
   "articles": [
     {
       "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe",
@@ -104,7 +104,7 @@
       "snippet": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
       "time": "Jan 1, 6:42 PM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "world",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -142,7 +142,7 @@
       "snippet": "Mike Waltz wasn’t U.S. President Donald Trump’s official spokesperson yet, but there he was at the microphone, cameras rolling, fiercely defending the administration.",
       "image": "https://www.cp24.com/resizer/v2/ISOUX4LQUDYQ67EQIMF2QNHODM.jpg?auth=ce2112885e6813d5a970c0ee1b60fb49d1b41a6dc0e1be3e57d7699cfea9d524&smart=true&width=1400&height=933",
       "time": "Jan 1, 2:24 PM",
-      "coverage": 8,
+      "coverage": 7,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -365,7 +365,7 @@
       "snippet": "Mike Waltz wasn’t U.S. President Donald Trump’s official spokesperson yet, but there he was at the microphone, cameras rolling, fiercely defending the administration.",
       "image": "https://www.cp24.com/resizer/v2/ISOUX4LQUDYQ67EQIMF2QNHODM.jpg?auth=ce2112885e6813d5a970c0ee1b60fb49d1b41a6dc0e1be3e57d7699cfea9d524&smart=true&width=1400&height=933",
       "time": "Jan 1, 2:24 PM",
-      "coverage": 8,
+      "coverage": 7,
       "region": "us",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -531,7 +531,7 @@
       "snippet": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
       "time": "Jan 1, 6:42 PM",
-      "coverage": 6,
+      "coverage": 7,
       "region": "world",
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
@@ -549,19 +549,6 @@
       "topic": "Conflict",
       "why": "Conflict can push up oil and gold, weaken the loonie and make stocks jumpy.",
       "ts": 1798841562000
-    },
-    {
-      "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
-      "snippet": "U.S. stocks were in the red on the last day of the year, but the main action is in commodities, where President Trump is driving some big moves.",
-      "image": "https://images.wsj.net/im-75888539",
-      "time": "Dec 31, 3:09 PM",
-      "coverage": 6,
-      "region": "world",
-      "topic": "Markets",
-      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
-      "ts": 1798747740000
     },
     {
       "title": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
@@ -587,6 +574,19 @@
       "topic": "Metals & materials",
       "why": "Miners are a big part of the TSX, so these prices move Canadian index funds.",
       "ts": 1798812729000
+    },
+    {
+      "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
+      "snippet": "U.S. stocks were in the red on the last day of the year, but the main action is in commodities, where President Trump is driving some big moves.",
+      "image": "https://images.wsj.net/im-75888539",
+      "time": "Dec 31, 3:09 PM",
+      "coverage": 5,
+      "region": "world",
+      "topic": "Markets",
+      "why": "Overseas markets often set the tone for the TSX open and move international funds.",
+      "ts": 1798747740000
     },
     {
       "title": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
@@ -941,8 +941,8 @@
   ],
   "sections": {
     "stocks": [
-      "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
       "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+      "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
       "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
       "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
       "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main",
